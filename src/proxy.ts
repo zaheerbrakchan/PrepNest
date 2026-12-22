@@ -1,0 +1,4 @@
+import { NextResponse,type NextRequest } from "next/server";
+import { verifySessionToken } from "@/lib/local-auth";
+export async function proxy(request:NextRequest){const token=request.cookies.get("prepnest_session")?.value;const userId=token?await verifySessionToken(token):null;const path=request.nextUrl.pathname;const protectedPath=["/dashboard","/subjects","/chapters","/history","/practice","/quiz","/admin"].some(prefix=>path.startsWith(prefix));if(!userId&&protectedPath){const destination=request.nextUrl.clone();destination.pathname="/login";destination.searchParams.set("next",path);return NextResponse.redirect(destination)}if(userId&&(path==="/login"||path==="/setup"))return NextResponse.redirect(new URL("/dashboard",request.url));return NextResponse.next()}
+export const config={matcher:["/((?!_next/static|_next/image|favicon.ico).*)"]};

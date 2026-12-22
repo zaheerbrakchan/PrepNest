@@ -1,0 +1,4 @@
+import { NextResponse } from "next/server";
+import { db,ensureSchema } from "@/lib/db";
+import { sessionUser } from "@/lib/local-auth";
+export async function POST(request:Request){const user=await sessionUser();if(!user)return NextResponse.json({error:"Sign in required"},{status:401});try{await ensureSchema();const body=await request.json();await db.query(`insert into prepnest.chapter_progress(user_id,chapter_id,status,completed_at,updated_at) values($1,$2,$3,case when $3='completed' then now() else null end,now()) on conflict(user_id,chapter_id) do update set status=excluded.status,completed_at=excluded.completed_at,updated_at=now()`,[user.id,body.chapter_id,body.status]);return NextResponse.json({ok:true})}catch(e){return NextResponse.json({error:e instanceof Error?e.message:"Unable to save progress"},{status:400})}}
