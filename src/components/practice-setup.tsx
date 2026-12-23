@@ -1,5 +1,167 @@
 "use client";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { ArrowLeft, ArrowRight, Shuffle } from "lucide-react";
-export function PracticeSetup({chapterId,title}:{chapterId:string;title:string}){const router=useRouter();const [count,setCount]=useState(10);const [minutes,setMinutes]=useState(15);const [difficulty,setDifficulty]=useState("mixed");const [source,setSource]=useState("mixed");const [penalty,setPenalty]=useState(0);const [random,setRandom]=useState(true);const [busy,setBusy]=useState(false);const [error,setError]=useState("");async function start(){setBusy(true);setError("");try{const response=await fetch("/api/quiz/start",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({chapter_ids:[chapterId],settings:{title:`${title} · Practice`,question_count:count,time_limit_minutes:minutes,difficulty,source_type:source,negative_marking:penalty,randomize:random}})});const result=await response.json();if(!response.ok)throw new Error(result.error||"Could not start practice");router.push(`/quiz/${result.id}`)}catch(e){setError(e instanceof Error?e.message:"Could not start practice")}finally{setBusy(false)}}return <div className="practice-setup"><header><span className="practice-symbol">✳</span><div><small>SET UP YOUR SESSION</small><h1>{title}</h1><p>Choose a pace that feels right for you.</p></div></header><div className="settings-grid"><label>Number of questions<select value={count} onChange={e=>setCount(Number(e.target.value))}>{[5,10,15,20,25].map(n=><option key={n} value={n}>{n} questions</option>)}</select></label><label>Time limit<select value={minutes} onChange={e=>setMinutes(Number(e.target.value))}>{[5,10,15,20].map(n=><option key={n} value={n}>{n} minutes</option>)}</select></label><label>Difficulty<select value={difficulty} onChange={e=>setDifficulty(e.target.value)}><option value="mixed">Mixed</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></label><label>Question type<select value={source} onChange={e=>setSource(e.target.value)}><option value="mixed">All available</option><option value="practice">Fresh practice</option><option value="memory_based">Memory-based</option></select></label><label>Negative marking<select value={penalty} onChange={e=>setPenalty(Number(e.target.value))}><option value={0}>Off</option><option value={0.25}>−0.25 per wrong answer</option><option value={0.5}>−0.5 per wrong answer</option></select></label><label>Question order<select value={String(random)} onChange={e=>setRandom(e.target.value==="true")}><option value="true">Randomise questions</option><option value="false">Keep bank order</option></select></label></div><div className="setup-reminder"><Shuffle size={16}/><span><b>Make this session yours.</b> Your settings and results are saved with each attempt.</span></div>{error&&<p className="form-error" role="alert">{error}</p>}<div className="setup-actions"><button className="back-setup" onClick={()=>router.back()}><ArrowLeft size={15}/> Back</button><button className="hero-button" disabled={busy} onClick={start}>{busy?"Preparing…":"Start practice"}<ArrowRight size={15}/></button></div></div>}
+import { Play } from "lucide-react";
+
+type Counts = { easy: number; medium: number; hard: number; ai: number };
+
+const PRESETS = [
+  { key: "learn", emoji: "🐢", label: "Learning pace", detail: "90 sec per question", secs: 90 },
+  { key: "speed", emoji: "🏃", label: "Speed builder", detail: "60 sec per question", secs: 60 },
+  { key: "exam", emoji: "⚡", label: "Exam pace", detail: "35 sec per question", secs: 35 },
+];
+
+function Chips<T extends string | number>({ value, options, onChange }: { value: T; options: { v: T; label: string }[]; onChange: (v: T) => void }) {
+  return (
+    <div className="pn-chips">
+      {options.map((o) => (
+        <button type="button" key={String(o.v)} className={`pn-chip ${value === o.v ? "on" : ""}`} onClick={() => onChange(o.v)}>
+          {o.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+export function PracticeSetup({ chapterId, title, counts }: { chapterId: string; title: string; counts: Counts }) {
+  const router = useRouter();
+  const [count, setCount] = useState(10);
+  const [preset, setPreset] = useState("learn");
+  const [minutes, setMinutes] = useState(15);
+  const [difficulty, setDifficulty] = useState("mixed");
+  const [source, setSource] = useState("mixed");
+  const [penalty, setPenalty] = useState(0.25);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const total = counts.easy + counts.medium + counts.hard;
+  const available = difficulty === "mixed" ? total : counts[difficulty as "easy" | "medium" | "hard"];
+
+  function choosePreset(key: string, n = count) {
+    setPreset(key);
+    const p = PRESETS.find((x) => x.key === key);
+    if (p) setMinutes(Math.max(1, Math.ceil((p.secs * n) / 60)));
+  }
+
+  async function start() {
+    setBusy(true);
+    setError("");
+    try {
+      const response = await fetch("/api/quiz/start", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          chapter_ids: [chapterId],
+          settings: { title: `${title} · Practice`, question_count: count, time_limit_minutes: minutes, difficulty, source_type: source, negative_marking: penalty },
+        }),
+      });
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.error || "Could not start practice");
+      router.push(`/quiz/${result.id}`);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Could not start practice");
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="pn-setup">
+      <header>
+        <p className="pn-kicker">Set up your practice</p>
+        <h1>{title}</h1>
+        <p className="pn-sub">
+          {total} questions in the bank · {counts.easy} easy · {counts.medium} medium · {counts.hard} hard
+        </p>
+      </header>
+
+      <div className="pn-card">
+        <h3>1. Pick your pace</h3>
+        <div className="pn-modes">
+          {PRESETS.map((p) => (
+            <button type="button" key={p.key} className={`pn-mode ${preset === p.key ? "selected" : ""}`} onClick={() => choosePreset(p.key)}>
+              <span>{p.emoji}</span>
+              <b>{p.label}</b>
+              <small>{p.detail}</small>
+            </button>
+          ))}
+        </div>
+        <div className="pn-setting">
+          <span>Timer</span>
+          <Chips
+            value={minutes}
+            options={[3, 5, 6, 10, 15, 20, 30].map((m) => ({ v: m, label: `${m} min` }))}
+            onChange={(m) => {
+              setMinutes(m);
+              setPreset("custom");
+            }}
+          />
+        </div>
+      </div>
+
+      <div className="pn-card">
+        <h3>2. Choose questions</h3>
+        <div className="pn-setting">
+          <span>How many</span>
+          <Chips
+            value={count}
+            options={[5, 10, 15, 20].map((n) => ({ v: n, label: `${n}` }))}
+            onChange={(n) => {
+              setCount(n);
+              if (preset !== "custom") choosePreset(preset, n);
+            }}
+          />
+        </div>
+        <div className="pn-setting">
+          <span>Difficulty</span>
+          <Chips
+            value={difficulty}
+            options={[
+              { v: "mixed", label: "Mixed" },
+              { v: "easy", label: "🟢 Easy" },
+              { v: "medium", label: "🟡 Medium" },
+              { v: "hard", label: "🔴 Hard" },
+            ]}
+            onChange={setDifficulty}
+          />
+        </div>
+        <div className="pn-setting">
+          <span>Questions from</span>
+          <Chips
+            value={source}
+            options={[
+              { v: "mixed", label: "Everything" },
+              { v: "practice", label: "Core set" },
+              { v: "pyq", label: "Previous years" },
+            ]}
+            onChange={setSource}
+          />
+        </div>
+        <div className="pn-setting">
+          <span>Negative marking</span>
+          <Chips
+            value={penalty}
+            options={[
+              { v: 0, label: "Off" },
+              { v: 0.25, label: "−0.25 (exam style)" },
+            ]}
+            onChange={setPenalty}
+          />
+        </div>
+        {available < count && (
+          <p className="pn-note">
+            Only {available} questions match. You&apos;ll get {available}. Get fresh questions from the topic page.
+          </p>
+        )}
+      </div>
+
+      <div className="pn-start-bar">
+        <span>
+          <b>{Math.min(count, available)} questions</b> · {minutes} min · {difficulty} · {penalty ? "−0.25 per wrong" : "no negative"}
+        </span>
+        <button type="button" className="pn-btn pn-btn-primary pn-btn-lg" disabled={busy || !available} onClick={() => void start()}>
+          <Play size={17} /> {busy ? "Starting…" : "Start practice"}
+        </button>
+      </div>
+      {error && <p className="pn-error">{error}</p>}
+    </div>
+  );
+}

@@ -1,0 +1,3774 @@
+{
+  "pyqs": {
+    "inequality": [
+      {
+        "id": "pyq-inequality-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "Statements: O > S = G ≤ R ≥ K; L ≤ R = P; T < J = P\nConclusions:\nI. S < L\nII. J ≥ G",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "B",
+        "explanation": "J = P = R and R ≥ G, so J ≥ G is always true. S and L both sit below R (S = G ≤ R and L ≤ R), so nothing links S and L directly.",
+        "steps": [
+          "Conclusion I needs S and L. Chain: S = G ≤ R and L ≤ R.",
+          "Both arrows point up to R, so S and L have no fixed relation → I does not follow.",
+          "Conclusion II needs J and G. Chain: J = P = R ≥ G.",
+          "So J ≥ G → II follows."
+        ],
+        "shortcut": "If two letters both point towards the same letter (both ≤ R), they can't be compared.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-inequality-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "Statements: Z = X < Y > O ≤ W; P ≥ Q = R < S > W\nConclusions:\nI. X > R\nII. Z ≤ Q",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "C",
+        "explanation": "X and R have no fixed relation, so neither conclusion is sure. But Z = X and Q = R, so conclusion II is really 'X ≤ R'. 'X > R' and 'X ≤ R' cover every case, so one of them must be true.",
+        "steps": [
+          "Path from X to R: X < Y > O ≤ W < S > R. The signs change direction, so X and R can't be compared → I is not sure.",
+          "Z = X and Q = R, so Z ≤ Q means X ≤ R. It is not sure either.",
+          "Same two letters (X and R), and the two conclusions together cover every case ('>' and '≤').",
+          "So either I or II follows."
+        ],
+        "shortcut": "Either-or appears when both conclusions use the same pair and together cover >, = and <.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-inequality-03",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "Statements: H < I > J < L; J < P < R; P > U < W\nConclusions:\nI. H < R\nII. J > W",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "D",
+        "explanation": "H and R are joined only through I > J, where the sign turns, so they can't be compared. J and W meet only through P > U < W, where the sign also turns. So neither conclusion is sure.",
+        "steps": [
+          "I: H < I > J < P < R. The sign turns at I (from < to >), so H and R can't be compared → I does not follow.",
+          "II: J < P > U < W. The sign turns at P, so J and W can't be compared → II does not follow.",
+          "Both conclusions use different pairs, so it is not an either-or case."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-inequality-04",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "prompt": "Statements: A < M < X = T > V ≤ S ≤ H = G < O\nConclusions:\nI. T > A\nII. S < O",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "E",
+        "explanation": "A < M < X = T gives T > A. S ≤ H = G < O gives S < O. Both chains run in one direction, so both conclusions follow.",
+        "steps": [
+          "I: A < M < X = T → A < T, i.e. T > A → follows.",
+          "II: S ≤ H = G < O. One '<' in the chain makes the result '<' → S < O → follows."
+        ],
+        "shortcut": "In a one-direction chain, a single '<' makes the whole result '<'.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-inequality-05",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "prompt": "Statements: S < T = U; Q ≤ R < S; V < T ≤ W; X > W ≤ Y\nConclusions:\nI. T = Y\nII. Y > T",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "C",
+        "explanation": "T ≤ W ≤ Y gives T ≤ Y. So T could equal Y or be smaller. 'T = Y' and 'Y > T' are the two halves of T ≤ Y, so exactly one of them is true.",
+        "steps": [
+          "Find T and Y: T ≤ W and W ≤ Y → T ≤ Y.",
+          "T ≤ Y means T = Y or T < Y. Neither is sure on its own.",
+          "Conclusion I is 'T = Y' and II is 'Y > T' — together they make 'T ≤ Y'.",
+          "So either I or II follows."
+        ],
+        "shortcut": "Result '≤' with conclusions '=' and '<' on the same pair → Either.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-inequality-06",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "prompt": "Statements: K = I > A > C ≥ E < U; L ≤ K; E ≤ H\nConclusions:\nI. K < U\nII. K > C",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "B",
+        "explanation": "K = I > A > C gives K > C. But K and U are linked through C ≥ E < U, where the sign turns, so K and U can't be compared.",
+        "steps": [
+          "II: K = I > A > C → K > C → follows.",
+          "I: K > A > C ≥ E < U. The sign turns at E, so K and U can't be compared → does not follow."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-inequality-07",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "prompt": "Statements: O = Q < L; Q ≥ K > J; C = V ≥ J; M ≤ R < J\nConclusions:\nI. M < C\nII. O > M",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "E",
+        "explanation": "M ≤ R < J ≤ V = C gives M < C. O = Q ≥ K > J > R ≥ M gives O > M. Both follow.",
+        "steps": [
+          "I: M ≤ R < J and J ≤ V = C → M < C → follows.",
+          "II: O = Q ≥ K > J > R ≥ M → O > M → follows."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "syllogism": [
+      {
+        "id": "pyq-syllogism-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "Statements:\nOnly a few clubs are courts.\nSome courts are allows.\nNo allow is a revenue.\nConclusions:\nI. Some clubs being allows is a possibility.\nII. Some courts are not revenues.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "E",
+        "explanation": "Nothing stops clubs from touching allows, so I is possible. The courts that are allows can never be revenues, so some courts are surely not revenues.",
+        "steps": [
+          "Draw clubs overlapping courts (only a few → part of clubs is outside courts).",
+          "Draw allows overlapping courts; keep revenues fully away from allows.",
+          "I: clubs and allows have no rule between them, so they may overlap → possible → follows.",
+          "II: the court–allow part can't be revenue → some courts are not revenues → follows."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "venn",
+          "note": "Dashed allows may also reach clubs. Revenues never touch allows.",
+          "circles": [
+            {
+              "label": "clubs",
+              "cx": 80,
+              "cy": 90,
+              "r": 55
+            },
+            {
+              "label": "courts",
+              "cx": 160,
+              "cy": 90,
+              "r": 55
+            },
+            {
+              "label": "allows",
+              "cx": 125,
+              "cy": 150,
+              "r": 40,
+              "dashed": true
+            },
+            {
+              "label": "revenues",
+              "cx": 270,
+              "cy": 60,
+              "r": 35
+            }
+          ]
+        }
+      },
+      {
+        "id": "pyq-syllogism-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "Statements:\nOnly a few editions are investors.\nAll investors are verdicts.\nNo verdict is an affect.\nConclusions:\nI. No edition is an affect.\nII. All investors being affects is a possibility.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "D",
+        "explanation": "Editions outside the investors circle may still touch affects, so I is not sure. Investors sit inside verdicts, and verdicts never touch affects, so investors can never be affects — II is impossible.",
+        "steps": [
+          "Investors sit inside verdicts. Affects stay away from verdicts.",
+          "Part of editions is outside investors (only a few). That outside part may touch affects → I is not sure.",
+          "Investors are verdicts, and no verdict is an affect → no investor is an affect. So II is not possible.",
+          "Neither follows."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "venn",
+          "note": "Investors inside verdicts; affects stay outside verdicts but may touch editions.",
+          "circles": [
+            {
+              "label": "verdicts",
+              "cx": 170,
+              "cy": 100,
+              "r": 75
+            },
+            {
+              "label": "investors",
+              "cx": 150,
+              "cy": 105,
+              "r": 38
+            },
+            {
+              "label": "editions",
+              "cx": 95,
+              "cy": 100,
+              "r": 55
+            },
+            {
+              "label": "affects",
+              "cx": 40,
+              "cy": 45,
+              "r": 30,
+              "dashed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "pyq-syllogism-03",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "Statements:\nAll skippers are wins.\nSome wins are players.\nOnly a few players are hears.\nConclusions:\nI. All skippers being hears is a possibility.\nII. No win is a hear.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "A",
+        "explanation": "No statement keeps skippers away from hears, so all skippers could be hears. 'No win is a hear' is only one possible picture, not a sure fact.",
+        "steps": [
+          "Skippers sit inside wins. Wins touch players. Players partly touch hears.",
+          "I: hears could stretch to cover the skippers → possible → follows.",
+          "II: hears may or may not touch wins. 'No win is a hear' is not certain → does not follow."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "venn",
+          "note": "Dashed hears may reach into wins, even over the skippers — a possibility.",
+          "circles": [
+            {
+              "label": "wins",
+              "cx": 130,
+              "cy": 100,
+              "r": 75
+            },
+            {
+              "label": "skippers",
+              "cx": 100,
+              "cy": 100,
+              "r": 30
+            },
+            {
+              "label": "players",
+              "cx": 210,
+              "cy": 100,
+              "r": 50
+            },
+            {
+              "label": "hears",
+              "cx": 160,
+              "cy": 100,
+              "r": 70,
+              "dashed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "pyq-syllogism-04",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "Statements:\nAll books are pages.\nSome pages are pens.\nNo pen is a pencil.\nConclusions:\nI. Some books are pens.\nII. No book is a pen.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "C",
+        "explanation": "Books and pens have no direct rule, so neither conclusion is sure. But for the same pair, 'some are' and 'none are' cover every case, so one of them must be true.",
+        "steps": [
+          "Books sit inside pages. Pens touch pages somewhere — maybe in the book part, maybe not.",
+          "I (some books are pens) is not certain. II (no book is a pen) is not certain.",
+          "Same pair (books, pens) with 'some' and 'no' → a complementary pair.",
+          "So either I or II follows."
+        ],
+        "shortcut": "Some + No on the same two words, both uncertain → Either.",
+        "difficulty": "easy",
+        "diagram": {
+          "type": "venn",
+          "note": "Pens may or may not reach the books circle.",
+          "circles": [
+            {
+              "label": "pages",
+              "cx": 140,
+              "cy": 100,
+              "r": 85
+            },
+            {
+              "label": "books",
+              "cx": 110,
+              "cy": 100,
+              "r": 40
+            },
+            {
+              "label": "pens",
+              "cx": 215,
+              "cy": 100,
+              "r": 45,
+              "dashed": true
+            },
+            {
+              "label": "pencils",
+              "cx": 295,
+              "cy": 40,
+              "r": 22
+            }
+          ]
+        }
+      },
+      {
+        "id": "pyq-syllogism-05",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "Statements:\nOnly mugs are knives.\nOnly a few mugs are bowls.\nSome bowls are spoons.\nConclusions:\nI. No knife is a spoon.\nII. Some spoons are knives.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "A",
+        "explanation": "'Only mugs are knives' means knives sit inside mugs and are nothing else. So a knife can never be a spoon: I follows and II is false.",
+        "steps": [
+          "'Only mugs are knives' → every knife is a mug, and a knife cannot belong to any other group.",
+          "So knives never touch bowls or spoons.",
+          "I: no knife is a spoon → follows.",
+          "II: some spoons are knives → impossible → does not follow."
+        ],
+        "shortcut": "'Only X is Y' locks Y inside X — Y can't touch anything else.",
+        "difficulty": "medium",
+        "diagram": {
+          "type": "venn",
+          "note": "Knives are locked inside mugs, away from bowls and spoons.",
+          "circles": [
+            {
+              "label": "mugs",
+              "cx": 110,
+              "cy": 100,
+              "r": 70
+            },
+            {
+              "label": "knives",
+              "cx": 80,
+              "cy": 100,
+              "r": 25
+            },
+            {
+              "label": "bowls",
+              "cx": 190,
+              "cy": 100,
+              "r": 50
+            },
+            {
+              "label": "spoons",
+              "cx": 260,
+              "cy": 100,
+              "r": 45
+            }
+          ]
+        }
+      },
+      {
+        "id": "pyq-syllogism-06",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "prompt": "Statements:\nOnly a few teas are coffees.\nAll teas are juices.\nSome juices are milks.\nConclusions:\nI. Some milks being coffees is a possibility.\nII. All juices being coffees is a possibility.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "A",
+        "explanation": "Milks and coffees have no rule, so they may overlap. But some teas are not coffees, and those teas are juices — so not all juices can be coffees.",
+        "steps": [
+          "Teas sit inside juices. Part of teas is coffee, part is not (only a few).",
+          "I: milks and coffees may overlap → possible → follows.",
+          "II: the non-coffee teas are juices too, so some juices are surely not coffees → all juices being coffees is impossible."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "venn",
+          "note": "The tea part outside coffee is still juice.",
+          "circles": [
+            {
+              "label": "juices",
+              "cx": 140,
+              "cy": 100,
+              "r": 85
+            },
+            {
+              "label": "teas",
+              "cx": 110,
+              "cy": 100,
+              "r": 40
+            },
+            {
+              "label": "coffees",
+              "cx": 150,
+              "cy": 60,
+              "r": 35
+            },
+            {
+              "label": "milks",
+              "cx": 230,
+              "cy": 110,
+              "r": 50,
+              "dashed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "pyq-syllogism-07",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "prompt": "Statements:\nOnly a few signs are symbols.\nOnly boards are signals.\nSome boards are signs.\nConclusions:\nI. All signals being signs is a possibility.\nII. Some boards are not signs.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "B",
+        "explanation": "'Only boards are signals' locks signals inside boards, away from every other group, so signals can't be signs. Those signals are boards that are not signs, so II follows.",
+        "steps": [
+          "Signals sit inside boards and touch nothing else.",
+          "I: signals can never be signs → not possible → does not follow.",
+          "II: every signal is a board that is not a sign → some boards are not signs → follows."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "venn",
+          "note": "Signals locked inside boards, away from signs.",
+          "circles": [
+            {
+              "label": "boards",
+              "cx": 130,
+              "cy": 100,
+              "r": 75
+            },
+            {
+              "label": "signals",
+              "cx": 95,
+              "cy": 110,
+              "r": 25
+            },
+            {
+              "label": "signs",
+              "cx": 210,
+              "cy": 100,
+              "r": 55
+            },
+            {
+              "label": "symbols",
+              "cx": 275,
+              "cy": 60,
+              "r": 35
+            }
+          ]
+        }
+      },
+      {
+        "id": "pyq-syllogism-08",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "prompt": "Statements:\nOnly a few rats are mice.\nAll mice are mouses.\nNo mouse is a cat.\nConclusions:\nI. All mouses are rats.\nII. Some mouses are not rats.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "C",
+        "explanation": "Rats and mouses overlap, but we can't tell whether every mouse is a rat. 'All mouses are rats' and 'some mouses are not rats' are exact opposites, so one of them must be true.",
+        "steps": [
+          "Mice sit inside mouses, and some rats are mice → rats and mouses overlap.",
+          "Could all mouses be rats? Maybe. Could some mouses be outside rats? Maybe.",
+          "I and II are about the same pair and are exact opposites (All vs Some-not).",
+          "So either I or II follows."
+        ],
+        "shortcut": "All + Some-not on the same pair, both uncertain → Either.",
+        "difficulty": "medium",
+        "diagram": {
+          "type": "venn",
+          "note": "Mouses may or may not stretch outside rats.",
+          "circles": [
+            {
+              "label": "rats",
+              "cx": 110,
+              "cy": 100,
+              "r": 70
+            },
+            {
+              "label": "mouses",
+              "cx": 175,
+              "cy": 100,
+              "r": 60,
+              "dashed": true
+            },
+            {
+              "label": "mice",
+              "cx": 155,
+              "cy": 100,
+              "r": 25
+            },
+            {
+              "label": "cats",
+              "cx": 290,
+              "cy": 40,
+              "r": 25
+            }
+          ]
+        }
+      }
+    ],
+    "coding-decoding": [
+      {
+        "id": "pyq-coding-decoding-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "In a certain code language:\n'Play the same game' is written as 'us ud ut uk'\n'Seen in the play' is written as 'uk ua ud um'\n'The jar is seen' is written as 'ud ua uh uw'\n'The same game played' is written as 'ut ud ub us'",
+        "prompt": "Which of the following can be the code for 'same'?",
+        "options": [
+          "uh",
+          "ud",
+          "um",
+          "ut",
+          "ub"
+        ],
+        "answer": "D",
+        "explanation": "'same' and 'game' share the codes 'us' and 'ut'. Only 'ut' appears among the options.",
+        "steps": [
+          "'the' is in all four sentences; only 'ud' is in all four codes → the = ud.",
+          "'play' is in sentences 1 and 2 → common code besides ud is 'uk' → play = uk.",
+          "'seen' is in sentences 2 and 3 → common code besides ud is 'ua' → seen = ua. So in = um.",
+          "'same' and 'game' are in sentences 1 and 4 → their codes are 'us' and 'ut' (order not fixed).",
+          "Sentence 4 leaves 'ub' → played = ub. Sentence 3 leaves 'uh' and 'uw' for 'jar' and 'is'.",
+          "Among the options, only 'ut' is one of the two possible codes."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-coding-decoding-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "In a certain code language:\n'Play the same game' is written as 'us ud ut uk'\n'Seen in the play' is written as 'uk ua ud um'\n'The jar is seen' is written as 'ud ua uh uw'\n'The same game played' is written as 'ut ud ub us'",
+        "prompt": "If 'jar' is coded as 'uh', what is the code for 'is played'?",
+        "options": [
+          "ua ud",
+          "uw ub",
+          "uh ub",
+          "uw ut",
+          "ua us"
+        ],
+        "answer": "B",
+        "explanation": "If jar = uh, then is = uw. Played = ub. So 'is played' = 'uw ub'.",
+        "steps": [
+          "'the' is in all four sentences; only 'ud' is in all four codes → the = ud.",
+          "'play' is in sentences 1 and 2 → common code besides ud is 'uk' → play = uk.",
+          "'seen' is in sentences 2 and 3 → common code besides ud is 'ua' → seen = ua. So in = um.",
+          "'same' and 'game' are in sentences 1 and 4 → their codes are 'us' and 'ut' (order not fixed).",
+          "Sentence 4 leaves 'ub' → played = ub. Sentence 3 leaves 'uh' and 'uw' for 'jar' and 'is'.",
+          "jar = uh → is = uw. played = ub → 'uw ub'."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-coding-decoding-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "In a certain code language:\n'Play the same game' is written as 'us ud ut uk'\n'Seen in the play' is written as 'uk ua ud um'\n'The jar is seen' is written as 'ud ua uh uw'\n'The same game played' is written as 'ut ud ub us'",
+        "prompt": "What is the code for 'play'?",
+        "options": [
+          "ud",
+          "us",
+          "ut",
+          "um",
+          "uk"
+        ],
+        "answer": "E",
+        "explanation": "'play' appears in sentences 1 and 2; apart from 'ud' (the), the only common code is 'uk'.",
+        "steps": [
+          "'the' is in all four sentences; only 'ud' is in all four codes → the = ud.",
+          "'play' is in sentences 1 and 2 → common code besides ud is 'uk' → play = uk.",
+          "'seen' is in sentences 2 and 3 → common code besides ud is 'ua' → seen = ua. So in = um.",
+          "'same' and 'game' are in sentences 1 and 4 → their codes are 'us' and 'ut' (order not fixed).",
+          "Sentence 4 leaves 'ub' → played = ub. Sentence 3 leaves 'uh' and 'uw' for 'jar' and 'is'."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-coding-decoding-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "In a certain code language:\n'Play the same game' is written as 'us ud ut uk'\n'Seen in the play' is written as 'uk ua ud um'\n'The jar is seen' is written as 'ud ua uh uw'\n'The same game played' is written as 'ut ud ub us'",
+        "prompt": "Which of the following can be the code for 'game is played'?",
+        "options": [
+          "uh ud ub",
+          "ut us ua",
+          "us uh ub",
+          "ut ub ud",
+          "uh uw uk"
+        ],
+        "answer": "C",
+        "explanation": "'game' is 'us' or 'ut', 'is' is 'uh' or 'uw', and 'played' is 'ub'. Only 'us uh ub' fits all three.",
+        "steps": [
+          "'the' is in all four sentences; only 'ud' is in all four codes → the = ud.",
+          "'play' is in sentences 1 and 2 → common code besides ud is 'uk' → play = uk.",
+          "'seen' is in sentences 2 and 3 → common code besides ud is 'ua' → seen = ua. So in = um.",
+          "'same' and 'game' are in sentences 1 and 4 → their codes are 'us' and 'ut' (order not fixed).",
+          "Sentence 4 leaves 'ub' → played = ub. Sentence 3 leaves 'uh' and 'uw' for 'jar' and 'is'.",
+          "We need one of us/ut, one of uh/uw, and ub. Only 'us uh ub' has all three."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-coding-decoding-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "In a certain code language:\n'Play the same game' is written as 'us ud ut uk'\n'Seen in the play' is written as 'uk ua ud um'\n'The jar is seen' is written as 'ud ua uh uw'\n'The same game played' is written as 'ut ud ub us'",
+        "prompt": "Which word is coded as 'um'?",
+        "options": [
+          "the",
+          "in",
+          "play",
+          "seen",
+          "jar"
+        ],
+        "answer": "B",
+        "explanation": "In sentence 2, 'seen' = ua, 'the' = ud and 'play' = uk, so the left-over code 'um' is 'in'.",
+        "steps": [
+          "'the' is in all four sentences; only 'ud' is in all four codes → the = ud.",
+          "'play' is in sentences 1 and 2 → common code besides ud is 'uk' → play = uk.",
+          "'seen' is in sentences 2 and 3 → common code besides ud is 'ua' → seen = ua. So in = um.",
+          "'same' and 'game' are in sentences 1 and 4 → their codes are 'us' and 'ut' (order not fixed).",
+          "Sentence 4 leaves 'ub' → played = ub. Sentence 3 leaves 'uh' and 'uw' for 'jar' and 'is'."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-coding-decoding-06",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "In a certain code, '256' means 'you are good', '637' means 'we are bad' and '358' means 'good and bad'. Which digit stands for 'and'?",
+        "options": [
+          "2",
+          "5",
+          "3",
+          "8",
+          "6"
+        ],
+        "answer": "D",
+        "explanation": "Compare the codes in pairs: 'are' = 6, 'good' = 5, 'bad' = 3. In '358' (good and bad), the digit left for 'and' is 8.",
+        "steps": [
+          "'256' and '637' share 'are' → common digit 6 → are = 6.",
+          "'256' and '358' share 'good' → common digit 5 → good = 5.",
+          "'637' and '358' share 'bad' → common digit 3 → bad = 3.",
+          "'358' = good, and, bad → 5, ?, 3 → and = 8."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "blood-relations": [
+      {
+        "id": "pyq-blood-relations-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "M is the spouse of O and a parent of R. O is the father-in-law of T, who has two children. N is the only son of R, and R has no brother or sister. T is the mother-in-law of P. V is married to P.",
+        "prompt": "Four of the following five are alike in a certain way. Who is the odd one out?",
+        "options": [
+          "O",
+          "R",
+          "P",
+          "N",
+          "V"
+        ],
+        "answer": "E",
+        "explanation": "O, R, P and N are all male. V is the only female among them.",
+        "steps": [
+          "O is a father-in-law → O is male, so his spouse M is female. R is their child.",
+          "O is T's father-in-law and R is O's only child → T is R's wife (female), R is male.",
+          "T has two children. N is the only son, so the other child is a daughter.",
+          "T is P's mother-in-law and V is married to P → V is T's daughter, P is V's husband (male).",
+          "Genders: O, R, N, P are male; V is female → V is the odd one."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "family",
+          "note": "O–M → R (married to T) → N and V (married to P).",
+          "people": [
+            {
+              "id": "O",
+              "label": "O",
+              "gender": "m"
+            },
+            {
+              "id": "M",
+              "label": "M",
+              "gender": "f"
+            },
+            {
+              "id": "R",
+              "label": "R",
+              "gender": "m"
+            },
+            {
+              "id": "T",
+              "label": "T",
+              "gender": "f"
+            },
+            {
+              "id": "N",
+              "label": "N",
+              "gender": "m"
+            },
+            {
+              "id": "V",
+              "label": "V",
+              "gender": "f"
+            },
+            {
+              "id": "P",
+              "label": "P",
+              "gender": "m"
+            }
+          ],
+          "couples": [
+            [
+              "O",
+              "M"
+            ],
+            [
+              "R",
+              "T"
+            ],
+            [
+              "V",
+              "P"
+            ]
+          ],
+          "children": [
+            {
+              "parents": [
+                "O",
+                "M"
+              ],
+              "child": "R"
+            },
+            {
+              "parents": [
+                "R",
+                "T"
+              ],
+              "child": "N"
+            },
+            {
+              "parents": [
+                "R",
+                "T"
+              ],
+              "child": "V"
+            }
+          ],
+          "highlight": [
+            "V"
+          ]
+        }
+      },
+      {
+        "id": "pyq-blood-relations-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "M is the spouse of O and a parent of R. O is the father-in-law of T, who has two children. N is the only son of R, and R has no brother or sister. T is the mother-in-law of P. V is married to P.",
+        "prompt": "Who is the grandmother of V?",
+        "options": [
+          "T",
+          "M",
+          "R",
+          "O",
+          "N"
+        ],
+        "answer": "B",
+        "explanation": "V's father is R, and R's mother is M. So M is V's grandmother.",
+        "steps": [
+          "O is a father-in-law → O is male, so his spouse M is female. R is their child.",
+          "O is T's father-in-law and R is O's only child → T is R's wife (female), R is male.",
+          "T has two children. N is the only son, so the other child is a daughter.",
+          "T is P's mother-in-law and V is married to P → V is T's daughter, P is V's husband (male).",
+          "V's father is R; R's mother is M → M is V's grandmother."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "family",
+          "note": "O–M → R (married to T) → N and V (married to P).",
+          "people": [
+            {
+              "id": "O",
+              "label": "O",
+              "gender": "m"
+            },
+            {
+              "id": "M",
+              "label": "M",
+              "gender": "f"
+            },
+            {
+              "id": "R",
+              "label": "R",
+              "gender": "m"
+            },
+            {
+              "id": "T",
+              "label": "T",
+              "gender": "f"
+            },
+            {
+              "id": "N",
+              "label": "N",
+              "gender": "m"
+            },
+            {
+              "id": "V",
+              "label": "V",
+              "gender": "f"
+            },
+            {
+              "id": "P",
+              "label": "P",
+              "gender": "m"
+            }
+          ],
+          "couples": [
+            [
+              "O",
+              "M"
+            ],
+            [
+              "R",
+              "T"
+            ],
+            [
+              "V",
+              "P"
+            ]
+          ],
+          "children": [
+            {
+              "parents": [
+                "O",
+                "M"
+              ],
+              "child": "R"
+            },
+            {
+              "parents": [
+                "R",
+                "T"
+              ],
+              "child": "N"
+            },
+            {
+              "parents": [
+                "R",
+                "T"
+              ],
+              "child": "V"
+            }
+          ],
+          "highlight": [
+            "M",
+            "V"
+          ]
+        }
+      },
+      {
+        "id": "pyq-blood-relations-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "M is the spouse of O and a parent of R. O is the father-in-law of T, who has two children. N is the only son of R, and R has no brother or sister. T is the mother-in-law of P. V is married to P.",
+        "prompt": "How is P related to R?",
+        "options": [
+          "Son",
+          "Nephew",
+          "Son-in-law",
+          "Brother",
+          "Grandson"
+        ],
+        "answer": "C",
+        "explanation": "P is married to V, and V is R's daughter. So P is R's son-in-law.",
+        "steps": [
+          "O is a father-in-law → O is male, so his spouse M is female. R is their child.",
+          "O is T's father-in-law and R is O's only child → T is R's wife (female), R is male.",
+          "T has two children. N is the only son, so the other child is a daughter.",
+          "T is P's mother-in-law and V is married to P → V is T's daughter, P is V's husband (male).",
+          "P is the husband of R's daughter V → son-in-law."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "family",
+          "note": "O–M → R (married to T) → N and V (married to P).",
+          "people": [
+            {
+              "id": "O",
+              "label": "O",
+              "gender": "m"
+            },
+            {
+              "id": "M",
+              "label": "M",
+              "gender": "f"
+            },
+            {
+              "id": "R",
+              "label": "R",
+              "gender": "m"
+            },
+            {
+              "id": "T",
+              "label": "T",
+              "gender": "f"
+            },
+            {
+              "id": "N",
+              "label": "N",
+              "gender": "m"
+            },
+            {
+              "id": "V",
+              "label": "V",
+              "gender": "f"
+            },
+            {
+              "id": "P",
+              "label": "P",
+              "gender": "m"
+            }
+          ],
+          "couples": [
+            [
+              "O",
+              "M"
+            ],
+            [
+              "R",
+              "T"
+            ],
+            [
+              "V",
+              "P"
+            ]
+          ],
+          "children": [
+            {
+              "parents": [
+                "O",
+                "M"
+              ],
+              "child": "R"
+            },
+            {
+              "parents": [
+                "R",
+                "T"
+              ],
+              "child": "N"
+            },
+            {
+              "parents": [
+                "R",
+                "T"
+              ],
+              "child": "V"
+            }
+          ],
+          "highlight": [
+            "P",
+            "R"
+          ]
+        }
+      },
+      {
+        "id": "pyq-blood-relations-04",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1); wording clarified that both of L's children are in the family, so the tree is unique",
+        "passage": "There are eight members — L, M, J, P, G, K, Q and R — in a family of three generations, and each generation has one married couple. G is the son-in-law of M. L is the father of two children, a son and a daughter, and both are in this family. P is the wife of G. L is married to M. R is the sister of Q, and Q is married to K. Q is the maternal granddaughter of L.",
+        "prompt": "How is J related to Q?",
+        "options": [
+          "Father",
+          "Paternal uncle",
+          "Maternal uncle",
+          "Grandfather",
+          "Brother"
+        ],
+        "answer": "C",
+        "explanation": "J is the brother of Q's mother P. A mother's brother is a maternal uncle.",
+        "steps": [
+          "L is married to M. G is M's son-in-law and P is G's wife → P is the daughter of L and M.",
+          "L's other child is a son. The only member left for that place is J → J is P's brother.",
+          "Q is L's maternal granddaughter → Q's mother is P. R is Q's sister → both are daughters of P and G.",
+          "Q is married to K → K is Q's husband (the third-generation couple).",
+          "J is the brother of Q's mother → maternal uncle."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "family",
+          "note": "L–M → P (married to G) and J → Q (married to K) and R.",
+          "people": [
+            {
+              "id": "L",
+              "label": "L",
+              "gender": "m"
+            },
+            {
+              "id": "M",
+              "label": "M",
+              "gender": "f"
+            },
+            {
+              "id": "P",
+              "label": "P",
+              "gender": "f"
+            },
+            {
+              "id": "G",
+              "label": "G",
+              "gender": "m"
+            },
+            {
+              "id": "J",
+              "label": "J",
+              "gender": "m"
+            },
+            {
+              "id": "Q",
+              "label": "Q",
+              "gender": "f"
+            },
+            {
+              "id": "K",
+              "label": "K",
+              "gender": "m"
+            },
+            {
+              "id": "R",
+              "label": "R",
+              "gender": "f"
+            }
+          ],
+          "couples": [
+            [
+              "L",
+              "M"
+            ],
+            [
+              "G",
+              "P"
+            ],
+            [
+              "Q",
+              "K"
+            ]
+          ],
+          "children": [
+            {
+              "parents": [
+                "L",
+                "M"
+              ],
+              "child": "P"
+            },
+            {
+              "parents": [
+                "L",
+                "M"
+              ],
+              "child": "J"
+            },
+            {
+              "parents": [
+                "G",
+                "P"
+              ],
+              "child": "Q"
+            },
+            {
+              "parents": [
+                "G",
+                "P"
+              ],
+              "child": "R"
+            }
+          ],
+          "highlight": [
+            "J",
+            "Q"
+          ]
+        }
+      },
+      {
+        "id": "pyq-blood-relations-05",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1); wording clarified that both of L's children are in the family, so the tree is unique",
+        "passage": "There are eight members — L, M, J, P, G, K, Q and R — in a family of three generations, and each generation has one married couple. G is the son-in-law of M. L is the father of two children, a son and a daughter, and both are in this family. P is the wife of G. L is married to M. R is the sister of Q, and Q is married to K. Q is the maternal granddaughter of L.",
+        "prompt": "How is R related to K?",
+        "options": [
+          "Brother-in-law",
+          "Sister",
+          "Sister-in-law",
+          "Mother-in-law",
+          "Cousin"
+        ],
+        "answer": "C",
+        "explanation": "K is married to Q, and R is Q's sister. A wife's sister is a sister-in-law.",
+        "steps": [
+          "L is married to M. G is M's son-in-law and P is G's wife → P is the daughter of L and M.",
+          "L's other child is a son. The only member left for that place is J → J is P's brother.",
+          "Q is L's maternal granddaughter → Q's mother is P. R is Q's sister → both are daughters of P and G.",
+          "Q is married to K → K is Q's husband (the third-generation couple).",
+          "R is the sister of K's wife Q → sister-in-law."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "family",
+          "note": "L–M → P (married to G) and J → Q (married to K) and R.",
+          "people": [
+            {
+              "id": "L",
+              "label": "L",
+              "gender": "m"
+            },
+            {
+              "id": "M",
+              "label": "M",
+              "gender": "f"
+            },
+            {
+              "id": "P",
+              "label": "P",
+              "gender": "f"
+            },
+            {
+              "id": "G",
+              "label": "G",
+              "gender": "m"
+            },
+            {
+              "id": "J",
+              "label": "J",
+              "gender": "m"
+            },
+            {
+              "id": "Q",
+              "label": "Q",
+              "gender": "f"
+            },
+            {
+              "id": "K",
+              "label": "K",
+              "gender": "m"
+            },
+            {
+              "id": "R",
+              "label": "R",
+              "gender": "f"
+            }
+          ],
+          "couples": [
+            [
+              "L",
+              "M"
+            ],
+            [
+              "G",
+              "P"
+            ],
+            [
+              "Q",
+              "K"
+            ]
+          ],
+          "children": [
+            {
+              "parents": [
+                "L",
+                "M"
+              ],
+              "child": "P"
+            },
+            {
+              "parents": [
+                "L",
+                "M"
+              ],
+              "child": "J"
+            },
+            {
+              "parents": [
+                "G",
+                "P"
+              ],
+              "child": "Q"
+            },
+            {
+              "parents": [
+                "G",
+                "P"
+              ],
+              "child": "R"
+            }
+          ],
+          "highlight": [
+            "R",
+            "K"
+          ]
+        }
+      },
+      {
+        "id": "pyq-blood-relations-06",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1); wording clarified that both of L's children are in the family, so the tree is unique",
+        "passage": "There are eight members — L, M, J, P, G, K, Q and R — in a family of three generations, and each generation has one married couple. G is the son-in-law of M. L is the father of two children, a son and a daughter, and both are in this family. P is the wife of G. L is married to M. R is the sister of Q, and Q is married to K. Q is the maternal granddaughter of L.",
+        "prompt": "Which of the following statements is false?",
+        "options": [
+          "J is the brother-in-law of G",
+          "Q is the daughter of P",
+          "M is the mother of G",
+          "R and Q are sisters",
+          "K is the son-in-law of G"
+        ],
+        "answer": "C",
+        "explanation": "M is P's mother, so M is G's mother-in-law, not his mother. All the other statements are true.",
+        "steps": [
+          "L is married to M. G is M's son-in-law and P is G's wife → P is the daughter of L and M.",
+          "L's other child is a son. The only member left for that place is J → J is P's brother.",
+          "Q is L's maternal granddaughter → Q's mother is P. R is Q's sister → both are daughters of P and G.",
+          "Q is married to K → K is Q's husband (the third-generation couple).",
+          "Check each: J is P's brother → G's brother-in-law ✓. Q is P's daughter ✓. R and Q are sisters ✓. K married G's daughter → son-in-law ✓.",
+          "M is G's mother-in-law, not mother → statement C is false."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "family",
+          "note": "L–M → P (married to G) and J → Q (married to K) and R.",
+          "people": [
+            {
+              "id": "L",
+              "label": "L",
+              "gender": "m"
+            },
+            {
+              "id": "M",
+              "label": "M",
+              "gender": "f"
+            },
+            {
+              "id": "P",
+              "label": "P",
+              "gender": "f"
+            },
+            {
+              "id": "G",
+              "label": "G",
+              "gender": "m"
+            },
+            {
+              "id": "J",
+              "label": "J",
+              "gender": "m"
+            },
+            {
+              "id": "Q",
+              "label": "Q",
+              "gender": "f"
+            },
+            {
+              "id": "K",
+              "label": "K",
+              "gender": "m"
+            },
+            {
+              "id": "R",
+              "label": "R",
+              "gender": "f"
+            }
+          ],
+          "couples": [
+            [
+              "L",
+              "M"
+            ],
+            [
+              "G",
+              "P"
+            ],
+            [
+              "Q",
+              "K"
+            ]
+          ],
+          "children": [
+            {
+              "parents": [
+                "L",
+                "M"
+              ],
+              "child": "P"
+            },
+            {
+              "parents": [
+                "L",
+                "M"
+              ],
+              "child": "J"
+            },
+            {
+              "parents": [
+                "G",
+                "P"
+              ],
+              "child": "Q"
+            },
+            {
+              "parents": [
+                "G",
+                "P"
+              ],
+              "child": "R"
+            }
+          ],
+          "highlight": [
+            "M",
+            "G"
+          ]
+        }
+      }
+    ],
+    "direction-distance": [
+      {
+        "id": "pyq-direction-distance-01",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "passage": "Point N is 8 m west of point O. Point P is 4 m south of point O. Point Q is 4 m east of point P. Point R is 6 m north of point Q. Point S is 8 m west of point R. Point T is 2 m south of point S.",
+        "prompt": "In which direction is point P with respect to point T?",
+        "options": [
+          "South-west",
+          "North-east",
+          "South-east",
+          "North-west",
+          "South"
+        ],
+        "answer": "C",
+        "explanation": "From T (−4, 0) to P (0, −4) you go 4 m east and 4 m south, so P is south-east of T.",
+        "steps": [
+          "Put O at (0, 0). Then N = (−8, 0) and P = (0, −4).",
+          "Q = 4 m east of P = (4, −4). R = 6 m north of Q = (4, 2).",
+          "S = 8 m west of R = (−4, 2). T = 2 m south of S = (−4, 0).",
+          "From T to P: x goes −4 → 0 (east), y goes 0 → −4 (south) → south-east."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "path",
+          "note": "P → Q → R → S → T",
+          "start": "P",
+          "end": "T",
+          "steps": [
+            {
+              "dir": "E",
+              "dist": 4
+            },
+            {
+              "dir": "N",
+              "dist": 6
+            },
+            {
+              "dir": "W",
+              "dist": 8
+            },
+            {
+              "dir": "S",
+              "dist": 2
+            }
+          ]
+        }
+      },
+      {
+        "id": "pyq-direction-distance-02",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "passage": "Point N is 8 m west of point O. Point P is 4 m south of point O. Point Q is 4 m east of point P. Point R is 6 m north of point Q. Point S is 8 m west of point R. Point T is 2 m south of point S.",
+        "prompt": "Point A is 4 m north of point Q. What is the shortest distance between N and A?",
+        "options": [
+          "16 m",
+          "8 m",
+          "12 m",
+          "10 m",
+          "14 m"
+        ],
+        "answer": "C",
+        "explanation": "A = 4 m north of Q (4, −4) = (4, 0). N is at (−8, 0). Both are on the same line, 12 m apart.",
+        "steps": [
+          "Put O at (0, 0). Then N = (−8, 0) and P = (0, −4).",
+          "Q = 4 m east of P = (4, −4). R = 6 m north of Q = (4, 2).",
+          "S = 8 m west of R = (−4, 2). T = 2 m south of S = (−4, 0).",
+          "A = (4, −4 + 4) = (4, 0).",
+          "N = (−8, 0) and A = (4, 0) → distance = 4 − (−8) = 12 m."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "path",
+          "note": "P → Q → R → S → T",
+          "start": "P",
+          "end": "T",
+          "steps": [
+            {
+              "dir": "E",
+              "dist": 4
+            },
+            {
+              "dir": "N",
+              "dist": 6
+            },
+            {
+              "dir": "W",
+              "dist": 8
+            },
+            {
+              "dir": "S",
+              "dist": 2
+            }
+          ]
+        }
+      },
+      {
+        "id": "pyq-direction-distance-03",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "passage": "Point N is 8 m west of point O. Point P is 4 m south of point O. Point Q is 4 m east of point P. Point R is 6 m north of point Q. Point S is 8 m west of point R. Point T is 2 m south of point S.",
+        "prompt": "What is the shortest distance between point S and point Q?",
+        "options": [
+          "15 m",
+          "13 m",
+          "12 m",
+          "10 m",
+          "14 m"
+        ],
+        "answer": "D",
+        "explanation": "S (−4, 2) and Q (4, −4) are 8 m apart across and 6 m apart up-down. By Pythagoras, √(8² + 6²) = 10 m.",
+        "steps": [
+          "Put O at (0, 0). Then N = (−8, 0) and P = (0, −4).",
+          "Q = 4 m east of P = (4, −4). R = 6 m north of Q = (4, 2).",
+          "S = 8 m west of R = (−4, 2). T = 2 m south of S = (−4, 0).",
+          "Across: 4 − (−4) = 8 m. Up-down: 2 − (−4) = 6 m.",
+          "Distance = √(64 + 36) = √100 = 10 m."
+        ],
+        "shortcut": "6–8–10 is a ready-made right triangle (3–4–5 doubled).",
+        "difficulty": "easy",
+        "diagram": {
+          "type": "path",
+          "note": "P → Q → R → S → T",
+          "start": "P",
+          "end": "T",
+          "steps": [
+            {
+              "dir": "E",
+              "dist": 4
+            },
+            {
+              "dir": "N",
+              "dist": 6
+            },
+            {
+              "dir": "W",
+              "dist": 8
+            },
+            {
+              "dir": "S",
+              "dist": 2
+            }
+          ]
+        }
+      },
+      {
+        "id": "pyq-direction-distance-04",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "passage": "Person 1 starts at point B and walks 4 km east. He turns right and walks 3 km to reach point C. From C he turns left and walks 4 km, then turns right and walks 4 km to reach point D. He then turns left and walks 4 km to reach point E. Finally he walks 7 km north and reaches point P.\nPerson 2 starts at point A and walks 5 km west. She turns right and walks 4 km, turns right again and walks 5 km, then turns left and walks 3 km. She turns left again and walks 5 km to reach point Q. From Q she walks 7 km west and reaches point P.",
+        "prompt": "In which direction is point B with respect to point A?",
+        "options": [
+          "South-west",
+          "South-east",
+          "North-west",
+          "North-east",
+          "West"
+        ],
+        "answer": "C",
+        "explanation": "With A at (0, 0), B works out to (−24, 7): to the west and to the north of A, so B is north-west of A.",
+        "steps": [
+          "Person 1 from B = (0, 0): east 4 → (4, 0); right = south 3 → C (4, −3); left = east 4 → (8, −3); right = south 4 → D (8, −7); left = east 4 → E (12, −7); north 7 → P (12, 0).",
+          "So P is 12 km east of B, on the same line.",
+          "Person 2 from A = (0, 0): west 5 → (−5, 0); right = north 4 → (−5, 4); right = east 5 → (0, 4); left = north 3 → (0, 7); left = west 5 → Q (−5, 7); west 7 → P (−12, 7).",
+          "Join the two maps at P: B = P − 12 km east = (−24, 7) and E = (−12, 0), using A = (0, 0).",
+          "B = (−24, 7) → west (x < 0) and north (y > 0) of A → north-west."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "path",
+          "note": "Person 1's walk from B to P",
+          "start": "B",
+          "end": "P",
+          "steps": [
+            {
+              "dir": "E",
+              "dist": 4
+            },
+            {
+              "dir": "S",
+              "dist": 3
+            },
+            {
+              "dir": "E",
+              "dist": 4
+            },
+            {
+              "dir": "S",
+              "dist": 4
+            },
+            {
+              "dir": "E",
+              "dist": 4
+            },
+            {
+              "dir": "N",
+              "dist": 7
+            }
+          ]
+        }
+      },
+      {
+        "id": "pyq-direction-distance-05",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "passage": "Person 1 starts at point B and walks 4 km east. He turns right and walks 3 km to reach point C. From C he turns left and walks 4 km, then turns right and walks 4 km to reach point D. He then turns left and walks 4 km to reach point E. Finally he walks 7 km north and reaches point P.\nPerson 2 starts at point A and walks 5 km west. She turns right and walks 4 km, turns right again and walks 5 km, then turns left and walks 3 km. She turns left again and walks 5 km to reach point Q. From Q she walks 7 km west and reaches point P.",
+        "prompt": "How far and in which direction is point Q from point B?",
+        "options": [
+          "19 km west",
+          "17 km west",
+          "19 km east",
+          "17 km east",
+          "16 km east"
+        ],
+        "answer": "C",
+        "explanation": "B is at (−24, 7) and Q is at (−5, 7). They are on the same east-west line, and Q is 19 km to the east.",
+        "steps": [
+          "Person 1 from B = (0, 0): east 4 → (4, 0); right = south 3 → C (4, −3); left = east 4 → (8, −3); right = south 4 → D (8, −7); left = east 4 → E (12, −7); north 7 → P (12, 0).",
+          "So P is 12 km east of B, on the same line.",
+          "Person 2 from A = (0, 0): west 5 → (−5, 0); right = north 4 → (−5, 4); right = east 5 → (0, 4); left = north 3 → (0, 7); left = west 5 → Q (−5, 7); west 7 → P (−12, 7).",
+          "Join the two maps at P: B = P − 12 km east = (−24, 7) and E = (−12, 0), using A = (0, 0).",
+          "Q = (−5, 7), B = (−24, 7) → same y, Q is −5 − (−24) = 19 km east."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "path",
+          "note": "Person 1's walk from B to P",
+          "start": "B",
+          "end": "P",
+          "steps": [
+            {
+              "dir": "E",
+              "dist": 4
+            },
+            {
+              "dir": "S",
+              "dist": 3
+            },
+            {
+              "dir": "E",
+              "dist": 4
+            },
+            {
+              "dir": "S",
+              "dist": 4
+            },
+            {
+              "dir": "E",
+              "dist": 4
+            },
+            {
+              "dir": "N",
+              "dist": 7
+            }
+          ]
+        }
+      },
+      {
+        "id": "pyq-direction-distance-06",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "passage": "Person 1 starts at point B and walks 4 km east. He turns right and walks 3 km to reach point C. From C he turns left and walks 4 km, then turns right and walks 4 km to reach point D. He then turns left and walks 4 km to reach point E. Finally he walks 7 km north and reaches point P.\nPerson 2 starts at point A and walks 5 km west. She turns right and walks 4 km, turns right again and walks 5 km, then turns left and walks 3 km. She turns left again and walks 5 km to reach point Q. From Q she walks 7 km west and reaches point P.",
+        "prompt": "In which direction is point E with respect to point Q?",
+        "options": [
+          "South",
+          "South-east",
+          "South-west",
+          "North",
+          "North-west"
+        ],
+        "answer": "C",
+        "explanation": "E is at (−12, 0) and Q is at (−5, 7). From Q, E is 7 km west and 7 km south, so E is south-west of Q.",
+        "steps": [
+          "Person 1 from B = (0, 0): east 4 → (4, 0); right = south 3 → C (4, −3); left = east 4 → (8, −3); right = south 4 → D (8, −7); left = east 4 → E (12, −7); north 7 → P (12, 0).",
+          "So P is 12 km east of B, on the same line.",
+          "Person 2 from A = (0, 0): west 5 → (−5, 0); right = north 4 → (−5, 4); right = east 5 → (0, 4); left = north 3 → (0, 7); left = west 5 → Q (−5, 7); west 7 → P (−12, 7).",
+          "Join the two maps at P: B = P − 12 km east = (−24, 7) and E = (−12, 0), using A = (0, 0).",
+          "From Q (−5, 7) to E (−12, 0): 7 km west and 7 km south → south-west."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "path",
+          "note": "Person 1's walk from B to P",
+          "start": "B",
+          "end": "P",
+          "steps": [
+            {
+              "dir": "E",
+              "dist": 4
+            },
+            {
+              "dir": "S",
+              "dist": 3
+            },
+            {
+              "dir": "E",
+              "dist": 4
+            },
+            {
+              "dir": "S",
+              "dist": 4
+            },
+            {
+              "dir": "E",
+              "dist": 4
+            },
+            {
+              "dir": "N",
+              "dist": 7
+            }
+          ]
+        }
+      }
+    ],
+    "order-ranking": [
+      {
+        "id": "pyq-order-ranking-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "Six persons P, Q, R, S, T and U in a family have different weights. The third heaviest person weighs 40 kg. Q's weight is an odd number; Q is lighter than S but heavier than R. The number of persons lighter than S is one more than the number of persons lighter than P. T is heavier than both R and U. T is 20 kg heavier than P, and P is heavier than Q. Q is not the second lightest.",
+        "prompt": "Which of the following can be the weight of S?",
+        "options": [
+          "39 kg",
+          "34 kg",
+          "53 kg",
+          "67 kg",
+          "62 kg"
+        ],
+        "answer": "C",
+        "explanation": "S is between P (40 kg) and T (60 kg), so S must be more than 40 and less than 60. Only 53 kg fits.",
+        "steps": [
+          "'One more person lighter than S than lighter than P' → S is just above P.",
+          "T is heavier than P (by 20 kg), and S, P are heavier than Q, and Q is heavier than R.",
+          "T > S > P > Q, then R and U at the bottom. Q is not second lightest, so Q is 4th.",
+          "Order: T > S > P > Q > R/U. Third heaviest = P = 40 kg, so T = 60 kg.",
+          "40 < S < 60 → only 53 kg works."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "order",
+          "items": [
+            "T (60)",
+            "S",
+            "P (40)",
+            "Q",
+            "R / U",
+            "U / R"
+          ],
+          "axis": "Heaviest → Lightest"
+        }
+      },
+      {
+        "id": "pyq-order-ranking-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "Six persons P, Q, R, S, T and U in a family have different weights. The third heaviest person weighs 40 kg. Q's weight is an odd number; Q is lighter than S but heavier than R. The number of persons lighter than S is one more than the number of persons lighter than P. T is heavier than both R and U. T is 20 kg heavier than P, and P is heavier than Q. Q is not the second lightest.",
+        "prompt": "If R weighs 15 kg less than P and 5 kg more than U, what is the total weight of R and U?",
+        "options": [
+          "38 kg",
+          "45 kg",
+          "50 kg",
+          "40 kg",
+          "35 kg"
+        ],
+        "answer": "B",
+        "explanation": "R = 40 − 15 = 25 kg and U = 25 − 5 = 20 kg. Together they weigh 45 kg.",
+        "steps": [
+          "'One more person lighter than S than lighter than P' → S is just above P.",
+          "T is heavier than P (by 20 kg), and S, P are heavier than Q, and Q is heavier than R.",
+          "T > S > P > Q, then R and U at the bottom. Q is not second lightest, so Q is 4th.",
+          "Order: T > S > P > Q > R/U. Third heaviest = P = 40 kg, so T = 60 kg.",
+          "R = 40 − 15 = 25 kg. U = 25 − 5 = 20 kg.",
+          "R + U = 45 kg."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "order",
+          "items": [
+            "T (60)",
+            "S",
+            "P (40)",
+            "Q",
+            "R / U",
+            "U / R"
+          ],
+          "axis": "Heaviest → Lightest"
+        }
+      },
+      {
+        "id": "pyq-order-ranking-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "Six persons P, Q, R, S, T and U in a family have different weights. The third heaviest person weighs 40 kg. Q's weight is an odd number; Q is lighter than S but heavier than R. The number of persons lighter than S is one more than the number of persons lighter than P. T is heavier than both R and U. T is 20 kg heavier than P, and P is heavier than Q. Q is not the second lightest.",
+        "prompt": "The number of persons heavier than P is the same as the number of persons lighter than ____.",
+        "options": [
+          "S",
+          "T",
+          "Q",
+          "P",
+          "U"
+        ],
+        "answer": "C",
+        "explanation": "Two persons (T and S) are heavier than P. Two persons (R and U) are lighter than Q.",
+        "steps": [
+          "'One more person lighter than S than lighter than P' → S is just above P.",
+          "T is heavier than P (by 20 kg), and S, P are heavier than Q, and Q is heavier than R.",
+          "T > S > P > Q, then R and U at the bottom. Q is not second lightest, so Q is 4th.",
+          "Order: T > S > P > Q > R/U. Third heaviest = P = 40 kg, so T = 60 kg.",
+          "Heavier than P: T, S → 2.",
+          "Lighter than Q: R, U → 2 → answer Q."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "order",
+          "items": [
+            "T (60)",
+            "S",
+            "P (40)",
+            "Q",
+            "R / U",
+            "U / R"
+          ],
+          "axis": "Heaviest → Lightest"
+        }
+      },
+      {
+        "id": "pyq-order-ranking-04",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "passage": "Nine persons A, B, C, D, E, F, G, H and I buy items one after another. A buys before E but after C. C buys immediately after B. C is the second person. I is the second-last person. G buys immediately before I and immediately after H. F buys before H. The number of persons before E is two less than the number of persons after E. E buys before H, but not immediately before H. Only one person buys between A and F.",
+        "prompt": "How many persons buy between E and H?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four",
+          "None"
+        ],
+        "answer": "A",
+        "explanation": "E is 4th and H is 6th, so only F (5th) buys between them.",
+        "steps": [
+          "C is 2nd and B is just before C → B 1st. I is 8th.",
+          "H, G, I are together → H 6th, G 7th.",
+          "If E is at position p: (p − 1) = (9 − p) − 2 → p = 4. So E is 4th.",
+          "A is after C and before E → A 3rd. One person between A and F → F 5th (1st is taken).",
+          "D takes the last place → order: B C A E F H G I D.",
+          "E 4th, H 6th → only F between → one."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "order",
+          "items": [
+            "B",
+            "C",
+            "A",
+            "E",
+            "F",
+            "H",
+            "G",
+            "I",
+            "D"
+          ],
+          "axis": "First → Last"
+        }
+      },
+      {
+        "id": "pyq-order-ranking-05",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "passage": "Nine persons A, B, C, D, E, F, G, H and I buy items one after another. A buys before E but after C. C buys immediately after B. C is the second person. I is the second-last person. G buys immediately before I and immediately after H. F buys before H. The number of persons before E is two less than the number of persons after E. E buys before H, but not immediately before H. Only one person buys between A and F.",
+        "prompt": "Who buys immediately after C?",
+        "options": [
+          "E",
+          "F",
+          "A",
+          "G",
+          "D"
+        ],
+        "answer": "C",
+        "explanation": "C is 2nd and A is 3rd, so A buys right after C.",
+        "steps": [
+          "C is 2nd and B is just before C → B 1st. I is 8th.",
+          "H, G, I are together → H 6th, G 7th.",
+          "If E is at position p: (p − 1) = (9 − p) − 2 → p = 4. So E is 4th.",
+          "A is after C and before E → A 3rd. One person between A and F → F 5th (1st is taken).",
+          "D takes the last place → order: B C A E F H G I D.",
+          "Position 3 → A."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "order",
+          "items": [
+            "B",
+            "C",
+            "A",
+            "E",
+            "F",
+            "H",
+            "G",
+            "I",
+            "D"
+          ],
+          "axis": "First → Last"
+        }
+      },
+      {
+        "id": "pyq-order-ranking-06",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "passage": "Nine persons A, B, C, D, E, F, G, H and I buy items one after another. A buys before E but after C. C buys immediately after B. C is the second person. I is the second-last person. G buys immediately before I and immediately after H. F buys before H. The number of persons before E is two less than the number of persons after E. E buys before H, but not immediately before H. Only one person buys between A and F.",
+        "prompt": "How many persons buy after H?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "None",
+          "Four"
+        ],
+        "answer": "C",
+        "explanation": "H is 6th, so G, I and D (7th to 9th) buy after H — three persons.",
+        "steps": [
+          "C is 2nd and B is just before C → B 1st. I is 8th.",
+          "H, G, I are together → H 6th, G 7th.",
+          "If E is at position p: (p − 1) = (9 − p) − 2 → p = 4. So E is 4th.",
+          "A is after C and before E → A 3rd. One person between A and F → F 5th (1st is taken).",
+          "D takes the last place → order: B C A E F H G I D.",
+          "After H: G, I, D → three."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "order",
+          "items": [
+            "B",
+            "C",
+            "A",
+            "E",
+            "F",
+            "H",
+            "G",
+            "I",
+            "D"
+          ],
+          "axis": "First → Last"
+        }
+      },
+      {
+        "id": "pyq-order-ranking-07",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "passage": "An unknown number of persons sit in a row, all facing north. G sits sixth from one end of the row. Only one person sits between P and T. R sits third to the right of T and is an immediate neighbour of W. Only two persons sit between G and S, and S sits third from the left end. T sits eighth from the right end. F sits immediately to the right of G and second to the left of P. W does not sit to the right of R. Only five persons sit to the right of W. V sits sixth to the right of T.",
+        "prompt": "How many persons sit between F and W?",
+        "options": [
+          "Six",
+          "Three",
+          "Four",
+          "Five",
+          "Two"
+        ],
+        "answer": "D",
+        "explanation": "F is 7th and W is 13th from the left, so 13 − 7 − 1 = 5 persons sit between them.",
+        "steps": [
+          "S is 3rd from the left. Two persons between G and S → G is 6th from the left (this also makes G sixth from an end).",
+          "F is just right of G → 7th. P is second to the right of F → 9th.",
+          "One person between P and T → T is 7th or 11th. 7th is F, so T is 11th.",
+          "R is third to the right of T → 14th. W is R's neighbour, not to its right → W is 13th.",
+          "Five persons to the right of W → total = 13 + 5 = 18. Check: T is 18 − 11 + 1 = 8th from the right ✓. V is 11 + 6 = 17th.",
+          "F 7th, W 13th → 13 − 7 − 1 = 5."
+        ],
+        "shortcut": "Persons between two positions = difference − 1.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-order-ranking-08",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "passage": "An unknown number of persons sit in a row, all facing north. G sits sixth from one end of the row. Only one person sits between P and T. R sits third to the right of T and is an immediate neighbour of W. Only two persons sit between G and S, and S sits third from the left end. T sits eighth from the right end. F sits immediately to the right of G and second to the left of P. W does not sit to the right of R. Only five persons sit to the right of W. V sits sixth to the right of T.",
+        "prompt": "How many persons sit in the row?",
+        "options": [
+          "20",
+          "13",
+          "16",
+          "18",
+          "21"
+        ],
+        "answer": "D",
+        "explanation": "W is 13th from the left and five persons sit to its right, so the row has 13 + 5 = 18 persons.",
+        "steps": [
+          "S is 3rd from the left. Two persons between G and S → G is 6th from the left (this also makes G sixth from an end).",
+          "F is just right of G → 7th. P is second to the right of F → 9th.",
+          "One person between P and T → T is 7th or 11th. 7th is F, so T is 11th.",
+          "R is third to the right of T → 14th. W is R's neighbour, not to its right → W is 13th.",
+          "Five persons to the right of W → total = 13 + 5 = 18. Check: T is 18 − 11 + 1 = 8th from the right ✓. V is 11 + 6 = 17th.",
+          "Total = 18."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "seating-arrangement": [
+      {
+        "id": "pyq-seating-arrangement-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "Seven persons A, B, C, D, E, F and G sit around a circular table. Some face the centre and some face away from the centre.\n• F sits third to the right of A.\n• Both immediate neighbours of A face the same direction, which is opposite to A's direction.\n• A faces the same direction as B, and A does not face the centre.\n• Only one person sits between A and C.\n• D sits second to the left of C.\n• E sits second to the left of G, and E and G face the same direction.\n• F and D both face the direction opposite to E.",
+        "prompt": "Who sits second to the right of E?",
+        "options": [
+          "A",
+          "D",
+          "C",
+          "F",
+          "G"
+        ],
+        "answer": "E",
+        "explanation": "E faces the centre, so E's right is anticlockwise: first A, then G. G sits second to the right of E.",
+        "steps": [
+          "A faces outside, so A's right is clockwise. F sits third to the right of A.",
+          "A's neighbours face the centre (opposite to A). B also faces outside, like A.",
+          "C is two seats from A. Trying both sides, only the side away from F works: C faces the centre, and D (second to C's left = 2 seats clockwise) lands next to F.",
+          "E is second to the left of G with the same facing. F and D face opposite to E → E and G face the centre, F and D face outside.",
+          "Final (clockwise from the top): F (out), D (out), B (out), G (centre), A (out), E (centre), C (centre).",
+          "E faces the centre → right = anticlockwise → A, then G."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "circle",
+          "note": "Seats clockwise from the top. F, D, B, A face outside; G, E, C face the centre.",
+          "seats": [
+            "F",
+            "D",
+            "B",
+            "G",
+            "A",
+            "E",
+            "C"
+          ],
+          "facing": [
+            "outside",
+            "outside",
+            "outside",
+            "center",
+            "outside",
+            "center",
+            "center"
+          ]
+        }
+      },
+      {
+        "id": "pyq-seating-arrangement-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "Seven persons A, B, C, D, E, F and G sit around a circular table. Some face the centre and some face away from the centre.\n• F sits third to the right of A.\n• Both immediate neighbours of A face the same direction, which is opposite to A's direction.\n• A faces the same direction as B, and A does not face the centre.\n• Only one person sits between A and C.\n• D sits second to the left of C.\n• E sits second to the left of G, and E and G face the same direction.\n• F and D both face the direction opposite to E.",
+        "prompt": "Which pair of persons faces the same direction?",
+        "options": [
+          "G and C",
+          "A and E",
+          "E and D",
+          "C and F",
+          "B and G"
+        ],
+        "answer": "A",
+        "explanation": "G and C both face the centre. Every other pair has one person facing the centre and one facing outside.",
+        "steps": [
+          "A faces outside, so A's right is clockwise. F sits third to the right of A.",
+          "A's neighbours face the centre (opposite to A). B also faces outside, like A.",
+          "C is two seats from A. Trying both sides, only the side away from F works: C faces the centre, and D (second to C's left = 2 seats clockwise) lands next to F.",
+          "E is second to the left of G with the same facing. F and D face opposite to E → E and G face the centre, F and D face outside.",
+          "Final (clockwise from the top): F (out), D (out), B (out), G (centre), A (out), E (centre), C (centre).",
+          "Centre: G, E, C. Outside: F, D, B, A → G and C match."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "circle",
+          "note": "Seats clockwise from the top. F, D, B, A face outside; G, E, C face the centre.",
+          "seats": [
+            "F",
+            "D",
+            "B",
+            "G",
+            "A",
+            "E",
+            "C"
+          ],
+          "facing": [
+            "outside",
+            "outside",
+            "outside",
+            "center",
+            "outside",
+            "center",
+            "center"
+          ]
+        }
+      },
+      {
+        "id": "pyq-seating-arrangement-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "Seven persons A, B, C, D, E, F and G sit around a circular table. Some face the centre and some face away from the centre.\n• F sits third to the right of A.\n• Both immediate neighbours of A face the same direction, which is opposite to A's direction.\n• A faces the same direction as B, and A does not face the centre.\n• Only one person sits between A and C.\n• D sits second to the left of C.\n• E sits second to the left of G, and E and G face the same direction.\n• F and D both face the direction opposite to E.",
+        "prompt": "How many persons sit between F and B when counted clockwise from F?",
+        "options": [
+          "One",
+          "Three",
+          "Four",
+          "Two",
+          "None"
+        ],
+        "answer": "A",
+        "explanation": "Going clockwise from F the seats are D and then B. Only D sits between them.",
+        "steps": [
+          "A faces outside, so A's right is clockwise. F sits third to the right of A.",
+          "A's neighbours face the centre (opposite to A). B also faces outside, like A.",
+          "C is two seats from A. Trying both sides, only the side away from F works: C faces the centre, and D (second to C's left = 2 seats clockwise) lands next to F.",
+          "E is second to the left of G with the same facing. F and D face opposite to E → E and G face the centre, F and D face outside.",
+          "Final (clockwise from the top): F (out), D (out), B (out), G (centre), A (out), E (centre), C (centre).",
+          "Clockwise from F: D, B → one person (D) between."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "circle",
+          "note": "Seats clockwise from the top. F, D, B, A face outside; G, E, C face the centre.",
+          "seats": [
+            "F",
+            "D",
+            "B",
+            "G",
+            "A",
+            "E",
+            "C"
+          ],
+          "facing": [
+            "outside",
+            "outside",
+            "outside",
+            "center",
+            "outside",
+            "center",
+            "center"
+          ]
+        }
+      },
+      {
+        "id": "pyq-seating-arrangement-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "Seven persons A, B, C, D, E, F and G sit around a circular table. Some face the centre and some face away from the centre.\n• F sits third to the right of A.\n• Both immediate neighbours of A face the same direction, which is opposite to A's direction.\n• A faces the same direction as B, and A does not face the centre.\n• Only one person sits between A and C.\n• D sits second to the left of C.\n• E sits second to the left of G, and E and G face the same direction.\n• F and D both face the direction opposite to E.",
+        "prompt": "Four of the following five are alike in a certain way based on the arrangement. Which one is the odd one out?",
+        "options": [
+          "F",
+          "C",
+          "B",
+          "D",
+          "A"
+        ],
+        "answer": "B",
+        "explanation": "F, B, D and A all face away from the centre. C faces the centre, so C is the odd one.",
+        "steps": [
+          "A faces outside, so A's right is clockwise. F sits third to the right of A.",
+          "A's neighbours face the centre (opposite to A). B also faces outside, like A.",
+          "C is two seats from A. Trying both sides, only the side away from F works: C faces the centre, and D (second to C's left = 2 seats clockwise) lands next to F.",
+          "E is second to the left of G with the same facing. F and D face opposite to E → E and G face the centre, F and D face outside.",
+          "Final (clockwise from the top): F (out), D (out), B (out), G (centre), A (out), E (centre), C (centre).",
+          "F, B, D, A face outside; C faces the centre."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "circle",
+          "note": "Seats clockwise from the top. F, D, B, A face outside; G, E, C face the centre.",
+          "seats": [
+            "F",
+            "D",
+            "B",
+            "G",
+            "A",
+            "E",
+            "C"
+          ],
+          "facing": [
+            "outside",
+            "outside",
+            "outside",
+            "center",
+            "outside",
+            "center",
+            "center"
+          ]
+        }
+      },
+      {
+        "id": "pyq-seating-arrangement-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "Seven persons A, B, C, D, E, F and G sit around a circular table. Some face the centre and some face away from the centre.\n• F sits third to the right of A.\n• Both immediate neighbours of A face the same direction, which is opposite to A's direction.\n• A faces the same direction as B, and A does not face the centre.\n• Only one person sits between A and C.\n• D sits second to the left of C.\n• E sits second to the left of G, and E and G face the same direction.\n• F and D both face the direction opposite to E.",
+        "prompt": "Which of the following statements is/are true?\nI. G faces the centre.\nII. Both F and A face away from the centre.\nIII. Two persons sit between D and C when counted clockwise from D.",
+        "options": [
+          "Only I",
+          "Only III",
+          "Both I and II",
+          "Both II and III",
+          "All I, II and III"
+        ],
+        "answer": "C",
+        "explanation": "G faces the centre (I true) and F and A both face outside (II true). Clockwise from D the seats are B, G, A, E and then C, so four persons sit between them, not two (III false).",
+        "steps": [
+          "A faces outside, so A's right is clockwise. F sits third to the right of A.",
+          "A's neighbours face the centre (opposite to A). B also faces outside, like A.",
+          "C is two seats from A. Trying both sides, only the side away from F works: C faces the centre, and D (second to C's left = 2 seats clockwise) lands next to F.",
+          "E is second to the left of G with the same facing. F and D face opposite to E → E and G face the centre, F and D face outside.",
+          "Final (clockwise from the top): F (out), D (out), B (out), G (centre), A (out), E (centre), C (centre).",
+          "I ✓. II ✓.",
+          "III: clockwise from D → B, G, A, E, C → four between → false."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "circle",
+          "note": "Seats clockwise from the top. F, D, B, A face outside; G, E, C face the centre.",
+          "seats": [
+            "F",
+            "D",
+            "B",
+            "G",
+            "A",
+            "E",
+            "C"
+          ],
+          "facing": [
+            "outside",
+            "outside",
+            "outside",
+            "center",
+            "outside",
+            "center",
+            "center"
+          ]
+        }
+      },
+      {
+        "id": "pyq-seating-arrangement-06",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "passage": "Eight persons A, B, C, D, E, F, G and H sit in a straight line. Four of them face north and four face south. No more than two persons sitting next to each other face the same direction.\n• D does not sit at an end. H faces north.\n• D sits immediately to the right of H, and A sits third to the right of D.\n• Two persons sit between A and E.\n• A sits second to the left of B.\n• B sits immediately to the right of C, and both B and C face south.\n• G does not sit next to F. G faces north.\n• F does not sit at an end and faces the direction opposite to A.",
+        "prompt": "Who sits second to the right of D?",
+        "options": [
+          "A",
+          "C",
+          "B",
+          "F",
+          "H"
+        ],
+        "answer": "D",
+        "explanation": "D faces south, so D's right is towards the left end of the line as we see it: first H, then F.",
+        "steps": [
+          "H faces north, so D (immediately right of H) is just after H in the line.",
+          "D faces south (trying north breaks the other clues), so A, third to D's right, is three seats on D's south-facing right side.",
+          "B and C face south. A is second to B's left and B is just to C's right → B and C take the 2nd and 3rd places, just left of A.",
+          "E is three seats from A (at the left end). F faces opposite to A, sits away from the ends and not beside G.",
+          "Line (left to right as we look from the south): E(N) B(S) C(S) A(N) F(S) H(N) D(S) G(N).",
+          "D faces south → right goes towards the left end: H, then F."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "row",
+          "note": "Seen from the front, left to right. Arrows show who faces north and who faces south.",
+          "seats": [
+            "E",
+            "B",
+            "C",
+            "A",
+            "F",
+            "H",
+            "D",
+            "G"
+          ],
+          "facing": [
+            "north",
+            "south",
+            "south",
+            "north",
+            "south",
+            "north",
+            "south",
+            "north"
+          ]
+        }
+      },
+      {
+        "id": "pyq-seating-arrangement-07",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "passage": "Eight persons A, B, C, D, E, F, G and H sit in a straight line. Four of them face north and four face south. No more than two persons sitting next to each other face the same direction.\n• D does not sit at an end. H faces north.\n• D sits immediately to the right of H, and A sits third to the right of D.\n• Two persons sit between A and E.\n• A sits second to the left of B.\n• B sits immediately to the right of C, and both B and C face south.\n• G does not sit next to F. G faces north.\n• F does not sit at an end and faces the direction opposite to A.",
+        "prompt": "Who sits third to the left of A?",
+        "options": [
+          "E",
+          "B",
+          "C",
+          "H",
+          "None of these"
+        ],
+        "answer": "A",
+        "explanation": "A faces north, so A's left is towards the left end: C, B, then E. E is third to the left of A.",
+        "steps": [
+          "H faces north, so D (immediately right of H) is just after H in the line.",
+          "D faces south (trying north breaks the other clues), so A, third to D's right, is three seats on D's south-facing right side.",
+          "B and C face south. A is second to B's left and B is just to C's right → B and C take the 2nd and 3rd places, just left of A.",
+          "E is three seats from A (at the left end). F faces opposite to A, sits away from the ends and not beside G.",
+          "Line (left to right as we look from the south): E(N) B(S) C(S) A(N) F(S) H(N) D(S) G(N).",
+          "A faces north → left: C, B, E → E."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "row",
+          "note": "Seen from the front, left to right. Arrows show who faces north and who faces south.",
+          "seats": [
+            "E",
+            "B",
+            "C",
+            "A",
+            "F",
+            "H",
+            "D",
+            "G"
+          ],
+          "facing": [
+            "north",
+            "south",
+            "south",
+            "north",
+            "south",
+            "north",
+            "south",
+            "north"
+          ]
+        }
+      },
+      {
+        "id": "pyq-seating-arrangement-08",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "passage": "Eight persons A, B, C, D, E, F, G and H sit in a straight line. Four of them face north and four face south. No more than two persons sitting next to each other face the same direction.\n• D does not sit at an end. H faces north.\n• D sits immediately to the right of H, and A sits third to the right of D.\n• Two persons sit between A and E.\n• A sits second to the left of B.\n• B sits immediately to the right of C, and both B and C face south.\n• G does not sit next to F. G faces north.\n• F does not sit at an end and faces the direction opposite to A.",
+        "prompt": "How many persons sit between B and D?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four",
+          "Five"
+        ],
+        "answer": "D",
+        "explanation": "B is 2nd and D is 7th in the line, so C, A, F and H — four persons — sit between them.",
+        "steps": [
+          "H faces north, so D (immediately right of H) is just after H in the line.",
+          "D faces south (trying north breaks the other clues), so A, third to D's right, is three seats on D's south-facing right side.",
+          "B and C face south. A is second to B's left and B is just to C's right → B and C take the 2nd and 3rd places, just left of A.",
+          "E is three seats from A (at the left end). F faces opposite to A, sits away from the ends and not beside G.",
+          "Line (left to right as we look from the south): E(N) B(S) C(S) A(N) F(S) H(N) D(S) G(N).",
+          "Between B and D: C, A, F, H → four."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "row",
+          "note": "Seen from the front, left to right. Arrows show who faces north and who faces south.",
+          "seats": [
+            "E",
+            "B",
+            "C",
+            "A",
+            "F",
+            "H",
+            "D",
+            "G"
+          ],
+          "facing": [
+            "north",
+            "south",
+            "south",
+            "north",
+            "south",
+            "north",
+            "south",
+            "north"
+          ]
+        }
+      },
+      {
+        "id": "pyq-seating-arrangement-09",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "passage": "Eight persons A, B, C, D, E, F, G and H sit in a straight line. Four of them face north and four face south. No more than two persons sitting next to each other face the same direction.\n• D does not sit at an end. H faces north.\n• D sits immediately to the right of H, and A sits third to the right of D.\n• Two persons sit between A and E.\n• A sits second to the left of B.\n• B sits immediately to the right of C, and both B and C face south.\n• G does not sit next to F. G faces north.\n• F does not sit at an end and faces the direction opposite to A.",
+        "prompt": "Four of the following five are alike in a certain way. Which one does not belong to the group?",
+        "options": [
+          "E",
+          "A",
+          "H",
+          "G",
+          "D"
+        ],
+        "answer": "E",
+        "explanation": "E, A, H and G all face north. D is the only one of these five facing south.",
+        "steps": [
+          "H faces north, so D (immediately right of H) is just after H in the line.",
+          "D faces south (trying north breaks the other clues), so A, third to D's right, is three seats on D's south-facing right side.",
+          "B and C face south. A is second to B's left and B is just to C's right → B and C take the 2nd and 3rd places, just left of A.",
+          "E is three seats from A (at the left end). F faces opposite to A, sits away from the ends and not beside G.",
+          "Line (left to right as we look from the south): E(N) B(S) C(S) A(N) F(S) H(N) D(S) G(N).",
+          "E, A, H, G face north; D faces south → D is the odd one."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "row",
+          "note": "Seen from the front, left to right. Arrows show who faces north and who faces south.",
+          "seats": [
+            "E",
+            "B",
+            "C",
+            "A",
+            "F",
+            "H",
+            "D",
+            "G"
+          ],
+          "facing": [
+            "north",
+            "south",
+            "south",
+            "north",
+            "south",
+            "north",
+            "south",
+            "north"
+          ]
+        }
+      },
+      {
+        "id": "pyq-seating-arrangement-10",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "passage": "Eight persons A, B, C, D, E, F, G and H sit in a straight line. Four of them face north and four face south. No more than two persons sitting next to each other face the same direction.\n• D does not sit at an end. H faces north.\n• D sits immediately to the right of H, and A sits third to the right of D.\n• Two persons sit between A and E.\n• A sits second to the left of B.\n• B sits immediately to the right of C, and both B and C face south.\n• G does not sit next to F. G faces north.\n• F does not sit at an end and faces the direction opposite to A.",
+        "prompt": "What is the position of C with respect to G?",
+        "options": [
+          "Second to the left",
+          "Third to the left",
+          "Fourth to the left",
+          "Fifth to the left",
+          "Fifth to the right"
+        ],
+        "answer": "D",
+        "explanation": "G faces north at the right end, so G's left runs along the line: D, H, F, A, C. C is fifth to the left of G.",
+        "steps": [
+          "H faces north, so D (immediately right of H) is just after H in the line.",
+          "D faces south (trying north breaks the other clues), so A, third to D's right, is three seats on D's south-facing right side.",
+          "B and C face south. A is second to B's left and B is just to C's right → B and C take the 2nd and 3rd places, just left of A.",
+          "E is three seats from A (at the left end). F faces opposite to A, sits away from the ends and not beside G.",
+          "Line (left to right as we look from the south): E(N) B(S) C(S) A(N) F(S) H(N) D(S) G(N).",
+          "G faces north → left: D (1), H (2), F (3), A (4), C (5)."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "row",
+          "note": "Seen from the front, left to right. Arrows show who faces north and who faces south.",
+          "seats": [
+            "E",
+            "B",
+            "C",
+            "A",
+            "F",
+            "H",
+            "D",
+            "G"
+          ],
+          "facing": [
+            "north",
+            "south",
+            "south",
+            "north",
+            "south",
+            "north",
+            "south",
+            "north"
+          ]
+        }
+      }
+    ],
+    "puzzles": [
+      {
+        "id": "pyq-puzzles-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "Six boxes A, B, C, D, E and F are placed one above another. They are of six different types — Jute, Steel, Iron, Wood, Leather and Brass (not necessarily in this order).\n• Box D is three places above the Leather box.\n• The number of boxes above box D equals the number of boxes below the Steel box.\n• Box B is just below box F and just above the Wood box.\n• Box A is two places below the Iron box.\n• More than one box is below box C, and box C is below the Brass box.",
+        "prompt": "How many boxes are placed between the Brass box and box A?",
+        "options": [
+          "None",
+          "Three",
+          "One",
+          "Two",
+          "Four"
+        ],
+        "answer": "B",
+        "explanation": "Brass (box D) is 1st and box A is 5th, so C, F and B — three boxes — are between them.",
+        "steps": [
+          "D is three places above Leather, so D is in position 1, 2 or 3 from the top.",
+          "D 2nd → Leather 5th and Steel 5th → clash. D 3rd → Leather 6th, Steel 4th; then F, B, Wood must be 1st–3rd, and Iron (two above A) also lands on 4th → clash. So D is on top.",
+          "D on top → no box above D → Steel is at the bottom. Leather is 4th.",
+          "F, B, Wood are 3rd, 4th, 5th → B is Leather. Iron is two above A → F is Iron (3rd) and A is Wood (5th).",
+          "C is below Brass with 2+ boxes under it → C is 2nd and D is Brass. C is Jute; E is 6th (Steel).",
+          "Brass at 1, A at 5 → three boxes between."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Position (top → bottom)",
+            "Box",
+            "Type"
+          ],
+          "rows": [
+            [
+              "1",
+              "D",
+              "Brass"
+            ],
+            [
+              "2",
+              "C",
+              "Jute"
+            ],
+            [
+              "3",
+              "F",
+              "Iron"
+            ],
+            [
+              "4",
+              "B",
+              "Leather"
+            ],
+            [
+              "5",
+              "A",
+              "Wood"
+            ],
+            [
+              "6",
+              "E",
+              "Steel"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-puzzles-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "Six boxes A, B, C, D, E and F are placed one above another. They are of six different types — Jute, Steel, Iron, Wood, Leather and Brass (not necessarily in this order).\n• Box D is three places above the Leather box.\n• The number of boxes above box D equals the number of boxes below the Steel box.\n• Box B is just below box F and just above the Wood box.\n• Box A is two places below the Iron box.\n• More than one box is below box C, and box C is below the Brass box.",
+        "prompt": "Which of the following statements is false?",
+        "options": [
+          "Box E is the bottom box",
+          "Box B is the Leather box",
+          "Box D is above box F",
+          "Boxes A and B are next to each other",
+          "Box C is the Brass box"
+        ],
+        "answer": "E",
+        "explanation": "Box C is the Jute box; the Brass box is D. All the other statements match the table.",
+        "steps": [
+          "D is three places above Leather, so D is in position 1, 2 or 3 from the top.",
+          "D 2nd → Leather 5th and Steel 5th → clash. D 3rd → Leather 6th, Steel 4th; then F, B, Wood must be 1st–3rd, and Iron (two above A) also lands on 4th → clash. So D is on top.",
+          "D on top → no box above D → Steel is at the bottom. Leather is 4th.",
+          "F, B, Wood are 3rd, 4th, 5th → B is Leather. Iron is two above A → F is Iron (3rd) and A is Wood (5th).",
+          "C is below Brass with 2+ boxes under it → C is 2nd and D is Brass. C is Jute; E is 6th (Steel).",
+          "C = Jute, not Brass → statement E is false."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Position (top → bottom)",
+            "Box",
+            "Type"
+          ],
+          "rows": [
+            [
+              "1",
+              "D",
+              "Brass"
+            ],
+            [
+              "2",
+              "C",
+              "Jute"
+            ],
+            [
+              "3",
+              "F",
+              "Iron"
+            ],
+            [
+              "4",
+              "B",
+              "Leather"
+            ],
+            [
+              "5",
+              "A",
+              "Wood"
+            ],
+            [
+              "6",
+              "E",
+              "Steel"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-puzzles-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "Six boxes A, B, C, D, E and F are placed one above another. They are of six different types — Jute, Steel, Iron, Wood, Leather and Brass (not necessarily in this order).\n• Box D is three places above the Leather box.\n• The number of boxes above box D equals the number of boxes below the Steel box.\n• Box B is just below box F and just above the Wood box.\n• Box A is two places below the Iron box.\n• More than one box is below box C, and box C is below the Brass box.",
+        "prompt": "Box F is of which type?",
+        "options": [
+          "Iron",
+          "Jute",
+          "Brass",
+          "Steel",
+          "Leather"
+        ],
+        "answer": "A",
+        "explanation": "F is in 3rd place, two places above A, so F is the Iron box.",
+        "steps": [
+          "D is three places above Leather, so D is in position 1, 2 or 3 from the top.",
+          "D 2nd → Leather 5th and Steel 5th → clash. D 3rd → Leather 6th, Steel 4th; then F, B, Wood must be 1st–3rd, and Iron (two above A) also lands on 4th → clash. So D is on top.",
+          "D on top → no box above D → Steel is at the bottom. Leather is 4th.",
+          "F, B, Wood are 3rd, 4th, 5th → B is Leather. Iron is two above A → F is Iron (3rd) and A is Wood (5th).",
+          "C is below Brass with 2+ boxes under it → C is 2nd and D is Brass. C is Jute; E is 6th (Steel).",
+          "F = Iron."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Position (top → bottom)",
+            "Box",
+            "Type"
+          ],
+          "rows": [
+            [
+              "1",
+              "D",
+              "Brass"
+            ],
+            [
+              "2",
+              "C",
+              "Jute"
+            ],
+            [
+              "3",
+              "F",
+              "Iron"
+            ],
+            [
+              "4",
+              "B",
+              "Leather"
+            ],
+            [
+              "5",
+              "A",
+              "Wood"
+            ],
+            [
+              "6",
+              "E",
+              "Steel"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-puzzles-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "Six boxes A, B, C, D, E and F are placed one above another. They are of six different types — Jute, Steel, Iron, Wood, Leather and Brass (not necessarily in this order).\n• Box D is three places above the Leather box.\n• The number of boxes above box D equals the number of boxes below the Steel box.\n• Box B is just below box F and just above the Wood box.\n• Box A is two places below the Iron box.\n• More than one box is below box C, and box C is below the Brass box.",
+        "prompt": "Box E is related to the Wood box and box A is related to the Leather box in a certain way. In the same way, which box is related to the Jute box?",
+        "options": [
+          "Box D",
+          "Box F",
+          "Box B",
+          "Box C",
+          "Box A"
+        ],
+        "answer": "B",
+        "explanation": "E sits just below the Wood box and A sits just below the Leather box. The box just below the Jute box (C) is F.",
+        "steps": [
+          "D is three places above Leather, so D is in position 1, 2 or 3 from the top.",
+          "D 2nd → Leather 5th and Steel 5th → clash. D 3rd → Leather 6th, Steel 4th; then F, B, Wood must be 1st–3rd, and Iron (two above A) also lands on 4th → clash. So D is on top.",
+          "D on top → no box above D → Steel is at the bottom. Leather is 4th.",
+          "F, B, Wood are 3rd, 4th, 5th → B is Leather. Iron is two above A → F is Iron (3rd) and A is Wood (5th).",
+          "C is below Brass with 2+ boxes under it → C is 2nd and D is Brass. C is Jute; E is 6th (Steel).",
+          "Pattern: the box just below the given type.",
+          "Jute = C (2nd) → box just below = F."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Position (top → bottom)",
+            "Box",
+            "Type"
+          ],
+          "rows": [
+            [
+              "1",
+              "D",
+              "Brass"
+            ],
+            [
+              "2",
+              "C",
+              "Jute"
+            ],
+            [
+              "3",
+              "F",
+              "Iron"
+            ],
+            [
+              "4",
+              "B",
+              "Leather"
+            ],
+            [
+              "5",
+              "A",
+              "Wood"
+            ],
+            [
+              "6",
+              "E",
+              "Steel"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-puzzles-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "passage": "Six boxes A, B, C, D, E and F are placed one above another. They are of six different types — Jute, Steel, Iron, Wood, Leather and Brass (not necessarily in this order).\n• Box D is three places above the Leather box.\n• The number of boxes above box D equals the number of boxes below the Steel box.\n• Box B is just below box F and just above the Wood box.\n• Box A is two places below the Iron box.\n• More than one box is below box C, and box C is below the Brass box.",
+        "prompt": "As many boxes are placed above box D as below box ____.",
+        "options": [
+          "Box C",
+          "Box B",
+          "Box E",
+          "Box A",
+          "Box F"
+        ],
+        "answer": "C",
+        "explanation": "No box is above D (it is on top). No box is below E (it is at the bottom).",
+        "steps": [
+          "D is three places above Leather, so D is in position 1, 2 or 3 from the top.",
+          "D 2nd → Leather 5th and Steel 5th → clash. D 3rd → Leather 6th, Steel 4th; then F, B, Wood must be 1st–3rd, and Iron (two above A) also lands on 4th → clash. So D is on top.",
+          "D on top → no box above D → Steel is at the bottom. Leather is 4th.",
+          "F, B, Wood are 3rd, 4th, 5th → B is Leather. Iron is two above A → F is Iron (3rd) and A is Wood (5th).",
+          "C is below Brass with 2+ boxes under it → C is 2nd and D is Brass. C is Jute; E is 6th (Steel).",
+          "Above D: 0. Below E: 0 → E."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Position (top → bottom)",
+            "Box",
+            "Type"
+          ],
+          "rows": [
+            [
+              "1",
+              "D",
+              "Brass"
+            ],
+            [
+              "2",
+              "C",
+              "Jute"
+            ],
+            [
+              "3",
+              "F",
+              "Iron"
+            ],
+            [
+              "4",
+              "B",
+              "Leather"
+            ],
+            [
+              "5",
+              "A",
+              "Wood"
+            ],
+            [
+              "6",
+              "E",
+              "Steel"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-puzzles-06",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "passage": "Six persons A, B, C, D, E and F were born in the same year in April, July and September — in each month one on the 9th and one on the 26th. Each likes a different colour: Red, Blue, Pink, Green, White and Yellow.\n• Two persons were born between F and the one who likes Red.\n• D was born immediately before F, on an odd date, in a month with an even number of days.\n• The one who likes Pink was born two places before C.\n• E was born immediately before C, on an even date.\n• Two persons were born between the ones who like Pink and Blue.\n• A was born before the one who likes Green and two places after the one who likes Yellow.\n• E does not like Yellow.",
+        "prompt": "Who was born on 9 July?",
+        "options": [
+          "C",
+          "The one who likes Green",
+          "F",
+          "The one who likes Pink",
+          "D"
+        ],
+        "answer": "D",
+        "explanation": "A was born on 9 July, and A likes Pink.",
+        "steps": [
+          "Six slots in order: 9 Apr, 26 Apr, 9 Jul, 26 Jul, 9 Sep, 26 Sep.",
+          "D is on a 9th in a 30-day month (April or September), and F comes right after D.",
+          "Case D = 9 Sep, F = 26 Sep: E (on a 26th) and C must be 26 Apr and 9 Jul, so A and B take 9 Apr and 26 Jul. A must be two places after Yellow, so A = 26 Jul and Yellow = 26 Apr = E — but E doesn't like Yellow. This case fails.",
+          "So D = 9 Apr and F = 26 Apr. Red is three places after F → 9 Sep.",
+          "E (on a 26th) is just before C → E = 26 Jul, C = 9 Sep, so C likes Red. Pink is two before C → 9 Jul. Blue is three after Pink → 26 Sep.",
+          "A is two places after Yellow and before Green → A = 9 Jul (Pink), Yellow = D. B = 26 Sep (Blue). Green comes after A → E. F likes White.",
+          "9 July → A, who likes Pink."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Date",
+            "Person",
+            "Colour"
+          ],
+          "rows": [
+            [
+              "9 April",
+              "D",
+              "Yellow"
+            ],
+            [
+              "26 April",
+              "F",
+              "White"
+            ],
+            [
+              "9 July",
+              "A",
+              "Pink"
+            ],
+            [
+              "26 July",
+              "E",
+              "Green"
+            ],
+            [
+              "9 September",
+              "C",
+              "Red"
+            ],
+            [
+              "26 September",
+              "B",
+              "Blue"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-puzzles-07",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "passage": "Six persons A, B, C, D, E and F were born in the same year in April, July and September — in each month one on the 9th and one on the 26th. Each likes a different colour: Red, Blue, Pink, Green, White and Yellow.\n• Two persons were born between F and the one who likes Red.\n• D was born immediately before F, on an odd date, in a month with an even number of days.\n• The one who likes Pink was born two places before C.\n• E was born immediately before C, on an even date.\n• Two persons were born between the ones who like Pink and Blue.\n• A was born before the one who likes Green and two places after the one who likes Yellow.\n• E does not like Yellow.",
+        "prompt": "Which of the following combinations is correct?",
+        "options": [
+          "B – Green – 26 September",
+          "C – Red – 26 July",
+          "F – White – 26 April",
+          "E – Green – 26 April",
+          "D – Yellow – 9 September"
+        ],
+        "answer": "C",
+        "explanation": "F was born on 26 April and likes White. Each of the other options has at least one wrong part.",
+        "steps": [
+          "Six slots in order: 9 Apr, 26 Apr, 9 Jul, 26 Jul, 9 Sep, 26 Sep.",
+          "D is on a 9th in a 30-day month (April or September), and F comes right after D.",
+          "Case D = 9 Sep, F = 26 Sep: E (on a 26th) and C must be 26 Apr and 9 Jul, so A and B take 9 Apr and 26 Jul. A must be two places after Yellow, so A = 26 Jul and Yellow = 26 Apr = E — but E doesn't like Yellow. This case fails.",
+          "So D = 9 Apr and F = 26 Apr. Red is three places after F → 9 Sep.",
+          "E (on a 26th) is just before C → E = 26 Jul, C = 9 Sep, so C likes Red. Pink is two before C → 9 Jul. Blue is three after Pink → 26 Sep.",
+          "A is two places after Yellow and before Green → A = 9 Jul (Pink), Yellow = D. B = 26 Sep (Blue). Green comes after A → E. F likes White.",
+          "Check the table row for F: 26 April, White ✓."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Date",
+            "Person",
+            "Colour"
+          ],
+          "rows": [
+            [
+              "9 April",
+              "D",
+              "Yellow"
+            ],
+            [
+              "26 April",
+              "F",
+              "White"
+            ],
+            [
+              "9 July",
+              "A",
+              "Pink"
+            ],
+            [
+              "26 July",
+              "E",
+              "Green"
+            ],
+            [
+              "9 September",
+              "C",
+              "Red"
+            ],
+            [
+              "26 September",
+              "B",
+              "Blue"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-puzzles-08",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "passage": "Six persons A, B, C, D, E and F were born in the same year in April, July and September — in each month one on the 9th and one on the 26th. Each likes a different colour: Red, Blue, Pink, Green, White and Yellow.\n• Two persons were born between F and the one who likes Red.\n• D was born immediately before F, on an odd date, in a month with an even number of days.\n• The one who likes Pink was born two places before C.\n• E was born immediately before C, on an even date.\n• Two persons were born between the ones who like Pink and Blue.\n• A was born before the one who likes Green and two places after the one who likes Yellow.\n• E does not like Yellow.",
+        "prompt": "How many persons were born between F and the one who likes Blue?",
+        "options": [
+          "Four",
+          "Two",
+          "One",
+          "None",
+          "Three"
+        ],
+        "answer": "E",
+        "explanation": "F is 26 April and Blue (B) is 26 September. A, E and C — three persons — were born in between.",
+        "steps": [
+          "Six slots in order: 9 Apr, 26 Apr, 9 Jul, 26 Jul, 9 Sep, 26 Sep.",
+          "D is on a 9th in a 30-day month (April or September), and F comes right after D.",
+          "Case D = 9 Sep, F = 26 Sep: E (on a 26th) and C must be 26 Apr and 9 Jul, so A and B take 9 Apr and 26 Jul. A must be two places after Yellow, so A = 26 Jul and Yellow = 26 Apr = E — but E doesn't like Yellow. This case fails.",
+          "So D = 9 Apr and F = 26 Apr. Red is three places after F → 9 Sep.",
+          "E (on a 26th) is just before C → E = 26 Jul, C = 9 Sep, so C likes Red. Pink is two before C → 9 Jul. Blue is three after Pink → 26 Sep.",
+          "A is two places after Yellow and before Green → A = 9 Jul (Pink), Yellow = D. B = 26 Sep (Blue). Green comes after A → E. F likes White.",
+          "Between 26 Apr and 26 Sep: A, E, C → three."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Date",
+            "Person",
+            "Colour"
+          ],
+          "rows": [
+            [
+              "9 April",
+              "D",
+              "Yellow"
+            ],
+            [
+              "26 April",
+              "F",
+              "White"
+            ],
+            [
+              "9 July",
+              "A",
+              "Pink"
+            ],
+            [
+              "26 July",
+              "E",
+              "Green"
+            ],
+            [
+              "9 September",
+              "C",
+              "Red"
+            ],
+            [
+              "26 September",
+              "B",
+              "Blue"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-puzzles-09",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "passage": "Six persons A, B, C, D, E and F were born in the same year in April, July and September — in each month one on the 9th and one on the 26th. Each likes a different colour: Red, Blue, Pink, Green, White and Yellow.\n• Two persons were born between F and the one who likes Red.\n• D was born immediately before F, on an odd date, in a month with an even number of days.\n• The one who likes Pink was born two places before C.\n• E was born immediately before C, on an even date.\n• Two persons were born between the ones who like Pink and Blue.\n• A was born before the one who likes Green and two places after the one who likes Yellow.\n• E does not like Yellow.",
+        "prompt": "Who likes White?",
+        "options": [
+          "The one born four places before B",
+          "C",
+          "A",
+          "The one born on 26 September",
+          "E"
+        ],
+        "answer": "A",
+        "explanation": "F likes White. B is 6th, so the one born four places before B is 2nd — that is F.",
+        "steps": [
+          "Six slots in order: 9 Apr, 26 Apr, 9 Jul, 26 Jul, 9 Sep, 26 Sep.",
+          "D is on a 9th in a 30-day month (April or September), and F comes right after D.",
+          "Case D = 9 Sep, F = 26 Sep: E (on a 26th) and C must be 26 Apr and 9 Jul, so A and B take 9 Apr and 26 Jul. A must be two places after Yellow, so A = 26 Jul and Yellow = 26 Apr = E — but E doesn't like Yellow. This case fails.",
+          "So D = 9 Apr and F = 26 Apr. Red is three places after F → 9 Sep.",
+          "E (on a 26th) is just before C → E = 26 Jul, C = 9 Sep, so C likes Red. Pink is two before C → 9 Jul. Blue is three after Pink → 26 Sep.",
+          "A is two places after Yellow and before Green → A = 9 Jul (Pink), Yellow = D. B = 26 Sep (Blue). Green comes after A → E. F likes White.",
+          "White → F (2nd). B is 6th; 6 − 4 = 2nd → F ✓."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Date",
+            "Person",
+            "Colour"
+          ],
+          "rows": [
+            [
+              "9 April",
+              "D",
+              "Yellow"
+            ],
+            [
+              "26 April",
+              "F",
+              "White"
+            ],
+            [
+              "9 July",
+              "A",
+              "Pink"
+            ],
+            [
+              "26 July",
+              "E",
+              "Green"
+            ],
+            [
+              "9 September",
+              "C",
+              "Red"
+            ],
+            [
+              "26 September",
+              "B",
+              "Blue"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-puzzles-10",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "passage": "Six persons A, B, C, D, E and F were born in the same year in April, July and September — in each month one on the 9th and one on the 26th. Each likes a different colour: Red, Blue, Pink, Green, White and Yellow.\n• Two persons were born between F and the one who likes Red.\n• D was born immediately before F, on an odd date, in a month with an even number of days.\n• The one who likes Pink was born two places before C.\n• E was born immediately before C, on an even date.\n• Two persons were born between the ones who like Pink and Blue.\n• A was born before the one who likes Green and two places after the one who likes Yellow.\n• E does not like Yellow.",
+        "prompt": "Which of the following statements is/are false?\nI. C was born before D.\nII. No one was born between F and the one who likes Pink.\nIII. E was born in a month with an odd number of days and likes Green.",
+        "options": [
+          "Both II and III",
+          "Only I",
+          "Both I and III",
+          "Only III",
+          "All I, II and III"
+        ],
+        "answer": "B",
+        "explanation": "D is the very first, so C was not born before D — I is false. F (26 Apr) and Pink (9 Jul) are next to each other, so II is true. E is in July (31 days) and likes Green, so III is true.",
+        "steps": [
+          "Six slots in order: 9 Apr, 26 Apr, 9 Jul, 26 Jul, 9 Sep, 26 Sep.",
+          "D is on a 9th in a 30-day month (April or September), and F comes right after D.",
+          "Case D = 9 Sep, F = 26 Sep: E (on a 26th) and C must be 26 Apr and 9 Jul, so A and B take 9 Apr and 26 Jul. A must be two places after Yellow, so A = 26 Jul and Yellow = 26 Apr = E — but E doesn't like Yellow. This case fails.",
+          "So D = 9 Apr and F = 26 Apr. Red is three places after F → 9 Sep.",
+          "E (on a 26th) is just before C → E = 26 Jul, C = 9 Sep, so C likes Red. Pink is two before C → 9 Jul. Blue is three after Pink → 26 Sep.",
+          "A is two places after Yellow and before Green → A = 9 Jul (Pink), Yellow = D. B = 26 Sep (Blue). Green comes after A → E. F likes White.",
+          "I: D is 1st → false.",
+          "II: F 2nd, Pink 3rd → true.",
+          "III: July has 31 days, E likes Green → true."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Date",
+            "Person",
+            "Colour"
+          ],
+          "rows": [
+            [
+              "9 April",
+              "D",
+              "Yellow"
+            ],
+            [
+              "26 April",
+              "F",
+              "White"
+            ],
+            [
+              "9 July",
+              "A",
+              "Pink"
+            ],
+            [
+              "26 July",
+              "E",
+              "Green"
+            ],
+            [
+              "9 September",
+              "C",
+              "Red"
+            ],
+            [
+              "26 September",
+              "B",
+              "Blue"
+            ]
+          ]
+        }
+      }
+    ],
+    "alphanumeric-series": [
+      {
+        "id": "pyq-alphanumeric-series-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "prompt": "Find the odd one out.",
+        "options": [
+          "FBI",
+          "PLR",
+          "EAH",
+          "IEL",
+          "RNU"
+        ],
+        "answer": "B",
+        "explanation": "In each group the 1st letter is 4 after the 2nd, and the 3rd letter is 3 after the 1st (F → I). In PLR, R is only 2 after P.",
+        "steps": [
+          "FBI: B +4 = F, F +3 = I.",
+          "EAH: A +4 = E, E +3 = H. IEL: E +4 = I, I +3 = L. RNU: N +4 = R, R +3 = U.",
+          "PLR: L +4 = P, but P +2 = R (not +3) → odd one."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-alphanumeric-series-02",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "prompt": "Four of the following letter groups are alike in a certain way. Find the odd one out.",
+        "options": [
+          "CDFI",
+          "PQSV",
+          "FGIL",
+          "MNPS",
+          "EFGH"
+        ],
+        "answer": "E",
+        "explanation": "The first four groups move forward by +1, +2, +3 letters. EFGH moves +1, +1, +1.",
+        "steps": [
+          "CDFI: C→D (+1), D→F (+2), F→I (+3).",
+          "PQSV, FGIL and MNPS follow the same +1, +2, +3 steps.",
+          "EFGH: +1, +1, +1 → odd one."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-alphanumeric-series-03",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "Find the odd one out.",
+        "options": [
+          "JLMP",
+          "ACDG",
+          "EGHK",
+          "LNOR",
+          "QSTU"
+        ],
+        "answer": "E",
+        "explanation": "The first four groups move by +2, +1, +3 letters. QSTU moves +2, +1, +1.",
+        "steps": [
+          "JLMP: J→L (+2), L→M (+1), M→P (+3).",
+          "ACDG, EGHK and LNOR follow the same +2, +1, +3 steps.",
+          "QSTU: +2, +1, +1 → odd one."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-alphanumeric-series-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "prompt": "In the word CONVERSION, every letter in an odd position (from the left) is replaced by the next letter of the alphabet, and every letter in an even position is replaced by the previous letter. How many letters appear more than once in the new word?",
+        "options": [
+          "One",
+          "Two",
+          "Four",
+          "Three",
+          "None"
+        ],
+        "answer": "E",
+        "explanation": "The new word is DNOUFQTHPM. All ten letters are different, so no letter repeats.",
+        "steps": [
+          "Odd positions (1, 3, 5, 7, 9): C→D, N→O, E→F, S→T, O→P.",
+          "Even positions (2, 4, 6, 8, 10): O→N, V→U, R→Q, I→H, N→M.",
+          "New word: D N O U F Q T H P M.",
+          "Every letter is different → none repeats."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-alphanumeric-series-05",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "In the number 73915243, how many pairs of digits have as many digits between them in the number as there are between them in the counting series (in either direction)?",
+        "options": [
+          "None",
+          "Two",
+          "Three",
+          "More than three",
+          "One"
+        ],
+        "answer": "D",
+        "explanation": "Five pairs work: 7–9, 7–2, 3–1, 1–4 and 4–3. That is more than three.",
+        "steps": [
+          "Rule: the gap in positions must equal the gap in value.",
+          "7 (1st) and 9 (3rd): gap 2 in both ✓. 7 (1st) and 2 (6th): gap 5 in both ✓.",
+          "3 (2nd) and 1 (4th): gap 2 ✓. 1 (4th) and 4 (7th): gap 3 ✓. 4 (7th) and 3 (8th): gap 1 ✓.",
+          "Total = 5 pairs → more than three."
+        ],
+        "shortcut": "Check neighbours first (gap 1), then gap 2, and so on — one gap at a time.",
+        "difficulty": "medium"
+      }
+    ],
+    "data-sufficiency": [
+      {
+        "id": "pyq-data-sufficiency-01",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025",
+        "prompt": "Six persons P, Q, R, S, T and U sit in a row facing north. Who sits immediately to the right of U?\nI. P sits third to the left of T. R sits to the right of P. U sits to the left of T. Two persons sit between S and R.\nII. Only one person sits between Q and P. S sits to the left of Q. U sits second to the left of Q. T is not an immediate neighbour of P or Q.",
+        "options": [
+          "Statements I and II together are sufficient, but neither alone is",
+          "Statement I alone is sufficient, but statement II alone is not",
+          "Statement II alone is sufficient, but statement I alone is not",
+          "Even statements I and II together are not sufficient",
+          "Either statement I alone or statement II alone is sufficient"
+        ],
+        "answer": "C",
+        "explanation": "Statement II alone gives only one row, T U S Q R P, so S sits immediately to the right of U. Statement I leaves several possible rows with different persons to U's right.",
+        "steps": [
+          "Statement I: P is third left of T, U is left of T, two persons between S and R. Several rows fit, and U's right-hand neighbour changes (T, R, S or P) → not sufficient.",
+          "Statement II: U is second left of Q, one person between Q and P, S left of Q, T not next to P or Q.",
+          "Only one row fits II: T U S Q R P → S is immediately right of U → sufficient.",
+          "So statement II alone is sufficient."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-data-sufficiency-02",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025",
+        "prompt": "Six persons A, B, C, D, E and F submit projects on six different days from Monday to Saturday. Who submits on Monday?\nI. B submits immediately before E but after A. Two persons submit between B and D, and D submits immediately before A. F submits after C but before E.\nII. E submits before D. More than three persons submit after B. D submits two places after B. C submits before F. As many persons submit before F as after B.",
+        "options": [
+          "Statements I and II together are sufficient, but neither alone is",
+          "Statement I alone is sufficient, but statement II alone is not",
+          "Statement II alone is sufficient, but statement I alone is not",
+          "Even statements I and II together are not sufficient",
+          "Either statement I alone or statement II alone is sufficient"
+        ],
+        "answer": "B",
+        "explanation": "Statement I gives exactly one order: C, D, A, F, B, E — so C is on Monday. Statement II allows more than one order, so it can't name the Monday person.",
+        "steps": [
+          "Statement I: D just before A, two between B and D, B just before E → D _ _ B E with A right after D.",
+          "Only order that fits: C (Mon), D, A, F, B, E → Monday = C → sufficient.",
+          "Statement II: B is on Monday or Tuesday, D is two places after B, F's place depends on B. Different orders fit, with Monday being B, C or E → not sufficient."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-data-sufficiency-03",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025",
+        "prompt": "Six boxes A, B, C, D, E and F are kept one above another. Which box is second from the top?\nI. Box C is above box E. Box A is three places below box E. Box D is next to box E but below box F.\nII. Box F is above box D. Box A is below box B. Box E is above box A. More than two boxes are between box B and box F.",
+        "options": [
+          "Statements I and II together are sufficient, but neither alone is",
+          "Statement I alone is sufficient, but statement II alone is not",
+          "Statement II alone is sufficient, but statement I alone is not",
+          "Even statements I and II together are not sufficient",
+          "Either statement I alone or statement II alone is sufficient"
+        ],
+        "answer": "A",
+        "explanation": "Each statement alone allows more than one stack. Together they give only F, C, E, D, B, A (top to bottom), so C is second from the top.",
+        "steps": [
+          "Statement I alone: E and A are three apart and D is next to E — the second box can be F or C → not sufficient.",
+          "Statement II alone: B and F are far apart, but C, E, D can shift → second box could be C, E or D → not sufficient.",
+          "Together: F on top, C 2nd, E 3rd, D 4th, B 5th, A 6th → C. So both are needed."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-data-sufficiency-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November, shift 1)",
+        "prompt": "Six persons P, Q, R, S, T and U attend a function on different days from Monday to Saturday. Who attends on Thursday?\nI. P attends three days after U, and U is not the first to attend. One person attends between T and R. T attends three days after Q.\nII. Two persons attend between S and R, and R attends immediately after P. Three persons attend between P and Q. S attends before T.\nIII. U attends two days before T, and T attends immediately after P. One person attends between Q and S.",
+        "options": [
+          "Statements I and II together are needed; statement III alone is not sufficient",
+          "Statement III alone is sufficient; statement I alone and statement II alone are not",
+          "Even all three statements together are not sufficient",
+          "Any two of the statements together are needed",
+          "Statement II alone is sufficient; statement I alone and statement III alone are not"
+        ],
+        "answer": "E",
+        "explanation": "Statement II alone fixes Thursday as T. Statement I leaves T or R on Thursday, and statement III leaves U, Q or S — so neither of them is enough alone.",
+        "steps": [
+          "II: R just after P, three between P and Q, two between S and R, S before T → only one order fits, with T on Thursday → sufficient.",
+          "I: P is three after U (U not Monday), T three after Q, one between T and R → Thursday can be T or R → not sufficient.",
+          "III: U _ T with P just before T, one between Q and S → Thursday can be U, Q or S → not sufficient.",
+          "So statement II alone is sufficient."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-data-sufficiency-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November, shift 1)",
+        "prompt": "Five bags — grey, brown, cyan, orange and golden — are kept on five shelves, one bag per shelf. The bottom shelf is 1 and the top shelf is 5. Which bag is immediately below the grey bag?\nI. One bag is between the brown bag and the grey bag, and the grey bag is immediately below the orange bag. Two bags are between the golden bag and the cyan bag.\nII. The brown bag is immediately below the golden bag, and neither of them is next to the cyan bag. One bag is between the cyan bag and the grey bag.\nIII. Two bags are between the orange bag and the brown bag. The grey bag is on a prime-numbered shelf and two shelves below the cyan bag.",
+        "options": [
+          "Statements I and II together are needed; statement III alone is not sufficient",
+          "Statement III alone is sufficient; statement I alone and statement II alone are not",
+          "Even all three statements together are not sufficient",
+          "Any two of the statements together are needed",
+          "Statement II alone is sufficient; statement I alone and statement III alone are not"
+        ],
+        "answer": "B",
+        "explanation": "Statement III alone always puts grey on shelf 3 and golden on shelf 2, so the golden bag is just below grey. Statements I and II alone each leave two possible answers.",
+        "steps": [
+          "III: grey on shelf 2, 3 or 5 and cyan two shelves above → grey 3, cyan 5. Orange and brown are three apart → they take shelves 1 and 4 (either way), so golden is on shelf 2.",
+          "Golden is just below grey in both cases → sufficient.",
+          "I alone: the bag below grey can be cyan or golden → not sufficient.",
+          "II alone: the bag below grey can be golden or orange → not sufficient.",
+          "(I and II together also work, but III alone is already enough.)"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "miscellaneous-reasoning": [
+      {
+        "id": "pyq-miscellaneous-reasoning-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "prompt": "Take the 3rd, 4th, 5th and 7th letters from the left of the word EXACTITUDE and form a meaningful four-letter word. What is the second letter of that word? If more than one word can be formed, answer Z. If no word can be formed, answer X.",
+        "options": [
+          "C",
+          "A",
+          "X",
+          "T",
+          "Z"
+        ],
+        "answer": "B",
+        "explanation": "The letters are A, C, T, T. The only word is TACT, whose second letter is A.",
+        "steps": [
+          "E X A C T I T U D E → 3rd A, 4th C, 5th T, 7th T.",
+          "Letters A, C, T, T → TACT (only one word).",
+          "Second letter = A."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-miscellaneous-reasoning-02",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "Using the 3rd, 8th, 10th and 11th letters of the word COMFORTABLE, only one meaningful four-letter word can be made. What is the fourth letter of that word? If no word can be made, answer A. If more than one word can be made, answer C.",
+        "options": [
+          "A",
+          "E",
+          "L",
+          "C",
+          "M"
+        ],
+        "answer": "D",
+        "explanation": "The letters are M, A, L, E. They make MALE, MEAL and LAME — more than one word — so the answer is C.",
+        "steps": [
+          "C O M F O R T A B L E → 3rd M, 8th A, 10th L, 11th E.",
+          "Words: MALE, MEAL, LAME → more than one.",
+          "Rule says answer C."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-miscellaneous-reasoning-03",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "prompt": "How many meaningful English words can be formed with the 1st, 3rd, 5th and 6th letters of the word EMMULATE, using each letter only once in each word?",
+        "options": [
+          "One",
+          "Three",
+          "Four",
+          "Two",
+          "None"
+        ],
+        "answer": "B",
+        "explanation": "The letters are E, M, L, A. They make MALE, MEAL and LAME — three words.",
+        "steps": [
+          "E M M U L A T E → 1st E, 3rd M, 5th L, 6th A.",
+          "Words: MALE, MEAL, LAME → three."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-miscellaneous-reasoning-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "How many meaningful words can be formed from the 3rd, 5th, 8th and 12th letters from the left of the word FERMENTATION? If no word can be formed, answer @. If more than three words can be formed, answer #.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "#",
+          "@"
+        ],
+        "answer": "B",
+        "explanation": "The letters are R, E, A, N. They make EARN and NEAR — two words.",
+        "steps": [
+          "F E R M E N T A T I O N → 3rd R, 5th E, 8th A, 12th N.",
+          "Words: EARN, NEAR → two."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-miscellaneous-reasoning-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "prompt": "In the word ORGANIZE, how many pairs of letters have as many letters between them in the word as in the English alphabet (counting both forward and backward)?",
+        "options": [
+          "Four",
+          "Two",
+          "One",
+          "Three",
+          "More than four"
+        ],
+        "answer": "C",
+        "explanation": "Only A and E work: they are 4 places apart in the word (A is 4th, E is 8th) and 4 places apart in the alphabet.",
+        "steps": [
+          "Write positions: O1 R2 G3 A4 N5 I6 Z7 E8.",
+          "Check every pair: position gap must equal alphabet gap.",
+          "A (4) and E (8): word gap 4, alphabet gap 4 ✓. No other pair works.",
+          "Answer: one."
+        ],
+        "shortcut": "Write alphabet numbers under each letter (O15 R18 G7 A1 N14 I9 Z26 E5) and compare gaps.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-miscellaneous-reasoning-06",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "How many pairs of letters in the word FABULATED have as many letters between them in the word as in the English alphabet (both forward and backward)?",
+        "options": [
+          "One",
+          "Three",
+          "Two",
+          "More than three",
+          "None"
+        ],
+        "answer": "D",
+        "explanation": "Four pairs work: F–A, A–B, A–D and E–D. That is more than three.",
+        "steps": [
+          "Positions: F1 A2 B3 U4 L5 A6 T7 E8 D9.",
+          "F(1)–A(6): word gap 5, alphabet gap F→A 5 ✓.",
+          "A(2)–B(3): gap 1 ✓. A(6)–D(9): gap 3 ✓. E(8)–D(9): gap 1 ✓.",
+          "Total = 4 → more than three."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-miscellaneous-reasoning-07",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October, shift 1)",
+        "prompt": "How many pairs of letters in the word PRACTISING have as many letters between them in the word (both forward and backward) as in the English alphabet?",
+        "options": [
+          "Four",
+          "Five",
+          "Six",
+          "Two",
+          "Three"
+        ],
+        "answer": "A",
+        "explanation": "Four pairs work: P–T, P–I, P–G and I–G.",
+        "steps": [
+          "Positions: P1 R2 A3 C4 T5 I6 S7 I8 N9 G10.",
+          "P(1)–T(5): gap 4, alphabet P→T 4 ✓. P(1)–I(8): gap 7, alphabet I→P 7 ✓.",
+          "P(1)–G(10): gap 9, alphabet G→P 9 ✓. I(8)–G(10): gap 2, alphabet G→I 2 ✓.",
+          "Total = 4."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-miscellaneous-reasoning-08",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025",
+        "prompt": "Seven letters are arranged to form a meaningful word. I is at the extreme left. Three letters are between I and U. E is two places away from U. D and E are next to each other. N is to the left of U. Only one letter is between N and L. C is also one of the seven letters. If only one meaningful word is formed, which letter is third from the left? If no word is formed, answer X; if more than one is formed, answer Y.",
+        "options": [
+          "E",
+          "D",
+          "X",
+          "C",
+          "Y"
+        ],
+        "answer": "D",
+        "explanation": "The clues allow three arrangements — INCLUDE, IDENULC and ILCNUDE — and only INCLUDE is a real word. Its third letter is C.",
+        "steps": [
+          "I is 1st, so U is 5th (three letters between).",
+          "E is two away from U → 3rd or 7th, with D next to E.",
+          "N is left of U and one letter is between N and L. Fill the rest with C.",
+          "Possible arrangements: INCLUDE, IDENULC, ILCNUDE → only INCLUDE is a word.",
+          "Third letter of INCLUDE = C."
+        ],
+        "difficulty": "medium"
+      }
+    ]
+  }
+}

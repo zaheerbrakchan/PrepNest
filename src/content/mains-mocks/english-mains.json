@@ -1,0 +1,1688 @@
+{
+  "section": "english-mains",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "mains-m1-eng-01",
+          "topic": "advanced-rc",
+          "passage": "Every evening, as offices empty, a second workforce takes to the streets of Indian cities. Riders in bright jackets carry food and groceries, drivers ferry commuters, and technicians hurry from one home repair to the next. They are gig workers — people who find short tasks through a smartphone app and are paid for each task rather than for a month of work. Their number has grown quickly, and estimates suggest it could reach several crore within a decade.\n\nFor many, the appeal of gig work is genuine. It requires little formal education, pays from the first day, and allows people to choose when they log in. A college student can deliver food for three hours after class; a parent can work while the children are at school. In a country where millions of young people enter the labour market every year and formal jobs grow slowly, the platforms have absorbed workers who might otherwise have had no income at all.\n\nThe flexibility, however, cuts both ways. Because platforms describe their workers as 'partners' rather than employees, they are not obliged to provide the protections that come with a regular job — a minimum wage, paid leave, health insurance or a pension. Earnings depend on incentives that the platform can change overnight, and on ratings given by customers who may never know the worker's name. A rider who falls ill for a week earns nothing for that week; one who is injured on the road may lose months of income and face medical bills alone. Flexibility, in other words, can quietly become insecurity.\n\nSome argue that the answer is simply to declare gig workers employees. Yet that solution may be less helpful than it appears. Many workers value the freedom to work for two or three platforms at once, and rigid employment rules could push companies to hire fewer people or to raise prices until demand falls. The more promising path, which several states have begun to explore, is to build a social-security system that follows the worker rather than the employer. Under such a scheme, a small fee on every transaction is paid into a fund, and the fund provides accident cover, health insurance and eventually a pension to every registered worker, regardless of which app the worker uses.\n\nSuch schemes are not easy to run. They require accurate records of who has worked how much, cooperation from companies that compete fiercely with one another, and a government agency that can pay claims quickly. But the alternative — a large and growing workforce with no protection against illness, accidents or old age — would eventually impose its costs on the public anyway, through hospitals, welfare programmes and families stretched to breaking point.\n\nThe gig economy is neither a disaster nor a miracle. It is a new way of organising work, and like every such change in the past, it needs new rules. The question is not whether those rules should exist, but whether they can be designed to protect workers without destroying the flexibility that drew them in.",
+          "prompt": "Which of the following best describes the main argument of the passage?",
+          "options": [
+            "Gig work should be banned because it exploits young workers.",
+            "Gig work offers real opportunities, but workers need a portable system of social security that protects them without removing flexibility.",
+            "All gig workers should immediately be declared employees of the platforms.",
+            "Gig work is a temporary trend that will disappear within a decade.",
+            "Platforms already provide enough protection to their workers."
+          ],
+          "answer": "B",
+          "explanation": "The author lists genuine benefits (para 2), the insecurity (para 3), rejects simply declaring workers employees, supports a fund that follows the worker (para 4), and ends: rules must protect workers 'without destroying the flexibility'.",
+          "steps": [
+            "Para 2: benefits; para 3: insecurity.",
+            "Para 4: 'employees' route has drawbacks; portable social security is 'more promising'.",
+            "Last para: protect workers + keep flexibility → B."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-eng-02",
+          "topic": "advanced-rc",
+          "passage": "Every evening, as offices empty, a second workforce takes to the streets of Indian cities. Riders in bright jackets carry food and groceries, drivers ferry commuters, and technicians hurry from one home repair to the next. They are gig workers — people who find short tasks through a smartphone app and are paid for each task rather than for a month of work. Their number has grown quickly, and estimates suggest it could reach several crore within a decade.\n\nFor many, the appeal of gig work is genuine. It requires little formal education, pays from the first day, and allows people to choose when they log in. A college student can deliver food for three hours after class; a parent can work while the children are at school. In a country where millions of young people enter the labour market every year and formal jobs grow slowly, the platforms have absorbed workers who might otherwise have had no income at all.\n\nThe flexibility, however, cuts both ways. Because platforms describe their workers as 'partners' rather than employees, they are not obliged to provide the protections that come with a regular job — a minimum wage, paid leave, health insurance or a pension. Earnings depend on incentives that the platform can change overnight, and on ratings given by customers who may never know the worker's name. A rider who falls ill for a week earns nothing for that week; one who is injured on the road may lose months of income and face medical bills alone. Flexibility, in other words, can quietly become insecurity.\n\nSome argue that the answer is simply to declare gig workers employees. Yet that solution may be less helpful than it appears. Many workers value the freedom to work for two or three platforms at once, and rigid employment rules could push companies to hire fewer people or to raise prices until demand falls. The more promising path, which several states have begun to explore, is to build a social-security system that follows the worker rather than the employer. Under such a scheme, a small fee on every transaction is paid into a fund, and the fund provides accident cover, health insurance and eventually a pension to every registered worker, regardless of which app the worker uses.\n\nSuch schemes are not easy to run. They require accurate records of who has worked how much, cooperation from companies that compete fiercely with one another, and a government agency that can pay claims quickly. But the alternative — a large and growing workforce with no protection against illness, accidents or old age — would eventually impose its costs on the public anyway, through hospitals, welfare programmes and families stretched to breaking point.\n\nThe gig economy is neither a disaster nor a miracle. It is a new way of organising work, and like every such change in the past, it needs new rules. The question is not whether those rules should exist, but whether they can be designed to protect workers without destroying the flexibility that drew them in.",
+          "prompt": "What does the author mean by 'Flexibility, in other words, can quietly become insecurity'?",
+          "options": [
+            "Gig workers often lose their smartphones and cannot log in.",
+            "Platforms deliberately make the work hours rigid.",
+            "Flexible workers earn more than regular employees.",
+            "The freedom that gig work offers can leave workers unprotected when they are unable to work.",
+            "Customers do not trust workers whose names they do not know."
+          ],
+          "answer": "D",
+          "explanation": "The sentence sums up the examples just before it: no wage when ill, no help when injured. The same freedom that lets workers choose hours also means no paid leave or insurance.",
+          "steps": [
+            "Read the sentences before: ill → earns nothing; injured → lose income, pay bills alone.",
+            "'Flexibility' (choose hours) → 'insecurity' (no protection).",
+            "D states exactly this."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-03",
+          "topic": "advanced-rc",
+          "passage": "Every evening, as offices empty, a second workforce takes to the streets of Indian cities. Riders in bright jackets carry food and groceries, drivers ferry commuters, and technicians hurry from one home repair to the next. They are gig workers — people who find short tasks through a smartphone app and are paid for each task rather than for a month of work. Their number has grown quickly, and estimates suggest it could reach several crore within a decade.\n\nFor many, the appeal of gig work is genuine. It requires little formal education, pays from the first day, and allows people to choose when they log in. A college student can deliver food for three hours after class; a parent can work while the children are at school. In a country where millions of young people enter the labour market every year and formal jobs grow slowly, the platforms have absorbed workers who might otherwise have had no income at all.\n\nThe flexibility, however, cuts both ways. Because platforms describe their workers as 'partners' rather than employees, they are not obliged to provide the protections that come with a regular job — a minimum wage, paid leave, health insurance or a pension. Earnings depend on incentives that the platform can change overnight, and on ratings given by customers who may never know the worker's name. A rider who falls ill for a week earns nothing for that week; one who is injured on the road may lose months of income and face medical bills alone. Flexibility, in other words, can quietly become insecurity.\n\nSome argue that the answer is simply to declare gig workers employees. Yet that solution may be less helpful than it appears. Many workers value the freedom to work for two or three platforms at once, and rigid employment rules could push companies to hire fewer people or to raise prices until demand falls. The more promising path, which several states have begun to explore, is to build a social-security system that follows the worker rather than the employer. Under such a scheme, a small fee on every transaction is paid into a fund, and the fund provides accident cover, health insurance and eventually a pension to every registered worker, regardless of which app the worker uses.\n\nSuch schemes are not easy to run. They require accurate records of who has worked how much, cooperation from companies that compete fiercely with one another, and a government agency that can pay claims quickly. But the alternative — a large and growing workforce with no protection against illness, accidents or old age — would eventually impose its costs on the public anyway, through hospitals, welfare programmes and families stretched to breaking point.\n\nThe gig economy is neither a disaster nor a miracle. It is a new way of organising work, and like every such change in the past, it needs new rules. The question is not whether those rules should exist, but whether they can be designed to protect workers without destroying the flexibility that drew them in.",
+          "prompt": "Why does the author have reservations about simply declaring gig workers to be employees?",
+          "options": [
+            "It could take away the freedom many workers value and lead companies to hire fewer people or raise prices.",
+            "It is illegal under the present laws of every state.",
+            "Gig workers do not want any kind of social security.",
+            "Employees cannot work in cities.",
+            "Customers would refuse to rate employees."
+          ],
+          "answer": "A",
+          "explanation": "Para 4: 'Many workers value the freedom to work for two or three platforms at once, and rigid employment rules could push companies to hire fewer people or to raise prices until demand falls.'",
+          "steps": [
+            "Find 'declare gig workers employees' in para 4.",
+            "Next lines give two drawbacks: lost freedom; fewer hires / higher prices.",
+            "A combines both."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-04",
+          "topic": "advanced-rc",
+          "passage": "Every evening, as offices empty, a second workforce takes to the streets of Indian cities. Riders in bright jackets carry food and groceries, drivers ferry commuters, and technicians hurry from one home repair to the next. They are gig workers — people who find short tasks through a smartphone app and are paid for each task rather than for a month of work. Their number has grown quickly, and estimates suggest it could reach several crore within a decade.\n\nFor many, the appeal of gig work is genuine. It requires little formal education, pays from the first day, and allows people to choose when they log in. A college student can deliver food for three hours after class; a parent can work while the children are at school. In a country where millions of young people enter the labour market every year and formal jobs grow slowly, the platforms have absorbed workers who might otherwise have had no income at all.\n\nThe flexibility, however, cuts both ways. Because platforms describe their workers as 'partners' rather than employees, they are not obliged to provide the protections that come with a regular job — a minimum wage, paid leave, health insurance or a pension. Earnings depend on incentives that the platform can change overnight, and on ratings given by customers who may never know the worker's name. A rider who falls ill for a week earns nothing for that week; one who is injured on the road may lose months of income and face medical bills alone. Flexibility, in other words, can quietly become insecurity.\n\nSome argue that the answer is simply to declare gig workers employees. Yet that solution may be less helpful than it appears. Many workers value the freedom to work for two or three platforms at once, and rigid employment rules could push companies to hire fewer people or to raise prices until demand falls. The more promising path, which several states have begun to explore, is to build a social-security system that follows the worker rather than the employer. Under such a scheme, a small fee on every transaction is paid into a fund, and the fund provides accident cover, health insurance and eventually a pension to every registered worker, regardless of which app the worker uses.\n\nSuch schemes are not easy to run. They require accurate records of who has worked how much, cooperation from companies that compete fiercely with one another, and a government agency that can pay claims quickly. But the alternative — a large and growing workforce with no protection against illness, accidents or old age — would eventually impose its costs on the public anyway, through hospitals, welfare programmes and families stretched to breaking point.\n\nThe gig economy is neither a disaster nor a miracle. It is a new way of organising work, and like every such change in the past, it needs new rules. The question is not whether those rules should exist, but whether they can be designed to protect workers without destroying the flexibility that drew them in.",
+          "prompt": "Which of the following is NOT stated as a feature of the transaction-fee scheme described in the passage?",
+          "options": [
+            "It is funded by a small fee on every transaction.",
+            "It guarantees every registered worker a minimum monthly income.",
+            "It provides accident cover.",
+            "It covers workers whichever app they use.",
+            "It eventually provides a pension."
+          ],
+          "answer": "B",
+          "explanation": "Para 4 lists: a fee on every transaction, accident cover, health insurance, eventually a pension, 'regardless of which app'. A guaranteed minimum income is never mentioned.",
+          "steps": [
+            "List the scheme's features from para 4.",
+            "The other four features all appear there.",
+            "A guaranteed minimum monthly income does not → it is the answer."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-05",
+          "topic": "advanced-rc",
+          "passage": "Every evening, as offices empty, a second workforce takes to the streets of Indian cities. Riders in bright jackets carry food and groceries, drivers ferry commuters, and technicians hurry from one home repair to the next. They are gig workers — people who find short tasks through a smartphone app and are paid for each task rather than for a month of work. Their number has grown quickly, and estimates suggest it could reach several crore within a decade.\n\nFor many, the appeal of gig work is genuine. It requires little formal education, pays from the first day, and allows people to choose when they log in. A college student can deliver food for three hours after class; a parent can work while the children are at school. In a country where millions of young people enter the labour market every year and formal jobs grow slowly, the platforms have absorbed workers who might otherwise have had no income at all.\n\nThe flexibility, however, cuts both ways. Because platforms describe their workers as 'partners' rather than employees, they are not obliged to provide the protections that come with a regular job — a minimum wage, paid leave, health insurance or a pension. Earnings depend on incentives that the platform can change overnight, and on ratings given by customers who may never know the worker's name. A rider who falls ill for a week earns nothing for that week; one who is injured on the road may lose months of income and face medical bills alone. Flexibility, in other words, can quietly become insecurity.\n\nSome argue that the answer is simply to declare gig workers employees. Yet that solution may be less helpful than it appears. Many workers value the freedom to work for two or three platforms at once, and rigid employment rules could push companies to hire fewer people or to raise prices until demand falls. The more promising path, which several states have begun to explore, is to build a social-security system that follows the worker rather than the employer. Under such a scheme, a small fee on every transaction is paid into a fund, and the fund provides accident cover, health insurance and eventually a pension to every registered worker, regardless of which app the worker uses.\n\nSuch schemes are not easy to run. They require accurate records of who has worked how much, cooperation from companies that compete fiercely with one another, and a government agency that can pay claims quickly. But the alternative — a large and growing workforce with no protection against illness, accidents or old age — would eventually impose its costs on the public anyway, through hospitals, welfare programmes and families stretched to breaking point.\n\nThe gig economy is neither a disaster nor a miracle. It is a new way of organising work, and like every such change in the past, it needs new rules. The question is not whether those rules should exist, but whether they can be designed to protect workers without destroying the flexibility that drew them in.",
+          "prompt": "Which of the following can be inferred from the fifth paragraph?",
+          "options": [
+            "Social-security schemes for gig workers are easy and cheap to run.",
+            "Companies are eager to cooperate with each other on worker welfare.",
+            "Leaving gig workers unprotected would not avoid costs; society would end up bearing them in other ways.",
+            "Hospitals refuse to treat gig workers.",
+            "Families of gig workers are always wealthy enough to support them."
+          ],
+          "answer": "C",
+          "explanation": "Para 5 says the alternative to such schemes 'would eventually impose its costs on the public anyway, through hospitals, welfare programmes and families'. So doing nothing only shifts the costs.",
+          "steps": [
+            "Para 5: schemes are hard to run (rules out A, B).",
+            "'But the alternative … would impose its costs on the public anyway'.",
+            "Inference: costs are not avoided, only shifted → C."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-06",
+          "topic": "advanced-rc",
+          "passage": "When a fraudster tricks someone into transferring money, the stolen sum rarely stays in one place for long. Within minutes it is split into smaller amounts and passed through a chain of bank accounts before being withdrawn as cash or converted into cryptocurrency. The accounts in this chain are known as 'mule accounts', and they have become the plumbing of digital fraud.\n\nMule accounts are usually opened in the names of real people. Some are students or daily-wage workers who are offered a few thousand rupees to 'rent out' their account for a few weeks; they hand over their debit card, password and the SIM card linked to the account, often without understanding that they are helping to move stolen money. Others never agreed to anything at all: their identity documents were stolen or misused, and accounts were opened without their knowledge. In both cases, when the police finally trace the money, they find not the fraudster but a bewildered account holder.\n\nBanks are under growing pressure to detect these accounts early. In principle, the signs are visible. A dormant account that suddenly receives dozens of small credits from strangers and sends them onward within minutes behaves very differently from an ordinary savings account. Modern monitoring systems can flag such patterns, and some banks now use them to freeze suspicious transactions before the money disappears. The difficulty lies in balancing speed with fairness. Freeze too slowly and the money is gone; freeze too readily and genuine customers — a shopkeeper receiving many small UPI payments during a festival, for instance — find their accounts blocked without warning.\n\nCritics argue that banks have been too relaxed about opening accounts in the first place. In the race to bring every adult into the banking system, branches and agents were set ambitious targets, and checks on whether customers understood what they were signing up for were sometimes perfunctory. Financial inclusion was a worthy goal, and its achievements are real. But an account opened carelessly can become an instrument of fraud, and the cost then falls on the victims whose money flows through it.\n\nWhat would help? Better information-sharing among banks is one answer: a mule account rarely acts alone, and a suspicious pattern seen by one bank is often visible in pieces across several. Clear public warnings are another. Many people who rent out their accounts do not realise that doing so is a crime and that they can be prosecuted alongside the fraudster. Finally, victims need a faster way to report fraud, because every minute of delay allows the money to travel further down the chain.\n\nNone of these measures will end digital fraud. Fraudsters adapt quickly, and each new safeguard invites a new trick. But fraud runs on mule accounts the way a car runs on fuel. Make those accounts harder to find and quicker to freeze, and the business of fraud becomes far less profitable.",
+          "prompt": "According to the passage, a 'mule account' is:",
+          "options": [
+            "an account opened by the police to trap fraudsters",
+            "a dormant account that the bank has closed",
+            "an account used only for cryptocurrency trading",
+            "a bank account, usually in a real person's name, used to move stolen money along quickly",
+            "a joint account held by a shopkeeper and the bank"
+          ],
+          "answer": "D",
+          "explanation": "Para 1–2: stolen money is 'passed through a chain of bank accounts' known as mule accounts, which 'are usually opened in the names of real people'.",
+          "steps": [
+            "Para 1 defines the chain of accounts.",
+            "Para 2: opened in real people's names.",
+            "D combines both points."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-eng-07",
+          "topic": "advanced-rc",
+          "passage": "When a fraudster tricks someone into transferring money, the stolen sum rarely stays in one place for long. Within minutes it is split into smaller amounts and passed through a chain of bank accounts before being withdrawn as cash or converted into cryptocurrency. The accounts in this chain are known as 'mule accounts', and they have become the plumbing of digital fraud.\n\nMule accounts are usually opened in the names of real people. Some are students or daily-wage workers who are offered a few thousand rupees to 'rent out' their account for a few weeks; they hand over their debit card, password and the SIM card linked to the account, often without understanding that they are helping to move stolen money. Others never agreed to anything at all: their identity documents were stolen or misused, and accounts were opened without their knowledge. In both cases, when the police finally trace the money, they find not the fraudster but a bewildered account holder.\n\nBanks are under growing pressure to detect these accounts early. In principle, the signs are visible. A dormant account that suddenly receives dozens of small credits from strangers and sends them onward within minutes behaves very differently from an ordinary savings account. Modern monitoring systems can flag such patterns, and some banks now use them to freeze suspicious transactions before the money disappears. The difficulty lies in balancing speed with fairness. Freeze too slowly and the money is gone; freeze too readily and genuine customers — a shopkeeper receiving many small UPI payments during a festival, for instance — find their accounts blocked without warning.\n\nCritics argue that banks have been too relaxed about opening accounts in the first place. In the race to bring every adult into the banking system, branches and agents were set ambitious targets, and checks on whether customers understood what they were signing up for were sometimes perfunctory. Financial inclusion was a worthy goal, and its achievements are real. But an account opened carelessly can become an instrument of fraud, and the cost then falls on the victims whose money flows through it.\n\nWhat would help? Better information-sharing among banks is one answer: a mule account rarely acts alone, and a suspicious pattern seen by one bank is often visible in pieces across several. Clear public warnings are another. Many people who rent out their accounts do not realise that doing so is a crime and that they can be prosecuted alongside the fraudster. Finally, victims need a faster way to report fraud, because every minute of delay allows the money to travel further down the chain.\n\nNone of these measures will end digital fraud. Fraudsters adapt quickly, and each new safeguard invites a new trick. But fraud runs on mule accounts the way a car runs on fuel. Make those accounts harder to find and quicker to freeze, and the business of fraud becomes far less profitable.",
+          "prompt": "Why, according to the passage, is it difficult for banks to decide when to freeze a suspicious account?",
+          "options": [
+            "Freezing too slowly lets the money escape, while freezing too readily can block genuine customers.",
+            "Banks are not allowed to freeze any account.",
+            "Monitoring systems cannot detect any unusual patterns.",
+            "Fraudsters always use only one account.",
+            "Shopkeepers never receive UPI payments."
+          ],
+          "answer": "A",
+          "explanation": "Para 3: 'Freeze too slowly and the money is gone; freeze too readily and genuine customers … find their accounts blocked.'",
+          "steps": [
+            "Find 'The difficulty lies in balancing speed with fairness'.",
+            "The next sentence gives both sides.",
+            "A restates it."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-08",
+          "topic": "advanced-rc",
+          "passage": "When a fraudster tricks someone into transferring money, the stolen sum rarely stays in one place for long. Within minutes it is split into smaller amounts and passed through a chain of bank accounts before being withdrawn as cash or converted into cryptocurrency. The accounts in this chain are known as 'mule accounts', and they have become the plumbing of digital fraud.\n\nMule accounts are usually opened in the names of real people. Some are students or daily-wage workers who are offered a few thousand rupees to 'rent out' their account for a few weeks; they hand over their debit card, password and the SIM card linked to the account, often without understanding that they are helping to move stolen money. Others never agreed to anything at all: their identity documents were stolen or misused, and accounts were opened without their knowledge. In both cases, when the police finally trace the money, they find not the fraudster but a bewildered account holder.\n\nBanks are under growing pressure to detect these accounts early. In principle, the signs are visible. A dormant account that suddenly receives dozens of small credits from strangers and sends them onward within minutes behaves very differently from an ordinary savings account. Modern monitoring systems can flag such patterns, and some banks now use them to freeze suspicious transactions before the money disappears. The difficulty lies in balancing speed with fairness. Freeze too slowly and the money is gone; freeze too readily and genuine customers — a shopkeeper receiving many small UPI payments during a festival, for instance — find their accounts blocked without warning.\n\nCritics argue that banks have been too relaxed about opening accounts in the first place. In the race to bring every adult into the banking system, branches and agents were set ambitious targets, and checks on whether customers understood what they were signing up for were sometimes perfunctory. Financial inclusion was a worthy goal, and its achievements are real. But an account opened carelessly can become an instrument of fraud, and the cost then falls on the victims whose money flows through it.\n\nWhat would help? Better information-sharing among banks is one answer: a mule account rarely acts alone, and a suspicious pattern seen by one bank is often visible in pieces across several. Clear public warnings are another. Many people who rent out their accounts do not realise that doing so is a crime and that they can be prosecuted alongside the fraudster. Finally, victims need a faster way to report fraud, because every minute of delay allows the money to travel further down the chain.\n\nNone of these measures will end digital fraud. Fraudsters adapt quickly, and each new safeguard invites a new trick. But fraud runs on mule accounts the way a car runs on fuel. Make those accounts harder to find and quicker to freeze, and the business of fraud becomes far less profitable.",
+          "prompt": "Which of the following best describes the author's attitude towards the drive for financial inclusion?",
+          "options": [
+            "The author regards it as a complete failure.",
+            "The author thinks it should be reversed and accounts closed.",
+            "The author values its goal and achievements but feels that careless account opening created risks.",
+            "The author is unaware of its achievements.",
+            "The author believes it had no connection with fraud at all."
+          ],
+          "answer": "C",
+          "explanation": "'Financial inclusion was a worthy goal, and its achievements are real. But an account opened carelessly can become an instrument of fraud.' — praise plus a specific criticism.",
+          "steps": [
+            "'Worthy goal … achievements are real' → positive.",
+            "'But … opened carelessly … instrument of fraud' → concern.",
+            "Balanced view → C."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-09",
+          "topic": "advanced-rc",
+          "passage": "When a fraudster tricks someone into transferring money, the stolen sum rarely stays in one place for long. Within minutes it is split into smaller amounts and passed through a chain of bank accounts before being withdrawn as cash or converted into cryptocurrency. The accounts in this chain are known as 'mule accounts', and they have become the plumbing of digital fraud.\n\nMule accounts are usually opened in the names of real people. Some are students or daily-wage workers who are offered a few thousand rupees to 'rent out' their account for a few weeks; they hand over their debit card, password and the SIM card linked to the account, often without understanding that they are helping to move stolen money. Others never agreed to anything at all: their identity documents were stolen or misused, and accounts were opened without their knowledge. In both cases, when the police finally trace the money, they find not the fraudster but a bewildered account holder.\n\nBanks are under growing pressure to detect these accounts early. In principle, the signs are visible. A dormant account that suddenly receives dozens of small credits from strangers and sends them onward within minutes behaves very differently from an ordinary savings account. Modern monitoring systems can flag such patterns, and some banks now use them to freeze suspicious transactions before the money disappears. The difficulty lies in balancing speed with fairness. Freeze too slowly and the money is gone; freeze too readily and genuine customers — a shopkeeper receiving many small UPI payments during a festival, for instance — find their accounts blocked without warning.\n\nCritics argue that banks have been too relaxed about opening accounts in the first place. In the race to bring every adult into the banking system, branches and agents were set ambitious targets, and checks on whether customers understood what they were signing up for were sometimes perfunctory. Financial inclusion was a worthy goal, and its achievements are real. But an account opened carelessly can become an instrument of fraud, and the cost then falls on the victims whose money flows through it.\n\nWhat would help? Better information-sharing among banks is one answer: a mule account rarely acts alone, and a suspicious pattern seen by one bank is often visible in pieces across several. Clear public warnings are another. Many people who rent out their accounts do not realise that doing so is a crime and that they can be prosecuted alongside the fraudster. Finally, victims need a faster way to report fraud, because every minute of delay allows the money to travel further down the chain.\n\nNone of these measures will end digital fraud. Fraudsters adapt quickly, and each new safeguard invites a new trick. But fraud runs on mule accounts the way a car runs on fuel. Make those accounts harder to find and quicker to freeze, and the business of fraud becomes far less profitable.",
+          "prompt": "Which of the following is closest in meaning to 'perfunctory' as used in the passage?",
+          "options": [
+            "Extremely thorough",
+            "Done quickly as a formality, without real care",
+            "Illegal",
+            "Very expensive",
+            "Repeated many times"
+          ],
+          "answer": "B",
+          "explanation": "Branches had 'ambitious targets', so checks on customers' understanding were rushed — done only for form's sake. That is the meaning of 'perfunctory'.",
+          "steps": [
+            "Context: targets were ambitious → staff hurried.",
+            "The checks were therefore shallow.",
+            "Perfunctory = done as a routine, without care."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-10",
+          "topic": "advanced-rc",
+          "passage": "When a fraudster tricks someone into transferring money, the stolen sum rarely stays in one place for long. Within minutes it is split into smaller amounts and passed through a chain of bank accounts before being withdrawn as cash or converted into cryptocurrency. The accounts in this chain are known as 'mule accounts', and they have become the plumbing of digital fraud.\n\nMule accounts are usually opened in the names of real people. Some are students or daily-wage workers who are offered a few thousand rupees to 'rent out' their account for a few weeks; they hand over their debit card, password and the SIM card linked to the account, often without understanding that they are helping to move stolen money. Others never agreed to anything at all: their identity documents were stolen or misused, and accounts were opened without their knowledge. In both cases, when the police finally trace the money, they find not the fraudster but a bewildered account holder.\n\nBanks are under growing pressure to detect these accounts early. In principle, the signs are visible. A dormant account that suddenly receives dozens of small credits from strangers and sends them onward within minutes behaves very differently from an ordinary savings account. Modern monitoring systems can flag such patterns, and some banks now use them to freeze suspicious transactions before the money disappears. The difficulty lies in balancing speed with fairness. Freeze too slowly and the money is gone; freeze too readily and genuine customers — a shopkeeper receiving many small UPI payments during a festival, for instance — find their accounts blocked without warning.\n\nCritics argue that banks have been too relaxed about opening accounts in the first place. In the race to bring every adult into the banking system, branches and agents were set ambitious targets, and checks on whether customers understood what they were signing up for were sometimes perfunctory. Financial inclusion was a worthy goal, and its achievements are real. But an account opened carelessly can become an instrument of fraud, and the cost then falls on the victims whose money flows through it.\n\nWhat would help? Better information-sharing among banks is one answer: a mule account rarely acts alone, and a suspicious pattern seen by one bank is often visible in pieces across several. Clear public warnings are another. Many people who rent out their accounts do not realise that doing so is a crime and that they can be prosecuted alongside the fraudster. Finally, victims need a faster way to report fraud, because every minute of delay allows the money to travel further down the chain.\n\nNone of these measures will end digital fraud. Fraudsters adapt quickly, and each new safeguard invites a new trick. But fraud runs on mule accounts the way a car runs on fuel. Make those accounts harder to find and quicker to freeze, and the business of fraud becomes far less profitable.",
+          "prompt": "What does the author suggest by saying 'fraud runs on mule accounts the way a car runs on fuel'?",
+          "options": [
+            "Fraudsters mainly target car owners.",
+            "Fraud cannot be reduced by any measure.",
+            "Mule accounts are used only for fuel payments.",
+            "Fraud is a small problem compared with road accidents.",
+            "Mule accounts are essential to fraud, so making them harder to use would make fraud much less profitable."
+          ],
+          "answer": "E",
+          "explanation": "A car cannot run without fuel; fraud depends on mule accounts in the same way. The next sentence makes the point: harder-to-find accounts make fraud 'far less profitable'.",
+          "steps": [
+            "Analogy: fuel is essential to a car.",
+            "So mule accounts are essential to fraud.",
+            "Conclusion in the next line → E."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-11",
+          "topic": "sentence-connectors",
+          "prompt": "Choose the connector that best fills the blank.\n\nThe branch was short of staff on Monday; ______, customers had to wait for more than an hour.",
+          "options": [
+            "nevertheless",
+            "in contrast",
+            "consequently",
+            "likewise",
+            "otherwise"
+          ],
+          "answer": "C",
+          "explanation": "Shortage of staff caused the long wait → cause and effect → 'consequently'.",
+          "steps": [
+            "Idea 1 (cause): short of staff.",
+            "Idea 2 (effect): long wait.",
+            "Result connector: consequently."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-eng-12",
+          "topic": "sentence-connectors",
+          "prompt": "Read the two sentences and the three connectors given below. Which of the connectors can be used to begin (or join) a single sentence that combines both, without changing their meaning? (You may restructure the sentence.)\n\nSentence 1: The applicant had a steady income.\nSentence 2: The loan application was rejected because of an old default.\n\n(I) Although\n(II) In spite of having\n(III) Because",
+          "options": [
+            "Only I",
+            "Only II",
+            "Only I and II",
+            "Only II and III",
+            "All of these"
+          ],
+          "answer": "C",
+          "explanation": "Steady income but rejection → contrast. 'Although the applicant had a steady income, the loan application was rejected…' ✔. 'In spite of having a steady income, the applicant had the loan application rejected…' ✔. 'Because' wrongly makes the income the reason for rejection ✘.",
+          "steps": [
+            "Relation: contrast.",
+            "(I) Although + clause ✔.",
+            "(II) In spite of + -ing ✔ (restructure).",
+            "(III) Because ✘.",
+            "Only I and II."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-13",
+          "topic": "sentence-connectors",
+          "prompt": "Combine the two sentences into one, starting with 'Scarcely'. Which of the following is the correct combined sentence?\n\nSentence 1: The ATM was restocked.\nSentence 2: Almost immediately, it ran out of cash again.",
+          "options": [
+            "Scarcely had the ATM been restocked than it ran out of cash again.",
+            "Scarcely had the ATM been restocked when it ran out of cash again.",
+            "Scarcely the ATM had been restocked when it ran out of cash again.",
+            "Scarcely had the ATM restocked when it ran out of cash again.",
+            "Scarcely was the ATM been restocked when it ran out of cash again."
+          ],
+          "answer": "B",
+          "explanation": "Pattern: Scarcely + had + subject + V3 + when. The ATM is restocked by someone, so passive 'been restocked' is needed.",
+          "steps": [
+            "Scarcely pairs with 'when', so the 'than' option is wrong.",
+            "Inversion is needed: 'had the ATM', not 'the ATM had'.",
+            "Passive 'been restocked' is needed — the active form is wrong.",
+            "'was … been' is not English.",
+            "Only 'Scarcely had the ATM been restocked when…' follows the full pattern."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-14",
+          "topic": "sentence-connectors",
+          "prompt": "Choose the pair of connectors that best fills both blanks.\n\nThe bank will waive the penalty ______ the borrower repays the full amount by Friday; ______, legal action will begin next week.",
+          "options": [
+            "provided, otherwise",
+            "unless, otherwise",
+            "provided, therefore",
+            "although, otherwise",
+            "because, however"
+          ],
+          "answer": "A",
+          "explanation": "Penalty waived only if the borrower repays (condition → 'provided'); if not, legal action follows ('otherwise' = if not). 'Unless' would reverse the meaning.",
+          "steps": [
+            "Blank 1: condition for waiver → provided (that).",
+            "Blank 2: what happens if the condition fails → otherwise.",
+            "'unless' gives the opposite meaning ✘."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-15",
+          "topic": "sentence-connectors",
+          "prompt": "Read the two sentences and the three connectors given below. Which of the connectors can be used to begin (or join) a single sentence that combines both, without changing their meaning? (You may restructure the sentence.)\n\nSentence 1: The bank opened a branch in the remote valley.\nSentence 2: Villagers no longer had to travel to the district town.\n\n(I) Since\n(II) Ever since\n(III) Now that",
+          "options": [
+            "Only I",
+            "Only III",
+            "Only I and III",
+            "Only II and III",
+            "All of these"
+          ],
+          "answer": "E",
+          "explanation": "Opening the branch is the cause/starting point of not travelling. 'Since the bank opened a branch…, villagers no longer had to travel…' ✔. 'Ever since the bank opened a branch…, villagers have not had to travel…' ✔. 'Now that the bank has opened a branch…, villagers no longer have to travel…' ✔ — all three keep the meaning.",
+          "steps": [
+            "Relation: cause / starting point.",
+            "(I) Since = because ✔.",
+            "(II) Ever since = from that time on ✔ (tense adjusted).",
+            "(III) Now that = because now ✔ (tense adjusted).",
+            "All of these."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-16",
+          "topic": "phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nThe manager asked the clerk [that whether] the cash had been counted.",
+          "options": [
+            "if whether",
+            "whether",
+            "that if",
+            "weather",
+            "No replacement required"
+          ],
+          "answer": "B",
+          "explanation": "An indirect question uses 'whether' or 'if' alone. 'That whether' doubles the connector; 'weather' is a different word.",
+          "steps": [
+            "Indirect yes/no question → whether/if.",
+            "Do not add 'that'.",
+            "'whether' ✔."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-eng-17",
+          "topic": "phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nTen kilometres [are] a long distance to walk to the nearest bank.",
+          "options": [
+            "were",
+            "have been",
+            "being",
+            "is",
+            "No replacement required"
+          ],
+          "answer": "D",
+          "explanation": "A distance, amount of money or period of time is treated as one unit → singular verb: 'Ten kilometres is a long distance'.",
+          "steps": [
+            "'Ten kilometres' here = one distance.",
+            "Single unit → singular verb 'is'."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-18",
+          "topic": "phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nThe customer, [whom the manager believed] was innocent, was released after questioning.",
+          "options": [
+            "who the manager believed",
+            "whom the manager believe",
+            "which the manager believed",
+            "whose the manager believed",
+            "No replacement required"
+          ],
+          "answer": "A",
+          "explanation": "Remove 'the manager believed': '…the customer, who was innocent…'. The pronoun is the subject of 'was', so 'who', not 'whom'.",
+          "steps": [
+            "Drop the inserted clause 'the manager believed'.",
+            "'___ was innocent' needs a subject pronoun → who.",
+            "'which' is for things; 'whose' shows possession."
+          ],
+          "shortcut": "Cover the inserted 'he/she believed' part and test who/whom.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-19",
+          "topic": "phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nShe has been working at this branch [since] five years.",
+          "options": [
+            "from",
+            "during",
+            "for",
+            "till",
+            "No replacement required"
+          ],
+          "answer": "C",
+          "explanation": "'For' is used with a length of time (five years); 'since' with a starting point (since 2021).",
+          "steps": [
+            "'five years' = a period.",
+            "Period → for; point in time → since."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-eng-20",
+          "topic": "phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nThe new manager is known for being punctual, honest and [to work hard].",
+          "options": [
+            "works hard",
+            "hard-working",
+            "worked hard",
+            "to working hard",
+            "No replacement required"
+          ],
+          "answer": "B",
+          "explanation": "Items in a list must be parallel. 'Punctual' and 'honest' are adjectives, so the third item should be the adjective 'hard-working'.",
+          "steps": [
+            "List: punctual, honest, ___.",
+            "Both are adjectives after 'being'.",
+            "Adjective form → hard-working."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-21",
+          "topic": "phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nNot until the auditors pointed out the error [did the bank correct] its accounts.",
+          "options": [
+            "the bank corrected",
+            "the bank did correct",
+            "had the bank corrected",
+            "does the bank correct",
+            "No replacement required"
+          ],
+          "answer": "E",
+          "explanation": "'Not until …' at the start of a sentence needs inversion in the main clause: 'did the bank correct'. The past tense matches 'pointed out'. Already correct.",
+          "steps": [
+            "Negative opener 'Not until' → inversion.",
+            "Past time → did + subject + base verb.",
+            "'did the bank correct' ✔."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-22",
+          "topic": "odd-sentence-out",
+          "prompt": "Four of the following five sentences form a coherent paragraph. Identify the odd sentence that does NOT belong to the paragraph.\n\n(A) For years, residents of the hill village had to walk two hours to reach the nearest ATM.\n(B) Last month, a banking correspondent began visiting the village twice a week with a handheld device.\n(C) Villagers can now withdraw cash, check balances and deposit small sums without leaving home.\n(D) Hill villages are famous for their apple orchards and terraced fields.\n(E) Shopkeepers say that more cash now stays in the village, since people no longer spend it in town.",
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)",
+            "(E)"
+          ],
+          "answer": "D",
+          "explanation": "A → B → C → E tell how a banking correspondent brought banking to the village and its effect. (D) about orchards and fields is off-topic.",
+          "steps": [
+            "Theme: banking reaches a hill village.",
+            "A problem → B solution → C benefit → E effect on shops.",
+            "D → odd."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-eng-23",
+          "topic": "odd-sentence-out",
+          "prompt": "Four of the following five sentences form a coherent paragraph. Identify the odd sentence that does NOT belong to the paragraph.\n\n(A) The RBI is required to keep consumer price inflation at 4%, with a band of two percentage points on either side.\n(B) If inflation stays outside this band for three quarters in a row, the RBI must explain the failure to the government.\n(C) The report must state the reasons, the steps the RBI proposes to take, and how long it expects inflation to take to return to the band.\n(D) This system is meant to make the central bank accountable for keeping prices stable.\n(E) The RBI also manages the borrowing programme of the government.",
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)",
+            "(E)"
+          ],
+          "answer": "E",
+          "explanation": "A–B–C–D describe the inflation target and the accountability rule. (E) is another RBI function, unrelated to inflation targeting.",
+          "steps": [
+            "Theme: inflation targeting and accountability.",
+            "A target → B failure rule → C report contents → D purpose.",
+            "E (government borrowing) is a different RBI role → odd."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-24",
+          "topic": "odd-sentence-out",
+          "prompt": "Four of the following five sentences form a coherent paragraph. Identify the odd sentence that does NOT belong to the paragraph.\n\n(A) Mergers of public sector banks were meant to create fewer but stronger lenders.\n(B) Larger banks, it was argued, could fund big infrastructure projects that small banks could not.\n(C) Critics pointed out, however, that merging weak banks with strong ones might drag the strong ones down.\n(D) Combining different computer systems and work cultures also proved slower than expected.\n(E) Private banks have opened many new branches in semi-urban areas in recent years.",
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)",
+            "(E)"
+          ],
+          "answer": "E",
+          "explanation": "A–B–C–D discuss bank mergers: the aim, the argument for, the criticism and practical problems. (E) about private banks' branch expansion is off the theme.",
+          "steps": [
+            "Theme: public sector bank mergers.",
+            "A aim → B argument → C criticism ('however') → D another problem ('also').",
+            "E → odd."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-25",
+          "topic": "odd-sentence-out",
+          "prompt": "Read the paragraph and choose the sentence that best fills the blank (______) to complete it logically.\n\nMany people treat the 'minimum amount due' on a credit card statement as the bill. ______ As a result, a purchase of ₹20,000 can end up costing far more than its price if only the minimum is paid each month.",
+          "options": [
+            "Paying only the minimum keeps the card active but leaves the rest of the balance attracting interest at very high rates.",
+            "Credit cards were first introduced in India several decades ago.",
+            "Debit cards draw money directly from a savings account.",
+            "Paying the full amount on time ensures that no interest is charged.",
+            "Banks therefore never charge interest on unpaid credit card balances."
+          ],
+          "answer": "A",
+          "explanation": "The next sentence ('As a result … costing far more') needs a cause: interest on the unpaid balance. Only A gives it. E contradicts; D does not lead to higher cost.",
+          "steps": [
+            "After the blank: 'As a result' → the blank is the cause.",
+            "Cause of extra cost = high interest on the remaining balance.",
+            "A ✔."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-26",
+          "topic": "odd-sentence-out",
+          "prompt": "Read the paragraph and choose the sentence that best fills the blank (______) to complete it logically.\n\nA strong rupee is often seen as a sign of national strength. For importers and for Indians travelling abroad, it is certainly welcome. Exporters see it differently: when the rupee rises, their goods become more expensive for foreign buyers, and orders can shift to competitors in other countries. ______",
+          "options": [
+            "A strong rupee therefore benefits everyone in the economy equally.",
+            "Importers, too, suffer when the rupee rises.",
+            "The rupee has a long and interesting history.",
+            "Whether a strong rupee is good news, therefore, depends largely on which side of the trade one stands.",
+            "Exporters should therefore stop selling abroad altogether."
+          ],
+          "answer": "D",
+          "explanation": "The paragraph shows winners (importers, travellers) and losers (exporters). The conclusion must balance them — D. A and B contradict the passage; C is irrelevant; E is extreme.",
+          "steps": [
+            "Winners: importers, travellers. Losers: exporters.",
+            "Closing sentence should sum up both sides.",
+            "D ✔."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-27",
+          "topic": "match-the-columns",
+          "prompt": "Match the sentence parts in Column I with those in Column II to form grammatically correct and meaningful sentences. Choose the correct combination.\n\nColumn I\n(A) The cashier counted the notes twice\n(B) Unless the server is restored soon,\n(C) The number of complaints\n\nColumn II\n(D) has fallen since the new helpline was launched.\n(E) so that there would be no mistake.\n(F) customers will not be able to transfer money.",
+          "options": [
+            "A-D, B-E, C-F",
+            "A-E, B-F, C-D",
+            "A-D, B-F, C-E",
+            "A-F, B-D, C-E",
+            "A-F, B-E, C-D"
+          ],
+          "answer": "B",
+          "explanation": "A + E (purpose: so that there would be no mistake). B + F (unless-clause + main clause). C + D ('the number of' → singular 'has fallen').",
+          "steps": [
+            "A needs a purpose → E.",
+            "B needs a main clause → F.",
+            "'The number of …' → singular → D."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-eng-28",
+          "topic": "match-the-columns",
+          "prompt": "Match the sentence parts in Column I with those in Column II to form grammatically correct and meaningful sentences. Choose the correct combination.\n\nColumn I\n(A) The longer you delay filing the claim,\n(B) Customers were advised\n(C) It was not until the audit\n\nColumn II\n(D) to change their PINs every three months.\n(E) that the fraud came to light.\n(F) the harder it will be to get it approved.",
+          "options": [
+            "A-D, B-F, C-E",
+            "A-E, B-D, C-F",
+            "A-E, B-F, C-D",
+            "A-F, B-D, C-E",
+            "A-F, B-E, C-D"
+          ],
+          "answer": "D",
+          "explanation": "'The longer …, the harder …' (A-F). 'advised + to-infinitive' (B-D). 'It was not until … that …' (C-E).",
+          "steps": [
+            "The + comparative … the + comparative → A-F.",
+            "advised (someone) to … → B-D.",
+            "It was not until X that Y → C-E."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-29",
+          "topic": "match-the-columns",
+          "prompt": "Match the sentence parts in Column I with those in Column II to form grammatically correct and meaningful sentences. Choose the correct combination.\n\nColumn I\n(A) Each of the three branches\n(B) The CEO insisted that the report\n(C) Under no circumstances\n\nColumn II\n(D) has its own locker facility.\n(E) have their own locker facility.\n(F) be submitted before the board meeting.\n(G) should customers share their OTP with anyone.",
+          "options": [
+            "A-E, B-F, C-G",
+            "A-D, B-G, C-F",
+            "A-D, B-F, C-G",
+            "A-F, B-D, C-G",
+            "A-E, B-G, C-F"
+          ],
+          "answer": "C",
+          "explanation": "'Each of …' is singular → 'has its own' (D, not E). 'insisted that' + base verb 'be submitted' (F). 'Under no circumstances' at the start → inversion 'should customers share' (G).",
+          "steps": [
+            "Each → singular → A-D (E is a trap).",
+            "insist that + base verb → B-F.",
+            "Negative opener → inversion → C-G."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-30",
+          "topic": "match-the-columns",
+          "prompt": "Match the sentence parts in Column I with those in Column II to form grammatically correct and meaningful sentences. Choose the correct combination.\n\nColumn I\n(A) The new app is so simple\n(B) If the borrower had kept up the payments,\n(C) The bank as well as its customers\n\nColumn II\n(D) that even first-time users can open an account in minutes.\n(E) has benefited from the faster clearing system.\n(F) the loan would not have been recalled.",
+          "options": [
+            "A-D, B-F, C-E",
+            "A-D, B-E, C-F",
+            "A-E, B-F, C-D",
+            "A-F, B-D, C-E",
+            "A-F, B-E, C-D"
+          ],
+          "answer": "A",
+          "explanation": "'so simple … that …' (A-D). Past unreal condition + 'would not have been recalled' (B-F). 'The bank as well as its customers' → subject is 'the bank' (singular) → 'has benefited' (C-E).",
+          "steps": [
+            "so + adjective + that → A-D.",
+            "If + had + V3 → would have + V3 → B-F.",
+            "as well as does not change the subject → C-E."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-31",
+          "topic": "match-the-columns",
+          "prompt": "Match the sentence parts in Column I with those in Column II to form grammatically correct and meaningful sentences. Choose the correct combination.\n\nColumn I\n(A) Seldom have I seen\n(B) The figures for this quarter are better\n(C) Neither the inspector nor the clerks\n\nColumn II\n(D) than those for the last quarter.\n(E) than the last quarter.\n(F) such a long queue outside a bank.\n(G) were able to explain the missing entries.",
+          "options": [
+            "A-F, B-E, C-G",
+            "A-D, B-F, C-G",
+            "A-G, B-D, C-F",
+            "A-F, B-G, C-D",
+            "A-F, B-D, C-G"
+          ],
+          "answer": "E",
+          "explanation": "'Seldom have I seen' + object 'such a long queue' (F). Figures compared with figures → 'than those for the last quarter' (D, not E). 'Neither … nor the clerks' → nearer subject plural → 'were able' (G).",
+          "steps": [
+            "Seldom have I seen + object → A-F.",
+            "Compare like with like → B-D (E is a trap).",
+            "Neither … nor → verb follows 'clerks' → C-G."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-32",
+          "topic": "word-usage",
+          "prompt": "In which of the following sentences is the word 'lapse' used INCORRECTLY or inappropriately? If it is used correctly in all of them, choose 'All are correct'.",
+          "options": [
+            "Her insurance policy lapsed because she stopped paying the premium.",
+            "A momentary lapse in concentration caused the accident.",
+            "After a lapse of ten years, the two friends met again.",
+            "The bank lapsed the interest into the account every quarter.",
+            "All are correct"
+          ],
+          "answer": "D",
+          "explanation": "Lapse = end because of not being renewed (A), a small failure (B), or a passing of time (C). It cannot mean 'credit' — D should say 'credited the interest to the account'.",
+          "steps": [
+            "A: policy lapsed ✔.",
+            "B: lapse in concentration ✔.",
+            "C: lapse of ten years ✔.",
+            "D: 'lapsed the interest' ✘ → credited."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-33",
+          "topic": "word-usage",
+          "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\nThe new branch was ______ by the chief minister, who ______ the bank's efforts to reach remote areas.",
+          "options": [
+            "inaugurated, praised",
+            "inaugurated, prized",
+            "inaugurating, praised",
+            "closed, praised",
+            "inaugurate, praised"
+          ],
+          "answer": "A",
+          "explanation": "A new branch is 'inaugurated' (opened formally; passive 'was inaugurated'). Efforts are 'praised'. 'Prized' means valued as a possession; 'closed' contradicts 'new branch'.",
+          "steps": [
+            "Blank 1: was + V3 → inaugurated.",
+            "Blank 2: speak well of → praised.",
+            "A ✔."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-eng-34",
+          "topic": "word-usage",
+          "prompt": "Choose the ONE word that can fill all three blanks correctly.\n\n(i) You can ______ up to ₹50,000 a day from your account at the ATM.\n(ii) The hard-fought match ended in a ______.\n(iii) The free health camp managed to ______ a large crowd.",
+          "options": [
+            "withdraw",
+            "tie",
+            "draw",
+            "attract",
+            "pull"
+          ],
+          "answer": "C",
+          "explanation": "draw money (i), a draw = a match with no winner (ii), draw a crowd (iii). 'Withdraw' fits only (i), 'tie' only (ii), 'attract' and 'pull' only (iii).",
+          "steps": [
+            "(i) draw/withdraw money.",
+            "(ii) ended in a draw/tie.",
+            "(iii) draw/attract a crowd.",
+            "Only 'draw' fits all three."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-35",
+          "topic": "word-usage",
+          "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\nThe auditors found ______ evidence to suggest that the losses had been deliberately ______.",
+          "options": [
+            "any, concealed",
+            "no, conceited",
+            "none, concealed",
+            "no, concealing",
+            "no, concealed"
+          ],
+          "answer": "E",
+          "explanation": "'Found no evidence' (affirmative 'found any' is wrong; 'none' cannot come before a noun). Losses 'had been concealed' (hidden) — passive needs the past participle. 'Conceited' means proud.",
+          "steps": [
+            "Blank 1: determiner before a noun in an affirmative sentence → no.",
+            "Blank 2: had been + V3 → concealed.",
+            "no, concealed ✔."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-36",
+          "topic": "word-usage",
+          "prompt": "Choose the ONE word that can fill all three blanks correctly.\n\n(i) Government bond ______s rose sharply after the inflation data was released.\n(ii) The new seeds ______ almost twice as much rice per acre.\n(iii) After weeks of talks, the management finally had to ______ to the union's demands.",
+          "options": [
+            "return",
+            "yield",
+            "produce",
+            "give",
+            "surrender"
+          ],
+          "answer": "B",
+          "explanation": "bond yields (i), seeds yield rice (ii), yield to demands = give in (iii). 'Return' fits only (i), 'produce' only (ii); 'give' and 'surrender' do not fit (i).",
+          "steps": [
+            "(i) bond yields — a finance term.",
+            "(ii) yield = produce a crop.",
+            "(iii) yield to = give way.",
+            "Only 'yield' fits all three."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-eng-37",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Many of them, for instance, trade on tips from social media, with little idea of what the companies they buy actually do.\n(B) Today, the same purchase takes a few seconds on a phone.\n(C) Investor education, therefore, must keep pace with the technology that has made investing so easy.\n(D) Not long ago, buying a share meant filling in forms, signing a stack of papers and waiting days for a certificate to arrive by post.\n(E) Yet ease of access has not always been matched by understanding among the newcomers.\n(F) This convenience has brought millions of new investors into the market, most of them under thirty.",
+          "prompt": "Which of the following should be the FIRST sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "D",
+          "explanation": "(D) 'Not long ago…' introduces the old way of buying shares and has no word pointing back. Correct order: D → B → F → E → A → C.",
+          "steps": [
+            "(D) 'Not long ago…' sets the scene and points back to nothing → first.",
+            "(B) 'Today, the same purchase' contrasts with the slow process in (D) → D–B.",
+            "(F) 'This convenience' = buying in seconds (B) → B–F.",
+            "(E) 'Yet ease of access…' turns from the benefit to a problem → F–E.",
+            "(A) 'Many of them, for instance' gives an example of the newcomers' poor understanding in (E) → E–A.",
+            "(C) 'therefore' draws the conclusion → last.",
+            "Correct order: D → B → F → E → A → C."
+          ],
+          "shortcut": "Sentences with 'this', 'them', 'yet', 'therefore' cannot open the paragraph.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-eng-38",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Many of them, for instance, trade on tips from social media, with little idea of what the companies they buy actually do.\n(B) Today, the same purchase takes a few seconds on a phone.\n(C) Investor education, therefore, must keep pace with the technology that has made investing so easy.\n(D) Not long ago, buying a share meant filling in forms, signing a stack of papers and waiting days for a certificate to arrive by post.\n(E) Yet ease of access has not always been matched by understanding among the newcomers.\n(F) This convenience has brought millions of new investors into the market, most of them under thirty.",
+          "prompt": "Which of the following should be the THIRD sentence after rearrangement?",
+          "options": [
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answer": "E",
+          "explanation": "After the old way (D) and the new way (B), (F) 'This convenience…' follows. Correct order: D → B → F → E → A → C.",
+          "steps": [
+            "(D) 'Not long ago…' sets the scene and points back to nothing → first.",
+            "(B) 'Today, the same purchase' contrasts with the slow process in (D) → D–B.",
+            "(F) 'This convenience' = buying in seconds (B) → B–F.",
+            "(E) 'Yet ease of access…' turns from the benefit to a problem → F–E.",
+            "(A) 'Many of them, for instance' gives an example of the newcomers' poor understanding in (E) → E–A.",
+            "(C) 'therefore' draws the conclusion → last.",
+            "Correct order: D → B → F → E → A → C."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-39",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Many of them, for instance, trade on tips from social media, with little idea of what the companies they buy actually do.\n(B) Today, the same purchase takes a few seconds on a phone.\n(C) Investor education, therefore, must keep pace with the technology that has made investing so easy.\n(D) Not long ago, buying a share meant filling in forms, signing a stack of papers and waiting days for a certificate to arrive by post.\n(E) Yet ease of access has not always been matched by understanding among the newcomers.\n(F) This convenience has brought millions of new investors into the market, most of them under thirty.",
+          "prompt": "Which of the following should be the LAST (SIXTH) sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "F"
+          ],
+          "answer": "C",
+          "explanation": "(C) begins with the conclusion word 'therefore' and recommends investor education. Correct order: D → B → F → E → A → C.",
+          "steps": [
+            "(D) 'Not long ago…' sets the scene and points back to nothing → first.",
+            "(B) 'Today, the same purchase' contrasts with the slow process in (D) → D–B.",
+            "(F) 'This convenience' = buying in seconds (B) → B–F.",
+            "(E) 'Yet ease of access…' turns from the benefit to a problem → F–E.",
+            "(A) 'Many of them, for instance' gives an example of the newcomers' poor understanding in (E) → E–A.",
+            "(C) 'therefore' draws the conclusion → last.",
+            "Correct order: D → B → F → E → A → C."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-eng-40",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Many of them, for instance, trade on tips from social media, with little idea of what the companies they buy actually do.\n(B) Today, the same purchase takes a few seconds on a phone.\n(C) Investor education, therefore, must keep pace with the technology that has made investing so easy.\n(D) Not long ago, buying a share meant filling in forms, signing a stack of papers and waiting days for a certificate to arrive by post.\n(E) Yet ease of access has not always been matched by understanding among the newcomers.\n(F) This convenience has brought millions of new investors into the market, most of them under thirty.",
+          "prompt": "Which sentence comes immediately AFTER sentence (E)?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F"
+          ],
+          "answer": "A",
+          "explanation": "(E) claims newcomers lack understanding; (A) 'Many of them, for instance…' gives the example. Correct order: D → B → F → E → A → C.",
+          "steps": [
+            "(D) 'Not long ago…' sets the scene and points back to nothing → first.",
+            "(B) 'Today, the same purchase' contrasts with the slow process in (D) → D–B.",
+            "(F) 'This convenience' = buying in seconds (B) → B–F.",
+            "(E) 'Yet ease of access…' turns from the benefit to a problem → F–E.",
+            "(A) 'Many of them, for instance' gives an example of the newcomers' poor understanding in (E) → E–A.",
+            "(C) 'therefore' draws the conclusion → last.",
+            "Correct order: D → B → F → E → A → C."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "mains-m2-eng-01",
+          "topic": "advanced-rc",
+          "passage": "In much of northern India, the water that grows the nation's wheat and rice is being drawn from an account that is steadily running dry. That account is groundwater. Over the past half-century, cheap electricity and affordable pumps allowed farmers to tap aquifers that had taken thousands of years to fill. The result was a remarkable rise in harvests — and an equally remarkable fall in water tables, which in some districts now drop by more than a metre every year.\n\nThe economics of the situation are perverse. In several states, electricity for farm pumps is free or heavily subsidised, and it is often billed at a flat rate rather than by the amount used. A farmer who pumps for twelve hours pays no more than one who pumps for two. Not surprisingly, water is used as if it were unlimited. Crops that need a great deal of water, such as paddy and sugarcane, are grown in regions where rainfall alone could never support them, because the true cost of the water never appears in the farmer's accounts.\n\nIt would be easy to blame farmers, but that would be unfair. They respond sensibly to the prices and policies in front of them. Government procurement at assured prices makes rice and wheat far less risky to grow than pulses or millets, whose prices swing widely. A farmer who switched to a less thirsty crop would save water for the whole village but would carry the full risk of a poor price alone. Individual restraint, in such a system, is a sacrifice with no reward.\n\nProposals to charge farmers for electricity by the unit have been made many times and dropped almost as often, because they are politically explosive. A more workable approach may be to change what farmers are paid for rather than what they are charged. Some states have experimented with paying farmers a fixed amount for every unit of electricity they do not use, keeping the existing free allowance but rewarding savings. Others offer assured purchase of millets and pulses, or a cash incentive per acre for shifting away from paddy. Early results are mixed but encouraging: where the reward was clear and paid on time, many farmers changed their behaviour.\n\nTechnology can help too. Drip irrigation and sprinklers can cut water use sharply for many crops, and soil-moisture sensors can tell a farmer when watering is truly needed. But technology is not a substitute for incentives. A farmer given a drip system while electricity remains free may simply irrigate a larger area, leaving the total amount of water pumped unchanged.\n\nThe aquifers will not announce the day they run dry. Wells will simply have to go deeper, pumps will grow more expensive, and in some places the water will become too salty to use. By then, the choices will be far harsher than the ones available today.",
+          "prompt": "Why does the author describe the economics of groundwater use as 'perverse'?",
+          "options": [
+            "Because farmers deliberately waste water to harm their neighbours.",
+            "Because electricity in rural areas is more expensive than in cities.",
+            "Because free or flat-rate electricity gives farmers no reason to save water, so it is used as if it were unlimited.",
+            "Because the government forbids farmers from growing paddy.",
+            "Because water tables are rising too quickly in northern India."
+          ],
+          "answer": "C",
+          "explanation": "Para 2: power is free or billed at a flat rate, so 'a farmer who pumps for twelve hours pays no more than one who pumps for two' and 'water is used as if it were unlimited'. The system rewards overuse — that is why it is 'perverse'.",
+          "steps": [
+            "'Perverse' = working against the desired result.",
+            "Flat/free power → no extra cost for extra pumping.",
+            "So water is overused → C."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-02",
+          "topic": "advanced-rc",
+          "passage": "In much of northern India, the water that grows the nation's wheat and rice is being drawn from an account that is steadily running dry. That account is groundwater. Over the past half-century, cheap electricity and affordable pumps allowed farmers to tap aquifers that had taken thousands of years to fill. The result was a remarkable rise in harvests — and an equally remarkable fall in water tables, which in some districts now drop by more than a metre every year.\n\nThe economics of the situation are perverse. In several states, electricity for farm pumps is free or heavily subsidised, and it is often billed at a flat rate rather than by the amount used. A farmer who pumps for twelve hours pays no more than one who pumps for two. Not surprisingly, water is used as if it were unlimited. Crops that need a great deal of water, such as paddy and sugarcane, are grown in regions where rainfall alone could never support them, because the true cost of the water never appears in the farmer's accounts.\n\nIt would be easy to blame farmers, but that would be unfair. They respond sensibly to the prices and policies in front of them. Government procurement at assured prices makes rice and wheat far less risky to grow than pulses or millets, whose prices swing widely. A farmer who switched to a less thirsty crop would save water for the whole village but would carry the full risk of a poor price alone. Individual restraint, in such a system, is a sacrifice with no reward.\n\nProposals to charge farmers for electricity by the unit have been made many times and dropped almost as often, because they are politically explosive. A more workable approach may be to change what farmers are paid for rather than what they are charged. Some states have experimented with paying farmers a fixed amount for every unit of electricity they do not use, keeping the existing free allowance but rewarding savings. Others offer assured purchase of millets and pulses, or a cash incentive per acre for shifting away from paddy. Early results are mixed but encouraging: where the reward was clear and paid on time, many farmers changed their behaviour.\n\nTechnology can help too. Drip irrigation and sprinklers can cut water use sharply for many crops, and soil-moisture sensors can tell a farmer when watering is truly needed. But technology is not a substitute for incentives. A farmer given a drip system while electricity remains free may simply irrigate a larger area, leaving the total amount of water pumped unchanged.\n\nThe aquifers will not announce the day they run dry. Wells will simply have to go deeper, pumps will grow more expensive, and in some places the water will become too salty to use. By then, the choices will be far harsher than the ones available today.",
+          "prompt": "What is the author's view about blaming farmers for falling water tables?",
+          "options": [
+            "It would be unfair, since farmers are responding sensibly to the prices and policies they face.",
+            "Farmers are fully to blame and should be fined.",
+            "Farmers do not know that groundwater is falling.",
+            "Only farmers who grow millets are to blame.",
+            "Blaming farmers is the quickest way to solve the problem."
+          ],
+          "answer": "A",
+          "explanation": "Para 3 opens: 'It would be easy to blame farmers, but that would be unfair. They respond sensibly to the prices and policies in front of them.'",
+          "steps": [
+            "Find 'blame farmers' — para 3.",
+            "Author: 'that would be unfair'.",
+            "Reason: they respond sensibly to prices and policies → A."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-eng-03",
+          "topic": "advanced-rc",
+          "passage": "In much of northern India, the water that grows the nation's wheat and rice is being drawn from an account that is steadily running dry. That account is groundwater. Over the past half-century, cheap electricity and affordable pumps allowed farmers to tap aquifers that had taken thousands of years to fill. The result was a remarkable rise in harvests — and an equally remarkable fall in water tables, which in some districts now drop by more than a metre every year.\n\nThe economics of the situation are perverse. In several states, electricity for farm pumps is free or heavily subsidised, and it is often billed at a flat rate rather than by the amount used. A farmer who pumps for twelve hours pays no more than one who pumps for two. Not surprisingly, water is used as if it were unlimited. Crops that need a great deal of water, such as paddy and sugarcane, are grown in regions where rainfall alone could never support them, because the true cost of the water never appears in the farmer's accounts.\n\nIt would be easy to blame farmers, but that would be unfair. They respond sensibly to the prices and policies in front of them. Government procurement at assured prices makes rice and wheat far less risky to grow than pulses or millets, whose prices swing widely. A farmer who switched to a less thirsty crop would save water for the whole village but would carry the full risk of a poor price alone. Individual restraint, in such a system, is a sacrifice with no reward.\n\nProposals to charge farmers for electricity by the unit have been made many times and dropped almost as often, because they are politically explosive. A more workable approach may be to change what farmers are paid for rather than what they are charged. Some states have experimented with paying farmers a fixed amount for every unit of electricity they do not use, keeping the existing free allowance but rewarding savings. Others offer assured purchase of millets and pulses, or a cash incentive per acre for shifting away from paddy. Early results are mixed but encouraging: where the reward was clear and paid on time, many farmers changed their behaviour.\n\nTechnology can help too. Drip irrigation and sprinklers can cut water use sharply for many crops, and soil-moisture sensors can tell a farmer when watering is truly needed. But technology is not a substitute for incentives. A farmer given a drip system while electricity remains free may simply irrigate a larger area, leaving the total amount of water pumped unchanged.\n\nThe aquifers will not announce the day they run dry. Wells will simply have to go deeper, pumps will grow more expensive, and in some places the water will become too salty to use. By then, the choices will be far harsher than the ones available today.",
+          "prompt": "What does the author mean by 'Individual restraint, in such a system, is a sacrifice with no reward'?",
+          "options": [
+            "Farmers who save water are punished by the government.",
+            "Saving water has no effect at all on water tables.",
+            "Farmers are not allowed to change their crops.",
+            "A farmer who saves water bears the cost alone while the benefit is shared by everyone, so there is little reason to do it.",
+            "Restraint is rewarded only in years of good rainfall."
+          ],
+          "answer": "D",
+          "explanation": "The previous sentence explains it: switching to a less thirsty crop 'would save water for the whole village but would carry the full risk of a poor price alone'. Costs are private; benefits are shared.",
+          "steps": [
+            "Read the sentence before: water saved for the whole village; price risk borne alone.",
+            "So restraint costs the individual, benefits everyone.",
+            "D captures this."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-eng-04",
+          "topic": "advanced-rc",
+          "passage": "In much of northern India, the water that grows the nation's wheat and rice is being drawn from an account that is steadily running dry. That account is groundwater. Over the past half-century, cheap electricity and affordable pumps allowed farmers to tap aquifers that had taken thousands of years to fill. The result was a remarkable rise in harvests — and an equally remarkable fall in water tables, which in some districts now drop by more than a metre every year.\n\nThe economics of the situation are perverse. In several states, electricity for farm pumps is free or heavily subsidised, and it is often billed at a flat rate rather than by the amount used. A farmer who pumps for twelve hours pays no more than one who pumps for two. Not surprisingly, water is used as if it were unlimited. Crops that need a great deal of water, such as paddy and sugarcane, are grown in regions where rainfall alone could never support them, because the true cost of the water never appears in the farmer's accounts.\n\nIt would be easy to blame farmers, but that would be unfair. They respond sensibly to the prices and policies in front of them. Government procurement at assured prices makes rice and wheat far less risky to grow than pulses or millets, whose prices swing widely. A farmer who switched to a less thirsty crop would save water for the whole village but would carry the full risk of a poor price alone. Individual restraint, in such a system, is a sacrifice with no reward.\n\nProposals to charge farmers for electricity by the unit have been made many times and dropped almost as often, because they are politically explosive. A more workable approach may be to change what farmers are paid for rather than what they are charged. Some states have experimented with paying farmers a fixed amount for every unit of electricity they do not use, keeping the existing free allowance but rewarding savings. Others offer assured purchase of millets and pulses, or a cash incentive per acre for shifting away from paddy. Early results are mixed but encouraging: where the reward was clear and paid on time, many farmers changed their behaviour.\n\nTechnology can help too. Drip irrigation and sprinklers can cut water use sharply for many crops, and soil-moisture sensors can tell a farmer when watering is truly needed. But technology is not a substitute for incentives. A farmer given a drip system while electricity remains free may simply irrigate a larger area, leaving the total amount of water pumped unchanged.\n\nThe aquifers will not announce the day they run dry. Wells will simply have to go deeper, pumps will grow more expensive, and in some places the water will become too salty to use. By then, the choices will be far harsher than the ones available today.",
+          "prompt": "Which of the following is NOT mentioned in the passage as a step taken or proposed to reduce groundwater use?",
+          "options": [
+            "Paying farmers for every unit of electricity they do not use",
+            "Banning the cultivation of paddy in water-scarce districts",
+            "Assured purchase of millets and pulses",
+            "A cash incentive per acre for shifting away from paddy",
+            "Charging farmers for electricity by the unit"
+          ],
+          "answer": "B",
+          "explanation": "Para 4 mentions charging by the unit (proposed, often dropped), payment for unused electricity, assured purchase of millets and pulses, and a per-acre incentive. A ban on paddy is never mentioned.",
+          "steps": [
+            "List measures in para 4.",
+            "A, C, D, E all appear.",
+            "A ban on paddy does not → B."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-05",
+          "topic": "advanced-rc",
+          "passage": "In much of northern India, the water that grows the nation's wheat and rice is being drawn from an account that is steadily running dry. That account is groundwater. Over the past half-century, cheap electricity and affordable pumps allowed farmers to tap aquifers that had taken thousands of years to fill. The result was a remarkable rise in harvests — and an equally remarkable fall in water tables, which in some districts now drop by more than a metre every year.\n\nThe economics of the situation are perverse. In several states, electricity for farm pumps is free or heavily subsidised, and it is often billed at a flat rate rather than by the amount used. A farmer who pumps for twelve hours pays no more than one who pumps for two. Not surprisingly, water is used as if it were unlimited. Crops that need a great deal of water, such as paddy and sugarcane, are grown in regions where rainfall alone could never support them, because the true cost of the water never appears in the farmer's accounts.\n\nIt would be easy to blame farmers, but that would be unfair. They respond sensibly to the prices and policies in front of them. Government procurement at assured prices makes rice and wheat far less risky to grow than pulses or millets, whose prices swing widely. A farmer who switched to a less thirsty crop would save water for the whole village but would carry the full risk of a poor price alone. Individual restraint, in such a system, is a sacrifice with no reward.\n\nProposals to charge farmers for electricity by the unit have been made many times and dropped almost as often, because they are politically explosive. A more workable approach may be to change what farmers are paid for rather than what they are charged. Some states have experimented with paying farmers a fixed amount for every unit of electricity they do not use, keeping the existing free allowance but rewarding savings. Others offer assured purchase of millets and pulses, or a cash incentive per acre for shifting away from paddy. Early results are mixed but encouraging: where the reward was clear and paid on time, many farmers changed their behaviour.\n\nTechnology can help too. Drip irrigation and sprinklers can cut water use sharply for many crops, and soil-moisture sensors can tell a farmer when watering is truly needed. But technology is not a substitute for incentives. A farmer given a drip system while electricity remains free may simply irrigate a larger area, leaving the total amount of water pumped unchanged.\n\nThe aquifers will not announce the day they run dry. Wells will simply have to go deeper, pumps will grow more expensive, and in some places the water will become too salty to use. By then, the choices will be far harsher than the ones available today.",
+          "prompt": "Which of the following, if true, would most WEAKEN the author's claim that technology is not a substitute for incentives?",
+          "options": [
+            "Drip systems are expensive for small farmers to buy.",
+            "Soil-moisture sensors are not yet widely available.",
+            "Farmers who received drip systems often irrigated larger areas.",
+            "In districts where farmers received drip systems while electricity stayed free, the total groundwater pumped fell sharply and stayed low.",
+            "Electricity for farm pumps remains free in several states."
+          ],
+          "answer": "D",
+          "explanation": "The author claims drip systems with free power may not reduce total pumping. Evidence that total pumping fell sharply even with free power directly contradicts this. C supports the author; A, B, E are irrelevant to the claim.",
+          "steps": [
+            "Claim: technology alone (with free power) won't cut total water use.",
+            "Weakener: technology alone DID cut total use.",
+            "D ✔; C actually strengthens the claim."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-eng-06",
+          "topic": "advanced-rc",
+          "passage": "For generations, the typical Indian household kept its savings in three places: gold, land and the local bank. A fixed deposit was the very symbol of prudence — safe, simple and backed by the trust that people placed in their bank. That picture is changing faster than many expected. In recent years, a growing share of household savings has flowed into mutual funds and shares, much of it through monthly investment plans that let a salaried worker invest as little as a few hundred rupees at a time.\n\nThere are good reasons to welcome this shift. Over long periods, shares have usually earned more than deposits, and a population that invests in companies shares directly in the country's growth. Money that once sat in bank deposits now funds businesses through the stock and bond markets, reducing their dependence on bank loans. For an economy that needs huge investment in roads, factories and power, a deep pool of domestic savings in the markets is a valuable asset.\n\nFor banks, however, the change poses an awkward problem. Deposits are the raw material of lending. When savers move money to the markets, banks must either compete harder for the deposits that remain — by paying higher interest — or borrow from more expensive sources. Either way, the cost of their funds rises. If they cannot pass that cost on to borrowers, their margins shrink; if they can, loans become dearer for everyone. In recent years, loan growth at several banks has run well ahead of deposit growth, and the gap has had to be filled somehow.\n\nThere is also a question of whether new investors understand the risks they are taking. A long rise in share prices can create the impression that markets only go up. Many first-time investors have never lived through a serious fall, and some have moved money that they may need within a year or two — for a wedding, a child's fees or a medical emergency — into investments that can lose a fifth of their value in a bad month. A deposit protects the amount saved; a mutual fund does not, and that difference is easy to forget when prices are rising.\n\nNone of this means households should return to the old habit of keeping everything in deposits. The point is rather that each kind of saving has a job. Money needed soon, or money that the household cannot afford to lose, belongs in safe instruments. Money that can be left untouched for many years can reasonably seek higher returns in the markets. Banks, for their part, will need to work harder for deposits, perhaps by offering better products and service instead of assuming that savers have nowhere else to go.\n\nThe shift in savings is, in the end, a sign of a maturing financial system. But maturity brings responsibility — for investors to understand what they own, and for banks to earn the loyalty they once took for granted.",
+          "prompt": "Which of the following best expresses the central theme of the passage?",
+          "options": [
+            "Household savings are moving from deposits to markets — a broadly healthy change that brings challenges for banks and risks for inexperienced investors.",
+            "Households should put all their savings back into fixed deposits.",
+            "Mutual funds are always safer than bank deposits.",
+            "Banks have no need to worry about where household savings go.",
+            "Gold and land are the best forms of saving for every household."
+          ],
+          "answer": "A",
+          "explanation": "The passage welcomes the shift (para 2), explains the problem for banks (para 3), warns about investor risk (para 4) and advises matching savings to needs (para 5). Only A covers all of this.",
+          "steps": [
+            "Para 2: good reasons to welcome the shift.",
+            "Para 3: problem for banks. Para 4: risks for new investors.",
+            "A covers the whole passage; others are extreme or contradicted."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-eng-07",
+          "topic": "advanced-rc",
+          "passage": "For generations, the typical Indian household kept its savings in three places: gold, land and the local bank. A fixed deposit was the very symbol of prudence — safe, simple and backed by the trust that people placed in their bank. That picture is changing faster than many expected. In recent years, a growing share of household savings has flowed into mutual funds and shares, much of it through monthly investment plans that let a salaried worker invest as little as a few hundred rupees at a time.\n\nThere are good reasons to welcome this shift. Over long periods, shares have usually earned more than deposits, and a population that invests in companies shares directly in the country's growth. Money that once sat in bank deposits now funds businesses through the stock and bond markets, reducing their dependence on bank loans. For an economy that needs huge investment in roads, factories and power, a deep pool of domestic savings in the markets is a valuable asset.\n\nFor banks, however, the change poses an awkward problem. Deposits are the raw material of lending. When savers move money to the markets, banks must either compete harder for the deposits that remain — by paying higher interest — or borrow from more expensive sources. Either way, the cost of their funds rises. If they cannot pass that cost on to borrowers, their margins shrink; if they can, loans become dearer for everyone. In recent years, loan growth at several banks has run well ahead of deposit growth, and the gap has had to be filled somehow.\n\nThere is also a question of whether new investors understand the risks they are taking. A long rise in share prices can create the impression that markets only go up. Many first-time investors have never lived through a serious fall, and some have moved money that they may need within a year or two — for a wedding, a child's fees or a medical emergency — into investments that can lose a fifth of their value in a bad month. A deposit protects the amount saved; a mutual fund does not, and that difference is easy to forget when prices are rising.\n\nNone of this means households should return to the old habit of keeping everything in deposits. The point is rather that each kind of saving has a job. Money needed soon, or money that the household cannot afford to lose, belongs in safe instruments. Money that can be left untouched for many years can reasonably seek higher returns in the markets. Banks, for their part, will need to work harder for deposits, perhaps by offering better products and service instead of assuming that savers have nowhere else to go.\n\nThe shift in savings is, in the end, a sign of a maturing financial system. But maturity brings responsibility — for investors to understand what they own, and for banks to earn the loyalty they once took for granted.",
+          "prompt": "According to the passage, how does the shift of savings to the markets affect banks?",
+          "options": [
+            "It lowers their cost of funds because deposits become cheaper.",
+            "It forces them to stop lending altogether.",
+            "It makes their loans cheaper for every borrower.",
+            "It raises their cost of funds, because they must compete harder for deposits or borrow from costlier sources.",
+            "It has no effect on their margins."
+          ],
+          "answer": "D",
+          "explanation": "Para 3: banks 'must either compete harder for the deposits that remain … or borrow from more expensive sources. Either way, the cost of their funds rises.'",
+          "steps": [
+            "Find 'For banks, however…' — para 3.",
+            "Two options for banks, both costly.",
+            "'the cost of their funds rises' → D."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-08",
+          "topic": "advanced-rc",
+          "passage": "For generations, the typical Indian household kept its savings in three places: gold, land and the local bank. A fixed deposit was the very symbol of prudence — safe, simple and backed by the trust that people placed in their bank. That picture is changing faster than many expected. In recent years, a growing share of household savings has flowed into mutual funds and shares, much of it through monthly investment plans that let a salaried worker invest as little as a few hundred rupees at a time.\n\nThere are good reasons to welcome this shift. Over long periods, shares have usually earned more than deposits, and a population that invests in companies shares directly in the country's growth. Money that once sat in bank deposits now funds businesses through the stock and bond markets, reducing their dependence on bank loans. For an economy that needs huge investment in roads, factories and power, a deep pool of domestic savings in the markets is a valuable asset.\n\nFor banks, however, the change poses an awkward problem. Deposits are the raw material of lending. When savers move money to the markets, banks must either compete harder for the deposits that remain — by paying higher interest — or borrow from more expensive sources. Either way, the cost of their funds rises. If they cannot pass that cost on to borrowers, their margins shrink; if they can, loans become dearer for everyone. In recent years, loan growth at several banks has run well ahead of deposit growth, and the gap has had to be filled somehow.\n\nThere is also a question of whether new investors understand the risks they are taking. A long rise in share prices can create the impression that markets only go up. Many first-time investors have never lived through a serious fall, and some have moved money that they may need within a year or two — for a wedding, a child's fees or a medical emergency — into investments that can lose a fifth of their value in a bad month. A deposit protects the amount saved; a mutual fund does not, and that difference is easy to forget when prices are rising.\n\nNone of this means households should return to the old habit of keeping everything in deposits. The point is rather that each kind of saving has a job. Money needed soon, or money that the household cannot afford to lose, belongs in safe instruments. Money that can be left untouched for many years can reasonably seek higher returns in the markets. Banks, for their part, will need to work harder for deposits, perhaps by offering better products and service instead of assuming that savers have nowhere else to go.\n\nThe shift in savings is, in the end, a sign of a maturing financial system. But maturity brings responsibility — for investors to understand what they own, and for banks to earn the loyalty they once took for granted.",
+          "prompt": "Which of the following is closest in meaning to 'dearer' as used in the passage?",
+          "options": [
+            "More beloved",
+            "More expensive",
+            "More valuable to the bank",
+            "Easier to obtain",
+            "Safer"
+          ],
+          "answer": "B",
+          "explanation": "'If they can [pass the cost on], loans become dearer for everyone' — higher funding costs passed to borrowers make loans more expensive. 'More beloved' is another meaning of 'dear' but does not fit.",
+          "steps": [
+            "Context: banks pass on higher costs to borrowers.",
+            "So loans cost more.",
+            "dearer = more expensive."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-eng-09",
+          "topic": "advanced-rc",
+          "passage": "For generations, the typical Indian household kept its savings in three places: gold, land and the local bank. A fixed deposit was the very symbol of prudence — safe, simple and backed by the trust that people placed in their bank. That picture is changing faster than many expected. In recent years, a growing share of household savings has flowed into mutual funds and shares, much of it through monthly investment plans that let a salaried worker invest as little as a few hundred rupees at a time.\n\nThere are good reasons to welcome this shift. Over long periods, shares have usually earned more than deposits, and a population that invests in companies shares directly in the country's growth. Money that once sat in bank deposits now funds businesses through the stock and bond markets, reducing their dependence on bank loans. For an economy that needs huge investment in roads, factories and power, a deep pool of domestic savings in the markets is a valuable asset.\n\nFor banks, however, the change poses an awkward problem. Deposits are the raw material of lending. When savers move money to the markets, banks must either compete harder for the deposits that remain — by paying higher interest — or borrow from more expensive sources. Either way, the cost of their funds rises. If they cannot pass that cost on to borrowers, their margins shrink; if they can, loans become dearer for everyone. In recent years, loan growth at several banks has run well ahead of deposit growth, and the gap has had to be filled somehow.\n\nThere is also a question of whether new investors understand the risks they are taking. A long rise in share prices can create the impression that markets only go up. Many first-time investors have never lived through a serious fall, and some have moved money that they may need within a year or two — for a wedding, a child's fees or a medical emergency — into investments that can lose a fifth of their value in a bad month. A deposit protects the amount saved; a mutual fund does not, and that difference is easy to forget when prices are rising.\n\nNone of this means households should return to the old habit of keeping everything in deposits. The point is rather that each kind of saving has a job. Money needed soon, or money that the household cannot afford to lose, belongs in safe instruments. Money that can be left untouched for many years can reasonably seek higher returns in the markets. Banks, for their part, will need to work harder for deposits, perhaps by offering better products and service instead of assuming that savers have nowhere else to go.\n\nThe shift in savings is, in the end, a sign of a maturing financial system. But maturity brings responsibility — for investors to understand what they own, and for banks to earn the loyalty they once took for granted.",
+          "prompt": "Which of the following best summarises the advice the author gives to households?",
+          "options": [
+            "Move all savings into shares, because markets always rise.",
+            "Keep all savings in deposits, as the old habit was best.",
+            "Invest money needed for emergencies in mutual funds.",
+            "Avoid both deposits and markets and buy only gold.",
+            "Match each kind of saving to its purpose: keep money needed soon in safe instruments and invest long-term money in the markets."
+          ],
+          "answer": "E",
+          "explanation": "Para 5: 'each kind of saving has a job. Money needed soon … belongs in safe instruments. Money that can be left untouched for many years can reasonably seek higher returns in the markets.'",
+          "steps": [
+            "Para 5 rejects returning to 'everything in deposits' (rules out B).",
+            "Para 4 warns markets can fall (rules out A, C).",
+            "'Each kind of saving has a job' → E."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-eng-10",
+          "topic": "advanced-rc",
+          "passage": "For generations, the typical Indian household kept its savings in three places: gold, land and the local bank. A fixed deposit was the very symbol of prudence — safe, simple and backed by the trust that people placed in their bank. That picture is changing faster than many expected. In recent years, a growing share of household savings has flowed into mutual funds and shares, much of it through monthly investment plans that let a salaried worker invest as little as a few hundred rupees at a time.\n\nThere are good reasons to welcome this shift. Over long periods, shares have usually earned more than deposits, and a population that invests in companies shares directly in the country's growth. Money that once sat in bank deposits now funds businesses through the stock and bond markets, reducing their dependence on bank loans. For an economy that needs huge investment in roads, factories and power, a deep pool of domestic savings in the markets is a valuable asset.\n\nFor banks, however, the change poses an awkward problem. Deposits are the raw material of lending. When savers move money to the markets, banks must either compete harder for the deposits that remain — by paying higher interest — or borrow from more expensive sources. Either way, the cost of their funds rises. If they cannot pass that cost on to borrowers, their margins shrink; if they can, loans become dearer for everyone. In recent years, loan growth at several banks has run well ahead of deposit growth, and the gap has had to be filled somehow.\n\nThere is also a question of whether new investors understand the risks they are taking. A long rise in share prices can create the impression that markets only go up. Many first-time investors have never lived through a serious fall, and some have moved money that they may need within a year or two — for a wedding, a child's fees or a medical emergency — into investments that can lose a fifth of their value in a bad month. A deposit protects the amount saved; a mutual fund does not, and that difference is easy to forget when prices are rising.\n\nNone of this means households should return to the old habit of keeping everything in deposits. The point is rather that each kind of saving has a job. Money needed soon, or money that the household cannot afford to lose, belongs in safe instruments. Money that can be left untouched for many years can reasonably seek higher returns in the markets. Banks, for their part, will need to work harder for deposits, perhaps by offering better products and service instead of assuming that savers have nowhere else to go.\n\nThe shift in savings is, in the end, a sign of a maturing financial system. But maturity brings responsibility — for investors to understand what they own, and for banks to earn the loyalty they once took for granted.",
+          "prompt": "What can be inferred from the phrase 'to earn the loyalty they once took for granted'?",
+          "options": [
+            "Banks have always worked hard to win savers' loyalty.",
+            "Savers have never trusted banks.",
+            "In the past, banks assumed that savers would keep their money with them without the banks having to compete for it.",
+            "Banks no longer need deposits from households.",
+            "Loyal customers are charged higher fees by banks."
+          ],
+          "answer": "C",
+          "explanation": "'Took for granted' means assumed without effort. Para 5 also mentions banks 'assuming that savers have nowhere else to go'. So banks once relied on savers' loyalty without competing for it.",
+          "steps": [
+            "'Take for granted' = assume something will always be there.",
+            "Para 5: banks assumed 'savers have nowhere else to go'.",
+            "C ✔; A contradicts; others are unsupported."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-eng-11",
+          "topic": "sentence-connectors",
+          "prompt": "Choose the connector that best fills the blank.\n\nThe bank raised the interest rate on deposits of senior citizens; ______, it waived the charges on their savings accounts.",
+          "options": [
+            "however",
+            "otherwise",
+            "instead",
+            "in addition",
+            "nonetheless"
+          ],
+          "answer": "D",
+          "explanation": "Both actions are benefits for senior citizens — one is added to the other. 'In addition' introduces an extra point.",
+          "steps": [
+            "Idea 1: higher rate (benefit). Idea 2: waived charges (another benefit).",
+            "Same direction → addition.",
+            "'in addition' ✔."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-eng-12",
+          "topic": "sentence-connectors",
+          "prompt": "Choose the connector that best fills the blank.\n\n______ the loan is repaid in full, the bank will keep the original property papers.",
+          "options": [
+            "Once",
+            "Until",
+            "Because",
+            "Whereas",
+            "So that"
+          ],
+          "answer": "B",
+          "explanation": "The bank keeps the papers up to the time the loan is fully repaid → 'Until'.",
+          "steps": [
+            "The sentence describes a time limit.",
+            "'Until' = up to the time when.",
+            "'Once' would make the bank keep the papers after repayment, which makes no sense; the others show cause, contrast or purpose."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-eng-13",
+          "topic": "sentence-connectors",
+          "prompt": "Read the two sentences and the three connectors given below. Which of the connectors can be used to begin (or join) a single sentence that combines both, without changing their meaning? (You may restructure the sentence.)\n\nSentence 1: The bank's app crashed during the festival sale.\nSentence 2: Thousands of payments failed.\n\n(I) Although\n(II) Unless\n(III) Owing to",
+          "options": [
+            "Only I",
+            "Only II",
+            "Only III",
+            "Only I and III",
+            "Only II and III"
+          ],
+          "answer": "C",
+          "explanation": "The crash caused the failures (cause → effect). 'Owing to the crash of the bank's app during the festival sale, thousands of payments failed' ✔. 'Although' shows contrast and 'Unless' shows condition — both change the meaning.",
+          "steps": [
+            "Relation: cause → effect.",
+            "(I) Although ✘ (contrast).",
+            "(II) Unless ✘ (condition).",
+            "(III) Owing to + noun ✔.",
+            "Only III."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-14",
+          "topic": "sentence-connectors",
+          "prompt": "Combine the two sentences into one, starting with 'So high'. Which of the following is the correct combined sentence?\n\nSentence 1: The demand for the bond was very high.\nSentence 2: The issue closed within an hour.",
+          "options": [
+            "So high the demand for the bond was that the issue closed within an hour.",
+            "So high was the demand for the bond than the issue closed within an hour.",
+            "So high was the demand for the bond, the issue therefore closed within an hour.",
+            "So high was the demand for the bond as the issue closed within an hour.",
+            "So high was the demand for the bond that the issue closed within an hour."
+          ],
+          "answer": "E",
+          "explanation": "'So + adjective' at the start needs inversion ('was the demand') and a 'that' result clause.",
+          "steps": [
+            "So + adjective at the start → verb before subject: 'So high was the demand'.",
+            "So … that (not than/as/therefore).",
+            "E ✔."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-eng-15",
+          "topic": "sentence-connectors",
+          "prompt": "Choose the pair of connectors that best fills both blanks.\n\n______ she had been warned about the scam, she shared her OTP with the caller ______ lost ₹40,000.",
+          "options": [
+            "Even though, and",
+            "Because, and",
+            "Even though, but",
+            "Unless, so",
+            "Despite, and"
+          ],
+          "answer": "A",
+          "explanation": "Warned, yet still shared the OTP → contrast + clause → 'Even though'. Sharing the OTP led to the loss — two actions in sequence → 'and'. 'Despite' cannot take a full clause; 'but' wrongly suggests contrast between sharing and losing.",
+          "steps": [
+            "Blank 1: contrast + clause → Even though (not Despite).",
+            "Blank 2: shared … and (then) lost — sequence → and.",
+            "A ✔."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-16",
+          "topic": "phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nOne of the cashiers [have been] transferred to the new branch.",
+          "options": [
+            "were",
+            "are being",
+            "has been",
+            "have",
+            "No replacement required"
+          ],
+          "answer": "C",
+          "explanation": "The subject is 'one' (singular), not 'cashiers' → 'has been transferred'.",
+          "steps": [
+            "'One of the …' → subject is 'one'.",
+            "Singular → has been."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-eng-17",
+          "topic": "phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nThe manager prefers working late [than coming] early on weekends.",
+          "options": [
+            "to coming",
+            "rather coming",
+            "than to come",
+            "over to coming",
+            "No replacement required"
+          ],
+          "answer": "A",
+          "explanation": "'Prefer X to Y' — with -ing forms on both sides: 'prefers working late to coming early'.",
+          "steps": [
+            "prefer … to … (never 'than').",
+            "Keep both parts parallel (-ing).",
+            "'to coming' ✔."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-18",
+          "topic": "phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\n[Despite of] the heavy rain, the health camp held in the village drew over 300 people.",
+          "options": [
+            "In spite",
+            "Although",
+            "Even though of",
+            "Despite",
+            "No replacement required"
+          ],
+          "answer": "D",
+          "explanation": "'Despite' never takes 'of'; 'In spite' needs 'of'. 'Although' needs a clause, not a noun phrase.",
+          "steps": [
+            "Despite + noun (no 'of').",
+            "In spite OF + noun.",
+            "'Despite' ✔."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-eng-19",
+          "topic": "phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nKeep your PIN secret lest someone [may misuse] it.",
+          "options": [
+            "will misuse",
+            "should misuse",
+            "would misuse",
+            "might not misuse",
+            "No replacement required"
+          ],
+          "answer": "B",
+          "explanation": "'Lest' means 'so that … not' and is followed by 'should' + base verb (or the base verb alone). It never takes 'may/will' or an extra 'not'.",
+          "steps": [
+            "lest = for fear that.",
+            "lest + subject + should + V1.",
+            "'should misuse' ✔; 'not' would double the negative."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-eng-20",
+          "topic": "phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nThe more carefully you read the terms, [lesser are the chances] of being surprised by hidden charges.",
+          "options": [
+            "the smaller the chances",
+            "lesser the chances are",
+            "the less are chances",
+            "more less the chances",
+            "No replacement required"
+          ],
+          "answer": "A",
+          "explanation": "A 'The more …' clause must be balanced by 'the + comparative …': 'The more carefully you read, the smaller the chances…'. The original lacks 'the', and 'lesser' is not used for chances.",
+          "steps": [
+            "Pattern: The + comparative …, the + comparative ….",
+            "Original 'lesser are the chances' lacks 'the' ✘.",
+            "'the smaller the chances' ✔."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-eng-21",
+          "topic": "phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nThe committee [has submitted] its report and is now awaiting the government's response.",
+          "options": [
+            "have submitted",
+            "had submitted",
+            "submitting",
+            "has submit",
+            "No replacement required"
+          ],
+          "answer": "E",
+          "explanation": "'Committee' acting as one body is singular ('its report', 'is awaiting'), and the present perfect links the past action to now. Already correct.",
+          "steps": [
+            "Singular collective noun (its, is) → has.",
+            "Present perfect fits 'is now awaiting'.",
+            "No replacement required."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-22",
+          "topic": "odd-sentence-out",
+          "prompt": "Four of the following five sentences form a coherent paragraph. Identify the odd sentence that does NOT belong to the paragraph.\n\n(A) A credit score is a three-digit number that tells lenders how reliably a person has repaid past loans.\n(B) Paying instalments on time, month after month, slowly pushes the score up.\n(C) Missing payments, or using up almost the entire limit of a credit card, pulls it down.\n(D) The Taj Mahal attracts lakhs of tourists every year.\n(E) Since a higher score can mean a cheaper loan, it is worth checking one's report at least once a year.",
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)",
+            "(E)"
+          ],
+          "answer": "D",
+          "explanation": "A–B–C–E explain what a credit score is, what raises or lowers it, and why to check it. (D) is unrelated.",
+          "steps": [
+            "Theme: credit scores.",
+            "A define → B up → C down → E advice.",
+            "D → odd."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-eng-23",
+          "topic": "odd-sentence-out",
+          "prompt": "Four of the following five sentences form a coherent paragraph. Identify the odd sentence that does NOT belong to the paragraph.\n\n(A) Banks in India must direct a fixed share of their lending to priority sectors such as agriculture and small businesses.\n(B) The rule exists because these sectors, left to the market, might not receive enough credit.\n(C) A bank that falls short of its target must place the shortfall in special funds that pay low returns.\n(D) This gives banks a strong reason to meet the target through actual lending.\n(E) Many banks also sell gold coins to their customers during festivals.",
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)",
+            "(E)"
+          ],
+          "answer": "E",
+          "explanation": "A–B–C–D explain priority sector lending: the rule, its reason, the penalty for shortfall and its effect. (E) about selling gold coins is unrelated.",
+          "steps": [
+            "Theme: priority sector lending.",
+            "A rule → B reason → C shortfall → D 'This gives banks a reason…'.",
+            "E → odd."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-24",
+          "topic": "odd-sentence-out",
+          "prompt": "Four of the following five sentences form a coherent paragraph. Identify the odd sentence that does NOT belong to the paragraph.\n\n(A) Deposit insurance protects savers if their bank fails.\n(B) The cover is limited to a fixed amount per depositor in each bank, including both principal and interest.\n(C) Interest rates on fixed deposits are usually higher for senior citizens.\n(D) The limit reassures small savers, most of whose deposits fall well within it.\n(E) Critics argue, however, that insurance may make some banks careless, since depositors have less reason to check how safely their money is lent.",
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)",
+            "(E)"
+          ],
+          "answer": "C",
+          "explanation": "A → B → D → E discuss deposit insurance: what it is, its limit, why the limit reassures small savers, and a criticism. (C) about senior citizens' interest rates mentions deposits but not insurance.",
+          "steps": [
+            "Theme: deposit insurance.",
+            "D's 'The limit' refers to B; E's 'however' gives a criticism.",
+            "C shares the word 'deposits' but not the theme → odd."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-eng-25",
+          "topic": "odd-sentence-out",
+          "prompt": "Read the paragraph and choose the sentence that best fills the blank (______) to complete it logically.\n\n______ The money is then lent to people and businesses who need it, and the bank earns the difference between the interest it charges and the interest it pays. This gap, called the net interest margin, is the main source of a bank's profit.",
+          "options": [
+            "Banks in India are regulated by the Reserve Bank of India.",
+            "A bank collects deposits from savers and pays them interest.",
+            "Many people prefer to keep cash at home.",
+            "A bank's profit depends mainly on the fees it charges for lockers.",
+            "Cash in ATMs is refilled by security vans."
+          ],
+          "answer": "B",
+          "explanation": "'The money is then lent' and 'the interest it pays' both need an earlier mention of money collected on which interest is paid — deposits. D contradicts the last sentence; the others do not explain 'the money'.",
+          "steps": [
+            "Opening blank must introduce 'the money' and 'the interest it pays'.",
+            "Deposits from savers, on which interest is paid → B.",
+            "D contradicts 'main source of profit'."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-26",
+          "topic": "odd-sentence-out",
+          "prompt": "Read the paragraph and choose the sentence that best fills the blank (______) to complete it logically.\n\nElectric two-wheelers cost more to buy than petrol scooters, but far less to run. ______ This is why several banks now offer longer repayment periods for such loans, so that the monthly instalment is roughly matched by what the buyer saves on fuel.",
+          "options": [
+            "Petrol prices in India have changed little over the decades.",
+            "Electric two-wheelers are mostly bought in large cities.",
+            "Banks, however, refuse to lend for electric vehicles.",
+            "Their batteries, therefore, never need to be replaced.",
+            "Over three or four years, the savings on fuel and servicing can make up much of the difference in price."
+          ],
+          "answer": "E",
+          "explanation": "'This is why banks offer longer repayment periods … matched by savings on fuel' needs a sentence showing that savings build up over time. Only E does; C contradicts the next sentence; D is absurd.",
+          "steps": [
+            "Next sentence: longer loans matched by fuel savings.",
+            "So the blank must say savings over years cover the price gap.",
+            "E ✔."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-eng-27",
+          "topic": "match-the-columns",
+          "prompt": "Match the sentence parts in Column I with those in Column II to form grammatically correct and meaningful sentences. Choose the correct combination.\n\nColumn I\n(A) The bank will issue a new card\n(B) Although the branch is small,\n(C) Every one of the lockers\n\nColumn II\n(D) it serves more than 5,000 customers.\n(E) within seven days of your request.\n(F) is fitted with a double lock.",
+          "options": [
+            "A-D, B-F, C-E",
+            "A-E, B-F, C-D",
+            "A-F, B-D, C-E",
+            "A-E, B-D, C-F",
+            "A-F, B-E, C-D"
+          ],
+          "answer": "D",
+          "explanation": "A + E (issue a card within seven days). B + D ('Although … small' contrasts with serving many customers). C + F ('every one' → singular 'is fitted').",
+          "steps": [
+            "A needs a time phrase → E.",
+            "Although needs a contrasting main clause → D.",
+            "Every one → singular → F."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-eng-28",
+          "topic": "match-the-columns",
+          "prompt": "Match the sentence parts in Column I with those in Column II to form grammatically correct and meaningful sentences. Choose the correct combination.\n\nColumn I\n(A) Hardly had the meeting begun\n(B) The loan officer recommended that the applicant\n(C) Customers would rather the bank\n\nColumn II\n(D) when the fire alarm went off.\n(E) reduced its service charges than opened new branches.\n(F) provide a guarantor for the loan.",
+          "options": [
+            "A-D, B-F, C-E",
+            "A-D, B-E, C-F",
+            "A-E, B-F, C-D",
+            "A-F, B-D, C-E",
+            "A-F, B-E, C-D"
+          ],
+          "answer": "A",
+          "explanation": "'Hardly … when' (A-D). 'recommended that' + base verb 'provide' (B-F). 'would rather + subject + past tense' → 'reduced … than opened' (C-E).",
+          "steps": [
+            "Hardly … when → A-D.",
+            "recommend that + base verb → B-F.",
+            "would rather + past simple → C-E."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-29",
+          "topic": "match-the-columns",
+          "prompt": "Match the sentence parts in Column I with those in Column II to form grammatically correct and meaningful sentences. Choose the correct combination.\n\nColumn I\n(A) The quality of service at this branch is better\n(B) A large number of applicants\n(C) Had the guidelines been clearer,\n\nColumn II\n(D) than any other branch in the city.\n(E) than that at any other branch in the city.\n(F) have been called for the second round.\n(G) fewer mistakes would have been made.",
+          "options": [
+            "A-D, B-F, C-G",
+            "A-E, B-G, C-F",
+            "A-E, B-F, C-G",
+            "A-F, B-E, C-G",
+            "A-D, B-G, C-E"
+          ],
+          "answer": "C",
+          "explanation": "Quality is compared with quality → 'than that at any other branch' (E, not D). 'A large number of' → plural 'have been called' (F). Inverted past condition → 'would have been made' (G).",
+          "steps": [
+            "Compare like with like → A-E (D is a trap).",
+            "A number of → plural → B-F.",
+            "Had + V3 → would have + V3 → C-G."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-eng-30",
+          "topic": "match-the-columns",
+          "prompt": "Match the sentence parts in Column I with those in Column II to form grammatically correct and meaningful sentences. Choose the correct combination.\n\nColumn I\n(A) Only after the audit was completed\n(B) Whether the merger will benefit customers\n(C) The chairman, together with two directors,\n\nColumn II\n(D) remains to be seen.\n(E) did the board approve the accounts.\n(F) is visiting the flood-hit branches today.",
+          "options": [
+            "A-D, B-E, C-F",
+            "A-E, B-D, C-F",
+            "A-D, B-F, C-E",
+            "A-F, B-D, C-E",
+            "A-F, B-E, C-D"
+          ],
+          "answer": "B",
+          "explanation": "'Only after …' at the start → inversion 'did the board approve' (A-E). A whether-clause as subject + 'remains to be seen' (B-D). 'together with two directors' does not change the singular subject → 'is visiting' (C-F).",
+          "steps": [
+            "Only after … → inversion → A-E.",
+            "Whether … remains to be seen → B-D.",
+            "together with → subject still 'the chairman' → C-F."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-31",
+          "topic": "match-the-columns",
+          "prompt": "Match the sentence parts in Column I with those in Column II to form grammatically correct and meaningful sentences. Choose the correct combination.\n\nColumn I\n(A) The sooner the complaint is filed,\n(B) It is high time the regulator\n(C) Lest the account be frozen,\n\nColumn II\n(D) the better the chance of recovering the money.\n(E) the best chance of recovering the money.\n(F) acted against misleading loan apps.\n(G) update your KYC before the deadline.",
+          "options": [
+            "A-E, B-F, C-G",
+            "A-D, B-G, C-F",
+            "A-F, B-D, C-G",
+            "A-E, B-G, C-F",
+            "A-D, B-F, C-G"
+          ],
+          "answer": "E",
+          "explanation": "'The sooner …, the better …' needs two comparatives (D, not the superlative E). 'It is high time' + past tense 'acted' (F). 'Lest' (for fear that) + main clause instruction (G).",
+          "steps": [
+            "The + comparative, the + comparative → A-D (E is a trap).",
+            "It is high time + past → B-F.",
+            "Lest … → C-G."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-eng-32",
+          "topic": "word-usage",
+          "prompt": "In which of the following sentences is the word 'fair' used INCORRECTLY or inappropriately? If it is used correctly in all of them, choose 'All are correct'.",
+          "options": [
+            "The fair value of the shares was set by an independent valuer.",
+            "The village fair attracts traders from nearby districts.",
+            "The bank promised to fair the losses of the affected customers.",
+            "It is only fair that customers be told about all charges.",
+            "All are correct"
+          ],
+          "answer": "C",
+          "explanation": "'Fair' can be an adjective (fair value, only fair) or a noun (village fair), but it is not a verb meaning 'make good'. C should say 'compensate' or 'make good'.",
+          "steps": [
+            "A: fair value (adjective) ✔.",
+            "B: village fair (noun) ✔.",
+            "D: only fair (adjective) ✔.",
+            "C: 'to fair the losses' ✘ → compensate."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-33",
+          "topic": "word-usage",
+          "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\nThe ATM was ______ of cash, so customers had to ______ in a long queue inside the branch.",
+          "options": [
+            "out, stand",
+            "out, stood",
+            "off, stand",
+            "full, stand",
+            "out, standing"
+          ],
+          "answer": "A",
+          "explanation": "'Out of cash' = no cash left, which explains the queue. 'Had to' + base verb → 'stand'. 'Full of cash' gives no reason to queue.",
+          "steps": [
+            "Blank 1: reason to queue → out of cash.",
+            "Blank 2: had to + base verb → stand.",
+            "A ✔."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-eng-34",
+          "topic": "word-usage",
+          "prompt": "In which of the following sentences is the word 'subject' used INCORRECTLY or inappropriately? If it is used correctly in all of them, choose 'All are correct'.",
+          "options": [
+            "All loans are subject to approval by the credit committee.",
+            "Economics was her favourite subject at college.",
+            "The fraudsters subjected the victims to hours of threatening calls.",
+            "The customer subjected that the new charges were unfair.",
+            "All are correct"
+          ],
+          "answer": "D",
+          "explanation": "'Subject to' = depending on (A), a field of study (B), 'subject someone to' = make them suffer (C). 'Subject' cannot mean 'object/complain' — D should use 'objected' or 'complained'.",
+          "steps": [
+            "A: subject to approval ✔.",
+            "B: favourite subject ✔.",
+            "C: subjected the victims to ✔.",
+            "D: 'subjected that' ✘ → objected/complained."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-35",
+          "topic": "word-usage",
+          "prompt": "Choose the ONE word that can fill all three blanks correctly.\n\n(i) You can always ______ on her to finish the audit on time.\n(ii) The boat slowly drifted towards the river ______.\n(iii) She has opened a savings account with a cooperative ______.",
+          "options": [
+            "rely",
+            "bank",
+            "count",
+            "shore",
+            "society"
+          ],
+          "answer": "B",
+          "explanation": "bank on = depend on (i), river bank (ii), a cooperative bank (iii). 'Rely' and 'count' fit only (i); 'shore' only (ii); 'society' only (iii).",
+          "steps": [
+            "(i) bank/rely/count on someone.",
+            "(ii) river bank.",
+            "(iii) cooperative bank.",
+            "Only 'bank' fits all."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-36",
+          "topic": "word-usage",
+          "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\nThe court ______ the bank's plea, observing that the bank had ______ the borrower's request for a hearing without giving any reason.",
+          "options": [
+            "accepted, ignored",
+            "rejected, ignoring",
+            "dejected, ignored",
+            "rejected, granted",
+            "rejected, ignored"
+          ],
+          "answer": "E",
+          "explanation": "The court criticised the bank for ignoring the borrower's request, so it 'rejected' the bank's plea. 'had + V3' → 'ignored'. 'Dejected' means sad; 'granted … without reason' is not a fault.",
+          "steps": [
+            "Court's observation is a criticism → plea rejected.",
+            "had + past participle → ignored.",
+            "E ✔."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-eng-37",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Banks charge a fraction of that, yet many villagers still turn to the moneylender.\n(B) Unless banks can match the moneylender's speed, cheaper credit alone will not win them these customers.\n(C) Village moneylenders rarely ask for documents.\n(D) This convenience comes at a heavy price, however: interest rates of 3% or more a month are common.\n(E) The reason is not ignorance but the slow pace and heavy paperwork of formal lending.\n(F) They know their borrowers personally, lend within hours and accept repayment whenever the harvest comes in.",
+          "prompt": "Which of the following should be the FIRST sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "C",
+          "explanation": "(C) introduces village moneylenders and points back to nothing. Correct order: C → F → D → A → E → B.",
+          "steps": [
+            "(C) introduces moneylenders and points back to nothing → first.",
+            "(F) 'They know their borrowers' — 'they' = the moneylenders in (C) → C–F.",
+            "(D) 'This convenience' = quick, paper-free loans in (F) → F–D.",
+            "(A) 'a fraction of that' = a fraction of the 3% a month in (D) → D–A.",
+            "(E) 'The reason' explains why villagers still go to the moneylender (A) → A–E.",
+            "(B) 'Unless banks can match…' is the conclusion → last.",
+            "Correct order: C → F → D → A → E → B."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-eng-38",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Banks charge a fraction of that, yet many villagers still turn to the moneylender.\n(B) Unless banks can match the moneylender's speed, cheaper credit alone will not win them these customers.\n(C) Village moneylenders rarely ask for documents.\n(D) This convenience comes at a heavy price, however: interest rates of 3% or more a month are common.\n(E) The reason is not ignorance but the slow pace and heavy paperwork of formal lending.\n(F) They know their borrowers personally, lend within hours and accept repayment whenever the harvest comes in.",
+          "prompt": "Which of the following should be the SECOND sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "D",
+            "E",
+            "F"
+          ],
+          "answer": "E",
+          "explanation": "(F) 'They know their borrowers' — 'they' refers to the moneylenders in (C). Correct order: C → F → D → A → E → B.",
+          "steps": [
+            "(C) introduces moneylenders and points back to nothing → first.",
+            "(F) 'They know their borrowers' — 'they' = the moneylenders in (C) → C–F.",
+            "(D) 'This convenience' = quick, paper-free loans in (F) → F–D.",
+            "(A) 'a fraction of that' = a fraction of the 3% a month in (D) → D–A.",
+            "(E) 'The reason' explains why villagers still go to the moneylender (A) → A–E.",
+            "(B) 'Unless banks can match…' is the conclusion → last.",
+            "Correct order: C → F → D → A → E → B."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-eng-39",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Banks charge a fraction of that, yet many villagers still turn to the moneylender.\n(B) Unless banks can match the moneylender's speed, cheaper credit alone will not win them these customers.\n(C) Village moneylenders rarely ask for documents.\n(D) This convenience comes at a heavy price, however: interest rates of 3% or more a month are common.\n(E) The reason is not ignorance but the slow pace and heavy paperwork of formal lending.\n(F) They know their borrowers personally, lend within hours and accept repayment whenever the harvest comes in.",
+          "prompt": "Which of the following should be the FOURTH sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F"
+          ],
+          "answer": "A",
+          "explanation": "(A) 'a fraction of that' refers to the 3% monthly rate in (D), which is third. Correct order: C → F → D → A → E → B.",
+          "steps": [
+            "(C) introduces moneylenders and points back to nothing → first.",
+            "(F) 'They know their borrowers' — 'they' = the moneylenders in (C) → C–F.",
+            "(D) 'This convenience' = quick, paper-free loans in (F) → F–D.",
+            "(A) 'a fraction of that' = a fraction of the 3% a month in (D) → D–A.",
+            "(E) 'The reason' explains why villagers still go to the moneylender (A) → A–E.",
+            "(B) 'Unless banks can match…' is the conclusion → last.",
+            "Correct order: C → F → D → A → E → B."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-eng-40",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Banks charge a fraction of that, yet many villagers still turn to the moneylender.\n(B) Unless banks can match the moneylender's speed, cheaper credit alone will not win them these customers.\n(C) Village moneylenders rarely ask for documents.\n(D) This convenience comes at a heavy price, however: interest rates of 3% or more a month are common.\n(E) The reason is not ignorance but the slow pace and heavy paperwork of formal lending.\n(F) They know their borrowers personally, lend within hours and accept repayment whenever the harvest comes in.",
+          "prompt": "Which of the following should be the LAST (SIXTH) sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "F"
+          ],
+          "answer": "B",
+          "explanation": "(B) 'Unless banks can match the moneylender's speed…' draws the conclusion. Correct order: C → F → D → A → E → B.",
+          "steps": [
+            "(C) introduces moneylenders and points back to nothing → first.",
+            "(F) 'They know their borrowers' — 'they' = the moneylenders in (C) → C–F.",
+            "(D) 'This convenience' = quick, paper-free loans in (F) → F–D.",
+            "(A) 'a fraction of that' = a fraction of the 3% a month in (D) → D–A.",
+            "(E) 'The reason' explains why villagers still go to the moneylender (A) → A–E.",
+            "(B) 'Unless banks can match…' is the conclusion → last.",
+            "Correct order: C → F → D → A → E → B."
+          ],
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ]
+}

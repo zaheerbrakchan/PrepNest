@@ -1,0 +1,946 @@
+{
+  "subject": {
+    "slug": "lsb-english",
+    "name": "English Language",
+    "description": "Comprehension, grammar, vocabulary, idioms and sentence skills for Paper-I.",
+    "icon": "03",
+    "color": "mint",
+    "position": 24,
+    "track": "ladakh"
+  },
+  "topics": [
+    {
+      "slug": "lsb-sentence-rearrangement",
+      "title": "Sentence Rearrangement (Para Jumbles)",
+      "tagline": "Find the opener, follow the links, fix the pairs — and the order falls into place.",
+      "position": 10,
+      "estimated_minutes": 30,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "In Sentence Rearrangement (also called Para Jumbles) you get a sentence or a short paragraph cut into pieces and mixed up. The pieces are marked P, Q, R and S. You must choose the option, such as QPSR, that puts them back in the right order.",
+          "There are two common forms. In the first, one sentence is broken into four parts, and you join them so the sentence is grammatical and makes sense. In the second, four whole sentences (sometimes with the first and last sentences given) must be arranged into a paragraph that flows.",
+          "In the Ladakh SSB Paper-I this is a sentence-skills topic; expect 0–1 question in a paper, sometimes in place of another sentence-based question. It is a quick mark if you know the method.",
+          "You never need to guess the whole order at once. Find the piece that must come first, find pairs that must stand together (like a sentence and the one that says 'This…' about it), and then check the options. Usually two or three options are ruled out after the first step."
+        ],
+        "real_life": "Imagine the pages of your friend's notebook fell out and got mixed up. You would not read every page again and again. You would look for clues: 'Chapter 1' goes first, a page that starts with 'Then he…' must follow a page where 'he' was introduced, and the page that says 'Finally…' goes last. Para jumbles are solved with exactly these clues.",
+        "key_concepts": [
+          {
+            "title": "The opening sentence introduces the topic",
+            "body": "The first sentence names the person, thing or idea in full and does not depend on anything before it. A sentence that begins with 'He', 'This', 'However', 'So' or 'Then' almost never comes first, because it needs something earlier to refer to.",
+            "example": "'A thirsty crow found a pot of water.' can open a story. 'It dropped pebbles into the pot.' cannot — we do not yet know what 'it' is."
+          },
+          {
+            "title": "Pronouns point backwards",
+            "body": "Words like he, she, it, they, this, these, such and there refer to something already mentioned. So the sentence with the pronoun comes AFTER the sentence that names the thing.",
+            "example": "'Many bags end up in fields, where cows eat them.' → 'These animals often fall ill.' ('These animals' = the cows.)"
+          },
+          {
+            "title": "Linking words show the relation",
+            "body": "However, but, yet, on the other hand → a contrast follows. So, therefore, as a result, hence → a result or conclusion follows. Also, moreover, besides → more of the same idea. First, then, after that, finally → time order.",
+            "example": "'Mobile phones make life easier.' → 'However, they can also waste time.'"
+          },
+          {
+            "title": "Time order and process order",
+            "body": "Stories and processes go in the order they happen. Dates, ages and words like 'later', 'after six months' or 'at last' tell you where a sentence sits.",
+            "example": "A seed is sown → it swells and splits → a shoot comes up → a young plant grows."
+          },
+          {
+            "title": "Joining parts of one sentence: follow the grammar",
+            "body": "For a broken sentence, first find the subject (who/what), then its verb, then the object or complement, then the add-ons (place, time, reason). Words like 'that', 'to', 'because' and 'who' must be followed by the clause they introduce.",
+            "example": "The book / that you gave me / last week / is very interesting."
+          },
+          {
+            "title": "The conclusion comes last",
+            "body": "A sentence that sums up, gives advice or draws a lesson ('Therefore…', 'Hence…', 'So we should…', 'This shows…') usually closes the paragraph.",
+            "example": "'Therefore, we should use it wisely.' is a natural last line."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Fix the first piece, then strike options",
+            "trick": "Decide which piece must come first (or which must follow the given first sentence). Cross out every option that does not start with it. This often leaves just two options.",
+            "example": "If only Q can open, and the options are QPSR, PQSR, SQRP and QSPR, you are left with QPSR and QSPR."
+          },
+          {
+            "title": "Find a mandatory pair",
+            "trick": "Look for two pieces that must sit side by side — a noun and the pronoun that refers to it, a cause and its 'So…', a statement and its 'However…'. Keep only options where that pair appears together and in that order.",
+            "example": "R ends with 'cows and goats', P starts with 'These animals' → RP must appear. Only options containing 'RP' survive."
+          },
+          {
+            "title": "Check the last piece",
+            "trick": "A conclusion or advice sentence (Therefore, Hence, So we should, Finally) is usually last. Use it to strike options that end with something else.",
+            "example": "If R begins 'Therefore, we should…', keep the options ending in R (QSPR, QPSR) and strike SQRP."
+          },
+          {
+            "title": "Read the surviving option once, fully",
+            "trick": "Before marking, read the whole paragraph in the chosen order. Every 'this', 'he' or 'however' should make sense where it stands.",
+            "example": "If 'This time could be used for study' follows 'women walk for hours', 'this time' clearly means those hours. Correct."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Parts of a single sentence",
+            "how_to_spot": "A starting word or phrase may be given, and P, Q, R, S are short phrases rather than full sentences.",
+            "approach": "Find the subject and the verb first, then attach the object, then add place, time or reason. Words like 'that', 'to' and 'because' must be followed by their clause."
+          },
+          {
+            "name": "Four sentences into a paragraph",
+            "how_to_spot": "P, Q, R, S are complete sentences; no first sentence is given.",
+            "approach": "Pick the independent opener (no pronoun or linker at the start). Then link pronouns and linkers backwards, and put the conclusion last."
+          },
+          {
+            "name": "First and/or last sentence given (S1 … S6)",
+            "how_to_spot": "S1 (and often S6) is fixed; you arrange the middle P, Q, R, S.",
+            "approach": "Ask which piece continues S1 directly and which leads naturally into S6. Then fill the middle using pairs."
+          },
+          {
+            "name": "Process or story",
+            "how_to_spot": "Words like first, then, after a few days, at last, finally, or a chain of actions.",
+            "approach": "Put the events in the order they would really happen; check that each step needs the one before it."
+          }
+        ],
+        "common_mistakes": [
+          "Starting with a sentence that begins with 'He', 'This', 'However' or 'So' — such sentences need something before them.",
+          "Choosing an option because the first two pieces fit, without reading the rest of the order.",
+          "Ignoring small words like 'also', 'there', 'such' and 'these' — they are the strongest clues.",
+          "In broken sentences, separating 'to', 'that' or 'because' from the words that must follow them.",
+          "Using your own idea of what 'should' happen instead of the clues written in the pieces."
+        ],
+        "speed_tips": [
+          "Spend 10 seconds finding the opener; it usually removes half the options.",
+          "Mark mandatory pairs with a small arrow (R→P) on rough paper and match them against the options.",
+          "Do not build the full order yourself if the options differ at only one spot — test just that spot.",
+          "If two options remain, read both quickly in full; the wrong one will have a pronoun or linker that makes no sense."
+        ],
+        "remember": [
+          "Opener = names the topic in full and needs nothing before it.",
+          "Pronoun or 'This/These/Such' → goes after the noun it refers to.",
+          "However/But/Yet → contrast; So/Therefore/Hence → result or conclusion.",
+          "First → then → after that → finally: time order.",
+          "Conclusion or advice usually comes last.",
+          "Always read the final order once before marking."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Arrange the parts P, Q, R and S in the correct order to form a meaningful sentence.\nP: to learn that\nQ: The little girl was happy\nR: the first prize\nS: she had won",
+          "steps": [
+            "Find the subject and verb: Q 'The little girl was happy' is the only part that can start the sentence.",
+            "'happy to learn that' — P must follow Q, and 'that' must be followed by a clause.",
+            "The clause is S 'she had won', and what she won is R 'the first prize'.",
+            "Full sentence: The little girl was happy to learn that she had won the first prize. Order: QPSR."
+          ],
+          "answer": "QPSR",
+          "options": [
+            "QSPR",
+            "QPSR",
+            "SQPR",
+            "PQSR"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "shortcut": "Only Q has a capital letter and a subject + verb, so the answer starts with Q. 'that' (P) must be followed by 'she had won' (S)."
+        },
+        {
+          "prompt": "The first sentence (S1) of a paragraph is given. Arrange the sentences P, Q, R and S in the correct order to complete it.\nS1: Water is essential for all living things.\nP: Yet, in many villages, women walk for hours to fetch it.\nQ: Without it, no plant can grow and no animal can survive.\nR: This shows that saving water is everyone's duty.\nS: This time could be used for study or work instead.",
+          "steps": [
+            "Q continues S1: it explains why water is essential ('Without it…').",
+            "P begins with 'Yet' — a contrast: water is essential, yet it is hard to get. So P comes after Q.",
+            "S says 'This time' — the hours spent walking in P. So S follows P (mandatory pair PS).",
+            "R 'This shows that…' is the conclusion, so it comes last. Order: QPSR."
+          ],
+          "answer": "QPSR",
+          "options": [
+            "PSQR",
+            "QSPR",
+            "QPSR",
+            "PQSR"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "shortcut": "Mandatory pair: P (walk for hours) → S (this time). Only QPSR and PSQR have 'PS'; PSQR fails because Q's 'it' would then mean 'time'."
+        },
+        {
+          "prompt": "Arrange the sentences P, Q, R and S in the correct order to form a meaningful paragraph.\nP: Then add the tea leaves and let the water boil for a minute.\nQ: First, boil a cup of water in a pan.\nR: Finally, strain the tea into a cup and serve it hot.\nS: When the water turns dark brown, pour in the milk and add sugar.",
+          "steps": [
+            "'First' marks Q as the opening step; 'Finally' marks R as the last step.",
+            "The water can turn dark brown (S) only after the tea leaves are added (P). So P comes before S.",
+            "Order: Q (boil water) → P (add tea leaves) → S (add milk and sugar) → R (strain and serve) = QPSR."
+          ],
+          "answer": "QPSR",
+          "options": [
+            "QPSR",
+            "QSPR",
+            "PQSR",
+            "QPRS"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "shortcut": "First = start, Finally = end. Only the middle pair P/S needs thought, and 'turns dark brown' needs the tea leaves first."
+        },
+        {
+          "prompt": "The first sentence (S1) and the last sentence (S6) of a paragraph are given. Arrange the middle sentences P, Q, R and S in the correct order.\nS1: Tsering wanted to buy a new bicycle.\nP: So he began to save a little money every week.\nQ: But his father said that he must earn half of its price himself.\nR: After six months, he had saved enough.\nS: He asked his father for the money.\nS6: Proudly, he walked to the shop with his father to buy it.",
+          "steps": [
+            "After wanting a bicycle, the natural next step is to ask for money: S follows S1.",
+            "Q begins with 'But his father said…' — this is the father's reply to the request, so Q follows S.",
+            "P 'So he began to save' is Tsering's response to the father's condition: Q → P.",
+            "R 'After six months, he had saved enough' follows the saving and leads into S6 (walking to the shop). Order: SQPR."
+          ],
+          "answer": "SQPR",
+          "options": [
+            "SPQR",
+            "QSPR",
+            "SQRP",
+            "SQPR"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "shortcut": "Chain the cause and effect: ask (S) → but father says earn (Q) → so he saves (P) → after six months, enough (R)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-sentence-rearrangement-01",
+          "prompt": "Arrange the parts P, Q, R and S in the correct order to form a meaningful sentence.\nThe doctor advised\nP: the patient\nQ: to take\nR: complete rest\nS: for two weeks",
+          "options": [
+            "PQRS",
+            "QPRS",
+            "PRQS",
+            "RPQS"
+          ],
+          "answer": "A",
+          "explanation": "The doctor advised the patient to take complete rest for two weeks. 'advised' is followed by the person (P), then 'to take' (Q) and what to take (R), then the time (S).",
+          "steps": [
+            "'advised' + person: P 'the patient'.",
+            "Then the infinitive Q 'to take' and its object R 'complete rest'.",
+            "The time phrase S 'for two weeks' comes at the end. Order: PQRS."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-sentence-rearrangement-02",
+          "prompt": "Arrange the parts P, Q, R and S in the correct order to form a meaningful sentence.\nWhen the bell rang,\nP: out of the classroom\nQ: all the children\nR: ran\nS: towards the playground",
+          "options": [
+            "RQPS",
+            "QRPS",
+            "QPRS",
+            "QRSP"
+          ],
+          "answer": "B",
+          "explanation": "When the bell rang, all the children ran out of the classroom towards the playground. Subject Q, verb R, then the place they left (P), then where they went (S).",
+          "steps": [
+            "Subject: Q 'all the children'; verb: R 'ran'.",
+            "First where they ran from (P 'out of the classroom'), then where to (S 'towards the playground'). Order: QRPS."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-sentence-rearrangement-03",
+          "prompt": "Arrange the parts P, Q, R and S in the correct order to form a meaningful sentence.\nP: is the highest\nQ: Mount Everest\nR: in the world\nS: mountain",
+          "options": [
+            "QSPR",
+            "PQSR",
+            "QPSR",
+            "SQPR"
+          ],
+          "answer": "C",
+          "explanation": "Mount Everest is the highest mountain in the world. Subject Q, verb phrase P, noun S, place R.",
+          "steps": [
+            "Subject: Q 'Mount Everest'.",
+            "'is the highest' (P) needs its noun 'mountain' (S).",
+            "'in the world' (R) ends the sentence. Order: QPSR."
+          ],
+          "difficulty": "easy",
+          "shortcut": "'the highest' must be followed directly by the noun 'mountain' — look for PS together."
+        },
+        {
+          "id": "lsb-sentence-rearrangement-04",
+          "prompt": "Arrange the parts P, Q, R and S in the correct order to form a meaningful sentence.\nSince\nP: was put off\nQ: it was raining\nR: the match\nS: heavily",
+          "options": [
+            "RPQS",
+            "QRSP",
+            "QPRS",
+            "QSRP"
+          ],
+          "answer": "D",
+          "explanation": "Since it was raining heavily, the match was put off. The reason (Q + S) comes after 'Since', then the result (R + P).",
+          "steps": [
+            "'Since' introduces the reason: Q 'it was raining' + S 'heavily'.",
+            "Then the main clause: R 'the match' + P 'was put off'. Order: QSRP.",
+            "RPQS ('Since the match was put off, it was raining heavily') is grammatical but makes no sense — rain does not happen because a match is cancelled."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-sentence-rearrangement-05",
+          "prompt": "Arrange the parts P, Q, R and S in the correct order to form a meaningful sentence.\nThe book\nP: that you gave me\nQ: very interesting\nR: last week\nS: is",
+          "options": [
+            "PRSQ",
+            "PSQR",
+            "RPSQ",
+            "SQPR"
+          ],
+          "answer": "A",
+          "explanation": "The book that you gave me last week is very interesting. P and R describe the book; then come the verb S and the complement Q.",
+          "steps": [
+            "'The book that you gave me' — P follows the subject directly.",
+            "'last week' (R) tells when it was given, so it stays with P.",
+            "Then the main verb S 'is' and Q 'very interesting'. Order: PRSQ."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-sentence-rearrangement-06",
+          "prompt": "Arrange the sentences P, Q, R and S in the correct order to form a meaningful paragraph.\nP: Soon, a tiny shoot pushes up through the soil.\nQ: A seed is put into moist soil.\nR: Over the weeks, the shoot grows into a young plant with leaves.\nS: After a few days, it swells and splits open.",
+          "options": [
+            "QPSR",
+            "QSPR",
+            "SQPR",
+            "QSRP"
+          ],
+          "answer": "B",
+          "explanation": "Q (seed sown) → S (it swells and splits) → P (a shoot comes up) → R (the shoot becomes a plant). This is the order of growth.",
+          "steps": [
+            "Q opens: it introduces 'a seed'. S's 'it' refers to the seed, so S follows Q.",
+            "A shoot can come out only after the seed splits: S → P.",
+            "R speaks of 'the shoot' growing over weeks, so it follows P. Order: QSPR."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-sentence-rearrangement-07",
+          "prompt": "The first sentence (S1) of a paragraph is given. Arrange the sentences P, Q, R and S in the correct order to complete it.\nS1: Last Sunday, we visited my uncle's farm.\nP: There, he showed us the cows, the goats and a newborn calf.\nQ: My uncle was waiting for us at the gate.\nR: When we left, he gave us a basket of fresh apricots.\nS: Then he took us to the cattle shed.",
+          "options": [
+            "QPSR",
+            "SPQR",
+            "QSPR",
+            "QSRP"
+          ],
+          "answer": "C",
+          "explanation": "Q (uncle at the gate) → S (took us to the cattle shed) → P (there he showed us the animals) → R (when we left, apricots).",
+          "steps": [
+            "Q introduces 'my uncle', so it comes first; 'he' in the other sentences refers to him.",
+            "'There' in P means the cattle shed, so S → P is a fixed pair.",
+            "R 'When we left' is the end of the visit. Order: QSPR."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-sentence-rearrangement-08",
+          "prompt": "Arrange the sentences P, Q, R and S in the correct order to form a meaningful paragraph.\nP: However, it can also waste a lot of our time.\nQ: The mobile phone has made life much easier.\nR: Therefore, we should use it wisely.\nS: We can talk to anyone, pay bills and even study with it.",
+          "options": [
+            "QPSR",
+            "QSPR",
+            "SQPR",
+            "QSRP"
+          ],
+          "answer": "B",
+          "explanation": "Q states the topic; S gives the benefits; P ('However') gives the drawback; R ('Therefore') gives the advice.",
+          "steps": [
+            "Q is the opener — it names 'the mobile phone'.",
+            "S explains how life is easier, so it supports Q directly.",
+            "P 'However…' turns to the bad side, and R 'Therefore…' concludes. Order: QSPR."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-sentence-rearrangement-09",
+          "prompt": "Arrange the sentences P, Q, R and S in the correct order to form a meaningful paragraph.\nP: It dropped pebbles into the pot one by one.\nQ: A thirsty crow found a pot, but the water was too low for its beak to reach.\nR: At last, it drank the water and flew away happily.\nS: Slowly, the water rose to the top.",
+          "options": [
+            "QPSR",
+            "QSPR",
+            "PQSR",
+            "QPRS"
+          ],
+          "answer": "A",
+          "explanation": "Q introduces the crow and its problem; P is its idea (pebbles); S is the result (water rises); R is the end (it drinks).",
+          "steps": [
+            "Q opens — it names 'a thirsty crow'. P's 'It' needs Q before it.",
+            "The water rises (S) because of the pebbles (P): P → S.",
+            "'At last' (R) closes the story. Order: QPSR."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-sentence-rearrangement-10",
+          "prompt": "Arrange the sentences P, Q, R and S in the correct order to form a meaningful paragraph.\nP: As a result, solar energy is widely used there.\nQ: Ladakh gets bright sunshine on most days of the year.\nR: Solar water heaters and solar cookers are common sights in many homes.\nS: This is because the region receives very little rain, so clouds are rare.",
+          "options": [
+            "SQPR",
+            "QPSR",
+            "QSRP",
+            "QSPR"
+          ],
+          "answer": "D",
+          "explanation": "Q (lots of sunshine) → S (why: little rain, few clouds) → P (as a result, solar energy is used) → R (examples of solar devices).",
+          "steps": [
+            "Q opens — it names Ladakh and states the fact.",
+            "S 'This is because…' explains Q, so it must follow Q directly.",
+            "P 'As a result' gives the effect of the sunshine, and R gives examples of that use. Order: QSPR."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-sentence-rearrangement-11",
+          "prompt": "The first sentence (S1) of a paragraph is given. Arrange the sentences P, Q, R and S in the correct order to complete it.\nS1: Plastic bags are cheap and easy to carry.\nP: These animals often fall ill and some even die.\nQ: But once used, they are usually thrown away.\nR: Many of them end up in drains and fields, where cows and goats eat them.\nS: For this reason, several states have banned thin plastic bags.",
+          "options": [
+            "QPRS",
+            "RPQS",
+            "QRPS",
+            "QRSP"
+          ],
+          "answer": "C",
+          "explanation": "Q ('But…') turns from the good side in S1 to the problem; R says where the bags go and names the animals; P ('These animals') follows R; S ('For this reason') concludes.",
+          "steps": [
+            "Q 'But once used…' contrasts with S1, so it follows S1.",
+            "R 'Many of them' = the thrown-away bags, so Q → R.",
+            "P 'These animals' needs R's 'cows and goats': R → P.",
+            "S 'For this reason' sums up the harm. Order: QRPS."
+          ],
+          "difficulty": "hard",
+          "shortcut": "Mandatory pair R → P ('cows and goats' → 'These animals'). 'RP' appears only in QRPS and RPQS, and RPQS fails because R's 'Many of them' needs Q before it."
+        },
+        {
+          "id": "lsb-sentence-rearrangement-12",
+          "prompt": "Arrange the sentences P, Q, R and S in the correct order to form a meaningful paragraph.\nP: On 6 April 1930, he picked up a handful of salt at Dandi.\nQ: In 1930, Mahatma Gandhi decided to break the salt law made by the British.\nR: On 12 March, he set out from Sabarmati Ashram with his followers on foot.\nS: This simple act inspired people all over India to defy unjust laws.",
+          "options": [
+            "RQPS",
+            "QPRS",
+            "QRSP",
+            "QRPS"
+          ],
+          "answer": "D",
+          "explanation": "Q (the decision) → R (the march begins on 12 March) → P (salt picked up on 6 April) → S (the effect of this act).",
+          "steps": [
+            "Q opens — it names Mahatma Gandhi and the plan; 'he' in P and R refers to him.",
+            "Dates give the time order: 12 March (R) comes before 6 April (P).",
+            "S 'This simple act' = picking up the salt, so P → S. Order: QRPS."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-sentence-rearrangement-13",
+          "prompt": "Arrange the sentences P, Q, R and S in the correct order to form a meaningful paragraph.\nP: Such people rarely achieve anything great.\nQ: Some people give up at the very first failure.\nR: Others treat every failure as a lesson.\nS: They keep trying until they succeed.",
+          "options": [
+            "QPRS",
+            "QRSP",
+            "RSQP",
+            "QSRP"
+          ],
+          "answer": "A",
+          "explanation": "Q (some give up) → P (such people achieve little) → R (others learn) → S (they keep trying). 'Some … Others' is a pair.",
+          "steps": [
+            "'Others' (R) cannot open; it needs 'Some people' (Q) first.",
+            "P 'Such people rarely achieve anything great' must describe those who give up, so P follows Q directly.",
+            "S 'They keep trying' describes the 'Others' in R. Order: QPRS.",
+            "In QRSP, 'Such people' would refer to those who keep trying — a contradiction."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-sentence-rearrangement-14",
+          "prompt": "The first sentence (S1) and the last sentence (S6) of a paragraph are given. Arrange the middle sentences P, Q, R and S in the correct order.\nS1: Every year, thousands of tourists visit Ladakh.\nP: However, too many visitors also create problems.\nQ: They come to see its monasteries, lakes and mountains.\nR: Heaps of garbage and shortage of water are two of them.\nS: Tourism gives jobs and income to many local families.\nS6: Hence, responsible tourism is the need of the hour.",
+          "options": [
+            "SQPR",
+            "QSPR",
+            "QPRS",
+            "QSRP"
+          ],
+          "answer": "B",
+          "explanation": "Q ('They' = the tourists) follows S1; S gives the good side; P ('However') gives the bad side; R ('two of them' = two problems) explains P; S6 concludes.",
+          "steps": [
+            "Q's 'They' refers to the tourists of S1, so Q comes first.",
+            "S describes the benefit; P 'However…' then turns to the problems.",
+            "R 'two of them' needs P's 'problems': P → R.",
+            "R leads into S6 'Hence, responsible tourism…'. Order: QSPR."
+          ],
+          "difficulty": "hard",
+          "shortcut": "Fixed pair P → R ('problems' → 'two of them'). Q must follow S1 because of 'They'."
+        },
+        {
+          "id": "lsb-sentence-rearrangement-15",
+          "prompt": "The first sentence (S1) and the last sentence (S6) of a paragraph are given. Arrange the middle sentences P, Q, R and S in the correct order.\nS1: Reading is like exercise for the mind.\nP: On the other hand, people who never read often find it hard to express their ideas.\nQ: So make it a habit to read at least a few pages every day.\nR: It keeps the brain active, just as exercise keeps the body fit.\nS: Regular readers also learn to think and speak clearly.\nS6: Even ten minutes a day can make a big difference.",
+          "options": [
+            "RPSQ",
+            "SRPQ",
+            "RSPQ",
+            "RSQP"
+          ],
+          "answer": "C",
+          "explanation": "R explains S1's comparison; S adds a further benefit ('also'); P contrasts with S ('On the other hand' — speak clearly vs. hard to express ideas); Q gives the advice, which leads into S6.",
+          "steps": [
+            "R 'It keeps the brain active, just as exercise…' directly explains S1, so it comes first.",
+            "S says readers 'also' learn — it adds to R: R → S.",
+            "P contrasts non-readers with the regular readers of S: S → P.",
+            "Q 'So make it a habit…' is the advice, and S6 'Even ten minutes a day' follows it. Order: RSPQ."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-spelling",
+      "title": "Spelling & Commonly Confused Words",
+      "tagline": "A handful of rules and a list of trouble words — easy marks once you have seen them.",
+      "position": 11,
+      "estimated_minutes": 25,
+      "importance": "low",
+      "lesson": {
+        "what_is_it": [
+          "Spelling questions ask you to pick the correctly spelt word, or the one word that is spelt wrongly, from four options. A related type gives a sentence with a blank and look-alike words (like affect/effect) and asks which one fits.",
+          "In the Ladakh SSB Paper-I, spelling is a small topic — expect 0–1 question in a paper. But the same trouble words also hide in error-spotting and sentence-improvement questions, so learning them helps across the English section.",
+          "The exam follows British (and Indian) spelling: colour, centre, travelled. Most questions, though, test words that are spelt the same everywhere and are simply easy to get wrong — accommodation, necessary, separate, occurrence.",
+          "You cannot learn every word, but a few rules (doubling a letter, dropping a silent e, i before e) and a list of common trouble words cover most questions."
+        ],
+        "real_life": "A job application that says 'I am writting to apply…' or 'I am intrested' gives a poor first impression before anyone reads your qualifications. Spelling is like neat handwriting — small, but people notice it.",
+        "key_concepts": [
+          {
+            "title": "Double letters in common trouble words",
+            "body": "Many errors come from missing or adding a double letter. Learn these as pictures: accommodation (double c, double m), committee (double m, double t, double e), embarrass (double r, double s), occurrence (double c, double r), millennium (double l, double n), questionnaire (double n), necessary (one c, double s), until (one l), tomorrow (one m, double r).",
+            "example": "accommodation — not accomodation; necessary — not neccessary."
+          },
+          {
+            "title": "Doubling the last consonant before -ed / -ing",
+            "body": "For a word ending in one vowel + one consonant, double the consonant when the stress is on the last syllable: begin → beginning, occur → occurred, refer → referred, admit → admitted. If the stress is not on the last syllable, do not double: visit → visited, open → opened. In British spelling a final l is always doubled: travel → travelled, cancel → cancelled.",
+            "example": "beginning (double n), occurred (double r), visited (single t), travelled (British)."
+          },
+          {
+            "title": "Silent e: drop it or keep it",
+            "body": "Drop the final e before a suffix starting with a vowel: hope → hoping, write → writing, come → coming. Keep it before a suffix starting with a consonant: hope → hopeful, manage → management. After c or g, keep the e before -able or -ous so the sound stays soft: notice → noticeable, manage → manageable, courage → courageous.",
+            "example": "writing (one t, no e), but noticeable (e kept)."
+          },
+          {
+            "title": "i before e, except after c",
+            "body": "When the sound is 'ee', write ie: believe, achieve, niece, piece. After c, write ei: receive, ceiling, deceive. Exceptions to learn by heart: seize, weird, protein.",
+            "example": "receive (c + ei), believe (ie)."
+          },
+          {
+            "title": "y to i, and -ful",
+            "body": "A consonant + y changes y to i before most suffixes: happy → happiness, carry → carried, beauty → beautiful. A vowel + y keeps the y: play → played, enjoy → enjoyment. The suffix -ful has one l: careful, hopeful; but full + y = fully.",
+            "example": "happiness, carried, but played; beautiful (one l)."
+          },
+          {
+            "title": "Commonly confused words",
+            "body": "affect (verb: to influence) / effect (noun: result); principal (head of a school; main) / principle (a rule or belief); stationary (not moving) / stationery (paper, pens); advice (noun) / advise (verb); lose (to fail to keep) / loose (not tight); accept (to receive) / except (leaving out); compliment (praise) / complement (something that completes); desert (sandy land) / dessert (sweet dish).",
+            "example": "The medicine had a quick effect. The weather may affect the match."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Memory hooks for trouble words",
+            "trick": "Use small sentences: necessary — 'one Collar, two Sleeves' (one c, two s). separate — 'there is A RAT in sepARATe'. stationEry — 'E for envelopes'. principLE — 'a principle is a ruLE'. dessert — 'two s, because you want a second helping'.",
+            "example": "Stationery = pens and envelopes; stationary = standing still."
+          },
+          {
+            "title": "Spot the odd one in 'incorrectly spelt' questions",
+            "trick": "Three options are correct, so read slowly, letter by letter, and check the usual danger spots: double letters, ie/ei, and the endings -ance/-ence.",
+            "example": "Receive, Believe, Neice, Achieve → 'Neice' is wrong (niece)."
+          },
+          {
+            "title": "Affect is the Action, Effect is the End result",
+            "trick": "A for Action (verb), E for End result (noun). After 'the', 'an' or 'any', you almost always need effect.",
+            "example": "The effect of the rain … / The rain will affect …"
+          },
+          {
+            "title": "Compare options side by side",
+            "trick": "In 'correctly spelt' questions the four options differ in only one or two spots. Find those spots and decide just those letters.",
+            "example": "Occurrence / Occurence / Ocurrence / Occurrance → the spots are 'cc', 'rr' and '-ence'. Only 'Occurrence' has all three right."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Find the correctly spelt word",
+            "how_to_spot": "Four versions of the same word, or four different words of which only one is right.",
+            "approach": "Find where the options differ (a double letter, ie/ei, a vowel) and decide only those spots."
+          },
+          {
+            "name": "Find the incorrectly spelt word",
+            "how_to_spot": "Four different words; three are correct.",
+            "approach": "Read each word slowly; check double letters and the trouble-word list. Do not stop at the first word that 'looks odd' — check all four."
+          },
+          {
+            "name": "Fill in the blank with the right look-alike word",
+            "how_to_spot": "A sentence with a blank and options like affect/effect, principal/principle, lose/loose.",
+            "approach": "Decide the part of speech needed (noun or verb) and the meaning, then pick the word that matches."
+          },
+          {
+            "name": "Correctly spelt sentence",
+            "how_to_spot": "Four nearly identical sentences, each with a different misspelt word except one.",
+            "approach": "Compare the sentences word by word; the differences show you exactly which words to check."
+          }
+        ],
+        "common_mistakes": [
+          "Writing a single letter where a double is needed (accomodation, comittee, embarass) — or a double where a single is needed (untill, neccessary).",
+          "Mixing up ie and ei (recieve, beleive, neice).",
+          "Confusing look-alike words: principle/principal, stationary/stationery, affect/effect, lose/loose.",
+          "Writing -ance for -ence (occurrance, existance) or the wrong vowel (seperate, definately).",
+          "Reading too fast — the eye sees the word you expect, not the letters written."
+        ],
+        "speed_tips": [
+          "Spend no more than 20–30 seconds; if two options look right, check only the letters where they differ.",
+          "Revise the trouble-word list a few times before the exam rather than learning new rules on the day.",
+          "For look-alike words, decide noun or verb first — it usually settles the answer at once."
+        ],
+        "remember": [
+          "accommodation, committee, embarrass, occurrence, millennium, questionnaire — double letters.",
+          "necessary (one c, two s), separate (a rat inside), definitely (finite inside), until (one l).",
+          "receive, ceiling (ei after c); believe, achieve, niece (ie).",
+          "beginning, occurred, referred; British: travelled, cancelled.",
+          "affect = verb, effect = noun.",
+          "principal = head / main; principle = rule.",
+          "stationary = still; stationery = paper and pens.",
+          "advice = noun, advise = verb; lose = fail to keep, loose = not tight."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Select the correctly spelt word.",
+          "steps": [
+            "The options differ only in the number of c's and m's.",
+            "The correct word has a double c and a double m: ac-com-mo-da-tion.",
+            "So the answer is Accommodation."
+          ],
+          "answer": "Accommodation",
+          "options": [
+            "Acommodation",
+            "Accomodation",
+            "Accommodation",
+            "Acomodation"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "shortcut": "Accommodation has room for two c's and two m's."
+        },
+        {
+          "prompt": "Select the incorrectly spelt word.",
+          "steps": [
+            "Receive: ei after c — correct.",
+            "Believe and Achieve: ie for the 'ee' sound — correct.",
+            "Niece is written with ie (n-i-e-c-e), so 'Neice' is the incorrectly spelt word."
+          ],
+          "answer": "Neice",
+          "options": [
+            "Receive",
+            "Believe",
+            "Achieve",
+            "Neice"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "shortcut": "i before e, except after c: only 'receive' has c before the vowels."
+        },
+        {
+          "prompt": "Choose the word that correctly fills the blank.\nThe new rules will not ______ students who have already applied.",
+          "steps": [
+            "After 'will not' we need a verb (an action).",
+            "'Affect' is the verb meaning 'to influence'; 'effect' is usually a noun meaning 'result'.",
+            "'Infect' means to pass on a disease — wrong meaning. So the answer is affect."
+          ],
+          "answer": "affect",
+          "options": [
+            "effect",
+            "affect",
+            "infect",
+            "effects"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "shortcut": "A for Action (verb) = affect; E for End result (noun) = effect."
+        },
+        {
+          "prompt": "Select the correctly spelt word.",
+          "steps": [
+            "Find the spots where the options differ: 'cc' or 'c', 'rr' or 'r', and '-ence' or '-ance'.",
+            "The correct word has double c, double r and ends in -ence: oc-cur-rence (occur → occurred → occurrence).",
+            "So the answer is Occurrence."
+          ],
+          "answer": "Occurrence",
+          "options": [
+            "Occurence",
+            "Ocurrence",
+            "Occurrance",
+            "Occurrence"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "shortcut": "Occur doubles its r before a suffix (occurred, occurring), and the noun ends in -ence."
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-spelling-01",
+          "prompt": "Select the correctly spelt word.",
+          "options": [
+            "Neccessary",
+            "Necessary",
+            "Necesary",
+            "Neccesary"
+          ],
+          "answer": "B",
+          "explanation": "Necessary has one c and a double s: ne-ces-sa-ry.",
+          "steps": [
+            "Compare the c's and s's in the options.",
+            "Memory hook: one Collar, two Sleeves — one c, two s.",
+            "Only 'Necessary' fits."
+          ],
+          "difficulty": "easy",
+          "shortcut": "One collar, two sleeves."
+        },
+        {
+          "id": "lsb-spelling-02",
+          "prompt": "Select the incorrectly spelt word.",
+          "options": [
+            "Library",
+            "Tomorrow",
+            "Febuary",
+            "Calendar"
+          ],
+          "answer": "C",
+          "explanation": "The month is spelt February — there is an r after the b. 'Febuary' is wrong.",
+          "steps": [
+            "Library, Tomorrow (one m, two r) and Calendar are correct.",
+            "February has 'br': Feb-ru-ary. So 'Febuary' is misspelt."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-spelling-03",
+          "prompt": "Choose the word that correctly fills the blank.\nThe car remained ______ at the red light.",
+          "options": [
+            "stationery",
+            "statutory",
+            "stationer",
+            "stationary"
+          ],
+          "answer": "D",
+          "explanation": "Stationary means 'not moving'. Stationery means paper, pens and envelopes. A car standing still is stationary.",
+          "steps": [
+            "The meaning needed is 'not moving'.",
+            "stationary (with -ary) = still; stationery (with -ery) = writing material.",
+            "So the answer is 'stationary'."
+          ],
+          "difficulty": "easy",
+          "shortcut": "stationEry — E for envelopes."
+        },
+        {
+          "id": "lsb-spelling-04",
+          "prompt": "Select the correctly spelt word.",
+          "options": [
+            "Separate",
+            "Seperate",
+            "Separete",
+            "Saparate"
+          ],
+          "answer": "A",
+          "explanation": "Separate is spelt sep-a-rate: there is 'a rat' in the middle.",
+          "steps": [
+            "The danger spot is the second vowel: separate, not seperate.",
+            "Memory hook: there is A RAT in sepARATe.",
+            "So the answer is 'Separate'."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-spelling-05",
+          "prompt": "Choose the word that correctly fills the blank.\nMy grandfather gave me some good ______ about saving money.",
+          "options": [
+            "advice",
+            "advise",
+            "advices",
+            "advised"
+          ],
+          "answer": "A",
+          "explanation": "After 'some good' we need a noun. 'Advice' is the noun; 'advise' is the verb. 'Advice' is uncountable, so 'advices' is wrong.",
+          "steps": [
+            "'some good ______' needs a noun.",
+            "advice (with c) = noun; advise (with s) = verb.",
+            "Advice has no plural form 'advices'. Answer: advice."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-spelling-06",
+          "prompt": "Select the correctly spelt word.",
+          "options": [
+            "Embarass",
+            "Embarrass",
+            "Embaras",
+            "Emabrrass"
+          ],
+          "answer": "B",
+          "explanation": "Embarrass has a double r and a double s: em-bar-rass.",
+          "steps": [
+            "The options differ in the r's and s's.",
+            "The correct spelling is e-m-b-a-r-r-a-s-s.",
+            "So the answer is 'Embarrass'."
+          ],
+          "difficulty": "medium",
+          "shortcut": "Double r, double s — two red cheeks when you are embarrassed."
+        },
+        {
+          "id": "lsb-spelling-07",
+          "prompt": "Select the incorrectly spelt word.",
+          "options": [
+            "Beginning",
+            "Committee",
+            "Untill",
+            "Occasion"
+          ],
+          "answer": "C",
+          "explanation": "Until has only one l at the end. 'Untill' is wrong (even though 'till' has two).",
+          "steps": [
+            "Beginning (double n), Committee (double m, t, e) and Occasion (double c, single s) are correct.",
+            "Until ends in a single l. So 'Untill' is misspelt."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-spelling-08",
+          "prompt": "Choose the word that correctly fills the blank.\nThe ______ of the school addressed the students at the morning assembly.",
+          "options": [
+            "principle",
+            "principal",
+            "principel",
+            "principals"
+          ],
+          "answer": "B",
+          "explanation": "Principal means the head of a school (or 'main'). Principle means a rule or belief. 'The ______ of the school' is one person, so 'principal'.",
+          "steps": [
+            "The blank is the person who heads the school.",
+            "principal = head / main; principle = rule.",
+            "'addressed' with 'The' and one person rules out the plural. Answer: principal."
+          ],
+          "difficulty": "medium",
+          "shortcut": "A principle is a ruLE; the principAL is your pAL."
+        },
+        {
+          "id": "lsb-spelling-09",
+          "prompt": "Choose the word that correctly fills the blank.\nDo not ______ your ticket; you will need it at the exit gate.",
+          "options": [
+            "loose",
+            "loss",
+            "lose",
+            "lost"
+          ],
+          "answer": "C",
+          "explanation": "Lose means 'to fail to keep'. Loose means 'not tight'. Loss is a noun, and 'lost' cannot follow 'Do not'.",
+          "steps": [
+            "'Do not ______' needs the base form of a verb.",
+            "lose (one o) = fail to keep; loose (two o's) = not tight.",
+            "Answer: lose."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-spelling-10",
+          "prompt": "Select the correctly spelt word.",
+          "options": [
+            "Definately",
+            "Defenitely",
+            "Definitly",
+            "Definitely"
+          ],
+          "answer": "D",
+          "explanation": "Definitely comes from 'definite' + ly: de-fi-nite-ly.",
+          "steps": [
+            "Think of the word 'finite' inside: de-FINITE-ly.",
+            "So there is no 'a', and the e of 'definite' stays.",
+            "Answer: Definitely."
+          ],
+          "difficulty": "medium",
+          "shortcut": "Definitely has 'finite' inside it."
+        },
+        {
+          "id": "lsb-spelling-11",
+          "prompt": "Select the correctly spelt word.",
+          "options": [
+            "Millennium",
+            "Millenium",
+            "Milennium",
+            "Millenneum"
+          ],
+          "answer": "A",
+          "explanation": "Millennium has a double l and a double n: mil-len-ni-um.",
+          "steps": [
+            "Check the l's, the n's and the ending.",
+            "The correct word is m-i-l-l-e-n-n-i-u-m (from Latin mille = thousand, annus = year).",
+            "Answer: Millennium."
+          ],
+          "difficulty": "hard",
+          "shortcut": "mille (thousand, double l) + annus (year, double n)."
+        },
+        {
+          "id": "lsb-spelling-12",
+          "prompt": "Select the incorrectly spelt word.",
+          "options": [
+            "Conscientious",
+            "Mischievous",
+            "Perseverance",
+            "Priviledge"
+          ],
+          "answer": "D",
+          "explanation": "Privilege has no d: p-r-i-v-i-l-e-g-e. 'Priviledge' is a common error (people add a d as in 'knowledge').",
+          "steps": [
+            "Conscientious, Mischievous (not 'mischievious') and Perseverance are correct.",
+            "Privilege ends in -lege, with no d. So 'Priviledge' is misspelt."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-spelling-13",
+          "prompt": "Select the correctly spelt word.",
+          "options": [
+            "Questionnaire",
+            "Questionaire",
+            "Questionnare",
+            "Quessionnaire"
+          ],
+          "answer": "A",
+          "explanation": "Questionnaire has a double n and ends in -aire: ques-tion-naire.",
+          "steps": [
+            "Check the n's and the ending.",
+            "The correct spelling is q-u-e-s-t-i-o-n-n-a-i-r-e.",
+            "Answer: Questionnaire."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-spelling-14",
+          "prompt": "Select the sentence in which every word is correctly spelt.",
+          "options": [
+            "The comittee recommended immediate action.",
+            "The committee recommended immediate action.",
+            "The committee recomended immediate action.",
+            "The committee recommended imediate action."
+          ],
+          "answer": "B",
+          "explanation": "Committee (double m, double t, double e), recommended (one c, double m) and immediate (double m) are all correct only in this sentence.",
+          "steps": [
+            "Compare the sentences: they differ in committee, recommended and immediate.",
+            "committee = double m, double t, double e; recommend = one c, double m; immediate = double m.",
+            "Only the second sentence has all three right."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-spelling-15",
+          "prompt": "Select the incorrectly spelt word.",
+          "options": [
+            "Surveillance",
+            "Lieutenant",
+            "Bureaucrasy",
+            "Entrepreneur"
+          ],
+          "answer": "C",
+          "explanation": "Bureaucracy ends in -cracy (like democracy), not -crasy. The other three are correct.",
+          "steps": [
+            "Surveillance, Lieutenant and Entrepreneur are correctly spelt.",
+            "Bureaucracy, like democracy, ends in -cracy. So 'Bureaucrasy' is misspelt."
+          ],
+          "difficulty": "hard",
+          "shortcut": "-cracy = rule (democracy, bureaucracy)."
+        }
+      ]
+    }
+  ]
+}

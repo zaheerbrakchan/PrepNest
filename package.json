@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check": "eslint && tsc --noEmit && node scripts/validate-content.mjs && node scripts/validate-pyq.mjs && node scripts/validate-mocks.mjs prelims && node scripts/validate-mocks.mjs mains && node scripts/validate-mocks.mjs ladakh"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
@@ -14,10 +15,12 @@
     "jose": "^6.3.1",
     "lucide-react": "^1.94.0",
     "next": "16.5.3",
+    "openai": "^7.80.0",
     "pg": "^8.23.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "tailwind-merge": "^3.7.3"
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
@@ -29,5 +32,8 @@
     "eslint-config-next": "16.5.3",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=20.9.0"
   }
 }

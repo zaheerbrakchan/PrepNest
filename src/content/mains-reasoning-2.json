@@ -1,0 +1,1451 @@
+{
+  "subject": {
+    "slug": "reasoning-mains",
+    "name": "Reasoning (Mains)",
+    "description": "Mains-level puzzles, seating, machine input-output, critical reasoning and statement-based logic.",
+    "icon": "02",
+    "color": "lavender",
+    "position": 11,
+    "track": "mains"
+  },
+  "topics": [
+    {
+      "slug": "critical-reasoning",
+      "title": "Critical Reasoning",
+      "tagline": "Find the hidden assumption, the fact that breaks or supports an argument, and the conclusion that truly follows.",
+      "position": 4,
+      "estimated_minutes": 50,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Critical reasoning questions give you a short passage — usually 3 to 6 lines about banking, the economy, business or society — and ask you to think about the argument inside it.",
+          "Every argument has two parts: a conclusion (what the writer wants you to accept) and a reason (why you should accept it). Your job is to find the gap between the two.",
+          "The common question types are: assumption, strengthen, weaken, inference, conclusion, cause and effect, course of action and explaining a surprising result.",
+          "In the mains exam, 4 to 6 such questions usually come in a 40-question reasoning paper. They need no maths and no outside facts — only careful reading."
+        ],
+        "real_life": "A branch manager says: 'Let us open on Sundays, because our customers are office workers.' Before agreeing, you would quietly ask: 'Are office workers really free on Sundays? Will they come?' That quiet question is critical reasoning — you are checking the hidden link between the reason and the plan.",
+        "key_concepts": [
+          {
+            "title": "Conclusion and reason",
+            "body": "First, find the conclusion — the main claim. Words like 'so', 'therefore', 'hence', 'should' often point to it. The rest of the passage is the reason (evidence).",
+            "example": "'Loan defaults fell, so the new checks are working.' Conclusion: the checks are working. Reason: defaults fell."
+          },
+          {
+            "title": "Assumption",
+            "body": "An assumption is an unstated idea that MUST be true for the argument to work. It is never written in the passage. It is usually a small, modest statement — not an extreme one.",
+            "example": "'Offer a cashback to increase card use' assumes that at least some people care about cashback."
+          },
+          {
+            "title": "Strengthen and weaken",
+            "body": "A strengthener is a new fact that makes the conclusion more likely. A weakener makes it less likely — most often by showing another cause, or by showing that the reason is false or does not apply.",
+            "example": "Claim: 'Sales rose because of our ad.' Weakener: 'A rival shop closed in the same week.'"
+          },
+          {
+            "title": "Inference and conclusion",
+            "body": "An inference is something that must be (or is very likely to be) true from the given passage alone. Do not add outside facts. Do not jump to big claims.",
+            "example": "'Most new accounts were opened in villages' → safe inference: villages were an important source of new accounts."
+          },
+          {
+            "title": "Cause and effect",
+            "body": "A cause comes first and produces the effect. Two events can also both be effects of one common cause, or have separate causes. Ask: could one really lead to the other?",
+            "example": "'Heavy rain' (cause) → 'Low attendance at the market' (effect)."
+          },
+          {
+            "title": "Course of action",
+            "body": "A good course of action is practical, solves or reduces the problem, and is not extreme. 'Shut everything down' or 'ban it forever' is almost always wrong.",
+            "example": "Problem: long queues at a branch. Good action: add a counter at peak hours. Bad action: close the branch."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Negation test for assumptions",
+            "trick": "Turn the option into its opposite. If the argument now falls apart, the option is an assumption.",
+            "example": "Option: 'Some customers want cashback.' Opposite: 'No customer wants cashback.' Then the cashback plan fails → it is an assumption."
+          },
+          {
+            "title": "Look for another cause",
+            "trick": "When a passage says 'X happened, so Y caused it', the best weakener usually gives a different cause for X.",
+            "example": "'Profits rose after the new CEO joined.' Weakener: 'Interest rates fell sharply that year, lifting all banks' profits.'"
+          },
+          {
+            "title": "Kill extreme words",
+            "trick": "Options with 'all', 'always', 'never', 'only', 'completely', 'immediately ban' are usually wrong in assumption, inference and action questions.",
+            "example": "'All customers have smartphones' is rarely a valid assumption; 'many customers can use the app' may be."
+          },
+          {
+            "title": "Stay inside the scope",
+            "trick": "If an option talks about something the argument never discussed (another city, cost, staff mood), it usually neither strengthens nor weakens.",
+            "example": "Argument about pollution from trucks → an option about truck drivers' protests is out of scope."
+          },
+          {
+            "title": "EXCEPT questions: find the odd one",
+            "trick": "In 'all of these weaken EXCEPT', four options weaken. The answer is the one that strengthens or is neutral.",
+            "example": "Four options give other reasons for falling deaths; one says head-injury deaths fell most → it supports, so it is the answer."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Assumption",
+            "how_to_spot": "'Which is an assumption implicit…', 'The argument depends on…'",
+            "approach": "Find the conclusion and reason, then pick the link that must be true. Use the negation test."
+          },
+          {
+            "name": "Strengthen / weaken",
+            "how_to_spot": "'If true, most strengthens / weakens…'",
+            "approach": "Target the reason–conclusion link. Weaken with another cause or a broken reason; strengthen by ruling out other causes or confirming the reason."
+          },
+          {
+            "name": "Inference / conclusion",
+            "how_to_spot": "'Which can be inferred…', 'Which conclusion follows…'",
+            "approach": "Pick the safest statement that the passage supports without outside facts."
+          },
+          {
+            "name": "Cause and effect",
+            "how_to_spot": "Two statements, options like 'I is the cause and II is its effect'",
+            "approach": "Check time order and logic. If neither leads to the other but both happen together, look for a common cause."
+          },
+          {
+            "name": "Paradox / explain",
+            "how_to_spot": "'Which best explains the surprising result…'",
+            "approach": "Choose the fact that lets both parts of the passage be true at the same time."
+          },
+          {
+            "name": "Flaw / course of action",
+            "how_to_spot": "'Which is the flaw…', 'Which action should be taken…'",
+            "approach": "Flaw: name the bad jump (often cause confused with link). Action: practical, reduces the problem, not extreme."
+          }
+        ],
+        "common_mistakes": [
+          "Choosing an option because it is true in real life, though the passage does not support it.",
+          "Picking a strong, extreme option as an assumption ('all', 'only', 'never').",
+          "Treating a repeat of the passage as a strengthener — it adds nothing new.",
+          "In weaken questions, attacking the conclusion with an opinion instead of a fact.",
+          "Missing the word EXCEPT or NOT in the question stem."
+        ],
+        "speed_tips": [
+          "Read the question stem first, so you know what to look for in the passage.",
+          "Say the conclusion to yourself in one line before reading the options.",
+          "Eliminate out-of-scope and extreme options first; usually two are left.",
+          "Spend about 60–75 seconds per question; do not get stuck on one."
+        ],
+        "remember": [
+          "Conclusion = what; reason = why; assumption = the hidden link.",
+          "Assumptions are modest; extreme options are traps.",
+          "Best weakener = another cause or a broken reason.",
+          "Inference must follow from the passage alone.",
+          "Good action: practical, solves the problem, not extreme.",
+          "Read EXCEPT and NOT stems twice."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A bank says: 'We will give a free gift to every customer who opens a fixed deposit this month.' What is the assumption?",
+          "steps": [
+            "Conclusion/plan: give a gift to get more fixed deposits.",
+            "For the plan to work, people must care about the gift.",
+            "Negation: 'No one is attracted by a free gift' → the plan fails.",
+            "So the assumption is that the gift will attract at least some customers."
+          ],
+          "answer": "The free gift will attract at least some customers to open fixed deposits.",
+          "options": [
+            "The free gift will attract at least some customers to open fixed deposits.",
+            "Customers who open fixed deposits do not care about interest rates.",
+            "The bank will make a loss on this offer.",
+            "Every customer of the bank will open a fixed deposit this month.",
+            "Other banks do not give free gifts."
+          ],
+          "correct": "A",
+          "shortcut": "Plans with an offer always assume that someone is interested in the offer.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Argument: 'Our new training programme improved staff speed — the time to open an account fell from 30 to 18 minutes after the training.' Which fact would weaken this?",
+          "steps": [
+            "Reason: account-opening time fell after training.",
+            "Conclusion: training caused the fall.",
+            "Weaken by showing another cause.",
+            "Example: 'In the same month, the bank cut the account form from 6 pages to 2.'"
+          ],
+          "answer": "In the same month, the account form was shortened from 6 pages to 2.",
+          "options": [
+            "Staff who attended the training said they found it useful.",
+            "In the same month, the account form was shortened from 6 pages to 2.",
+            "The training was given by experienced trainers.",
+            "After the training, staff also became faster at other counter tasks.",
+            "Customers said the staff were polite during account opening."
+          ],
+          "correct": "B",
+          "shortcut": "'After X, Y improved, so X caused it' → look for another change at the same time.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Surprising fact: 'After a town got its first ATM, the number of people visiting the bank branch went up, not down.' Which explains this best?",
+          "steps": [
+            "We expect an ATM to reduce branch visits.",
+            "We need a fact that makes both things true together.",
+            "If the ATM brought many new people into banking, some of them would also need the branch for other work.",
+            "That explains the rise."
+          ],
+          "answer": "The ATM led many first-time users to open accounts, and they visited the branch for passbooks, loans and other services.",
+          "options": [
+            "ATMs are cheaper for banks to run than branches.",
+            "Many people in the town prefer to withdraw cash from the ATM.",
+            "The ATM led many first-time users to open accounts, and they visited the branch for passbooks, loans and other services.",
+            "The branch reduced its working hours after the ATM opened.",
+            "Other towns saw branch visits fall after getting ATMs."
+          ],
+          "correct": "C",
+          "shortcut": "Paradox answers explain BOTH parts; they do not deny the facts.",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "critical-reasoning-01",
+          "prompt": "A bank has announced: 'Customers who keep an average monthly balance of ₹10,000 or more will get free SMS alerts.'\nWhich of the following is an assumption implicit in the bank's announcement?",
+          "options": [
+            "Some customers value free SMS alerts enough to keep a higher balance.",
+            "All customers of the bank already keep more than ₹10,000.",
+            "Sending SMS alerts costs the bank nothing.",
+            "Customers with lower balances will close their accounts.",
+            "Other banks charge more for SMS alerts."
+          ],
+          "answer": "A",
+          "explanation": "The offer is meant to encourage higher balances, so the bank must believe at least some customers care about free alerts.",
+          "steps": [
+            "Plan: free alerts in exchange for a higher balance.",
+            "Negate A: 'No customer values the alerts' → the offer is pointless. So A is implicit.",
+            "B, C, D are extreme or unrelated; E talks about other banks, not needed."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "critical-reasoning-02",
+          "prompt": "Argument: The city should build a flyover on Station Road, because traffic jams on that road have increased sharply over the last two years.\nWhich of the following, if true, most weakens the argument?",
+          "options": [
+            "Traffic in the whole city has grown in the last two years.",
+            "The jams on Station Road are caused by metro construction work that will be finished in four months.",
+            "Station Road connects the railway station to the main market.",
+            "Many residents have written to the city council asking for a flyover.",
+            "A nearby city built a flyover last year."
+          ],
+          "answer": "B",
+          "explanation": "If the jams come from a short-term cause that will soon end, a permanent flyover is not needed. This breaks the reason.",
+          "steps": [
+            "Conclusion: build a flyover. Reason: jams have risen.",
+            "B shows the jams are temporary → the reason no longer supports a permanent flyover.",
+            "A, C, D support or are neutral; E is about another city."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "critical-reasoning-03",
+          "prompt": "A survey of 2,000 small shopkeepers found that those who accepted digital payments reported higher monthly sales than those who accepted only cash. However, most of the shops accepting digital payments were in busy market areas.\nWhich of the following can be inferred from the passage?",
+          "options": [
+            "Accepting digital payments definitely increases a shop's sales.",
+            "Shops in busy markets refuse to accept cash.",
+            "The higher sales may be partly due to location, and not only to digital payments.",
+            "All small shopkeepers should shift to digital payments at once.",
+            "Shopkeepers in quiet areas have never heard of digital payments."
+          ],
+          "answer": "C",
+          "explanation": "The word 'However' tells us there is a second difference between the two groups — location. So we cannot give all the credit to digital payments.",
+          "steps": [
+            "Group 1 (digital) had higher sales, but was also mostly in busy markets.",
+            "Busy location could itself raise sales.",
+            "So only C is a safe inference; A is too strong, B, D, E add new ideas."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "critical-reasoning-04",
+          "prompt": "Over the past three years, banks that let customers apply for personal loans on a mobile app processed loans in two days on average, compared with nine days at banks that used only paper forms. Complaints about delays were also lower at the app-based banks.\nWhich of the following conclusions is best supported by the passage?",
+          "options": [
+            "Paper loan forms should be banned by law.",
+            "App-based banks charge lower interest on loans.",
+            "Customers of app-based banks never complain.",
+            "Processing loans through mobile apps appears to help banks reduce delays.",
+            "All customers prefer mobile apps to visiting branches."
+          ],
+          "answer": "D",
+          "explanation": "The data compare speed and delay complaints only. The modest conclusion that apps seem to reduce delays fits the data best.",
+          "steps": [
+            "Facts: faster processing and fewer delay complaints at app-based banks.",
+            "D draws a careful conclusion ('appears to help').",
+            "A and E are extreme, B is about interest (not mentioned), C says 'never'."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "critical-reasoning-05",
+          "prompt": "Statement I: Ticket sales at the town's cinema halls fell sharply last week.\nStatement II: The number of visitors to the town's main shopping market dropped sharply last week.\nWhich of the following best describes the relationship between the two statements?",
+          "options": [
+            "Statement I is the cause and Statement II is its effect.",
+            "Statement II is the cause and Statement I is its effect.",
+            "Both statements are independent causes.",
+            "Both statements are effects of independent causes.",
+            "Both statements are effects of some common cause."
+          ],
+          "answer": "E",
+          "explanation": "Fewer cinema tickets do not make fewer people go to the market, or the other way round. Both point to something that kept people at home that week (for example, heavy rain or exams).",
+          "steps": [
+            "Check I → II: fewer cinema-goers do not empty a market. No.",
+            "Check II → I: same problem. No.",
+            "Both are 'people went out less' in the same week → a common cause is most likely."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "critical-reasoning-06",
+          "prompt": "A bank plans to open evening branches (4 pm to 9 pm) in industrial areas, claiming this will bring in many new savings accounts.\nWhich of the following, if true, most strengthens the bank's claim?",
+          "options": [
+            "Evening branches will need extra staff and security guards.",
+            "Many factory workers in these areas already use mobile banking for all their needs.",
+            "Most factory workers in these areas work from 8 am to 5 pm and cannot visit a bank during normal hours.",
+            "The bank's branches in residential areas are busy on weekends.",
+            "Industrial areas have poor street lighting at night."
+          ],
+          "answer": "C",
+          "explanation": "If workers cannot reach a bank during normal hours, evening timings meet a real unmet need — so new accounts are more likely.",
+          "steps": [
+            "Claim: evening hours → many new accounts.",
+            "C shows a large group that is currently shut out by timings → supports the claim.",
+            "A, E are problems; B weakens (they need no branch); D is about another area."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "critical-reasoning-07",
+          "prompt": "Problem: In the last month, card-skimming devices were found fitted on several ATMs of a bank in one town.\nWhich of the following is the most appropriate immediate course of action for the bank?",
+          "options": [
+            "Inspect all its ATMs in the town, remove any such devices, and alert customers there to check their accounts and change their PINs.",
+            "Shut down all its ATMs in the country permanently.",
+            "Stop issuing debit cards to new customers.",
+            "Ask all customers to stop using ATMs and withdraw cash only from branches from now on.",
+            "Take no action, since insurance will cover any losses."
+          ],
+          "answer": "A",
+          "explanation": "A deals with the problem directly and protects customers, without punishing everyone or stopping a useful service.",
+          "steps": [
+            "Good action = practical + solves the problem + not extreme.",
+            "A finds the devices and limits customer losses.",
+            "B, C, D are extreme; E ignores the problem."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "critical-reasoning-08",
+          "prompt": "Argument: The company's work-from-home policy has improved productivity: in the six months since it began, the number of tasks completed per employee rose by 15%.\nWhich of the following, if true, most weakens the argument?",
+          "options": [
+            "Most employees say they enjoy working from home.",
+            "The company's office rent fell after the policy began.",
+            "Productivity at similar companies without work-from-home stayed the same.",
+            "The number of employees did not change during the six months.",
+            "In the same six months, the company introduced new software that automated many routine tasks."
+          ],
+          "answer": "E",
+          "explanation": "New software at the same time gives another possible cause for the 15% rise, so we cannot credit the policy alone.",
+          "steps": [
+            "Reason: tasks per employee rose 15% after the policy.",
+            "Conclusion: the policy caused it.",
+            "E gives another cause in the same period → weakens. C strengthens; A, B, D are neutral."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "critical-reasoning-09",
+          "prompt": "Gold loans given by banks rose steeply last year, even though the interest rate on gold loans was higher than on many other secured loans. Most new gold-loan borrowers were small traders and farmers who said they needed money within a day or two.\nWhich of the following can be inferred from the passage?",
+          "options": [
+            "Gold prices fell steeply last year.",
+            "For many of these borrowers, getting money quickly mattered more than paying a lower interest rate.",
+            "Banks will soon stop giving other secured loans.",
+            "Small traders and farmers own no property other than gold.",
+            "Gold loans have the lowest interest rate among all secured loans."
+          ],
+          "answer": "B",
+          "explanation": "Borrowers chose a costlier loan because they needed money in a day or two — so speed mattered more to them than the rate.",
+          "steps": [
+            "Fact 1: gold loans were costlier.",
+            "Fact 2: borrowers still chose them, saying they needed money fast.",
+            "So speed > rate for them → B. E contradicts the passage; A, C, D are not supported."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "critical-reasoning-10",
+          "prompt": "In a district, the share of girls completing secondary school rose from 48% to 71% in five years. In the same period, the number of schools giving free bicycles to girls rose from 20 to 140, and a new bus service started on most village roads.\nWhich of the following conclusions is best supported?",
+          "options": [
+            "The bicycle scheme alone caused the rise in completion.",
+            "The bus service alone caused the rise in completion.",
+            "Girls' completion will reach 100% in the next five years.",
+            "It cannot be said for certain how much of the rise is due to the bicycle scheme alone.",
+            "Boys' completion rates fell during the same period."
+          ],
+          "answer": "D",
+          "explanation": "Two changes happened together (bicycles and buses), so the rise cannot be credited fully to either one.",
+          "steps": [
+            "Two possible causes in the same period.",
+            "So 'alone' claims (A, B) are not supported.",
+            "C predicts the future; E is about boys (not mentioned). D is the careful conclusion."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "critical-reasoning-11",
+          "prompt": "After a bank cut its home-loan interest rate by 0.5 percentage point, the number of home-loan applications it received actually fell in the next quarter.\nWhich of the following, if true, best explains this surprising result?",
+          "options": [
+            "The bank advertised the rate cut widely on television.",
+            "Other banks did not cut their home-loan rates in that quarter.",
+            "Home loans are usually taken for 15 to 20 years.",
+            "The bank trained its staff to process applications faster.",
+            "In the same quarter, a sharp rise in property registration charges in the state made buying a house much costlier."
+          ],
+          "answer": "E",
+          "explanation": "If buying a house suddenly became much costlier, fewer people would apply for home loans at all, even with a cheaper rate. Both facts can now be true together.",
+          "steps": [
+            "Expected: rate cut → more applications. Actual: fewer.",
+            "We need a reason for falling demand for houses.",
+            "E gives it. A, B, D make the fall even more surprising; C is irrelevant."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "critical-reasoning-12",
+          "prompt": "A branch manager argues: 'We should stop sending paper statements and send only e-statements. This will cut costs without upsetting customers, since 90% of our customers have registered an email address with us.'\nThe manager's argument depends most on which of the following assumptions?",
+          "options": [
+            "Paper statements cost nothing to print and post.",
+            "All the branch's customers own smartphones.",
+            "The 10% of customers without an email address will close their accounts.",
+            "Customers who have registered an email address will actually read and be comfortable with e-statements.",
+            "E-statements are more secure than paper statements."
+          ],
+          "answer": "D",
+          "explanation": "Having an email address is not the same as being happy to receive statements by email. The 'no upset' claim needs registered customers to accept e-statements.",
+          "steps": [
+            "Reason: 90% have registered emails. Conclusion: no one will be upset.",
+            "Gap: registered email ≠ willing to use e-statements.",
+            "Negate D → many will be upset → argument fails. A contradicts; B, E not needed; C would mean upset customers."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "critical-reasoning-13",
+          "prompt": "A state government claims its new rule making helmets compulsory for two-wheeler riders has made roads safer, because deaths in two-wheeler accidents fell by 30% in the year after the rule began.\nEach of the following, if true, weakens the government's claim EXCEPT:",
+          "options": [
+            "Deaths from head injuries among two-wheeler riders fell much more sharply than deaths from other injuries.",
+            "The number of two-wheelers on the road fell sharply that year because of a steep rise in fuel prices.",
+            "A new trauma hospital opened on the state highway that year and treated most serious accident cases.",
+            "Several dangerous stretches of road were widened and repaired in the same year.",
+            "Traffic police checks found that very few riders actually followed the helmet rule."
+          ],
+          "answer": "A",
+          "explanation": "Helmets protect the head, so a much bigger fall in head-injury deaths supports the claim. All the others give another reason for the fall or show the rule was not followed.",
+          "steps": [
+            "EXCEPT → four options weaken, one does not.",
+            "B, C, D give other causes; E shows the rule was hardly followed.",
+            "A links the fall to head protection → strengthens → answer."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "critical-reasoning-14",
+          "prompt": "Argument: 'Customers who use our premium credit card spend twice as much each month as customers with our basic card. So if we upgrade all basic-card customers to premium cards, total card spending will double.'\nWhich of the following best describes the main flaw in this argument?",
+          "options": [
+            "It ignores that premium cards may carry an annual fee.",
+            "It relies on a survey of too few customers.",
+            "It assumes the premium card causes higher spending, when people who already spend more may simply be the ones who choose premium cards.",
+            "It assumes basic-card customers never use cash.",
+            "It compares spending figures from different months."
+          ],
+          "answer": "C",
+          "explanation": "The argument confuses a link with a cause. Big spenders may pick premium cards; giving a premium card to a small spender need not make them spend more.",
+          "steps": [
+            "Fact: premium users spend more.",
+            "Jump: the card makes them spend more.",
+            "Other explanation: high spenders choose premium cards → C. B and E invent details; A and D are side issues."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "critical-reasoning-15",
+          "prompt": "A city plans to reduce air pollution by banning diesel trucks from entering the city between 8 am and 10 pm. Planners say this will sharply cut daytime air pollution in the city.\nWhich of the following, if true, most strengthens the planners' claim?",
+          "options": [
+            "Trucks will enter the city at night instead, so the supply of goods will not stop.",
+            "Studies show that diesel trucks are the largest single source of daytime air pollution in the city.",
+            "Many truck drivers have protested against the ban.",
+            "The number of petrol cars in the city has risen by 20% in a year.",
+            "A nearby city banned trucks during the day and saw no change in its air quality."
+          ],
+          "answer": "B",
+          "explanation": "If trucks are the biggest daytime polluter, removing them in the day should cut daytime pollution sharply.",
+          "steps": [
+            "Claim: day-time truck ban → much less day-time pollution.",
+            "B confirms trucks are the main day-time source → strengthens.",
+            "A is about supply, not pollution; C is neutral; D and E weaken."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "statement-based",
+      "title": "Statement-Based Reasoning",
+      "tagline": "Statement & assumption, conclusion, argument and course of action — with the standard 'Only I / Only II / Either / Neither / Both' options.",
+      "position": 5,
+      "estimated_minutes": 45,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Here you get one short statement (a notice, an advertisement, a decision or a news line) and two or three numbered items — assumptions, conclusions, arguments or courses of action. You decide which of them are valid.",
+          "The options are almost always the same five: 'Only I', 'Only II', 'Either I or II', 'Neither I nor II', 'Both I and II'. Learn them once and you save time in every question.",
+          "Each type has its own test. An assumption is what the speaker takes for granted. A conclusion is what must follow from the statement. A strong argument is important and directly linked to the question. A course of action is a practical step that solves the problem.",
+          "Always judge only from the statement. Your own opinion or outside knowledge does not count."
+        ],
+        "real_life": "A notice on your society gate says: 'Water supply will be off on Sunday from 9 am to 1 pm. Store water.' The society assumes residents will read the notice and that they can store water. It does NOT assume the water will never come back. Separating what is truly taken for granted from what is just a guess is exactly this topic.",
+        "key_concepts": [
+          {
+            "title": "Statement and assumption",
+            "body": "An assumption is something the speaker takes for granted before making the statement. Usually it is about purpose: 'my notice/advertisement/decision will work'. Extreme, negative or unrelated ideas are not implicit.",
+            "example": "'Book tickets online to avoid queues' assumes that people want to avoid queues and that online booking is possible."
+          },
+          {
+            "title": "Statement and conclusion",
+            "body": "A conclusion must follow from the statement alone — like a fact you can prove. If you need extra information or a guess, it does not follow.",
+            "example": "'All branches in the city have ATMs. Branch X is in the city.' → 'Branch X has an ATM' follows."
+          },
+          {
+            "title": "Statement and argument",
+            "body": "An argument is strong if it is (1) directly related to the question, (2) important, and (3) backed by a sensible reason. It is weak if it is an opinion only, too extreme, a 'others do it' reason, or a narrow side issue.",
+            "example": "'Should ATMs be open 24 hours? Yes — people need cash in emergencies at night.' → strong."
+          },
+          {
+            "title": "Statement and course of action",
+            "body": "A course of action follows if it is practical and reduces or solves the problem in the statement. Actions that are extreme, impossible, or that punish everyone for a few people's fault do not follow.",
+            "example": "Problem: fake notes found at one branch. Action: check note-counting machines and train staff → follows. 'Stop all cash use' → does not."
+          },
+          {
+            "title": "When is 'Either' correct?",
+            "body": "'Either I or II' is correct only when I and II are opposite to each other on the same point, neither is sure alone, but one of them must be true.",
+            "example": "'Exactly one of Ravi or Sana will be promoted.' I. Ravi will be promoted. II. Sana will be promoted. → Either."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Purpose test for assumptions",
+            "trick": "Ask: 'Why did the speaker say this?' The hidden belief that the message will achieve its purpose is almost always implicit.",
+            "example": "An ad 'Buy our car — best mileage' assumes people care about mileage."
+          },
+          {
+            "title": "Strong words = weak item",
+            "trick": "'Only', 'all', 'always', 'never', 'must stop', 'ban' usually make an assumption, conclusion or argument fail.",
+            "example": "'All customers will use the app' — not implicit."
+          },
+          {
+            "title": "Argument checklist: R-I-R",
+            "trick": "Related to the question? Important? Reason given? Fail any one → weak.",
+            "example": "'No, because other countries have not done it' → reason is 'others' → weak."
+          },
+          {
+            "title": "Action checklist: P-S-N",
+            "trick": "Practical? Solves the problem? Not extreme? All three → follows.",
+            "example": "'Shut the factory forever' to stop smoke — not practical, extreme → does not follow."
+          },
+          {
+            "title": "Three-item questions: test one at a time",
+            "trick": "Mark each of I, II, III as ✓ or ✗ on rough paper, then match with the option list.",
+            "example": "I ✓, II ✗, III ✓ → choose 'Only I and III'."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Statement & assumption",
+            "how_to_spot": "'Which of the assumptions is/are implicit?'",
+            "approach": "Use the purpose test; reject extreme, negative or unrelated ideas."
+          },
+          {
+            "name": "Statement & conclusion",
+            "how_to_spot": "'Which of the conclusions follow(s)?'",
+            "approach": "Accept only what can be proved from the statement. For numbers, do the arithmetic."
+          },
+          {
+            "name": "Statement & argument",
+            "how_to_spot": "'Should …? Arguments: I. Yes… II. No…'",
+            "approach": "Apply R-I-R to each argument separately; both, one or none can be strong."
+          },
+          {
+            "name": "Statement & course of action",
+            "how_to_spot": "A problem is described, then 'Which course(s) of action should be taken?'",
+            "approach": "Apply P-S-N; the action must deal with the problem described, not a different one."
+          }
+        ],
+        "common_mistakes": [
+          "Using your own views instead of the statement (for example, 'I think apps are good, so it follows').",
+          "Marking 'Either' just because the items look different — they must be true opposites on the same point.",
+          "Accepting a conclusion that needs extra facts not given in the statement.",
+          "Rejecting a sensible argument because it is not perfect — strong does not mean perfect.",
+          "Accepting extreme actions like banning or shutting down."
+        ],
+        "speed_tips": [
+          "Memorise the five standard options so you never re-read them.",
+          "Judge item I fully, then item II — do not mix them.",
+          "Look for extreme words first; they decide many items in seconds.",
+          "Aim for 40–50 seconds per question."
+        ],
+        "remember": [
+          "Assumption = taken for granted; usually 'my message will work'.",
+          "Conclusion = must follow from the statement alone.",
+          "Strong argument = related + important + reasoned.",
+          "Course of action = practical + solves + not extreme.",
+          "'Either' only for true opposites on the same point.",
+          "Extreme words almost always mean 'not valid'."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Statement: 'Pay your property tax online before 30 June and get a 5% rebate' — notice by a city council.\nAssumptions: I. Many people will prefer to pay online to get the rebate. II. People cannot pay property tax at the council office.",
+          "steps": [
+            "Purpose: get people to pay online, early.",
+            "I: the notice works only if people want the rebate → implicit.",
+            "II: the notice does not say offline payment is closed → not implicit."
+          ],
+          "answer": "Only assumption I is implicit.",
+          "options": [
+            "Only assumption II is implicit.",
+            "Either assumption I or II is implicit.",
+            "Neither assumption I nor II is implicit.",
+            "Only assumption I is implicit.",
+            "Both assumptions I and II are implicit."
+          ],
+          "correct": "D",
+          "shortcut": "Offer-type notices assume people want the offer.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Should banks be allowed to charge a fee for issuing a physical passbook?\nArguments: I. Yes. Printing passbooks costs money, and most customers can view statements online. II. No. Many elderly and rural customers depend on passbooks and would be burdened.",
+          "steps": [
+            "I: related, gives a real reason (cost and an alternative) → strong.",
+            "II: related, important group affected → strong.",
+            "Both are reasoned and important."
+          ],
+          "answer": "Both arguments I and II are strong.",
+          "options": [
+            "Only argument I is strong.",
+            "Only argument II is strong.",
+            "Either argument I or II is strong.",
+            "Neither argument I nor II is strong.",
+            "Both arguments I and II are strong."
+          ],
+          "correct": "E",
+          "shortcut": "Both 'Yes' and 'No' can be strong at the same time.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Statement: Many small borrowers in a district have missed loan instalments after floods destroyed their crops.\nCourses of action: I. The bank should allow these borrowers extra time to repay. II. The bank should take legal action against all of them at once.",
+          "steps": [
+            "I: practical, eases the problem caused by floods → follows.",
+            "II: harsh and extreme, punishes people for a natural disaster → does not follow."
+          ],
+          "answer": "Only course of action I follows.",
+          "options": [
+            "Only course of action I follows.",
+            "Only course of action II follows.",
+            "Either course of action I or II follows.",
+            "Neither course of action I nor II follows.",
+            "Both courses of action I and II follow."
+          ],
+          "correct": "A",
+          "shortcut": "A course of action should solve the problem, not punish the victims.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Statement: 'Exactly one of the two branches, North or South, will be closed next month.'\nConclusions: I. The North branch will be closed. II. The South branch will be closed.",
+          "steps": [
+            "Neither I nor II is certain alone.",
+            "But one of them must happen, and not both.",
+            "They are opposites on the same point → 'Either'."
+          ],
+          "answer": "Either conclusion I or II follows.",
+          "options": [
+            "Only conclusion I follows.",
+            "Either conclusion I or II follows.",
+            "Only conclusion II follows.",
+            "Neither conclusion I nor II follows.",
+            "Both conclusions I and II follow."
+          ],
+          "correct": "B",
+          "shortcut": "'Exactly one of two' is the classic 'Either' case.",
+          "difficulty": "easy"
+        }
+      ],
+      "questions": [
+        {
+          "id": "statement-based-01",
+          "prompt": "Statement: 'Apply before 31 March to get a 10% discount on the annual locker rent' — a notice by a bank.\nAssumptions:\nI. Some customers will apply before 31 March to get the discount.\nII. The bank will close its locker facility after 31 March.",
+          "options": [
+            "Only assumption I is implicit",
+            "Only assumption II is implicit",
+            "Either assumption I or II is implicit",
+            "Neither assumption I nor II is implicit",
+            "Both assumptions I and II are implicit"
+          ],
+          "answer": "A",
+          "explanation": "The bank offers a discount because it expects some customers to respond. Nothing suggests lockers will close.",
+          "steps": [
+            "Purpose: get customers to apply early.",
+            "I: the discount makes sense only if some will respond → implicit.",
+            "II: no hint of closing lockers → not implicit."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "statement-based-02",
+          "prompt": "Statement: The board will choose either Rohan or Meera as the new branch head. No other candidate is being considered, and exactly one person will be chosen.\nConclusions:\nI. Rohan will be the new branch head.\nII. Meera will be the new branch head.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "C",
+          "explanation": "Neither person is certain alone, but exactly one of them will be chosen, so one of the two conclusions must be true.",
+          "steps": [
+            "I alone: not sure. II alone: not sure.",
+            "Exactly one of the two will be chosen.",
+            "Opposite outcomes on the same point → Either I or II."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "statement-based-03",
+          "prompt": "Should all banks be required to offer a basic savings account with no minimum balance?\nArguments:\nI. Yes. It will help poor people, who cannot keep a minimum balance, to join the banking system.\nII. No. Running a very large number of low-balance accounts adds to banks' costs and can strain their ability to serve other customers.",
+          "options": [
+            "Only argument I is strong",
+            "Only argument II is strong",
+            "Either argument I or II is strong",
+            "Neither argument I nor II is strong",
+            "Both arguments I and II are strong"
+          ],
+          "answer": "E",
+          "explanation": "Both arguments are directly related, important and give a sensible reason — one about inclusion, one about cost.",
+          "steps": [
+            "I: related, important (financial inclusion), reasoned → strong.",
+            "II: related, important (cost to banks), reasoned → strong.",
+            "Both strong."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "statement-based-04",
+          "prompt": "Statement: Many senior citizens in a town complain that they have to stand in long queues at the bank branch to collect their pension.\nCourses of action:\nI. The bank should stop paying pensions through the branch.\nII. The bank should open a separate counter for senior citizens on pension days.",
+          "options": [
+            "Only course of action I follows",
+            "Only course of action II follows",
+            "Either course of action I or II follows",
+            "Neither course of action I nor II follows",
+            "Both courses of action I and II follow"
+          ],
+          "answer": "B",
+          "explanation": "A separate counter directly shortens the queue for senior citizens. Stopping pension payments makes the problem worse.",
+          "steps": [
+            "Problem: long queues for elderly pensioners.",
+            "I: extreme, hurts the same people → does not follow.",
+            "II: practical and solves the problem → follows."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "statement-based-05",
+          "prompt": "Statement: 'Use our app to pay your electricity bill and get the receipt instantly' — an advertisement by an electricity company.\nAssumptions:\nI. All customers of the company own smartphones.\nII. Customers do not want receipts for their payments.",
+          "options": [
+            "Only assumption I is implicit",
+            "Only assumption II is implicit",
+            "Either assumption I or II is implicit",
+            "Neither assumption I nor II is implicit",
+            "Both assumptions I and II are implicit"
+          ],
+          "answer": "D",
+          "explanation": "The advertisement needs only some customers to use the app, so 'all' is too strong. And it promotes receipts, so II is the opposite of what it assumes.",
+          "steps": [
+            "I: 'all' is extreme; some users are enough → not implicit.",
+            "II: the ad offers instant receipts, so it assumes people DO want them → not implicit.",
+            "Neither."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "statement-based-06",
+          "prompt": "Statement: Of the 500 employees of a company, 320 opted for the new voluntary health insurance plan in its first month.\nConclusions:\nI. All employees who did not opt for the plan already have other health insurance.\nII. More than half of the company's employees opted for the plan in its first month.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "B",
+          "explanation": "320 out of 500 is 64%, which is more than half. We are told nothing about why the others did not join.",
+          "steps": [
+            "II: 320/500 = 64% > 50% → follows.",
+            "I: reasons of the other 180 are not given → does not follow.",
+            "Only II."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "statement-based-07",
+          "prompt": "Should banks charge a fee for ATM cash withdrawals beyond five free transactions a month?\nArguments:\nI. Yes. ATMs are costly to run, and a fee on heavy use helps banks cover this cost.\nII. No. Many daily-wage workers receive small payments several times a month and would be burdened by such fees.",
+          "options": [
+            "Only argument I is strong",
+            "Only argument II is strong",
+            "Either argument I or II is strong",
+            "Neither argument I nor II is strong",
+            "Both arguments I and II are strong"
+          ],
+          "answer": "E",
+          "explanation": "Argument I gives a real cost reason; argument II points to a real hardship for an important group. Both are related and reasoned.",
+          "steps": [
+            "I: related, important, backed by cost → strong.",
+            "II: related, important (low-income users), reasoned → strong.",
+            "Both strong."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "statement-based-08",
+          "prompt": "Statement: A routine audit found that a bank branch had given several large loans without checking the borrowers' income documents.\nCourses of action:\nI. The bank should review all loans given by that branch in the last two years and fix responsibility for the lapses.\nII. The bank should immediately stop all lending at all its branches across the country.",
+          "options": [
+            "Only course of action I follows",
+            "Only course of action II follows",
+            "Either course of action I or II follows",
+            "Neither course of action I nor II follows",
+            "Both courses of action I and II follow"
+          ],
+          "answer": "A",
+          "explanation": "Reviewing that branch's loans and fixing responsibility deals with the actual problem. Stopping all lending everywhere is extreme and punishes every branch for one branch's fault.",
+          "steps": [
+            "Problem: lapses at one branch.",
+            "I: practical, targeted, solves → follows.",
+            "II: extreme, nationwide shutdown → does not follow."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "statement-based-09",
+          "prompt": "Statement: The government has asked all banks to display, at every branch, the names and phone numbers of officials whom customers can contact with complaints.\nAssumptions:\nI. At present customers have no way at all to make complaints.\nII. Displaying the names will ensure that every complaint is solved within one day.",
+          "options": [
+            "Only assumption I is implicit",
+            "Only assumption II is implicit",
+            "Either assumption I or II is implicit",
+            "Neither assumption I nor II is implicit",
+            "Both assumptions I and II are implicit"
+          ],
+          "answer": "D",
+          "explanation": "The order assumes the display will make complaining easier, not that there is no way at all today, and certainly not that every complaint will be solved in a day.",
+          "steps": [
+            "I: 'no way at all' is extreme; the aim is only to make it easier → not implicit.",
+            "II: 'every complaint within one day' is extreme → not implicit.",
+            "Neither."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "statement-based-10",
+          "prompt": "Statement: Bank X's net profit rose by 25% this year, while its total income rose by only 8%.\nConclusions:\nI. Bank X's total expenses (including provisions) grew more slowly than its income this year.\nII. Bank X gave more loans this year than last year.\nIII. Bank X's net profit this year was higher than last year.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion III follows",
+            "Only conclusions I and III follow",
+            "Only conclusions II and III follow",
+            "All conclusions I, II and III follow"
+          ],
+          "answer": "C",
+          "explanation": "Profit = income − expenses. If profit grew faster (25%) than income (8%), expenses must have grown more slowly than 8%. Profit rising means it is higher than last year. The number of loans is not given.",
+          "steps": [
+            "III: profit rose → higher than last year → follows.",
+            "I: take income 100, expenses 80, profit 20. Next year income 108, profit 25 → expenses 83, a rise of only 3.75% (< 8%) → follows (true for any positive profit).",
+            "II: loan numbers are not mentioned → does not follow.",
+            "So only I and III."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "statement-based-11",
+          "prompt": "Statement: Over the last six months there has been a sharp rise in frauds in which customers were tricked over phone calls into sharing their OTPs.\nCourses of action:\nI. Banks should run awareness campaigns through SMS and posters telling customers never to share OTPs.\nII. Banks should stop sending OTPs altogether.\nIII. Banks should set up a 24-hour helpline where customers can quickly report such frauds and block their accounts.",
+          "options": [
+            "Only I follows",
+            "Only II follows",
+            "Only I and II follow",
+            "Only I and III follow",
+            "All I, II and III follow"
+          ],
+          "answer": "D",
+          "explanation": "Awareness prevents fraud and a quick helpline limits the damage. Removing OTPs would remove a security check and make fraud easier.",
+          "steps": [
+            "I: practical, prevents fraud → follows.",
+            "II: extreme; OTPs protect customers → does not follow.",
+            "III: practical, limits losses → follows.",
+            "Only I and III."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "statement-based-12",
+          "prompt": "Statement: A bank has decided to set up 50 'micro-branches', each run by a single officer, in remote villages instead of full branches, to extend banking services there.\nAssumptions:\nI. A one-officer branch can provide at least the basic banking services needed in these villages.\nII. Full branches in these remote villages would earn very large profits.\nIII. There is a need for banking services in these remote villages.",
+          "options": [
+            "Only I and III are implicit",
+            "Only II is implicit",
+            "Only I and II are implicit",
+            "All I, II and III are implicit",
+            "None is implicit"
+          ],
+          "answer": "A",
+          "explanation": "The bank chose small branches because it believes they can meet basic needs (I) and because there is demand to meet (III). If full branches were very profitable, there would be little reason to choose micro-branches, so II is not assumed.",
+          "steps": [
+            "I: the plan works only if one officer can handle basic services → implicit.",
+            "II: not suggested; the choice of small branches hints the opposite → not implicit.",
+            "III: you extend services only where they are needed → implicit."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "statement-based-13",
+          "prompt": "Should the minimum age for opening a savings account that a child can operate alone be lowered to 10 years?\nArguments:\nI. Yes. It will help children learn to manage money from an early age.\nII. No. Children of 10 cannot understand anything about money, so no child should ever be allowed to handle money.\nIII. Yes. Every other country in the world has already done this.",
+          "options": [
+            "Only argument II is strong",
+            "Only arguments I and III are strong",
+            "Only argument I is strong",
+            "All arguments I, II and III are strong",
+            "None of the arguments is strong"
+          ],
+          "answer": "C",
+          "explanation": "Argument I gives a sensible, important benefit. Argument II is extreme ('anything', 'ever'). Argument III rests on what others do, and the claim itself is sweeping and unsupported.",
+          "steps": [
+            "I: related, important, reasoned → strong.",
+            "II: extreme language → weak.",
+            "III: 'every other country' — copying others is not a reason, and the claim is unsupported → weak.",
+            "Only I."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "statement-based-14",
+          "prompt": "Statement: In a city, every bank branch that installs a cash-deposit machine sees fewer customers at its cash counter afterwards. Branch P in the city installed a cash-deposit machine last month.\nConclusions:\nI. Branch P has seen fewer customers at its cash counter since installing the machine.\nII. At least one bank branch in the city has installed a cash-deposit machine.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "E",
+          "explanation": "The statement covers every branch in the city that installed the machine, and P is one of them, so I follows. Since P installed one, II is also certain.",
+          "steps": [
+            "'Every branch that installs… sees fewer customers' applies to P too → I follows.",
+            "P installed a machine → at least one branch did → II follows.",
+            "Both follow."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "statement-based-15",
+          "prompt": "Statement: A survey shows that most loans under a government scheme for small businesses went to businesses that already had easy access to bank credit, while very small first-time businesses received few loans.\nCourses of action:\nI. The government should scrap the scheme immediately.\nII. The government should reserve a fixed share of the scheme's loans for first-time micro-businesses and simplify the documents they need.",
+          "options": [
+            "Only course of action I follows",
+            "Only course of action II follows",
+            "Either course of action I or II follows",
+            "Neither course of action I nor II follows",
+            "Both courses of action I and II follow"
+          ],
+          "answer": "B",
+          "explanation": "The problem is that the scheme misses its target group. Reserving a share for them and simplifying papers fixes this; scrapping the scheme helps nobody.",
+          "steps": [
+            "Problem: loans are not reaching first-time micro-businesses.",
+            "I: extreme; removes help for everyone → does not follow.",
+            "II: practical, targeted, solves the problem → follows."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "advanced-logic",
+      "title": "Advanced Logic (Coded Inequality, Syllogism & Data Sufficiency)",
+      "tagline": "Decode symbol inequalities, judge 'possibility' syllogisms and decide when data is enough — the quick-scoring mains logic set.",
+      "position": 6,
+      "estimated_minutes": 55,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "This topic joins three short-question types that appear in almost every mains reasoning paper: coded inequality, syllogism (with 'possibility' and 'only a few' conclusions) and data sufficiency.",
+          "Coded inequality is the normal inequality you know (>, <, =, ≥, ≤) but hidden behind symbols like %, #, $. First decode, then solve like a normal chain.",
+          "Mains syllogisms add new words: 'only a few', 'is a possibility', 'can be'. You must know which conclusions are definitely true, which are possible, and which are impossible.",
+          "Data sufficiency does not ask you for the answer. It asks: 'Is the given data ENOUGH to find one sure answer?' You check statement I alone, then II alone, then both together."
+        ],
+        "real_life": "Think of a loan officer checking a file. She does not always need the exact income; she only needs to know whether the papers are enough to decide. That is data sufficiency. And when a manager says 'some of our clients may be exporters', he is making a possibility statement — not a fact.",
+        "key_concepts": [
+          {
+            "title": "Decoding the symbols",
+            "body": "Turn each phrase into a sign. 'Not greater than' = ≤. 'Not smaller than' = ≥. 'Neither smaller than nor equal to' = >. 'Neither greater than nor equal to' = <. 'Neither greater than nor smaller than' = =.",
+            "example": "'P is not greater than Q' → P ≤ Q."
+          },
+          {
+            "title": "Reading an inequality chain",
+            "body": "Two letters can be compared only if the path between them points the same way (all ≥/>/= or all ≤/</=). If one strict sign (> or <) is on the path, the result is strict. If the signs point in opposite directions, there is no sure relation.",
+            "example": "A ≥ B > C → A > C. But A ≥ B ≤ C → A and C cannot be compared."
+          },
+          {
+            "title": "The 'Either' case in inequality",
+            "body": "If the chain gives A ≥ C (or A ≤ C), and the conclusions are A > C and A = C, neither is sure alone, but one of them must be true → 'Either I or II'.",
+            "example": "R ≤ T. I. T > R, II. T = R → Either."
+          },
+          {
+            "title": "Only a few",
+            "body": "'Only a few A are B' means two things together: some A are B, AND some A are not B. So 'All A are B' is impossible.",
+            "example": "Only a few cards are wallets → some cards are wallets and some cards are not wallets."
+          },
+          {
+            "title": "Possibility conclusions",
+            "body": "'Some A being B is a possibility' (or 'All A can be B') follows if a diagram can be drawn where it is true, without breaking any statement. It fails only if every diagram rules it out.",
+            "example": "All coins are notes; no note is a stamp → 'some stamps being coins is a possibility' fails, because coins sit inside notes and notes never touch stamps."
+          },
+          {
+            "title": "Data sufficiency: the 5 answers",
+            "body": "Check I alone, then II alone. If one works → that one (A or B). If both work separately → C. If neither works alone, combine them: works → E, still not enough → D.",
+            "example": "I alone works, II alone does not → A."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Write the decode key once",
+            "trick": "Before the first question, write % ≤, # >, $ ≥, & <, @ = in the corner of your rough sheet. Reuse it for all questions in the set.",
+            "example": "'M $ N # P' → M ≥ N > P."
+          },
+          {
+            "title": "Opposite arrows = no relation",
+            "trick": "Between the two letters of a conclusion, if one sign opens one way and another opens the other way (like ≥ … <), mark the conclusion false at once.",
+            "example": "J ≥ K < L → J and L: no relation."
+          },
+          {
+            "title": "Definite first, then possibility",
+            "trick": "In syllogism, find all definite conclusions first. A possibility conclusion is false only if a definite fact contradicts it.",
+            "example": "Definite: some pens are not erasers → 'All pens can be erasers' is false."
+          },
+          {
+            "title": "Some + No = Some not",
+            "trick": "'Some A are B' + 'No B is C' → 'Some A are not C' (the A that are B). This is the most common definite result.",
+            "example": "Only a few banks are branches; branches are offices; no office is a vault → some banks are not vaults."
+          },
+          {
+            "title": "DS: stop as soon as you can answer",
+            "trick": "In data sufficiency, you only need to know IF an answer is possible. Do not finish the whole puzzle once you see the answer is fixed.",
+            "example": "Common word in two coded sentences = common code → answer known; stop."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Coded inequality (two conclusions)",
+            "how_to_spot": "Symbols like %, #, $, &, @ with meanings given in words",
+            "approach": "Decode, join the statements into one chain through common letters, then test each conclusion; check for the Either case."
+          },
+          {
+            "name": "Possibility syllogism",
+            "how_to_spot": "'is a possibility', 'can be', 'only a few'",
+            "approach": "Draw the least overlapping diagram for definite results, then try to stretch it for possibilities."
+          },
+          {
+            "name": "Either-or syllogism",
+            "how_to_spot": "Conclusions like 'Some A are B' and 'No A is B' that are both not definite",
+            "approach": "If neither is definite and they cover all cases with the same two terms, answer 'Either'."
+          },
+          {
+            "name": "Data sufficiency (ranking, direction, coding, seating, days)",
+            "how_to_spot": "A question followed by statements I and II and the standard 5 options",
+            "approach": "Test I alone, II alone, then together. Make sure the answer is ONE fixed value, not two possible values."
+          }
+        ],
+        "common_mistakes": [
+          "Mixing up 'not greater than' (≤) and 'not smaller than' (≥).",
+          "Comparing two letters through a chain where the signs point in opposite directions.",
+          "Marking 'Either' when one of the two conclusions is already definitely true.",
+          "Thinking 'only a few A are B' allows 'all A are B'.",
+          "In DS, choosing E when one statement alone was already enough."
+        ],
+        "speed_tips": [
+          "Coded inequality: about 30 seconds each once the key is written.",
+          "Syllogism: draw small circles; spend about 45 seconds.",
+          "DS: write 'I – ✓/✗, II – ✓/✗, both – ✓/✗' and map to A–E.",
+          "These are high-scoring questions — attempt them before long puzzles."
+        ],
+        "remember": [
+          "% ≤, # >, $ ≥, & <, @ = (in this set's code).",
+          "Same direction → compare; opposite direction → no relation.",
+          "One strict sign on the path → strict result.",
+          "Only a few A are B = some A are B + some A are not B.",
+          "Possibility fails only if a definite fact blocks it.",
+          "DS answer must be one fixed value."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Using % ≤, # >, $ ≥, & <, @ =: Statements: X $ Y @ Z, Z # W. Is 'X # W' true?",
+          "steps": [
+            "Decode: X ≥ Y = Z > W.",
+            "Path from X to W: ≥, =, > — all the same direction.",
+            "There is one strict sign (>), so X > W."
+          ],
+          "answer": "Yes, X # W (X > W) is definitely true.",
+          "options": [
+            "No, only X $ W (X ≥ W) can be concluded.",
+            "No, X @ W (X = W) is what follows.",
+            "Yes, X # W (X > W) is definitely true.",
+            "No, W # X (W > X) is what follows.",
+            "No relation between X and W can be found."
+          ],
+          "correct": "C",
+          "shortcut": "One strict sign on a same-direction path makes the result strict.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Statements: Only a few cards are wallets. All wallets are apps.\nConclusions: I. All cards being apps is a possibility. II. Some cards are not wallets.",
+          "steps": [
+            "'Only a few cards are wallets' → some cards are wallets AND some cards are not wallets. So II is definite.",
+            "Wallets lie inside apps. The cards that are not wallets can also be placed inside apps without breaking any statement.",
+            "So 'all cards being apps' is possible → I follows."
+          ],
+          "answer": "Both conclusions I and II follow.",
+          "options": [
+            "Only conclusion I follows.",
+            "Only conclusion II follows.",
+            "Either conclusion I or II follows.",
+            "Both conclusions I and II follow.",
+            "Neither conclusion I nor II follows."
+          ],
+          "correct": "D",
+          "shortcut": "'Only a few' gives you a free 'some … are not' conclusion.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Who is the eldest among P, Q, R, S and T?\nI. P is older than Q and R but younger than S.\nII. T is younger than R.",
+          "steps": [
+            "I alone: S > P > Q, R — but T is unknown; T may be older than S. Not enough.",
+            "II alone: only T < R. Not enough.",
+            "Together: S > P > R > T and P > Q → S is the eldest.",
+            "Both needed → option E."
+          ],
+          "answer": "Both statements together are necessary (S is the eldest).",
+          "options": [
+            "Statement I alone is sufficient",
+            "Statement II alone is sufficient",
+            "Either statement I alone or statement II alone is sufficient",
+            "Neither statement I nor statement II, even together, is sufficient",
+            "Both statements I and II together are necessary"
+          ],
+          "correct": "E",
+          "shortcut": "If one person is missing from statement I, check whether statement II places them.",
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-logic-01",
+          "passage": "In the following questions, the symbols %, #, $, & and @ are used with the meanings given below:\n'P % Q' means 'P is not greater than Q'.\n'P # Q' means 'P is neither smaller than nor equal to Q'.\n'P $ Q' means 'P is not smaller than Q'.\n'P & Q' means 'P is neither greater than nor equal to Q'.\n'P @ Q' means 'P is neither greater than nor smaller than Q'.\nAssume the statements to be true and decide which of the conclusions I and II is/are definitely true.",
+          "prompt": "Statements: M $ N # P, P @ Q\nConclusions:\nI. M # Q\nII. N # Q",
+          "options": [
+            "Only conclusion I is true",
+            "Only conclusion II is true",
+            "Either conclusion I or II is true",
+            "Neither conclusion I nor II is true",
+            "Both conclusions I and II are true"
+          ],
+          "answer": "E",
+          "explanation": "M ≥ N > P = Q. Both M and N are above Q with a strict sign on the path.",
+          "steps": [
+            "Decode: M ≥ N > P = Q.",
+            "I: M ≥ N > P = Q → M > Q → true.",
+            "II: N > P = Q → N > Q → true."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "advanced-logic-02",
+          "passage": "In the following questions, the symbols %, #, $, & and @ are used with the meanings given below:\n'P % Q' means 'P is not greater than Q'.\n'P # Q' means 'P is neither smaller than nor equal to Q'.\n'P $ Q' means 'P is not smaller than Q'.\n'P & Q' means 'P is neither greater than nor equal to Q'.\n'P @ Q' means 'P is neither greater than nor smaller than Q'.\nAssume the statements to be true and decide which of the conclusions I and II is/are definitely true.",
+          "prompt": "Statements: R % S @ T, T & U\nConclusions:\nI. T # R\nII. T @ R",
+          "options": [
+            "Only conclusion I is true",
+            "Only conclusion II is true",
+            "Either conclusion I or II is true",
+            "Neither conclusion I nor II is true",
+            "Both conclusions I and II are true"
+          ],
+          "answer": "C",
+          "explanation": "R ≤ S = T gives T ≥ R. T > R and T = R are each possible, and one of them must hold.",
+          "steps": [
+            "Decode: R ≤ S = T < U.",
+            "T vs R: T ≥ R.",
+            "I (T > R) not sure; II (T = R) not sure; together they cover T ≥ R → Either."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "advanced-logic-03",
+          "passage": "In the following questions, the symbols %, #, $, & and @ are used with the meanings given below:\n'P % Q' means 'P is not greater than Q'.\n'P # Q' means 'P is neither smaller than nor equal to Q'.\n'P $ Q' means 'P is not smaller than Q'.\n'P & Q' means 'P is neither greater than nor equal to Q'.\n'P @ Q' means 'P is neither greater than nor smaller than Q'.\nAssume the statements to be true and decide which of the conclusions I and II is/are definitely true.",
+          "prompt": "Statements: K # L $ M, N @ M, O % N\nConclusions:\nI. K # O\nII. L # O",
+          "options": [
+            "Only conclusion I is true",
+            "Only conclusion II is true",
+            "Either conclusion I or II is true",
+            "Neither conclusion I nor II is true",
+            "Both conclusions I and II are true"
+          ],
+          "answer": "A",
+          "explanation": "K > L ≥ M = N ≥ O. K is strictly above O, but L may equal O.",
+          "steps": [
+            "Decode: K > L ≥ M = N ≥ O.",
+            "I: path K > L ≥ … ≥ O has a strict sign → K > O → true.",
+            "II: L ≥ M = N ≥ O → L ≥ O only; L > O not sure → false."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "advanced-logic-04",
+          "passage": "In the following questions, the symbols %, #, $, & and @ are used with the meanings given below:\n'P % Q' means 'P is not greater than Q'.\n'P # Q' means 'P is neither smaller than nor equal to Q'.\n'P $ Q' means 'P is not smaller than Q'.\n'P & Q' means 'P is neither greater than nor equal to Q'.\n'P @ Q' means 'P is neither greater than nor smaller than Q'.\nAssume the statements to be true and decide which of the conclusions I and II is/are definitely true.",
+          "prompt": "Statements: J $ K, L # K, L & M, N % J\nConclusions:\nI. M # N\nII. L $ J",
+          "options": [
+            "Only conclusion I is true",
+            "Only conclusion II is true",
+            "Either conclusion I or II is true",
+            "Neither conclusion I nor II is true",
+            "Both conclusions I and II are true"
+          ],
+          "answer": "D",
+          "explanation": "J ≥ K and L > K both point away from K, so J and L cannot be compared; M and N also cannot be compared.",
+          "steps": [
+            "Decode: J ≥ K, L > K, L < M, N ≤ J.",
+            "Chain: N ≤ J ≥ K < L < M.",
+            "I: M vs N — signs change direction at K and at J → no relation → false.",
+            "II: L vs J — J ≥ K < L → no relation → false."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "advanced-logic-05",
+          "passage": "In the following questions, the symbols %, #, $, & and @ are used with the meanings given below:\n'P % Q' means 'P is not greater than Q'.\n'P # Q' means 'P is neither smaller than nor equal to Q'.\n'P $ Q' means 'P is not smaller than Q'.\n'P & Q' means 'P is neither greater than nor equal to Q'.\n'P @ Q' means 'P is neither greater than nor smaller than Q'.\nAssume the statements to be true and decide which of the conclusions I and II is/are definitely true.",
+          "prompt": "Statements: F # G $ H, Q @ H, Q & J, K % G\nConclusions:\nI. J # K\nII. F # Q",
+          "options": [
+            "Only conclusion I is true",
+            "Only conclusion II is true",
+            "Either conclusion I or II is true",
+            "Neither conclusion I nor II is true",
+            "Both conclusions I and II are true"
+          ],
+          "answer": "B",
+          "explanation": "F > G ≥ H = Q, so F > Q. J and K meet only through a chain whose signs change direction, so they cannot be compared.",
+          "steps": [
+            "Decode: F > G ≥ H = Q < J and K ≤ G.",
+            "II: F > G ≥ H = Q → F > Q → true.",
+            "I: J > Q = H ≤ G ≥ K → directions change → no relation → false."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "advanced-logic-06",
+          "prompt": "Statements:\nAll coins are notes.\nSome notes are cheques.\nConclusions:\nI. Some cheques are coins.\nII. Some notes are coins.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "B",
+          "explanation": "All coins lie inside notes, so some notes are coins. Cheques touch notes, but need not touch the coin part.",
+          "steps": [
+            "All coins are notes → some notes are coins → II definite.",
+            "Cheques overlap notes somewhere; they may miss coins completely → I not definite.",
+            "Only II."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "advanced-logic-07",
+          "prompt": "Statements:\nNo loan is a bond.\nAll bonds are shares.\nConclusions:\nI. Some shares are not loans.\nII. All loans being shares is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "E",
+          "explanation": "The bonds are shares that can never be loans, so some shares are not loans. Loans may also sit inside shares, away from bonds, so II is possible.",
+          "steps": [
+            "Bonds ⊂ shares, and no bond is a loan → those shares are not loans → I definite.",
+            "Draw loans inside shares but apart from bonds — no statement breaks → II possible.",
+            "Both follow."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "advanced-logic-08",
+          "prompt": "Statements:\nOnly a few banks are branches.\nAll branches are offices.\nNo office is a vault.\nConclusions:\nI. Some banks are not vaults.\nII. Some vaults being branches is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "A",
+          "explanation": "Banks that are branches are offices, and offices are never vaults — so some banks are not vaults. Branches lie inside offices, so they can never touch vaults.",
+          "steps": [
+            "Some banks are branches → those are offices → not vaults → I definite.",
+            "Branches ⊂ offices and no office is a vault → no branch can be a vault → II impossible.",
+            "Only I."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "advanced-logic-09",
+          "prompt": "Statements:\nSome pens are pencils.\nNo pencil is an eraser.\nAll erasers are sharpeners.\nConclusions:\nI. All sharpeners being pencils is a possibility.\nII. All pens being erasers is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "D",
+          "explanation": "Erasers are sharpeners that can never be pencils, so not all sharpeners can be pencils. The pens that are pencils can never be erasers, so not all pens can be erasers.",
+          "steps": [
+            "Erasers ⊂ sharpeners, and erasers are never pencils → some sharpeners are not pencils → I impossible.",
+            "Some pens are pencils, and pencils are never erasers → some pens are not erasers → II impossible.",
+            "Neither follows."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "advanced-logic-10",
+          "prompt": "Statements:\nOnly a few deposits are savings.\nAll savings are assets.\nNo asset is a liability.\nConclusions:\nI. Some deposits are liabilities.\nII. No deposit is a liability.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "C",
+          "explanation": "The deposits that are savings can never be liabilities, but the other deposits may or may not be liabilities. So neither conclusion is sure, yet one of them must be true.",
+          "steps": [
+            "Deposits that are savings → assets → not liabilities (this gives only 'some deposits are not liabilities').",
+            "Deposits that are not savings: can be drawn inside or outside liabilities → I not sure, II not sure.",
+            "I and II are opposites on the same two terms and one must be true → Either."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "advanced-logic-11",
+          "passage": "Each question below has two statements, I and II. Decide whether the data in the statements are sufficient to answer the question.",
+          "prompt": "Among five friends P, Q, R, S and T, who is the tallest?\nI. P is taller than Q and R, but shorter than S.\nII. T is shorter than R.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data in either statement I alone or statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "E",
+          "explanation": "I alone leaves T unplaced, and II alone says nothing about the others. Together, S > P > R > T and P > Q, so S is the tallest.",
+          "steps": [
+            "I alone: S > P > Q, R; T could be taller than S → not sufficient.",
+            "II alone: only T < R → not sufficient.",
+            "Together: S > P > R > T and P > Q → S is tallest → both needed."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "advanced-logic-12",
+          "passage": "Each question below has two statements, I and II. Decide whether the data in the statements are sufficient to answer the question.",
+          "prompt": "In which direction is point M from point N?\nI. N is 5 m north of point K, and M is 5 m east of point K.\nII. L is 4 m east of N, and M is 4 m south of L.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data in either statement I alone or statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "C",
+          "explanation": "Each statement alone places M to the south-east of N.",
+          "steps": [
+            "I: take K at (0, 0). N = (0, 5), M = (5, 0) → M is south-east of N → sufficient.",
+            "II: take N at (0, 0). L = (4, 0), M = (4, −4) → M is south-east of N → sufficient.",
+            "Either statement alone is enough."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "advanced-logic-13",
+          "passage": "Each question below has two statements, I and II. Decide whether the data in the statements are sufficient to answer the question.",
+          "prompt": "In a certain code language, what is the code for 'loan'?\nI. 'easy home loan' is written as 'ka ti mo' and 'home loan rate' is written as 'mo ra ka'.\nII. 'loan offer now' is written as 'su ka pe' and 'easy loan' is written as 'ti ka'.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data in either statement I alone or statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "B",
+          "explanation": "In I, two words (home, loan) are common and two codes (ka, mo) are common, so we cannot tell which is which. In II, only 'loan' is common and only 'ka' is common.",
+          "steps": [
+            "I: common words 'home', 'loan'; common codes 'ka', 'mo' → loan = ka or mo → not sufficient.",
+            "II: common word 'loan'; common code 'ka' → loan = ka → sufficient.",
+            "Only II."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "advanced-logic-14",
+          "passage": "Each question below has two statements, I and II. Decide whether the data in the statements are sufficient to answer the question.",
+          "prompt": "Six persons J, K, L, M, N and O sit around a circular table, all facing the centre. Who sits immediately to the right of L?\nI. K sits opposite J. M sits second to the left of J. L sits immediately to the right of M. N is not an immediate neighbour of J.\nII. N sits opposite L. O is an immediate neighbour of J.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data in either statement I alone or statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "A",
+          "explanation": "From I: M is second to the left of J and L is immediately to the right of M, so L sits between J and M, and J is immediately to the right of L. II alone allows several arrangements.",
+          "steps": [
+            "Facing the centre: left = clockwise, right = anticlockwise.",
+            "I: place J; M is 2 seats clockwise; L is 1 seat anticlockwise from M → L is next to J, on J's left side → J is immediately to the right of L → sufficient.",
+            "II: N opposite L and O next to J can be drawn in many ways, giving different persons to L's right → not sufficient.",
+            "Only I."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "advanced-logic-15",
+          "passage": "Each question below has two statements, I and II. Decide whether the data in the statements are sufficient to answer the question.",
+          "prompt": "Five persons P, Q, R, S and T attend a training on five different days from Monday to Friday, one person each day. On which day does R attend?\nI. Q attends on Wednesday. Only one person attends between Q and T.\nII. P attends on the day immediately before S. R does not attend on Monday.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data in either statement I alone or statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "D",
+          "explanation": "Even together, R can be on Tuesday or on Thursday, so the day cannot be fixed.",
+          "steps": [
+            "I: Q = Wednesday; T = Monday or Friday.",
+            "Case T = Monday: Tue, Thu, Fri left; P and S on consecutive days → Thu, Fri; R = Tuesday.",
+            "Case T = Friday: Mon, Tue, Thu left; P, S → Mon, Tue; R = Thursday.",
+            "Two answers remain even with both statements → not sufficient."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2257 @@
+{
+  "subject": {
+    "slug": "lsb-english",
+    "name": "English Language",
+    "description": "Comprehension, grammar, vocabulary, idioms and sentence skills for Paper-I.",
+    "icon": "03",
+    "color": "mint",
+    "position": 24,
+    "track": "ladakh"
+  },
+  "topics": [
+    {
+      "slug": "lsb-reading-comprehension",
+      "title": "Reading Comprehension",
+      "tagline": "Read a passage once, find the answer in the text — five marks from one set.",
+      "position": 1,
+      "estimated_minutes": 40,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "In Reading Comprehension (RC) you get a passage of about 250–350 words and a set of questions on it. Every answer is in the passage — either written directly or clearly suggested. You do not need any outside knowledge.",
+          "In the Ladakh SSB Paper-I, expect one passage with about 5 questions. That is 5 marks out of the 25 in English, so this is the single biggest topic in the section.",
+          "The questions are of a few fixed kinds: facts from the passage ('according to the passage…'), the meaning of a word or phrase, what the author would agree with (inference), the main idea or title, and the tone or attitude of the author.",
+          "The secret is not to read slowly and remember everything. It is to read once for the big picture, then go back to the right paragraph for each question and match the option to the words of the passage."
+        ],
+        "real_life": "Think of reading a notice from the tehsil office about a new scheme. You first skim to see what it is about. Then, when you need one detail — the last date or the documents required — you go straight to that line. RC works exactly like that.",
+        "key_concepts": [
+          {
+            "title": "Direct (fact) questions",
+            "body": "Words like 'According to the passage' or 'The passage states' mean the answer is written in the text. Find the key word of the question in the passage and read that sentence.",
+            "example": "Q: Why are the roofs flat? Passage: 'Because rain is rare, the roofs are flat.'"
+          },
+          {
+            "title": "Inference questions",
+            "body": "Words like 'suggests', 'implies', 'would most likely agree' ask for something that follows from the passage without being said word for word. The answer must still be supported by the text — not by your own opinion.",
+            "example": "If an author praises local ideas over far-away projects, they would agree that 'local solutions can work better'."
+          },
+          {
+            "title": "Main idea / title",
+            "body": "The main idea covers the whole passage, not one paragraph. Sum up each paragraph in a few words, then pick the option that joins them.",
+            "example": "Paragraphs: problem → solution → limits → future. Main idea: a solution with value and limits."
+          },
+          {
+            "title": "Tone and attitude",
+            "body": "Tone is the author's feeling: positive, critical, balanced, worried, hopeful. If the author gives both praise and a 'but', the tone is balanced.",
+            "example": "'Technology has made things easier. But it cannot replace honesty.' → balanced / welcoming but careful."
+          },
+          {
+            "title": "Word in context",
+            "body": "A word can have several meanings. Choose the meaning that fits the sentence in the passage, not the most common meaning.",
+            "example": "'Thick mud walls work like a battery for heat' → they store heat and give it back, not 'produce electricity'."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Read the questions first",
+            "trick": "Glance at the questions (not the options) before reading the passage, so you know what to look for.",
+            "example": "If a question asks 'why are the roofs flat', you will notice that line when you reach it."
+          },
+          {
+            "title": "Key-word scanning",
+            "trick": "For a fact question, pick one unusual word from the question and find it in the passage. The answer is usually in that sentence or the next.",
+            "example": "Question has 'vertical pipe' → scan for 'vertical pipe' → the reason is in the same sentence."
+          },
+          {
+            "title": "Kill extreme options",
+            "trick": "Options with 'always', 'never', 'only', 'completely', 'proved' are usually wrong unless the passage itself is that strong.",
+            "example": "'Ice cones have completely solved the water problem' — wrong when the passage says 'not a magic cure'."
+          },
+          {
+            "title": "Signal words",
+            "trick": "'But', 'However', 'Yet', 'In fact' show the author's real view comes next. Read the sentence after them carefully.",
+            "example": "'These houses may look poor. In fact, they are carefully designed.' → the author's view is the second part."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Fact from the passage",
+            "how_to_spot": "'According to the passage…', 'The passage states that…'",
+            "approach": "Find the key word in the passage, read that sentence, and pick the option that says the same thing in other words."
+          },
+          {
+            "name": "Inference / author would agree",
+            "how_to_spot": "'It can be inferred…', 'The author would most likely agree…'",
+            "approach": "Test each option against the text. Reject anything that is contradicted, not mentioned, or too extreme."
+          },
+          {
+            "name": "Main idea / title / purpose",
+            "how_to_spot": "'The main idea…', 'A suitable title…', 'The purpose of the passage…'",
+            "approach": "Sum up each paragraph in a few words. Choose the option that covers all of them — not too narrow, not too broad."
+          },
+          {
+            "name": "Tone / attitude",
+            "how_to_spot": "'The author's attitude towards…', 'The tone of the passage is…'",
+            "approach": "Look for opinion words and 'but' sentences. Praise + limits = balanced."
+          },
+          {
+            "name": "Meaning of a word or phrase",
+            "how_to_spot": "A word in quotes: 'What does … mean as used in the passage?'",
+            "approach": "Read the whole sentence and the next one. Replace the word with each option and keep the one that fits the meaning."
+          }
+        ],
+        "common_mistakes": [
+          "Answering from your own knowledge or opinion instead of from the passage.",
+          "Choosing an option that is true in real life but not stated or suggested in the passage.",
+          "Picking a title that fits only one paragraph.",
+          "Falling for options that copy words from the passage but change the meaning.",
+          "Reading the whole passage again for every question — this wastes time."
+        ],
+        "speed_tips": [
+          "Spend about 2 minutes reading the passage once, then about 30–40 seconds per question.",
+          "Do fact questions first; leave main-idea and tone questions for last, when you know the passage better.",
+          "If two options look right, go back to the passage — the correct one is closer to its exact meaning."
+        ],
+        "remember": [
+          "Every answer is inside the passage.",
+          "Main idea = covers all paragraphs.",
+          "Extreme words (always, never, only, proved) are usually wrong.",
+          "'But', 'However', 'In fact' point to the author's real view.",
+          "About 5 marks in Paper-I come from one RC set."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Passage line: 'Fuel in the mountains is scarce and costly, and burning it adds to pollution.' Question: Which word is closest in meaning to 'scarce'?",
+          "steps": [
+            "Read the sentence: fuel is scarce AND costly — both describe a problem.",
+            "Something hard to get is costly; so 'scarce' means 'not enough of it'.",
+            "'Plentiful' and 'cheap' are opposites; 'heavy' is unrelated."
+          ],
+          "answer": "in short supply",
+          "options": [
+            "plentiful",
+            "in short supply",
+            "cheap",
+            "heavy"
+          ],
+          "correct": "B",
+          "shortcut": "Use the words around the target word — here 'costly' is a strong clue.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Passage line: 'A cone of ice cannot replace a glacier, and building one needs careful planning, community labour and money for pipes.' Which statement does this line support?",
+          "steps": [
+            "The line gives two limits: it cannot replace a glacier, and it needs planning, labour and money.",
+            "Options (a), (c) and (d) say the opposite of the line.",
+            "Only (b) matches."
+          ],
+          "answer": "Ice cones have limits and costs.",
+          "options": [
+            "Ice cones are free and easy to build.",
+            "Ice cones have limits and costs.",
+            "Ice cones are better than glaciers.",
+            "Ice cones need no planning."
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A passage has four paragraphs: (1) public officials are the face of government, (2) fairness builds trust, (3) remote postings are hard, (4) technology helps but cannot replace honesty. Choose the best title:",
+          "steps": [
+            "Write the thread of each paragraph: officials, fairness, hard postings, people matter more than technology.",
+            "The common idea is the people who serve the public.",
+            "(a), (b) and (d) cover only one detail or are off the topic."
+          ],
+          "answer": "The Human Face of Public Service",
+          "options": [
+            "Online Certificates",
+            "Snowbound Villages",
+            "The Human Face of Public Service",
+            "Large Government Offices"
+          ],
+          "correct": "C",
+          "shortcut": "Too narrow = one paragraph only. Too broad = about everything. Pick the one in between.",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-reading-comprehension-01",
+          "passage": "High in the cold desert of the Himalaya, farmers face a strange problem. Their fields need water most in April and May, when barley and wheat are sown. But the streams that feed these fields come from glaciers and snowfields, and these do not melt properly until June. For weeks, the young crops wait while the land stays dry. As the climate warms, many small glaciers have also shrunk or retreated higher up the mountains, so the gap between need and supply has grown wider.\n\nSome villages have found a clever answer: they store winter water as ice. In winter, when no one needs water for the fields, stream water is carried downhill through a pipe. Because the source is higher than the outlet, the water rises up a vertical pipe on its own and sprays into the freezing night air. It freezes layer by layer and builds a tall cone of ice. The shape matters. A flat sheet of ice would melt quickly because much of its surface faces the sun; a tall cone exposes far less surface for the same amount of ice, so it melts slowly and keeps releasing water well into spring.\n\nThe idea is not a magic cure. A cone of ice cannot replace a glacier, and building one needs careful planning, community labour and money for pipes. Yet it shows something important. People who live closest to a problem often understand it best, and simple ideas based on local conditions can work better than expensive projects designed far away. When villagers build and look after these ice cones together, they also revive an old habit of sharing work and sharing water.\n\nScientists warn that the mountains will keep changing. Solutions like these give communities a little more time and a little more control while larger answers are found.",
+          "prompt": "According to the passage, why do the farmers face a shortage of water in April and May?",
+          "options": [
+            "The crops need water then, but the glacier-fed streams do not melt properly until June.",
+            "The government stops the water supply during those months.",
+            "The streams freeze again in spring after melting in winter.",
+            "Their crops need much more water than crops in the plains."
+          ],
+          "answer": "A",
+          "explanation": "Paragraph 1 says the fields need water most in April and May, but the streams come from glaciers and snowfields that 'do not melt properly until June'.",
+          "steps": [
+            "Go to paragraph 1, where April and May are mentioned.",
+            "It gives the reason: need is in April–May, melting starts in June.",
+            "The other options are never stated in the passage."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-reading-comprehension-02",
+          "passage": "High in the cold desert of the Himalaya, farmers face a strange problem. Their fields need water most in April and May, when barley and wheat are sown. But the streams that feed these fields come from glaciers and snowfields, and these do not melt properly until June. For weeks, the young crops wait while the land stays dry. As the climate warms, many small glaciers have also shrunk or retreated higher up the mountains, so the gap between need and supply has grown wider.\n\nSome villages have found a clever answer: they store winter water as ice. In winter, when no one needs water for the fields, stream water is carried downhill through a pipe. Because the source is higher than the outlet, the water rises up a vertical pipe on its own and sprays into the freezing night air. It freezes layer by layer and builds a tall cone of ice. The shape matters. A flat sheet of ice would melt quickly because much of its surface faces the sun; a tall cone exposes far less surface for the same amount of ice, so it melts slowly and keeps releasing water well into spring.\n\nThe idea is not a magic cure. A cone of ice cannot replace a glacier, and building one needs careful planning, community labour and money for pipes. Yet it shows something important. People who live closest to a problem often understand it best, and simple ideas based on local conditions can work better than expensive projects designed far away. When villagers build and look after these ice cones together, they also revive an old habit of sharing work and sharing water.\n\nScientists warn that the mountains will keep changing. Solutions like these give communities a little more time and a little more control while larger answers are found.",
+          "prompt": "How does the water rise up the vertical pipe, according to the passage?",
+          "options": [
+            "An electric pump pushes it up.",
+            "Because the source of the water is higher than the outlet.",
+            "Villagers carry it up in buckets.",
+            "Strong winter winds blow it upwards."
+          ],
+          "answer": "B",
+          "explanation": "Paragraph 2: 'Because the source is higher than the outlet, the water rises up a vertical pipe on its own.'",
+          "steps": [
+            "Scan paragraph 2 for 'vertical pipe'.",
+            "The same sentence gives the reason: the source is higher than the outlet.",
+            "No pump, buckets or wind are mentioned."
+          ],
+          "shortcut": "For 'according to the passage' questions, find the key word (here 'vertical pipe') and read that one sentence carefully.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-reading-comprehension-03",
+          "passage": "High in the cold desert of the Himalaya, farmers face a strange problem. Their fields need water most in April and May, when barley and wheat are sown. But the streams that feed these fields come from glaciers and snowfields, and these do not melt properly until June. For weeks, the young crops wait while the land stays dry. As the climate warms, many small glaciers have also shrunk or retreated higher up the mountains, so the gap between need and supply has grown wider.\n\nSome villages have found a clever answer: they store winter water as ice. In winter, when no one needs water for the fields, stream water is carried downhill through a pipe. Because the source is higher than the outlet, the water rises up a vertical pipe on its own and sprays into the freezing night air. It freezes layer by layer and builds a tall cone of ice. The shape matters. A flat sheet of ice would melt quickly because much of its surface faces the sun; a tall cone exposes far less surface for the same amount of ice, so it melts slowly and keeps releasing water well into spring.\n\nThe idea is not a magic cure. A cone of ice cannot replace a glacier, and building one needs careful planning, community labour and money for pipes. Yet it shows something important. People who live closest to a problem often understand it best, and simple ideas based on local conditions can work better than expensive projects designed far away. When villagers build and look after these ice cones together, they also revive an old habit of sharing work and sharing water.\n\nScientists warn that the mountains will keep changing. Solutions like these give communities a little more time and a little more control while larger answers are found.",
+          "prompt": "Why is a tall cone of ice better than a flat sheet of ice, according to the passage?",
+          "options": [
+            "It holds cleaner water than a flat sheet.",
+            "It is cheaper to build than a flat sheet.",
+            "It exposes less surface to the sun for the same amount of ice, so it melts more slowly.",
+            "It freezes faster during the day."
+          ],
+          "answer": "C",
+          "explanation": "The passage says a flat sheet melts quickly because much of its surface faces the sun, while a tall cone 'exposes far less surface for the same amount of ice, so it melts slowly'.",
+          "steps": [
+            "Find 'The shape matters' in paragraph 2.",
+            "Compare the two shapes as the passage does: flat sheet → more surface → quick melting; cone → less surface → slow melting.",
+            "Cost, cleanliness and daytime freezing are not mentioned."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-reading-comprehension-04",
+          "passage": "High in the cold desert of the Himalaya, farmers face a strange problem. Their fields need water most in April and May, when barley and wheat are sown. But the streams that feed these fields come from glaciers and snowfields, and these do not melt properly until June. For weeks, the young crops wait while the land stays dry. As the climate warms, many small glaciers have also shrunk or retreated higher up the mountains, so the gap between need and supply has grown wider.\n\nSome villages have found a clever answer: they store winter water as ice. In winter, when no one needs water for the fields, stream water is carried downhill through a pipe. Because the source is higher than the outlet, the water rises up a vertical pipe on its own and sprays into the freezing night air. It freezes layer by layer and builds a tall cone of ice. The shape matters. A flat sheet of ice would melt quickly because much of its surface faces the sun; a tall cone exposes far less surface for the same amount of ice, so it melts slowly and keeps releasing water well into spring.\n\nThe idea is not a magic cure. A cone of ice cannot replace a glacier, and building one needs careful planning, community labour and money for pipes. Yet it shows something important. People who live closest to a problem often understand it best, and simple ideas based on local conditions can work better than expensive projects designed far away. When villagers build and look after these ice cones together, they also revive an old habit of sharing work and sharing water.\n\nScientists warn that the mountains will keep changing. Solutions like these give communities a little more time and a little more control while larger answers are found.",
+          "prompt": "With which of the following statements would the author most likely agree?",
+          "options": [
+            "Cones of ice can fully replace the melting glaciers.",
+            "Scientists expect the mountains to stop changing soon.",
+            "Only large government projects can solve water problems in the mountains.",
+            "Simple ideas based on local conditions can sometimes work better than costly projects planned far away."
+          ],
+          "answer": "D",
+          "explanation": "Paragraph 3 says exactly this: 'simple ideas based on local conditions can work better than expensive projects designed far away.' The other options are contradicted ('cannot replace a glacier', 'mountains will keep changing') or never said.",
+          "steps": [
+            "Test each option against the passage.",
+            "'Fully replace glaciers' — the passage says a cone 'cannot replace a glacier'. Out.",
+            "'Mountains stop changing' — scientists 'warn that the mountains will keep changing'. Out.",
+            "'Only large projects' — the passage praises simple local ideas. Out.",
+            "The remaining option repeats paragraph 3 in other words."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-reading-comprehension-05",
+          "passage": "High in the cold desert of the Himalaya, farmers face a strange problem. Their fields need water most in April and May, when barley and wheat are sown. But the streams that feed these fields come from glaciers and snowfields, and these do not melt properly until June. For weeks, the young crops wait while the land stays dry. As the climate warms, many small glaciers have also shrunk or retreated higher up the mountains, so the gap between need and supply has grown wider.\n\nSome villages have found a clever answer: they store winter water as ice. In winter, when no one needs water for the fields, stream water is carried downhill through a pipe. Because the source is higher than the outlet, the water rises up a vertical pipe on its own and sprays into the freezing night air. It freezes layer by layer and builds a tall cone of ice. The shape matters. A flat sheet of ice would melt quickly because much of its surface faces the sun; a tall cone exposes far less surface for the same amount of ice, so it melts slowly and keeps releasing water well into spring.\n\nThe idea is not a magic cure. A cone of ice cannot replace a glacier, and building one needs careful planning, community labour and money for pipes. Yet it shows something important. People who live closest to a problem often understand it best, and simple ideas based on local conditions can work better than expensive projects designed far away. When villagers build and look after these ice cones together, they also revive an old habit of sharing work and sharing water.\n\nScientists warn that the mountains will keep changing. Solutions like these give communities a little more time and a little more control while larger answers are found.",
+          "prompt": "What is the main purpose of the passage?",
+          "options": [
+            "To prove that cones of ice have solved the water problem of the Himalaya.",
+            "To describe a low-cost local method of storing winter water and show both its value and its limits.",
+            "To criticise scientists for ignoring the problems of farmers.",
+            "To explain in detail how glaciers are formed and why they melt."
+          ],
+          "answer": "B",
+          "explanation": "The passage explains the problem, describes the ice cone, admits it is 'not a magic cure', and ends by saying it buys communities time. So it shows both the value and the limits of the idea.",
+          "steps": [
+            "Sum up each paragraph: (1) the problem, (2) the ice cone method, (3) its limits and its lesson, (4) it buys time.",
+            "'Proved/solved' is too extreme — the author says it is not a magic cure.",
+            "Scientists are not criticised, and glacier formation is not explained.",
+            "Only one option covers the whole passage."
+          ],
+          "shortcut": "Main-purpose answers cover every paragraph. Reject options with extreme words like 'prove' or 'solved'.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-reading-comprehension-06",
+          "passage": "For centuries, families in the cold deserts of the Himalaya built their homes from what the land gave them: stone for the foundation, sun-dried mud bricks for the walls, and poplar and willow wood for the roof. To a visitor from the plains these houses may look simple, even poor. In fact, they are carefully designed for one of the harshest climates on earth.\n\nThick mud walls work like a battery for heat. During the day they slowly absorb the warmth of the sun, and at night they give it back to the rooms. Most windows face south, towards the winter sun, while the north side, which faces the cold winds, has few openings. Because rain is rare, the roofs are flat, and families use them to dry apricots and to store dry grass for their animals. The grass is not only food for the winter; spread over the roof, it also acts as an extra blanket that keeps the heat inside.\n\nIn recent decades many families have shifted to cement houses. Cement is quick to build with and looks modern, and owning such a house has become a sign of success. But cement walls lose heat fast, so these homes are often colder in winter and need much more fuel to stay warm. Fuel in the mountains is scarce and costly, and burning it adds to pollution.\n\nNone of this means that people should refuse new materials. Some young architects now mix the two traditions, using mud walls with large glass windows to trap sunlight, or adding insulation to cement. The lesson is not that the old way is always right, but that it was built on centuries of careful observation, and such knowledge should not be thrown away just because it is old.",
+          "prompt": "According to the passage, what were the roofs of traditional houses made of?",
+          "options": [
+            "Cement and glass",
+            "Stone slabs",
+            "Poplar and willow wood",
+            "Sun-dried mud bricks"
+          ],
+          "answer": "C",
+          "explanation": "The first sentence lists: stone for the foundation, mud bricks for the walls, and 'poplar and willow wood for the roof'.",
+          "steps": [
+            "Read the first sentence, which lists the materials part by part.",
+            "Match each material to its part: stone → foundation, mud bricks → walls, poplar and willow → roof."
+          ],
+          "shortcut": "When a sentence lists 'X for A, Y for B', note which goes with which — the wrong options are the other items on the list.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-reading-comprehension-07",
+          "passage": "For centuries, families in the cold deserts of the Himalaya built their homes from what the land gave them: stone for the foundation, sun-dried mud bricks for the walls, and poplar and willow wood for the roof. To a visitor from the plains these houses may look simple, even poor. In fact, they are carefully designed for one of the harshest climates on earth.\n\nThick mud walls work like a battery for heat. During the day they slowly absorb the warmth of the sun, and at night they give it back to the rooms. Most windows face south, towards the winter sun, while the north side, which faces the cold winds, has few openings. Because rain is rare, the roofs are flat, and families use them to dry apricots and to store dry grass for their animals. The grass is not only food for the winter; spread over the roof, it also acts as an extra blanket that keeps the heat inside.\n\nIn recent decades many families have shifted to cement houses. Cement is quick to build with and looks modern, and owning such a house has become a sign of success. But cement walls lose heat fast, so these homes are often colder in winter and need much more fuel to stay warm. Fuel in the mountains is scarce and costly, and burning it adds to pollution.\n\nNone of this means that people should refuse new materials. Some young architects now mix the two traditions, using mud walls with large glass windows to trap sunlight, or adding insulation to cement. The lesson is not that the old way is always right, but that it was built on centuries of careful observation, and such knowledge should not be thrown away just because it is old.",
+          "prompt": "Why are the roofs of these houses flat?",
+          "options": [
+            "Because flat roofs are cheaper to build.",
+            "Because the law does not allow sloping roofs.",
+            "Because snow slides off flat roofs easily.",
+            "Because rain is rare in the region."
+          ],
+          "answer": "D",
+          "explanation": "Paragraph 2: 'Because rain is rare, the roofs are flat.'",
+          "steps": [
+            "Scan paragraph 2 for 'flat'.",
+            "The reason is given right before it: rain is rare."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-reading-comprehension-08",
+          "passage": "For centuries, families in the cold deserts of the Himalaya built their homes from what the land gave them: stone for the foundation, sun-dried mud bricks for the walls, and poplar and willow wood for the roof. To a visitor from the plains these houses may look simple, even poor. In fact, they are carefully designed for one of the harshest climates on earth.\n\nThick mud walls work like a battery for heat. During the day they slowly absorb the warmth of the sun, and at night they give it back to the rooms. Most windows face south, towards the winter sun, while the north side, which faces the cold winds, has few openings. Because rain is rare, the roofs are flat, and families use them to dry apricots and to store dry grass for their animals. The grass is not only food for the winter; spread over the roof, it also acts as an extra blanket that keeps the heat inside.\n\nIn recent decades many families have shifted to cement houses. Cement is quick to build with and looks modern, and owning such a house has become a sign of success. But cement walls lose heat fast, so these homes are often colder in winter and need much more fuel to stay warm. Fuel in the mountains is scarce and costly, and burning it adds to pollution.\n\nNone of this means that people should refuse new materials. Some young architects now mix the two traditions, using mud walls with large glass windows to trap sunlight, or adding insulation to cement. The lesson is not that the old way is always right, but that it was built on centuries of careful observation, and such knowledge should not be thrown away just because it is old.",
+          "prompt": "What does the author mean by saying that thick mud walls 'work like a battery for heat'?",
+          "options": [
+            "They store the sun's warmth during the day and release it at night.",
+            "They produce electricity from sunlight.",
+            "They let cold winds pass through quickly.",
+            "They lose all their heat by the evening."
+          ],
+          "answer": "A",
+          "explanation": "The next sentence explains the comparison: the walls 'absorb the warmth of the sun' in the day and 'give it back' at night — just as a battery stores energy and releases it later.",
+          "steps": [
+            "A battery stores energy and gives it out later.",
+            "Read the sentence after the phrase: walls absorb heat by day and give it back at night.",
+            "So the walls store and release heat. They do not make electricity."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-reading-comprehension-09",
+          "passage": "For centuries, families in the cold deserts of the Himalaya built their homes from what the land gave them: stone for the foundation, sun-dried mud bricks for the walls, and poplar and willow wood for the roof. To a visitor from the plains these houses may look simple, even poor. In fact, they are carefully designed for one of the harshest climates on earth.\n\nThick mud walls work like a battery for heat. During the day they slowly absorb the warmth of the sun, and at night they give it back to the rooms. Most windows face south, towards the winter sun, while the north side, which faces the cold winds, has few openings. Because rain is rare, the roofs are flat, and families use them to dry apricots and to store dry grass for their animals. The grass is not only food for the winter; spread over the roof, it also acts as an extra blanket that keeps the heat inside.\n\nIn recent decades many families have shifted to cement houses. Cement is quick to build with and looks modern, and owning such a house has become a sign of success. But cement walls lose heat fast, so these homes are often colder in winter and need much more fuel to stay warm. Fuel in the mountains is scarce and costly, and burning it adds to pollution.\n\nNone of this means that people should refuse new materials. Some young architects now mix the two traditions, using mud walls with large glass windows to trap sunlight, or adding insulation to cement. The lesson is not that the old way is always right, but that it was built on centuries of careful observation, and such knowledge should not be thrown away just because it is old.",
+          "prompt": "Why does the author mention that the houses 'may look simple, even poor' to a visitor from the plains?",
+          "options": [
+            "To show that the families who built them were very poor.",
+            "To suggest that visitors should stay away from such houses.",
+            "To contrast a first impression with the careful design that actually lies behind the houses.",
+            "To argue that the houses badly need repair."
+          ],
+          "answer": "C",
+          "explanation": "The very next sentence begins 'In fact, they are carefully designed…'. The author mentions the visitor's view only to correct it.",
+          "steps": [
+            "Look at the sentence that follows: 'In fact, they are carefully designed for one of the harshest climates on earth.'",
+            "'In fact' signals that the first impression was wrong.",
+            "So the purpose is contrast — appearance versus reality."
+          ],
+          "shortcut": "Words like 'In fact', 'Actually', 'But' after a statement show the author is correcting it.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-reading-comprehension-10",
+          "passage": "For centuries, families in the cold deserts of the Himalaya built their homes from what the land gave them: stone for the foundation, sun-dried mud bricks for the walls, and poplar and willow wood for the roof. To a visitor from the plains these houses may look simple, even poor. In fact, they are carefully designed for one of the harshest climates on earth.\n\nThick mud walls work like a battery for heat. During the day they slowly absorb the warmth of the sun, and at night they give it back to the rooms. Most windows face south, towards the winter sun, while the north side, which faces the cold winds, has few openings. Because rain is rare, the roofs are flat, and families use them to dry apricots and to store dry grass for their animals. The grass is not only food for the winter; spread over the roof, it also acts as an extra blanket that keeps the heat inside.\n\nIn recent decades many families have shifted to cement houses. Cement is quick to build with and looks modern, and owning such a house has become a sign of success. But cement walls lose heat fast, so these homes are often colder in winter and need much more fuel to stay warm. Fuel in the mountains is scarce and costly, and burning it adds to pollution.\n\nNone of this means that people should refuse new materials. Some young architects now mix the two traditions, using mud walls with large glass windows to trap sunlight, or adding insulation to cement. The lesson is not that the old way is always right, but that it was built on centuries of careful observation, and such knowledge should not be thrown away just because it is old.",
+          "prompt": "Which of the following best describes the author's view of cement houses?",
+          "options": [
+            "They should be banned completely in the mountains.",
+            "They are warmer and cheaper to heat than mud houses.",
+            "Since they are a sign of success, they are the best choice for every family.",
+            "They have some advantages, but they lose heat fast, so it is wiser to combine old and new knowledge."
+          ],
+          "answer": "D",
+          "explanation": "The author admits cement is quick and modern (advantages), says it loses heat fast (problem), and says 'None of this means that people should refuse new materials', praising architects who mix the two traditions.",
+          "steps": [
+            "Paragraph 3 gives cement's good points and its main problem.",
+            "Paragraph 4 rejects refusing new materials and praises mixing old and new.",
+            "'Banned' is too extreme; 'warmer and cheaper' is the opposite of the passage; 'best choice' ignores the heat problem."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-reading-comprehension-11",
+          "passage": "When people think of government, they often picture large offices, long files and officers who are hard to meet. Yet for most citizens, the government is the clerk at the counter, the teacher in the village school, the health worker who visits a newborn baby, or the official who measures their land. These are the faces of public service, and the way they behave shapes how people feel about the whole system.\n\nA good public servant does not need to be powerful to be useful. They need to know the rules well, explain them in simple words, and apply them in the same way to everyone. Fairness is perhaps the most important quality. A citizen who sees a neighbour's work done quickly because of a phone call from someone important will stop trusting the office, even if their own work is finally done. Trust, once lost, is slow to return.\n\nRemote regions test these qualities hardest. Where villages are cut off by snow for months, a single missed visit by a doctor or a delayed ration supply can cause real suffering. Officers posted to such places must plan ahead, keep accurate records, and sometimes walk long distances where no vehicle can go. Many of them do this quietly, and their work is rarely reported.\n\nTechnology has made some things easier. Many certificates can now be applied for online, and payments go directly into bank accounts, which reduces the chances of cheating. But technology cannot replace patience, honesty and a willingness to listen. An online form does not help an old farmer who cannot read it. In the end, public service is measured not by the number of files cleared but by whether ordinary people feel that the system works for them.",
+          "prompt": "According to the passage, who is 'the government' for most citizens?",
+          "options": [
+            "The officials they meet directly, such as clerks, teachers and health workers.",
+            "Only the ministers who make laws.",
+            "The large offices in the capital city.",
+            "The newspapers that report on public work."
+          ],
+          "answer": "A",
+          "explanation": "Paragraph 1: 'for most citizens, the government is the clerk at the counter, the teacher in the village school, the health worker…'.",
+          "steps": [
+            "Find the sentence beginning 'Yet for most citizens…'.",
+            "It lists people citizens meet face to face.",
+            "The other options are not given."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-reading-comprehension-12",
+          "passage": "When people think of government, they often picture large offices, long files and officers who are hard to meet. Yet for most citizens, the government is the clerk at the counter, the teacher in the village school, the health worker who visits a newborn baby, or the official who measures their land. These are the faces of public service, and the way they behave shapes how people feel about the whole system.\n\nA good public servant does not need to be powerful to be useful. They need to know the rules well, explain them in simple words, and apply them in the same way to everyone. Fairness is perhaps the most important quality. A citizen who sees a neighbour's work done quickly because of a phone call from someone important will stop trusting the office, even if their own work is finally done. Trust, once lost, is slow to return.\n\nRemote regions test these qualities hardest. Where villages are cut off by snow for months, a single missed visit by a doctor or a delayed ration supply can cause real suffering. Officers posted to such places must plan ahead, keep accurate records, and sometimes walk long distances where no vehicle can go. Many of them do this quietly, and their work is rarely reported.\n\nTechnology has made some things easier. Many certificates can now be applied for online, and payments go directly into bank accounts, which reduces the chances of cheating. But technology cannot replace patience, honesty and a willingness to listen. An online form does not help an old farmer who cannot read it. In the end, public service is measured not by the number of files cleared but by whether ordinary people feel that the system works for them.",
+          "prompt": "What does the example of a neighbour's work being done 'because of a phone call from someone important' show?",
+          "options": [
+            "Phone calls are the fastest way to get work done in an office.",
+            "Unequal treatment destroys trust, even for a citizen whose own work is finally done.",
+            "Citizens should always find an important person to help them.",
+            "Offices should stop using telephones."
+          ],
+          "answer": "B",
+          "explanation": "The author uses the example to explain why fairness matters: the citizen 'will stop trusting the office, even if their own work is finally done'.",
+          "steps": [
+            "The example comes right after 'Fairness is perhaps the most important quality.'",
+            "It ends with 'will stop trusting the office'.",
+            "So the point is about fairness and trust, not about phones or shortcuts."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-reading-comprehension-13",
+          "passage": "When people think of government, they often picture large offices, long files and officers who are hard to meet. Yet for most citizens, the government is the clerk at the counter, the teacher in the village school, the health worker who visits a newborn baby, or the official who measures their land. These are the faces of public service, and the way they behave shapes how people feel about the whole system.\n\nA good public servant does not need to be powerful to be useful. They need to know the rules well, explain them in simple words, and apply them in the same way to everyone. Fairness is perhaps the most important quality. A citizen who sees a neighbour's work done quickly because of a phone call from someone important will stop trusting the office, even if their own work is finally done. Trust, once lost, is slow to return.\n\nRemote regions test these qualities hardest. Where villages are cut off by snow for months, a single missed visit by a doctor or a delayed ration supply can cause real suffering. Officers posted to such places must plan ahead, keep accurate records, and sometimes walk long distances where no vehicle can go. Many of them do this quietly, and their work is rarely reported.\n\nTechnology has made some things easier. Many certificates can now be applied for online, and payments go directly into bank accounts, which reduces the chances of cheating. But technology cannot replace patience, honesty and a willingness to listen. An online form does not help an old farmer who cannot read it. In the end, public service is measured not by the number of files cleared but by whether ordinary people feel that the system works for them.",
+          "prompt": "According to the passage, why do remote regions 'test these qualities hardest'?",
+          "options": [
+            "Because officers in remote areas are paid less.",
+            "Because people in remote areas do not trust officers at all.",
+            "Because online services work best in remote areas.",
+            "Because when villages are cut off for months, a single missed visit or delayed supply can cause real suffering."
+          ],
+          "answer": "D",
+          "explanation": "Paragraph 3 explains: villages are cut off by snow, so 'a single missed visit by a doctor or a delayed ration supply can cause real suffering'.",
+          "steps": [
+            "Read the sentence right after 'Remote regions test these qualities hardest.'",
+            "It says isolation makes every small failure serious.",
+            "Pay, distrust and online services are not given as reasons."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-reading-comprehension-14",
+          "passage": "When people think of government, they often picture large offices, long files and officers who are hard to meet. Yet for most citizens, the government is the clerk at the counter, the teacher in the village school, the health worker who visits a newborn baby, or the official who measures their land. These are the faces of public service, and the way they behave shapes how people feel about the whole system.\n\nA good public servant does not need to be powerful to be useful. They need to know the rules well, explain them in simple words, and apply them in the same way to everyone. Fairness is perhaps the most important quality. A citizen who sees a neighbour's work done quickly because of a phone call from someone important will stop trusting the office, even if their own work is finally done. Trust, once lost, is slow to return.\n\nRemote regions test these qualities hardest. Where villages are cut off by snow for months, a single missed visit by a doctor or a delayed ration supply can cause real suffering. Officers posted to such places must plan ahead, keep accurate records, and sometimes walk long distances where no vehicle can go. Many of them do this quietly, and their work is rarely reported.\n\nTechnology has made some things easier. Many certificates can now be applied for online, and payments go directly into bank accounts, which reduces the chances of cheating. But technology cannot replace patience, honesty and a willingness to listen. An online form does not help an old farmer who cannot read it. In the end, public service is measured not by the number of files cleared but by whether ordinary people feel that the system works for them.",
+          "prompt": "What is the author's attitude towards technology in public service?",
+          "options": [
+            "Welcoming, but aware of its limits",
+            "Completely opposed to it",
+            "Convinced that it can replace honest officers",
+            "Not interested in it at all"
+          ],
+          "answer": "A",
+          "explanation": "The author says technology 'has made some things easier' and reduces cheating (welcoming), but also says it 'cannot replace patience, honesty and a willingness to listen' (aware of limits).",
+          "steps": [
+            "Find the good points: easier applications, direct payments, less cheating.",
+            "Find the limits: cannot replace patience and honesty; an online form does not help a farmer who cannot read.",
+            "Good points + limits = a balanced, welcoming-but-careful attitude."
+          ],
+          "shortcut": "If an author gives both praise and a 'But…', the attitude is balanced — reject extreme options.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-reading-comprehension-15",
+          "passage": "When people think of government, they often picture large offices, long files and officers who are hard to meet. Yet for most citizens, the government is the clerk at the counter, the teacher in the village school, the health worker who visits a newborn baby, or the official who measures their land. These are the faces of public service, and the way they behave shapes how people feel about the whole system.\n\nA good public servant does not need to be powerful to be useful. They need to know the rules well, explain them in simple words, and apply them in the same way to everyone. Fairness is perhaps the most important quality. A citizen who sees a neighbour's work done quickly because of a phone call from someone important will stop trusting the office, even if their own work is finally done. Trust, once lost, is slow to return.\n\nRemote regions test these qualities hardest. Where villages are cut off by snow for months, a single missed visit by a doctor or a delayed ration supply can cause real suffering. Officers posted to such places must plan ahead, keep accurate records, and sometimes walk long distances where no vehicle can go. Many of them do this quietly, and their work is rarely reported.\n\nTechnology has made some things easier. Many certificates can now be applied for online, and payments go directly into bank accounts, which reduces the chances of cheating. But technology cannot replace patience, honesty and a willingness to listen. An online form does not help an old farmer who cannot read it. In the end, public service is measured not by the number of files cleared but by whether ordinary people feel that the system works for them.",
+          "prompt": "Which of the following is the most suitable title for the passage?",
+          "options": [
+            "How to Apply for Certificates Online",
+            "The Human Face of Public Service",
+            "Life in Snowbound Villages",
+            "Why Government Offices Are So Large"
+          ],
+          "answer": "B",
+          "explanation": "Every paragraph is about the people who serve the public and the qualities they need — fairness, planning, patience, honesty. The other titles cover only one small detail.",
+          "steps": [
+            "Sum up the paragraphs: (1) officials are the face of government, (2) fairness and trust, (3) hard postings, (4) technology helps but people matter.",
+            "The common thread is the human side of public service.",
+            "The other titles are too narrow or off the topic."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-cloze-test",
+      "title": "Cloze Test",
+      "tagline": "Fill five blanks in a short passage using grammar and meaning clues.",
+      "position": 2,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "A cloze test is a short passage with numbered blanks, like (1), (2), (3). For each blank you get four words and must choose the one that fits both the grammar and the meaning of the passage.",
+          "In the Ladakh SSB Paper-I, expect one cloze passage with about 5 blanks — 5 marks. With practice it is one of the quickest scoring areas in English.",
+          "Each blank tests one of a few things: the right part of speech (noun, verb, adjective, adverb), the right tense or verb form, the right preposition or linking word, or the right word meaning from the context."
+        ],
+        "real_life": "It is like reading a message where a few words got smudged. You can still guess them, because the rest of the sentence tells you what kind of word is missing and what it must mean.",
+        "key_concepts": [
+          {
+            "title": "Grammar first",
+            "body": "Look at the words just before and after the blank. They tell you what kind of word is needed — a verb, an adverb, an adjective, a preposition.",
+            "example": "'word spread ___' → describes the verb 'spread' → adverb 'rapidly'."
+          },
+          {
+            "title": "Meaning from context",
+            "body": "Read the sentence before and after the blank. Clues like 'dusty shelves, hardly anyone visited' tell you the missing word is negative ('neglected').",
+            "example": "'The library had been ___ for years. Its shelves were dusty.' → neglected."
+          },
+          {
+            "title": "Linking words",
+            "body": "Decide the relation between two ideas: contrast (but, despite, although), result (so, therefore), reason (because), addition (and, also).",
+            "example": "'Very little rain. ___ this, the region is not lifeless.' → contrast + noun → 'Despite'."
+          },
+          {
+            "title": "Fixed prepositions and phrasal verbs",
+            "body": "Many verbs take a fixed preposition (depend on, insist on) and phrasal verbs have fixed meanings (set up = start).",
+            "example": "'Life here depends ___ water' → on."
+          },
+          {
+            "title": "Subject–verb agreement and tense",
+            "body": "Find the real subject (it may be far from the blank) and the tense of the passage, and keep the verb consistent.",
+            "example": "'Streams fed by melting snow ___ oases' → subject 'Streams' (plural) → create."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Read the whole passage first",
+            "trick": "Skim the passage once before filling any blank, so you know its topic and tone (positive, negative, neutral).",
+            "example": "A success story → choose positive words like 'nearly tripled', not 'hardly tripled'."
+          },
+          {
+            "title": "Same-family options = grammar question",
+            "trick": "If all four options come from one word (rapid, rapidly, rapidity, more rapid), only the grammar decides. Find the part of speech needed.",
+            "example": "'spread ___' → adverb → rapidly."
+          },
+          {
+            "title": "Comparative intensifier",
+            "trick": "Before 'more + adjective' or '-er' words, use far / much — never very / too / so.",
+            "example": "'far more rewarding', 'much better'."
+          },
+          {
+            "title": "Place + complete clause → where",
+            "trick": "After a noun of place, use 'where' if the next clause is already complete.",
+            "example": "'a place where ideas meet people'."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Word-form blank",
+            "how_to_spot": "All four options are forms of one word.",
+            "approach": "Decide the part of speech or verb form from the words around the blank."
+          },
+          {
+            "name": "Vocabulary blank",
+            "how_to_spot": "Four different words of the same part of speech.",
+            "approach": "Use the clue sentences before and after; check the tone of the passage."
+          },
+          {
+            "name": "Connector blank",
+            "how_to_spot": "Options are linking words (despite, although, because, however).",
+            "approach": "Find the relation between the two ideas, then check the grammar the connector needs (noun or clause)."
+          },
+          {
+            "name": "Preposition / phrasal verb blank",
+            "how_to_spot": "Options are prepositions or verb + particle (set up, set off…).",
+            "approach": "Recall the fixed combination; check the meaning in the sentence."
+          }
+        ],
+        "common_mistakes": [
+          "Filling a blank by reading only that one sentence and missing the clue in the next sentence.",
+          "Choosing a word that sounds right in meaning but is the wrong part of speech.",
+          "Ignoring the tense of the passage.",
+          "Using 'despite of' or 'although' + noun.",
+          "Forgetting that the real subject may be several words away from the verb."
+        ],
+        "speed_tips": [
+          "Do the easy grammar blanks first; they also help you understand the harder ones.",
+          "After filling all blanks, read the whole passage once with your answers — wrong ones usually 'sound' wrong.",
+          "Aim for about 30 seconds per blank."
+        ],
+        "remember": [
+          "Grammar first, then meaning.",
+          "Same-family options → part of speech decides.",
+          "Depend on, insist on, good at, set up = start.",
+          "far/much + comparative; despite + noun; although + clause.",
+          "About 5 marks in Paper-I come from one cloze set."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "The farmer was tired, ___ he kept working till sunset.",
+          "steps": [
+            "Idea 1: tired. Idea 2: kept working.",
+            "Being tired but still working is a contrast.",
+            "Contrast linker = 'yet'."
+          ],
+          "answer": "yet",
+          "options": [
+            "so",
+            "because",
+            "yet",
+            "therefore"
+          ],
+          "correct": "C",
+          "shortcut": "Unexpected result → contrast word (but, yet, although).",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "The new road has made travel ___ easier for the villagers.",
+          "steps": [
+            "After the blank comes 'easier' — a comparative.",
+            "Comparatives are strengthened with 'much' or 'far'."
+          ],
+          "answer": "much",
+          "options": [
+            "very",
+            "much",
+            "too",
+            "so"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "The meeting was put ___ because of heavy snowfall.",
+          "steps": [
+            "Heavy snowfall stops events from happening, so the meeting was delayed.",
+            "'Put off' = postpone. 'Put up' = stay/tolerate; 'put on' = wear; 'put out' = extinguish."
+          ],
+          "answer": "off",
+          "options": [
+            "off",
+            "up",
+            "on",
+            "out"
+          ],
+          "correct": "A",
+          "shortcut": "Learn common phrasal verbs as single words: put off = postpone, set up = start, call off = cancel.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "If the forests are ___, the rivers will stay clean.",
+          "steps": [
+            "The forests receive the action (people protect them).",
+            "Receiving the action → passive: are + past participle.",
+            "So 'are protected'."
+          ],
+          "answer": "protected",
+          "options": [
+            "protect",
+            "protecting",
+            "protected",
+            "protection"
+          ],
+          "correct": "C",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-cloze-test-01",
+          "passage": "Ladakh is often (1) a cold desert. It (2) very little rain or snow in its valleys, because the high mountains block most of the rain-bearing clouds. (3) this, the region is not lifeless. Streams fed by melting snow (4) small green oases of barley fields, willow and poplar trees. Life here depends (5) the careful use of every drop of water.",
+          "prompt": "Which word fits blank (1)?",
+          "options": [
+            "called",
+            "told",
+            "said",
+            "spoken"
+          ],
+          "answer": "A",
+          "explanation": "'Ladakh is often called a cold desert' — 'call' means to give a name or description. 'Said' would need 'said to be'; 'told' and 'spoken' do not fit.",
+          "steps": [
+            "The sentence gives Ladakh a description: 'a cold desert'.",
+            "'Be called + name' is the pattern for naming.",
+            "'Is often said a cold desert' and 'is often told a cold desert' are not English."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-cloze-test-02",
+          "passage": "Ladakh is often (1) a cold desert. It (2) very little rain or snow in its valleys, because the high mountains block most of the rain-bearing clouds. (3) this, the region is not lifeless. Streams fed by melting snow (4) small green oases of barley fields, willow and poplar trees. Life here depends (5) the careful use of every drop of water.",
+          "prompt": "Which word fits blank (2)?",
+          "options": [
+            "accepts",
+            "receives",
+            "admits",
+            "takes"
+          ],
+          "answer": "B",
+          "explanation": "A place 'receives' rain or snow. The subject 'It' is singular, and 'receive' is the natural verb with rainfall.",
+          "steps": [
+            "Rain 'falls on' a place, so the place 'receives' it.",
+            "'Accepts', 'admits', 'takes' suggest a choice, which does not suit weather."
+          ],
+          "shortcut": "Learn word pairs (collocations): receive rain, heavy rain, cast a vote, pay attention.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-cloze-test-03",
+          "passage": "Ladakh is often (1) a cold desert. It (2) very little rain or snow in its valleys, because the high mountains block most of the rain-bearing clouds. (3) this, the region is not lifeless. Streams fed by melting snow (4) small green oases of barley fields, willow and poplar trees. Life here depends (5) the careful use of every drop of water.",
+          "prompt": "Which word fits blank (3)?",
+          "options": [
+            "Although",
+            "Because",
+            "Despite",
+            "However"
+          ],
+          "answer": "C",
+          "explanation": "'Despite this' = in spite of this. Little rain should make the region lifeless, but it is not — that is a contrast. 'Although' needs a full clause ('Although this is true'), 'However' cannot take 'this' as an object, and 'Because' shows a reason, not a contrast.",
+          "steps": [
+            "Idea before: very little rain. Idea after: the region is not lifeless → contrast.",
+            "After the blank comes only a noun ('this'), not a clause.",
+            "'Despite' + noun shows contrast. 'Although' needs subject + verb; 'However' needs a comma and a full sentence."
+          ],
+          "shortcut": "Despite / In spite of + noun. Although / Though + subject + verb.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-cloze-test-04",
+          "passage": "Ladakh is often (1) a cold desert. It (2) very little rain or snow in its valleys, because the high mountains block most of the rain-bearing clouds. (3) this, the region is not lifeless. Streams fed by melting snow (4) small green oases of barley fields, willow and poplar trees. Life here depends (5) the careful use of every drop of water.",
+          "prompt": "Which word fits blank (4)?",
+          "options": [
+            "creates",
+            "creating",
+            "to create",
+            "create"
+          ],
+          "answer": "D",
+          "explanation": "The subject is 'Streams' (plural), and the sentence needs a main verb in the present tense: 'Streams … create small green oases'.",
+          "steps": [
+            "Find the subject: 'Streams fed by melting snow' — the head word 'Streams' is plural.",
+            "The sentence has no other main verb, so the blank needs one.",
+            "Plural subject + present tense → 'create'. 'Creating' and 'to create' are not main verbs; 'creates' is singular."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-cloze-test-05",
+          "passage": "Ladakh is often (1) a cold desert. It (2) very little rain or snow in its valleys, because the high mountains block most of the rain-bearing clouds. (3) this, the region is not lifeless. Streams fed by melting snow (4) small green oases of barley fields, willow and poplar trees. Life here depends (5) the careful use of every drop of water.",
+          "prompt": "Which word fits blank (5)?",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "with"
+          ],
+          "answer": "B",
+          "explanation": "The verb 'depend' always takes 'on' (or 'upon'): 'Life here depends on…'.",
+          "steps": [
+            "The verb before the blank is 'depends'.",
+            "Fixed preposition: depend on / depend upon."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-cloze-test-06",
+          "passage": "The district library had been (1) for years. Its shelves were dusty and hardly anyone visited. When a new librarian joined, she decided to bring readers back. She (2) a reading corner for children, invited local writers to speak, and opened the library on Sundays. At first only a few people came, but word spread (3). Within a year, the number of members had (4) tripled. 'A library is not a store-room for books,' she told a newspaper, 'it is a place (5) ideas meet people.'",
+          "prompt": "Which word fits blank (1)?",
+          "options": [
+            "admired",
+            "crowded",
+            "neglected",
+            "praised"
+          ],
+          "answer": "C",
+          "explanation": "The next sentence says the shelves were dusty and hardly anyone visited — so the library had been neglected (not looked after).",
+          "steps": [
+            "Clue after the blank: dusty shelves, hardly any visitors.",
+            "This describes a place nobody cared for.",
+            "'Admired', 'crowded' and 'praised' are the opposite of the clue."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-cloze-test-07",
+          "passage": "The district library had been (1) for years. Its shelves were dusty and hardly anyone visited. When a new librarian joined, she decided to bring readers back. She (2) a reading corner for children, invited local writers to speak, and opened the library on Sundays. At first only a few people came, but word spread (3). Within a year, the number of members had (4) tripled. 'A library is not a store-room for books,' she told a newspaper, 'it is a place (5) ideas meet people.'",
+          "prompt": "Which phrase fits blank (2)?",
+          "options": [
+            "set off",
+            "set about",
+            "set in",
+            "set up"
+          ],
+          "answer": "D",
+          "explanation": "'Set up' means to start or arrange something new: 'She set up a reading corner'. 'Set off' = start a journey; 'set about' = begin doing a task; 'set in' = begin (used for weather or problems, e.g. 'winter set in').",
+          "steps": [
+            "She created something new — a reading corner.",
+            "The phrasal verb for creating or arranging something is 'set up'.",
+            "The others have different meanings and do not take 'a reading corner' as an object in this sense."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-cloze-test-08",
+          "passage": "The district library had been (1) for years. Its shelves were dusty and hardly anyone visited. When a new librarian joined, she decided to bring readers back. She (2) a reading corner for children, invited local writers to speak, and opened the library on Sundays. At first only a few people came, but word spread (3). Within a year, the number of members had (4) tripled. 'A library is not a store-room for books,' she told a newspaper, 'it is a place (5) ideas meet people.'",
+          "prompt": "Which word fits blank (3)?",
+          "options": [
+            "rapidly",
+            "rapid",
+            "rapidity",
+            "more rapid"
+          ],
+          "answer": "A",
+          "explanation": "The blank describes how word 'spread' (a verb), so an adverb is needed: 'rapidly'.",
+          "steps": [
+            "The word describes the verb 'spread'.",
+            "Words that describe verbs are adverbs, usually ending in -ly.",
+            "'Rapid' and 'more rapid' are adjectives; 'rapidity' is a noun."
+          ],
+          "shortcut": "Describing a verb → adverb (-ly). Describing a noun → adjective.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-cloze-test-09",
+          "passage": "The district library had been (1) for years. Its shelves were dusty and hardly anyone visited. When a new librarian joined, she decided to bring readers back. She (2) a reading corner for children, invited local writers to speak, and opened the library on Sundays. At first only a few people came, but word spread (3). Within a year, the number of members had (4) tripled. 'A library is not a store-room for books,' she told a newspaper, 'it is a place (5) ideas meet people.'",
+          "prompt": "Which word fits blank (4)?",
+          "options": [
+            "hardly",
+            "barely",
+            "nearly",
+            "scarcely"
+          ],
+          "answer": "C",
+          "explanation": "The story is about success, so the members 'had nearly tripled' (almost become three times as many). 'Hardly', 'barely' and 'scarcely' carry a negative meaning ('almost not') that does not suit growth here.",
+          "steps": [
+            "The tone of the passage is positive — the library came back to life.",
+            "'Nearly' = almost. 'Hardly/barely/scarcely' = almost not.",
+            "Only 'nearly' matches a success story."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-cloze-test-10",
+          "passage": "The district library had been (1) for years. Its shelves were dusty and hardly anyone visited. When a new librarian joined, she decided to bring readers back. She (2) a reading corner for children, invited local writers to speak, and opened the library on Sundays. At first only a few people came, but word spread (3). Within a year, the number of members had (4) tripled. 'A library is not a store-room for books,' she told a newspaper, 'it is a place (5) ideas meet people.'",
+          "prompt": "Which word fits blank (5)?",
+          "options": [
+            "which",
+            "whom",
+            "what",
+            "where"
+          ],
+          "answer": "D",
+          "explanation": "'A place where ideas meet people' — 'where' joins a clause to a noun of place when the clause is already complete ('ideas meet people' has its own subject and object).",
+          "steps": [
+            "The noun before the blank is 'place'.",
+            "The clause after it, 'ideas meet people', is already complete — nothing is missing.",
+            "When the clause is complete and the noun is a place, use 'where'. 'Which' would need a gap in the clause (e.g. 'a place which people love')."
+          ],
+          "shortcut": "Place + complete clause → where. Place + clause with a missing object → which/that.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-cloze-test-11",
+          "passage": "Tourism has brought both money and worries to the mountains. Hotels, taxis and guides now (1) a living for thousands of families. Yet the same visitors who come to admire the clean air and quiet valleys often leave behind plastic bottles and (2) more water in a day than a local family uses in a week. The challenge is not to stop tourism but to make it (3). Some homestays have shown the way: guests eat local food, drink filtered water instead of bottled water, and learn about the culture of their hosts. Such travel is slower, but it is (4) more rewarding for both sides. If the mountains are (5), they will keep drawing visitors for generations.",
+          "prompt": "Which word fits blank (1)?",
+          "options": [
+            "provide",
+            "deprive",
+            "prevent",
+            "refuse"
+          ],
+          "answer": "A",
+          "explanation": "Tourism brings money, so hotels, taxis and guides 'provide a living' (give an income) to families.",
+          "steps": [
+            "The first sentence says tourism brought money.",
+            "So these businesses give families an income.",
+            "'Provide a living' = give a means of earning. The other words have negative meanings."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-cloze-test-12",
+          "passage": "Tourism has brought both money and worries to the mountains. Hotels, taxis and guides now (1) a living for thousands of families. Yet the same visitors who come to admire the clean air and quiet valleys often leave behind plastic bottles and (2) more water in a day than a local family uses in a week. The challenge is not to stop tourism but to make it (3). Some homestays have shown the way: guests eat local food, drink filtered water instead of bottled water, and learn about the culture of their hosts. Such travel is slower, but it is (4) more rewarding for both sides. If the mountains are (5), they will keep drawing visitors for generations.",
+          "prompt": "Which word fits blank (2)?",
+          "options": [
+            "uses",
+            "use",
+            "used",
+            "using"
+          ],
+          "answer": "B",
+          "explanation": "The visitors 'often leave behind plastic bottles and use more water' — 'use' must match 'leave' (same subject 'visitors', same present tense), joined by 'and'.",
+          "steps": [
+            "Find the subject: 'the same visitors' (plural).",
+            "The verb before 'and' is 'leave' — plain present tense.",
+            "Verbs joined by 'and' with the same subject should be in the same form → 'use'."
+          ],
+          "shortcut": "Parallel verbs: X and Y share the subject, so they share the tense and form.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-cloze-test-13",
+          "passage": "Tourism has brought both money and worries to the mountains. Hotels, taxis and guides now (1) a living for thousands of families. Yet the same visitors who come to admire the clean air and quiet valleys often leave behind plastic bottles and (2) more water in a day than a local family uses in a week. The challenge is not to stop tourism but to make it (3). Some homestays have shown the way: guests eat local food, drink filtered water instead of bottled water, and learn about the culture of their hosts. Such travel is slower, but it is (4) more rewarding for both sides. If the mountains are (5), they will keep drawing visitors for generations.",
+          "prompt": "Which word fits blank (3)?",
+          "options": [
+            "sustenance",
+            "sustaining",
+            "sustainably",
+            "sustainable"
+          ],
+          "answer": "D",
+          "explanation": "'Make it + adjective' — tourism should be made 'sustainable' (able to continue without harming the place). 'Sustainably' is an adverb and cannot follow 'make it'; 'sustenance' is a noun, and 'sustaining' does not give the meaning.",
+          "steps": [
+            "Pattern: make + object + adjective (make it clean, make it safe).",
+            "We need an adjective meaning 'able to last without damage'.",
+            "That word is 'sustainable'. The homestay examples (local food, no bottled water) confirm the meaning."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-cloze-test-14",
+          "passage": "Tourism has brought both money and worries to the mountains. Hotels, taxis and guides now (1) a living for thousands of families. Yet the same visitors who come to admire the clean air and quiet valleys often leave behind plastic bottles and (2) more water in a day than a local family uses in a week. The challenge is not to stop tourism but to make it (3). Some homestays have shown the way: guests eat local food, drink filtered water instead of bottled water, and learn about the culture of their hosts. Such travel is slower, but it is (4) more rewarding for both sides. If the mountains are (5), they will keep drawing visitors for generations.",
+          "prompt": "Which word fits blank (4)?",
+          "options": [
+            "far",
+            "very",
+            "too",
+            "so"
+          ],
+          "answer": "A",
+          "explanation": "'More rewarding' is a comparative. A comparative is made stronger with 'far' or 'much' — never with 'very', 'too' or 'so'.",
+          "steps": [
+            "Spot the comparative right after the blank: 'more rewarding'.",
+            "Comparatives take 'far/much/a lot' as intensifiers.",
+            "'Very more', 'too more', 'so more' are incorrect."
+          ],
+          "shortcut": "far/much + comparative (far better, much taller); very + plain adjective (very good).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-cloze-test-15",
+          "passage": "Tourism has brought both money and worries to the mountains. Hotels, taxis and guides now (1) a living for thousands of families. Yet the same visitors who come to admire the clean air and quiet valleys often leave behind plastic bottles and (2) more water in a day than a local family uses in a week. The challenge is not to stop tourism but to make it (3). Some homestays have shown the way: guests eat local food, drink filtered water instead of bottled water, and learn about the culture of their hosts. Such travel is slower, but it is (4) more rewarding for both sides. If the mountains are (5), they will keep drawing visitors for generations.",
+          "prompt": "Which word fits blank (5)?",
+          "options": [
+            "protecting",
+            "protected",
+            "protect",
+            "protection"
+          ],
+          "answer": "B",
+          "explanation": "The mountains do not protect something — they must be protected by people. So a passive form is needed: 'If the mountains are protected'.",
+          "steps": [
+            "Ask: are the mountains doing the action or receiving it? They receive it.",
+            "Receiving the action → passive: are + past participle.",
+            "'Are protecting' has no object and changes the meaning; 'are protect' and 'are protection' are wrong."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-error-spotting",
+      "title": "Error Spotting",
+      "tagline": "Find the one part of a sentence that breaks a grammar rule.",
+      "position": 3,
+      "estimated_minutes": 35,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "In error spotting, a sentence is split into three parts marked (A), (B) and (C). One part may have a grammar mistake. You choose that part, or (D) 'No error' if the sentence is correct.",
+          "In the Ladakh SSB Paper-I, expect about 3 such questions. They test a small set of grammar rules again and again, so learning those rules gives quick, sure marks.",
+          "The most tested rules are: subject–verb agreement, tenses, prepositions, pronouns, comparisons, fixed pairs (no sooner–than, hardly–when), and words that are always singular or always plural."
+        ],
+        "real_life": "It is like a quality checker at a factory: the product has three parts, and you check each one against a checklist. If every part passes, the product has 'no error'.",
+        "key_concepts": [
+          {
+            "title": "Subject–verb agreement",
+            "body": "Find the real subject, not the nearest noun. Each/every/either/neither/one of/the number of → singular. A number of → plural.",
+            "example": "The number of tourists has increased. One of my friends has been selected."
+          },
+          {
+            "title": "Always singular / always plural",
+            "body": "News, furniture, information, advice, luggage, equipment → singular, no -s. Police, cattle, people → plural.",
+            "example": "The news was good. The police have arrived."
+          },
+          {
+            "title": "Since / for",
+            "body": "Since + point of time (since 2019). For + length of time (for five years).",
+            "example": "He has lived here for five years / since 2019."
+          },
+          {
+            "title": "Fixed pairs",
+            "body": "No sooner … than; Hardly/Scarcely … when; Not only … but also; Neither … nor; Either … or.",
+            "example": "No sooner did he arrive than it rained. Hardly had he arrived when it rained."
+          },
+          {
+            "title": "Comparisons",
+            "body": "Compare like with like ('that of'). Words ending in -ior (senior, junior, superior, inferior, prior) take 'to', not 'than'.",
+            "example": "The population of Leh is larger than that of Kargil. She is senior to me."
+          },
+          {
+            "title": "Inversion",
+            "body": "When a sentence begins with a negative word (Not only, Never, Hardly, No sooner, Seldom), put the helping verb before the subject.",
+            "example": "Not only did he finish the work…"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Check the verb first",
+            "trick": "Most errors are in the verb. Find the subject and verb of the sentence and check that they agree in number and tense.",
+            "example": "'The news … were' → subject 'news' is singular → 'was'."
+          },
+          {
+            "title": "Pair-word check",
+            "trick": "If you see 'no sooner', 'hardly', 'not only', 'neither', look for its partner word and check it.",
+            "example": "'Hardly … than' → wrong; 'Hardly … when' → right."
+          },
+          {
+            "title": "-ior words take 'to'",
+            "trick": "Senior, junior, superior, inferior, prior, prefer → 'to', not 'than'.",
+            "example": "senior to me, prefer tea to coffee."
+          },
+          {
+            "title": "Despite / in spite of",
+            "trick": "Despite + noun; in spite of + noun. Never 'despite of'.",
+            "example": "Despite the snow / In spite of the snow."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Agreement error",
+            "how_to_spot": "A subject like each, neither, the number of, one of, news, furniture.",
+            "approach": "Find the head word of the subject and check the verb's number."
+          },
+          {
+            "name": "Tense / time-word error",
+            "how_to_spot": "Time words like since, for, yesterday, by the time.",
+            "approach": "Match the tense and the preposition to the time word."
+          },
+          {
+            "name": "Pair / inversion error",
+            "how_to_spot": "Sentence begins with Hardly, No sooner, Not only, Never.",
+            "approach": "Check the partner word and the word order after the negative word."
+          },
+          {
+            "name": "Comparison error",
+            "how_to_spot": "Words like than, senior, superior, more, -er.",
+            "approach": "Check like-with-like and the -ior + to rule; avoid double comparatives."
+          },
+          {
+            "name": "No error",
+            "how_to_spot": "Every part passes your checklist.",
+            "approach": "Do not be afraid to choose (D) — but only after checking subject, verb, tense and prepositions."
+          }
+        ],
+        "common_mistakes": [
+          "Making the verb agree with the nearest noun instead of the real subject.",
+          "Choosing 'No error' too quickly without checking the verb.",
+          "Choosing a part just because it 'sounds odd' when it is actually correct.",
+          "Forgetting that 'news' and 'furniture' are singular and 'police' is plural.",
+          "Mixing up the pairs 'no sooner–than' and 'hardly–when'."
+        ],
+        "speed_tips": [
+          "Use a fixed checklist: subject–verb, tense, preposition, pronoun, pair words, comparison.",
+          "Read the full sentence once before judging any part.",
+          "Do not spend more than 40 seconds on one sentence; mark and return if unsure."
+        ],
+        "remember": [
+          "Each/every/either/neither/one of/the number of → singular verb.",
+          "Since + point; for + period.",
+          "No sooner–than; hardly/scarcely–when.",
+          "Senior/junior/superior/prior + to.",
+          "Despite (no 'of'); in spite of.",
+          "About 3 marks in Paper-I come from error spotting."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Find the part with an error: Every one of the workers / have received / a bonus this year.",
+          "steps": [
+            "Subject: 'Every one (of the workers)' — the head word is 'one'.",
+            "'Every one' is singular → 'has received'.",
+            "Error in (B)."
+          ],
+          "answer": "(B) — 'have' should be 'has'.",
+          "options": [
+            "Every one of the workers",
+            "have received",
+            "a bonus this year",
+            "No error"
+          ],
+          "correct": "B",
+          "shortcut": "Ignore the 'of …' phrase when finding the subject.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Find the part with an error: The climate of Leh / is colder than / Delhi.",
+          "steps": [
+            "The climate of Leh is compared with Delhi (a city), not with Delhi's climate.",
+            "Correct: 'colder than that of Delhi'.",
+            "Error in (C)."
+          ],
+          "answer": "(C) — should be 'than that of Delhi'.",
+          "options": [
+            "The climate of Leh",
+            "is colder than",
+            "Delhi",
+            "No error"
+          ],
+          "correct": "C",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Find the part with an error: Scarcely had we sat down / when the guests / arrived at the door.",
+          "steps": [
+            "Pair check: 'Scarcely … when' — correct.",
+            "Inversion: 'had we sat down' — correct after 'Scarcely'.",
+            "Verb 'arrived' — correct. No error."
+          ],
+          "answer": "No error",
+          "options": [
+            "Scarcely had we sat down",
+            "when the guests",
+            "arrived at the door",
+            "No error"
+          ],
+          "correct": "D",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-error-spotting-01",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) Neither of the two candidates / (B) have submitted / (C) the required documents. / (D) No error",
+          "options": [
+            "(A) Neither of the two candidates",
+            "(B) have submitted",
+            "(C) the required documents.",
+            "(D) No error"
+          ],
+          "answer": "B",
+          "explanation": "'Neither' is singular, so it takes a singular verb: 'Neither of the two candidates has submitted…'.",
+          "steps": [
+            "The subject is 'Neither (of the two candidates)'.",
+            "'Neither' and 'either' are singular.",
+            "'have' → 'has'. Error in (B)."
+          ],
+          "shortcut": "Each, every, either, neither → singular verb.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-error-spotting-02",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) She is senior than me / (B) by three years / (C) in this office. / (D) No error",
+          "options": [
+            "(A) She is senior than me",
+            "(B) by three years",
+            "(C) in this office.",
+            "(D) No error"
+          ],
+          "answer": "A",
+          "explanation": "Words ending in '-ior' (senior, junior, superior, inferior, prior) take 'to', not 'than': 'She is senior to me'.",
+          "steps": [
+            "Spot the comparison word: 'senior'.",
+            "Latin comparatives (senior, junior, superior, inferior, prior) use 'to'.",
+            "'senior than' → 'senior to'. Error in (A)."
+          ],
+          "shortcut": "-ior words + to: senior to, junior to, superior to.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-error-spotting-03",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) The news of his selection / (B) were received / (C) with great joy. / (D) No error",
+          "options": [
+            "(A) The news of his selection",
+            "(B) were received",
+            "(C) with great joy.",
+            "(D) No error"
+          ],
+          "answer": "B",
+          "explanation": "'News' looks plural but is an uncountable singular noun, so it takes 'was': 'The news … was received'.",
+          "steps": [
+            "The subject is 'The news'.",
+            "'News' is always singular (like mathematics, physics).",
+            "'were' → 'was'. Error in (B)."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-error-spotting-04",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) He has been living / (B) in Leh / (C) since five years. / (D) No error",
+          "options": [
+            "(A) He has been living",
+            "(B) in Leh",
+            "(C) since five years.",
+            "(D) No error"
+          ],
+          "answer": "C",
+          "explanation": "'Since' is used with a point of time (since 2019, since Monday). For a length of time, use 'for': 'for five years'.",
+          "steps": [
+            "Look at the time phrase: 'five years' is a period, not a starting point.",
+            "Period → 'for'; starting point → 'since'.",
+            "'since five years' → 'for five years'. Error in (C)."
+          ],
+          "shortcut": "Since + point of time; for + period of time.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-error-spotting-05",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) Each of the students / (B) was given / (C) a copy of the syllabus. / (D) No error",
+          "options": [
+            "(A) Each of the students",
+            "(B) was given",
+            "(C) a copy of the syllabus.",
+            "(D) No error"
+          ],
+          "answer": "D",
+          "explanation": "The sentence is correct. 'Each' is singular and correctly takes 'was'.",
+          "steps": [
+            "Subject 'Each' → singular.",
+            "Verb 'was given' → singular. They agree.",
+            "No other problem, so the answer is (D) No error."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-error-spotting-06",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) Hardly had the bus left / (B) the station than / (C) it started to snow. / (D) No error",
+          "options": [
+            "(A) Hardly had the bus left",
+            "(B) the station than",
+            "(C) it started to snow.",
+            "(D) No error"
+          ],
+          "answer": "B",
+          "explanation": "'Hardly' and 'scarcely' are followed by 'when' (or 'before'), not 'than'. 'Than' goes with 'no sooner'. Correct: 'Hardly had the bus left the station when it started to snow.'",
+          "steps": [
+            "Spot the pair word: 'Hardly'.",
+            "Pairs: Hardly … when; Scarcely … when; No sooner … than.",
+            "'than' → 'when'. The word is in part (B)."
+          ],
+          "shortcut": "No sooner–than; hardly/scarcely–when.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-error-spotting-07",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) One of my friend / (B) has been selected / (C) for the post of clerk. / (D) No error",
+          "options": [
+            "(A) One of my friend",
+            "(B) has been selected",
+            "(C) for the post of clerk.",
+            "(D) No error"
+          ],
+          "answer": "A",
+          "explanation": "'One of' is always followed by a plural noun: 'One of my friends'. The verb 'has' is correct because the subject is 'One'.",
+          "steps": [
+            "'One of' + plural noun (one of the boys, one of my friends).",
+            "'friend' → 'friends'. Error in (A).",
+            "'has been selected' is right — the true subject is 'One'."
+          ],
+          "shortcut": "One of + plural noun + singular verb.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-error-spotting-08",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) If I were you, / (B) I would accept / (C) the offer immediately. / (D) No error",
+          "options": [
+            "(A) If I were you,",
+            "(B) I would accept",
+            "(C) the offer immediately.",
+            "(D) No error"
+          ],
+          "answer": "D",
+          "explanation": "The sentence is correct. For imaginary situations, 'If I were' is the correct form (not 'If I was'), followed by 'would + verb'.",
+          "steps": [
+            "'If I were you' — imaginary situation → 'were' with every subject.",
+            "Main clause: 'would accept' — correct pattern.",
+            "No error → (D)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-error-spotting-09",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) All the furniture / (B) in the new office / (C) were bought last year. / (D) No error",
+          "options": [
+            "(A) All the furniture",
+            "(B) in the new office",
+            "(C) were bought last year.",
+            "(D) No error"
+          ],
+          "answer": "C",
+          "explanation": "'Furniture' is an uncountable noun and is always singular, so it takes 'was': 'All the furniture … was bought'.",
+          "steps": [
+            "Subject: 'All the furniture'. 'Furniture' is uncountable.",
+            "Uncountable nouns take singular verbs, even with 'all'.",
+            "'were' → 'was'. Error in (C)."
+          ],
+          "shortcut": "Furniture, luggage, baggage, information, advice, equipment — always singular, no -s.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-error-spotting-10",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) The teacher asked us / (B) that why we / (C) were late. / (D) No error",
+          "options": [
+            "(A) The teacher asked us",
+            "(B) that why we",
+            "(C) were late.",
+            "(D) No error"
+          ],
+          "answer": "B",
+          "explanation": "In indirect questions, 'that' is not used before a question word. Correct: 'The teacher asked us why we were late.'",
+          "steps": [
+            "The sentence reports a question ('Why are you late?').",
+            "Reported questions use the question word itself as the joining word.",
+            "'that why' → 'why'. Error in (B)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-error-spotting-11",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) The population of Leh / (B) is larger than / (C) Kargil. / (D) No error",
+          "options": [
+            "(A) The population of Leh",
+            "(B) is larger than",
+            "(C) Kargil.",
+            "(D) No error"
+          ],
+          "answer": "C",
+          "explanation": "Compare like with like: the population of Leh must be compared with the population of Kargil, not with the town itself. Correct: 'larger than that of Kargil'.",
+          "steps": [
+            "What is being compared? 'The population of Leh'.",
+            "It is wrongly compared with 'Kargil' (a town).",
+            "Add 'that of': 'than that of Kargil'. Error in (C)."
+          ],
+          "shortcut": "Comparison must be between the same kinds of things — use 'that of / those of'.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-error-spotting-12",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) Not only he finished / (B) the work on time, / (C) but he also helped others. / (D) No error",
+          "options": [
+            "(A) Not only he finished",
+            "(B) the work on time,",
+            "(C) but he also helped others.",
+            "(D) No error"
+          ],
+          "answer": "A",
+          "explanation": "When a sentence starts with 'Not only', the subject and helping verb change places (inversion): 'Not only did he finish the work on time, but he also helped others.'",
+          "steps": [
+            "The sentence begins with the negative phrase 'Not only'.",
+            "A negative word at the start needs question-style order: did + subject + verb.",
+            "'Not only he finished' → 'Not only did he finish'. Error in (A)."
+          ],
+          "shortcut": "Sentence starts with Not only / Never / Seldom / Hardly → inversion.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-error-spotting-13",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) The number of tourists / (B) visiting the valley / (C) have increased this year. / (D) No error",
+          "options": [
+            "(A) The number of tourists",
+            "(B) visiting the valley",
+            "(C) have increased this year.",
+            "(D) No error"
+          ],
+          "answer": "C",
+          "explanation": "'The number of' is singular (it is one number), so the verb is 'has increased'. ('A number of' means 'many' and takes a plural verb.)",
+          "steps": [
+            "Subject: 'The number of tourists' — the head word is 'number'.",
+            "'The number of' → singular; 'A number of' → plural.",
+            "'have' → 'has'. Error in (C)."
+          ],
+          "shortcut": "THE number → singular; A number → plural.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-error-spotting-14",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) No sooner did the officer arrive / (B) than the villagers / (C) gathered around him. / (D) No error",
+          "options": [
+            "(A) No sooner did the officer arrive",
+            "(B) than the villagers",
+            "(C) gathered around him.",
+            "(D) No error"
+          ],
+          "answer": "D",
+          "explanation": "The sentence is correct. 'No sooner' is correctly paired with 'than', and with inversion 'did the officer arrive' is the right form.",
+          "steps": [
+            "Check the pair: 'No sooner … than' — correct.",
+            "Check the inversion: 'did the officer arrive' — correct after 'No sooner' in the past tense.",
+            "Check the rest: 'gathered around him' — correct. So (D) No error."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-error-spotting-15",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose (D) No error.\n\n(A) Despite of the heavy snowfall, / (B) the road was / (C) kept open. / (D) No error",
+          "options": [
+            "(A) Despite of the heavy snowfall,",
+            "(B) the road was",
+            "(C) kept open.",
+            "(D) No error"
+          ],
+          "answer": "A",
+          "explanation": "'Despite' is never followed by 'of'. Use 'Despite the heavy snowfall' or 'In spite of the heavy snowfall'.",
+          "steps": [
+            "Look at the linking word: 'Despite of'.",
+            "'Despite' takes no preposition; 'in spite' takes 'of'.",
+            "Remove 'of'. Error in (A)."
+          ],
+          "shortcut": "Despite X = In spite of X. Never 'despite of'.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-fill-blanks",
+      "title": "Fill in the Blanks",
+      "tagline": "Pick the word that completes a sentence correctly — grammar and vocabulary in one go.",
+      "position": 4,
+      "estimated_minutes": 25,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "A fill-in-the-blank question gives one sentence with a gap and four options. You choose the option that makes the sentence correct in grammar and sensible in meaning.",
+          "In the Ladakh SSB Paper-I, expect about 2 such questions. Some test grammar (tense, preposition, conjunction, verb form) and some test vocabulary (choosing the word with the right meaning).",
+          "For grammar blanks, the rule decides the answer. For vocabulary blanks, a clue in the sentence — often after a comma or 'so', 'but', 'that' — tells you the meaning needed."
+        ],
+        "real_life": "It is like choosing the right key for a lock: many keys look similar, but only one fits both the shape (grammar) and turns the lock (meaning).",
+        "key_concepts": [
+          {
+            "title": "Conditionals",
+            "body": "If + present → will + verb (real future). If + past → would + verb (imaginary present). If + had + V3 → would have + V3 (imaginary past).",
+            "example": "If it rains tomorrow, we will cancel the trip."
+          },
+          {
+            "title": "Special past-tense patterns",
+            "body": "'It is high time' and 'would rather + another person' take the simple past, even with present meaning.",
+            "example": "It is high time we left. I would rather you told me."
+          },
+          {
+            "title": "Fixed prepositions",
+            "body": "Many words take a fixed preposition: good at, insist on, depend on, accused of, senior to.",
+            "example": "The officer insisted on seeing the original."
+          },
+          {
+            "title": "Context clues for vocabulary",
+            "body": "The sentence often explains the missing word: 'so ___ that even a child could follow' → clear; 'favouring neither side' → impartial.",
+            "example": "The speech was so verbose that it lasted three hours but said little."
+          },
+          {
+            "title": "Linkers",
+            "body": "Result: so, therefore. Contrast: but, yet, although. Reason: because, since. Condition: if, unless.",
+            "example": "The train was late, so we missed the meeting."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Find the clue phrase",
+            "trick": "Underline the part of the sentence that explains the blank, then choose the word that means the same.",
+            "example": "'favouring neither side' → impartial."
+          },
+          {
+            "title": "Opposites in options",
+            "trick": "If two options are opposites (concise / verbose), one of them is usually the answer — the clue decides which.",
+            "example": "'lasted three hours' → verbose, not concise."
+          },
+          {
+            "title": "High time / would rather",
+            "trick": "See 'It is high time' or 'would rather + you/he/they' → pick the past tense form.",
+            "example": "It is high time the authorities took action."
+          },
+          {
+            "title": "Inversion after negative openers",
+            "trick": "Hardly, No sooner, Never, Seldom at the start → helping verb before subject.",
+            "example": "Hardly had we entered the hall when the lights went out."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Grammar blank",
+            "how_to_spot": "Options are forms of a verb, prepositions or linking words.",
+            "approach": "Find the rule: tense, conditional, preposition or linker. Ignore meaning until the grammar is clear."
+          },
+          {
+            "name": "Vocabulary blank",
+            "how_to_spot": "Options are different words of the same part of speech.",
+            "approach": "Find the clue phrase in the sentence and pick the word that matches it; eliminate opposites."
+          },
+          {
+            "name": "Fixed-expression blank",
+            "how_to_spot": "Phrases like 'too … to', 'It is high time', 'would rather', 'insist on'.",
+            "approach": "Recall the fixed pattern and choose the option that completes it."
+          }
+        ],
+        "common_mistakes": [
+          "Choosing a word because it is 'difficult' or 'impressive' rather than because it fits the clue.",
+          "Using 'would' in the if-clause.",
+          "Using the present tense after 'It is high time'.",
+          "Ignoring 'neither … nor' — the verb follows the nearer subject."
+        ],
+        "speed_tips": [
+          "Read the full sentence before looking at the options.",
+          "Try each option in the blank and read the sentence aloud in your head.",
+          "These are short questions — aim for 20–30 seconds each."
+        ],
+        "remember": [
+          "If + present → will; if + had + V3 → would have + V3.",
+          "It is high time + past; would rather + another person + past.",
+          "good at, insist on, depend on, accused of.",
+          "The clue in the sentence decides vocabulary blanks.",
+          "About 2 marks in Paper-I come from fill in the blanks."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "He has been working here ___ three years.",
+          "steps": [
+            "'Three years' is a length of time.",
+            "Length of time → 'for'."
+          ],
+          "answer": "for",
+          "options": [
+            "since",
+            "for",
+            "from",
+            "by"
+          ],
+          "correct": "B",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "The river was so ___ that we could see the stones at the bottom.",
+          "steps": [
+            "Clue: we could see the stones at the bottom.",
+            "Seeing through water means the water is clear.",
+            "Muddy and polluted are opposite; deep would make it harder to see."
+          ],
+          "answer": "clear",
+          "options": [
+            "muddy",
+            "clear",
+            "deep",
+            "polluted"
+          ],
+          "correct": "B",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "It is high time we ___ for the exam seriously.",
+          "steps": [
+            "Fixed phrase: 'It is high time' + subject + simple past.",
+            "So 'prepared'."
+          ],
+          "answer": "prepared",
+          "options": [
+            "prepare",
+            "prepared",
+            "will prepare",
+            "are preparing"
+          ],
+          "correct": "B",
+          "shortcut": "High time → past tense.",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-fill-blanks-01",
+          "prompt": "Choose the word that best fills the blank.\n\nThe train was late, ___ we missed the meeting.",
+          "options": [
+            "so",
+            "but",
+            "although",
+            "unless"
+          ],
+          "answer": "A",
+          "explanation": "The late train is the reason; missing the meeting is the result. Result linker → 'so'.",
+          "steps": [
+            "Part 1 is a cause (train late); part 2 is its result (missed the meeting).",
+            "Cause → result needs 'so'. 'But' and 'although' show contrast; 'unless' shows a condition."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-fill-blanks-02",
+          "prompt": "Choose the word that best fills the blank.\n\nShe has lived in Kargil ___ 2015.",
+          "options": [
+            "for",
+            "since",
+            "from",
+            "by"
+          ],
+          "answer": "B",
+          "explanation": "2015 is a starting point of time, and the verb is present perfect ('has lived'), so 'since' is correct.",
+          "steps": [
+            "'2015' is a point in time, not a length of time.",
+            "Present perfect + point of time → 'since'.",
+            "'for' needs a period (for ten years)."
+          ],
+          "shortcut": "Since + point (2015, Monday); for + period (ten years, two days).",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-fill-blanks-03",
+          "prompt": "Choose the word that best fills the blank.\n\nNeither the teacher nor the students ___ present at the function.",
+          "options": [
+            "was",
+            "is",
+            "were",
+            "has been"
+          ],
+          "answer": "C",
+          "explanation": "With 'neither … nor', the verb agrees with the nearer subject. The nearer subject is 'the students' (plural), so 'were'.",
+          "steps": [
+            "'Neither … nor' joins two subjects.",
+            "The verb follows the subject closest to it: 'the students' → plural.",
+            "The sentence is about a past event, so 'were'."
+          ],
+          "shortcut": "Either/neither…or/nor → verb agrees with the nearer subject.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-fill-blanks-04",
+          "prompt": "Choose the word that best fills the blank.\n\nThe old man was too weak ___ walk without help.",
+          "options": [
+            "for",
+            "that",
+            "so",
+            "to"
+          ],
+          "answer": "D",
+          "explanation": "The pattern is 'too + adjective + to + verb': 'too weak to walk'.",
+          "steps": [
+            "Spot 'too weak' before the blank and the verb 'walk' after it.",
+            "'too … to + verb' is a fixed pattern.",
+            "'too … that' is wrong; 'so … that' is a different pattern."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-fill-blanks-05",
+          "prompt": "Choose the word that best fills the blank.\n\nHe is very good ___ mathematics.",
+          "options": [
+            "on",
+            "at",
+            "with",
+            "for"
+          ],
+          "answer": "B",
+          "explanation": "The fixed expression is 'good at' a subject or skill.",
+          "steps": [
+            "'Good' + a skill or subject takes the preposition 'at'.",
+            "Similarly: bad at, clever at, expert at."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-fill-blanks-06",
+          "prompt": "Choose the option that best fills the blank.\n\nIf it rains tomorrow, we ___ the trip.",
+          "options": [
+            "would cancel",
+            "cancelled",
+            "will cancel",
+            "had cancelled"
+          ],
+          "answer": "C",
+          "explanation": "This is a real future possibility (first conditional): If + present, will + verb.",
+          "steps": [
+            "'If it rains tomorrow' — present tense in the if-clause, about the future.",
+            "First conditional: If + present simple, will + base verb.",
+            "So 'will cancel'."
+          ],
+          "shortcut": "If + present → will; If + past → would; If + had + V3 → would have + V3.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-fill-blanks-07",
+          "prompt": "Choose the word that best fills the blank.\n\nThe officer insisted ___ seeing the original certificate.",
+          "options": [
+            "for",
+            "at",
+            "to",
+            "on"
+          ],
+          "answer": "D",
+          "explanation": "'Insist' takes 'on' (or 'upon') followed by the -ing form.",
+          "steps": [
+            "Verb: 'insisted'. Fixed preposition: insist on.",
+            "'insist on + -ing' → 'insisted on seeing'."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-fill-blanks-08",
+          "prompt": "Choose the word that best fills the blank.\n\nThe instructions were so ___ that even a child could follow them.",
+          "options": [
+            "lucid",
+            "obscure",
+            "ambiguous",
+            "intricate"
+          ],
+          "answer": "A",
+          "explanation": "'Even a child could follow them' means the instructions were very clear. 'Lucid' means clear and easy to understand.",
+          "steps": [
+            "The clue: even a child could follow them → very clear.",
+            "Lucid = clear. Obscure = unclear; ambiguous = having two meanings; intricate = complicated.",
+            "Only 'lucid' fits."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-fill-blanks-09",
+          "prompt": "Choose the option that best fills the blank.\n\nBy the time the rescue team reached the spot, the climbers ___ for two days.",
+          "options": [
+            "have been waiting",
+            "are waiting",
+            "had been waiting",
+            "will wait"
+          ],
+          "answer": "C",
+          "explanation": "An action that continued up to a point in the past ('by the time the team reached') takes the past perfect continuous: 'had been waiting'.",
+          "steps": [
+            "'By the time … reached' is a point in the past.",
+            "The waiting started earlier and went on until that point, for two days.",
+            "Earlier action continuing up to a past point → had been + -ing."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-fill-blanks-10",
+          "prompt": "Choose the option that best fills the blank.\n\nHardly ___ the hall when the lights went out.",
+          "options": [
+            "we had entered",
+            "did we entered",
+            "we entered",
+            "had we entered"
+          ],
+          "answer": "D",
+          "explanation": "A sentence that begins with 'Hardly' needs inverted order: 'Hardly had we entered the hall when…'.",
+          "steps": [
+            "'Hardly' at the start → inversion (helping verb before subject).",
+            "The entering happened just before the lights went out → past perfect 'had entered'.",
+            "Inverted: 'had we entered'."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-fill-blanks-11",
+          "prompt": "Choose the word that best fills the blank.\n\nThe speech was so ___ that it lasted three hours but said very little.",
+          "options": [
+            "verbose",
+            "concise",
+            "terse",
+            "brief"
+          ],
+          "answer": "A",
+          "explanation": "Three hours of talk with very little meaning = using too many words. 'Verbose' means wordy.",
+          "steps": [
+            "Clue: very long ('three hours') but little content.",
+            "Verbose = using more words than needed.",
+            "Concise, terse and brief all mean short — the opposite."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-fill-blanks-12",
+          "prompt": "Choose the word that best fills the blank.\n\nA judge must remain ___ throughout the trial, favouring neither side.",
+          "options": [
+            "partial",
+            "impartial",
+            "biased",
+            "prejudiced"
+          ],
+          "answer": "B",
+          "explanation": "'Favouring neither side' is the meaning of 'impartial' (fair, not taking sides).",
+          "steps": [
+            "Clue: favouring neither side.",
+            "Impartial = fair to both sides.",
+            "Partial, biased and prejudiced all mean favouring one side — the opposite."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-fill-blanks-13",
+          "prompt": "Choose the option that best fills the blank.\n\nI would rather you ___ me the truth now.",
+          "options": [
+            "tell",
+            "will tell",
+            "have told",
+            "told"
+          ],
+          "answer": "D",
+          "explanation": "'Would rather' + a different subject takes the simple past (with present or future meaning): 'I would rather you told me'.",
+          "steps": [
+            "Pattern: would rather + another person + past tense.",
+            "Here the other person is 'you', so the verb goes into the past: 'told'.",
+            "Even though the meaning is 'now', the form is past."
+          ],
+          "shortcut": "Would rather + same subject → base verb (I'd rather go). Would rather + other subject → past (I'd rather you went).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-fill-blanks-14",
+          "prompt": "Choose the option that best fills the blank.\n\nIt is high time the authorities ___ action on the issue.",
+          "options": [
+            "took",
+            "take",
+            "will take",
+            "have taken"
+          ],
+          "answer": "A",
+          "explanation": "'It is high time' + subject is followed by the simple past, showing that the action is already late: 'It is high time the authorities took action'.",
+          "steps": [
+            "Spot the fixed phrase 'It is high time'.",
+            "Rule: It is (high) time + subject + past tense.",
+            "So 'took'."
+          ],
+          "shortcut": "It is high time + subject + V2 (past form).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-fill-blanks-15",
+          "prompt": "Choose the word that best fills the blank.\n\nThe scientist's theory was ___ by new evidence, so she had to revise it.",
+          "options": [
+            "bolstered",
+            "undermined",
+            "endorsed",
+            "strengthened"
+          ],
+          "answer": "B",
+          "explanation": "She 'had to revise it', so the evidence weakened the theory. 'Undermined' means weakened.",
+          "steps": [
+            "Clue: 'so she had to revise it' → something went against the theory.",
+            "Undermined = weakened. Bolstered, endorsed and strengthened all mean supported.",
+            "Only 'undermined' leads to revising the theory."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-sentence-improvement",
+      "title": "Sentence Improvement",
+      "tagline": "Fix the bracketed part of a sentence — or decide it is already correct.",
+      "position": 5,
+      "estimated_minutes": 30,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "In sentence improvement, one part of a sentence is marked (here, inside square brackets). You choose the option that best replaces it. If the marked part is already correct, choose 'No improvement'.",
+          "In the Ladakh SSB Paper-I, expect about 2 such questions. They test the same grammar rules as error spotting, but here you must also pick the right correction.",
+          "Common areas: verb forms after 'did' or 'to', conditionals, extra words (returned back, discussed about), agreement, fixed pairs (hardly–when), and double negatives with 'unless'."
+        ],
+        "real_life": "It is like a teacher marking an answer sheet: they circle the wrong phrase and write the right one above it. Sometimes, after checking, they leave it alone because it was correct.",
+        "key_concepts": [
+          {
+            "title": "Base verb after do/does/did and modals",
+            "body": "After do, does, did, can, will, should, must — use the base form of the verb.",
+            "example": "He did not go (not 'went')."
+          },
+          {
+            "title": "Redundancy (extra words)",
+            "body": "Some words already contain a meaning, so adding another word repeats it: return back, repeat again, discuss about, reply back.",
+            "example": "She returned home. We discussed the plan."
+          },
+          {
+            "title": "Conditionals",
+            "body": "'Would' never goes in the if-clause. Imaginary past: If + had + V3, would have + V3.",
+            "example": "If he had studied, he would have passed."
+          },
+          {
+            "title": "'To' as a preposition",
+            "body": "In look forward to, used to (= accustomed to), object to, committed to — 'to' is a preposition, so the next verb takes -ing.",
+            "example": "I look forward to meeting you."
+          },
+          {
+            "title": "Unless = if not",
+            "body": "'Unless' already contains 'not'. Do not add another 'not' in the same clause.",
+            "example": "Unless you work hard, you will not succeed."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Error first, options second",
+            "trick": "Find the mistake in the bracketed part yourself before reading the options. Then look for the option that fixes exactly that — and nothing else breaks.",
+            "example": "'did not went' → mistake is 'went' → look for 'did not go'."
+          },
+          {
+            "title": "Check 'No improvement' honestly",
+            "trick": "If you cannot find a rule that the bracketed part breaks, 'No improvement' is a real option. Usually 2–4 questions in a set of 15 are correct already.",
+            "example": "'The doctor advised him to give up smoking.' → correct."
+          },
+          {
+            "title": "One of those … who",
+            "trick": "In 'one of those + plural noun + who', the verb after 'who' is plural.",
+            "example": "He is one of those people who always help others."
+          },
+          {
+            "title": "Double-meaning words",
+            "trick": "Delete 'back' after return/revert/reply, 'again' after repeat, 'about' after discuss.",
+            "example": "returned back → returned."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Verb form",
+            "how_to_spot": "Bracket contains a verb after did, to, would, or in an if-clause.",
+            "approach": "Apply the form rule: did + V1; to + V1 (or -ing if 'to' is a preposition); if + had + V3 for past imaginary."
+          },
+          {
+            "name": "Agreement",
+            "how_to_spot": "Bracket contains is/are, was/were, has/have.",
+            "approach": "Find the real subject and check singular/plural (each, police, children)."
+          },
+          {
+            "name": "Redundancy",
+            "how_to_spot": "Phrases like returned back, discussed about, repeat again.",
+            "approach": "Remove the extra word."
+          },
+          {
+            "name": "Already correct",
+            "how_to_spot": "You cannot find any rule broken.",
+            "approach": "Check verb, agreement and prepositions once more, then choose 'No improvement'."
+          }
+        ],
+        "common_mistakes": [
+          "Choosing an option that fixes one mistake but adds another.",
+          "Never choosing 'No improvement' even when the sentence is correct.",
+          "Putting 'would' in the if-clause.",
+          "Writing 'look forward to meet' instead of 'look forward to meeting'.",
+          "Adding 'not' after 'unless'."
+        ],
+        "speed_tips": [
+          "Read the whole sentence, not just the bracket — the error often depends on words outside it.",
+          "Spot the error first, then scan options for the one fix.",
+          "Spend about 30 seconds on each question."
+        ],
+        "remember": [
+          "did/does/do + base verb.",
+          "No 'would' in the if-clause.",
+          "look forward to + -ing.",
+          "Unless = if not — no extra 'not'.",
+          "Police → plural; each → singular.",
+          "About 2 marks in Paper-I come from sentence improvement."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "She [can sings] very well.",
+          "steps": [
+            "After a modal like 'can', use the base verb.",
+            "'can sings' → 'can sing'."
+          ],
+          "answer": "can sing",
+          "options": [
+            "can sing",
+            "can singing",
+            "could sings",
+            "No improvement"
+          ],
+          "correct": "A",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Please [repeat again] the question.",
+          "steps": [
+            "'Repeat' already means 'say again'.",
+            "'repeat again' doubles the meaning → just 'repeat'."
+          ],
+          "answer": "repeat",
+          "options": [
+            "repeat",
+            "repeated again",
+            "repeating",
+            "No improvement"
+          ],
+          "correct": "A",
+          "shortcut": "Remove 'again' after repeat and 'back' after return.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "If I [was] the officer, I would open the road today.",
+          "steps": [
+            "The speaker is not the officer — an imaginary present situation.",
+            "Imaginary 'if' + be → 'were' with every subject.",
+            "So 'If I were the officer'."
+          ],
+          "answer": "were",
+          "options": [
+            "am",
+            "were",
+            "had been",
+            "No improvement"
+          ],
+          "correct": "B",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-sentence-improvement-01",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nHe [did not went] to the office yesterday.",
+          "options": [
+            "did not go",
+            "not went",
+            "has not gone",
+            "No improvement"
+          ],
+          "answer": "A",
+          "explanation": "After 'did' (or 'did not'), always use the base form of the verb: 'did not go'.",
+          "steps": [
+            "Spot the helping verb 'did'.",
+            "did / does / do + base verb (go, eat, write).",
+            "'did not went' → 'did not go'. 'has not gone' does not fit with 'yesterday'."
+          ],
+          "shortcut": "Do/does/did + V1.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-sentence-improvement-02",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nThe tea [is too hot to drink].",
+          "options": [
+            "is too hot for drinking it",
+            "is very hot to drink",
+            "is so hot to drink",
+            "No improvement"
+          ],
+          "answer": "D",
+          "explanation": "The sentence is already correct. 'too + adjective + to + verb' is the right pattern.",
+          "steps": [
+            "Check the pattern: 'too hot to drink' — correct.",
+            "'very hot to drink' and 'so hot to drink' break the pattern; 'for drinking it' adds an extra 'it'.",
+            "So: No improvement."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-sentence-improvement-03",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nThe children [was playing] in the park.",
+          "options": [
+            "is playing",
+            "was played",
+            "were playing",
+            "No improvement"
+          ],
+          "answer": "C",
+          "explanation": "'Children' is plural, so it needs 'were', not 'was'.",
+          "steps": [
+            "Subject: 'The children' — plural.",
+            "Plural subject in past continuous → 'were playing'.",
+            "'was played' is passive and changes the meaning."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-sentence-improvement-04",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nWe [discussed about] the problem for an hour.",
+          "options": [
+            "discussed on",
+            "discussed",
+            "discussing about",
+            "No improvement"
+          ],
+          "answer": "B",
+          "explanation": "'Discuss' takes a direct object — no preposition: 'We discussed the problem'.",
+          "steps": [
+            "'Discuss' means 'talk about', so 'about' is already inside it.",
+            "Remove the extra preposition: 'discussed the problem'."
+          ],
+          "shortcut": "No preposition after: discuss, describe, reach, enter, attack, resemble.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-sentence-improvement-05",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nShe [returned back] home after the exam.",
+          "options": [
+            "was returned back",
+            "returns back",
+            "returned",
+            "No improvement"
+          ],
+          "answer": "C",
+          "explanation": "'Return' already means 'come back', so 'back' is extra (a repeated meaning). Correct: 'She returned home'.",
+          "steps": [
+            "'Return' = come back.",
+            "'returned back' says 'back' twice.",
+            "Drop 'back': 'returned'."
+          ],
+          "shortcut": "Avoid doubled meanings: return back, repeat again, revert back.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-sentence-improvement-06",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nIf he [would have studied], he would have passed.",
+          "options": [
+            "has studied",
+            "studied",
+            "had studied",
+            "No improvement"
+          ],
+          "answer": "C",
+          "explanation": "For an imaginary past situation (third conditional), the if-clause takes the past perfect: 'If he had studied, he would have passed'. 'Would have' is never used in the if-clause.",
+          "steps": [
+            "The main clause has 'would have passed' → third conditional.",
+            "Third conditional: If + had + V3, would have + V3.",
+            "So 'If he had studied'."
+          ],
+          "shortcut": "Never put 'would' in the if-clause.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-sentence-improvement-07",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nI [look forward to meet] you next week.",
+          "options": [
+            "look forward for meeting",
+            "look forward to meeting",
+            "am looking forward to meet",
+            "No improvement"
+          ],
+          "answer": "B",
+          "explanation": "In 'look forward to', the word 'to' is a preposition, so it is followed by the -ing form: 'look forward to meeting'.",
+          "steps": [
+            "'Look forward to' is a fixed phrase where 'to' is a preposition.",
+            "Preposition + verb → -ing form.",
+            "So 'look forward to meeting'."
+          ],
+          "shortcut": "Look forward to / used to (be accustomed to) / object to / committed to + -ing.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-sentence-improvement-08",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nThe doctor advised him [to give up smoking].",
+          "options": [
+            "to give up to smoke",
+            "giving up smoking",
+            "for giving up smoking",
+            "No improvement"
+          ],
+          "answer": "D",
+          "explanation": "The sentence is correct. 'Advise someone to do something' is the right pattern, and 'give up' takes the -ing form.",
+          "steps": [
+            "Pattern: advise + person + to + verb → 'advised him to give up'.",
+            "'give up' + -ing → 'give up smoking'.",
+            "Both parts are correct: No improvement."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-sentence-improvement-09",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nEach of the players [were given] a medal.",
+          "options": [
+            "have been given",
+            "was given",
+            "are given",
+            "No improvement"
+          ],
+          "answer": "B",
+          "explanation": "'Each' is singular, so it takes 'was'.",
+          "steps": [
+            "Subject: 'Each (of the players)' — singular.",
+            "Past passive singular → 'was given'.",
+            "'have been' and 'are' are plural."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-sentence-improvement-10",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nThe police [has arrested] the thief.",
+          "options": [
+            "have arrested",
+            "has been arrested",
+            "was arrested",
+            "No improvement"
+          ],
+          "answer": "A",
+          "explanation": "'Police' is always plural in English, so it takes 'have': 'The police have arrested the thief'.",
+          "steps": [
+            "'Police' looks singular but is a plural noun (like cattle, people).",
+            "Plural → 'have arrested'.",
+            "'has been arrested' and 'was arrested' would make the police the one arrested."
+          ],
+          "shortcut": "Police, cattle, people → always plural.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-sentence-improvement-11",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nHe is one of those people who [always helps] others.",
+          "options": [
+            "always help",
+            "always helping",
+            "has always helped",
+            "No improvement"
+          ],
+          "answer": "A",
+          "explanation": "In 'one of those people who…', the word 'who' refers to 'people' (plural), so the verb must be plural: 'who always help others'.",
+          "steps": [
+            "Ask: who does the helping? 'those people' — 'who' stands for them.",
+            "'people' is plural → plural verb 'help'.",
+            "'helps' and 'has helped' are singular; 'helping' is not a complete verb."
+          ],
+          "shortcut": "One of those + plural noun + who + plural verb.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-sentence-improvement-12",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nHardly had I reached the station [than the train left].",
+          "options": [
+            "then the train left",
+            "when the train left",
+            "than the train had left",
+            "No improvement"
+          ],
+          "answer": "B",
+          "explanation": "'Hardly' pairs with 'when', not 'than': 'Hardly had I reached the station when the train left.'",
+          "steps": [
+            "The sentence opens with 'Hardly had I…'.",
+            "Pairs: Hardly/Scarcely … when; No sooner … than.",
+            "So 'when the train left'."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-sentence-improvement-13",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nThe cost of living in cities [is higher than villages].",
+          "options": [
+            "is more higher than villages",
+            "are higher than of villages",
+            "is higher than that in villages",
+            "No improvement"
+          ],
+          "answer": "C",
+          "explanation": "Compare like with like: the cost of living in cities with the cost of living (that) in villages. 'More higher' is a double comparative, and 'cost' is singular so 'are' is wrong.",
+          "steps": [
+            "The subject is 'The cost of living' — singular, so 'is'.",
+            "It must be compared with the cost in villages, not with villages → 'that in villages'.",
+            "'More higher' is a double comparative — always wrong."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-sentence-improvement-14",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nNo sooner [had he finished] his speech than the audience applauded.",
+          "options": [
+            "he had finished",
+            "did he finished",
+            "he finished",
+            "No improvement"
+          ],
+          "answer": "D",
+          "explanation": "The sentence is correct. After 'No sooner', inversion is needed ('had he finished'), and 'than' is correctly used.",
+          "steps": [
+            "'No sooner' at the start → inversion: 'had he finished'.",
+            "'did he finished' is wrong (did + V1); 'he had finished' and 'he finished' have no inversion.",
+            "So: No improvement."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-sentence-improvement-15",
+          "prompt": "Choose the option that best replaces the bracketed part. If no change is needed, choose 'No improvement'.\n\nUnless you [do not work] hard, you will not succeed.",
+          "options": [
+            "will work",
+            "work",
+            "did not work",
+            "No improvement"
+          ],
+          "answer": "B",
+          "explanation": "'Unless' already means 'if not', so adding 'not' makes a double negative. Correct: 'Unless you work hard, you will not succeed.'",
+          "steps": [
+            "Unless = if … not.",
+            "'Unless you do not work' = 'if you do not not work' — a double negative.",
+            "Drop 'do not' and keep the present tense: 'work'."
+          ],
+          "shortcut": "Unless / until / lest already carry 'not' — never add another 'not'.",
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

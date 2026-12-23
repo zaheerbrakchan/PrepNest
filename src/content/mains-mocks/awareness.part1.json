@@ -1,0 +1,934 @@
+{
+  "section": "awareness",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "mains-m1-ga-01",
+          "prompt": "Regional Rural Banks in India were set up under an Act passed in which year?",
+          "options": [
+            "1969",
+            "1949",
+            "1991",
+            "1976",
+            "1982"
+          ],
+          "answer": "D",
+          "explanation": "The Regional Rural Banks Act was passed in 1976. The first RRBs had started earlier, on 2 October 1975, through an ordinance.",
+          "steps": [
+            "The Regional Rural Banks Act was passed in 1976.",
+            "The first RRBs had started earlier, on 2 October 1975, through an ordinance."
+          ],
+          "difficulty": "easy",
+          "topic": "banking-basics"
+        },
+        {
+          "id": "mains-m1-ga-02",
+          "prompt": "To be included as a scheduled bank, what is the minimum paid-up capital and reserves a bank must have?",
+          "options": [
+            "₹100 crore",
+            "₹5 lakh",
+            "₹1 lakh",
+            "₹50 lakh",
+            "₹5 crore"
+          ],
+          "answer": "B",
+          "explanation": "Section 42(6) of the RBI Act, 1934 requires paid-up capital and reserves of at least ₹5 lakh for a bank to be in the Second Schedule.",
+          "steps": [
+            "Section 42(6) of the RBI Act, 1934 requires paid-up capital and reserves of at least ₹5 lakh for a bank to be in the Second Schedule."
+          ],
+          "difficulty": "medium",
+          "topic": "banking-basics"
+        },
+        {
+          "id": "mains-m1-ga-03",
+          "prompt": "In the 1969 bank nationalisation, banks above what level of deposits were taken over?",
+          "options": [
+            "₹50 crore",
+            "₹500 crore",
+            "₹200 crore",
+            "₹10 crore",
+            "₹100 crore"
+          ],
+          "answer": "A",
+          "explanation": "In 1969, the 14 banks with deposits of ₹50 crore or more were nationalised. ₹200 crore was the 1980 cut-off.",
+          "steps": [
+            "In 1969, the 14 banks with deposits of ₹50 crore or more were nationalised.",
+            "₹200 crore was the 1980 cut-off."
+          ],
+          "difficulty": "medium",
+          "topic": "banking-basics"
+        },
+        {
+          "id": "mains-m1-ga-04",
+          "prompt": "Consider the following statements:\nI. Scheduled banks are eligible to borrow from the RBI.\nII. Scheduled banks must maintain the Cash Reserve Ratio with the RBI.\nIII. Non-scheduled banks are free from all RBI regulation.\nWhich of the statements is/are correct?",
+          "options": [
+            "Only III",
+            "Only I",
+            "Only II and III",
+            "I, II and III",
+            "Only I and II"
+          ],
+          "answer": "E",
+          "explanation": "Scheduled banks can borrow from the RBI and keep CRR with it. Non-scheduled banks are still banks under the Banking Regulation Act, so they are not free from RBI rules.",
+          "steps": [
+            "Scheduled banks can borrow from the RBI and keep CRR with it.",
+            "Non-scheduled banks are still banks under the Banking Regulation Act, so they are not free from RBI rules."
+          ],
+          "difficulty": "hard",
+          "topic": "banking-basics"
+        },
+        {
+          "id": "mains-m1-ga-05",
+          "prompt": "The setting up of Regional Rural Banks was recommended by a working group chaired by whom?",
+          "options": [
+            "Raghuram Rajan",
+            "A.D. Gorwala",
+            "M. Narasimham",
+            "C. Rangarajan",
+            "Nachiket Mor"
+          ],
+          "answer": "C",
+          "explanation": "The Working Group on Rural Banks (1975), chaired by M. Narasimham, recommended RRBs.",
+          "steps": [
+            "The Working Group on Rural Banks (1975), chaired by M.",
+            "Narasimham, recommended RRBs."
+          ],
+          "difficulty": "hard",
+          "topic": "banking-basics"
+        },
+        {
+          "id": "mains-m1-ga-06",
+          "prompt": "Where is the central office (headquarters) of the Reserve Bank of India?",
+          "options": [
+            "Nagpur",
+            "Mumbai",
+            "Kolkata",
+            "Chennai",
+            "New Delhi"
+          ],
+          "answer": "B",
+          "explanation": "RBI's central office has been in Mumbai since 1937; it was in Kolkata before that.",
+          "steps": [
+            "RBI's central office has been in Mumbai since 1937; it was in Kolkata before that."
+          ],
+          "difficulty": "easy",
+          "topic": "rbi-monetary-policy"
+        },
+        {
+          "id": "mains-m1-ga-07",
+          "prompt": "The RBI's 'Bank rate' is aligned with which rate?",
+          "options": [
+            "MCLR of SBI",
+            "Standing Deposit Facility rate",
+            "Reverse repo rate",
+            "Marginal Standing Facility rate",
+            "Cash Reserve Ratio"
+          ],
+          "answer": "D",
+          "explanation": "Since 2012 the Bank rate has been kept equal to the MSF rate, the ceiling of the corridor.",
+          "steps": [
+            "Since 2012 the Bank rate has been kept equal to the MSF rate, the ceiling of the corridor."
+          ],
+          "difficulty": "medium",
+          "topic": "rbi-monetary-policy"
+        },
+        {
+          "id": "mains-m1-ga-08",
+          "prompt": "Which of the following is a qualitative (selective) tool of monetary policy?",
+          "options": [
+            "Statutory Liquidity Ratio",
+            "Repo rate",
+            "Moral suasion",
+            "Cash Reserve Ratio",
+            "Open Market Operations"
+          ],
+          "answer": "C",
+          "explanation": "Moral suasion means RBI persuading banks to act in a certain way. CRR, SLR, repo and OMO are quantitative tools.",
+          "steps": [
+            "Moral suasion means RBI persuading banks to act in a certain way.",
+            "CRR, SLR, repo and OMO are quantitative tools."
+          ],
+          "difficulty": "medium",
+          "topic": "rbi-monetary-policy"
+        },
+        {
+          "id": "mains-m1-ga-09",
+          "prompt": "Banks maintain the Cash Reserve Ratio under which legal provision?",
+          "options": [
+            "Section 45ZB of the RBI Act, 1934",
+            "Section 24 of the Banking Regulation Act, 1949",
+            "Section 138 of the Negotiable Instruments Act, 1881",
+            "Section 7 of the SBI Act, 1955",
+            "Section 42 of the RBI Act, 1934"
+          ],
+          "answer": "E",
+          "explanation": "CRR comes from Section 42 of the RBI Act. Section 24 of the BR Act is for SLR, and Section 45ZB is about the MPC.",
+          "steps": [
+            "CRR comes from Section 42 of the RBI Act.",
+            "Section 24 of the BR Act is for SLR, and Section 45ZB is about the MPC."
+          ],
+          "difficulty": "hard",
+          "topic": "rbi-monetary-policy"
+        },
+        {
+          "id": "mains-m1-ga-10",
+          "prompt": "Which of the following steps will REDUCE liquidity in the banking system?\nI. Raising the CRR\nII. RBI selling government securities through OMO\nIII. Cutting the repo rate",
+          "options": [
+            "Only I and II",
+            "Only III",
+            "Only I",
+            "Only II and III",
+            "I, II and III"
+          ],
+          "answer": "A",
+          "explanation": "A higher CRR locks more bank cash with RBI, and selling bonds pulls cash out of banks. Cutting repo makes money cheaper, so it adds liquidity.",
+          "steps": [
+            "A higher CRR locks more bank cash with RBI, and selling bonds pulls cash out of banks.",
+            "Cutting repo makes money cheaper, so it adds liquidity."
+          ],
+          "difficulty": "hard",
+          "topic": "rbi-monetary-policy"
+        },
+        {
+          "id": "mains-m1-ga-11",
+          "prompt": "What is an 'overdraft' facility?",
+          "options": [
+            "A savings account with no minimum balance",
+            "A loan given only for buying a house",
+            "Permission to withdraw more than the balance in the account, up to a set limit",
+            "A cheque that has crossed its validity",
+            "A fixed deposit that cannot be withdrawn early"
+          ],
+          "answer": "C",
+          "explanation": "An overdraft lets a customer draw beyond the account balance up to a limit, paying interest only on the amount used.",
+          "steps": [
+            "An overdraft lets a customer draw beyond the account balance up to a limit, paying interest only on the amount used."
+          ],
+          "difficulty": "easy",
+          "topic": "banking-terms"
+        },
+        {
+          "id": "mains-m1-ga-12",
+          "prompt": "An NPA that has stayed in the substandard category for 12 months becomes a:",
+          "options": [
+            "Loss asset",
+            "SMA-1 account",
+            "Restructured asset",
+            "Standard asset",
+            "Doubtful asset"
+          ],
+          "answer": "E",
+          "explanation": "After 12 months as an NPA, a substandard asset moves to the doubtful category.",
+          "steps": [
+            "After 12 months as an NPA, a substandard asset moves to the doubtful category."
+          ],
+          "difficulty": "medium",
+          "topic": "banking-terms"
+        },
+        {
+          "id": "mains-m1-ga-13",
+          "prompt": "A cheque presented for payment more than three months after its date is called a:",
+          "options": [
+            "Mutilated cheque",
+            "Stale cheque",
+            "Crossed cheque",
+            "Bearer cheque",
+            "Post-dated cheque"
+          ],
+          "answer": "B",
+          "explanation": "A cheque is valid for three months; after that it is stale and the bank will not pay it.",
+          "steps": [
+            "A cheque is valid for three months; after that it is stale and the bank will not pay it."
+          ],
+          "difficulty": "medium",
+          "topic": "banking-terms"
+        },
+        {
+          "id": "mains-m1-ga-14",
+          "prompt": "Under RBI's KYC rules, how often must KYC be updated (re-KYC) for high-risk customers?",
+          "options": [
+            "At least once every 8 years",
+            "Every year",
+            "At least once every 5 years",
+            "At least once every 2 years",
+            "At least once every 10 years"
+          ],
+          "answer": "D",
+          "explanation": "RBI's KYC directions require periodic updating every 2 years for high-risk, 8 years for medium-risk and 10 years for low-risk customers.",
+          "steps": [
+            "RBI's KYC directions require periodic updating every 2 years for high-risk, 8 years for medium-risk and 10 years for low-risk customers."
+          ],
+          "difficulty": "hard",
+          "topic": "banking-terms"
+        },
+        {
+          "id": "mains-m1-ga-15",
+          "prompt": "A bank has savings deposits of ₹300 crore, current deposits of ₹100 crore and term deposits of ₹600 crore. What is its CASA ratio?",
+          "options": [
+            "40%",
+            "66.7%",
+            "30%",
+            "10%",
+            "60%"
+          ],
+          "answer": "A",
+          "explanation": "CASA = 300 + 100 = ₹400 crore. Total deposits = ₹1,000 crore. CASA ratio = 400 ÷ 1000 × 100 = 40%.",
+          "steps": [
+            "CASA = 300 + 100 = ₹400 crore.",
+            "Total deposits = 400 + 600 = ₹1,000 crore.",
+            "CASA ratio = 400 ÷ 1000 × 100 = 40%."
+          ],
+          "difficulty": "hard",
+          "topic": "banking-terms"
+        },
+        {
+          "id": "mains-m1-ga-16",
+          "prompt": "EXIM Bank of India was set up mainly to:",
+          "options": [
+            "Regulate the stock market",
+            "Finance and promote India's exports and imports",
+            "Give crop loans to farmers",
+            "Insure bank deposits",
+            "Regulate foreign exchange dealers"
+          ],
+          "answer": "B",
+          "explanation": "The Export-Import Bank of India (1982) finances and promotes India's foreign trade.",
+          "steps": [
+            "The Export-Import Bank of India (1982) finances and promotes India's foreign trade."
+          ],
+          "difficulty": "easy",
+          "topic": "financial-institutions"
+        },
+        {
+          "id": "mains-m1-ga-17",
+          "prompt": "Where is the head office of SIDBI?",
+          "options": [
+            "Mumbai",
+            "New Delhi",
+            "Kolkata",
+            "Lucknow",
+            "Bengaluru"
+          ],
+          "answer": "D",
+          "explanation": "SIDBI, the development bank for MSMEs, has its head office in Lucknow.",
+          "steps": [
+            "SIDBI, the development bank for MSMEs, has its head office in Lucknow."
+          ],
+          "difficulty": "medium",
+          "topic": "financial-institutions"
+        },
+        {
+          "id": "mains-m1-ga-18",
+          "prompt": "Which institution was set up in 1988 to promote and refinance housing finance institutions?",
+          "options": [
+            "SIDBI",
+            "NaBFID",
+            "National Housing Bank",
+            "NABARD",
+            "EXIM Bank"
+          ],
+          "answer": "C",
+          "explanation": "The National Housing Bank was set up in 1988 under the NHB Act, 1987 to promote housing finance.",
+          "steps": [
+            "The National Housing Bank was set up in 1988 under the NHB Act, 1987 to promote housing finance."
+          ],
+          "difficulty": "medium",
+          "topic": "financial-institutions"
+        },
+        {
+          "id": "mains-m1-ga-19",
+          "prompt": "Consider the following statements about IFSCA:\nI. It was set up under an Act passed in 2019.\nII. It is a unified regulator for financial services in International Financial Services Centres.\nIII. Its headquarters is in Mumbai.\nWhich of the statements is/are correct?",
+          "options": [
+            "Only I and III",
+            "Only I",
+            "I, II and III",
+            "Only II and III",
+            "Only I and II"
+          ],
+          "answer": "E",
+          "explanation": "IFSCA was created under the IFSCA Act, 2019 as one regulator for IFSCs. It sits in GIFT City, Gandhinagar, not Mumbai.",
+          "steps": [
+            "IFSCA was created under the IFSCA Act, 2019 as one regulator for IFSCs.",
+            "It sits in GIFT City, Gandhinagar, not Mumbai."
+          ],
+          "difficulty": "hard",
+          "topic": "financial-institutions"
+        },
+        {
+          "id": "mains-m1-ga-20",
+          "prompt": "Credit information companies in India are licensed and regulated under which law?",
+          "options": [
+            "Credit Information Companies (Regulation) Act, 2005",
+            "Banking Regulation Act, 1949",
+            "SEBI Act, 1992",
+            "Payment and Settlement Systems Act, 2007",
+            "Companies Act, 2013 only"
+          ],
+          "answer": "A",
+          "explanation": "Credit bureaus get their licence from RBI under the Credit Information Companies (Regulation) Act, 2005.",
+          "steps": [
+            "Credit bureaus get their licence from RBI under the Credit Information Companies (Regulation) Act, 2005."
+          ],
+          "difficulty": "hard",
+          "topic": "financial-institutions"
+        },
+        {
+          "id": "mains-m1-ga-21",
+          "prompt": "What is the full form of IMPS?",
+          "options": [
+            "Indian Mobile Pay System",
+            "Instant Mobile Payment Scheme",
+            "Immediate Payment Service",
+            "Integrated Monetary Payment Service",
+            "Interbank Money Payment System"
+          ],
+          "answer": "C",
+          "explanation": "IMPS stands for Immediate Payment Service, an instant 24×7 transfer system run by NPCI.",
+          "steps": [
+            "IMPS stands for Immediate Payment Service, an instant 24×7 transfer system run by NPCI."
+          ],
+          "difficulty": "easy",
+          "topic": "digital-payments"
+        },
+        {
+          "id": "mains-m1-ga-22",
+          "prompt": "The BHIM payment app was developed by:",
+          "options": [
+            "SBI",
+            "NABARD",
+            "RBI",
+            "Ministry of Electronics and IT",
+            "NPCI"
+          ],
+          "answer": "E",
+          "explanation": "BHIM (Bharat Interface for Money) is NPCI's own UPI-based app, launched in 2016.",
+          "steps": [
+            "BHIM (Bharat Interface for Money) is NPCI's own UPI-based app, launched in 2016."
+          ],
+          "difficulty": "medium",
+          "topic": "digital-payments"
+        },
+        {
+          "id": "mains-m1-ga-23",
+          "prompt": "What is the main feature of the Cheque Truncation System (CTS)?",
+          "options": [
+            "Cheques are converted into cash at ATMs",
+            "Cheques are cleared only by hand at the RBI office",
+            "Cheques above ₹1 lakh are cancelled automatically",
+            "The physical cheque does not travel; its image and MICR data are sent for clearing",
+            "Cheques are sent by post to the drawee bank"
+          ],
+          "answer": "D",
+          "explanation": "In CTS, the paper cheque stops at the presenting bank and only its electronic image and data move, making clearing faster.",
+          "steps": [
+            "In CTS, the paper cheque stops at the presenting bank and only its electronic image and data move, making clearing faster."
+          ],
+          "difficulty": "medium",
+          "topic": "digital-payments"
+        },
+        {
+          "id": "mains-m1-ga-24",
+          "prompt": "Which of the following pairs of payment system and its operator is INCORRECT?",
+          "options": [
+            "RTGS – NPCI",
+            "NEFT – RBI",
+            "Bharat BillPay – NPCI",
+            "UPI – NPCI",
+            "RuPay – NPCI"
+          ],
+          "answer": "A",
+          "explanation": "RTGS is operated by the RBI, not NPCI. All other pairs are correct.",
+          "steps": [
+            "RTGS is operated by the RBI, not NPCI.",
+            "All other pairs are correct."
+          ],
+          "difficulty": "hard",
+          "topic": "digital-payments"
+        },
+        {
+          "id": "mains-m1-ga-25",
+          "prompt": "What does 'card tokenisation' mean?",
+          "options": [
+            "The bank issues a paper token for every swipe",
+            "The actual card number is replaced by a unique token, so merchants do not store real card details",
+            "The card PIN is printed on the receipt as a token",
+            "The card can be used only at toll plazas",
+            "The card is converted into a prepaid gift voucher"
+          ],
+          "answer": "B",
+          "explanation": "Tokenisation replaces the 16-digit card number with a token, so a data leak at a merchant does not expose the real card.",
+          "steps": [
+            "Tokenisation replaces the 16-digit card number with a token, so a data leak at a merchant does not expose the real card."
+          ],
+          "difficulty": "hard",
+          "topic": "digital-payments"
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "mains-m2-ga-01",
+          "prompt": "Which type of bank is jointly owned by the Central Government, a State Government and a sponsor bank, and serves mainly small farmers and rural people?",
+          "options": [
+            "Regional Rural Bank",
+            "Urban cooperative bank",
+            "Foreign bank",
+            "Private sector bank",
+            "Payments bank"
+          ],
+          "answer": "A",
+          "explanation": "Regional Rural Banks are owned by the Centre, the State and a sponsor bank, and focus on rural credit.",
+          "steps": [
+            "Regional Rural Banks are owned by the Centre, the State and a sponsor bank, and focus on rural credit."
+          ],
+          "difficulty": "easy",
+          "topic": "banking-basics"
+        },
+        {
+          "id": "mains-m2-ga-02",
+          "prompt": "In which year was the Imperial Bank of India formed?",
+          "options": [
+            "1955",
+            "1806",
+            "1949",
+            "1921",
+            "1935"
+          ],
+          "answer": "D",
+          "explanation": "The three Presidency banks — Bengal, Bombay and Madras — were merged in 1921 to form the Imperial Bank of India.",
+          "steps": [
+            "The three Presidency banks — Bengal, Bombay and Madras — were merged in 1921 to form the Imperial Bank of India."
+          ],
+          "difficulty": "medium",
+          "topic": "banking-basics"
+        },
+        {
+          "id": "mains-m2-ga-03",
+          "prompt": "Which statement about foreign banks in India is correct?",
+          "options": [
+            "They are not allowed to accept deposits in India",
+            "They work through branches or a wholly owned subsidiary and must follow RBI rules",
+            "They follow only the rules of their home country",
+            "They can never become scheduled banks",
+            "The Government of India must own a majority of their shares"
+          ],
+          "answer": "B",
+          "explanation": "Foreign banks operate in India through branches or wholly owned subsidiaries, and RBI regulates them like other banks.",
+          "steps": [
+            "Foreign banks operate in India through branches or wholly owned subsidiaries, and RBI regulates them like other banks."
+          ],
+          "difficulty": "medium",
+          "topic": "banking-basics"
+        },
+        {
+          "id": "mains-m2-ga-04",
+          "prompt": "Arrange these events in chronological order: (P) Formation of Imperial Bank of India (Q) Start of the Reserve Bank of India (R) Formation of SBI (S) Nationalisation of 14 banks",
+          "options": [
+            "Q, P, R, S",
+            "R, P, Q, S",
+            "P, Q, R, S",
+            "P, R, Q, S",
+            "Q, R, P, S"
+          ],
+          "answer": "C",
+          "explanation": "Imperial Bank 1921, RBI 1935, SBI 1955, nationalisation of 14 banks 1969 — so P, Q, R, S.",
+          "steps": [
+            "Imperial Bank 1921, RBI 1935, SBI 1955, nationalisation of 14 banks 1969 — so P, Q, R, S."
+          ],
+          "difficulty": "hard",
+          "topic": "banking-basics"
+        },
+        {
+          "id": "mains-m2-ga-05",
+          "prompt": "The second bank nationalisation of 1980 covered banks having deposits of at least how much?",
+          "options": [
+            "₹1,000 crore",
+            "₹100 crore",
+            "₹50 crore",
+            "₹500 crore",
+            "₹200 crore"
+          ],
+          "answer": "E",
+          "explanation": "In 1980, the 6 banks with deposits of ₹200 crore or more were nationalised. ₹50 crore was the 1969 cut-off.",
+          "steps": [
+            "In 1980, the 6 banks with deposits of ₹200 crore or more were nationalised.",
+            "₹50 crore was the 1969 cut-off."
+          ],
+          "difficulty": "hard",
+          "topic": "banking-basics"
+        },
+        {
+          "id": "mains-m2-ga-06",
+          "prompt": "If the repo rate is raised by 35 basis points, by how much does it increase?",
+          "options": [
+            "0.35 percentage points",
+            "3.5 percentage points",
+            "0.035 percentage points",
+            "35 percentage points",
+            "0.0035 percentage points"
+          ],
+          "answer": "A",
+          "explanation": "One basis point is 0.01%. So 35 basis points = 35 × 0.01 = 0.35 percentage points.",
+          "steps": [
+            "One basis point is 0.01%.",
+            "So 35 basis points = 35 × 0.01 = 0.35 percentage points."
+          ],
+          "difficulty": "easy",
+          "topic": "rbi-monetary-policy"
+        },
+        {
+          "id": "mains-m2-ga-07",
+          "prompt": "Who was the first Indian Governor of the RBI?",
+          "options": [
+            "Manmohan Singh",
+            "James Taylor",
+            "C.D. Deshmukh",
+            "Osborne Smith",
+            "Benegal Rama Rau"
+          ],
+          "answer": "C",
+          "explanation": "Sir C.D. Deshmukh was the first Indian Governor of the RBI. Sir Osborne Smith was the first Governor overall.",
+          "steps": [
+            "Sir C.D.",
+            "Deshmukh was the first Indian Governor of the RBI.",
+            "Sir Osborne Smith was the first Governor overall."
+          ],
+          "difficulty": "medium",
+          "topic": "rbi-monetary-policy"
+        },
+        {
+          "id": "mains-m2-ga-08",
+          "prompt": "The Monetary Policy Committee was given a legal basis by amending which Act?",
+          "options": [
+            "The Payment and Settlement Systems Act, 2007",
+            "The Banking Regulation Act, 1949",
+            "The Companies Act, 2013",
+            "The FRBM Act, 2003",
+            "The RBI Act, 1934"
+          ],
+          "answer": "E",
+          "explanation": "The RBI Act, 1934 was amended in 2016 to set up the MPC and the inflation-targeting framework.",
+          "steps": [
+            "The RBI Act, 1934 was amended in 2016 to set up the MPC and the inflation-targeting framework."
+          ],
+          "difficulty": "medium",
+          "topic": "rbi-monetary-policy"
+        },
+        {
+          "id": "mains-m2-ga-09",
+          "prompt": "Under the inflation-targeting framework, who sets the inflation target?",
+          "options": [
+            "The Finance Commission",
+            "The Monetary Policy Committee",
+            "Parliament, through an annual vote",
+            "The Central Government, in consultation with the RBI",
+            "The RBI alone"
+          ],
+          "answer": "D",
+          "explanation": "The Centre fixes the inflation target in consultation with RBI, once every five years; the MPC then sets the repo rate to meet it.",
+          "steps": [
+            "The Centre fixes the inflation target in consultation with RBI, once every five years; the MPC then sets the repo rate to meet it."
+          ],
+          "difficulty": "hard",
+          "topic": "rbi-monetary-policy"
+        },
+        {
+          "id": "mains-m2-ga-10",
+          "prompt": "A bank has NDTL of ₹2,500 crore. If the CRR is cut from 4.5% to 4% (assumed figures), how much money is released for the bank to use?",
+          "options": [
+            "₹1.25 crore",
+            "₹12.5 crore",
+            "₹100 crore",
+            "₹25 crore",
+            "₹125 crore"
+          ],
+          "answer": "B",
+          "explanation": "Money released = NDTL × cut in CRR = 2,500 × 0.5 ÷ 100 = ₹12.5 crore.",
+          "steps": [
+            "Cut in CRR = 4.5% − 4% = 0.5%.",
+            "Released = 2500 × 0.5 ÷ 100 = ₹12.5 crore."
+          ],
+          "difficulty": "hard",
+          "topic": "rbi-monetary-policy"
+        },
+        {
+          "id": "mains-m2-ga-11",
+          "prompt": "In a cheque, who is the 'drawee'?",
+          "options": [
+            "The person who endorses it",
+            "The person who receives the money",
+            "The bank on which the cheque is drawn",
+            "The person who writes the cheque",
+            "The RBI clearing house"
+          ],
+          "answer": "C",
+          "explanation": "The drawer writes the cheque, the payee receives the money, and the drawee is the bank that pays it.",
+          "steps": [
+            "The drawer writes the cheque, the payee receives the money, and the drawee is the bank that pays it."
+          ],
+          "difficulty": "easy",
+          "topic": "banking-terms"
+        },
+        {
+          "id": "mains-m2-ga-12",
+          "prompt": "The Basel Committee on Banking Supervision is based in which city?",
+          "options": [
+            "Basel, Switzerland",
+            "Geneva, Switzerland",
+            "London, UK",
+            "Washington DC, USA",
+            "Paris, France"
+          ],
+          "answer": "A",
+          "explanation": "The Basel Committee works from the Bank for International Settlements in Basel, Switzerland, which is why its norms are called Basel norms.",
+          "steps": [
+            "The Basel Committee works from the Bank for International Settlements in Basel, Switzerland, which is why its norms are called Basel norms."
+          ],
+          "difficulty": "medium",
+          "topic": "banking-terms"
+        },
+        {
+          "id": "mains-m2-ga-13",
+          "prompt": "How much provision must a bank make for a 'loss asset'?",
+          "options": [
+            "15%",
+            "25%",
+            "40%",
+            "No provision is needed",
+            "100% of the outstanding amount"
+          ],
+          "answer": "E",
+          "explanation": "A loss asset is considered uncollectible, so the bank must provide for the full 100%.",
+          "steps": [
+            "A loss asset is considered uncollectible, so the bank must provide for the full 100%."
+          ],
+          "difficulty": "medium",
+          "topic": "banking-terms"
+        },
+        {
+          "id": "mains-m2-ga-14",
+          "prompt": "Including the capital conservation buffer, what total CRAR does RBI expect Indian banks to maintain?",
+          "options": [
+            "9%",
+            "11.5%",
+            "12.5%",
+            "10.5%",
+            "8%"
+          ],
+          "answer": "B",
+          "explanation": "RBI's minimum CRAR is 9%, plus a capital conservation buffer of 2.5%, giving 11.5%.",
+          "steps": [
+            "RBI's minimum CRAR is 9%, plus a capital conservation buffer of 2.5%, giving 11.5%."
+          ],
+          "difficulty": "hard",
+          "topic": "banking-terms"
+        },
+        {
+          "id": "mains-m2-ga-15",
+          "prompt": "Under the External Benchmark Lending Rate system, how often must the interest rate on a loan be reset at minimum?",
+          "options": [
+            "Every month without fail",
+            "Once a year",
+            "Once in six months",
+            "At least once in three months",
+            "Only when the loan is renewed"
+          ],
+          "answer": "D",
+          "explanation": "RBI's EBLR rules say the rate must be reset at least once every three months, so changes in the benchmark reach borrowers quickly.",
+          "steps": [
+            "RBI's EBLR rules say the rate must be reset at least once every three months, so changes in the benchmark reach borrowers quickly."
+          ],
+          "difficulty": "hard",
+          "topic": "banking-terms"
+        },
+        {
+          "id": "mains-m2-ga-16",
+          "prompt": "Mutual funds in India are regulated by:",
+          "options": [
+            "IRDAI",
+            "NABARD",
+            "SEBI",
+            "RBI",
+            "PFRDA"
+          ],
+          "answer": "C",
+          "explanation": "SEBI regulates mutual funds as part of the securities market.",
+          "steps": [
+            "SEBI regulates mutual funds as part of the securities market."
+          ],
+          "difficulty": "easy",
+          "topic": "financial-institutions"
+        },
+        {
+          "id": "mains-m2-ga-17",
+          "prompt": "MUDRA, which supports micro enterprises, is a subsidiary of which institution?",
+          "options": [
+            "National Housing Bank",
+            "EXIM Bank",
+            "NABARD",
+            "SIDBI",
+            "RBI"
+          ],
+          "answer": "D",
+          "explanation": "MUDRA (Micro Units Development & Refinance Agency) is a wholly owned subsidiary of SIDBI.",
+          "steps": [
+            "MUDRA (Micro Units Development & Refinance Agency) is a wholly owned subsidiary of SIDBI."
+          ],
+          "difficulty": "medium",
+          "topic": "financial-institutions"
+        },
+        {
+          "id": "mains-m2-ga-18",
+          "prompt": "Where is the headquarters of IRDAI?",
+          "options": [
+            "Hyderabad",
+            "Pune",
+            "Mumbai",
+            "New Delhi",
+            "Chennai"
+          ],
+          "answer": "A",
+          "explanation": "The Insurance Regulatory and Development Authority of India is headquartered in Hyderabad.",
+          "steps": [
+            "The Insurance Regulatory and Development Authority of India is headquartered in Hyderabad."
+          ],
+          "difficulty": "medium",
+          "topic": "financial-institutions"
+        },
+        {
+          "id": "mains-m2-ga-19",
+          "prompt": "DICGC was formed in 1978 by merging which two bodies?",
+          "options": [
+            "Deposit Insurance Corporation and Unit Trust of India",
+            "Deposit Insurance Corporation and Credit Guarantee Corporation of India",
+            "Credit Guarantee Corporation of India and Industrial Development Bank of India",
+            "Life Insurance Corporation and General Insurance Corporation",
+            "Agricultural Refinance and Development Corporation and Deposit Insurance Corporation"
+          ],
+          "answer": "B",
+          "explanation": "DICGC came from merging the Deposit Insurance Corporation (1962) and the Credit Guarantee Corporation of India.",
+          "steps": [
+            "DICGC came from merging the Deposit Insurance Corporation (1962) and the Credit Guarantee Corporation of India."
+          ],
+          "difficulty": "hard",
+          "topic": "financial-institutions"
+        },
+        {
+          "id": "mains-m2-ga-20",
+          "prompt": "Anu has ₹4 lakh in a single-name savings account and ₹4 lakh in a joint account (with her as first holder) in the same bank. If the bank fails, how much of these deposits is insured?",
+          "options": [
+            "₹4 lakh",
+            "₹10 lakh",
+            "₹5 lakh",
+            "₹2.5 lakh",
+            "₹8 lakh"
+          ],
+          "answer": "E",
+          "explanation": "Deposits held in different capacities (single and joint) are insured separately up to ₹5 lakh each. Both ₹4 lakh balances are under the limit, so ₹8 lakh is covered.",
+          "steps": [
+            "Single account (own capacity): ₹4 lakh ≤ ₹5 lakh → fully insured.",
+            "Joint account is a different capacity: ₹4 lakh → fully insured.",
+            "Total = ₹8 lakh."
+          ],
+          "difficulty": "hard",
+          "topic": "financial-institutions"
+        },
+        {
+          "id": "mains-m2-ga-21",
+          "prompt": "What is the national cyber crime helpline number for reporting online financial fraud?",
+          "options": [
+            "181",
+            "1098",
+            "112",
+            "100",
+            "1930"
+          ],
+          "answer": "E",
+          "explanation": "1930 is the national helpline for reporting cyber financial fraud; complaints can also be filed at cybercrime.gov.in.",
+          "steps": [
+            "1930 is the national helpline for reporting cyber financial fraud; complaints can also be filed at cybercrime.gov.in."
+          ],
+          "difficulty": "easy",
+          "topic": "digital-payments"
+        },
+        {
+          "id": "mains-m2-ga-22",
+          "prompt": "NPCI was promoted by which bodies?",
+          "options": [
+            "RBI and the Indian Banks' Association",
+            "IRDAI and insurance companies",
+            "Ministry of Finance and NABARD",
+            "SBI and LIC",
+            "SEBI and the stock exchanges"
+          ],
+          "answer": "A",
+          "explanation": "NPCI was set up in 2008 as a not-for-profit company promoted by the RBI and the Indian Banks' Association.",
+          "steps": [
+            "NPCI was set up in 2008 as a not-for-profit company promoted by the RBI and the Indian Banks' Association."
+          ],
+          "difficulty": "medium",
+          "topic": "digital-payments"
+        },
+        {
+          "id": "mains-m2-ga-23",
+          "prompt": "UPI 123PAY is designed for users of:",
+          "options": [
+            "Credit cards abroad",
+            "Interbank settlement",
+            "Smartphones only",
+            "Feature phones without internet",
+            "Corporate bulk payments"
+          ],
+          "answer": "D",
+          "explanation": "UPI 123PAY lets people with basic feature phones make UPI payments without a smartphone or internet.",
+          "steps": [
+            "UPI 123PAY lets people with basic feature phones make UPI payments without a smartphone or internet."
+          ],
+          "difficulty": "medium",
+          "topic": "digital-payments"
+        },
+        {
+          "id": "mains-m2-ga-24",
+          "prompt": "A 'white label ATM' is one that is:",
+          "options": [
+            "Used only for depositing cash",
+            "Painted white as per RBI rules",
+            "Owned and operated by a non-bank company authorised by the RBI",
+            "Owned by a public sector bank only",
+            "Run by NPCI in rural areas"
+          ],
+          "answer": "C",
+          "explanation": "White label ATMs are set up and run by non-bank entities authorised by RBI, not by banks.",
+          "steps": [
+            "White label ATMs are set up and run by non-bank entities authorised by RBI, not by banks."
+          ],
+          "difficulty": "hard",
+          "topic": "digital-payments"
+        },
+        {
+          "id": "mains-m2-ga-25",
+          "prompt": "What is the difference between wholesale and retail e-rupee?",
+          "options": [
+            "Retail e₹ is only for foreigners; wholesale e₹ for citizens",
+            "Wholesale e₹ is for interbank settlement; retail e₹ is for use by the public and merchants",
+            "Wholesale e₹ earns interest; retail e₹ does not",
+            "Wholesale e₹ is issued by NPCI; retail e₹ by RBI",
+            "There is no difference; both are the same product"
+          ],
+          "answer": "B",
+          "explanation": "Both are issued by RBI. Wholesale e₹ is used by banks for settling transactions among themselves, while retail e₹ is for everyday payments.",
+          "steps": [
+            "Both are issued by RBI.",
+            "Wholesale e₹ is used by banks for settling transactions among themselves, while retail e₹ is for everyday payments."
+          ],
+          "difficulty": "hard",
+          "topic": "digital-payments"
+        }
+      ]
+    }
+  ]
+}

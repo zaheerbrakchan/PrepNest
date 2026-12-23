@@ -1,0 +1,2638 @@
+{
+  "pyqs": {
+    "reading-comprehension": [
+      {
+        "id": "pyq-reading-comprehension-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); passage rewritten on the reported theme (emotional intelligence, gender and workplace leadership).",
+        "passage": "Emotional intelligence, often called EQ, is the ability to understand and manage our own feelings and to read the feelings of others. Many employers now treat it as seriously as technical skill. Studies suggest that men and women, taken as groups, have roughly the same overall level of EQ, but they tend to be strong in different parts of it. Women, on average, score higher on empathy, on building relationships and on a sense of social responsibility. Men, on average, score higher on assertiveness, on handling stress and on self-confidence. These patterns lay the foundation for the different ways the two groups often behave at work. Researchers trace them partly to biology, but mainly to upbringing.\n\nThe messages begin early. Boys are often ______ to compete, to speak up and to make quick decisions, and they learn that winning matters most. Girls are more often praised for caring, for sharing their feelings and for keeping the peace, and they learn to value cooperation over rivalry. Over the years these lessons turn into habits: boys grow more assertive and sure of themselves, while girls become skilled listeners and communicators.\n\nAdult life reinforces the same habits. At work, the confidence that many men display helps them in competitive settings and can carry them into leadership posts. The empathy and relationship skills that many women bring make them very effective in teams, yet these qualities are not always rewarded when top positions are filled.\n\nSome researchers believe this mismatch is one reason why fewer women reach senior leadership. An organisation that rewards only assertiveness may be ignoring half the talent it needs. The point is not that one set of strengths is better than the other. A workplace that recognises and values both — confidence and empathy, decisiveness and cooperation — is likely to build stronger teams and a more balanced, inclusive leadership.",
+        "prompt": "According to the passage, which of the following statement(s) is/are true?\n(I) EQ is shaped almost entirely by biology, with little role for upbringing.\n(II) On average, women score higher on empathy and social responsibility.\n(III) On average, men score higher on assertiveness and handling stress.",
+        "options": [
+          "Only (I)",
+          "Only (II)",
+          "Both (II) and (III)",
+          "Only (III)",
+          "All (I), (II) and (III)"
+        ],
+        "answer": "C",
+        "explanation": "Para 1 says women score higher on empathy and social responsibility (II) and men on assertiveness and handling stress (III). But it says the patterns come 'partly' from biology and 'mainly' from upbringing, so (I) is false.",
+        "steps": [
+          "Check (I): the passage says 'partly to biology, but mainly to upbringing' → (I) is false.",
+          "Check (II): stated directly in para 1 → true.",
+          "Check (III): stated directly in para 1 → true.",
+          "So only (II) and (III) are true."
+        ],
+        "shortcut": "Words like 'almost entirely' or 'only' in a statement are red flags — check them against the passage.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-reading-comprehension-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); passage rewritten on the reported theme (emotional intelligence, gender and workplace leadership).",
+        "passage": "Emotional intelligence, often called EQ, is the ability to understand and manage our own feelings and to read the feelings of others. Many employers now treat it as seriously as technical skill. Studies suggest that men and women, taken as groups, have roughly the same overall level of EQ, but they tend to be strong in different parts of it. Women, on average, score higher on empathy, on building relationships and on a sense of social responsibility. Men, on average, score higher on assertiveness, on handling stress and on self-confidence. These patterns lay the foundation for the different ways the two groups often behave at work. Researchers trace them partly to biology, but mainly to upbringing.\n\nThe messages begin early. Boys are often ______ to compete, to speak up and to make quick decisions, and they learn that winning matters most. Girls are more often praised for caring, for sharing their feelings and for keeping the peace, and they learn to value cooperation over rivalry. Over the years these lessons turn into habits: boys grow more assertive and sure of themselves, while girls become skilled listeners and communicators.\n\nAdult life reinforces the same habits. At work, the confidence that many men display helps them in competitive settings and can carry them into leadership posts. The empathy and relationship skills that many women bring make them very effective in teams, yet these qualities are not always rewarded when top positions are filled.\n\nSome researchers believe this mismatch is one reason why fewer women reach senior leadership. An organisation that rewards only assertiveness may be ignoring half the talent it needs. The point is not that one set of strengths is better than the other. A workplace that recognises and values both — confidence and empathy, decisiveness and cooperation — is likely to build stronger teams and a more balanced, inclusive leadership.",
+        "prompt": "Which of the following statements is INCORRECT according to the passage?",
+        "options": [
+          "Self-confidence can help men in competitive settings and lift them into leadership posts.",
+          "Women's relationship skills are described as best suited to high-pressure, competitive leadership races.",
+          "Boys are often pushed from an early age to make quick decisions.",
+          "Upbringing affects the emotional skills of both boys and girls.",
+          "Habits learned in childhood are reinforced in adult life."
+        ],
+        "answer": "B",
+        "explanation": "The passage says women's empathy and relationship skills make them effective in teams; it is men's confidence that helps in competitive settings. So B reverses the passage.",
+        "steps": [
+          "A: para 3 — confidence helps men in competitive settings ✔",
+          "B: para 3 links women's skills to teamwork, not competitive races ✘",
+          "C: para 2 — boys are pushed to make quick decisions ✔",
+          "D: para 2 covers both boys and girls ✔",
+          "E: para 3 opens 'Adult life reinforces the same habits' ✔"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-reading-comprehension-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); passage rewritten on the reported theme (emotional intelligence, gender and workplace leadership).",
+        "passage": "Emotional intelligence, often called EQ, is the ability to understand and manage our own feelings and to read the feelings of others. Many employers now treat it as seriously as technical skill. Studies suggest that men and women, taken as groups, have roughly the same overall level of EQ, but they tend to be strong in different parts of it. Women, on average, score higher on empathy, on building relationships and on a sense of social responsibility. Men, on average, score higher on assertiveness, on handling stress and on self-confidence. These patterns lay the foundation for the different ways the two groups often behave at work. Researchers trace them partly to biology, but mainly to upbringing.\n\nThe messages begin early. Boys are often ______ to compete, to speak up and to make quick decisions, and they learn that winning matters most. Girls are more often praised for caring, for sharing their feelings and for keeping the peace, and they learn to value cooperation over rivalry. Over the years these lessons turn into habits: boys grow more assertive and sure of themselves, while girls become skilled listeners and communicators.\n\nAdult life reinforces the same habits. At work, the confidence that many men display helps them in competitive settings and can carry them into leadership posts. The empathy and relationship skills that many women bring make them very effective in teams, yet these qualities are not always rewarded when top positions are filled.\n\nSome researchers believe this mismatch is one reason why fewer women reach senior leadership. An organisation that rewards only assertiveness may be ignoring half the talent it needs. The point is not that one set of strengths is better than the other. A workplace that recognises and values both — confidence and empathy, decisiveness and cooperation — is likely to build stronger teams and a more balanced, inclusive leadership.",
+        "prompt": "Which of the following words is most similar in meaning to 'lay' as used in the passage ('These patterns lay the foundation…')?",
+        "options": [
+          "Establish",
+          "Cover",
+          "Remove",
+          "Complicate",
+          "Dismiss"
+        ],
+        "answer": "A",
+        "explanation": "To 'lay the foundation' of something means to establish its base. 'Establish' keeps the meaning.",
+        "steps": [
+          "Put each option in place of 'lay': 'These patterns ___ the foundation…'",
+          "'establish the foundation' keeps the meaning ✔",
+          "'cover', 'remove', 'complicate' and 'dismiss' the foundation change or reverse it."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-reading-comprehension-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); passage rewritten on the reported theme (emotional intelligence, gender and workplace leadership).",
+        "passage": "Emotional intelligence, often called EQ, is the ability to understand and manage our own feelings and to read the feelings of others. Many employers now treat it as seriously as technical skill. Studies suggest that men and women, taken as groups, have roughly the same overall level of EQ, but they tend to be strong in different parts of it. Women, on average, score higher on empathy, on building relationships and on a sense of social responsibility. Men, on average, score higher on assertiveness, on handling stress and on self-confidence. These patterns lay the foundation for the different ways the two groups often behave at work. Researchers trace them partly to biology, but mainly to upbringing.\n\nThe messages begin early. Boys are often ______ to compete, to speak up and to make quick decisions, and they learn that winning matters most. Girls are more often praised for caring, for sharing their feelings and for keeping the peace, and they learn to value cooperation over rivalry. Over the years these lessons turn into habits: boys grow more assertive and sure of themselves, while girls become skilled listeners and communicators.\n\nAdult life reinforces the same habits. At work, the confidence that many men display helps them in competitive settings and can carry them into leadership posts. The empathy and relationship skills that many women bring make them very effective in teams, yet these qualities are not always rewarded when top positions are filled.\n\nSome researchers believe this mismatch is one reason why fewer women reach senior leadership. An organisation that rewards only assertiveness may be ignoring half the talent it needs. The point is not that one set of strengths is better than the other. A workplace that recognises and values both — confidence and empathy, decisiveness and cooperation — is likely to build stronger teams and a more balanced, inclusive leadership.",
+        "prompt": "Which of the following can be inferred from the passage?",
+        "options": [
+          "Women's empathy makes them more suitable for leadership than men.",
+          "Men's assertiveness is entirely the result of upbringing, with no biological role.",
+          "Organisations that value both kinds of strengths are likely to build more balanced leadership.",
+          "Women fail in competitive settings because they lack confidence.",
+          "Men and women are so different emotionally that they cannot work together."
+        ],
+        "answer": "C",
+        "explanation": "The last paragraph says a workplace that values both confidence and empathy is likely to build stronger teams and more balanced leadership. The other options are extreme claims the passage never makes.",
+        "steps": [
+          "Read the last paragraph: 'values both … likely to build … more balanced, inclusive leadership'.",
+          "A says 'more suitable than men' — the passage says neither set is better ✘",
+          "B says 'entirely … no biological role' — passage says 'partly to biology' ✘",
+          "D and E are extreme and not stated ✘",
+          "C matches ✔"
+        ],
+        "shortcut": "Inference answers stay close to the passage; reject options with extreme words (entirely, cannot, fail).",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-reading-comprehension-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); passage rewritten on the reported theme (emotional intelligence, gender and workplace leadership).",
+        "passage": "Emotional intelligence, often called EQ, is the ability to understand and manage our own feelings and to read the feelings of others. Many employers now treat it as seriously as technical skill. Studies suggest that men and women, taken as groups, have roughly the same overall level of EQ, but they tend to be strong in different parts of it. Women, on average, score higher on empathy, on building relationships and on a sense of social responsibility. Men, on average, score higher on assertiveness, on handling stress and on self-confidence. These patterns lay the foundation for the different ways the two groups often behave at work. Researchers trace them partly to biology, but mainly to upbringing.\n\nThe messages begin early. Boys are often ______ to compete, to speak up and to make quick decisions, and they learn that winning matters most. Girls are more often praised for caring, for sharing their feelings and for keeping the peace, and they learn to value cooperation over rivalry. Over the years these lessons turn into habits: boys grow more assertive and sure of themselves, while girls become skilled listeners and communicators.\n\nAdult life reinforces the same habits. At work, the confidence that many men display helps them in competitive settings and can carry them into leadership posts. The empathy and relationship skills that many women bring make them very effective in teams, yet these qualities are not always rewarded when top positions are filled.\n\nSome researchers believe this mismatch is one reason why fewer women reach senior leadership. An organisation that rewards only assertiveness may be ignoring half the talent it needs. The point is not that one set of strengths is better than the other. A workplace that recognises and values both — confidence and empathy, decisiveness and cooperation — is likely to build stronger teams and a more balanced, inclusive leadership.",
+        "prompt": "Which word best fills the blank in the second paragraph ('Boys are often ______ to compete…')?",
+        "options": [
+          "encouraged",
+          "discouraged",
+          "prevented",
+          "forbidden",
+          "excused"
+        ],
+        "answer": "A",
+        "explanation": "Boys 'learn that winning matters most', so they are pushed towards competing — 'encouraged to compete'. The other words mean the opposite.",
+        "steps": [
+          "The same sentence says boys learn 'that winning matters most'.",
+          "So the blank must be a positive push: encouraged.",
+          "discouraged / prevented / forbidden / excused all mean they are kept away from competing ✘"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-reading-comprehension-06",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); passage rewritten on the reported theme (EVs and the critical battery element 'X').",
+        "passage": "As countries step up their efforts to curb carbon emissions, transport has become a major focus, because it is one of the sectors where change can make the biggest difference. Sales of electric vehicles (EVs) are rising quickly as more buyers move away from petrol and diesel engines, and this shift is expected to build on the progress already made in solar and wind power.\n\nBut the electric future depends heavily on one material — call it element X — which is essential for making EV batteries. Element X combines lightness, high energy capacity, tolerance of heat and reasonable cost. No other material currently offers all four qualities together, which is why battery makers treat it as indispensable.\n\nAs demand for EVs grows, demand for element X will grow with it. Governments are offering incentives and companies are setting targets for cleaner fleets, so the build-up in demand for this one ingredient could be steep and long-lasting.\n\nThis brings both opportunity and risk. Regions where element X is mined and refined can expect new jobs and economic growth. Yet mining is rarely clean. If extraction damages land, water or local communities, it will undercut the very green values that the EV movement claims to stand for.\n\nPlanning must therefore begin now. Three steps stand out: investment in the infrastructure needed to mine and process the material; research into alternative or synthetic substitutes, so that the world does not depend on a single resource; and rules that reward responsible and sustainable mining. Together, these can help meet rising demand while limiting the harm to the environment and to society.\n\nIn short, the move away from fossil fuels will not end the world's need for mining; it will change what is mined. The growth of EVs and the growth of element X are tied together, and how wisely that link is managed will decide how green the electric future really is.",
+        "prompt": "Which of the following words is most similar in meaning to 'curb' as used in the passage?",
+        "options": [
+          "Encourage",
+          "Boost",
+          "Restrain",
+          "Amplify",
+          "Raise"
+        ],
+        "answer": "C",
+        "explanation": "Countries want to reduce and control carbon emissions. To 'curb' means to restrain or hold back.",
+        "steps": [
+          "Sentence: 'efforts to curb carbon emissions'.",
+          "Countries want fewer emissions → curb = hold back.",
+          "Encourage, boost, amplify and raise all mean increase ✘",
+          "Restrain ✔"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-reading-comprehension-07",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); passage rewritten on the reported theme (EVs and the critical battery element 'X').",
+        "passage": "As countries step up their efforts to curb carbon emissions, transport has become a major focus, because it is one of the sectors where change can make the biggest difference. Sales of electric vehicles (EVs) are rising quickly as more buyers move away from petrol and diesel engines, and this shift is expected to build on the progress already made in solar and wind power.\n\nBut the electric future depends heavily on one material — call it element X — which is essential for making EV batteries. Element X combines lightness, high energy capacity, tolerance of heat and reasonable cost. No other material currently offers all four qualities together, which is why battery makers treat it as indispensable.\n\nAs demand for EVs grows, demand for element X will grow with it. Governments are offering incentives and companies are setting targets for cleaner fleets, so the build-up in demand for this one ingredient could be steep and long-lasting.\n\nThis brings both opportunity and risk. Regions where element X is mined and refined can expect new jobs and economic growth. Yet mining is rarely clean. If extraction damages land, water or local communities, it will undercut the very green values that the EV movement claims to stand for.\n\nPlanning must therefore begin now. Three steps stand out: investment in the infrastructure needed to mine and process the material; research into alternative or synthetic substitutes, so that the world does not depend on a single resource; and rules that reward responsible and sustainable mining. Together, these can help meet rising demand while limiting the harm to the environment and to society.\n\nIn short, the move away from fossil fuels will not end the world's need for mining; it will change what is mined. The growth of EVs and the growth of element X are tied together, and how wisely that link is managed will decide how green the electric future really is.",
+        "prompt": "According to the passage, what can regions where element X is mined and refined expect?",
+        "options": [
+          "A fall in economic activity",
+          "New jobs and economic growth",
+          "No change at all",
+          "Lower demand for workers",
+          "Fewer vehicles on their roads"
+        ],
+        "answer": "B",
+        "explanation": "Paragraph 4 says these regions 'can expect new jobs and economic growth'.",
+        "steps": [
+          "Find the paragraph about 'opportunity and risk'.",
+          "It says: 'Regions where element X is mined and refined can expect new jobs and economic growth.'",
+          "Only B matches."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-reading-comprehension-08",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); passage rewritten on the reported theme (EVs and the critical battery element 'X').",
+        "passage": "As countries step up their efforts to curb carbon emissions, transport has become a major focus, because it is one of the sectors where change can make the biggest difference. Sales of electric vehicles (EVs) are rising quickly as more buyers move away from petrol and diesel engines, and this shift is expected to build on the progress already made in solar and wind power.\n\nBut the electric future depends heavily on one material — call it element X — which is essential for making EV batteries. Element X combines lightness, high energy capacity, tolerance of heat and reasonable cost. No other material currently offers all four qualities together, which is why battery makers treat it as indispensable.\n\nAs demand for EVs grows, demand for element X will grow with it. Governments are offering incentives and companies are setting targets for cleaner fleets, so the build-up in demand for this one ingredient could be steep and long-lasting.\n\nThis brings both opportunity and risk. Regions where element X is mined and refined can expect new jobs and economic growth. Yet mining is rarely clean. If extraction damages land, water or local communities, it will undercut the very green values that the EV movement claims to stand for.\n\nPlanning must therefore begin now. Three steps stand out: investment in the infrastructure needed to mine and process the material; research into alternative or synthetic substitutes, so that the world does not depend on a single resource; and rules that reward responsible and sustainable mining. Together, these can help meet rising demand while limiting the harm to the environment and to society.\n\nIn short, the move away from fossil fuels will not end the world's need for mining; it will change what is mined. The growth of EVs and the growth of element X are tied together, and how wisely that link is managed will decide how green the electric future really is.",
+        "prompt": "Which of the following words is most OPPOSITE in meaning to 'build' as used in the passage ('build on the progress')?",
+        "options": [
+          "Construct",
+          "Develop",
+          "Assemble",
+          "Demolish",
+          "Strengthen"
+        ],
+        "answer": "D",
+        "explanation": "Here 'build' means to add to and develop. Its opposite is 'demolish' — to pull down.",
+        "steps": [
+          "'build on the progress' = develop it further.",
+          "Construct, develop, assemble and strengthen are similar words, not opposites.",
+          "Demolish = destroy → opposite ✔"
+        ],
+        "shortcut": "In antonym questions, first strike out the synonyms — usually three or four options.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-reading-comprehension-09",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); passage rewritten on the reported theme (EVs and the critical battery element 'X').",
+        "passage": "As countries step up their efforts to curb carbon emissions, transport has become a major focus, because it is one of the sectors where change can make the biggest difference. Sales of electric vehicles (EVs) are rising quickly as more buyers move away from petrol and diesel engines, and this shift is expected to build on the progress already made in solar and wind power.\n\nBut the electric future depends heavily on one material — call it element X — which is essential for making EV batteries. Element X combines lightness, high energy capacity, tolerance of heat and reasonable cost. No other material currently offers all four qualities together, which is why battery makers treat it as indispensable.\n\nAs demand for EVs grows, demand for element X will grow with it. Governments are offering incentives and companies are setting targets for cleaner fleets, so the build-up in demand for this one ingredient could be steep and long-lasting.\n\nThis brings both opportunity and risk. Regions where element X is mined and refined can expect new jobs and economic growth. Yet mining is rarely clean. If extraction damages land, water or local communities, it will undercut the very green values that the EV movement claims to stand for.\n\nPlanning must therefore begin now. Three steps stand out: investment in the infrastructure needed to mine and process the material; research into alternative or synthetic substitutes, so that the world does not depend on a single resource; and rules that reward responsible and sustainable mining. Together, these can help meet rising demand while limiting the harm to the environment and to society.\n\nIn short, the move away from fossil fuels will not end the world's need for mining; it will change what is mined. The growth of EVs and the growth of element X are tied together, and how wisely that link is managed will decide how green the electric future really is.",
+        "prompt": "According to the passage, why is element X so important for EV batteries?",
+        "options": [
+          "It makes the battery heavier and more solid.",
+          "It makes the battery look more attractive.",
+          "It is the cheapest metal available anywhere.",
+          "It combines lightness, high energy capacity, heat tolerance and reasonable cost.",
+          "It removes the need for any mining."
+        ],
+        "answer": "D",
+        "explanation": "Paragraph 2 lists exactly these four qualities and says no other material offers all of them together.",
+        "steps": [
+          "Go to paragraph 2.",
+          "Qualities: lightness, high energy capacity, tolerance of heat, reasonable cost.",
+          "Option D lists all four ✔",
+          "A says 'heavier' — opposite of lightness ✘; C says 'cheapest anywhere' — passage says only 'reasonable cost' ✘"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-reading-comprehension-10",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); passage rewritten on the reported theme (EVs and the critical battery element 'X').",
+        "passage": "As countries step up their efforts to curb carbon emissions, transport has become a major focus, because it is one of the sectors where change can make the biggest difference. Sales of electric vehicles (EVs) are rising quickly as more buyers move away from petrol and diesel engines, and this shift is expected to build on the progress already made in solar and wind power.\n\nBut the electric future depends heavily on one material — call it element X — which is essential for making EV batteries. Element X combines lightness, high energy capacity, tolerance of heat and reasonable cost. No other material currently offers all four qualities together, which is why battery makers treat it as indispensable.\n\nAs demand for EVs grows, demand for element X will grow with it. Governments are offering incentives and companies are setting targets for cleaner fleets, so the build-up in demand for this one ingredient could be steep and long-lasting.\n\nThis brings both opportunity and risk. Regions where element X is mined and refined can expect new jobs and economic growth. Yet mining is rarely clean. If extraction damages land, water or local communities, it will undercut the very green values that the EV movement claims to stand for.\n\nPlanning must therefore begin now. Three steps stand out: investment in the infrastructure needed to mine and process the material; research into alternative or synthetic substitutes, so that the world does not depend on a single resource; and rules that reward responsible and sustainable mining. Together, these can help meet rising demand while limiting the harm to the environment and to society.\n\nIn short, the move away from fossil fuels will not end the world's need for mining; it will change what is mined. The growth of EVs and the growth of element X are tied together, and how wisely that link is managed will decide how green the electric future really is.",
+        "prompt": "Which of the following statements is/are FALSE according to the passage?\n(1) Research into substitutes for element X is unnecessary.\n(2) Sustainable mining of element X is undesirable.\n(3) Higher production of element X will create jobs.",
+        "options": [
+          "Only (1)",
+          "Only (2)",
+          "Only (3)",
+          "Both (1) and (2)",
+          "Both (2) and (3)"
+        ],
+        "answer": "D",
+        "explanation": "The passage calls for research into substitutes and for rules that reward sustainable mining, so (1) and (2) are false. It says mining regions can expect new jobs, so (3) is true.",
+        "steps": [
+          "(1): passage lists 'research into alternative or synthetic substitutes' as a key step → statement is false.",
+          "(2): passage wants 'rules that reward responsible and sustainable mining' → statement is false.",
+          "(3): 'new jobs and economic growth' → statement is true.",
+          "False ones: (1) and (2)."
+        ],
+        "shortcut": "Read the question word carefully — here you must pick the FALSE statements.",
+        "difficulty": "medium"
+      }
+    ],
+    "cloze-test": [
+      {
+        "id": "pyq-cloze-test-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); passage rewritten on the reported theme (taekwondo as discipline and personal growth); options keep the reported pattern.",
+        "passage": "Taekwondo, the Korean martial art, is known for its powerful kicks, quick strikes and jumping moves. Yet it is more than a sport; it (1) discipline, skill and an unbreakable spirit. Every session (2) physical strength with mental toughness, so students train the body and the mind together. Learners spend years (3) values such as respect, patience and honesty, which are repeated at the start of every class. Through regular practice they (4) speed, balance and self-control. Friendly competitions also (5) a sense of brotherhood among players, who cheer for one another even across rival clubs. For many young people, the journey from white belt to black belt becomes a lesson in personal growth.",
+        "prompt": "Which word best fits blank (1)?",
+        "options": [
+          "embodies",
+          "conceals",
+          "restrains",
+          "stifles",
+          "abandons"
+        ],
+        "answer": "A",
+        "explanation": "The sentence praises taekwondo: 'it embodies discipline, skill and an unbreakable spirit' — it is a living example of these qualities. The other words are negative.",
+        "steps": [
+          "'Yet it is more than a sport' → the next part praises it.",
+          "We need a word meaning 'represents / contains': embodies.",
+          "conceals, restrains, stifles, abandons all hide or remove the qualities ✘"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-cloze-test-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); passage rewritten on the reported theme (taekwondo as discipline and personal growth); options keep the reported pattern.",
+        "passage": "Taekwondo, the Korean martial art, is known for its powerful kicks, quick strikes and jumping moves. Yet it is more than a sport; it (1) discipline, skill and an unbreakable spirit. Every session (2) physical strength with mental toughness, so students train the body and the mind together. Learners spend years (3) values such as respect, patience and honesty, which are repeated at the start of every class. Through regular practice they (4) speed, balance and self-control. Friendly competitions also (5) a sense of brotherhood among players, who cheer for one another even across rival clubs. For many young people, the journey from white belt to black belt becomes a lesson in personal growth.",
+        "prompt": "Which word best fits blank (2)?",
+        "options": [
+          "serves",
+          "combines",
+          "scatters",
+          "separates",
+          "divides"
+        ],
+        "answer": "B",
+        "explanation": "Students 'train the body and the mind together', so each session combines physical strength WITH mental toughness. 'Combine X with Y' is the natural pattern.",
+        "steps": [
+          "Clue: 'so students train the body and the mind together'.",
+          "Together → combine.",
+          "'combine … with' is a fixed pattern ✔",
+          "scatters / separates / divides mean the opposite ✘"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-cloze-test-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); passage rewritten on the reported theme (taekwondo as discipline and personal growth); options keep the reported pattern.",
+        "passage": "Taekwondo, the Korean martial art, is known for its powerful kicks, quick strikes and jumping moves. Yet it is more than a sport; it (1) discipline, skill and an unbreakable spirit. Every session (2) physical strength with mental toughness, so students train the body and the mind together. Learners spend years (3) values such as respect, patience and honesty, which are repeated at the start of every class. Through regular practice they (4) speed, balance and self-control. Friendly competitions also (5) a sense of brotherhood among players, who cheer for one another even across rival clubs. For many young people, the journey from white belt to black belt becomes a lesson in personal growth.",
+        "prompt": "Which word best fits blank (3)?",
+        "options": [
+          "stripping",
+          "exposing",
+          "embracing",
+          "abandoning",
+          "denying"
+        ],
+        "answer": "C",
+        "explanation": "Learners spend years taking good values into their lives. 'Embracing values' means accepting them fully.",
+        "steps": [
+          "Values like respect and honesty are positive.",
+          "Learners take them in → embracing ✔",
+          "stripping, abandoning, denying are negative; 'exposing values' makes no sense ✘"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-cloze-test-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); passage rewritten on the reported theme (taekwondo as discipline and personal growth); options keep the reported pattern.",
+        "passage": "Taekwondo, the Korean martial art, is known for its powerful kicks, quick strikes and jumping moves. Yet it is more than a sport; it (1) discipline, skill and an unbreakable spirit. Every session (2) physical strength with mental toughness, so students train the body and the mind together. Learners spend years (3) values such as respect, patience and honesty, which are repeated at the start of every class. Through regular practice they (4) speed, balance and self-control. Friendly competitions also (5) a sense of brotherhood among players, who cheer for one another even across rival clubs. For many young people, the journey from white belt to black belt becomes a lesson in personal growth.",
+        "prompt": "Which word best fits blank (4)?",
+        "options": [
+          "enjoin",
+          "discard",
+          "abandon",
+          "cultivate",
+          "shed"
+        ],
+        "answer": "D",
+        "explanation": "Regular practice helps learners develop speed, balance and self-control. 'Cultivate' means to develop slowly.",
+        "steps": [
+          "'Through regular practice they ___ speed, balance and self-control.'",
+          "Practice → develop → cultivate ✔",
+          "discard, abandon, shed = get rid of ✘; enjoin = order someone to do something ✘"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-cloze-test-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); passage rewritten on the reported theme (taekwondo as discipline and personal growth); options keep the reported pattern.",
+        "passage": "Taekwondo, the Korean martial art, is known for its powerful kicks, quick strikes and jumping moves. Yet it is more than a sport; it (1) discipline, skill and an unbreakable spirit. Every session (2) physical strength with mental toughness, so students train the body and the mind together. Learners spend years (3) values such as respect, patience and honesty, which are repeated at the start of every class. Through regular practice they (4) speed, balance and self-control. Friendly competitions also (5) a sense of brotherhood among players, who cheer for one another even across rival clubs. For many young people, the journey from white belt to black belt becomes a lesson in personal growth.",
+        "prompt": "Which word best fits blank (5)?",
+        "options": [
+          "squash",
+          "retard",
+          "frustrate",
+          "oppose",
+          "foster"
+        ],
+        "answer": "E",
+        "explanation": "Friendly competitions build a sense of brotherhood — players cheer for one another. 'Foster' means to encourage or develop.",
+        "steps": [
+          "Clue: players 'cheer for one another'.",
+          "So competitions build brotherhood → foster ✔",
+          "squash, retard, frustrate, oppose all mean hold back ✘",
+          "Subject 'competitions' is plural, so the base form 'foster' fits."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "error-spotting": [
+      {
+        "id": "pyq-error-spotting-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); sentence rephrased, same error type.",
+        "prompt": "Read the sentence and find the part that contains a grammatical or idiomatic error. If there is no error, choose 'No error'.\n\nBecause of unexpected circumstances (A)/ the organisers may had (B)/ to shift the annual (C)/ meeting to next month (D).",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "No error"
+        ],
+        "answer": "B",
+        "explanation": "After a modal verb (may, might, must) we use 'have', never 'had'. Correct: 'may have had to shift'.",
+        "steps": [
+          "Spot the modal: 'may'.",
+          "Modal + have + past participle → 'may have had'.",
+          "'may had' is wrong → part (B)."
+        ],
+        "shortcut": "Modal (can/may/must/should) + base verb. 'had' is never a base verb.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-error-spotting-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); sentence rephrased, same error type.",
+        "prompt": "Read the sentence and find the part that contains a grammatical or idiomatic error. If there is no error, choose 'No error'.\n\nSeveral regions have been (A)/ struggling with hunger since (B)/ the severe drought that (C)/ occur two years ago (D).",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "No error"
+        ],
+        "answer": "D",
+        "explanation": "'Two years ago' is a finished past time, so the verb must be simple past: 'that occurred two years ago'.",
+        "steps": [
+          "Time marker: 'two years ago' → simple past.",
+          "'occur' is present tense → should be 'occurred'.",
+          "Error in part (D)."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-error-spotting-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); sentence rephrased, same error type.",
+        "prompt": "Read the sentence and find the part that contains a grammatical or idiomatic error. If there is no error, choose 'No error'.\n\nA specially focus on (A)/ joint research and (B)/ sharing of technology (C)/ could bring rich rewards (D).",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "No error"
+        ],
+        "answer": "A",
+        "explanation": "'Focus' here is a noun, and a noun is described by an adjective. So 'a special focus', not 'a specially focus'.",
+        "steps": [
+          "'a … focus' — 'focus' is a noun (it has 'a' before it).",
+          "Nouns take adjectives: special.",
+          "'specially' is an adverb → wrong → part (A)."
+        ],
+        "shortcut": "Adjective + noun; adverb + verb/adjective.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-error-spotting-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); sentence rephrased, same error type.",
+        "prompt": "Read the sentence and find the part that contains a grammatical or idiomatic error. If there is no error, choose 'No error'.\n\nSpeaking about the ongoing talks on (A)/ a trade agreement, the official said (B)/ that they involved many complex issues (C)/ and the participation of several nations (D).",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "No error"
+        ],
+        "answer": "E",
+        "explanation": "Every part is correct: 'talks' is plural, so 'they involved' agrees; 'said that …' is in the right past tense; the prepositions are correct.",
+        "steps": [
+          "(A) 'talks on a trade agreement' ✔",
+          "(B) 'the official said' ✔",
+          "(C) 'they' = the talks (plural) → 'they involved' ✔",
+          "(D) 'the participation of several nations' ✔",
+          "No error."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-error-spotting-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); sentence rephrased, same error type.",
+        "prompt": "Read the sentence and find the part that contains a grammatical or idiomatic error. If there is no error, choose 'No error'.\n\nThis is one (A)/ of the busiest market (B)/ in the town and is (C)/ crowded on weekends (D).",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "No error"
+        ],
+        "answer": "B",
+        "explanation": "After 'one of the', the noun must be plural: 'one of the busiest markets'.",
+        "steps": [
+          "Pattern: one of the + plural noun.",
+          "'market' is singular → should be 'markets'.",
+          "Error in part (B)."
+        ],
+        "shortcut": "'One of the' → plural noun, but singular verb ('one … is').",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-error-spotting-06",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); sentence rephrased, same error type.",
+        "prompt": "Read the sentence and find the part that contains a grammatical or idiomatic error. If there is no error, choose 'No error'.\n\nGood banking is about having (A)/ a well-trained staff (B)/ and provide quick service (C)/ to every customer (D).",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "No error"
+        ],
+        "answer": "C",
+        "explanation": "Two actions joined by 'and' must be in the same form. 'about having … and providing'. 'provide' breaks the parallel structure.",
+        "steps": [
+          "First action: 'having' (-ing form after 'about').",
+          "Second action joined by 'and' must match: 'providing'.",
+          "'provide' → error in part (C)."
+        ],
+        "shortcut": "Parallelism: items joined by and/or must have the same grammatical form.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-error-spotting-07",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); sentence rephrased, same error type.",
+        "prompt": "Read the sentence and find the part that contains a grammatical or idiomatic error. If there is no error, choose 'No error'.\n\nMany people form a emotional bond (A)/ with a city because they find (B)/ a sense of belonging (C)/ among people like themselves (D).",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "No error"
+        ],
+        "answer": "A",
+        "explanation": "'Emotional' begins with a vowel sound, so the article must be 'an': 'an emotional bond'.",
+        "steps": [
+          "The word after the article: 'emotional' — starts with a vowel sound /i/.",
+          "Vowel sound → 'an'.",
+          "'a emotional' is wrong → part (A)."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-error-spotting-08",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); sentence rephrased, same error type.",
+        "prompt": "Read the sentence and find the part that contains a grammatical or idiomatic error. If there is no error, choose 'No error'.\n\nThese are only minor (A)/ changes with our daily routine (B)/ that will help us reach (C)/ our fitness goals (D).",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "No error"
+        ],
+        "answer": "B",
+        "explanation": "We make changes IN something, not 'with' it. Correct: 'changes in our daily routine'.",
+        "steps": [
+          "Noun 'changes' + preposition.",
+          "Correct collocation: 'changes in'.",
+          "'changes with' → error in part (B)."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "sentence-improvement": [
+      {
+        "id": "pyq-sentence-improvement-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); sentence rephrased, same error type.",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nThe teacher gave out the worksheets to the students and asked them to RETURN IT BY MONDAY.",
+        "options": [
+          "return them at Monday",
+          "return its by Monday",
+          "return them by Monday",
+          "returned it by Monday",
+          "No improvement needed"
+        ],
+        "answer": "C",
+        "explanation": "'Worksheets' is plural, so the pronoun must be 'them'. With a deadline we say 'by Monday', not 'at Monday'.",
+        "steps": [
+          "What is being returned? 'the worksheets' (plural).",
+          "Plural → 'them', not 'it'.",
+          "Deadline → 'by Monday'.",
+          "After 'asked them to' → base verb 'return'."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-sentence-improvement-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); sentence rephrased, same error type.",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nShe has been preparing for this exam SINCE THREE MONTHS, but still feels unready.",
+        "options": [
+          "of three months",
+          "for three months",
+          "from three months",
+          "in three months",
+          "No improvement needed"
+        ],
+        "answer": "B",
+        "explanation": "Use 'for' with a length of time (three months) and 'since' with a starting point (since March). So 'for three months'.",
+        "steps": [
+          "'three months' is a period of time, not a starting point.",
+          "Period → 'for'.",
+          "Correct: 'has been preparing for three months'."
+        ],
+        "shortcut": "for + period (for two hours); since + point in time (since Monday).",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-sentence-improvement-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); sentence rephrased, same error type.",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nNEITHER OF THE GIRLS HAVE COMPLETED THEIR project yet.",
+        "options": [
+          "Neither of the girls has completed her",
+          "Neither of the girls have complete their",
+          "Neither of the girl have completed her",
+          "Neither of the girl has completed their",
+          "No improvement needed"
+        ],
+        "answer": "A",
+        "explanation": "'Neither (of the girls)' is singular, so the verb is 'has' and the pronoun is 'her'. The noun after 'of the' stays plural: 'girls'.",
+        "steps": [
+          "Subject = 'Neither' → singular.",
+          "Singular verb: 'has completed'.",
+          "Pronoun for one girl: 'her'.",
+          "'Neither of the girls' keeps the plural noun."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-sentence-improvement-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); sentence rephrased. The reported item used 'angry at'; the given part was changed to 'angry on' so that exactly one option is defensible.",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nI was ANGRY ON MY brother for using my phone without asking.",
+        "options": [
+          "angry at mine",
+          "angry with my",
+          "anger on my",
+          "angry over mine",
+          "No improvement needed"
+        ],
+        "answer": "B",
+        "explanation": "We are 'angry with' a person and 'angry about/at' a thing. 'Angry on' is wrong. 'my brother' needs 'my', not 'mine'.",
+        "steps": [
+          "The object is a person (my brother).",
+          "Person → 'angry with'.",
+          "Before a noun use 'my', not 'mine'.",
+          "Answer: 'angry with my'."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-sentence-improvement-05",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); sentence rephrased, same error type.",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nMrs Rao is overshadowed by her husband, who is MUCH LIVELIER AND MORE INTELLIGENT THAN SHE IS.",
+        "options": [
+          "much lively and more intelligent than she is",
+          "much liveliest and most intelligent than she is",
+          "more lively and much intelligent than she is",
+          "most lively and more intelligent than her is",
+          "No improvement needed"
+        ],
+        "answer": "E",
+        "explanation": "Comparing two people needs comparatives: 'livelier' (short word, -er) and 'more intelligent' (long word, more). 'than she is' is correct because 'she' is the subject of 'is'.",
+        "steps": [
+          "Two people compared → comparative degree.",
+          "lively → livelier; intelligent → more intelligent ✔",
+          "'than she is' — 'she' is the subject of 'is' ✔",
+          "The sentence is already correct."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-sentence-improvement-06",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); sentence rephrased, same error type.",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nWe GOT AT TOUCH WITH the bank to verify the caller's story.",
+        "options": [
+          "got to touch from",
+          "got in touch with",
+          "getting at touch with",
+          "got at touch from",
+          "No improvement needed"
+        ],
+        "answer": "B",
+        "explanation": "The fixed phrase is 'get in touch with' (= contact). Past tense: 'got in touch with'.",
+        "steps": [
+          "Idiom: get in touch with someone.",
+          "'at touch' is not English.",
+          "Past tense → 'got in touch with'."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-sentence-improvement-07",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); sentence rephrased, same error type.",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nHis entry into the dressing room WAS RESTRICT AS AN inquiry had been set up against him.",
+        "options": [
+          "is restricting as an",
+          "was restricting as a",
+          "was restricted as an",
+          "is restricted as a",
+          "No improvement needed"
+        ],
+        "answer": "C",
+        "explanation": "Someone else restricted his entry, so we need the passive: was + past participle → 'was restricted'. 'Inquiry' starts with a vowel sound → 'an'.",
+        "steps": [
+          "His entry did not restrict anything — it was restricted → passive.",
+          "Passive past: was + V3 → 'was restricted'.",
+          "Past tense matches 'had been set up'.",
+          "'an inquiry' (vowel sound) ✔"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "fillers": [
+      {
+        "id": "pyq-fillers-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentence rephrased, same tested word.",
+        "prompt": "Choose the word that best fills the blank.\n\nThe documentary left a ______ impression on young viewers and changed the way they thought about saving money.",
+        "options": [
+          "profound",
+          "accurate",
+          "oversea",
+          "encroaching",
+          "tripping"
+        ],
+        "answer": "A",
+        "explanation": "It 'changed the way they thought', so the impression was deep and lasting — 'profound'.",
+        "steps": [
+          "Clue: it changed their thinking → deep effect.",
+          "profound = very deep, strong ✔",
+          "The others do not describe an impression."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-fillers-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentence rephrased, same tested word.",
+        "prompt": "Choose the word that best fills the blank.\n\nA sudden failure of the city's traffic signals threw the main roads into ______, with honking cars and confused walkers everywhere.",
+        "options": [
+          "concur",
+          "chaos",
+          "growth",
+          "peculiar",
+          "nascent"
+        ],
+        "answer": "B",
+        "explanation": "'threw … into ___' needs a noun, and honking cars with confused walkers describe disorder — 'chaos'.",
+        "steps": [
+          "After 'into' we need a noun.",
+          "Picture: honking cars, confused people → disorder.",
+          "chaos ✔ (concur is a verb; peculiar and nascent are adjectives)."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-fillers-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentence rephrased, same tested word.",
+        "prompt": "Choose the word that best fills the blank.\n\nThe museum's new exhibition features paintings by some of the most ______ artists of the century.",
+        "options": [
+          "ignorant",
+          "latent",
+          "removable",
+          "celebrated",
+          "invisible"
+        ],
+        "answer": "D",
+        "explanation": "A major exhibition shows work by famous, admired artists — 'celebrated'.",
+        "steps": [
+          "'some of the most ___ artists' → a positive, praising adjective.",
+          "celebrated = famous and admired ✔",
+          "ignorant, latent, removable, invisible do not fit."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-fillers-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October, later shift); sentence rephrased, same tested word.",
+        "prompt": "Choose the word that best fills the blank.\n\nRooftop gardens ______ to cooler buildings, better use of rainwater and lower flood risk in crowded cities.",
+        "options": [
+          "donate",
+          "contribute",
+          "present",
+          "give",
+          "hinder"
+        ],
+        "answer": "B",
+        "explanation": "'Contribute to' means help bring about. The gardens help cause cooler buildings and lower flood risk.",
+        "steps": [
+          "Pattern: ___ to + result.",
+          "'contribute to' = help cause ✔",
+          "'donate to' is for money/gifts; 'give to', 'present to' need an object; 'hinder' is negative and does not take 'to'."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-fillers-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October, later shift); sentence rephrased, same tested word.",
+        "prompt": "Choose the word that best fills the blank.\n\nDaily exercise ______ the body's defences, making it more resistant to common infections.",
+        "options": [
+          "depletes",
+          "weakening",
+          "enhanced",
+          "fortifies",
+          "developing"
+        ],
+        "answer": "D",
+        "explanation": "The result is 'more resistant', so exercise strengthens the defences. The subject 'exercise' is singular and the sentence is in the present: 'fortifies'.",
+        "steps": [
+          "Meaning: strengthens (result = more resistant).",
+          "Form: singular present verb (-s).",
+          "fortifies ✔ (depletes is the opposite; weakening/enhanced/developing are wrong forms)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-fillers-06",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October, later shift); sentence rephrased, same tested word.",
+        "prompt": "Choose the word that best fills the blank.\n\nIndia is among the countries worst hit by floods, ______ for a large share of flood-related deaths worldwide.",
+        "options": [
+          "represent",
+          "accounting",
+          "attribute",
+          "explaining",
+          "record"
+        ],
+        "answer": "B",
+        "explanation": "'Account for' means 'make up' a share. After a comma, the -ing form 'accounting for' adds the extra detail.",
+        "steps": [
+          "Phrase: account for a share = make up a share.",
+          "After the comma we need an -ing participle.",
+          "accounting ✔ (explaining for, represent for are wrong)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-fillers-07",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October, later shift); sentence rephrased, same tested word.",
+        "prompt": "Choose the word that best fills the blank.\n\nThe regulator wants to ______ investor education with strict rules for unregistered online financial advisers.",
+        "options": [
+          "disrupt",
+          "complicated",
+          "integrates",
+          "aligned",
+          "balance"
+        ],
+        "answer": "E",
+        "explanation": "After 'wants to' we need a base verb, and the idea is to give weight to both education and rules — 'balance X with Y'.",
+        "steps": [
+          "After 'to' → base verb: disrupt or balance (others are wrong forms).",
+          "Meaning: combine education and rules sensibly → balance ✔",
+          "'disrupt' education makes no sense."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-fillers-08",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); sentence rephrased, same tested word.",
+        "prompt": "Choose the word that best fills the blank.\n\nWitnesses said the group used threats to ______ public meetings held by its rivals.",
+        "options": [
+          "corrupt",
+          "disrupt",
+          "stigma",
+          "supercilious",
+          "abrupt"
+        ],
+        "answer": "B",
+        "explanation": "Threats are used to interrupt and break up meetings — 'disrupt'.",
+        "steps": [
+          "After 'to' → a verb: corrupt or disrupt.",
+          "You break up a meeting → disrupt ✔",
+          "stigma (noun), supercilious and abrupt (adjectives) do not fit."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "para-jumbles": [
+      {
+        "id": "pyq-para-jumbles-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentences rewritten on the reported theme (bed bug outbreak in Paris).",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) In response to the growing alarm and the experts' warnings, the authorities have ordered large-scale pest-control drives at the affected sites.\n(B) The insects were found not only in homes and hotels but also on trains, buses and even at airports.\n(C) Paris, one of the world's most visited cities, recently reported a sharp rise in bed bug sightings across many neighbourhoods.\n(D) Such reports alarmed residents as well as tourists, many of whom feared carrying the pests back home in their luggage.\n(E) Experts believe that the same busy travel that worries tourists has helped the bugs spread so quickly.",
+        "prompt": "Which of the following should be the FIRST sentence after rearrangement?",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)",
+          "(D)",
+          "(E)"
+        ],
+        "answer": "C",
+        "explanation": "Order: C B D E A. C introduces the outbreak in Paris; B says where the bugs were found; D ('Such reports') gives the reaction; E ('the same busy travel that worries tourists') links back to D; A ('In response to the growing alarm and the experts' warnings') closes with the action taken.",
+        "steps": [
+          "C has no link word pointing back and names the topic → opening.",
+          "B describes the sightings mentioned in C.",
+          "D 'Such reports' refers to the sightings → after B.",
+          "E refers to the tourists' worry in D → after D.",
+          "A responds to both the alarm and the experts → last.",
+          "Final order: C B D E A."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-para-jumbles-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentences rewritten on the reported theme (bed bug outbreak in Paris).",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) In response to the growing alarm and the experts' warnings, the authorities have ordered large-scale pest-control drives at the affected sites.\n(B) The insects were found not only in homes and hotels but also on trains, buses and even at airports.\n(C) Paris, one of the world's most visited cities, recently reported a sharp rise in bed bug sightings across many neighbourhoods.\n(D) Such reports alarmed residents as well as tourists, many of whom feared carrying the pests back home in their luggage.\n(E) Experts believe that the same busy travel that worries tourists has helped the bugs spread so quickly.",
+        "prompt": "Which of the following should be the SECOND sentence after rearrangement?",
+        "options": [
+          "(D)",
+          "(B)",
+          "(E)",
+          "(A)",
+          "(C)"
+        ],
+        "answer": "B",
+        "explanation": "Order: C B D E A. C introduces the outbreak in Paris; B says where the bugs were found; D ('Such reports') gives the reaction; E ('the same busy travel that worries tourists') links back to D; A ('In response to the growing alarm and the experts' warnings') closes with the action taken.",
+        "steps": [
+          "C has no link word pointing back and names the topic → opening.",
+          "B describes the sightings mentioned in C.",
+          "D 'Such reports' refers to the sightings → after B.",
+          "E refers to the tourists' worry in D → after D.",
+          "A responds to both the alarm and the experts → last.",
+          "Final order: C B D E A."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-para-jumbles-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentences rewritten on the reported theme (bed bug outbreak in Paris).",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) In response to the growing alarm and the experts' warnings, the authorities have ordered large-scale pest-control drives at the affected sites.\n(B) The insects were found not only in homes and hotels but also on trains, buses and even at airports.\n(C) Paris, one of the world's most visited cities, recently reported a sharp rise in bed bug sightings across many neighbourhoods.\n(D) Such reports alarmed residents as well as tourists, many of whom feared carrying the pests back home in their luggage.\n(E) Experts believe that the same busy travel that worries tourists has helped the bugs spread so quickly.",
+        "prompt": "Which of the following should be the THIRD sentence after rearrangement?",
+        "options": [
+          "(C)",
+          "(E)",
+          "(D)",
+          "(A)",
+          "(B)"
+        ],
+        "answer": "C",
+        "explanation": "Order: C B D E A. C introduces the outbreak in Paris; B says where the bugs were found; D ('Such reports') gives the reaction; E ('the same busy travel that worries tourists') links back to D; A ('In response to the growing alarm and the experts' warnings') closes with the action taken.",
+        "steps": [
+          "C has no link word pointing back and names the topic → opening.",
+          "B describes the sightings mentioned in C.",
+          "D 'Such reports' refers to the sightings → after B.",
+          "E refers to the tourists' worry in D → after D.",
+          "A responds to both the alarm and the experts → last.",
+          "Final order: C B D E A."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-para-jumbles-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentences rewritten on the reported theme (bed bug outbreak in Paris).",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) In response to the growing alarm and the experts' warnings, the authorities have ordered large-scale pest-control drives at the affected sites.\n(B) The insects were found not only in homes and hotels but also on trains, buses and even at airports.\n(C) Paris, one of the world's most visited cities, recently reported a sharp rise in bed bug sightings across many neighbourhoods.\n(D) Such reports alarmed residents as well as tourists, many of whom feared carrying the pests back home in their luggage.\n(E) Experts believe that the same busy travel that worries tourists has helped the bugs spread so quickly.",
+        "prompt": "Which of the following should be the FOURTH sentence after rearrangement?",
+        "options": [
+          "(B)",
+          "(E)",
+          "(D)",
+          "(C)",
+          "(A)"
+        ],
+        "answer": "B",
+        "explanation": "Order: C B D E A. C introduces the outbreak in Paris; B says where the bugs were found; D ('Such reports') gives the reaction; E ('the same busy travel that worries tourists') links back to D; A ('In response to the growing alarm and the experts' warnings') closes with the action taken.",
+        "steps": [
+          "C has no link word pointing back and names the topic → opening.",
+          "B describes the sightings mentioned in C.",
+          "D 'Such reports' refers to the sightings → after B.",
+          "E refers to the tourists' worry in D → after D.",
+          "A responds to both the alarm and the experts → last.",
+          "Final order: C B D E A."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-para-jumbles-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentences rewritten on the reported theme (bed bug outbreak in Paris).",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) In response to the growing alarm and the experts' warnings, the authorities have ordered large-scale pest-control drives at the affected sites.\n(B) The insects were found not only in homes and hotels but also on trains, buses and even at airports.\n(C) Paris, one of the world's most visited cities, recently reported a sharp rise in bed bug sightings across many neighbourhoods.\n(D) Such reports alarmed residents as well as tourists, many of whom feared carrying the pests back home in their luggage.\n(E) Experts believe that the same busy travel that worries tourists has helped the bugs spread so quickly.",
+        "prompt": "Which of the following should be the LAST sentence after rearrangement?",
+        "options": [
+          "(C)",
+          "(B)",
+          "(A)",
+          "(D)",
+          "(E)"
+        ],
+        "answer": "C",
+        "explanation": "Order: C B D E A. C introduces the outbreak in Paris; B says where the bugs were found; D ('Such reports') gives the reaction; E ('the same busy travel that worries tourists') links back to D; A ('In response to the growing alarm and the experts' warnings') closes with the action taken.",
+        "steps": [
+          "C has no link word pointing back and names the topic → opening.",
+          "B describes the sightings mentioned in C.",
+          "D 'Such reports' refers to the sightings → after B.",
+          "E refers to the tourists' worry in D → after D.",
+          "A responds to both the alarm and the experts → last.",
+          "Final order: C B D E A."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-para-jumbles-06",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October, later shift); sentences rewritten on the reported theme (Ratan Tata's career).",
+        "prompt": "Rearrange the sentences to form a meaningful paragraph and choose the correct order.\n\n(A) Under his leadership, the group expanded worldwide, buying well-known foreign companies.\n(B) Ratan Tata was one of India's most respected industrialists and philanthropists.\n(C) He also championed the Nano, a car meant to be affordable for ordinary families.\n(D) He joined the Tata Group in 1962 and worked in several roles before becoming its chairman in 1991.\n(E) Even after stepping down as chairman, he backed young start-ups with funding and advice.",
+        "options": [
+          "BDACE",
+          "BADCE",
+          "DBACE",
+          "BDCAE",
+          "BACDE"
+        ],
+        "answer": "A",
+        "explanation": "B introduces the person; D gives his early career and appointment as chairman; A ('Under his leadership') follows the appointment; C ('He also') adds another achievement; E ('Even after stepping down') comes last in time.",
+        "steps": [
+          "B names Ratan Tata → first (the others use 'He' or 'his').",
+          "D: joining and becoming chairman → second.",
+          "A: what happened under his leadership → third.",
+          "C: 'also' adds a further achievement → fourth.",
+          "E: after stepping down → last. Order BDACE."
+        ],
+        "shortcut": "A sentence that names the person in full usually opens; time order does the rest.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-para-jumbles-07",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November); sentences rewritten on the reported theme (mental health and stigma).",
+        "prompt": "Rearrange the sentences to form a meaningful paragraph and choose the correct order.\n\n(A) Spotting problems early often leads to better recovery.\n(B) Yet shame and stigma stop many people from asking for help.\n(C) Mental health is a key part of a person's overall well-being.\n(D) Support such as counselling and therapy can then help people recover.\n(E) Open conversations and awareness campaigns are therefore vital to break this stigma.",
+        "options": [
+          "BCADE",
+          "BECAD",
+          "DCBAE",
+          "CBEAD",
+          "DACBE"
+        ],
+        "answer": "D",
+        "explanation": "C states the topic; B ('Yet') gives the problem — stigma; E ('this stigma') offers the fix; A explains the benefit of acting early; D ('then') describes the support that follows.",
+        "steps": [
+          "C is a general opening statement → first.",
+          "B 'Yet' contrasts with C → second.",
+          "E 'this stigma' refers to B → third.",
+          "A: once people speak up, early spotting helps → fourth.",
+          "D 'then' → support follows → last. Order CBEAD."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-para-jumbles-08",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November); sentences rewritten on the reported theme (India's cyber security).",
+        "prompt": "Rearrange the sentences to form a meaningful paragraph and choose the correct order.\n\n(A) Setting up a dedicated national cyber-security force is therefore crucial.\n(B) The rise in cybercrime now threatens key sectors such as banking and defence.\n(C) Stronger cyber-security systems can protect sensitive data and national interests.\n(D) India's rapid digital growth has made it a bigger target for cyber attacks.\n(E) Close cooperation between the government and private companies will be essential for success.",
+        "options": [
+          "BCADE",
+          "ADCBE",
+          "DBCAE",
+          "BDCAE",
+          "DACBE"
+        ],
+        "answer": "C",
+        "explanation": "D sets the background (digital growth → target); B gives the threat; C the general need for stronger systems; A ('therefore') the specific step; E the condition for success.",
+        "steps": [
+          "D gives the background → first.",
+          "B: the resulting threat → second.",
+          "C: the general solution → third.",
+          "A 'therefore' draws the specific conclusion → fourth.",
+          "E: what success needs → last. Order DBCAE."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "pyq-vocabulary-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); reported as an antonym question on a word from the RC passage; example sentence written fresh.",
+        "prompt": "Choose the word most OPPOSITE in meaning to 'approach' as used in the sentence:\n\nAs the deadline began to approach, the team worked late every night.",
+        "options": [
+          "Withdraw",
+          "Assist",
+          "Destroy",
+          "Engage",
+          "Leverage"
+        ],
+        "answer": "A",
+        "explanation": "Here 'approach' means 'come nearer'. The opposite is 'withdraw' — move back or away.",
+        "steps": [
+          "Meaning in the sentence: come closer.",
+          "Opposite: move away → withdraw ✔",
+          "Assist, destroy, engage, leverage are not opposites of 'come nearer'."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-vocabulary-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); reported as a phrase-meaning question from the RC passage; example sentence written fresh.",
+        "prompt": "What does 'fraught with hurdles' mean in the sentence below?\n\nThe country's move to clean energy is promising, but the path ahead is fraught with hurdles.",
+        "options": [
+          "Full of obstacles",
+          "Free of problems",
+          "Quick and easy",
+          "Already completed",
+          "Well funded"
+        ],
+        "answer": "A",
+        "explanation": "'Fraught with' means 'full of' (usually something bad), and 'hurdles' are obstacles. So the path is full of obstacles.",
+        "steps": [
+          "'but' signals a contrast with 'promising' → something negative follows.",
+          "fraught with = full of; hurdles = obstacles.",
+          "Answer: full of obstacles."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-vocabulary-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); reported as a synonym question on 'promising' from the RC passage; example sentence written fresh.",
+        "prompt": "Choose the word most SIMILAR in meaning to 'promising' as used in the sentence:\n\nThere has been a promising rise in the share of solar power in the country's energy mix.",
+        "options": [
+          "Encouraging",
+          "Threatening",
+          "Doubtful",
+          "Ordinary",
+          "Declining"
+        ],
+        "answer": "A",
+        "explanation": "A 'promising' rise is one that gives hope of good results — 'encouraging'.",
+        "steps": [
+          "'promising' = showing signs of future success.",
+          "Closest: encouraging ✔",
+          "Threatening, doubtful, declining are negative; ordinary loses the positive sense."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-vocabulary-04",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); sentences rephrased, same word and senses.",
+        "prompt": "The word INTEREST is used in three sentences below. In which sentence(s) is it used correctly?\n\n(A) She must be allowed to grieve and interest in her own way.\n(B) The central bank cut interest rates to revive the economy.\n(C) It may interest you to know that I have changed my mind.",
+        "options": [
+          "Only (A)",
+          "Only (B)",
+          "Only (C)",
+          "Both (A) and (B)",
+          "Both (B) and (C)"
+        ],
+        "answer": "E",
+        "explanation": "(B) uses 'interest' as the cost of borrowing; (C) uses it as a verb meaning 'attract attention'. In (A), 'grieve and interest' makes no sense.",
+        "steps": [
+          "(A) 'grieve and interest in her own way' — not a valid use ✘",
+          "(B) 'interest rates' — money meaning ✔",
+          "(C) 'It may interest you' — verb, catch attention ✔",
+          "Answer: (B) and (C)."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-vocabulary-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentences rephrased, same phrasal verb.",
+        "prompt": "The phrasal verb COME UP is used in three sentences. In which sentence(s) is it used correctly and sensibly?\n\n(A) The issue of parking came up during the meeting, and we discussed it for an hour.\n(B) A good job opening came up, so I decided to apply.\n(C) According to the weather report, the sun will come up in the west tomorrow.",
+        "options": [
+          "Both (A) and (B)",
+          "Only (C)",
+          "Both (B) and (C)",
+          "Only (A)",
+          "All (A), (B) and (C)"
+        ],
+        "answer": "A",
+        "explanation": "'Come up' = to be mentioned (A) or to arise suddenly (B). (C) is nonsense — the sun never rises in the west.",
+        "steps": [
+          "(A) came up = was raised in discussion ✔",
+          "(B) came up = became available ✔",
+          "(C) contextually absurd ✘",
+          "Answer: (A) and (B)."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-vocabulary-06",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentences rephrased. The reported question asked for the 'incorrect' use; it is asked here as the 'communicate' sense so that one answer is clearly right.",
+        "prompt": "In which sentence(s) is GET ACROSS used in the sense of 'to communicate an idea clearly'?\n\n(A) They got across the river by using a small boat.\n(B) The trainer used charts and examples to get across the difficult data.\n(C) The speaker used pictures to get his point across to the audience.",
+        "options": [
+          "Both (A) and (B)",
+          "Only (C)",
+          "Both (B) and (C)",
+          "Only (A)",
+          "Both (A) and (C)"
+        ],
+        "answer": "C",
+        "explanation": "In (B) and (C) something is made understood — data, a point. In (A) 'got across' simply means 'crossed' the river.",
+        "steps": [
+          "(A) physical crossing → not the 'communicate' sense.",
+          "(B) get the data across = make it understood ✔",
+          "(C) get his point across = make it understood ✔",
+          "Answer: (B) and (C)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-vocabulary-07",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentences rephrased, same phrasal verb.",
+        "prompt": "The phrasal verb CHECK OUT is used in three sentences. In which sentence(s) is it used correctly?\n\n(A) Please return the room key when you check out at the reception.\n(B) I am going to the library to check out some books for my project.\n(C) You should check out the new café near the station; people love it.",
+        "options": [
+          "Only (A)",
+          "Both (A) and (C)",
+          "Both (B) and (C)",
+          "All (A), (B) and (C)",
+          "Only (B)"
+        ],
+        "answer": "D",
+        "explanation": "'Check out' has three correct meanings here: leave a hotel (A), borrow from a library (B), and have a look at something (C).",
+        "steps": [
+          "(A) check out of a hotel ✔",
+          "(B) borrow library books ✔",
+          "(C) take a look at / visit ✔",
+          "All three are correct."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-vocabulary-08",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October, later shift); sentences rephrased, same phrasal verb.",
+        "prompt": "The phrasal verb TAKE UP is used in three sentences. In which sentence(s) is it used correctly?\n\n(A) She decided to take up yoga to reduce stress.\n(B) The big cupboard took up half the space in the room.\n(C) When the national anthem began, everyone took up from their seats.",
+        "options": [
+          "Both (A) and (B)",
+          "All (A), (B) and (C)",
+          "Only (C)",
+          "Both (B) and (C)",
+          "Only (A)"
+        ],
+        "answer": "A",
+        "explanation": "'Take up' means start a hobby (A) or occupy space (B). In (C) people 'got up' or 'stood up' — 'took up from their seats' is wrong.",
+        "steps": [
+          "(A) take up yoga = start ✔",
+          "(B) took up space = occupied ✔",
+          "(C) should be 'stood up / got up' ✘",
+          "Answer: (A) and (B)."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "word-swap": [
+      {
+        "id": "pyq-word-swap-01",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); sentence rephrased, same swap pattern.",
+        "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nThe ENEMIES (A) of using pests' natural METHOD (B) to control them is KNOWN (C) as biological control and is CONSIDERED (D) an eco-friendly ALTERNATIVE (E) to chemical sprays.",
+        "options": [
+          "Only A–B",
+          "A–C and B–D",
+          "Only C–D",
+          "Both A–B and C–D",
+          "No swap required"
+        ],
+        "answer": "A",
+        "explanation": "It should read 'The METHOD of using pests' natural ENEMIES … is known as biological control'. Only A and B swap; the rest is already correct.",
+        "steps": [
+          "'The enemies of using … method' makes no sense.",
+          "Swap A and B: 'The method of using pests' natural enemies'.",
+          "'is known as' and 'is considered an … alternative' are fine.",
+          "Only A–B."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-word-swap-02",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); sentence rephrased, same swap pattern.",
+        "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nThe ministry should SEEK (A) ways to RELYING (B) the APPROVAL (C) process by EXPEDITE (D) on studies already DONE (E) abroad.",
+        "options": [
+          "A–C",
+          "B–E and A–C",
+          "B–D",
+          "A–D and B–E",
+          "A–B"
+        ],
+        "answer": "C",
+        "explanation": "Correct: 'seek ways to EXPEDITE the approval process by RELYING on studies already done abroad'. 'to' needs a base verb (expedite) and 'by' needs an -ing form (relying).",
+        "steps": [
+          "'ways to ___' → base verb → expedite.",
+          "'by ___ on studies' → -ing form → relying.",
+          "Swap B and D."
+        ],
+        "shortcut": "Look at grammar slots first: 'to' + base verb, 'by' + -ing.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-word-swap-03",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); sentence rephrased, same swap pattern.",
+        "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nSuppose we wanted to ESTIMATE (A) how many people in a city DATA (B) a scooter, but we only have OWN (C) on people who VISITED (D) scooter showrooms in the LAST (E) year.",
+        "options": [
+          "A–D and B–E",
+          "B–C",
+          "A–C and B–D",
+          "A–D",
+          "B–C and A–D"
+        ],
+        "answer": "B",
+        "explanation": "Correct: 'how many people … OWN a scooter, but we only have DATA on people who visited …'. Swap B and C.",
+        "steps": [
+          "'how many people ___ a scooter' needs a verb → own.",
+          "'we only have ___ on people' needs a noun → data.",
+          "Swap B–C; the other words fit."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-word-swap-04",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); sentence rephrased, same swap pattern.",
+        "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nThe wind came EDGE (A) across the HIGHEST (B) UNHAMPERED (C) of the hills, the coldest of BLASTS (D) from the north-west CORNER (E) of the sky.",
+        "options": [
+          "B–E",
+          "A–C",
+          "D–E",
+          "A–D and B–E",
+          "B–C"
+        ],
+        "answer": "B",
+        "explanation": "Correct: 'The wind came UNHAMPERED (unblocked) across the highest EDGE of the hills'. Swap A and C.",
+        "steps": [
+          "'came ___' needs a word describing how it came → unhampered.",
+          "'the highest ___ of the hills' needs a noun → edge.",
+          "Swap A–C."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-word-swap-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October, later shift); sentence rephrased, same rearrangement pattern.",
+        "prompt": "The words in CAPITALS are labelled (A), (B), (C)… and may be in the wrong places. Choose the order in which they should appear (first to last) to make the sentence correct and meaningful. If they are already correct, choose 'No rearrangement required'.\n\nHaving finished the EXHAUSTION (A), she felt a deep sense of ACCOMPLISHMENT (B) despite her physical MARATHON (C).",
+        "options": [
+          "ACB",
+          "BCA",
+          "CBA",
+          "BAC",
+          "No rearrangement required"
+        ],
+        "answer": "C",
+        "explanation": "Correct: 'Having finished the MARATHON, she felt a deep sense of ACCOMPLISHMENT despite her physical EXHAUSTION.' Order C, B, A.",
+        "steps": [
+          "You finish a marathon → C first.",
+          "A sense of accomplishment → B second.",
+          "Physical exhaustion → A last.",
+          "Order: CBA."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-word-swap-06",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October, later shift); sentence rephrased, same rearrangement pattern.",
+        "prompt": "The words in CAPITALS are labelled (A), (B), (C)… and may be in the wrong places. Choose the order in which they should appear (first to last) to make the sentence correct and meaningful. If they are already correct, choose 'No rearrangement required'.\n\nDespite the early MOMENTUM (A), the start-up eventually gained SETBACKS (B), winning over big investors and EXPANDING (C) its market.",
+        "options": [
+          "ACB",
+          "BCA",
+          "CBA",
+          "BAC",
+          "No rearrangement required"
+        ],
+        "answer": "D",
+        "explanation": "Correct: 'Despite the early SETBACKS, the start-up eventually gained MOMENTUM, winning over big investors and EXPANDING its market.' Order B, A, C.",
+        "steps": [
+          "'Despite' signals a contrast → early setbacks (B).",
+          "It 'gained' something good → momentum (A).",
+          "'expanding its market' stays (C).",
+          "Order: BAC."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-word-swap-07",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (20 October, later shift); sentence rephrased, same four-word rearrangement pattern.",
+        "prompt": "The words in CAPITALS are labelled (A), (B), (C)… and may be in the wrong places. Choose the order in which they should appear (first to last) to make the sentence correct and meaningful. If they are already correct, choose 'No rearrangement required'.\n\nThe recent report, ILLNESS (A) in a RESPECTED (B) medical journal, gives clear evidence of the PUBLISHED (C) between poor sleep and LINK (D).",
+        "options": [
+          "BCAD",
+          "ACBD",
+          "CBDA",
+          "BDCA",
+          "No rearrangement required"
+        ],
+        "answer": "C",
+        "explanation": "Correct: 'The recent report, PUBLISHED in a RESPECTED medical journal, gives clear evidence of the LINK between poor sleep and ILLNESS.' Order C, B, D, A.",
+        "steps": [
+          "'The report, ___ in a journal' → published (C).",
+          "'a ___ medical journal' → adjective → respected (B).",
+          "'evidence of the ___ between' → link (D).",
+          "'between poor sleep and ___' → illness (A).",
+          "Order: CBDA."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "misspelt-words": [
+      {
+        "id": "pyq-misspelt-words-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentence rephrased, same error (plural noun with singular verb 'was').",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nThe campers' FAVOURITE (A) ACTIVITIES (B) on the trip was HIKING (C) along the forest TRAILS (D).",
+        "options": [
+          "favourite",
+          "activities",
+          "hiking",
+          "trails",
+          "All correct"
+        ],
+        "answer": "B",
+        "explanation": "The verb is 'was' (singular) and the sentence names one thing — hiking. So it should be 'favourite activity'. 'Activities' is wrongly used.",
+        "steps": [
+          "All four words are spelt correctly.",
+          "Check usage: 'activities … was hiking' — plural noun with singular verb and one activity named.",
+          "Correct: 'favourite activity … was hiking'.",
+          "Wrong word: activities."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-misspelt-words-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentence rephrased, same misspelling.",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nHe felt an OVERWHELMING (A) sense of JOE (B) as he WATCHED (C) the VIBRANT (D) fireworks light up the sky.",
+        "options": [
+          "overwhelming",
+          "joe",
+          "watched",
+          "vibrant",
+          "All correct"
+        ],
+        "answer": "B",
+        "explanation": "The feeling of happiness is spelt 'joy'. 'Joe' is a name.",
+        "steps": [
+          "Check each word.",
+          "'a sense of ___' → a feeling → joy.",
+          "'joe' is wrong."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-misspelt-words-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentence rephrased, same misspelling.",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nAs the CROWN (A) was placed on the new king's head, everyone at the CORONATION (B) cheered and sang his PRIASE (C) in JOYFUL (D) voices.",
+        "options": [
+          "crown",
+          "coronation",
+          "priase",
+          "joyful",
+          "All correct"
+        ],
+        "answer": "C",
+        "explanation": "The correct spelling is 'praise' — p-r-a-i-s-e.",
+        "steps": [
+          "crown ✔, coronation ✔, joyful ✔",
+          "'priase' has the 'a' and 'i' swapped.",
+          "Correct: praise."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-misspelt-words-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October); sentence rephrased, same misspelling.",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nSince we spent the whole trip inside the GUEST HOUSE (A), our VACCATION (B) felt VAPID (C) and UNINTERESTING (D).",
+        "options": [
+          "guest house",
+          "vaccation",
+          "vapid",
+          "uninteresting",
+          "All correct"
+        ],
+        "answer": "B",
+        "explanation": "'Vacation' has one 'c' before 'a': v-a-c-a-t-i-o-n. 'Vapid' (dull) is spelt correctly.",
+        "steps": [
+          "'vapid' is a real word meaning dull ✔",
+          "'vaccation' has an extra 'c'.",
+          "Correct: vacation."
+        ],
+        "shortcut": "Don't mark a word wrong just because it is unfamiliar (vapid) — check the common words carefully.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-misspelt-words-05",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October) (asked inside the RC passage); sentence written fresh on the passage theme, same misused word.",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nFor most people in the region, air travel remains UNREACHABLE (A). High fares BEGET (B) from fuel charges, airport taxes and weak competition, while poor CONNECTIVITY (C) forces travellers to change planes abroad. Open skies would FACILITATE (D) cheaper travel.",
+        "options": [
+          "unreachable",
+          "beget",
+          "connectivity",
+          "facilitate",
+          "All correct"
+        ],
+        "answer": "B",
+        "explanation": "'Beget' means 'to cause' and takes a direct object (A begets B). 'Fares beget from …' is wrong; it should be 'stem from' or 'arise from'.",
+        "steps": [
+          "All words are spelt correctly — check usage.",
+          "'beget from' — 'beget' never takes 'from'.",
+          "Meaning needed: come from → 'stem from'.",
+          "Wrongly used word: beget."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "advanced-rc": [
+      {
+        "id": "pyq-advanced-rc-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); passage rewritten on the reported theme (high cost and protectionism in African aviation).",
+        "passage": "For most Africans, flying is like a fairy tale — attractive to imagine but out of reach in real life. The continent is home to more than 1.4 billion people, yet only a very small share of them travel by air with any regularity. A mix of protectionist rules, weak infrastructure and high costs has turned air travel into a privilege for a wealthy few.\n\nFlights within Africa are among the most expensive in the world. A return ticket between two major African cities, such as Lagos and Nairobi, can cost more than a flight from either city to Europe. The high prices stem from fuel surcharges, heavy airport taxes and, above all, a lack of competition. For decades, many governments have kept foreign airlines off their domestic and regional routes. The aim was to protect national carriers; the result was the opposite. Sheltered from rivals, many state airlines stayed small and loss-making, routes remained few, and fares stayed high. Critics call this a 'fortress mentality' — the belief that a market is safest when it is closed to outsiders.\n\nThe consequences can be strange. It is not unusual for a passenger to fly through Paris, Istanbul or Dubai simply to reach a neighbouring African country, because no direct flight exists. Such journeys waste time and money, and they show how poorly the continent is connected to itself. Business travellers lose days on trips that should take hours, and small exporters of fresh goods such as flowers or fish cannot count on quick regional cargo links. Tourism suffers too: visitors who might combine two neighbouring countries in one holiday often give up because the connection is too slow or too costly.\n\nReform has been promised more than once. In 1999 African governments adopted the Yamoussoukro Decision, which aimed to open the continent's skies to competition, and in 2018 the Single African Air Transport Market (SAATM) was launched to carry that aim forward. Progress, however, has been slow. Some governments fear that their national airline, often treated as a symbol of national pride, would collapse if it had to face stronger foreign rivals. Many countries signed the agreements; far fewer have actually put them into practice.\n\nThe cost of delay is high. Without open skies, real competition cannot develop. Without competition, fares stay high. And without affordable flights, trade, tourism and regional integration all suffer. Air links do not only move people; they also move goods, investment and ideas, and they help small economies join larger markets.\n\nThe lesson is simple. African aviation has never truly got off the ground, and it will not do so while governments put control ahead of connection. Leaders need to cooperate across borders, remove unnecessary restrictions and make flying affordable for ordinary citizens. Unless such bold reforms are carried out, air travel in Africa will remain a fairy tale — enjoyed by a few and denied to the many.",
+        "prompt": "Which of the following best expresses the author's view about African aviation?",
+        "options": [
+          "African nations should keep protecting their national carriers with strict rules.",
+          "The sector should focus only on domestic routes within each country.",
+          "African leaders must open their skies and remove restrictions for real progress.",
+          "Air travel in Africa is already thriving and affordable for most citizens.",
+          "The best way to improve aviation is to ban all foreign airlines."
+        ],
+        "answer": "C",
+        "explanation": "The last paragraph asks leaders to 'cooperate across borders, remove unnecessary restrictions and make flying affordable'. That is a call for open skies and deregulation.",
+        "steps": [
+          "The author's view is clearest in the last paragraph.",
+          "Key words: cooperate across borders, remove restrictions, affordable.",
+          "A and E support protectionism — the author attacks it ✘",
+          "D contradicts the 'privilege for a wealthy few' line ✘",
+          "C matches ✔"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-advanced-rc-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); passage rewritten on the reported theme (high cost and protectionism in African aviation).",
+        "passage": "For most Africans, flying is like a fairy tale — attractive to imagine but out of reach in real life. The continent is home to more than 1.4 billion people, yet only a very small share of them travel by air with any regularity. A mix of protectionist rules, weak infrastructure and high costs has turned air travel into a privilege for a wealthy few.\n\nFlights within Africa are among the most expensive in the world. A return ticket between two major African cities, such as Lagos and Nairobi, can cost more than a flight from either city to Europe. The high prices stem from fuel surcharges, heavy airport taxes and, above all, a lack of competition. For decades, many governments have kept foreign airlines off their domestic and regional routes. The aim was to protect national carriers; the result was the opposite. Sheltered from rivals, many state airlines stayed small and loss-making, routes remained few, and fares stayed high. Critics call this a 'fortress mentality' — the belief that a market is safest when it is closed to outsiders.\n\nThe consequences can be strange. It is not unusual for a passenger to fly through Paris, Istanbul or Dubai simply to reach a neighbouring African country, because no direct flight exists. Such journeys waste time and money, and they show how poorly the continent is connected to itself. Business travellers lose days on trips that should take hours, and small exporters of fresh goods such as flowers or fish cannot count on quick regional cargo links. Tourism suffers too: visitors who might combine two neighbouring countries in one holiday often give up because the connection is too slow or too costly.\n\nReform has been promised more than once. In 1999 African governments adopted the Yamoussoukro Decision, which aimed to open the continent's skies to competition, and in 2018 the Single African Air Transport Market (SAATM) was launched to carry that aim forward. Progress, however, has been slow. Some governments fear that their national airline, often treated as a symbol of national pride, would collapse if it had to face stronger foreign rivals. Many countries signed the agreements; far fewer have actually put them into practice.\n\nThe cost of delay is high. Without open skies, real competition cannot develop. Without competition, fares stay high. And without affordable flights, trade, tourism and regional integration all suffer. Air links do not only move people; they also move goods, investment and ideas, and they help small economies join larger markets.\n\nThe lesson is simple. African aviation has never truly got off the ground, and it will not do so while governments put control ahead of connection. Leaders need to cooperate across borders, remove unnecessary restrictions and make flying affordable for ordinary citizens. Unless such bold reforms are carried out, air travel in Africa will remain a fairy tale — enjoyed by a few and denied to the many.",
+        "prompt": "What does the author mean by 'fortress mentality'?",
+        "options": [
+          "A cooperative approach in which African nations build trade alliances",
+          "An inward-looking policy of protecting home markets by keeping out outside competition",
+          "A plan to strengthen airport buildings through regional investment",
+          "A rule designed to help African airlines expand into foreign markets",
+          "A security system used by airlines to prevent cyber attacks"
+        ],
+        "answer": "B",
+        "explanation": "The passage defines it as 'the belief that a market is safest when it is closed to outsiders' — governments kept foreign airlines out to shield national carriers.",
+        "steps": [
+          "Read the sentence before the phrase: governments kept foreign airlines off their routes to protect national carriers.",
+          "A fortress keeps outsiders out → closed, protected market.",
+          "B matches ✔; A and D describe the opposite (openness)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-advanced-rc-03",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); passage rewritten on the reported theme (high cost and protectionism in African aviation).",
+        "passage": "For most Africans, flying is like a fairy tale — attractive to imagine but out of reach in real life. The continent is home to more than 1.4 billion people, yet only a very small share of them travel by air with any regularity. A mix of protectionist rules, weak infrastructure and high costs has turned air travel into a privilege for a wealthy few.\n\nFlights within Africa are among the most expensive in the world. A return ticket between two major African cities, such as Lagos and Nairobi, can cost more than a flight from either city to Europe. The high prices stem from fuel surcharges, heavy airport taxes and, above all, a lack of competition. For decades, many governments have kept foreign airlines off their domestic and regional routes. The aim was to protect national carriers; the result was the opposite. Sheltered from rivals, many state airlines stayed small and loss-making, routes remained few, and fares stayed high. Critics call this a 'fortress mentality' — the belief that a market is safest when it is closed to outsiders.\n\nThe consequences can be strange. It is not unusual for a passenger to fly through Paris, Istanbul or Dubai simply to reach a neighbouring African country, because no direct flight exists. Such journeys waste time and money, and they show how poorly the continent is connected to itself. Business travellers lose days on trips that should take hours, and small exporters of fresh goods such as flowers or fish cannot count on quick regional cargo links. Tourism suffers too: visitors who might combine two neighbouring countries in one holiday often give up because the connection is too slow or too costly.\n\nReform has been promised more than once. In 1999 African governments adopted the Yamoussoukro Decision, which aimed to open the continent's skies to competition, and in 2018 the Single African Air Transport Market (SAATM) was launched to carry that aim forward. Progress, however, has been slow. Some governments fear that their national airline, often treated as a symbol of national pride, would collapse if it had to face stronger foreign rivals. Many countries signed the agreements; far fewer have actually put them into practice.\n\nThe cost of delay is high. Without open skies, real competition cannot develop. Without competition, fares stay high. And without affordable flights, trade, tourism and regional integration all suffer. Air links do not only move people; they also move goods, investment and ideas, and they help small economies join larger markets.\n\nThe lesson is simple. African aviation has never truly got off the ground, and it will not do so while governments put control ahead of connection. Leaders need to cooperate across borders, remove unnecessary restrictions and make flying affordable for ordinary citizens. Unless such bold reforms are carried out, air travel in Africa will remain a fairy tale — enjoyed by a few and denied to the many.",
+        "prompt": "What does the phrase 'got off the ground' mean as used in the passage?",
+        "options": [
+          "Gained attention but quickly faded away",
+          "Failed to start because of a lack of money",
+          "Achieved long-term success after an early failure",
+          "Stayed stuck at the planning stage for ever",
+          "Began or took off successfully"
+        ],
+        "answer": "E",
+        "explanation": "'Get off the ground' is an idiom meaning to start successfully. The author says African aviation has 'never truly got off the ground' — never really taken off.",
+        "steps": [
+          "Idiom: get off the ground = begin successfully (like a plane taking off).",
+          "The passage uses it in the negative: has never truly got off the ground.",
+          "The question asks for the meaning of the phrase itself → E."
+        ],
+        "shortcut": "Answer the meaning of the phrase, not of the whole negative sentence.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-advanced-rc-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); passage rewritten on the reported theme (high cost and protectionism in African aviation).",
+        "passage": "For most Africans, flying is like a fairy tale — attractive to imagine but out of reach in real life. The continent is home to more than 1.4 billion people, yet only a very small share of them travel by air with any regularity. A mix of protectionist rules, weak infrastructure and high costs has turned air travel into a privilege for a wealthy few.\n\nFlights within Africa are among the most expensive in the world. A return ticket between two major African cities, such as Lagos and Nairobi, can cost more than a flight from either city to Europe. The high prices stem from fuel surcharges, heavy airport taxes and, above all, a lack of competition. For decades, many governments have kept foreign airlines off their domestic and regional routes. The aim was to protect national carriers; the result was the opposite. Sheltered from rivals, many state airlines stayed small and loss-making, routes remained few, and fares stayed high. Critics call this a 'fortress mentality' — the belief that a market is safest when it is closed to outsiders.\n\nThe consequences can be strange. It is not unusual for a passenger to fly through Paris, Istanbul or Dubai simply to reach a neighbouring African country, because no direct flight exists. Such journeys waste time and money, and they show how poorly the continent is connected to itself. Business travellers lose days on trips that should take hours, and small exporters of fresh goods such as flowers or fish cannot count on quick regional cargo links. Tourism suffers too: visitors who might combine two neighbouring countries in one holiday often give up because the connection is too slow or too costly.\n\nReform has been promised more than once. In 1999 African governments adopted the Yamoussoukro Decision, which aimed to open the continent's skies to competition, and in 2018 the Single African Air Transport Market (SAATM) was launched to carry that aim forward. Progress, however, has been slow. Some governments fear that their national airline, often treated as a symbol of national pride, would collapse if it had to face stronger foreign rivals. Many countries signed the agreements; far fewer have actually put them into practice.\n\nThe cost of delay is high. Without open skies, real competition cannot develop. Without competition, fares stay high. And without affordable flights, trade, tourism and regional integration all suffer. Air links do not only move people; they also move goods, investment and ideas, and they help small economies join larger markets.\n\nThe lesson is simple. African aviation has never truly got off the ground, and it will not do so while governments put control ahead of connection. Leaders need to cooperate across borders, remove unnecessary restrictions and make flying affordable for ordinary citizens. Unless such bold reforms are carried out, air travel in Africa will remain a fairy tale — enjoyed by a few and denied to the many.",
+        "prompt": "Which of the following statements is/are correct according to the passage?\n(I) The Yamoussoukro Decision was meant to open African skies to competition.\n(II) SAATM has been put into practice by every African country.\n(III) Air links within Africa remain limited partly because of high costs and weak competition.",
+        "options": [
+          "Only (I)",
+          "Both (I) and (III)",
+          "Only (II)",
+          "All (I), (II) and (III)",
+          "Both (II) and (III)"
+        ],
+        "answer": "B",
+        "explanation": "(I) is stated in para 4 and (III) follows from paras 2 and 3. (II) is false: 'far fewer have actually put them into practice'.",
+        "steps": [
+          "(I): 'aimed to open the continent's skies to competition' ✔",
+          "(II): 'Many countries signed … far fewer have actually put them into practice' ✘",
+          "(III): high prices, lack of competition, few routes ✔",
+          "Answer: (I) and (III)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-advanced-rc-05",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); passage rewritten on the reported theme (high cost and protectionism in African aviation).",
+        "passage": "For most Africans, flying is like a fairy tale — attractive to imagine but out of reach in real life. The continent is home to more than 1.4 billion people, yet only a very small share of them travel by air with any regularity. A mix of protectionist rules, weak infrastructure and high costs has turned air travel into a privilege for a wealthy few.\n\nFlights within Africa are among the most expensive in the world. A return ticket between two major African cities, such as Lagos and Nairobi, can cost more than a flight from either city to Europe. The high prices stem from fuel surcharges, heavy airport taxes and, above all, a lack of competition. For decades, many governments have kept foreign airlines off their domestic and regional routes. The aim was to protect national carriers; the result was the opposite. Sheltered from rivals, many state airlines stayed small and loss-making, routes remained few, and fares stayed high. Critics call this a 'fortress mentality' — the belief that a market is safest when it is closed to outsiders.\n\nThe consequences can be strange. It is not unusual for a passenger to fly through Paris, Istanbul or Dubai simply to reach a neighbouring African country, because no direct flight exists. Such journeys waste time and money, and they show how poorly the continent is connected to itself. Business travellers lose days on trips that should take hours, and small exporters of fresh goods such as flowers or fish cannot count on quick regional cargo links. Tourism suffers too: visitors who might combine two neighbouring countries in one holiday often give up because the connection is too slow or too costly.\n\nReform has been promised more than once. In 1999 African governments adopted the Yamoussoukro Decision, which aimed to open the continent's skies to competition, and in 2018 the Single African Air Transport Market (SAATM) was launched to carry that aim forward. Progress, however, has been slow. Some governments fear that their national airline, often treated as a symbol of national pride, would collapse if it had to face stronger foreign rivals. Many countries signed the agreements; far fewer have actually put them into practice.\n\nThe cost of delay is high. Without open skies, real competition cannot develop. Without competition, fares stay high. And without affordable flights, trade, tourism and regional integration all suffer. Air links do not only move people; they also move goods, investment and ideas, and they help small economies join larger markets.\n\nThe lesson is simple. African aviation has never truly got off the ground, and it will not do so while governments put control ahead of connection. Leaders need to cooperate across borders, remove unnecessary restrictions and make flying affordable for ordinary citizens. Unless such bold reforms are carried out, air travel in Africa will remain a fairy tale — enjoyed by a few and denied to the many.",
+        "prompt": "According to the passage, what has been the main result of keeping foreign airlines off routes within Africa?",
+        "options": [
+          "Better safety and more aviation jobs at home",
+          "Rapid growth of airport infrastructure",
+          "Cheap flights for most domestic passengers",
+          "Weaker competition, higher fares and poor connectivity",
+          "Strong global partnerships for national carriers"
+        ],
+        "answer": "D",
+        "explanation": "Para 2 says the protection 'produced the opposite' of its aim: airlines stayed small, routes remained few and fares stayed high.",
+        "steps": [
+          "Find 'The aim was to protect national carriers; the result was the opposite.'",
+          "Results listed: small loss-making airlines, few routes, high fares.",
+          "D sums these up ✔"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-advanced-rc-06",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November); passage rewritten on the reported theme (Japan's ageing population).",
+        "passage": "Japan is facing a demographic challenge that few countries have ever seen. It is one of the oldest societies on earth: roughly three in ten Japanese are over 65, and more than one in ten are over 80. Birth rates have been falling for decades, so each new generation is smaller than the one before it. Together, these two trends are placing heavy pressure on the government's finances and on the wider economy. Official projections suggest that the population, now about 125 million, could fall below 100 million within a few decades, and that close to 40 per cent of citizens could then be over 65.\n\nThe government has responded with a burst of policy activity. One strand aims to keep more people in work for longer. Older citizens are being encouraged to remain in the workforce, and women are being offered incentives — better childcare, more flexible jobs — to participate more actively in the job market. Another strand relies on technology. Robots and automated systems are increasingly used to fill gaps in eldercare and manufacturing, jobs that once depended on a large supply of young workers. Some care homes now use powered suits that help staff lift patients, and many factories run with far fewer people than before.\n\nEven so, the problem is far from solved. Spending on health care and pensions already takes up close to a third of public expenditure, and as the number of elderly people grows, so do medical bills. Keeping the pension system afloat is becoming harder every year. By around 2050, Japan may have almost one retiree for every person of working age — a stark contrast to the 1970s, when there were about four workers for every retiree. The government is also trying to lift the birth rate through childcare subsidies, longer parental leave and support for families. Yet many couples still prefer small families, and money alone has not changed that preference.\n\nCulture adds another obstacle. Japan has long been cautious about immigration, which limits how quickly foreign workers can fill the gaps left by a shrinking workforce. Reforms have been discussed and some have been introduced, but large-scale change would mean overcoming deep-rooted social resistance. The number of foreign residents has grown in recent years, yet it remains small compared with most other rich countries.\n\nJapan's response shows determination, but no single measure will be enough. The country will need a combination of policies and a gradual shift in social attitudes; trends that took decades to form cannot be reversed in a single budget. Its experience is being watched closely, because many other nations, in Europe as well as East Asia, are heading towards the same demographic future. What Japan learns in the coming decades may become a guide for them all.",
+        "prompt": "Choose the word most similar in meaning to 'stark' as used in the passage ('a stark contrast to the 1970s').",
+        "options": [
+          "Sharp",
+          "Bright",
+          "Subtle",
+          "Faint",
+          "Modest"
+        ],
+        "answer": "A",
+        "explanation": "A 'stark contrast' is a very clear, sharp difference — one retiree per worker now versus four workers per retiree then.",
+        "steps": [
+          "Compare the numbers: ~1 : 1 now vs 4 : 1 in the 1970s → a huge difference.",
+          "stark = sharp, very obvious ✔",
+          "subtle, faint, modest mean small or slight — the opposite."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-advanced-rc-07",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November); passage rewritten on the reported theme (Japan's ageing population).",
+        "passage": "Japan is facing a demographic challenge that few countries have ever seen. It is one of the oldest societies on earth: roughly three in ten Japanese are over 65, and more than one in ten are over 80. Birth rates have been falling for decades, so each new generation is smaller than the one before it. Together, these two trends are placing heavy pressure on the government's finances and on the wider economy. Official projections suggest that the population, now about 125 million, could fall below 100 million within a few decades, and that close to 40 per cent of citizens could then be over 65.\n\nThe government has responded with a burst of policy activity. One strand aims to keep more people in work for longer. Older citizens are being encouraged to remain in the workforce, and women are being offered incentives — better childcare, more flexible jobs — to participate more actively in the job market. Another strand relies on technology. Robots and automated systems are increasingly used to fill gaps in eldercare and manufacturing, jobs that once depended on a large supply of young workers. Some care homes now use powered suits that help staff lift patients, and many factories run with far fewer people than before.\n\nEven so, the problem is far from solved. Spending on health care and pensions already takes up close to a third of public expenditure, and as the number of elderly people grows, so do medical bills. Keeping the pension system afloat is becoming harder every year. By around 2050, Japan may have almost one retiree for every person of working age — a stark contrast to the 1970s, when there were about four workers for every retiree. The government is also trying to lift the birth rate through childcare subsidies, longer parental leave and support for families. Yet many couples still prefer small families, and money alone has not changed that preference.\n\nCulture adds another obstacle. Japan has long been cautious about immigration, which limits how quickly foreign workers can fill the gaps left by a shrinking workforce. Reforms have been discussed and some have been introduced, but large-scale change would mean overcoming deep-rooted social resistance. The number of foreign residents has grown in recent years, yet it remains small compared with most other rich countries.\n\nJapan's response shows determination, but no single measure will be enough. The country will need a combination of policies and a gradual shift in social attitudes; trends that took decades to form cannot be reversed in a single budget. Its experience is being watched closely, because many other nations, in Europe as well as East Asia, are heading towards the same demographic future. What Japan learns in the coming decades may become a guide for them all.",
+        "prompt": "Which of the following are described in the passage as challenges for Japan's pension and welfare system?\n(I) A rising number of retirees for each working-age person.\n(II) A lack of technology to manage pension funds.\n(III) Growing medical costs as the elderly population increases.",
+        "options": [
+          "Only (I)",
+          "Both (I) and (II)",
+          "Only (II)",
+          "Both (I) and (III)",
+          "All (I), (II) and (III)"
+        ],
+        "answer": "D",
+        "explanation": "Para 3 mentions almost one retiree per worker (I) and medical bills rising with the elderly population (III). Nothing is said about a lack of technology for pension funds (II).",
+        "steps": [
+          "(I): 'almost one retiree for every person of working age' ✔",
+          "(II): technology is mentioned only for eldercare and factories, not pension funds ✘",
+          "(III): 'as the number of elderly people grows, so do medical bills' ✔",
+          "Answer: (I) and (III)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-advanced-rc-08",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November); passage rewritten on the reported theme (Japan's ageing population).",
+        "passage": "Japan is facing a demographic challenge that few countries have ever seen. It is one of the oldest societies on earth: roughly three in ten Japanese are over 65, and more than one in ten are over 80. Birth rates have been falling for decades, so each new generation is smaller than the one before it. Together, these two trends are placing heavy pressure on the government's finances and on the wider economy. Official projections suggest that the population, now about 125 million, could fall below 100 million within a few decades, and that close to 40 per cent of citizens could then be over 65.\n\nThe government has responded with a burst of policy activity. One strand aims to keep more people in work for longer. Older citizens are being encouraged to remain in the workforce, and women are being offered incentives — better childcare, more flexible jobs — to participate more actively in the job market. Another strand relies on technology. Robots and automated systems are increasingly used to fill gaps in eldercare and manufacturing, jobs that once depended on a large supply of young workers. Some care homes now use powered suits that help staff lift patients, and many factories run with far fewer people than before.\n\nEven so, the problem is far from solved. Spending on health care and pensions already takes up close to a third of public expenditure, and as the number of elderly people grows, so do medical bills. Keeping the pension system afloat is becoming harder every year. By around 2050, Japan may have almost one retiree for every person of working age — a stark contrast to the 1970s, when there were about four workers for every retiree. The government is also trying to lift the birth rate through childcare subsidies, longer parental leave and support for families. Yet many couples still prefer small families, and money alone has not changed that preference.\n\nCulture adds another obstacle. Japan has long been cautious about immigration, which limits how quickly foreign workers can fill the gaps left by a shrinking workforce. Reforms have been discussed and some have been introduced, but large-scale change would mean overcoming deep-rooted social resistance. The number of foreign residents has grown in recent years, yet it remains small compared with most other rich countries.\n\nJapan's response shows determination, but no single measure will be enough. The country will need a combination of policies and a gradual shift in social attitudes; trends that took decades to form cannot be reversed in a single budget. Its experience is being watched closely, because many other nations, in Europe as well as East Asia, are heading towards the same demographic future. What Japan learns in the coming decades may become a guide for them all.",
+        "prompt": "What does the passage suggest about the role of the past in Japan's present situation?",
+        "options": [
+          "Past immigration policies are the main reason for the rising share of elderly people.",
+          "Decades of falling birth rates have added to today's ageing and shrinking population.",
+          "Japan's past focus on industry kept its population stable.",
+          "The ageing trend has no link to the past and is completely new.",
+          "Rising birth rates in the past delayed the crisis until now."
+        ],
+        "answer": "B",
+        "explanation": "Para 1 says 'Birth rates have been falling for decades, so each new generation is smaller'. The long decline in births has built up into today's crisis.",
+        "steps": [
+          "Look for time words about the past: 'for decades'.",
+          "Falling births → smaller generations → older, shrinking population.",
+          "A overstates immigration (it only limits the fix) ✘; E contradicts 'falling' ✘",
+          "B ✔"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-advanced-rc-09",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November); passage rewritten on the reported theme (Japan's ageing population).",
+        "passage": "Japan is facing a demographic challenge that few countries have ever seen. It is one of the oldest societies on earth: roughly three in ten Japanese are over 65, and more than one in ten are over 80. Birth rates have been falling for decades, so each new generation is smaller than the one before it. Together, these two trends are placing heavy pressure on the government's finances and on the wider economy. Official projections suggest that the population, now about 125 million, could fall below 100 million within a few decades, and that close to 40 per cent of citizens could then be over 65.\n\nThe government has responded with a burst of policy activity. One strand aims to keep more people in work for longer. Older citizens are being encouraged to remain in the workforce, and women are being offered incentives — better childcare, more flexible jobs — to participate more actively in the job market. Another strand relies on technology. Robots and automated systems are increasingly used to fill gaps in eldercare and manufacturing, jobs that once depended on a large supply of young workers. Some care homes now use powered suits that help staff lift patients, and many factories run with far fewer people than before.\n\nEven so, the problem is far from solved. Spending on health care and pensions already takes up close to a third of public expenditure, and as the number of elderly people grows, so do medical bills. Keeping the pension system afloat is becoming harder every year. By around 2050, Japan may have almost one retiree for every person of working age — a stark contrast to the 1970s, when there were about four workers for every retiree. The government is also trying to lift the birth rate through childcare subsidies, longer parental leave and support for families. Yet many couples still prefer small families, and money alone has not changed that preference.\n\nCulture adds another obstacle. Japan has long been cautious about immigration, which limits how quickly foreign workers can fill the gaps left by a shrinking workforce. Reforms have been discussed and some have been introduced, but large-scale change would mean overcoming deep-rooted social resistance. The number of foreign residents has grown in recent years, yet it remains small compared with most other rich countries.\n\nJapan's response shows determination, but no single measure will be enough. The country will need a combination of policies and a gradual shift in social attitudes; trends that took decades to form cannot be reversed in a single budget. Its experience is being watched closely, because many other nations, in Europe as well as East Asia, are heading towards the same demographic future. What Japan learns in the coming decades may become a guide for them all.",
+        "prompt": "Which of the following correctly lists the strategies Japan is using, according to the passage?",
+        "options": [
+          "Cutting pensions in half and closing hospitals",
+          "Opening its borders fully to unlimited immigration",
+          "Keeping older people and women in work, using robots, and supporting families to raise the birth rate",
+          "Banning automation to protect jobs for young workers",
+          "Raising the retirement age to 80 for everyone"
+        ],
+        "answer": "C",
+        "explanation": "Paras 2 and 3 describe exactly these steps: encouraging older people and women to work, using robots in care and factories, and childcare subsidies and parental leave.",
+        "steps": [
+          "Para 2: older citizens and women in work; robots in eldercare and manufacturing.",
+          "Para 3: childcare subsidies, parental leave, family support.",
+          "B contradicts para 4 (Japan is cautious on immigration) ✘",
+          "C ✔"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-advanced-rc-10",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November); reported as a word-interchange question inside the RC passage; sentence rewritten.",
+        "passage": "Japan is facing a demographic challenge that few countries have ever seen. It is one of the oldest societies on earth: roughly three in ten Japanese are over 65, and more than one in ten are over 80. Birth rates have been falling for decades, so each new generation is smaller than the one before it. Together, these two trends are placing heavy pressure on the government's finances and on the wider economy. Official projections suggest that the population, now about 125 million, could fall below 100 million within a few decades, and that close to 40 per cent of citizens could then be over 65.\n\nThe government has responded with a burst of policy activity. One strand aims to keep more people in work for longer. Older citizens are being encouraged to remain in the workforce, and women are being offered incentives — better childcare, more flexible jobs — to participate more actively in the job market. Another strand relies on technology. Robots and automated systems are increasingly used to fill gaps in eldercare and manufacturing, jobs that once depended on a large supply of young workers. Some care homes now use powered suits that help staff lift patients, and many factories run with far fewer people than before.\n\nEven so, the problem is far from solved. Spending on health care and pensions already takes up close to a third of public expenditure, and as the number of elderly people grows, so do medical bills. Keeping the pension system afloat is becoming harder every year. By around 2050, Japan may have almost one retiree for every person of working age — a stark contrast to the 1970s, when there were about four workers for every retiree. The government is also trying to lift the birth rate through childcare subsidies, longer parental leave and support for families. Yet many couples still prefer small families, and money alone has not changed that preference.\n\nCulture adds another obstacle. Japan has long been cautious about immigration, which limits how quickly foreign workers can fill the gaps left by a shrinking workforce. Reforms have been discussed and some have been introduced, but large-scale change would mean overcoming deep-rooted social resistance. The number of foreign residents has grown in recent years, yet it remains small compared with most other rich countries.\n\nJapan's response shows determination, but no single measure will be enough. The country will need a combination of policies and a gradual shift in social attitudes; trends that took decades to form cannot be reversed in a single budget. Its experience is being watched closely, because many other nations, in Europe as well as East Asia, are heading towards the same demographic future. What Japan learns in the coming decades may become a guide for them all.",
+        "prompt": "The following sentence is a jumbled version of a line from the passage. Which words must be interchanged to make it correct?\n\nKey strategies include PROVIDING (A) older citizens to PARTICIPATE (B) in the workforce and ENCOURAGING (C) incentives for women to REMAIN (D) more actively in the job market.",
+        "options": [
+          "Only A–C",
+          "Only A–B",
+          "Only B–D",
+          "Both A–C and B–D",
+          "Both A–D and B–C"
+        ],
+        "answer": "D",
+        "explanation": "Correct: 'ENCOURAGING older citizens to REMAIN in the workforce and PROVIDING incentives for women to PARTICIPATE more actively in the job market.' Swap A–C and B–D.",
+        "steps": [
+          "You 'provide incentives', not 'provide citizens to …' → swap A and C.",
+          "People 'remain in the workforce' and 'participate more actively' → swap B and D.",
+          "Both swaps are needed."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "sentence-connectors": [
+      {
+        "id": "pyq-sentence-connectors-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November); sentences rephrased; connector list adjusted so that only one pair fits.",
+        "prompt": "Three parts of a sentence are given. Choose the connectors that best link (A)–(B) and (B)–(C) respectively.\n\n(A) The students worked hard on their group project, researching widely and writing a detailed report.\n(B) they faced many problems, such as clashing timetables and limited resources.\n(C) they submitted their work on time and impressed their professor.\n\n(i) although  (ii) while  (iii) yet  (iv) which",
+        "options": [
+          "ii, iv",
+          "i, iii",
+          "i, ii",
+          "iii, iv",
+          "iv, iii"
+        ],
+        "answer": "B",
+        "explanation": "'… a detailed report, although they faced many problems …, yet they submitted their work on time.' 'Although … yet' is the standard contrast pair.",
+        "steps": [
+          "(A)–(B): hard work despite problems → contrast → 'although'.",
+          "(B)–(C): problems, but still on time → 'yet'.",
+          "'which' cannot start a full clause with its own subject 'they' ✘",
+          "Answer: i, iii."
+        ],
+        "shortcut": "'Although/Though … yet' is a correct pair; 'although … but' is not.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-sentence-connectors-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November); sentences rephrased; the reported key did not fit, so the answer was re-derived and options adjusted so that only one pair fits.",
+        "prompt": "Three parts of a sentence are given. Choose the connectors that best link (A)–(B) and (B)–(C) respectively.\n\n(A) The company launched a new product line for younger buyers,\n(B) the early market response was mixed,\n(C) the sales team decided to step up its promotional campaigns.\n\n(i) because  (ii) despite  (iii) and therefore  (iv) but",
+        "options": [
+          "i, iii",
+          "ii, iii",
+          "iv, iii",
+          "i, iv",
+          "ii, iv"
+        ],
+        "answer": "C",
+        "explanation": "'The company launched a new product line, but the early response was mixed, and therefore the sales team stepped up its campaigns.' Launch vs mixed response = contrast; mixed response → more promotion = result.",
+        "steps": [
+          "(A)–(B): a launch, then a disappointing response → contrast → 'but'.",
+          "'despite' cannot be followed by a full clause ('the response was mixed') ✘",
+          "(B)–(C): mixed response causes more promotion → 'and therefore'.",
+          "Answer: iv, iii."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-sentence-connectors-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November); sentences rephrased; the reported key was disputable, so the parts and options were adjusted so that only one pair fits.",
+        "prompt": "Three parts of a sentence are given. Choose the connectors that best link (A)–(B) and (B)–(C) respectively.\n\n(A) The team had almost finished the presentation\n(B) they noticed a serious error in the figures,\n(C) they corrected it and still finished on time.\n\n(i) when  (ii) because  (iii) but  (iv) so that",
+        "options": [
+          "i, iii",
+          "ii, iv",
+          "iii, ii",
+          "iv, i",
+          "ii, iii"
+        ],
+        "answer": "A",
+        "explanation": "'The team had almost finished the presentation when they noticed a serious error, but they corrected it and still finished on time.' 'Had almost … when' marks a sudden event; 'but' shows they overcame it.",
+        "steps": [
+          "(A)–(B): 'had almost finished … when' — something happened at that moment → 'when'.",
+          "'because' and 'so that' give no sensible cause or purpose here ✘",
+          "(B)–(C): an error, yet they recovered → contrast → 'but'.",
+          "Answer: i, iii."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-sentence-connectors-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); sentences rephrased, same connector pattern.",
+        "prompt": "Column I and Column II contain sentence parts. Choose the pair that, joined with the connector given in brackets, forms a correct and meaningful sentence.\n\nColumn I\n(A) The auditorium went completely silent,\n(B) The notice was printed in large letters,\n(C) Meera read the rules once more,\n\nColumn II\n(D) ___ the train would leave before sunrise.\n(E) ___ even people at the back could read it.\n(F) ___ everyone could hear the speaker clearly.",
+        "options": [
+          "B–F (so)",
+          "C–E (therefore)",
+          "A–F (so that)",
+          "B–D (within); A–F (for)",
+          "B–E (but)"
+        ],
+        "answer": "C",
+        "explanation": "'The auditorium went completely silent, so that everyone could hear the speaker clearly.' Silence allows clear hearing — 'so that' shows the purpose/result.",
+        "steps": [
+          "A (silence) + F (hear the speaker) belong together.",
+          "Connector for purpose/result: 'so that' ✔",
+          "B–F mixes printed letters with hearing ✘; B–E with 'but' gives a false contrast ✘",
+          "Answer: A–F (so that)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-sentence-connectors-05",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); sentences rephrased, same connector pattern.",
+        "prompt": "Column I and Column II contain sentence parts. Choose the option in which every pair, joined with the connector given in brackets, forms a correct and meaningful sentence.\n\nColumn I\n(A) The bell rang twice,\n(B) Neha carried an extra pen,\n(C) The notice was put up at the gate,\n\nColumn II\n(D) ___ the exam would begin in five minutes.\n(E) ___ visitors could read it before entering.\n(F) ___ her first pen stopped working.",
+        "options": [
+          "A–D (in which)",
+          "C–E (so that); B–F (in case)",
+          "A–F (as a result)",
+          "B–D (hence); A–F (for)",
+          "B–E (lest)"
+        ],
+        "answer": "B",
+        "explanation": "'The notice was put up at the gate so that visitors could read it' (purpose) and 'Neha carried an extra pen in case her first pen stopped working' (precaution). Both pairs are correct.",
+        "steps": [
+          "C + E: purpose of putting up a notice → 'so that' ✔",
+          "B + F: carrying a spare as a precaution → 'in case' ✔",
+          "A–D with 'in which' is ungrammatical ✘; A–F with 'as a result' is illogical ✘",
+          "Answer: option B."
+        ],
+        "shortcut": "'In case' = as a precaution against something that may happen.",
+        "difficulty": "medium"
+      }
+    ],
+    "phrase-replacement": [
+      {
+        "id": "pyq-phrase-replacement-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November); sentence rephrased, same pattern of errors.",
+        "prompt": "In the sentence below, two phrases are given in [brackets]. Which of the pairs (i), (ii) and (iii) can replace them to make the sentence grammatically and contextually correct?\n\nThe unexpected delay [on releasing] the much-awaited film [had left] fans disappointed but eager to watch it once it is released.\n\n(i) delay in releasing / left fans\n(ii) delay in releasing / has left fans\n(iii) delay releasing / had left fans",
+        "options": [
+          "Both (i) and (ii)",
+          "Only (iii)",
+          "Both (ii) and (iii)",
+          "Only (ii)",
+          "All (i), (ii) and (iii)"
+        ],
+        "answer": "A",
+        "explanation": "We say 'a delay in releasing'. The second half talks about the present ('once it is released'), so 'left' or 'has left' work, but 'had left' (past perfect) does not. (iii) also drops 'in'.",
+        "steps": [
+          "Preposition: 'delay in doing something' → 'on releasing' and plain 'releasing' are wrong.",
+          "Tense: 'once it is released' is present → 'has left' or simple 'left', not 'had left'.",
+          "(i) ✔ (ii) ✔ (iii) ✘",
+          "Answer: Both (i) and (ii)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-phrase-replacement-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November); sentence rephrased. In the reported sentence the given phrases were arguably correct; they were changed so that exactly one option is defensible.",
+        "prompt": "In the sentence below, two phrases are given in [brackets]. Which of the pairs (i), (ii) and (iii) can replace them to make the sentence grammatically and contextually correct?\n\nThe detailed [analysis about] market trends by the research team [have provided] useful insights, helping investors make sensible decisions.\n\n(i) analysis about / has provided\n(ii) analysis of / have provided\n(iii) analysis of / has provided",
+        "options": [
+          "Both (i) and (iii)",
+          "Only (ii)",
+          "Both (ii) and (iii)",
+          "Only (iii)",
+          "All (i), (ii) and (iii)"
+        ],
+        "answer": "D",
+        "explanation": "We say 'an analysis of' something. The subject is 'the analysis' (singular), so the verb is 'has provided'. Only (iii) gets both right.",
+        "steps": [
+          "Preposition: analysis OF trends → (i) is wrong.",
+          "Subject: 'The detailed analysis' (singular) → 'has provided' → (ii) is wrong.",
+          "(iii) 'analysis of / has provided' ✔"
+        ],
+        "shortcut": "Find the real subject — ignore the 'of …' and 'by …' phrases between subject and verb.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-phrase-replacement-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November); sentence rephrased, same pattern of errors.",
+        "prompt": "In the sentence below, two phrases are given in [brackets]. Which of the pairs (i), (ii) and (iii) can replace them to make the sentence grammatically and contextually correct?\n\nThe [professor's detailed lecture of] ancient trade routes [emphasised on the importance of] understanding local cultures, a lesson that is still useful today.\n\n(i) professor's detailed lecture of / emphasised the importance of\n(ii) professor's detailed lecture on / has emphasised the importance of\n(iii) professor's detailed lecture on / emphasised the importance of",
+        "options": [
+          "Both (i) and (ii)",
+          "Only (iii)",
+          "Both (ii) and (iii)",
+          "Only (i)",
+          "All (i), (ii) and (iii)"
+        ],
+        "answer": "C",
+        "explanation": "A lecture is ON a topic, not 'of' it. 'Emphasise' takes a direct object — no 'on'. Both 'emphasised' and 'has emphasised' are acceptable, so (ii) and (iii) work.",
+        "steps": [
+          "'lecture on a topic' → (i) is wrong.",
+          "'emphasise the importance' (no 'on') — both (ii) and (iii) drop 'on' ✔",
+          "Simple past or present perfect are both fine here.",
+          "Answer: (ii) and (iii)."
+        ],
+        "shortcut": "emphasise / stress / discuss take no preposition; 'emphasis on' (noun) does.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-phrase-replacement-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October) (phrase replacement inside a passage on study technology); sentence rewritten as a stand-alone item.",
+        "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nLearning apps have changed how students study by expanding course libraries online and [with instant help in use] at their fingertips.",
+        "options": [
+          "with round-the-clock tools in use",
+          "by putting instant, reliable help",
+          "in the new digital climate",
+          "No replacement required",
+          "alongside changing classroom rules"
+        ],
+        "answer": "B",
+        "explanation": "The sentence lists two ways: 'by expanding …' and 'by putting instant, reliable help at their fingertips'. Both must use 'by + -ing' (parallel structure), and 'at their fingertips' needs something placed there.",
+        "steps": [
+          "First method: 'by expanding course libraries online'.",
+          "The second method joined by 'and' must match: 'by + -ing'.",
+          "'by putting instant, reliable help at their fingertips' ✔",
+          "The other options break the parallel or the meaning."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-phrase-replacement-05",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October) (phrase replacement inside a passage on study technology); sentence rewritten as a stand-alone item.",
+        "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nWith online doubt-clearing tools, [clarities long resolved] for the next class are now cleared in minutes.",
+        "options": [
+          "schedules that used to slip",
+          "messages that often delayed replies",
+          "doubts that once waited",
+          "forms that remained pending",
+          "No replacement required"
+        ],
+        "answer": "C",
+        "explanation": "Things that are 'cleared in minutes' with doubt-clearing tools are doubts — which earlier had to wait for the next class. 'Clarities long resolved' makes no sense.",
+        "steps": [
+          "What does a doubt-clearing tool clear? Doubts.",
+          "'… for the next class' → they used to wait till the next class.",
+          "'doubts that once waited for the next class are now cleared in minutes' ✔"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-phrase-replacement-06",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October) (phrase replacement inside a passage on study technology); sentence rewritten as a stand-alone item.",
+        "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nSmart use of study apps matters. Therefore, [every app dictates], compare different explanations and practise solving problems without hints.",
+        "options": [
+          "learners must depend on hints,",
+          "one should copy model answers,",
+          "teachers will complete all tasks,",
+          "students should verify sources,",
+          "No replacement required"
+        ],
+        "answer": "D",
+        "explanation": "The sentence gives advice for smart use: verify sources, compare explanations, practise without hints. 'Students should verify sources' fits the list and the subject for 'compare' and 'practise'.",
+        "steps": [
+          "The sentence is a list of good study habits.",
+          "It needs a subject + advice verb: 'students should verify sources, compare …, and practise …'.",
+          "A ('depend on hints') contradicts 'without hints' ✘; B and C are bad advice or irrelevant ✘",
+          "Answer: D."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-phrase-replacement-07",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1); sentence rephrased, same phrasal verb.",
+        "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nThe national hockey team is set to [bear down] the regional trophy for the first time.",
+        "options": [
+          "bear up",
+          "bear out",
+          "bear with",
+          "bear away",
+          "No replacement required"
+        ],
+        "answer": "D",
+        "explanation": "'Bear away' (a prize or trophy) means to win and carry it off. 'Bear down' means to press or move towards something threateningly.",
+        "steps": [
+          "Meaning needed: win the trophy.",
+          "bear away = carry off / win ✔",
+          "bear up = cope; bear out = confirm; bear with = be patient with ✘"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "odd-sentence-out": [
+      {
+        "id": "pyq-odd-sentence-out-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); sentences rephrased on the same theme.",
+        "prompt": "Four of the following five sentences form a coherent paragraph. Identify the odd sentence that does NOT belong to it.\n\n(A) As cities spread into open land, many animals are losing their natural homes.\n(B) Noise from traffic and construction disturbs the calls and migration of birds.\n(C) Some city plans now include green corridors so that animals can move about safely.\n(D) Minimalist designs have become very popular in city apartments.\n(E) A few species, such as pigeons and monkeys, have learned to thrive in crowded areas.",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)",
+          "(D)",
+          "(E)"
+        ],
+        "answer": "D",
+        "explanation": "The paragraph is about how cities affect wildlife. (D) is about apartment design and says nothing about animals.",
+        "steps": [
+          "Find the common theme: cities and animals.",
+          "A habitat loss, B noise and birds, C green corridors, E animals adapting — all on theme.",
+          "D apartment design — off theme → odd one."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-odd-sentence-out-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); sentences rephrased on the same theme.",
+        "prompt": "Four of the following five sentences form a coherent paragraph. Identify the odd sentence that does NOT belong to it.\n\n(A) Fruits and vegetables give the body essential vitamins and minerals.\n(B) The heart pumps blood through arteries and veins to every part of the body.\n(C) Whole grains are rich in fibre and help digestion.\n(D) Choosing water over sugary drinks can help control weight.\n(E) Eating too much processed food raises the risk of diseases such as diabetes.",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)",
+          "(D)",
+          "(E)"
+        ],
+        "answer": "B",
+        "explanation": "Every other sentence is about food choices and health. (B) describes how blood circulates — biology, not diet.",
+        "steps": [
+          "Common theme: what we eat and drink, and its effect on health.",
+          "A, C, D, E are all diet choices.",
+          "B is about blood circulation → odd one."
+        ],
+        "shortcut": "Don't be fooled by shared words like 'body' — check the actual topic of each sentence.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-odd-sentence-out-03",
+        "exam": "IBPS Clerk",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS Clerk Mains 2025 (29 November, shift 1); sentences rephrased on the same theme.",
+        "prompt": "Four of the following five sentences form a coherent paragraph. Identify the odd sentence that does NOT belong to it.\n\n(A) Brothers and sisters often push one another to study harder.\n(B) A married couple can slowly turn into bitter rivals when each wants to win every argument.\n(C) Healthy competition between siblings can build confidence.\n(D) An elder sister can guide a younger brother through difficult times.\n(E) When one sibling succeeds, the others are often inspired to do better.",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)",
+          "(D)",
+          "(E)"
+        ],
+        "answer": "B",
+        "explanation": "The paragraph is about siblings supporting and motivating one another. (B) is about a husband and wife — a different relationship and a negative tone.",
+        "steps": [
+          "Common theme: siblings.",
+          "A, C, D, E all mention brothers/sisters/siblings.",
+          "B talks about a married couple → odd one."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "match-the-columns": [
+      {
+        "id": "pyq-match-the-columns-01",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2022 (26 November); sentences rephrased, same blanks and words.",
+        "prompt": "Each sentence in Column I has a blank. Column II gives words that may fill them. Choose the option that fills the blanks correctly.\n\nColumn I\n(E) The country ______ saving lives and jobs by accepting short-term pain for long-term gain.\n(F) The lockdowns brought the already slowing world economy to a ______.\n(G) It was among the few ______ markets that received foreign equity inflows that year.\n\nColumn II\n(i) standstill\n(ii) focused in\n(iii) emerging",
+        "options": [
+          "G–(iii) and E–(ii)",
+          "F–(i) only",
+          "E–(ii), F–(i) and G–(iii)",
+          "F–(i) and G–(iii)",
+          "G–(iii) only"
+        ],
+        "answer": "D",
+        "explanation": "'brought … to a standstill' and 'emerging markets' are correct. 'Focused in' is wrong for E — it should be 'focused on'.",
+        "steps": [
+          "F: 'brought to a standstill' (= complete stop) ✔",
+          "G: 'emerging markets' (developing economies) ✔",
+          "E: 'focused in saving' ✘ — correct is 'focused on saving'.",
+          "Answer: F–(i) and G–(iii)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-match-the-columns-02",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2022 (26 November); sentences rephrased, same blanks and words.",
+        "prompt": "Each sentence in Column I has a blank. Column II gives words that may fill them. Choose the option that fills the blanks correctly.\n\nColumn I\n(E) The economic shock of the pandemic was ______ well by the commercial banks.\n(F) Macroeconomic stability ______ suggest that the economy is ready for the year ahead.\n(G) Dozens of start-ups ______ unicorn status in a single year.\n\nColumn II\n(i) indicators\n(ii) weathered\n(iii) achieved",
+        "options": [
+          "E–(ii), F–(i) and G–(iii)",
+          "G–(iii) only",
+          "E–(ii) only",
+          "F–(ii) and G–(iii)",
+          "E–(ii) and G–(ii) only"
+        ],
+        "answer": "A",
+        "explanation": "'The shock was weathered (survived) well', 'stability indicators suggest', and 'start-ups achieved unicorn status' — all three fit.",
+        "steps": [
+          "E: 'weather a shock' = come through it safely ✔",
+          "F: 'stability indicators suggest' — plural noun with plural verb ✔",
+          "G: 'achieved unicorn status' ✔",
+          "All three match."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-match-the-columns-03",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2022 (26 November); sentences rephrased, same blanks and words.",
+        "prompt": "Each sentence in Column I has a blank. Column II gives words that may fill them. Choose the option that fills the blanks correctly.\n\nColumn I\n(E) Our seas and coasts are great ______ of our economic self-reliance.\n(F) The government has ______ several rules that were hurting the ease of doing business.\n(G) Every sector of our economy is ______ at full capacity today.\n\nColumn II\n(i) engineering\n(ii) custodians\n(iii) abolished",
+        "options": [
+          "E–(i)",
+          "F–(iii) and G–(i)",
+          "E–(ii) and F–(iii)",
+          "G–(iii) only",
+          "None of these"
+        ],
+        "answer": "C",
+        "explanation": "'Seas are custodians (guardians) of self-reliance' and 'the government has abolished rules' fit. 'Every sector is engineering at full capacity' makes no sense — G stays unfilled.",
+        "steps": [
+          "E: custodians = guardians/protectors ✔",
+          "F: has abolished rules = removed them ✔",
+          "G: 'is engineering at full capacity' ✘ (we would need 'working/operating').",
+          "Answer: E–(ii) and F–(iii)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-match-the-columns-04",
+        "exam": "IBPS Clerk",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS Clerk Mains 2025 (29 November, shift 1); sentences rephrased, same pattern.",
+        "prompt": "Match the sentences in Column I with those in Column II so that both sentences in a pair are grammatically correct and mean the same.\n\nColumn I\n(A) It was cold and snowy outside, which made driving on the roads difficult.\n(B) The rental agreement contains a clause that lists the conditions under which the tenant may be evicted.\n(C) The company held training sessions to improve its employees' professional skills.\n\nColumn II\n(D) Driving on the roads became difficult because of the cold, snowy weather outside.\n(E) A clause setting out the conditions for the tenant's eviction is included in the rental agreement.\n(F) Training sessions were organised to help employees improve his professional skills.",
+        "options": [
+          "A–D only",
+          "B–E only",
+          "C–F only",
+          "A–D and B–E",
+          "B–E and C–F"
+        ],
+        "answer": "D",
+        "explanation": "A–D and B–E say the same thing and are both correct. F has an error: 'employees … his skills' should be 'their skills'.",
+        "steps": [
+          "A–D: same meaning, both correct ✔",
+          "B–E: same meaning, both correct ✔",
+          "C–F: F uses 'his' for plural 'employees' ✘",
+          "Answer: A–D and B–E."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-match-the-columns-05",
+        "exam": "IBPS Clerk",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS Clerk Mains 2025 (29 November, shift 1); sentences rephrased, same pattern.",
+        "prompt": "Match the sentences in Column I with those in Column II so that both sentences in a pair are grammatically correct and mean the same.\n\nColumn I\n(A) Rising inflation have hurt household budgets in many cities this year.\n(B) The manager went through the reports before approving the final timeline.\n(C) Clear communication help solve misunderstandings and builds stronger teams.\n\nColumn II\n(D) Household budgets in many cities have come under pressure this year because of rising inflation.\n(E) Before approving the final timeline, the manager reviewed the reports.\n(F) Misunderstandings are solved and stronger teams are built when communication is clear.",
+        "options": [
+          "A–D only",
+          "B–E only",
+          "C–F only",
+          "A–D and B–E",
+          "A–D and C–F"
+        ],
+        "answer": "B",
+        "explanation": "Only B–E is fully correct. A has 'inflation have' (should be 'has') and C has 'communication help' (should be 'helps'), so those pairs fail even though the meanings match.",
+        "steps": [
+          "A: singular 'inflation' needs 'has' ✘",
+          "B and E: same meaning, both correct ✔",
+          "C: singular 'communication' needs 'helps' ✘",
+          "Answer: B–E only."
+        ],
+        "shortcut": "In 'both correct and same meaning' questions, check grammar of BOTH sentences first.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-match-the-columns-06",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); sentences rephrased, same pattern.",
+        "prompt": "The parts in [brackets] in Column I may be wrong. Column II gives possible replacements. Choose the option that gives the correct combination.\n\nColumn I\n(A) Neither the price nor the charges [was discussed] in detail.\n(B) There [is few] evidence to support the new estimate.\n(C) Unless the fields [are complete], the form will not be accepted.\n\nColumn II\n(D) is little\n(E) were discussed\n(F) are not complete",
+        "options": [
+          "A — no replacement required",
+          "A–E only",
+          "A–E and B–D",
+          "B–D only",
+          "C–F"
+        ],
+        "answer": "C",
+        "explanation": "With 'neither … nor', the verb agrees with the nearer subject ('charges') → 'were discussed'. 'Evidence' is uncountable → 'little', not 'few'. C is already correct ('unless … not' would be a double negative).",
+        "steps": [
+          "A: nearer subject 'charges' (plural) → were discussed → A–E ✔",
+          "B: uncountable 'evidence' → 'is little' → B–D ✔",
+          "C: 'Unless the fields are complete' is correct; 'unless … are not' is wrong.",
+          "Answer: A–E and B–D."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-match-the-columns-07",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); sentences rephrased. In the reported item the replacement for A also changed 'often' to 'rarely'; here it keeps 'often' so the meaning is not altered.",
+        "prompt": "The parts in [brackets] in Column I may be wrong. Column II gives possible replacements. Choose the option that gives the correct combination.\n\nColumn I\n(A) She [often spend] money without checking her balance.\n(B) [She not only did] submit the claim, she also attached the bills.\n(C) [Had the token been] issued earlier, the queue would have moved faster.\n\nColumn II\n(D) often spends\n(E) The token had been\n(F) Not only did she",
+        "options": [
+          "A–D only",
+          "B–F and A–D",
+          "A–E and B–D",
+          "B–D only",
+          "C–E"
+        ],
+        "answer": "B",
+        "explanation": "A needs 'spends' (third person singular) → A–D. B needs inversion after 'Not only' at the start → 'Not only did she submit …' → B–F. C is already a correct inverted conditional.",
+        "steps": [
+          "A: 'She often spends' → A–D ✔",
+          "B: 'Not only did she submit …, she also …' → B–F ✔",
+          "C: 'Had the token been issued earlier, …' is correct; E would break it.",
+          "Answer: B–F and A–D."
+        ],
+        "shortcut": "Sentence starting with 'Not only / Never / Hardly' → auxiliary comes before the subject.",
+        "difficulty": "hard"
+      }
+    ],
+    "word-usage": [
+      {
+        "id": "pyq-word-usage-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); passage rephrased, same tested word and senses.",
+        "prompt": "Choose the ONE word that can fill ALL the blanks and make the passage correct and meaningful.\n\nThe ______ the bell rang, the committee began and asked Riya to ______ the meeting. What looked like a ______ error in the accounts soon became serious, and the chair gave each member only a ______ to speak.",
+        "options": [
+          "record",
+          "tiny",
+          "time",
+          "minute",
+          "hour"
+        ],
+        "answer": "D",
+        "explanation": "'The minute the bell rang' (= as soon as), 'to minute the meeting' (= write the minutes), 'a minute (= tiny) error', 'only a minute to speak'.",
+        "steps": [
+          "Blank 1: 'The minute …' = as soon as.",
+          "Blank 2: 'minute' as a verb = record the minutes.",
+          "Blank 3: 'minute' (my-NEWT) = very small.",
+          "Blank 4: 'a minute' = sixty seconds.",
+          "'record' and 'tiny' fit only one blank each."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-word-usage-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); passage rephrased, same tested word and senses.",
+        "prompt": "Choose the ONE word that can fill ALL the blanks and make the passage correct and meaningful.\n\nAt dawn the ______ was soft over the courtyard; the priest asked us to ______ the lamps; carrying only ______ bags, we climbed the steps; and the walls, painted a ______ green, calmed everyone.",
+        "options": [
+          "light",
+          "hope",
+          "heavy",
+          "sight",
+          "mist"
+        ],
+        "answer": "A",
+        "explanation": "'The light was soft', 'to light the lamps', 'light bags' (not heavy), 'a light green' (pale) — 'light' fits all four.",
+        "steps": [
+          "Blank 1: noun — the light.",
+          "Blank 2: verb — light the lamps.",
+          "Blank 3: adjective — light (not heavy) bags.",
+          "Blank 4: adjective — light (pale) green.",
+          "'heavy' fits only blank 3; 'mist' only blank 1."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-word-usage-03",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); passage rephrased, same tested word and senses.",
+        "prompt": "Choose the ONE word that can fill ALL the blanks and make the passage correct and meaningful.\n\nBefore the festival rush, the manager proposed to ______ the warehouse with fast-selling items; the audit found expired ______ lying unsold; the service head warned against giving ______ replies to complaints; and a rise in the company's ______ price cheered the employees.",
+        "options": [
+          "stock",
+          "supply",
+          "standard",
+          "share",
+          "stuff"
+        ],
+        "answer": "A",
+        "explanation": "'Stock the warehouse' (fill it), 'expired stock' (goods), 'stock replies' (ready-made, used again and again), 'stock price' (share price) — only 'stock' fits all four.",
+        "steps": [
+          "Blank 1: verb — stock (fill) the warehouse.",
+          "Blank 2: noun — unsold stock.",
+          "Blank 3: adjective — stock reply = routine, clichéd answer.",
+          "Blank 4: stock price.",
+          "'share' fits only blank 4; 'standard' only blank 3."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-word-usage-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October); passage rephrased, same tested word and senses.",
+        "prompt": "Choose the ONE word that can fill ALL the blanks and make the passage correct and meaningful.\n\nAt the annual meeting, the secretary was asked to ______ every decision; finance reported a ______ profit on the new product; HR checked the attendance ______ before paying bonuses; and the legal team warned that any breach would stay on an employee's ______.",
+        "options": [
+          "count",
+          "file",
+          "register",
+          "log",
+          "record"
+        ],
+        "answer": "E",
+        "explanation": "'Record every decision', 'a record (highest-ever) profit', 'the attendance record', 'on an employee's record' — only 'record' fits all.",
+        "steps": [
+          "Blank 1: verb — record (write down).",
+          "Blank 2: adjective — record profit = highest ever.",
+          "Blank 3: noun — attendance record.",
+          "Blank 4: noun — employee's record.",
+          "'log' and 'register' fail at 'a ___ profit'."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-word-usage-05",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2022 (26 November) (asked inside an RC passage on inflation); sentences rephrased, same word.",
+        "prompt": "In which of the following sentences is the word 'tailwind' used correctly?\n\n(A) Inflation and deflation are tailwinds with each other.\n(B) The new education policy will provide a tailwind to technical education.\n(C) Scientists are worried about a tailwind originating from the sun.",
+        "options": [
+          "Only (A) and (B)",
+          "Only (B) and (C)",
+          "Only (C)",
+          "Only (A)",
+          "Only (B)"
+        ],
+        "answer": "E",
+        "explanation": "A 'tailwind' is something that helps you move forward (like wind blowing from behind). (B) uses it correctly. (A) makes no sense, and (C) confuses it with 'solar wind'.",
+        "steps": [
+          "Meaning: tailwind = a helping force.",
+          "(A) 'tailwinds with each other' — meaningless ✘",
+          "(B) policy helps technical education ✔",
+          "(C) the sun gives off 'solar wind', not a tailwind ✘",
+          "Answer: Only (B)."
+        ],
+        "difficulty": "medium"
+      }
+    ]
+  }
+}

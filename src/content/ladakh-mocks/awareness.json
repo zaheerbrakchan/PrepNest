@@ -1,0 +1,1367 @@
+{
+  "section": "awareness",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "lm1-ga-01",
+          "topic": "lsb-ladakh-history",
+          "prompt": "Captain Vikram Batra, famous for the words 'Yeh Dil Maange More', was given which award for his bravery in the 1999 Kargil War?",
+          "options": [
+            "Ashoka Chakra",
+            "Param Vir Chakra",
+            "Maha Vir Chakra",
+            "Vir Chakra"
+          ],
+          "answer": "B",
+          "explanation": "Captain Vikram Batra of 13 JAK Rifles led the capture of Point 5140 and died fighting on Point 4875 in the Kargil War. He was awarded the Param Vir Chakra, India's highest wartime gallantry award, after his death.",
+          "steps": [
+            "Highest wartime gallantry award = Param Vir Chakra.",
+            "Captain Vikram Batra received it (posthumously) for Kargil 1999."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-ga-02",
+          "topic": "lsb-ladakh-history",
+          "prompt": "The princely state of Jammu and Kashmir, which included Ladakh, took shape under which 1846 treaty between the British and Gulab Singh?",
+          "options": [
+            "Treaty of Chushul",
+            "Treaty of Amritsar",
+            "Treaty of Tingmosgang",
+            "Treaty of Salbai"
+          ],
+          "answer": "B",
+          "explanation": "By the Treaty of Amritsar (1846) the British gave the Kashmir valley to Gulab Singh. With Jammu and Ladakh (already won by his Dogra army), this formed the princely state of Jammu and Kashmir.",
+          "steps": [
+            "Chushul (1842) = Dogras and Tibet; Tingmosgang (1684) = Ladakh and Tibet.",
+            "1846, British + Gulab Singh → Treaty of Amritsar."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-ga-03",
+          "topic": "lsb-ladakh-geography",
+          "prompt": "Which national park in Ladakh is the largest national park in India and is famous for snow leopards?",
+          "options": [
+            "Hemis National Park",
+            "Dachigam National Park",
+            "Great Himalayan National Park",
+            "Kishtwar National Park"
+          ],
+          "answer": "A",
+          "explanation": "Hemis National Park near Leh covers about 4,400 sq km. It is India's largest national park and has one of the highest densities of snow leopards in the world.",
+          "steps": [
+            "Dachigam and Kishtwar are in J&K; Great Himalayan NP is in Himachal Pradesh.",
+            "Hemis NP is in Ladakh, north of the main Himalaya."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-ga-04",
+          "topic": "lsb-ladakh-geography",
+          "prompt": "Kargil town stands on the banks of which river?",
+          "options": [
+            "Suru",
+            "Shyok",
+            "Zanskar",
+            "Nubra"
+          ],
+          "answer": "A",
+          "explanation": "Kargil town lies on the Suru river, at about 2,676 m. The Shyok and Nubra flow through the Nubra valley, and the Zanskar flows through the Zanskar valley.",
+          "steps": [
+            "Kargil district's main valley = Suru valley.",
+            "Kargil town sits on the Suru."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-ga-05",
+          "topic": "lsb-ladakh-culture",
+          "prompt": "'Gur gur chai', a common drink in Ladakhi homes, is:",
+          "options": [
+            "Sweet tea boiled with milk and cardamom",
+            "Apricot juice mixed with honey",
+            "Barley beer",
+            "Tea churned with butter and salt"
+          ],
+          "answer": "D",
+          "explanation": "Gur gur chai is Ladakh's butter tea. Tea is churned with butter and salt; the name comes from the sound of the churn. Barley beer is called chhang.",
+          "steps": [
+            "Gur gur = sound of churning.",
+            "Churned with butter and salt → butter tea."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-ga-06",
+          "topic": "lsb-ladakh-culture",
+          "prompt": "In Ladakhi tradition, what is a 'Perak'?",
+          "options": [
+            "A thick woollen robe worn by men",
+            "A wooden churn for making butter tea",
+            "A headdress studded with turquoise, worn by women",
+            "A masked dance performed by monks"
+          ],
+          "answer": "C",
+          "explanation": "The Perak is a long strip of leather covered with turquoise and other stones. Ladakhi women wear it on the head on festivals and weddings.",
+          "steps": [
+            "Goncha is the woollen robe; Cham is the masked dance.",
+            "Perak = turquoise-studded headdress of women."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-ga-07",
+          "topic": "lsb-ladakh-administration",
+          "prompt": "Until it became a Union Territory in 2019, Ladakh was a part of which state?",
+          "options": [
+            "Himachal Pradesh",
+            "Punjab",
+            "Jammu and Kashmir",
+            "Uttarakhand"
+          ],
+          "answer": "C",
+          "explanation": "Ladakh was a region (and later a division) of the state of Jammu and Kashmir. The J&K Reorganisation Act, 2019 made it a separate Union Territory.",
+          "steps": [
+            "Before 2019: state of Jammu and Kashmir = Jammu + Kashmir + Ladakh.",
+            "2019: Ladakh became a separate UT."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-ga-08",
+          "topic": "lsb-ladakh-administration",
+          "prompt": "The Ladakh Autonomous Hill Development Council (1995) was modelled on the hill council of which region?",
+          "options": [
+            "Bodoland",
+            "Karbi Anglong",
+            "Darjeeling",
+            "Lahaul and Spiti"
+          ],
+          "answer": "C",
+          "explanation": "The hill council idea was first used in Leh in 1995 on the pattern of the Darjeeling Gorkha Hill Council of West Bengal, and was extended to Kargil in 2003.",
+          "steps": [
+            "LAHDC Leh 1995 → on the Darjeeling pattern.",
+            "Kargil got its hill council in 2003."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-ga-09",
+          "topic": "lsb-indian-history",
+          "prompt": "The Battle of Plassey (1757) was fought between the English East India Company and which ruler?",
+          "options": [
+            "Tipu Sultan",
+            "Siraj-ud-Daulah",
+            "Mir Qasim",
+            "Shuja-ud-Daula"
+          ],
+          "answer": "B",
+          "explanation": "At Plassey in 1757, Robert Clive's forces defeated Siraj-ud-Daulah, the Nawab of Bengal. Mir Qasim and Shuja-ud-Daula fought the Company later at Buxar (1764).",
+          "steps": [
+            "Plassey 1757 → Siraj-ud-Daulah.",
+            "Buxar 1764 → Mir Qasim, Shuja-ud-Daula and Shah Alam II."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-ga-11",
+          "topic": "lsb-indian-history",
+          "prompt": "The system of 'Subsidiary Alliance', under which Indian rulers kept British troops at their own cost, was introduced by which Governor-General?",
+          "options": [
+            "Lord Cornwallis",
+            "Lord Dalhousie",
+            "Warren Hastings",
+            "Lord Wellesley"
+          ],
+          "answer": "D",
+          "explanation": "Lord Wellesley (1798–1805) brought in the Subsidiary Alliance. Hyderabad was the first state to accept it. Lord Dalhousie later used the Doctrine of Lapse.",
+          "steps": [
+            "Subsidiary Alliance → Wellesley.",
+            "Doctrine of Lapse → Dalhousie (the usual trap)."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-ga-12",
+          "topic": "lsb-indian-geography",
+          "prompt": "Which of these rivers is a tributary of the Godavari?",
+          "options": [
+            "Tungabhadra",
+            "Bhima",
+            "Sharavati",
+            "Indravati"
+          ],
+          "answer": "D",
+          "explanation": "The Indravati rises in Odisha, flows through Chhattisgarh and joins the Godavari. Tungabhadra and Bhima are tributaries of the Krishna; the Sharavati flows west into the Arabian Sea.",
+          "steps": [
+            "Krishna tributaries: Tungabhadra, Bhima.",
+            "Godavari tributaries include Indravati, Pranhita, Manjira."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-ga-14",
+          "topic": "lsb-indian-geography",
+          "prompt": "Majuli, one of the largest river islands in the world, lies in which river?",
+          "options": [
+            "Ganga",
+            "Brahmaputra",
+            "Godavari",
+            "Mahanadi"
+          ],
+          "answer": "B",
+          "explanation": "Majuli is a large river island in the Brahmaputra in Assam. It is a centre of Vaishnavite satras.",
+          "steps": [
+            "Majuli → Assam → Brahmaputra."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-ga-15",
+          "topic": "lsb-indian-polity",
+          "prompt": "Who administers the oath of office to the President of India?",
+          "options": [
+            "The Vice-President",
+            "The Chief Justice of India",
+            "The Prime Minister",
+            "The Speaker of the Lok Sabha"
+          ],
+          "answer": "B",
+          "explanation": "Under Article 60, the President takes the oath before the Chief Justice of India, or in his absence the senior-most judge of the Supreme Court.",
+          "steps": [
+            "President's oath → Article 60.",
+            "Given by the Chief Justice of India."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-ga-16",
+          "topic": "lsb-indian-polity",
+          "prompt": "Which Article of the Constitution protects the right to life and personal liberty?",
+          "options": [
+            "Article 21",
+            "Article 14",
+            "Article 19",
+            "Article 32"
+          ],
+          "answer": "A",
+          "explanation": "Article 21 says no person shall be deprived of life or personal liberty except by procedure established by law. Article 14 is equality before law; Article 19 is the six freedoms; Article 32 is constitutional remedies.",
+          "steps": [
+            "Life and personal liberty → Article 21."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-ga-17",
+          "topic": "lsb-indian-polity",
+          "prompt": "The idea of Directive Principles of State Policy in the Indian Constitution was borrowed from the constitution of which country?",
+          "options": [
+            "Ireland",
+            "United States",
+            "Canada",
+            "Australia"
+          ],
+          "answer": "A",
+          "explanation": "The Directive Principles (Part IV) were taken from the Irish Constitution. The USA gave Fundamental Rights and judicial review; Canada gave a federation with a strong Centre; Australia gave the Concurrent List.",
+          "steps": [
+            "DPSP → Ireland.",
+            "Fundamental Rights → USA; Concurrent List → Australia."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-ga-18",
+          "topic": "lsb-indian-economy",
+          "prompt": "NABARD, set up in 1982, is the apex bank mainly for which sector?",
+          "options": [
+            "Foreign trade",
+            "Housing",
+            "Small industries in cities",
+            "Agriculture and rural development"
+          ],
+          "answer": "D",
+          "explanation": "The National Bank for Agriculture and Rural Development (NABARD) was set up in 1982 to provide and regulate credit for agriculture and rural development.",
+          "steps": [
+            "NABARD = National Bank for Agriculture and Rural Development.",
+            "The name gives the answer."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-ga-19",
+          "topic": "lsb-indian-economy",
+          "prompt": "Which body regulates the securities (stock) market in India?",
+          "options": [
+            "NABARD",
+            "SEBI",
+            "IRDAI",
+            "PFRDA"
+          ],
+          "answer": "B",
+          "explanation": "The Securities and Exchange Board of India (SEBI) regulates stock exchanges and the securities market. IRDAI regulates insurance and PFRDA regulates pensions.",
+          "steps": [
+            "Shares and stock market → SEBI.",
+            "Insurance → IRDAI; pensions → PFRDA."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-ga-20",
+          "topic": "lsb-general-science",
+          "prompt": "What is the SI unit of electric current?",
+          "options": [
+            "Volt",
+            "Ohm",
+            "Ampere",
+            "Watt"
+          ],
+          "answer": "C",
+          "explanation": "Electric current is measured in amperes (A). Volt is the unit of potential difference, ohm of resistance and watt of power.",
+          "steps": [
+            "Current → ampere; voltage → volt; resistance → ohm; power → watt."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-ga-21",
+          "topic": "lsb-general-science",
+          "prompt": "Deficiency of which vitamin causes rickets in children?",
+          "options": [
+            "Vitamin D",
+            "Vitamin A",
+            "Vitamin C",
+            "Vitamin K"
+          ],
+          "answer": "A",
+          "explanation": "Vitamin D helps the body absorb calcium. Without it, bones become soft and bent — this is rickets. Vitamin A deficiency causes night blindness and vitamin C deficiency causes scurvy.",
+          "steps": [
+            "Rickets = weak bones = calcium problem.",
+            "Calcium absorption needs vitamin D."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-ga-22",
+          "topic": "lsb-general-science",
+          "prompt": "At Leh, water boils at a temperature below 100 °C. Why?",
+          "options": [
+            "The air at high altitude has more oxygen",
+            "Water in the mountains is harder",
+            "The Sun's rays are stronger at high altitude",
+            "The air pressure at high altitude is lower"
+          ],
+          "answer": "D",
+          "explanation": "Water boils when its vapour pressure equals the air pressure around it. At high places like Leh (about 3,500 m) the air pressure is lower, so water boils at a lower temperature — around 88–89 °C.",
+          "steps": [
+            "Boiling point depends on outside pressure.",
+            "Higher altitude → lower pressure → lower boiling point.",
+            "That is why pressure cookers are used in the mountains."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-ga-24",
+          "topic": "lsb-static-gk",
+          "prompt": "Kuchipudi is a classical dance form of which state?",
+          "options": [
+            "Kerala",
+            "Odisha",
+            "Andhra Pradesh",
+            "Tamil Nadu"
+          ],
+          "answer": "C",
+          "explanation": "Kuchipudi takes its name from Kuchipudi village in Andhra Pradesh. Kerala has Kathakali and Mohiniyattam, Odisha has Odissi, Tamil Nadu has Bharatanatyam.",
+          "steps": [
+            "Kuchipudi → named after a village in Andhra Pradesh."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-ga-25",
+          "topic": "lsb-static-gk",
+          "prompt": "The Dronacharya Award is given in India for excellence in what?",
+          "options": [
+            "Coaching in sports",
+            "Performance by a sportsperson",
+            "Lifetime contribution to literature",
+            "Gallantry in peacetime"
+          ],
+          "answer": "A",
+          "explanation": "The Dronacharya Award honours outstanding sports coaches, named after the teacher Dronacharya of the Mahabharata. The Arjuna Award is for sportspersons.",
+          "steps": [
+            "Drona was a teacher → award for coaches.",
+            "Arjuna was a student-warrior → award for players."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-ga-26",
+          "topic": "lsb-current-affairs",
+          "prompt": "The job and reservation rules notified for Ladakh on 3 June 2025 put a ceiling on total reservation in government jobs, not counting the 10 per cent EWS quota. What is that ceiling?",
+          "options": [
+            "85 per cent",
+            "50 per cent",
+            "75 per cent",
+            "90 per cent"
+          ],
+          "answer": "A",
+          "explanation": "On 3 June 2025 new regulations for Ladakh capped total reservation at 85 per cent, leaving out the 10 per cent quota for the economically weaker sections (EWS). The same set of rules brought in a 15-year domicile condition and five official languages. (Notified 3 June 2025)",
+          "steps": [
+            "Recall the number pegs of the June 2025 Ladakh rules: 5 languages, 15 years, 85 per cent, one-third.",
+            "The reservation cap is the 85 per cent peg (EWS not counted)."
+          ],
+          "shortcut": "June 2025 pegs: 5 – 15 – 85 – one-third.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-ga-27",
+          "topic": "lsb-current-affairs",
+          "prompt": "Group Captain Shubhanshu Shukla reached the International Space Station in June 2025 as part of which mission?",
+          "options": [
+            "Gaganyaan-1",
+            "Chandrayaan-3",
+            "Soyuz T-11",
+            "Axiom-4"
+          ],
+          "answer": "D",
+          "explanation": "Shubhanshu Shukla flew as pilot on the Axiom-4 mission, launched on 25 June 2025, and became the first Indian astronaut to visit the International Space Station. The crew came back with a splashdown on 15 July 2025. (Axiom-4: 25 June – 15 July 2025)",
+          "steps": [
+            "Shubhanshu Shukla = first Indian on the ISS.",
+            "His flight in June–July 2025 was the private Axiom-4 mission, with him as pilot."
+          ],
+          "shortcut": "Shukla — Axiom-4 — ISS — June 2025.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-ga-28",
+          "topic": "lsb-current-affairs",
+          "prompt": "Census 2027 is India's first digital census. Its first phase (houselisting) ran from April to September 2026. In which month is the actual population count to be held?",
+          "options": [
+            "October 2026",
+            "January 2028",
+            "February 2027",
+            "September 2026"
+          ],
+          "answer": "C",
+          "explanation": "The first phase of Census 2027 — houselisting and housing census, with an online self-enumeration option — took place between April and September 2026. The second phase, the population count, is in February 2027, and it will include caste data. (Phase 1: April–September 2026; population count: February 2027)",
+          "steps": [
+            "Census 2027 has two phases.",
+            "Phase 1 (houselisting) = April–September 2026.",
+            "Phase 2 (population count) = February 2027."
+          ],
+          "shortcut": "Houses first (2026), people next (Feb 2027).",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "lm2-ga-01",
+          "topic": "lsb-ladakh-history",
+          "prompt": "Rinchen Zangpo, linked by tradition with early temples of Ladakh such as Alchi, is best known as a great:",
+          "options": [
+            "Dogra general",
+            "Namgyal king",
+            "Mughal governor",
+            "Translator of Buddhist texts"
+          ],
+          "answer": "D",
+          "explanation": "Rinchen Zangpo (958–1055) was a great translator ('Lotsawa') of Sanskrit Buddhist texts into Tibetan. Tradition says he founded many temples in western Tibet, Ladakh and Spiti, including the Alchi group.",
+          "steps": [
+            "'Lotsawa' = translator.",
+            "Rinchen Zangpo → the Great Translator."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-ga-02",
+          "topic": "lsb-ladakh-history",
+          "prompt": "What was the name of the Indian Army's operation during the Kargil War of 1999?",
+          "options": [
+            "Operation Meghdoot",
+            "Operation Blue Star",
+            "Operation Vijay",
+            "Operation Bison"
+          ],
+          "answer": "C",
+          "explanation": "India's military action to evict intruders from the Kargil heights in 1999 was Operation Vijay. 26 July is observed as Kargil Vijay Diwas. Operation Meghdoot (1984) was in Siachen; Operation Bison (1948) was at Zoji La.",
+          "steps": [
+            "Kargil 1999 → Operation Vijay.",
+            "Siachen 1984 → Meghdoot; Zoji La 1948 → Bison."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-ga-03",
+          "topic": "lsb-ladakh-geography",
+          "prompt": "Which mountain pass links the Kashmir valley (Sonamarg) with Drass and Kargil in Ladakh?",
+          "options": [
+            "Khardung La",
+            "Chang La",
+            "Zoji La",
+            "Tanglang La"
+          ],
+          "answer": "C",
+          "explanation": "Zoji La on the Srinagar–Leh highway connects Sonamarg in Kashmir with Drass in Kargil district. Khardung La leads from Leh to Nubra; Chang La leads to Pangong; Tanglang La is on the Manali–Leh road.",
+          "steps": [
+            "Srinagar → Sonamarg → Zoji La → Drass → Kargil → Leh."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-ga-04",
+          "topic": "lsb-ladakh-geography",
+          "prompt": "Which of these passes lies on the Manali–Leh highway inside Ladakh?",
+          "options": [
+            "Tanglang La",
+            "Rohtang Pass",
+            "Zoji La",
+            "Khardung La"
+          ],
+          "answer": "A",
+          "explanation": "Tanglang La is crossed on the Manali–Leh road before it descends to the Indus valley. Rohtang is in Himachal Pradesh, Zoji La is on the Srinagar–Leh road, and Khardung La leads from Leh to Nubra.",
+          "steps": [
+            "Srinagar–Leh road → Zoji La.",
+            "Leh–Nubra → Khardung La.",
+            "Manali–Leh road in Ladakh → Tanglang La."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-ga-05",
+          "topic": "lsb-ladakh-culture",
+          "prompt": "Hemis Monastery near Leh is the main seat of which Buddhist lineage in Ladakh?",
+          "options": [
+            "Gelug",
+            "Sakya",
+            "Nyingma",
+            "Drukpa (Kagyu)"
+          ],
+          "answer": "D",
+          "explanation": "Hemis was founded in the 17th century by the Drukpa lama Stagtsang Raspa with royal support, and it is the seat of the Drukpa Kagyu lineage. Thiksey, by contrast, belongs to the Gelug lineage.",
+          "steps": [
+            "Hemis → Drukpa Kagyu.",
+            "Thiksey → Gelug."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-ga-06",
+          "topic": "lsb-ladakh-culture",
+          "prompt": "In Ladakh, what is a 'gompa'?",
+          "options": [
+            "A mountain pass",
+            "A Buddhist monastery",
+            "A woollen robe",
+            "A high-altitude lake"
+          ],
+          "answer": "B",
+          "explanation": "A gompa is a Buddhist monastery, such as Hemis, Thiksey or Diskit. 'La' means pass and 'Tso' means lake.",
+          "steps": [
+            "Gompa → monastery.",
+            "La → pass; Tso → lake."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-ga-07",
+          "topic": "lsb-ladakh-administration",
+          "prompt": "The airport at Leh is named after whom?",
+          "options": [
+            "Sengge Namgyal",
+            "Kushok Bakula Rinpoche",
+            "Zorawar Singh",
+            "Chewang Rinchen"
+          ],
+          "answer": "B",
+          "explanation": "Leh's airport is the Kushok Bakula Rimpochee Airport, named after the 19th Kushok Bakula Rinpoche, a Buddhist monk and leader often called the architect of modern Ladakh.",
+          "steps": [
+            "Leh airport = Kushok Bakula Rimpochee Airport."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-ga-08",
+          "topic": "lsb-ladakh-administration",
+          "prompt": "The Ladakh Lok Sabha constituency is notable because it is:",
+          "options": [
+            "The Lok Sabha constituency with the most voters",
+            "The largest Lok Sabha constituency in India by area",
+            "A seat reserved for Scheduled Castes",
+            "Shared with Himachal Pradesh"
+          ],
+          "answer": "B",
+          "explanation": "Ladakh is a single Lok Sabha seat covering the whole UT. By area it is the largest parliamentary constituency in India, though it has very few voters. Barmer and Kachchh come next by area.",
+          "steps": [
+            "One seat covers the whole of Ladakh.",
+            "Huge area, small population → largest by area."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-ga-09",
+          "topic": "lsb-indian-history",
+          "prompt": "Who wrote the 'Arthashastra', the ancient book on statecraft?",
+          "options": [
+            "Kautilya (Chanakya)",
+            "Kalidasa",
+            "Banabhatta",
+            "Megasthenes"
+          ],
+          "answer": "A",
+          "explanation": "The Arthashastra was written by Kautilya (Chanakya), adviser of Chandragupta Maurya. Megasthenes, a Greek envoy, wrote 'Indica'.",
+          "steps": [
+            "Arthashastra → Kautilya.",
+            "Indica → Megasthenes."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-ga-10",
+          "topic": "lsb-indian-history",
+          "prompt": "Gandhiji's Champaran Satyagraha of 1917 was for the cause of which group?",
+          "options": [
+            "Mill workers",
+            "Indigo farmers",
+            "Salt makers",
+            "Tea garden labourers"
+          ],
+          "answer": "B",
+          "explanation": "In Champaran (Bihar), 1917, Gandhiji took up the cause of peasants forced to grow indigo. It was his first satyagraha in India. Mill workers were the cause at Ahmedabad (1918).",
+          "steps": [
+            "Champaran 1917 → indigo farmers.",
+            "Ahmedabad 1918 → mill workers; Kheda 1918 → peasants."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-ga-13",
+          "topic": "lsb-indian-geography",
+          "prompt": "Gir National Park in Gujarat is famous for which animal?",
+          "options": [
+            "One-horned rhinoceros",
+            "Asiatic lion",
+            "Snow leopard",
+            "Bengal tiger"
+          ],
+          "answer": "B",
+          "explanation": "Gir in Gujarat is the only natural home of the Asiatic lion. Kaziranga is known for the one-horned rhinoceros.",
+          "steps": [
+            "Gir → Asiatic lion.",
+            "Kaziranga → rhino; Hemis → snow leopard."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-ga-14",
+          "topic": "lsb-indian-geography",
+          "prompt": "Which water channel separates the Andaman Islands from the Nicobar Islands?",
+          "options": [
+            "Ten Degree Channel",
+            "Eight Degree Channel",
+            "Nine Degree Channel",
+            "Duncan Passage"
+          ],
+          "answer": "A",
+          "explanation": "The Ten Degree Channel lies between Little Andaman and Car Nicobar. The Eight Degree Channel separates Minicoy from the Maldives; the Nine Degree Channel separates Minicoy from the rest of Lakshadweep; Duncan Passage lies between South Andaman and Little Andaman.",
+          "steps": [
+            "Andaman | Nicobar → Ten Degree Channel.",
+            "Eight and Nine Degree Channels are near Lakshadweep."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-ga-15",
+          "topic": "lsb-indian-polity",
+          "prompt": "Who appoints the Governor of a state?",
+          "options": [
+            "The Chief Minister",
+            "The Prime Minister",
+            "The Chief Justice of the High Court",
+            "The President"
+          ],
+          "answer": "D",
+          "explanation": "Under Article 155, the Governor of a state is appointed by the President.",
+          "steps": [
+            "Governor → appointed by the President (Article 155)."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-ga-16",
+          "topic": "lsb-indian-polity",
+          "prompt": "The Right to Education for children aged 6 to 14 years is given under which Article?",
+          "options": [
+            "Article 19",
+            "Article 29",
+            "Article 45",
+            "Article 21A"
+          ],
+          "answer": "D",
+          "explanation": "Article 21A, added by the 86th Amendment (2002), makes free and compulsory education for children aged 6–14 a Fundamental Right.",
+          "steps": [
+            "Education as a Fundamental Right → Article 21A (86th Amendment, 2002)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-ga-17",
+          "topic": "lsb-indian-polity",
+          "prompt": "What is the maximum strength of the Rajya Sabha laid down in the Constitution?",
+          "options": [
+            "238",
+            "245",
+            "250",
+            "552"
+          ],
+          "answer": "C",
+          "explanation": "Article 80 fixes the maximum strength of the Rajya Sabha at 250: up to 238 elected representatives of States and UTs, plus 12 members nominated by the President. 552 is the maximum for the Lok Sabha.",
+          "steps": [
+            "238 elected + 12 nominated = 250 (maximum).",
+            "552 is the Lok Sabha maximum."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-ga-18",
+          "topic": "lsb-indian-economy",
+          "prompt": "Gross Domestic Product (GDP) is the total value of:",
+          "options": [
+            "Final goods and services produced within a country in a year",
+            "Goods exported by a country in a year",
+            "Money printed by the central bank in a year",
+            "Taxes collected by the government in a year"
+          ],
+          "answer": "A",
+          "explanation": "GDP is the market value of all final goods and services produced within the borders of a country in a year.",
+          "steps": [
+            "GDP = final goods and services, produced inside the country, in one year."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-ga-19",
+          "topic": "lsb-indian-economy",
+          "prompt": "Which of these is a tertiary (service) sector activity?",
+          "options": [
+            "Banking",
+            "Fishing",
+            "Mining",
+            "Making cement"
+          ],
+          "answer": "A",
+          "explanation": "Primary sector uses natural resources (farming, fishing, mining). Secondary sector manufactures goods (cement, steel). Tertiary sector provides services such as banking, transport and teaching.",
+          "steps": [
+            "Fishing, mining → primary.",
+            "Cement → secondary.",
+            "Banking → tertiary."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-ga-21",
+          "topic": "lsb-general-science",
+          "prompt": "What is the approximate speed of light in a vacuum?",
+          "options": [
+            "3 × 10⁸ m/s",
+            "3 × 10⁶ m/s",
+            "3 × 10⁵ m/s",
+            "3 × 10¹⁰ m/s"
+          ],
+          "answer": "A",
+          "explanation": "Light travels about 3 × 10⁸ metres per second (3 lakh km per second) in a vacuum.",
+          "steps": [
+            "3 lakh km/s = 3 × 10⁵ km/s.",
+            "In metres: 3 × 10⁵ × 10³ = 3 × 10⁸ m/s."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-ga-22",
+          "topic": "lsb-general-science",
+          "prompt": "In photosynthesis, the oxygen released by green plants comes from which substance?",
+          "options": [
+            "Carbon dioxide",
+            "Water",
+            "Glucose",
+            "Chlorophyll"
+          ],
+          "answer": "B",
+          "explanation": "During photosynthesis, light energy splits water molecules (photolysis). The oxygen given out comes from this water, not from carbon dioxide. The carbon dioxide is used to make glucose.",
+          "steps": [
+            "Light splits H₂O → hydrogen + oxygen.",
+            "The oxygen is released; CO₂ goes into making sugar."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-ga-23",
+          "topic": "lsb-general-science",
+          "prompt": "Which part of the human eye controls the amount of light that enters it?",
+          "options": [
+            "Iris",
+            "Retina",
+            "Cornea",
+            "Optic nerve"
+          ],
+          "answer": "A",
+          "explanation": "The iris is the coloured part of the eye. It changes the size of the pupil — small in bright light, large in dim light.",
+          "steps": [
+            "Light control → iris (changes pupil size).",
+            "Image forms on the retina."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-ga-24",
+          "topic": "lsb-static-gk",
+          "prompt": "Bharatanatyam is a classical dance form that originated in which state?",
+          "options": [
+            "Karnataka",
+            "Kerala",
+            "Andhra Pradesh",
+            "Tamil Nadu"
+          ],
+          "answer": "D",
+          "explanation": "Bharatanatyam comes from Tamil Nadu. Kerala is known for Kathakali and Mohiniyattam, and Andhra Pradesh for Kuchipudi.",
+          "steps": [
+            "Bharatanatyam → Tamil Nadu."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-ga-25",
+          "topic": "lsb-static-gk",
+          "prompt": "The Santosh Trophy is associated with which sport?",
+          "options": [
+            "Cricket",
+            "Hockey",
+            "Football",
+            "Volleyball"
+          ],
+          "answer": "C",
+          "explanation": "The Santosh Trophy is the national football championship for state teams in India.",
+          "steps": [
+            "Santosh Trophy → football.",
+            "Ranji Trophy → cricket."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-ga-26",
+          "topic": "lsb-current-affairs",
+          "prompt": "Of the five new districts of Ladakh notified in April 2026, which one was carved out of Leh district?",
+          "options": [
+            "Zanskar",
+            "Drass",
+            "Sankoo",
+            "Changthang"
+          ],
+          "answer": "D",
+          "explanation": "On 27 April 2026 five new districts were notified. Nubra (headquarters Diskit), Sham (Khaltse) and Changthang (Nyoma) came from Leh; Zanskar (Padum) and Drass came from Kargil. Sankoo was added later, on 16 October 2026, also from Kargil. (Notified 27 April 2026)",
+          "steps": [
+            "From Leh: Nubra, Sham, Changthang.",
+            "From Kargil: Zanskar, Drass — and later Sankoo (October 2026).",
+            "Only Changthang is in the Leh list."
+          ],
+          "shortcut": "Leh gave three (Nubra, Sham, Changthang); Kargil gave Zanskar, Drass and later Sankoo.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-ga-27",
+          "topic": "lsb-current-affairs",
+          "prompt": "Under the rules notified for Ladakh in June 2025, what share of the seats in the Hill Development Councils must be reserved for women?",
+          "options": [
+            "One-fourth",
+            "One-half",
+            "Not less than one-third",
+            "Not more than one-fifth"
+          ],
+          "answer": "C",
+          "explanation": "The regulations notified on 3 June 2025 reserved not less than one-third of the seats in Ladakh's Hill Development Councils for women. (Notified 3 June 2025)",
+          "steps": [
+            "June 2025 Ladakh rules: 5 languages, 15 years, 85 per cent, one-third.",
+            "One-third is the share of Hill Council seats for women."
+          ],
+          "shortcut": "Women's seats = the 'one-third' peg.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-ga-28",
+          "topic": "lsb-current-affairs",
+          "prompt": "India's women won their first ODI World Cup on 2 November 2025. In which city was the final played?",
+          "options": [
+            "Ahmedabad",
+            "Kolkata",
+            "Navi Mumbai",
+            "Chennai"
+          ],
+          "answer": "C",
+          "explanation": "On 2 November 2025, India's women beat South Africa by 52 runs in the final at Navi Mumbai to win their first ODI World Cup. (Final: 2 November 2025, Navi Mumbai)",
+          "steps": [
+            "Women's ODI World Cup final: 2 November 2025.",
+            "India beat South Africa by 52 runs in Navi Mumbai."
+          ],
+          "shortcut": "Women — Navi Mumbai (Nov 2025); men's T20 title — Ahmedabad (Mar 2026). Do not swap them.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "mock": 3,
+      "questions": [
+        {
+          "id": "lm3-ga-01",
+          "topic": "lsb-ladakh-history",
+          "prompt": "Tiger Hill, recaptured by the Indian Army in July 1999 during the Kargil War, is in which sector?",
+          "options": [
+            "Siachen",
+            "Drass",
+            "Chushul",
+            "Nubra"
+          ],
+          "answer": "B",
+          "explanation": "Tiger Hill (Point 5062) is one of the highest peaks of the Drass sector and overlooks the Srinagar–Leh highway (NH-1). Its recapture in early July 1999 was a turning point of the war.",
+          "steps": [
+            "Kargil War sectors included Drass, Kargil and Batalik.",
+            "Tiger Hill → Drass sector."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-ga-02",
+          "topic": "lsb-ladakh-history",
+          "prompt": "The 19th Kushok Bakula Rinpoche, the Ladakhi monk-leader after whom Leh airport is named, also served as India's ambassador to which country?",
+          "options": [
+            "Mongolia",
+            "Bhutan",
+            "Nepal",
+            "Tibet"
+          ],
+          "answer": "A",
+          "explanation": "Kushok Bakula Rinpoche, often called the architect of modern Ladakh, was India's ambassador to Mongolia from 1990 to 2000. He received the Padma Bhushan in 1988.",
+          "steps": [
+            "Ambassador to Mongolia, 1990–2000.",
+            "Mongolia shares the Tibetan Buddhist tradition."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-ga-03",
+          "topic": "lsb-ladakh-geography",
+          "prompt": "Which Indian state shares a boundary with Ladakh?",
+          "options": [
+            "Uttarakhand",
+            "Himachal Pradesh",
+            "Punjab",
+            "Sikkim"
+          ],
+          "answer": "B",
+          "explanation": "Ladakh touches Himachal Pradesh in the south (Lahaul and Spiti). Its other Indian neighbour is the Union Territory of Jammu and Kashmir; the rest of its boundary is international.",
+          "steps": [
+            "South of Ladakh → Lahaul and Spiti → Himachal Pradesh."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-ga-04",
+          "topic": "lsb-ladakh-geography",
+          "prompt": "The Nubra valley of Ladakh is formed mainly by which two rivers?",
+          "options": [
+            "Shyok and Nubra",
+            "Indus and Zanskar",
+            "Suru and Drass",
+            "Chenab and Ravi"
+          ],
+          "answer": "A",
+          "explanation": "The Nubra valley, north of Leh across Khardung La, is formed by the Shyok river and its tributary the Nubra (which rises from the Siachen glacier). Diskit is its main town.",
+          "steps": [
+            "Cross Khardung La from Leh → Nubra.",
+            "Rivers: Shyok + Nubra."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-ga-05",
+          "topic": "lsb-ladakh-culture",
+          "prompt": "The traditional long woollen robe worn by Ladakhi men and women is called the:",
+          "options": [
+            "Goncha",
+            "Pheran",
+            "Mekhela",
+            "Angarkha"
+          ],
+          "answer": "A",
+          "explanation": "The goncha is Ladakh's long woollen robe, tied at the waist with a sash. The pheran is Kashmiri and the mekhela is Assamese.",
+          "steps": [
+            "Ladakh → goncha.",
+            "Kashmir → pheran; Assam → mekhela."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-ga-06",
+          "topic": "lsb-ladakh-culture",
+          "prompt": "Which monastery on the Leh–Kargil road is surrounded by an eroded landscape popularly called 'Moonland'?",
+          "options": [
+            "Lamayuru",
+            "Hemis",
+            "Thiksey",
+            "Diskit"
+          ],
+          "answer": "A",
+          "explanation": "Lamayuru monastery lies on the Leh–Kargil (Srinagar–Leh) highway. The soft, eroded hills around it look like the Moon's surface, so the area is called 'Moonland'.",
+          "steps": [
+            "Hemis and Thiksey are south-east of Leh; Diskit is in Nubra.",
+            "Leh–Kargil road + Moonland → Lamayuru."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-ga-07",
+          "topic": "lsb-ladakh-administration",
+          "prompt": "What is the title of the head of the executive of a Ladakh Autonomous Hill Development Council?",
+          "options": [
+            "Chief Minister",
+            "Chief Executive Councillor",
+            "Deputy Commissioner",
+            "Lieutenant Governor"
+          ],
+          "answer": "B",
+          "explanation": "Each hill council is led by a Chief Executive Councillor (CEC), chosen from among the councillors. The Lieutenant Governor heads the UT administration; the Deputy Commissioner is the district officer.",
+          "steps": [
+            "Hill council executive head → Chief Executive Councillor.",
+            "UT head → Lieutenant Governor."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-ga-08",
+          "topic": "lsb-ladakh-administration",
+          "prompt": "According to Census 2011, which statement about the population of the Leh and Kargil districts is correct?",
+          "options": [
+            "Leh district had more than double the population of Kargil",
+            "Kargil district had a larger population than Leh district",
+            "The two districts together had more than 10 lakh people",
+            "Leh and Kargil had exactly the same population"
+          ],
+          "answer": "B",
+          "explanation": "Census 2011: Leh district 1,33,487 and Kargil district 1,40,802 — total 2,74,289. So Kargil had more people, even though Leh is much larger in area.",
+          "steps": [
+            "Leh = 1,33,487; Kargil = 1,40,802.",
+            "Kargil > Leh; total ≈ 2.74 lakh, far below 10 lakh."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-ga-10",
+          "topic": "lsb-indian-history",
+          "prompt": "Who founded the Arya Samaj in 1875?",
+          "options": [
+            "Raja Ram Mohan Roy",
+            "Swami Vivekananda",
+            "Keshab Chandra Sen",
+            "Swami Dayananda Saraswati"
+          ],
+          "answer": "D",
+          "explanation": "Swami Dayananda Saraswati founded the Arya Samaj in Bombay in 1875 and gave the call 'Go back to the Vedas'. Raja Ram Mohan Roy founded the Brahmo Samaj (1828); Vivekananda founded the Ramakrishna Mission (1897).",
+          "steps": [
+            "Arya Samaj → Dayananda Saraswati.",
+            "Brahmo Samaj → Ram Mohan Roy; Ramakrishna Mission → Vivekananda."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-ga-11",
+          "topic": "lsb-indian-history",
+          "prompt": "The Third Battle of Panipat (1761) was fought between the Marathas and whom?",
+          "options": [
+            "Nadir Shah",
+            "Babur",
+            "Ibrahim Lodi",
+            "Ahmad Shah Abdali"
+          ],
+          "answer": "D",
+          "explanation": "In 1761 Ahmad Shah Abdali (Durrani) of Afghanistan defeated the Marathas at Panipat. The First Battle (1526) was Babur vs Ibrahim Lodi; Nadir Shah invaded Delhi in 1739.",
+          "steps": [
+            "Panipat I (1526): Babur vs Ibrahim Lodi.",
+            "Panipat II (1556): Akbar vs Hemu.",
+            "Panipat III (1761): Abdali vs Marathas."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-ga-12",
+          "topic": "lsb-indian-geography",
+          "prompt": "Which Indian state has the longest coastline?",
+          "options": [
+            "Gujarat",
+            "Tamil Nadu",
+            "Andhra Pradesh",
+            "Maharashtra"
+          ],
+          "answer": "A",
+          "explanation": "Gujarat, with its long Kutch and Saurashtra coasts, has the longest coastline of any Indian state.",
+          "steps": [
+            "Longest coastline among states → Gujarat."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-ga-13",
+          "topic": "lsb-indian-geography",
+          "prompt": "Loktak Lake, known for its floating 'phumdis', is in which state?",
+          "options": [
+            "Assam",
+            "Meghalaya",
+            "Manipur",
+            "Tripura"
+          ],
+          "answer": "C",
+          "explanation": "Loktak Lake in Manipur has floating masses of vegetation called phumdis. Keibul Lamjao, the only floating national park in the world, is on this lake.",
+          "steps": [
+            "Phumdis + floating national park → Loktak, Manipur."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-ga-15",
+          "topic": "lsb-indian-polity",
+          "prompt": "Who is the Supreme Commander of the Defence Forces of India?",
+          "options": [
+            "The Prime Minister",
+            "The Defence Minister",
+            "The President",
+            "The Chief of Defence Staff"
+          ],
+          "answer": "C",
+          "explanation": "Under Article 53, the supreme command of the Defence Forces is vested in the President of India.",
+          "steps": [
+            "Article 53(2) → President is Supreme Commander."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-ga-16",
+          "topic": "lsb-indian-polity",
+          "prompt": "Which Schedule of the Constitution lists the languages of India?",
+          "options": [
+            "Sixth Schedule",
+            "Seventh Schedule",
+            "Eighth Schedule",
+            "Tenth Schedule"
+          ],
+          "answer": "C",
+          "explanation": "The Eighth Schedule lists 22 languages. The Seventh Schedule has the Union, State and Concurrent Lists, the Sixth deals with tribal areas of the North-East, and the Tenth with anti-defection.",
+          "steps": [
+            "Languages → Eighth Schedule (22 languages).",
+            "Seventh → three lists; Tenth → anti-defection."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-ga-17",
+          "topic": "lsb-indian-polity",
+          "prompt": "Which Article of the Constitution defines a 'Money Bill'?",
+          "options": [
+            "Article 108",
+            "Article 112",
+            "Article 110",
+            "Article 368"
+          ],
+          "answer": "C",
+          "explanation": "Article 110 defines a Money Bill. Article 108 is the joint sitting of Parliament, Article 112 is the Annual Financial Statement (Budget), and Article 368 is amendment of the Constitution.",
+          "steps": [
+            "Money Bill → Article 110.",
+            "Budget → 112; joint sitting → 108."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-ga-18",
+          "topic": "lsb-indian-economy",
+          "prompt": "The Finance Commission of India is set up under which Article of the Constitution?",
+          "options": [
+            "Article 112",
+            "Article 324",
+            "Article 280",
+            "Article 352"
+          ],
+          "answer": "C",
+          "explanation": "Article 280 provides for a Finance Commission every five years to recommend how taxes are shared between the Centre and the states. Article 324 is the Election Commission; 352 is national emergency.",
+          "steps": [
+            "Finance Commission → Article 280.",
+            "Election Commission → 324; Budget → 112."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-ga-19",
+          "topic": "lsb-indian-economy",
+          "prompt": "The financial year in India runs from:",
+          "options": [
+            "1 January to 31 December",
+            "1 July to 30 June",
+            "1 April to 31 March",
+            "1 October to 30 September"
+          ],
+          "answer": "C",
+          "explanation": "India's financial year starts on 1 April and ends on 31 March of the next year. The Union Budget is made for this period.",
+          "steps": [
+            "Financial year → April to March."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-ga-20",
+          "topic": "lsb-general-science",
+          "prompt": "Which planet is known as the 'Red Planet'?",
+          "options": [
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Mercury"
+          ],
+          "answer": "A",
+          "explanation": "Mars looks red because its soil has a lot of iron oxide (rust).",
+          "steps": [
+            "Red colour = iron oxide on Mars."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-ga-21",
+          "topic": "lsb-general-science",
+          "prompt": "Which organ removes urea from the blood and makes urine?",
+          "options": [
+            "Liver",
+            "Lungs",
+            "Heart",
+            "Kidney"
+          ],
+          "answer": "D",
+          "explanation": "The kidneys filter the blood, remove urea and extra water, and form urine. The liver makes urea; the kidneys throw it out.",
+          "steps": [
+            "Filtering blood + urine → kidney."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-ga-23",
+          "topic": "lsb-general-science",
+          "prompt": "Which element is the most abundant in the Earth's crust by mass?",
+          "options": [
+            "Silicon",
+            "Aluminium",
+            "Iron",
+            "Oxygen"
+          ],
+          "answer": "D",
+          "explanation": "Oxygen makes up about 46% of the Earth's crust by mass, followed by silicon (about 28%) and aluminium. Aluminium is the most abundant metal.",
+          "steps": [
+            "Crust order: oxygen > silicon > aluminium > iron.",
+            "Most abundant metal → aluminium (trap)."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-ga-24",
+          "topic": "lsb-static-gk",
+          "prompt": "India's national song 'Vande Mataram' is taken from which novel by Bankim Chandra Chattopadhyay?",
+          "options": [
+            "Anandamath",
+            "Durgeshnandini",
+            "Kapalkundala",
+            "Gitanjali"
+          ],
+          "answer": "A",
+          "explanation": "'Vande Mataram' comes from Bankim Chandra Chattopadhyay's novel Anandamath (1882). Gitanjali is by Rabindranath Tagore.",
+          "steps": [
+            "Vande Mataram → Anandamath (Bankim Chandra)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-ga-25",
+          "topic": "lsb-static-gk",
+          "prompt": "The Ranji Trophy is associated with which sport?",
+          "options": [
+            "Football",
+            "Cricket",
+            "Hockey",
+            "Badminton"
+          ],
+          "answer": "B",
+          "explanation": "The Ranji Trophy is India's domestic first-class cricket championship, named after the cricketer K. S. Ranjitsinhji.",
+          "steps": [
+            "Ranji Trophy → cricket.",
+            "Durand Cup → football."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-ga-26",
+          "topic": "lsb-current-affairs",
+          "prompt": "Divya Deshmukh won the FIDE Women's World Cup at Batumi on 28 July 2025 and became a Grandmaster. Whom did she defeat in the final?",
+          "options": [
+            "Ju Wenjun",
+            "Harika Dronavalli",
+            "Tan Zhongyi",
+            "Koneru Humpy"
+          ],
+          "answer": "D",
+          "explanation": "On 28 July 2025, 19-year-old Divya Deshmukh beat Koneru Humpy in the final of the FIDE Women's World Cup in Batumi and became a Grandmaster. (Final: 28 July 2025, Batumi)",
+          "steps": [
+            "FIDE Women's World Cup 2025 final = an all-Indian final.",
+            "Divya Deshmukh (19) beat Koneru Humpy."
+          ],
+          "shortcut": "Divya beat Humpy — both Indian, July 2025.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-ga-27",
+          "topic": "lsb-current-affairs",
+          "prompt": "Under the Green Energy Corridor Phase-II line approved by the Union Cabinet on 18 October 2023, power from a planned renewable energy project at Pang in Ladakh is to be carried to Kaithal. In which state is Kaithal?",
+          "options": [
+            "Punjab",
+            "Haryana",
+            "Himachal Pradesh",
+            "Rajasthan"
+          ],
+          "answer": "B",
+          "explanation": "On 18 October 2023 the Union Cabinet approved the Green Energy Corridor Phase-II transmission line for a planned 13 GW renewable energy project with 12 GWh battery storage at Pang in Ladakh. A high-voltage DC line is to carry the power to Kaithal in Haryana. (Approved 18 October 2023)",
+          "steps": [
+            "Start point: Pang in Ladakh (13 GW renewable project, 12 GWh storage).",
+            "End point: Kaithal, in Haryana."
+          ],
+          "shortcut": "Pang (Ladakh) → Kaithal (Haryana).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-ga-28",
+          "topic": "lsb-current-affairs",
+          "prompt": "Who took charge as the 53rd Chief Justice of India on 24 November 2025?",
+          "options": [
+            "Justice B. R. Gavai",
+            "Justice Sanjiv Khanna",
+            "Justice D. Y. Chandrachud",
+            "Justice Surya Kant"
+          ],
+          "answer": "D",
+          "explanation": "Justice Surya Kant became the 53rd Chief Justice of India on 24 November 2025. (24 November 2025)",
+          "steps": [
+            "53rd Chief Justice of India — from 24 November 2025.",
+            "That is Justice Surya Kant."
+          ],
+          "shortcut": "CJI No. 53 — Surya Kant — November 2025.",
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ]
+}

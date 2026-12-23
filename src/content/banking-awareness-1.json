@@ -1,0 +1,2311 @@
+{
+  "subject": {
+    "name": "Banking & Economy Awareness",
+    "slug": "banking-awareness",
+    "track": "mains",
+    "position": 14,
+    "description": "Banking, RBI, financial institutions, payments, schemes, economy and markets — the facts and ideas the mains General/Banking Awareness test asks.",
+    "icon": "landmark",
+    "color": "sky"
+  },
+  "topics": [
+    {
+      "slug": "banking-basics",
+      "title": "Banking Basics & Types of Banks",
+      "tagline": "What a bank does, how Indian banking grew, and every type of bank — including J&K Bank.",
+      "position": 1,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "A bank does two main jobs. It takes deposits from people who have extra money, and it gives loans to people who need money. The bank pays a lower interest on deposits and charges a higher interest on loans. The gap between the two is how a bank earns.",
+          "Indian banking grew in stages. The three Presidency banks (Bank of Bengal, Bank of Bombay, Bank of Madras) were merged in 1921 to form the Imperial Bank of India. In 1955 the Imperial Bank was taken over to form the State Bank of India (SBI), on the advice of the All India Rural Credit Survey Committee.",
+          "Later, the government nationalised big private banks so that credit reached villages, farmers and small businesses. On 19 July 1969, 14 banks with deposits of ₹50 crore or more were nationalised. In 1980, 6 more banks with deposits of ₹200 crore or more were nationalised.",
+          "Today India has many kinds of banks: commercial banks (public sector, private sector, foreign), Regional Rural Banks, cooperative banks, small finance banks and payments banks. Each type has a different purpose and different rules.",
+          "Jammu & Kashmir Bank (J&K Bank) was established in 1938 and has its head office in Srinagar. It is a private-sector bank in which the J&K (UT) government is the majority shareholder, and it acts as the main banker for the J&K government."
+        ],
+        "real_life": "Think of a bank as a big water tank in a village. Many families pour in a little water (deposits). A farmer who needs water for his field takes some out (loan) and later returns it with a little extra (interest). The tank keeper (bank) keeps some water aside always (reserves) so anyone who comes to take back their water is never refused.",
+        "key_concepts": [
+          {
+            "title": "Commercial banks",
+            "body": "Banks run for profit that serve everyone. Public sector banks: government holds more than 50% (e.g. SBI, Punjab National Bank). Private sector banks: mostly private shareholders. Foreign banks: banks from abroad working in India through branches or a wholly owned subsidiary.",
+            "example": "SBI is a public sector bank; a bank owned mainly by private investors is a private sector bank."
+          },
+          {
+            "title": "Regional Rural Banks (RRBs)",
+            "body": "Set up under the Regional Rural Banks Act, 1976 (first RRBs started on 2 October 1975 through an ordinance) to give credit to small farmers, labourers and artisans. Owned by the Central Government (50%), the sponsor bank (35%) and the State Government (15%).",
+            "example": "A village RRB lends ₹40,000 to a small farmer for seeds and fertiliser."
+          },
+          {
+            "title": "Cooperative banks",
+            "body": "Owned by their members, working on 'one member, one vote'. Short-term structure in a state: State Cooperative Bank (top) → District Central Cooperative Bank (district) → Primary Agricultural Credit Societies or PACS (village). Urban cooperative banks serve towns. RBI regulates their banking side.",
+            "example": "A farmer is a member of the village PACS, which gets funds from the district cooperative bank."
+          },
+          {
+            "title": "Small finance banks (SFBs)",
+            "body": "Full banks for the small customer: they take deposits and give loans to small farmers, micro businesses and low-income people. They must give 75% of their adjusted net bank credit to priority sectors, and at least half of their loans should be of up to ₹25 lakh.",
+            "example": "A street vendor gets a ₹50,000 business loan from a small finance bank."
+          },
+          {
+            "title": "Payments banks",
+            "body": "Small banks for deposits and payments only. They can accept deposits up to ₹2 lakh per customer, issue debit/ATM cards, do remittances and sell insurance or mutual funds as an agent. They cannot give loans and cannot issue credit cards. The idea came from the Nachiket Mor Committee.",
+            "example": "A migrant worker keeps ₹15,000 in a payments bank account and sends money home through it."
+          },
+          {
+            "title": "Scheduled vs non-scheduled banks",
+            "body": "A scheduled bank is listed in the Second Schedule of the RBI Act, 1934. It must have paid-up capital and reserves of at least ₹5 lakh and satisfy RBI that its business is run soundly. Scheduled banks can borrow from the RBI and must keep CRR with the RBI.",
+            "example": "All public sector banks, private banks, RRBs and most foreign banks are scheduled banks."
+          },
+          {
+            "title": "J&K Bank basics",
+            "body": "Established 1938, head office Srinagar. A private-sector bank with the J&K government as majority shareholder. It is a scheduled commercial bank and is the main banker to the J&K government.",
+            "example": "Salaries of many J&K government employees are paid through J&K Bank accounts."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Nationalisation numbers",
+            "trick": "1969 → 14 banks → ₹50 crore. 1980 → 6 banks → ₹200 crore. Remember '14 at 50, 6 at 200'.",
+            "example": "Q: deposit limit for 1980 nationalisation? → ₹200 crore."
+          },
+          {
+            "title": "RRB ownership 50-35-15",
+            "trick": "Centre takes half (50). Sponsor bank 'sponsors' most of the rest (35). State gets the smallest share (15).",
+            "example": "Centre 50% + Sponsor 35% + State 15% = 100%."
+          },
+          {
+            "title": "Bank history chain",
+            "trick": "Presidency banks → Imperial Bank (1921) → SBI (1955) → nationalisation (1969, 1980).",
+            "example": "Imperial Bank of India became SBI in 1955."
+          },
+          {
+            "title": "Payments bank = 'No loan, no credit card'",
+            "trick": "Payments banks take deposits (max ₹2 lakh) and move money. Anything that is lending — loans, credit cards — is not allowed.",
+            "example": "Can a payments bank issue a credit card? No."
+          },
+          {
+            "title": "Cooperative ladder",
+            "trick": "S-D-P from top to bottom: State Cooperative Bank → District Central Cooperative Bank → PACS.",
+            "example": "Village level = PACS."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Year / number facts",
+            "how_to_spot": "Asks 'in which year' or 'how many banks'.",
+            "approach": "Use the history chain: 1921 Imperial Bank, 1935 RBI, 1955 SBI, 1969 (14 banks), 1976 RRB Act, 1980 (6 banks)."
+          },
+          {
+            "name": "What a bank type can or cannot do",
+            "how_to_spot": "Words like 'EXCEPT', 'not allowed', 'can issue'.",
+            "approach": "Recall the purpose of the bank type. Payments banks: no lending. SFBs: small loans, 75% priority sector. RRBs: rural credit."
+          },
+          {
+            "name": "Statement combination",
+            "how_to_spot": "I, II, III statements with options like 'Only I and II'.",
+            "approach": "Check each statement alone, mark true/false, then pick the matching option. One wrong number (year, %, place) makes a statement false."
+          },
+          {
+            "name": "J&K Bank facts",
+            "how_to_spot": "Mentions J&K Bank directly.",
+            "approach": "1938, Srinagar, private-sector bank with J&K government as majority shareholder, banker to J&K government."
+          }
+        ],
+        "common_mistakes": [
+          "Mixing up 1969 and 1980 numbers: 14 banks went in 1969, 6 in 1980.",
+          "Thinking payments banks can give small loans — they cannot give any loans.",
+          "Swapping sponsor bank (35%) and State Government (15%) shares in RRBs.",
+          "Calling J&K Bank a public sector bank — it is a private-sector bank in which the J&K government holds the majority stake.",
+          "Thinking PACS are banks — they are village credit societies at the bottom of the cooperative ladder."
+        ],
+        "speed_tips": [
+          "Make one timeline line on paper: 1921 → 1935 → 1949 → 1955 → 1969 → 1976 → 1980. Most history questions fall on it.",
+          "In 'EXCEPT' questions, look for the one option that means lending when the bank type is a payments bank.",
+          "In statement questions, a wrong number or place is the most common trap — check figures first."
+        ],
+        "remember": [
+          "Imperial Bank of India: 1921 (three Presidency banks merged).",
+          "SBI: 1955, took over Imperial Bank.",
+          "Nationalisation: 1969 – 14 banks (₹50 crore+); 1980 – 6 banks (₹200 crore+).",
+          "RRB Act 1976; ownership Centre 50 : Sponsor 35 : State 15.",
+          "Payments bank: deposits up to ₹2 lakh, no loans, no credit cards.",
+          "SFB: 75% of credit to priority sector.",
+          "Scheduled bank: in Second Schedule of RBI Act 1934, capital + reserves at least ₹5 lakh.",
+          "J&K Bank: 1938, HQ Srinagar, J&K government majority shareholder."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Which banks were nationalised in 1969 and why?",
+          "answer": "14 banks having deposits of ₹50 crore or more, so that credit could reach farmers, small industries and rural areas.",
+          "options": [
+            "6 banks with deposits of ₹200 crore or more, to take credit to rural areas",
+            "14 banks with deposits of ₹200 crore or more, to fund heavy industry",
+            "14 banks with deposits of ₹50 crore or more, to take credit to farmers, small industries and rural areas",
+            "20 banks with deposits of ₹50 crore or more, to fund the Five-Year Plans",
+            "8 banks with deposits of ₹100 crore or more, to strengthen RBI's control over money supply"
+          ],
+          "correct": "C",
+          "steps": [
+            "Recall the date: 19 July 1969.",
+            "Count: 14 large banks.",
+            "Rule used: deposits of ₹50 crore or more.",
+            "Aim: spread banking to neglected sectors and villages."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A customer wants a ₹1 lakh loan from a payments bank. Will he get it?",
+          "answer": "No. Payments banks are not allowed to give loans of any kind.",
+          "options": [
+            "No — payments banks are not allowed to give loans of any kind",
+            "Yes — payments banks can lend up to ₹2 lakh",
+            "Yes, but only against a fixed deposit kept with the payments bank",
+            "Yes, as a credit card with a ₹1 lakh limit",
+            "Yes — loans up to ₹1 lakh are allowed for small customers"
+          ],
+          "correct": "A",
+          "steps": [
+            "Payments banks can only take deposits (up to ₹2 lakh) and handle payments.",
+            "Lending, including credit cards, is not permitted.",
+            "He should approach a commercial bank, SFB, RRB or cooperative bank."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "An RRB has total share capital of ₹200 crore. How much does each owner hold?",
+          "answer": "Centre ₹100 crore, sponsor bank ₹70 crore, State Government ₹30 crore.",
+          "options": [
+            "Centre ₹100 crore, State Government ₹70 crore, sponsor bank ₹30 crore",
+            "Sponsor bank ₹100 crore, Centre ₹70 crore, State Government ₹30 crore",
+            "Centre ₹50 crore, sponsor bank ₹35 crore, State Government ₹15 crore",
+            "Centre ₹100 crore, sponsor bank ₹50 crore, State Government ₹50 crore",
+            "Centre ₹100 crore, sponsor bank ₹70 crore, State Government ₹30 crore"
+          ],
+          "correct": "E",
+          "steps": [
+            "Shares: Centre 50%, sponsor bank 35%, State 15%.",
+            "50% of 200 = 100; 35% of 200 = 70; 15% of 200 = 30.",
+            "Check: 100 + 70 + 30 = 200."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Is J&K Bank a public sector bank?",
+          "answer": "No. It is a private-sector bank in which the J&K government holds the majority of shares.",
+          "options": [
+            "Yes — it is a public sector bank because a government holds the majority of shares",
+            "No — it is a private-sector bank in which the J&K government holds the majority of shares",
+            "Yes — it is a nationalised bank since 1969",
+            "No — it is a Regional Rural Bank sponsored by the J&K government",
+            "No — it is a cooperative bank owned by its members"
+          ],
+          "correct": "B",
+          "steps": [
+            "Public sector bank means the Central Government owns more than 50%.",
+            "In J&K Bank the majority owner is the J&K (UT) government, not the Centre.",
+            "So it is classified as a private-sector bank."
+          ],
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "banking-basics-01",
+          "prompt": "In which year were 14 major commercial banks of India nationalised?",
+          "options": [
+            "1980",
+            "1969",
+            "1949",
+            "1955",
+            "1991"
+          ],
+          "answer": "B",
+          "explanation": "On 19 July 1969 the government nationalised 14 banks that had deposits of ₹50 crore or more.",
+          "steps": [
+            "On 19 July 1969 the government nationalised 14 banks that had deposits of ₹50 crore or more."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-basics-02",
+          "prompt": "The State Bank of India was formed in 1955 by taking over which bank?",
+          "options": [
+            "Imperial Bank of India",
+            "Bank of Hindustan",
+            "Punjab National Bank",
+            "Reserve Bank of India",
+            "Allahabad Bank"
+          ],
+          "answer": "A",
+          "explanation": "SBI was created in 1955 by taking over the Imperial Bank of India, which itself was formed in 1921 from the three Presidency banks.",
+          "steps": [
+            "SBI was created in 1955 by taking over the Imperial Bank of India, which itself was formed in 1921 from the three Presidency banks."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-basics-03",
+          "prompt": "Where is the head office of Jammu & Kashmir Bank?",
+          "options": [
+            "Leh",
+            "Anantnag",
+            "New Delhi",
+            "Jammu",
+            "Srinagar"
+          ],
+          "answer": "E",
+          "explanation": "J&K Bank, established in 1938, has its head office (corporate headquarters) in Srinagar.",
+          "steps": [
+            "J&K Bank, established in 1938, has its head office (corporate headquarters) in Srinagar."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-basics-04",
+          "prompt": "Which type of bank is NOT allowed to give loans?",
+          "options": [
+            "Foreign bank",
+            "Urban cooperative bank",
+            "Payments bank",
+            "Small finance bank",
+            "Regional Rural Bank"
+          ],
+          "answer": "C",
+          "explanation": "Payments banks can only take deposits and handle payments. Lending is not allowed for them.",
+          "steps": [
+            "Payments banks can only take deposits and handle payments.",
+            "Lending is not allowed for them."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-basics-05",
+          "prompt": "A 'scheduled bank' is a bank included in which schedule of the RBI Act, 1934?",
+          "options": [
+            "Fifth Schedule",
+            "Third Schedule",
+            "Seventh Schedule",
+            "Second Schedule",
+            "First Schedule"
+          ],
+          "answer": "D",
+          "explanation": "Banks listed in the Second Schedule of the RBI Act, 1934 are called scheduled banks.",
+          "steps": [
+            "Banks listed in the Second Schedule of the RBI Act, 1934 are called scheduled banks."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-basics-06",
+          "prompt": "What is the shareholding pattern of a Regional Rural Bank?",
+          "options": [
+            "Central Government 15%, Sponsor bank 35%, State Government 50%",
+            "Central Government 50%, Sponsor bank 35%, State Government 15%",
+            "Central Government 35%, Sponsor bank 50%, State Government 15%",
+            "Central Government 40%, Sponsor bank 40%, State Government 20%",
+            "Central Government 50%, Sponsor bank 15%, State Government 35%"
+          ],
+          "answer": "B",
+          "explanation": "RRBs are jointly owned: the Centre holds half, the sponsor bank 35% and the State Government 15%.",
+          "steps": [
+            "RRBs are jointly owned: the Centre holds half, the sponsor bank 35% and the State Government 15%."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-basics-07",
+          "prompt": "How many banks were nationalised in the second round of nationalisation in 1980?",
+          "options": [
+            "12",
+            "14",
+            "8",
+            "6",
+            "20"
+          ],
+          "answer": "D",
+          "explanation": "In 1980, 6 more banks with deposits of ₹200 crore or more were nationalised. The first round in 1969 covered 14 banks.",
+          "steps": [
+            "In 1980, 6 more banks with deposits of ₹200 crore or more were nationalised.",
+            "The first round in 1969 covered 14 banks."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-basics-08",
+          "prompt": "What is the maximum balance a payments bank can hold for an individual customer?",
+          "options": [
+            "₹2 lakh",
+            "₹10 lakh",
+            "₹5 lakh",
+            "No limit",
+            "₹1 lakh"
+          ],
+          "answer": "A",
+          "explanation": "RBI allows payments banks to hold deposits of up to ₹2 lakh per customer (this was raised from ₹1 lakh in 2021).",
+          "steps": [
+            "RBI allows payments banks to hold deposits of up to ₹2 lakh per customer (this was raised from ₹1 lakh in 2021)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-basics-09",
+          "prompt": "Which is the correct order of the short-term cooperative credit structure in a state, from top to bottom?",
+          "options": [
+            "State Cooperative Bank → PACS → District Central Cooperative Bank",
+            "PACS → District Central Cooperative Bank → State Cooperative Bank",
+            "NABARD → PACS → State Cooperative Bank",
+            "District Central Cooperative Bank → State Cooperative Bank → PACS",
+            "State Cooperative Bank → District Central Cooperative Bank → PACS"
+          ],
+          "answer": "E",
+          "explanation": "The State Cooperative Bank is at the top, the District Central Cooperative Bank in the middle, and PACS at the village level.",
+          "steps": [
+            "The State Cooperative Bank is at the top, the District Central Cooperative Bank in the middle, and PACS at the village level."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-basics-10",
+          "prompt": "In which year was Jammu & Kashmir Bank established?",
+          "options": [
+            "1947",
+            "1921",
+            "1938",
+            "1969",
+            "1955"
+          ],
+          "answer": "C",
+          "explanation": "J&K Bank was established in 1938, before Independence, with its head office in Srinagar.",
+          "steps": [
+            "J&K Bank was established in 1938, before Independence, with its head office in Srinagar."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-basics-11",
+          "prompt": "Consider the following statements:\nI. The Imperial Bank of India was formed in 1921 by merging the three Presidency banks.\nII. SBI was set up on the recommendation of the All India Rural Credit Survey Committee.\nIII. In 1969, banks with deposits of ₹50 crore or more were nationalised.\nWhich of the statements is/are correct?",
+          "options": [
+            "Only I and II",
+            "Only I",
+            "Only I and III",
+            "Only II and III",
+            "I, II and III"
+          ],
+          "answer": "E",
+          "explanation": "All three are true: Imperial Bank came in 1921, SBI (1955) followed the Rural Credit Survey Committee's advice, and the 1969 cut-off was ₹50 crore of deposits.",
+          "steps": [
+            "All three are true: Imperial Bank came in 1921, SBI (1955) followed the Rural Credit Survey Committee's advice, and the 1969 cut-off was ₹50 crore of deposits."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "banking-basics-12",
+          "prompt": "Which of the following statements about small finance banks is correct?",
+          "options": [
+            "They must give 75% of their adjusted net bank credit to priority sectors",
+            "They are regulated by NABARD instead of RBI",
+            "They can open branches only within one district",
+            "They cannot accept deposits from the public",
+            "They cannot give any loan above ₹25 lakh"
+          ],
+          "answer": "A",
+          "explanation": "SFBs must lend 75% of ANBC to priority sectors. They do take deposits, are regulated by RBI, and only half of their loans need to be of up to ₹25 lakh — bigger loans are allowed.",
+          "steps": [
+            "SFBs must lend 75% of ANBC to priority sectors.",
+            "They do take deposits, are regulated by RBI, and only half of their loans need to be of up to ₹25 lakh — bigger loans are allowed."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "banking-basics-13",
+          "prompt": "The concept of 'payments banks' in India was recommended by which committee?",
+          "options": [
+            "Gorwala Committee",
+            "Nachiket Mor Committee",
+            "Rangarajan Committee",
+            "Narasimham Committee",
+            "Urjit Patel Committee"
+          ],
+          "answer": "B",
+          "explanation": "The Nachiket Mor Committee (2013) on financial services for small businesses and low-income households suggested payments banks.",
+          "steps": [
+            "The Nachiket Mor Committee (2013) on financial services for small businesses and low-income households suggested payments banks."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "banking-basics-14",
+          "prompt": "Consider the following statements about J&K Bank:\nI. It was established in 1938.\nII. Its head office is in Srinagar.\nIII. It is a public sector bank majority-owned by the Central Government.\nWhich of the statements is/are correct?",
+          "options": [
+            "Only I and III",
+            "Only II",
+            "Only II and III",
+            "Only I and II",
+            "I, II and III"
+          ],
+          "answer": "D",
+          "explanation": "J&K Bank was set up in 1938 and is headquartered in Srinagar. It is a private-sector bank whose majority owner is the J&K government, not the Centre, so III is false.",
+          "steps": [
+            "J&K Bank was set up in 1938 and is headquartered in Srinagar.",
+            "It is a private-sector bank whose majority owner is the J&K government, not the Centre, so III is false."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "banking-basics-15",
+          "prompt": "A payments bank can do all of the following EXCEPT:",
+          "options": [
+            "Issue ATM/debit cards",
+            "Distribute insurance products as an agent",
+            "Issue credit cards to its customers",
+            "Accept savings deposits",
+            "Provide remittance services"
+          ],
+          "answer": "C",
+          "explanation": "Issuing a credit card is a form of lending, which payments banks are not allowed to do. The other services are permitted.",
+          "steps": [
+            "Issuing a credit card is a form of lending, which payments banks are not allowed to do.",
+            "The other services are permitted."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rbi-monetary-policy",
+      "title": "RBI & Monetary Policy",
+      "tagline": "How the RBI controls money and inflation — CRR, SLR, repo, SDF, MSF, OMO and the MPC, made simple.",
+      "position": 2,
+      "estimated_minutes": 35,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "The Reserve Bank of India (RBI) is India's central bank. It started on 1 April 1935 under the RBI Act, 1934, as a private shareholders' bank. It was nationalised on 1 January 1949. Its head office moved from Kolkata to Mumbai in 1937.",
+          "The RBI issues currency notes, acts as banker to the government and to banks, regulates and supervises banks, manages foreign exchange (under FEMA, 1999), runs and regulates payment systems, and manages government borrowing. It is also the 'lender of last resort' — the bank that helps banks in an emergency.",
+          "Monetary policy means controlling how much money flows in the economy and at what price (interest rate). When prices rise too fast (inflation), RBI makes money costlier and scarcer. When the economy is slow, it makes money cheaper and more easily available.",
+          "Since 2016, a six-member Monetary Policy Committee (MPC) decides the policy repo rate. Under the inflation-targeting framework set in 2016, the target is 4% CPI inflation with a band of 2% to 6%. The government fixes this target with the RBI and reviews it every five years."
+        ],
+        "real_life": "Imagine RBI as the main water valve of a city. If the city is flooding (too much money, rising prices), RBI tightens the valve — it raises the repo rate or CRR, so banks have less money to lend and loans get costlier. If fields are drying (slow growth), it opens the valve — cuts rates or buys bonds, so more money flows.",
+        "key_concepts": [
+          {
+            "title": "CRR — Cash Reserve Ratio",
+            "body": "Part of a bank's Net Demand and Time Liabilities (NDTL — mainly deposits) that must be kept as CASH with the RBI. The bank earns no interest on it. Legal basis: Section 42 of the RBI Act. Higher CRR → less money for loans.",
+            "example": "Deposits (NDTL) ₹1,000 crore, CRR 4% (example rate) → ₹40 crore kept with RBI."
+          },
+          {
+            "title": "SLR — Statutory Liquidity Ratio",
+            "body": "Part of NDTL that a bank must keep with ITSELF in safe liquid assets: cash, gold, or approved government securities. Legal basis: Section 24 of the Banking Regulation Act. Higher SLR → less money for loans.",
+            "example": "NDTL ₹1,000 crore, SLR 18% (example rate) → ₹180 crore in government securities, gold or cash."
+          },
+          {
+            "title": "Repo and reverse repo",
+            "body": "Repo rate: rate at which RBI lends short-term money to banks against government securities (bank sells securities and promises to buy them back). Reverse repo: rate at which RBI absorbs (borrows) money from banks by giving them securities.",
+            "example": "If repo goes up, banks pay more to borrow from RBI and raise loan rates."
+          },
+          {
+            "title": "SDF and MSF — the corridor",
+            "body": "Standing Deposit Facility (SDF, from April 2022): banks park extra money with RBI overnight WITHOUT RBI giving securities; it is the floor of the corridor. Marginal Standing Facility (MSF, from 2011): banks borrow overnight in emergency, even by dipping into their SLR securities; it is the ceiling. Repo sits between them. The Bank rate is aligned with the MSF rate.",
+            "example": "Order of rates: SDF < Repo < MSF (= Bank rate)."
+          },
+          {
+            "title": "OMO and LAF",
+            "body": "Open Market Operations (OMO): RBI buys or sells government securities in the market. Buying puts money into the system; selling takes money out. The Liquidity Adjustment Facility (LAF) is the daily framework of repo, reverse repo and SDF used to manage short-term liquidity.",
+            "example": "RBI buys bonds worth ₹10,000 crore → banks get ₹10,000 crore cash → liquidity rises."
+          },
+          {
+            "title": "Monetary Policy Committee (MPC)",
+            "body": "Six members: three from RBI (Governor as chairperson, the Deputy Governor in charge of monetary policy, one officer nominated by the RBI board) and three external members appointed by the Central Government for four years. Quorum is four; decisions by majority; in a tie the Governor has a casting vote. It meets at least four times a year.",
+            "example": "Vote 3–3 → the Governor's casting vote decides."
+          },
+          {
+            "title": "Qualitative tools",
+            "body": "Besides rate and ratio tools (quantitative), RBI also uses qualitative tools: moral suasion (persuading banks), margin requirements on loans, selective credit control and direct action against a bank.",
+            "example": "RBI asking banks to be careful about lending to a risky sector is moral suasion."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "CRR with RBI, SLR with self",
+            "trick": "C for 'Central bank' — CRR sits with RBI as cash. S for 'Self' — SLR stays with the bank in cash/gold/govt securities.",
+            "example": "Gold can count for SLR, not for CRR."
+          },
+          {
+            "title": "Tight vs loose",
+            "trick": "Up = tight (fight inflation): raise repo, CRR, SLR, or SELL bonds. Down = loose (boost growth): cut rates/ratios or BUY bonds.",
+            "example": "RBI sells government securities → money leaves banks → tightening."
+          },
+          {
+            "title": "Corridor order",
+            "trick": "Floor SDF → middle Repo → ceiling MSF/Bank rate. 'S-R-M' like 'Small, Regular, Max'.",
+            "example": "MSF is always the highest of the three."
+          },
+          {
+            "title": "Basis points",
+            "trick": "1 basis point (bp) = 0.01%. 100 bps = 1%. 25 bps = 0.25%.",
+            "example": "Repo raised by 50 bps → up by 0.50 percentage points."
+          },
+          {
+            "title": "CRR/SLR calculation",
+            "trick": "Amount = NDTL × rate ÷ 100. Change in amount = NDTL × change in rate ÷ 100.",
+            "example": "NDTL ₹2,000 crore, CRR cut by 0.5% → 2000 × 0.5 ÷ 100 = ₹10 crore freed."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Definition of a tool",
+            "how_to_spot": "Asks 'rate at which…' or 'kept with…'.",
+            "approach": "Decide who lends to whom (RBI → bank = repo/MSF; bank → RBI = reverse repo/SDF), and where reserves are kept (RBI = CRR; self = SLR)."
+          },
+          {
+            "name": "Effect on liquidity or inflation",
+            "how_to_spot": "'What will happen if RBI raises/cuts…'",
+            "approach": "Raising any rate/ratio or selling bonds reduces money and fights inflation; the opposite adds money."
+          },
+          {
+            "name": "MPC and inflation target facts",
+            "how_to_spot": "Mentions MPC, members, target, casting vote.",
+            "approach": "6 members (3 RBI + 3 external), Governor chairs and has casting vote, external term 4 years, target 4% ± 2% on CPI, failure = outside band for 3 straight quarters."
+          },
+          {
+            "name": "Small calculation",
+            "how_to_spot": "NDTL figure with CRR/SLR percentages given.",
+            "approach": "Use the percentages given in the question (not today's actual rates) and multiply."
+          }
+        ],
+        "common_mistakes": [
+          "Thinking banks earn interest on CRR — they do not.",
+          "Putting gold or government securities under CRR — they count only for SLR.",
+          "Mixing repo (RBI gives money) and reverse repo (RBI takes money).",
+          "Thinking the Finance Minister chairs the MPC — the RBI Governor does.",
+          "Memorising 'current' repo or CRR values — they change. Learn the concept and check the latest RBI policy statement."
+        ],
+        "speed_tips": [
+          "For effect questions, just ask: does this put money into banks or take it out?",
+          "In calculations, the question always gives the rates — never use rates from memory.",
+          "Remember the years as a pair: RBI 1935 start, 1949 nationalised."
+        ],
+        "remember": [
+          "RBI: set up 1 April 1935 (RBI Act 1934), nationalised 1 January 1949, HQ Mumbai.",
+          "CRR: cash with RBI, no interest (Section 42, RBI Act).",
+          "SLR: cash, gold, approved govt securities kept by the bank itself (Section 24, BR Act).",
+          "Repo = RBI lends to banks; reverse repo/SDF = RBI absorbs money.",
+          "Corridor: SDF (floor) < Repo < MSF (ceiling); Bank rate aligned with MSF.",
+          "OMO purchase adds liquidity; OMO sale removes it.",
+          "MPC: 6 members, Governor chairs with casting vote, quorum 4.",
+          "Inflation target (2016 framework): 4% CPI, band 2%–6%; failure = outside band 3 quarters in a row.",
+          "Policy rates change — always check the latest RBI announcement."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A bank's NDTL is ₹5,000 crore. Assume CRR is 4% and SLR is 18%. How much must it keep with the RBI and how much in SLR assets?",
+          "answer": "₹200 crore cash with RBI (CRR) and ₹900 crore in SLR assets.",
+          "options": [
+            "₹900 crore cash with RBI (CRR) and ₹200 crore in SLR assets",
+            "₹20 crore cash with RBI (CRR) and ₹90 crore in SLR assets",
+            "₹2,000 crore cash with RBI (CRR) and ₹9,000 crore in SLR assets",
+            "₹200 crore cash with RBI (CRR) and ₹900 crore in SLR assets",
+            "₹200 crore cash with RBI (CRR) and ₹1,100 crore in SLR assets"
+          ],
+          "correct": "D",
+          "steps": [
+            "CRR = 5000 × 4 ÷ 100 = ₹200 crore, kept as cash with RBI.",
+            "SLR = 5000 × 18 ÷ 100 = ₹900 crore, kept by the bank in cash, gold or approved govt securities.",
+            "Money left for lending is reduced by both."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Inflation is rising fast. Name two steps RBI may take.",
+          "answer": "Raise the repo rate and sell government securities through OMO (it can also raise CRR).",
+          "options": [
+            "Cut the repo rate and buy government securities through OMO",
+            "Raise the repo rate and sell government securities through OMO",
+            "Raise the repo rate and buy government securities through OMO",
+            "Cut the repo rate and sell government securities through OMO",
+            "Cut CRR and buy government securities through OMO"
+          ],
+          "correct": "B",
+          "steps": [
+            "Inflation means too much money chasing goods.",
+            "Raising repo makes bank borrowing and loans costlier.",
+            "Selling bonds in OMO pulls cash out of banks.",
+            "Both reduce money supply and cool prices."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Arrange SDF rate, repo rate and MSF rate from lowest to highest.",
+          "answer": "SDF rate < Repo rate < MSF rate.",
+          "options": [
+            "Repo rate < SDF rate < MSF rate",
+            "MSF rate < Repo rate < SDF rate",
+            "SDF rate < MSF rate < Repo rate",
+            "Repo rate < MSF rate < SDF rate",
+            "SDF rate < Repo rate < MSF rate"
+          ],
+          "correct": "E",
+          "steps": [
+            "SDF is where banks park extra money — the floor.",
+            "Repo is the main policy rate — the middle.",
+            "MSF is the emergency borrowing window — the ceiling, and the Bank rate is aligned with it."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "In an MPC meeting, 3 members vote to raise the rate and 3 vote to hold. What happens?",
+          "answer": "The Governor uses the casting (second) vote, and that decides the outcome.",
+          "options": [
+            "The Governor uses the casting (second) vote, and that decides the outcome",
+            "The rate is held because there is no majority",
+            "The decision is referred to the Finance Ministry",
+            "A fresh vote is taken at the next MPC meeting",
+            "The Deputy Governor's vote breaks the tie"
+          ],
+          "correct": "A",
+          "steps": [
+            "MPC has 6 members; decisions are by majority.",
+            "A 3–3 split is a tie.",
+            "In a tie, the RBI Governor (chairperson) has a casting vote."
+          ],
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rbi-monetary-policy-01",
+          "prompt": "In which year did the Reserve Bank of India start functioning?",
+          "options": [
+            "1969",
+            "1949",
+            "1935",
+            "1921",
+            "1947"
+          ],
+          "answer": "C",
+          "explanation": "RBI began on 1 April 1935 under the RBI Act, 1934. It was nationalised later, in 1949.",
+          "steps": [
+            "RBI began on 1 April 1935 under the RBI Act, 1934.",
+            "It was nationalised later, in 1949."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rbi-monetary-policy-02",
+          "prompt": "The rate at which the RBI lends short-term money to banks against government securities is called the:",
+          "options": [
+            "Base rate",
+            "Statutory Liquidity Ratio",
+            "Cash Reserve Ratio",
+            "Repo rate",
+            "Reverse repo rate"
+          ],
+          "answer": "D",
+          "explanation": "Under repo, banks sell securities to RBI with a promise to buy them back, and RBI charges the repo rate on that loan.",
+          "steps": [
+            "Under repo, banks sell securities to RBI with a promise to buy them back, and RBI charges the repo rate on that loan."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rbi-monetary-policy-03",
+          "prompt": "Under the Cash Reserve Ratio (CRR), banks must keep a part of their deposits:",
+          "options": [
+            "As cash with the RBI",
+            "As gold in their own vaults",
+            "As loans to priority sectors",
+            "As deposits with NABARD",
+            "As government bonds with the bank itself"
+          ],
+          "answer": "A",
+          "explanation": "CRR is held as cash with the RBI and earns no interest. Gold and bonds count only for SLR.",
+          "steps": [
+            "CRR is held as cash with the RBI and earns no interest.",
+            "Gold and bonds count only for SLR."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rbi-monetary-policy-04",
+          "prompt": "How many members does the Monetary Policy Committee have?",
+          "options": [
+            "4",
+            "7",
+            "9",
+            "5",
+            "6"
+          ],
+          "answer": "E",
+          "explanation": "The MPC has six members: three from the RBI and three external members appointed by the Central Government.",
+          "steps": [
+            "The MPC has six members: three from the RBI and three external members appointed by the Central Government."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rbi-monetary-policy-05",
+          "prompt": "To control high inflation, what is the RBI most likely to do?",
+          "options": [
+            "Cut the CRR",
+            "Raise the repo rate",
+            "Cut the repo rate",
+            "Lower the SLR",
+            "Buy government securities in the open market"
+          ],
+          "answer": "B",
+          "explanation": "Raising the repo rate makes borrowing costlier, reduces demand and helps cool prices. The other steps add money to the system.",
+          "steps": [
+            "Raising the repo rate makes borrowing costlier, reduces demand and helps cool prices.",
+            "The other steps add money to the system."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rbi-monetary-policy-06",
+          "prompt": "Which assets can a bank hold to meet its Statutory Liquidity Ratio (SLR)?",
+          "options": [
+            "Loans given to customers",
+            "Shares of listed companies",
+            "Corporate bonds and debentures",
+            "Cash, gold and approved government securities",
+            "Real estate owned by the bank"
+          ],
+          "answer": "D",
+          "explanation": "SLR must be kept in safe liquid assets: cash, gold or approved government securities.",
+          "steps": [
+            "SLR must be kept in safe liquid assets: cash, gold or approved government securities."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rbi-monetary-policy-07",
+          "prompt": "Who is the chairperson of the Monetary Policy Committee?",
+          "options": [
+            "The senior-most external member",
+            "The Governor of the RBI",
+            "The Chief Economic Adviser",
+            "The Finance Secretary",
+            "The Union Finance Minister"
+          ],
+          "answer": "B",
+          "explanation": "The RBI Governor is the ex-officio chairperson of the MPC and has a casting vote in a tie.",
+          "steps": [
+            "The RBI Governor is the ex-officio chairperson of the MPC and has a casting vote in a tie."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rbi-monetary-policy-08",
+          "prompt": "In which year was the RBI nationalised?",
+          "options": [
+            "1935",
+            "1950",
+            "1969",
+            "1947",
+            "1949"
+          ],
+          "answer": "E",
+          "explanation": "RBI started as a shareholders' bank in 1935 and was nationalised on 1 January 1949.",
+          "steps": [
+            "RBI started as a shareholders' bank in 1935 and was nationalised on 1 January 1949."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rbi-monetary-policy-09",
+          "prompt": "When the RBI buys government securities through Open Market Operations, what happens?",
+          "options": [
+            "The CRR automatically rises",
+            "Banks must keep more SLR",
+            "Liquidity (money) in the banking system increases",
+            "Liquidity in the banking system decreases",
+            "The repo rate automatically rises"
+          ],
+          "answer": "C",
+          "explanation": "When RBI buys bonds it pays cash to banks, so the money available in the system goes up.",
+          "steps": [
+            "When RBI buys bonds it pays cash to banks, so the money available in the system goes up."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rbi-monetary-policy-10",
+          "prompt": "Which facility forms the floor of the RBI's liquidity adjustment corridor since 2022?",
+          "options": [
+            "Standing Deposit Facility",
+            "Bank rate",
+            "Marginal Standing Facility",
+            "Cash Reserve Ratio",
+            "Repo rate"
+          ],
+          "answer": "A",
+          "explanation": "The Standing Deposit Facility (SDF), introduced in April 2022, is the lowest rate in the corridor; MSF is the ceiling.",
+          "steps": [
+            "The Standing Deposit Facility (SDF), introduced in April 2022, is the lowest rate in the corridor; MSF is the ceiling."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rbi-monetary-policy-11",
+          "prompt": "Consider the following statements about the Marginal Standing Facility (MSF):\nI. Under MSF, banks can borrow overnight even by dipping into their SLR securities.\nII. The MSF rate is higher than the repo rate.\nIII. MSF forms the floor of the policy rate corridor.\nWhich of the statements is/are correct?",
+          "options": [
+            "I, II and III",
+            "Only I and II",
+            "Only I and III",
+            "Only II and III",
+            "Only I"
+          ],
+          "answer": "B",
+          "explanation": "MSF is an emergency overnight window, allowed even from SLR holdings, and its rate is above repo. It is the ceiling of the corridor, not the floor.",
+          "steps": [
+            "MSF is an emergency overnight window, allowed even from SLR holdings, and its rate is above repo.",
+            "It is the ceiling of the corridor, not the floor."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rbi-monetary-policy-12",
+          "prompt": "How is the Standing Deposit Facility (SDF) different from the reverse repo?",
+          "options": [
+            "Under SDF, the RBI absorbs money without giving government securities as collateral",
+            "SDF puts money into banks while reverse repo takes it out",
+            "SDF is available only to NBFCs",
+            "The SDF rate is higher than the MSF rate",
+            "SDF is a one-year deposit facility"
+          ],
+          "answer": "A",
+          "explanation": "Under reverse repo RBI must give securities as collateral. SDF lets RBI absorb money without collateral, which is why it is a better floor tool.",
+          "steps": [
+            "Under reverse repo RBI must give securities as collateral.",
+            "SDF lets RBI absorb money without collateral, which is why it is a better floor tool."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rbi-monetary-policy-13",
+          "prompt": "Under the inflation-targeting framework, when is the RBI considered to have failed to meet the target?",
+          "options": [
+            "When CPI inflation crosses 4% in any month",
+            "When WPI inflation is above 6% for two quarters",
+            "When average CPI inflation stays above 6% or below 2% for three consecutive quarters",
+            "When inflation is above 4% for one full year",
+            "When GDP growth falls below 6% for six months"
+          ],
+          "answer": "C",
+          "explanation": "The law defines failure as average CPI inflation outside the 2%–6% band for three consecutive quarters.",
+          "steps": [
+            "The law defines failure as average CPI inflation outside the 2%–6% band for three consecutive quarters."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rbi-monetary-policy-14",
+          "prompt": "Consider the following statements about the MPC:\nI. Three of its members are from the RBI and three are appointed by the Central Government.\nII. In case of a tie, the Governor has a casting vote.\nIII. External members are appointed for a term of five years.\nWhich of the statements is/are correct?",
+          "options": [
+            "Only I and III",
+            "I, II and III",
+            "Only II and III",
+            "Only I and II",
+            "Only I"
+          ],
+          "answer": "D",
+          "explanation": "The MPC is 3 RBI + 3 external members, and the Governor breaks ties. External members serve four years, not five.",
+          "steps": [
+            "The MPC is 3 RBI + 3 external members, and the Governor breaks ties.",
+            "External members serve four years, not five."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rbi-monetary-policy-15",
+          "prompt": "A bank has NDTL of ₹1,000 crore. Assume CRR is 4% and SLR is 18%. How much must it keep as cash with the RBI and in SLR assets respectively?",
+          "options": [
+            "₹220 crore and ₹40 crore",
+            "₹180 crore and ₹40 crore",
+            "₹40 crore and ₹220 crore",
+            "₹4 crore and ₹18 crore",
+            "₹40 crore and ₹180 crore"
+          ],
+          "answer": "E",
+          "explanation": "CRR = 1000 × 4% = ₹40 crore (cash with RBI). SLR = 1000 × 18% = ₹180 crore (kept by the bank).",
+          "steps": [
+            "CRR = 1000 × 4 ÷ 100 = ₹40 crore with RBI.",
+            "SLR = 1000 × 18 ÷ 100 = ₹180 crore with the bank.",
+            "Answer: ₹40 crore and ₹180 crore."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "banking-terms",
+      "title": "Important Banking Terms",
+      "tagline": "NPA, SMA, CASA, KYC, priority sector, Basel & CRAR, MCLR/EBLR, cheques — the words every banker uses.",
+      "position": 3,
+      "estimated_minutes": 35,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Every job has its own words. Banking words tell you how healthy a bank is (NPA, CRAR), how cheaply it gets money (CASA), whom it must lend to (priority sector), and how it prices loans (MCLR, EBLR).",
+          "A loan is 'standard' while the borrower pays on time. If interest or principal stays unpaid (overdue) for more than 90 days, the loan becomes a Non-Performing Asset (NPA). Before that, banks watch early signs using Special Mention Account (SMA) groups.",
+          "Banks must keep enough of their own money (capital) to absorb losses. The global rules for this are the Basel norms, made by the Basel Committee on Banking Supervision at the Bank for International Settlements in Basel, Switzerland. The key measure is CRAR (Capital to Risk-weighted Assets Ratio).",
+          "You will also meet customer-side terms: KYC, overdraft, bancassurance, and types of cheques. These are asked often because a bank officer deals with them every day."
+        ],
+        "real_life": "Suppose you lend ₹10,000 to a friend. If he pays monthly, all is fine (standard). If he misses one month, you start worrying (SMA). If he misses for three months, you write him in your diary as 'doubtful money' (NPA) and keep some of your own savings aside in case he never pays (provisioning). A bank does exactly this, at a much bigger scale.",
+        "key_concepts": [
+          {
+            "title": "NPA and its classes",
+            "body": "A loan becomes an NPA when interest or principal is overdue for more than 90 days. Substandard: NPA for up to 12 months. Doubtful: NPA for more than 12 months. Loss: the bank or auditor/RBI has found it uncollectible but it is not yet written off. Gross NPA − provisions = Net NPA.",
+            "example": "EMI unpaid since 1 January; on day 91 the loan becomes an NPA (substandard)."
+          },
+          {
+            "title": "SMA — early warning",
+            "body": "Special Mention Accounts show stress before NPA: SMA-0 = overdue 1–30 days, SMA-1 = 31–60 days, SMA-2 = 61–90 days.",
+            "example": "Overdue 45 days → SMA-1."
+          },
+          {
+            "title": "Provisioning and PCR",
+            "body": "Banks set aside money from profit against bad loans. Higher for worse classes: substandard generally 15%, loss assets 100%. Provision Coverage Ratio (PCR) = provisions ÷ gross NPA × 100.",
+            "example": "Gross NPA ₹200 crore, provisions ₹150 crore → PCR 75%."
+          },
+          {
+            "title": "CASA, KYC, priority sector",
+            "body": "CASA = Current Account + Savings Account deposits; low-cost money for banks, so a higher CASA ratio is better. KYC (Know Your Customer) = verifying identity and address with officially valid documents such as passport, driving licence, voter ID or proof of Aadhaar, plus PAN (or Form 60). Priority sector lending: domestic banks must give 40% of their Adjusted Net Bank Credit (ANBC) or credit equivalent of off-balance sheet exposure, whichever is higher, to sectors like agriculture, MSMEs, education, housing; agriculture alone 18%.",
+            "example": "Bank with ANBC ₹1,000 crore must lend at least ₹400 crore to priority sectors, ₹180 crore of it to agriculture."
+          },
+          {
+            "title": "Basel norms and CRAR",
+            "body": "Basel I (1988) focused on credit risk with 8% capital. Basel II (2004) has three pillars: minimum capital, supervisory review, market discipline. Basel III (2010, after the 2008 crisis) added a capital conservation buffer, Liquidity Coverage Ratio, Net Stable Funding Ratio and leverage ratio. CRAR = (Tier 1 + Tier 2 capital) ÷ risk-weighted assets × 100. RBI requires 9% minimum CRAR (stricter than Basel's 8%), plus a 2.5% capital conservation buffer.",
+            "example": "Capital ₹90 crore, risk-weighted assets ₹750 crore → CRAR 12%."
+          },
+          {
+            "title": "Loan pricing: BPLR → Base rate → MCLR → EBLR",
+            "body": "Benchmark Prime Lending Rate was replaced by the Base Rate (2010), then the Marginal Cost of Funds based Lending Rate, MCLR (April 2016), then the External Benchmark Lending Rate, EBLR (October 2019). Under EBLR, new floating-rate retail and MSE loans are linked to an outside benchmark like the RBI repo rate or a T-bill yield, and reset at least once in three months.",
+            "example": "Home loan = repo rate + bank's spread; if repo falls, the loan rate falls at the next reset."
+          },
+          {
+            "title": "NBFC, overdraft, bancassurance, cheques",
+            "body": "NBFC: a company that lends/invests like a bank but cannot accept demand deposits, cannot issue cheques drawn on itself, and its deposits have no DICGC insurance. Overdraft: withdrawing more than your balance up to a limit; interest only on the amount used. Bancassurance: a bank selling an insurer's policies. Cheques: bearer (anyone holding it), order (named person), crossed (two parallel lines — only into a bank account), account payee, post-dated, stale (older than 3 months).",
+            "example": "A cheque dated 1 March becomes stale after 31 May if not presented."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "90 days rule",
+            "trick": "SMA 0-1-2 cover 1–30, 31–60, 61–90 days. Day 91 onward = NPA.",
+            "example": "Overdue 70 days → SMA-2, not yet NPA."
+          },
+          {
+            "title": "NPA ladder by time",
+            "trick": "0–12 months as NPA → Substandard; beyond 12 months → Doubtful; declared uncollectible → Loss.",
+            "example": "NPA since 18 months → Doubtful."
+          },
+          {
+            "title": "India's capital rule = 9 + 2.5",
+            "trick": "Minimum CRAR 9% + capital conservation buffer 2.5% = 11.5% total.",
+            "example": "A bank at 10% CRAR meets the 9% minimum but not the buffer."
+          },
+          {
+            "title": "PSL 40-18",
+            "trick": "Priority sector 40% overall; agriculture 18% of it (of ANBC).",
+            "example": "ANBC ₹500 crore → PSL ₹200 crore; agriculture ₹90 crore."
+          },
+          {
+            "title": "Loan pricing order",
+            "trick": "'Banks Bring More Efficiency': BPLR → Base rate (2010) → MCLR (2016) → EBLR (2019).",
+            "example": "Which came just before EBLR? MCLR."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Classify an account",
+            "how_to_spot": "Number of overdue days or months as NPA is given.",
+            "approach": "Use 30/60/90 days for SMA and NPA; then 12 months to separate substandard from doubtful."
+          },
+          {
+            "name": "Ratio calculation",
+            "how_to_spot": "Capital, risk-weighted assets, NPA or deposit figures given.",
+            "approach": "CRAR = capital ÷ RWA; Net NPA = Gross − provisions; PCR = provisions ÷ gross NPA; CASA ratio = (CA + SA) ÷ total deposits."
+          },
+          {
+            "name": "Basel facts",
+            "how_to_spot": "Mentions Basel I/II/III, pillars, LCR.",
+            "approach": "I = 1988 credit risk; II = three pillars; III = buffers + LCR + NSFR + leverage ratio. India's minimum CRAR is 9%."
+          },
+          {
+            "name": "Term meaning",
+            "how_to_spot": "'What is meant by…' or 'Which is NOT allowed…'.",
+            "approach": "Recall the plain meaning and the one key rule for that term."
+          }
+        ],
+        "common_mistakes": [
+          "Saying a loan becomes NPA at 90 days — it is MORE than 90 days overdue.",
+          "Mixing CASA with term (fixed) deposits — fixed deposits are not CASA.",
+          "Taking India's minimum CRAR as 8% — Basel says 8%, but RBI requires 9%.",
+          "Thinking NBFCs can open savings accounts — they cannot take demand deposits.",
+          "Thinking a cheque is valid for 6 months — it is valid for 3 months."
+        ],
+        "speed_tips": [
+          "For classification questions, draw a quick time line: 30 | 60 | 90 days | 12 months.",
+          "For ratios, write the formula first, then put numbers — most errors come from using the wrong denominator.",
+          "In statement questions, check numbers (8% vs 9%, 3 vs 6 months) first; that is where traps are hidden."
+        ],
+        "remember": [
+          "NPA: overdue more than 90 days.",
+          "SMA-0: 1–30, SMA-1: 31–60, SMA-2: 61–90 days.",
+          "Substandard ≤ 12 months NPA; Doubtful > 12 months; Loss = uncollectible, 100% provision.",
+          "CASA = current + savings deposits (cheap funds).",
+          "PSL: 40% of ANBC/CEOBE (higher of the two); agriculture 18%.",
+          "Basel III: capital conservation buffer, LCR, NSFR, leverage ratio.",
+          "India: minimum CRAR 9% + 2.5% CCB.",
+          "BPLR → Base rate (2010) → MCLR (2016) → EBLR (2019).",
+          "Cheque validity: 3 months; crossed cheque only into an account."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A borrower's loan EMI has been unpaid for 75 days. How is the account classified?",
+          "answer": "SMA-2 (not yet an NPA).",
+          "options": [
+            "SMA-1",
+            "SMA-0",
+            "NPA (sub-standard asset)",
+            "SMA-2 (not yet an NPA)",
+            "Doubtful asset"
+          ],
+          "correct": "D",
+          "steps": [
+            "SMA-0 is 1–30 days, SMA-1 is 31–60 days, SMA-2 is 61–90 days.",
+            "75 days falls in 61–90.",
+            "It becomes an NPA only after 90 days."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A bank has Tier 1 capital ₹80 crore, Tier 2 capital ₹20 crore and risk-weighted assets ₹1,000 crore. Find CRAR. Does it meet India's 9% minimum?",
+          "answer": "CRAR = 10%; yes, it meets the 9% minimum (but not the full 11.5% with buffer).",
+          "options": [
+            "CRAR = 8%; no, it is below the 9% minimum",
+            "CRAR = 10%; no, it is below the 11.5% minimum",
+            "CRAR = 10%; yes, it meets the 9% minimum",
+            "CRAR = 2%; no, it is below the 9% minimum",
+            "CRAR = 11.5%; yes, it meets the minimum with the buffer"
+          ],
+          "correct": "C",
+          "steps": [
+            "Total capital = 80 + 20 = ₹100 crore.",
+            "CRAR = 100 ÷ 1000 × 100 = 10%.",
+            "10% > 9% minimum, but less than 9% + 2.5% = 11.5%."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Gross NPA of a bank is ₹400 crore and it has made provisions of ₹300 crore. Find Net NPA and PCR.",
+          "answer": "Net NPA = ₹100 crore; PCR = 75%.",
+          "options": [
+            "Net NPA = ₹100 crore; PCR = 75%",
+            "Net NPA = ₹100 crore; PCR = 25%",
+            "Net NPA = ₹700 crore; PCR = 75%",
+            "Net NPA = ₹300 crore; PCR = 133%",
+            "Net NPA = ₹100 crore; PCR = 33%"
+          ],
+          "correct": "A",
+          "steps": [
+            "Net NPA = Gross NPA − provisions = 400 − 300 = ₹100 crore.",
+            "PCR = 300 ÷ 400 × 100 = 75%."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Savings deposits ₹450 crore, current deposits ₹150 crore, term deposits ₹900 crore. Find the CASA ratio.",
+          "answer": "40%.",
+          "options": [
+            "30%",
+            "60%",
+            "66.7%",
+            "40%",
+            "50%"
+          ],
+          "correct": "D",
+          "steps": [
+            "CASA = 450 + 150 = ₹600 crore.",
+            "Total deposits = 600 + 900 = ₹1,500 crore.",
+            "CASA ratio = 600 ÷ 1500 × 100 = 40%."
+          ],
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "banking-terms-01",
+          "prompt": "A loan becomes a Non-Performing Asset (NPA) when interest or principal remains overdue for more than:",
+          "options": [
+            "30 days",
+            "60 days",
+            "365 days",
+            "180 days",
+            "90 days"
+          ],
+          "answer": "E",
+          "explanation": "RBI's rule: an account is an NPA when interest or instalment is overdue for more than 90 days.",
+          "steps": [
+            "RBI's rule: an account is an NPA when interest or instalment is overdue for more than 90 days."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-terms-02",
+          "prompt": "What does 'CASA' stand for in banking?",
+          "options": [
+            "Current Account and Savings Account",
+            "Current Asset Security Arrangement",
+            "Credit And Savings Account",
+            "Capital Adequacy Standard Asset",
+            "Cash And Securities Account"
+          ],
+          "answer": "A",
+          "explanation": "CASA means deposits in current and savings accounts — the cheapest source of money for a bank.",
+          "steps": [
+            "CASA means deposits in current and savings accounts — the cheapest source of money for a bank."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-terms-03",
+          "prompt": "In banking, 'KYC' stands for:",
+          "options": [
+            "Know Your Credit",
+            "Keep Your Cash",
+            "Key Yield Calculation",
+            "Know Your Customer",
+            "Know Your Cheque"
+          ],
+          "answer": "D",
+          "explanation": "KYC means Know Your Customer — verifying a customer's identity and address before opening an account.",
+          "steps": [
+            "KYC means Know Your Customer — verifying a customer's identity and address before opening an account."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-terms-04",
+          "prompt": "What is 'bancassurance'?",
+          "options": [
+            "An insurance company giving home loans",
+            "A loan given against an insurance policy only",
+            "A bank selling insurance policies of an insurance company",
+            "Insurance cover on bank deposits by DICGC",
+            "A bank guarantee given to exporters"
+          ],
+          "answer": "C",
+          "explanation": "In bancassurance, the bank acts as a distribution channel for an insurer's products.",
+          "steps": [
+            "In bancassurance, the bank acts as a distribution channel for an insurer's products."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-terms-05",
+          "prompt": "A cheque with two parallel lines drawn across its top-left corner is called a:",
+          "options": [
+            "Post-dated cheque",
+            "Crossed cheque",
+            "Self cheque",
+            "Bearer cheque",
+            "Stale cheque"
+          ],
+          "answer": "B",
+          "explanation": "Two parallel lines make a cheque crossed, so it can be paid only into a bank account, not in cash over the counter.",
+          "steps": [
+            "Two parallel lines make a cheque crossed, so it can be paid only into a bank account, not in cash over the counter."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-terms-06",
+          "prompt": "An account classified as SMA-2 has its dues overdue for:",
+          "options": [
+            "1–30 days",
+            "91–180 days",
+            "61–90 days",
+            "31–60 days",
+            "More than one year"
+          ],
+          "answer": "C",
+          "explanation": "SMA-0 is 1–30 days, SMA-1 is 31–60 days and SMA-2 is 61–90 days overdue.",
+          "steps": [
+            "SMA-0 is 1–30 days, SMA-1 is 31–60 days and SMA-2 is 61–90 days overdue."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-terms-07",
+          "prompt": "An asset that has remained an NPA for a period of up to 12 months is classified as:",
+          "options": [
+            "Standard asset",
+            "Substandard asset",
+            "Loss asset",
+            "Doubtful asset",
+            "SMA-2 account"
+          ],
+          "answer": "B",
+          "explanation": "An NPA up to 12 months old is substandard; after 12 months it becomes doubtful.",
+          "steps": [
+            "An NPA up to 12 months old is substandard; after 12 months it becomes doubtful."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-terms-08",
+          "prompt": "For how long is a cheque valid from its date of issue?",
+          "options": [
+            "3 months",
+            "1 month",
+            "6 months",
+            "1 year",
+            "15 days"
+          ],
+          "answer": "A",
+          "explanation": "Since April 2012, RBI has fixed cheque validity at three months. After that it is a stale cheque.",
+          "steps": [
+            "Since April 2012, RBI has fixed cheque validity at three months.",
+            "After that it is a stale cheque."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-terms-09",
+          "prompt": "Under the External Benchmark Lending Rate (EBLR) system, which of the following can be used as the benchmark?",
+          "options": [
+            "The bank's internal cost of funds",
+            "The bank's Base rate",
+            "The bank's own MCLR",
+            "The bank's BPLR",
+            "RBI's policy repo rate"
+          ],
+          "answer": "E",
+          "explanation": "EBLR links loans to an external benchmark such as the RBI repo rate or a government T-bill yield, not to any internal rate of the bank.",
+          "steps": [
+            "EBLR links loans to an external benchmark such as the RBI repo rate or a government T-bill yield, not to any internal rate of the bank."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-terms-10",
+          "prompt": "Which of the following is NOT allowed for a Non-Banking Financial Company (NBFC)?",
+          "options": [
+            "Leasing equipment",
+            "Hire-purchase financing",
+            "Investing in shares and bonds",
+            "Accepting demand deposits",
+            "Giving loans"
+          ],
+          "answer": "D",
+          "explanation": "NBFCs can lend and invest, but cannot accept demand deposits (like savings or current accounts).",
+          "steps": [
+            "NBFCs can lend and invest, but cannot accept demand deposits (like savings or current accounts)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-terms-11",
+          "prompt": "Consider the following statements:\nI. Basel III introduced the Liquidity Coverage Ratio.\nII. Basel II is based on three pillars.\nIII. RBI requires a minimum CRAR of 8% for Indian banks, the same as the Basel standard.\nWhich of the statements is/are correct?",
+          "options": [
+            "I, II and III",
+            "Only III",
+            "Only II and III",
+            "Only I and II",
+            "Only I"
+          ],
+          "answer": "D",
+          "explanation": "LCR came with Basel III and Basel II has three pillars. RBI's minimum CRAR is 9%, stricter than Basel's 8%, so III is false.",
+          "steps": [
+            "LCR came with Basel III and Basel II has three pillars.",
+            "RBI's minimum CRAR is 9%, stricter than Basel's 8%, so III is false."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "banking-terms-12",
+          "prompt": "A bank has Tier 1 capital of ₹60 crore, Tier 2 capital of ₹30 crore and risk-weighted assets of ₹750 crore. What is its CRAR?",
+          "options": [
+            "15%",
+            "10%",
+            "9%",
+            "8%",
+            "12%"
+          ],
+          "answer": "E",
+          "explanation": "CRAR = (60 + 30) ÷ 750 × 100 = 90 ÷ 750 × 100 = 12%.",
+          "steps": [
+            "Total capital = 60 + 30 = ₹90 crore.",
+            "CRAR = 90 ÷ 750 × 100 = 12%."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "banking-terms-13",
+          "prompt": "A bank's gross NPA is ₹500 crore and it holds provisions of ₹350 crore. What are its net NPA and Provision Coverage Ratio (PCR)?",
+          "options": [
+            "₹350 crore and 30%",
+            "₹150 crore and 70%",
+            "₹150 crore and 43%",
+            "₹850 crore and 70%",
+            "₹150 crore and 30%"
+          ],
+          "answer": "B",
+          "explanation": "Net NPA = 500 − 350 = ₹150 crore. PCR = 350 ÷ 500 × 100 = 70%.",
+          "steps": [
+            "Net NPA = 500 − 350 = ₹150 crore.",
+            "PCR = 350 ÷ 500 × 100 = 70%."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "banking-terms-14",
+          "prompt": "Which is the correct order in which these lending-rate systems were introduced in India?",
+          "options": [
+            "BPLR → Base rate → MCLR → EBLR",
+            "Base rate → BPLR → MCLR → EBLR",
+            "MCLR → Base rate → BPLR → EBLR",
+            "BPLR → MCLR → Base rate → EBLR",
+            "BPLR → Base rate → EBLR → MCLR"
+          ],
+          "answer": "A",
+          "explanation": "BPLR came first, then Base rate (2010), MCLR (2016) and EBLR (2019).",
+          "steps": [
+            "BPLR came first, then Base rate (2010), MCLR (2016) and EBLR (2019)."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "banking-terms-15",
+          "prompt": "What is the overall priority sector lending target for domestic scheduled commercial banks, and the agriculture sub-target?",
+          "options": [
+            "32% of total deposits, with 18% for agriculture",
+            "75% of ANBC, with 18% for agriculture",
+            "40% of ANBC or CEOBE (whichever is higher), with 18% for agriculture",
+            "40% of ANBC, with 10% for agriculture",
+            "18% of ANBC, with 40% for agriculture"
+          ],
+          "answer": "C",
+          "explanation": "Domestic banks must give 40% of ANBC or CEOBE, whichever is higher, to priority sectors, and 18% to agriculture.",
+          "steps": [
+            "Domestic banks must give 40% of ANBC or CEOBE, whichever is higher, to priority sectors, and 18% to agriculture."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "financial-institutions",
+      "title": "Regulators & Financial Institutions",
+      "tagline": "Who regulates what (RBI, SEBI, IRDAI, PFRDA, IFSCA), the development banks, DICGC and credit bureaus.",
+      "position": 4,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "India's financial system has separate 'referees' (regulators) for each field. RBI looks after banks, NBFCs and payment systems. SEBI looks after the stock market and mutual funds. IRDAI looks after insurance. PFRDA looks after pensions (NPS). IFSCA looks after the international financial centre at GIFT City.",
+          "Development financial institutions are special banks that give long-term or refinance support to one sector: NABARD for agriculture and rural development, SIDBI for MSMEs, EXIM Bank for foreign trade, NHB for housing finance, and NaBFID for infrastructure.",
+          "The Deposit Insurance and Credit Guarantee Corporation (DICGC), a wholly owned subsidiary of RBI, protects small depositors. If a bank fails, each depositor gets back up to ₹5 lakh per bank (principal plus interest).",
+          "Credit Information Companies (credit bureaus) collect records of how people and firms repay loans and give a credit score. Banks check this score before lending."
+        ],
+        "real_life": "Think of a cricket tournament: each match has its own umpire. Banks' umpire is RBI, shares and mutual funds have SEBI, insurance has IRDAI and pensions have PFRDA. NABARD, SIDBI and EXIM Bank are like coaches who train and fund a particular team — farmers, small industries or exporters.",
+        "key_concepts": [
+          {
+            "title": "SEBI",
+            "body": "Securities and Exchange Board of India. Set up in 1988, became a statutory body in 1992 under the SEBI Act. HQ Mumbai. Regulates stock exchanges, brokers, mutual funds and, since 2015, commodity markets (after the Forward Markets Commission merged into it).",
+            "example": "A mutual fund scheme needs SEBI's rules to be followed."
+          },
+          {
+            "title": "IRDAI, PFRDA, IFSCA",
+            "body": "IRDAI: Insurance Regulatory and Development Authority of India, under the IRDA Act 1999, HQ Hyderabad. PFRDA: Pension Fund Regulatory and Development Authority, statutory under the PFRDA Act 2013, HQ New Delhi; regulates NPS and Atal Pension Yojana. IFSCA: International Financial Services Centres Authority, under the IFSCA Act 2019, set up in 2020, HQ Gandhinagar (GIFT City); a single unified regulator for financial services in IFSCs.",
+            "example": "An NPS account is regulated by PFRDA, not SEBI."
+          },
+          {
+            "title": "NABARD",
+            "body": "National Bank for Agriculture and Rural Development, set up on 12 July 1982 under the NABARD Act 1981, on the recommendation of the Sivaraman Committee (CRAFICARD). HQ Mumbai. It took over RBI's agricultural credit functions and the refinance work of ARDC. It refinances RRBs and cooperative banks and manages the Rural Infrastructure Development Fund (RIDF).",
+            "example": "A district cooperative bank gets refinance from NABARD to lend for crops."
+          },
+          {
+            "title": "SIDBI, EXIM Bank, NHB, NaBFID",
+            "body": "SIDBI: Small Industries Development Bank of India, 1990, HQ Lucknow, for MSMEs; MUDRA is its subsidiary. EXIM Bank: 1982, HQ Mumbai, finances and promotes exports and imports. NHB: National Housing Bank, 1988, HQ New Delhi, promotes and refinances housing finance companies (their regulation moved to RBI in 2019; NHB still supervises them). NaBFID: National Bank for Financing Infrastructure and Development, under a 2021 Act, for long-term infrastructure funding.",
+            "example": "A small factory owner in Lucknow gets refinance-backed credit routed through SIDBI."
+          },
+          {
+            "title": "DICGC deposit insurance",
+            "body": "Formed in 1978 by merging the Deposit Insurance Corporation (1962) and the Credit Guarantee Corporation of India. Wholly owned by RBI. Covers savings, fixed, current and recurring deposits in all commercial banks (including foreign bank branches in India), small finance banks, payments banks, RRBs and cooperative banks. Limit: ₹5 lakh per depositor per bank (raised from ₹1 lakh in 2020). Banks pay the premium, not depositors. Deposits in different banks, or in different 'capacities' (e.g. single and joint), are insured separately. PACS are not covered.",
+            "example": "₹7 lakh in one bank → ₹5 lakh insured; ₹3 lakh in a second bank → fully insured separately."
+          },
+          {
+            "title": "Credit Information Companies",
+            "body": "Licensed by RBI under the Credit Information Companies (Regulation) Act, 2005. Four in India: TransUnion CIBIL, Equifax, Experian and CRIF High Mark. Credit scores usually range from 300 to 900; higher is better. Note: CRISIL, ICRA and CARE are credit RATING agencies (regulated by SEBI), not credit bureaus.",
+            "example": "Score 780 → good repayment record → easier loan approval."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "HQ map",
+            "trick": "Mumbai: RBI, SEBI, NABARD, EXIM, NaBFID. Lucknow: SIDBI. Hyderabad: IRDAI. New Delhi: PFRDA, NHB. Gandhinagar: IFSCA.",
+            "example": "Which is in Lucknow? SIDBI."
+          },
+          {
+            "title": "Year pairs",
+            "trick": "NABARD & EXIM: 1982 twins. NHB 1988, SEBI set up 1988 (statutory 1992). SIDBI 1990. IRDA Act 1999. PFRDA Act 2013. IFSCA 2020. NaBFID 2021.",
+            "example": "EXIM Bank started in the same year as NABARD — 1982."
+          },
+          {
+            "title": "DICGC sums",
+            "trick": "Add all deposits of one person in ONE bank in the SAME capacity; insured = smaller of that total and ₹5 lakh. Repeat for each bank / capacity and add.",
+            "example": "Bank X ₹6 lakh → ₹5 lakh; Bank Y ₹2 lakh → ₹2 lakh; total ₹7 lakh."
+          },
+          {
+            "title": "Bureau vs rating agency",
+            "trick": "Bureau = individuals' loan history (CIBIL, Equifax, Experian, CRIF). Rating agency = rates companies' bonds (CRISIL, ICRA, CARE).",
+            "example": "Is CRISIL a credit bureau? No."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Who regulates what",
+            "how_to_spot": "Names a product (NPS, insurance, mutual fund) and asks the regulator.",
+            "approach": "NPS → PFRDA; insurance → IRDAI; shares/MF/commodities → SEBI; banks/NBFCs/payments → RBI; GIFT City IFSC → IFSCA."
+          },
+          {
+            "name": "HQ and year facts",
+            "how_to_spot": "Asks headquarters or year of setting up.",
+            "approach": "Use the HQ map and year pairs."
+          },
+          {
+            "name": "DICGC calculation",
+            "how_to_spot": "Deposits in one or more banks, asks insured amount.",
+            "approach": "Group by bank and capacity; cap each group at ₹5 lakh; add."
+          },
+          {
+            "name": "Statement combination",
+            "how_to_spot": "I/II/III statements about an institution.",
+            "approach": "Check each fact (year, HQ, owner, function) separately."
+          }
+        ],
+        "common_mistakes": [
+          "Putting SIDBI's HQ in Mumbai — it is in Lucknow.",
+          "Thinking DICGC covers ₹5 lakh per account — it is per depositor per bank (same capacity).",
+          "Thinking depositors pay the deposit insurance premium — banks pay it.",
+          "Calling CRISIL a credit bureau — it is a rating agency.",
+          "Saying SEBI regulates NPS — PFRDA does."
+        ],
+        "speed_tips": [
+          "Learn the HQ map once; 2–3 mains questions usually come from it.",
+          "For DICGC sums, write a small table: bank, capacity, total, insured.",
+          "If an option names a rating agency in a 'credit bureau' question, it is the odd one out."
+        ],
+        "remember": [
+          "SEBI: 1988, statutory 1992, Mumbai.",
+          "IRDAI: IRDA Act 1999, Hyderabad.",
+          "PFRDA: statutory 2013, New Delhi — NPS, APY.",
+          "IFSCA: 2020, Gandhinagar (GIFT City).",
+          "NABARD: 1982, Mumbai, Sivaraman Committee; refinances RRBs and cooperatives; RIDF.",
+          "SIDBI: 1990, Lucknow (MSME); MUDRA is its subsidiary.",
+          "EXIM Bank: 1982, Mumbai. NHB: 1988, New Delhi. NaBFID: 2021 Act, infrastructure.",
+          "DICGC: RBI subsidiary, 1978, ₹5 lakh per depositor per bank, premium paid by banks.",
+          "Credit bureaus: CIBIL, Equifax, Experian, CRIF High Mark — CIC Act 2005."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Match: NPS, life insurance policy, mutual fund — with their regulators.",
+          "answer": "NPS → PFRDA; life insurance → IRDAI; mutual fund → SEBI.",
+          "options": [
+            "NPS → SEBI; life insurance → IRDAI; mutual fund → PFRDA",
+            "NPS → PFRDA; life insurance → SEBI; mutual fund → IRDAI",
+            "NPS → PFRDA; life insurance → IRDAI; mutual fund → SEBI",
+            "NPS → IRDAI; life insurance → PFRDA; mutual fund → SEBI",
+            "NPS → RBI; life insurance → IRDAI; mutual fund → SEBI"
+          ],
+          "correct": "C",
+          "steps": [
+            "Pensions are regulated by PFRDA.",
+            "Insurance is regulated by IRDAI.",
+            "Securities markets and mutual funds are regulated by SEBI."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Ravi has ₹4 lakh savings and ₹3 lakh FD in Bank A (both in his own name), and ₹2 lakh FD in Bank B. Both banks fail. How much is insured?",
+          "answer": "₹7 lakh (₹5 lakh from Bank A + ₹2 lakh from Bank B).",
+          "options": [
+            "₹9 lakh",
+            "₹5 lakh",
+            "₹10 lakh",
+            "₹4 lakh",
+            "₹7 lakh"
+          ],
+          "correct": "E",
+          "steps": [
+            "Bank A total in the same capacity = 4 + 3 = ₹7 lakh → insured up to ₹5 lakh.",
+            "Bank B total = ₹2 lakh → fully insured.",
+            "Total insured = 5 + 2 = ₹7 lakh."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Which institution would refinance a Regional Rural Bank's crop loans?",
+          "answer": "NABARD.",
+          "options": [
+            "SIDBI",
+            "NABARD",
+            "NHB",
+            "EXIM Bank",
+            "MUDRA"
+          ],
+          "correct": "B",
+          "steps": [
+            "Crop loans are agricultural credit.",
+            "NABARD is the apex development bank for agriculture and rural development.",
+            "It provides refinance to RRBs and cooperative banks."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A loan officer wants to check an applicant's past repayment record. Which bodies can supply it?",
+          "answer": "RBI-licensed credit information companies — TransUnion CIBIL, Equifax, Experian or CRIF High Mark.",
+          "options": [
+            "Credit rating agencies such as CRISIL, ICRA or CARE",
+            "SEBI and the stock exchanges",
+            "NPCI",
+            "DICGC",
+            "RBI-licensed credit information companies — TransUnion CIBIL, Equifax, Experian or CRIF High Mark"
+          ],
+          "correct": "E",
+          "steps": [
+            "Repayment history of individuals is kept by credit bureaus.",
+            "Four are licensed under the CIC (Regulation) Act, 2005.",
+            "Rating agencies like CRISIL rate companies' debt, not individuals."
+          ],
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "financial-institutions-01",
+          "prompt": "Which body regulates the stock market in India?",
+          "options": [
+            "IRDAI",
+            "RBI",
+            "PFRDA",
+            "NABARD",
+            "SEBI"
+          ],
+          "answer": "E",
+          "explanation": "The Securities and Exchange Board of India (SEBI) regulates stock exchanges, brokers and mutual funds.",
+          "steps": [
+            "The Securities and Exchange Board of India (SEBI) regulates stock exchanges, brokers and mutual funds."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-institutions-02",
+          "prompt": "Which body regulates the insurance sector in India?",
+          "options": [
+            "SIDBI",
+            "PFRDA",
+            "RBI",
+            "IRDAI",
+            "SEBI"
+          ],
+          "answer": "D",
+          "explanation": "The Insurance Regulatory and Development Authority of India (IRDAI) regulates insurance companies.",
+          "steps": [
+            "The Insurance Regulatory and Development Authority of India (IRDAI) regulates insurance companies."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-institutions-03",
+          "prompt": "Where is the head office of NABARD?",
+          "options": [
+            "Mumbai",
+            "Chennai",
+            "Lucknow",
+            "Hyderabad",
+            "New Delhi"
+          ],
+          "answer": "A",
+          "explanation": "NABARD, set up in 1982, has its head office in Mumbai.",
+          "steps": [
+            "NABARD, set up in 1982, has its head office in Mumbai."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-institutions-04",
+          "prompt": "Under DICGC, a bank depositor is insured up to how much per bank?",
+          "options": [
+            "₹10 lakh",
+            "₹5 lakh",
+            "The entire deposit",
+            "₹1 lakh",
+            "₹2 lakh"
+          ],
+          "answer": "B",
+          "explanation": "DICGC insures up to ₹5 lakh per depositor per bank, covering principal and interest. The limit was raised from ₹1 lakh in 2020.",
+          "steps": [
+            "DICGC insures up to ₹5 lakh per depositor per bank, covering principal and interest.",
+            "The limit was raised from ₹1 lakh in 2020."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-institutions-05",
+          "prompt": "SIDBI mainly provides support to which sector?",
+          "options": [
+            "Agriculture",
+            "Large infrastructure projects",
+            "Micro, Small and Medium Enterprises (MSMEs)",
+            "Exporters only",
+            "Housing finance companies"
+          ],
+          "answer": "C",
+          "explanation": "SIDBI is the principal development bank for MSMEs.",
+          "steps": [
+            "SIDBI is the principal development bank for MSMEs."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-institutions-06",
+          "prompt": "PFRDA regulates which of the following?",
+          "options": [
+            "Commodity markets",
+            "National Pension System",
+            "Life insurance",
+            "Mutual funds",
+            "NBFCs"
+          ],
+          "answer": "B",
+          "explanation": "The Pension Fund Regulatory and Development Authority regulates the NPS and the Atal Pension Yojana.",
+          "steps": [
+            "The Pension Fund Regulatory and Development Authority regulates the NPS and the Atal Pension Yojana."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-institutions-07",
+          "prompt": "Where is the headquarters of the International Financial Services Centres Authority (IFSCA)?",
+          "options": [
+            "New Delhi",
+            "Mumbai",
+            "Ahmedabad",
+            "Surat",
+            "Gandhinagar"
+          ],
+          "answer": "E",
+          "explanation": "IFSCA is located at GIFT City, Gandhinagar, Gujarat — India's first International Financial Services Centre.",
+          "steps": [
+            "IFSCA is located at GIFT City, Gandhinagar, Gujarat — India's first International Financial Services Centre."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-institutions-08",
+          "prompt": "Which of the following is NOT a credit information company (credit bureau) licensed by the RBI?",
+          "options": [
+            "Experian",
+            "TransUnion CIBIL",
+            "CRISIL",
+            "CRIF High Mark",
+            "Equifax"
+          ],
+          "answer": "C",
+          "explanation": "CRISIL is a credit rating agency regulated by SEBI. The other four are RBI-licensed credit bureaus.",
+          "steps": [
+            "CRISIL is a credit rating agency regulated by SEBI.",
+            "The other four are RBI-licensed credit bureaus."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-institutions-09",
+          "prompt": "DICGC is a wholly owned subsidiary of:",
+          "options": [
+            "Reserve Bank of India",
+            "State Bank of India",
+            "Ministry of Finance",
+            "NABARD",
+            "Life Insurance Corporation of India"
+          ],
+          "answer": "A",
+          "explanation": "The Deposit Insurance and Credit Guarantee Corporation is fully owned by the RBI.",
+          "steps": [
+            "The Deposit Insurance and Credit Guarantee Corporation is fully owned by the RBI."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-institutions-10",
+          "prompt": "NaBFID has been set up mainly to provide:",
+          "options": [
+            "Refinance for housing",
+            "Seed capital for startups",
+            "Export credit",
+            "Long-term finance for infrastructure",
+            "Crop loans for farmers"
+          ],
+          "answer": "D",
+          "explanation": "The National Bank for Financing Infrastructure and Development is a development finance institution for infrastructure.",
+          "steps": [
+            "The National Bank for Financing Infrastructure and Development is a development finance institution for infrastructure."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-institutions-11",
+          "prompt": "Which of the following correctly matches institutions with their headquarters?",
+          "options": [
+            "NABARD – New Delhi, SIDBI – Lucknow, IRDAI – Mumbai",
+            "NABARD – Lucknow, SIDBI – Mumbai, IRDAI – Hyderabad",
+            "NABARD – Mumbai, SIDBI – Hyderabad, IRDAI – Lucknow",
+            "NABARD – Mumbai, SIDBI – Lucknow, IRDAI – Hyderabad",
+            "NABARD – Hyderabad, SIDBI – New Delhi, IRDAI – Mumbai"
+          ],
+          "answer": "D",
+          "explanation": "NABARD is in Mumbai, SIDBI in Lucknow and IRDAI in Hyderabad.",
+          "steps": [
+            "NABARD is in Mumbai, SIDBI in Lucknow and IRDAI in Hyderabad."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "financial-institutions-12",
+          "prompt": "Consider the following statements about deposit insurance:\nI. The premium for deposit insurance is paid by banks, not by depositors.\nII. Deposits held in different banks are insured separately.\nIII. Deposits with Primary Agricultural Credit Societies (PACS) are covered by DICGC.\nWhich of the statements is/are correct?",
+          "options": [
+            "Only I and II",
+            "Only III",
+            "Only II and III",
+            "I, II and III",
+            "Only I"
+          ],
+          "answer": "A",
+          "explanation": "Banks pay the premium, and the ₹5 lakh limit applies separately in each bank. PACS are not banks, so they are not covered.",
+          "steps": [
+            "Banks pay the premium, and the ₹5 lakh limit applies separately in each bank.",
+            "PACS are not banks, so they are not covered."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "financial-institutions-13",
+          "prompt": "In which year did SEBI become a statutory body?",
+          "options": [
+            "2003",
+            "1999",
+            "1956",
+            "1988",
+            "1992"
+          ],
+          "answer": "E",
+          "explanation": "SEBI was set up in 1988 as a non-statutory body and got statutory powers under the SEBI Act, 1992.",
+          "steps": [
+            "SEBI was set up in 1988 as a non-statutory body and got statutory powers under the SEBI Act, 1992."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "financial-institutions-14",
+          "prompt": "Consider the following statements about NABARD:\nI. It was set up in 1982 on the recommendation of the Sivaraman Committee.\nII. It took over the agricultural credit functions of RBI and the refinance functions of ARDC.\nIII. Its head office is in Lucknow.\nWhich of the statements is/are correct?",
+          "options": [
+            "Only I and III",
+            "Only I and II",
+            "Only II and III",
+            "I, II and III",
+            "Only I"
+          ],
+          "answer": "B",
+          "explanation": "NABARD came in 1982 on the Sivaraman Committee's advice, taking over RBI's agri-credit work and ARDC's refinance work. Its HQ is Mumbai, not Lucknow.",
+          "steps": [
+            "NABARD came in 1982 on the Sivaraman Committee's advice, taking over RBI's agri-credit work and ARDC's refinance work.",
+            "Its HQ is Mumbai, not Lucknow."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "financial-institutions-15",
+          "prompt": "A depositor has ₹3 lakh in a savings account and a ₹4 lakh FD in Bank P (both in her own name), and a ₹2 lakh FD in Bank Q. If both banks fail, what is the maximum amount insured by DICGC?",
+          "options": [
+            "₹2 lakh",
+            "₹5 lakh",
+            "₹7 lakh",
+            "₹10 lakh",
+            "₹9 lakh"
+          ],
+          "answer": "C",
+          "explanation": "In Bank P her total is ₹7 lakh, so ₹5 lakh is insured. In Bank Q ₹2 lakh is fully insured. Total = ₹7 lakh.",
+          "steps": [
+            "Bank P: 3 + 4 = ₹7 lakh → capped at ₹5 lakh.",
+            "Bank Q: ₹2 lakh → fully insured.",
+            "Total insured = 5 + 2 = ₹7 lakh."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "digital-payments",
+      "title": "Digital Payments & Payment Systems",
+      "tagline": "NEFT, RTGS, IMPS, UPI, NPCI's products, CTS, e-rupee, cards — and how to stay safe from cyber fraud.",
+      "position": 5,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "A payment system is the 'road' on which money travels from one account to another. In India, payment systems are regulated by RBI under the Payment and Settlement Systems Act, 2007.",
+          "The RBI itself runs the two big interbank systems: NEFT (for any amount, settled in half-hourly batches) and RTGS (for large amounts of ₹2 lakh or more, settled one by one in real time). Both work 24×7 throughout the year.",
+          "Most retail payment systems are run by the National Payments Corporation of India (NPCI), set up in 2008 by RBI and the Indian Banks' Association as a not-for-profit company. Its products include UPI, IMPS, RuPay, AePS, NACH, FASTag (NETC), Bharat BillPay, BHIM and the National Financial Switch for ATMs.",
+          "RBI has also launched the e-rupee (e₹), India's Central Bank Digital Currency. It is a digital form of currency notes, issued by RBI and backed by it.",
+          "As digital payments grew, frauds grew too. A banker must know the basic safety rules and the customer's rights when a fraud happens."
+        ],
+        "real_life": "Sending money is like sending a parcel. NEFT is the courier van that leaves every half hour with many parcels. RTGS is a special car that takes one big parcel immediately. UPI and IMPS are like a bike messenger who reaches in seconds at any hour. The RBI is the traffic police for all these roads.",
+        "key_concepts": [
+          {
+            "title": "NEFT and RTGS (run by RBI)",
+            "body": "NEFT: National Electronic Funds Transfer — deferred net settlement in half-hourly batches, no minimum or maximum amount, 24×7 since December 2019. RTGS: Real Time Gross Settlement — each transaction settled individually and instantly, minimum ₹2 lakh, no maximum, 24×7 since December 2020.",
+            "example": "Paying ₹15 lakh for a flat → RTGS; paying ₹8,000 rent → NEFT or UPI."
+          },
+          {
+            "title": "IMPS and UPI (run by NPCI)",
+            "body": "IMPS: Immediate Payment Service (2010) — instant 24×7 transfer using account number + IFSC or mobile number. UPI: Unified Payments Interface (2016) — instant transfer using a virtual payment address (like name@bank), QR code or mobile number; the UPI PIN authorises every payment. Variants: UPI Lite for small payments, UPI 123PAY for feature phones.",
+            "example": "Scanning a shop's QR code and paying ₹120 → UPI."
+          },
+          {
+            "title": "Other NPCI products",
+            "body": "RuPay: India's own card network. AePS: Aadhaar Enabled Payment System — cash withdrawal, deposit, balance enquiry at a micro-ATM or business correspondent using Aadhaar number + fingerprint. NACH: bulk and repeat payments — salaries, dividends, subsidies (credit) and EMIs, SIPs, bills (debit). FASTag: RFID tag for electronic toll payment. Bharat BillPay (BBPS): one platform for bill payments. BHIM: NPCI's UPI app. NFS: the shared ATM network.",
+            "example": "A villager withdraws ₹2,000 at a bank mitra using only Aadhaar and fingerprint → AePS."
+          },
+          {
+            "title": "Cheque Truncation System and codes",
+            "body": "CTS: the physical cheque stops at the presenting bank; only its image and MICR data travel for clearing. Positive Pay: the drawer shares key details (date, amount, payee, cheque number) of a high-value cheque in advance, and the bank checks them before paying. IFSC: 11 characters — first 4 bank code, 5th is 0, last 6 branch code. MICR code: 9 digits.",
+            "example": "IFSC 'ABCD0123456' → bank ABCD, branch 123456."
+          },
+          {
+            "title": "e-Rupee (CBDC)",
+            "body": "Digital currency issued by RBI; legal tender and a direct liability of RBI, like a note. It does not earn interest. Pilots: wholesale (e₹-W, for interbank settlement) started 1 November 2022; retail (e₹-R, for people and shops) started 1 December 2022. The RBI Act was amended in 2022 to allow it.",
+            "example": "Paying ₹200 from an e₹ wallet is like handing over a ₹200 note digitally."
+          },
+          {
+            "title": "Cards and safety rules",
+            "body": "Card networks in India: Visa, Mastercard, RuPay, American Express, Diners Club. Card tokenisation: merchants keep a token instead of the real card number. Safety: never share OTP, PIN, CVV or UPI PIN — banks never ask for them; a UPI PIN is needed only to PAY, never to receive. Report fraud at once on the national cyber crime helpline 1930 or cybercrime.gov.in, and to the bank. RBI rule: if fraud is due to a third-party breach and the customer reports within 3 working days, the customer's liability is zero.",
+            "example": "Caller says 'enter PIN to receive refund' → it is a fraud; entering a PIN only sends money out."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Who runs what",
+            "trick": "RBI runs the 'R' and 'N' of big transfers: RTGS and NEFT. NPCI runs everything retail: UPI, IMPS, RuPay, AePS, NACH, FASTag, BBPS, BHIM, NFS, CTS.",
+            "example": "RTGS – NPCI is a WRONG pair."
+          },
+          {
+            "title": "Gross vs net",
+            "trick": "RTGS = Gross = one by one, real time. NEFT = Net = batches.",
+            "example": "Which settles in batches? NEFT."
+          },
+          {
+            "title": "IFSC 4-0-6",
+            "trick": "4 letters bank + 0 + 6 branch = 11 characters. MICR = 9 digits.",
+            "example": "Number of characters in IFSC → 11."
+          },
+          {
+            "title": "PIN = money goes out",
+            "trick": "Entering a UPI PIN or sharing an OTP always approves a payment FROM you. Receiving money needs nothing.",
+            "example": "'Enter PIN to receive ₹5,000' → fraud."
+          },
+          {
+            "title": "3 days = zero liability",
+            "trick": "Third-party breach reported within 3 working days → zero liability; 4–7 working days → limited liability.",
+            "example": "Reported on day 2 → customer loses nothing."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "System features",
+            "how_to_spot": "Asks limit, settlement type, or timing of NEFT/RTGS/IMPS/UPI.",
+            "approach": "RTGS: ₹2 lakh minimum, real time, gross. NEFT: no limit, half-hourly batches. IMPS/UPI: instant, NPCI."
+          },
+          {
+            "name": "Operator matching",
+            "how_to_spot": "'Which pair is correct/incorrect'.",
+            "approach": "Only NEFT and RTGS are run by RBI; NPCI runs the retail products."
+          },
+          {
+            "name": "Fraud scenario",
+            "how_to_spot": "A story about a call, link or collect request.",
+            "approach": "Any request for OTP/PIN/CVV is fraud. Know zero-liability rule and helpline 1930."
+          },
+          {
+            "name": "CBDC and new products",
+            "how_to_spot": "Mentions e₹, UPI Lite, 123PAY, tokenisation.",
+            "approach": "e₹: RBI-issued, legal tender, no interest, wholesale pilot before retail (2022). Tokenisation: card number replaced by token."
+          }
+        ],
+        "common_mistakes": [
+          "Saying NPCI runs RTGS or NEFT — RBI runs both.",
+          "Thinking RTGS has a maximum limit — it has only a minimum of ₹2 lakh.",
+          "Thinking the e-rupee earns interest like a bank deposit — it does not.",
+          "Confusing FASTag's RFID with QR or NFC.",
+          "Believing you need a PIN to receive UPI money — you never do."
+        ],
+        "speed_tips": [
+          "Make two columns on rough paper: RBI (NEFT, RTGS) and NPCI (everything else).",
+          "In fraud questions, the safe answer is always the one that refuses to share any secret and reports quickly.",
+          "For date questions, remember the 'December' pair: NEFT 24×7 Dec 2019, RTGS 24×7 Dec 2020."
+        ],
+        "remember": [
+          "Payment systems regulated by RBI under the PSS Act, 2007.",
+          "NEFT: half-hourly batches, no limit, 24×7. RTGS: real time, min ₹2 lakh, 24×7. Both run by RBI.",
+          "NPCI (2008, by RBI and IBA): UPI, IMPS, RuPay, AePS, NACH, FASTag, BBPS, BHIM, NFS, CTS.",
+          "AePS = Aadhaar number + biometric.",
+          "FASTag works on RFID.",
+          "IFSC: 11 characters (5th is 0). MICR: 9 digits.",
+          "e₹: RBI's CBDC, legal tender, no interest; wholesale pilot Nov 2022, retail Dec 2022.",
+          "Never share OTP/PIN/CVV; fraud helpline 1930; report within 3 working days for zero liability."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A company must pay ₹25 lakh to a supplier right now. Which system is best and why?",
+          "answer": "RTGS — it is meant for large amounts (₹2 lakh and above) and settles each transaction instantly.",
+          "options": [
+            "NEFT — it settles large amounts one by one in real time",
+            "RTGS — it is meant for ₹2 lakh and above and settles each transaction instantly",
+            "IMPS — it is meant for large corporate payments of ₹2 lakh and above",
+            "Cheque through CTS clearing — it settles instantly",
+            "NACH — it is meant for single, one-off large payments"
+          ],
+          "correct": "B",
+          "steps": [
+            "Amount ₹25 lakh is above the ₹2 lakh RTGS minimum.",
+            "RTGS settles in real time, one by one (gross).",
+            "It is available 24×7."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Decode the IFSC 'PQRS0004567'.",
+          "answer": "Bank code PQRS, fifth character 0 (reserved), branch code 004567.",
+          "options": [
+            "Bank code PQRS0, branch code 004567",
+            "Bank code PQRS, branch code 0004567",
+            "Branch code PQRS, fifth character 0 (reserved), bank code 004567",
+            "Bank code PQRS, fifth character 0 (reserved), branch code 004567",
+            "Bank code PQR, state code S0, branch code 004567"
+          ],
+          "correct": "D",
+          "steps": [
+            "First 4 characters = bank code: PQRS.",
+            "5th character is always 0.",
+            "Last 6 characters = branch code: 004567."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A caller says he is from your bank and needs the OTP just sent to you to 'stop your card being blocked'. What should you do?",
+          "answer": "Refuse, disconnect, and if any money is lost, report at once to the bank and the 1930 helpline.",
+          "options": [
+            "Refuse, disconnect, and if any money is lost, report at once to the bank and the 1930 helpline",
+            "Share the OTP, since the call is from your bank",
+            "Share the OTP and change your PIN afterwards",
+            "Share only the first three digits of the OTP",
+            "Wait a week to see whether money is lost before telling anyone"
+          ],
+          "correct": "A",
+          "steps": [
+            "Banks never ask for OTP, PIN or CVV.",
+            "Sharing the OTP would approve a transaction from your account.",
+            "Quick reporting (within 3 working days) protects you under RBI's zero-liability rule."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Which NPCI system would an employer use to credit salaries to 5,000 employees every month?",
+          "answer": "NACH (National Automated Clearing House).",
+          "options": [
+            "RTGS",
+            "IMPS",
+            "NACH (National Automated Clearing House)",
+            "UPI",
+            "AePS"
+          ],
+          "correct": "C",
+          "steps": [
+            "Salaries are bulk, repeating credits.",
+            "NACH handles bulk and recurring credits and debits.",
+            "It is run by NPCI."
+          ],
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "digital-payments-01",
+          "prompt": "What is the minimum amount that can be sent through RTGS?",
+          "options": [
+            "₹1 lakh",
+            "No minimum",
+            "₹50,000",
+            "₹5 lakh",
+            "₹2 lakh"
+          ],
+          "answer": "E",
+          "explanation": "RTGS is for large-value payments with a minimum of ₹2 lakh and no upper limit.",
+          "steps": [
+            "RTGS is for large-value payments with a minimum of ₹2 lakh and no upper limit."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "digital-payments-02",
+          "prompt": "The Unified Payments Interface (UPI) was developed by:",
+          "options": [
+            "RBI",
+            "SBI",
+            "NPCI",
+            "NABARD",
+            "SEBI"
+          ],
+          "answer": "C",
+          "explanation": "UPI was developed and is run by the National Payments Corporation of India.",
+          "steps": [
+            "UPI was developed and is run by the National Payments Corporation of India."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "digital-payments-03",
+          "prompt": "FASTag, used for paying highway tolls, works on which technology?",
+          "options": [
+            "RFID (Radio Frequency Identification)",
+            "Bluetooth",
+            "QR code scanning",
+            "Magnetic stripe",
+            "GPS tracking"
+          ],
+          "answer": "A",
+          "explanation": "A FASTag is an RFID sticker that a toll-plaza reader scans automatically.",
+          "steps": [
+            "A FASTag is an RFID sticker that a toll-plaza reader scans automatically."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "digital-payments-04",
+          "prompt": "Which of the following is the safest practice for a bank customer?",
+          "options": [
+            "Enter the UPI PIN to receive money from strangers",
+            "Never share OTP, PIN or CVV with anyone, even someone claiming to be from the bank",
+            "Share the CVV with online sellers on social media",
+            "Write the ATM PIN on the back of the card",
+            "Share the OTP only if the caller knows your account number"
+          ],
+          "answer": "B",
+          "explanation": "Banks never ask for OTP, PIN or CVV. Anyone asking for them is a fraudster.",
+          "steps": [
+            "Banks never ask for OTP, PIN or CVV.",
+            "Anyone asking for them is a fraudster."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "digital-payments-05",
+          "prompt": "The e-rupee (e₹), India's digital currency, is issued by:",
+          "options": [
+            "Ministry of Finance",
+            "NPCI",
+            "SEBI",
+            "Reserve Bank of India",
+            "State Bank of India"
+          ],
+          "answer": "D",
+          "explanation": "The e₹ is RBI's Central Bank Digital Currency, issued and backed by the RBI.",
+          "steps": [
+            "The e₹ is RBI's Central Bank Digital Currency, issued and backed by the RBI."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "digital-payments-06",
+          "prompt": "How many characters does an IFSC code have?",
+          "options": [
+            "11, with the fifth character being 0",
+            "9 digits, all numbers",
+            "12, with the last being 0",
+            "10, with the first being 0",
+            "6 letters only"
+          ],
+          "answer": "A",
+          "explanation": "IFSC has 11 characters: 4 for the bank, a 0 in the 5th place, and 6 for the branch.",
+          "steps": [
+            "IFSC has 11 characters: 4 for the bank, a 0 in the 5th place, and 6 for the branch."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "digital-payments-07",
+          "prompt": "To use the Aadhaar Enabled Payment System (AePS), a customer needs:",
+          "options": [
+            "A cheque book",
+            "Debit card and PIN",
+            "UPI ID and UPI PIN",
+            "Aadhaar number and biometric authentication",
+            "Internet banking password"
+          ],
+          "answer": "D",
+          "explanation": "AePS works with the Aadhaar number (linked to a bank account) and fingerprint or iris authentication at a micro-ATM.",
+          "steps": [
+            "AePS works with the Aadhaar number (linked to a bank account) and fingerprint or iris authentication at a micro-ATM."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "digital-payments-08",
+          "prompt": "Which card network has been launched by NPCI?",
+          "options": [
+            "Diners Club",
+            "Mastercard",
+            "RuPay",
+            "Visa",
+            "American Express"
+          ],
+          "answer": "C",
+          "explanation": "RuPay is India's own card payment network, launched by NPCI.",
+          "steps": [
+            "RuPay is India's own card payment network, launched by NPCI."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "digital-payments-09",
+          "prompt": "How are NEFT transactions settled?",
+          "options": [
+            "Once a day at the end of business",
+            "One by one in real time (gross settlement)",
+            "Once a week on Mondays",
+            "Only on bank working days at noon",
+            "In half-hourly batches (deferred net settlement)"
+          ],
+          "answer": "E",
+          "explanation": "NEFT settles on a deferred net basis in half-hourly batches, round the clock.",
+          "steps": [
+            "NEFT settles on a deferred net basis in half-hourly batches, round the clock."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "digital-payments-10",
+          "prompt": "A stranger sends you a UPI 'collect request' saying you will receive ₹5,000 once you enter your UPI PIN. What is true?",
+          "options": [
+            "The PIN is needed only for amounts above ₹2,000",
+            "Entering the UPI PIN will send ₹5,000 out of your account; you never need a PIN to receive money",
+            "Entering the PIN is safe if the request has your name",
+            "The bank will reverse any amount automatically",
+            "You must enter the PIN to receive the money"
+          ],
+          "answer": "B",
+          "explanation": "A collect request asks YOU to pay. The UPI PIN only approves payments going out, so this is a fraud.",
+          "steps": [
+            "A collect request asks YOU to pay.",
+            "The UPI PIN only approves payments going out, so this is a fraud."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "digital-payments-11",
+          "prompt": "Consider the following statements:\nI. NEFT and RTGS are operated by the RBI.\nII. IMPS and UPI are operated by NPCI.\nIII. RTGS settles transactions in half-hourly batches.\nWhich of the statements is/are correct?",
+          "options": [
+            "Only I and II",
+            "Only II and III",
+            "Only I",
+            "I, II and III",
+            "Only III"
+          ],
+          "answer": "A",
+          "explanation": "RBI runs NEFT and RTGS, while NPCI runs IMPS and UPI. RTGS settles in real time one by one; batches are for NEFT.",
+          "steps": [
+            "RBI runs NEFT and RTGS, while NPCI runs IMPS and UPI.",
+            "RTGS settles in real time one by one; batches are for NEFT."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "digital-payments-12",
+          "prompt": "Consider the following statements about the e-rupee:\nI. It is legal tender and a direct liability of the RBI.\nII. It earns interest like a savings account.\nIII. The wholesale pilot started before the retail pilot in 2022.\nWhich of the statements is/are correct?",
+          "options": [
+            "Only II and III",
+            "I, II and III",
+            "Only I and II",
+            "Only I",
+            "Only I and III"
+          ],
+          "answer": "E",
+          "explanation": "e₹ is RBI-issued legal tender, and its wholesale pilot (November 2022) came before retail (December 2022). Like cash, it pays no interest.",
+          "steps": [
+            "e₹ is RBI-issued legal tender, and its wholesale pilot (November 2022) came before retail (December 2022).",
+            "Like cash, it pays no interest."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "digital-payments-13",
+          "prompt": "A customer reports an unauthorised digital transaction caused by a third-party breach (neither the bank nor the customer at fault) within 3 working days. What is the customer's liability as per RBI rules?",
+          "options": [
+            "As decided by the bank after 90 days",
+            "The full amount",
+            "Zero",
+            "Up to ₹10,000",
+            "Up to ₹25,000"
+          ],
+          "answer": "C",
+          "explanation": "RBI's customer-protection rule gives zero liability when the fault is a third-party breach and the customer reports within 3 working days.",
+          "steps": [
+            "RBI's customer-protection rule gives zero liability when the fault is a third-party breach and the customer reports within 3 working days."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "digital-payments-14",
+          "prompt": "The National Automated Clearing House (NACH) is mainly used for:",
+          "options": [
+            "Automatic toll payment on highways",
+            "Bulk and recurring payments like salaries, dividends, EMIs and SIPs",
+            "Single high-value interbank transfers above ₹2 lakh",
+            "Cash withdrawal at micro-ATMs using Aadhaar",
+            "Card payments made abroad"
+          ],
+          "answer": "B",
+          "explanation": "NACH, run by NPCI, handles bulk and repetitive credits and debits.",
+          "steps": [
+            "NACH, run by NPCI, handles bulk and repetitive credits and debits."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "digital-payments-15",
+          "prompt": "What does the 'Positive Pay System' for cheques do?",
+          "options": [
+            "It pays every cheque instantly without any checks",
+            "It converts a cheque into a UPI payment",
+            "It cancels cheques that are not presented within a month",
+            "The drawer gives the bank key details of a cheque in advance, and the bank checks them before paying under CTS",
+            "It allows cheques to be paid only in cash"
+          ],
+          "answer": "D",
+          "explanation": "Under Positive Pay, details like date, amount, payee and cheque number are shared in advance and matched when the cheque comes for clearing, to stop fraud.",
+          "steps": [
+            "Under Positive Pay, details like date, amount, payee and cheque number are shared in advance and matched when the cheque comes for clearing, to stop fraud."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1598 @@
+{
+  "section": "quant",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "lm1-qa-01",
+          "topic": "lsb-number-system",
+          "prompt": "What is the largest 4-digit number that is exactly divisible by 88?",
+          "options": [
+            "9944",
+            "9988",
+            "9856",
+            "9966"
+          ],
+          "answer": "A",
+          "explanation": "Divide 9999 by 88: the remainder is 55. Taking 55 away from 9999 gives 9944, which is 88 × 113.",
+          "steps": [
+            "Largest 4-digit number = 9999",
+            "9999 ÷ 88 = 113, remainder 55",
+            "9999 − 55 = 9944"
+          ],
+          "shortcut": "Largest n-digit number divisible by k = 99…9 − (99…9 mod k).",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-qa-02",
+          "topic": "lsb-number-system",
+          "prompt": "What is the remainder when 2³¹ is divided by 5?",
+          "options": [
+            "1",
+            "2",
+            "4",
+            "3"
+          ],
+          "answer": "D",
+          "explanation": "Powers of 2 leave remainders 2, 4, 3, 1 on division by 5 and then repeat every 4 steps. 31 = 4 × 7 + 3, so 2³¹ leaves the same remainder as 2³ = 8, which is 3.",
+          "steps": [
+            "Remainders of 2¹, 2², 2³, 2⁴ by 5: 2, 4, 3, 1 (cycle of 4)",
+            "31 ÷ 4 leaves remainder 3",
+            "So 2³¹ behaves like 2³ = 8",
+            "8 ÷ 5 leaves remainder 3"
+          ],
+          "shortcut": "Find the cycle length of the remainders, then use only the power's remainder by that length.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-qa-03",
+          "topic": "lsb-simplification",
+          "prompt": "3/4 of 2/5 of 1/3 of 1800 = ?",
+          "options": [
+            "180",
+            "160",
+            "240",
+            "120"
+          ],
+          "answer": "A",
+          "explanation": "Work from the inside out: 1/3 of 1800 = 600, 2/5 of 600 = 240, 3/4 of 240 = 180.",
+          "steps": [
+            "1/3 of 1800 = 600",
+            "2/5 of 600 = 240",
+            "3/4 of 240 = 180"
+          ],
+          "shortcut": "Multiply the fractions first: 3/4 × 2/5 × 1/3 = 1/10, and 1/10 of 1800 = 180.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-qa-04",
+          "topic": "lsb-simplification",
+          "prompt": "18 ÷ 3 × 2 + 4² − √144 ÷ 4 = ?",
+          "options": [
+            "22",
+            "31",
+            "25",
+            "19"
+          ],
+          "answer": "C",
+          "explanation": "Follow BODMAS. Powers and roots: 4² = 16, √144 = 12. Then division and multiplication from left to right: 18 ÷ 3 × 2 = 12 and 12 ÷ 4 = 3. Finally 12 + 16 − 3 = 25.",
+          "steps": [
+            "4² = 16 and √144 = 12",
+            "18 ÷ 3 = 6, then 6 × 2 = 12",
+            "12 ÷ 4 = 3",
+            "12 + 16 − 3 = 25"
+          ],
+          "shortcut": "Do ÷ and × strictly left to right: 18 ÷ 3 × 2 is 12, not 3.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-qa-05",
+          "topic": "lsb-percentage",
+          "prompt": "Ravi earns 60% more than Sunil. By what percentage is Sunil's earning less than Ravi's?",
+          "options": [
+            "60%",
+            "37.5%",
+            "40%",
+            "35%"
+          ],
+          "answer": "B",
+          "explanation": "Let Sunil earn 100, so Ravi earns 160. Sunil earns 60 less than Ravi, and 60 out of 160 is 37.5%.",
+          "steps": [
+            "Let Sunil = 100, then Ravi = 160",
+            "Difference = 60",
+            "Compare with Ravi: 60 ÷ 160 × 100 = 37.5%"
+          ],
+          "shortcut": "If A is r% more than B, B is r/(100 + r) × 100 % less than A: 60/160 × 100 = 37.5%.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-qa-06",
+          "topic": "lsb-percentage",
+          "prompt": "The population of a town is 40,000. It increases by 10% in the first year and decreases by 10% in the second year. What is the population after 2 years?",
+          "options": [
+            "40,000",
+            "40,400",
+            "39,600",
+            "39,200"
+          ],
+          "answer": "C",
+          "explanation": "After the first year: 40,000 × 1.1 = 44,000. After the second year: 44,000 × 0.9 = 39,600. A 10% rise followed by a 10% fall is a net 1% fall.",
+          "steps": [
+            "Year 1: 40,000 × 110/100 = 44,000",
+            "Year 2: 44,000 × 90/100 = 39,600"
+          ],
+          "shortcut": "+10% then −10% = 10 − 10 − (10 × 10)/100 = −1%; 1% of 40,000 = 400, so 39,600.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-qa-07",
+          "topic": "lsb-ratio-average",
+          "prompt": "Two numbers are in the ratio 3 : 5 and their sum is 96. What is the larger number?",
+          "options": [
+            "36",
+            "60",
+            "56",
+            "64"
+          ],
+          "answer": "B",
+          "explanation": "3 + 5 = 8 parts make 96, so one part is 12. The larger number is 5 parts = 60.",
+          "steps": [
+            "Total parts = 3 + 5 = 8",
+            "1 part = 96 ÷ 8 = 12",
+            "Larger number = 5 × 12 = 60"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-qa-08",
+          "topic": "lsb-ratio-average",
+          "prompt": "The average of 13 numbers is 60. The average of the first seven numbers is 57 and the average of the last seven numbers is 64. What is the seventh number?",
+          "options": [
+            "67",
+            "60",
+            "64",
+            "70"
+          ],
+          "answer": "A",
+          "explanation": "The first seven and the last seven together count the seventh number twice. (7 × 57) + (7 × 64) = 847, while all 13 numbers total 780. The extra 67 is the seventh number.",
+          "steps": [
+            "Sum of all 13 = 13 × 60 = 780",
+            "Sum of first seven = 399, sum of last seven = 448",
+            "399 + 448 = 847 counts the 7th number twice",
+            "7th number = 847 − 780 = 67"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-qa-09",
+          "topic": "lsb-profit-loss",
+          "prompt": "A shopkeeper buys an article for ₹800 and sells it for ₹920. What is his profit percentage?",
+          "options": [
+            "12%",
+            "12.5%",
+            "15%",
+            "18%"
+          ],
+          "answer": "C",
+          "explanation": "Profit = 920 − 800 = ₹120. Profit % is always on cost price: 120 ÷ 800 × 100 = 15%.",
+          "steps": [
+            "Profit = 920 − 800 = ₹120",
+            "Profit % = 120 ÷ 800 × 100 = 15%"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-qa-10",
+          "topic": "lsb-profit-loss",
+          "prompt": "A shopkeeper marks his goods 40% above the cost price and then allows two successive discounts of 10% and 5%. What is his profit percentage?",
+          "options": [
+            "25%",
+            "21.4%",
+            "18.5%",
+            "19.7%"
+          ],
+          "answer": "D",
+          "explanation": "Take CP = ₹100. Marked price = ₹140. After 10% off: ₹126. After a further 5% off: ₹119.70. Profit = ₹19.70 on ₹100, i.e. 19.7%.",
+          "steps": [
+            "Let CP = ₹100, so MP = ₹140",
+            "After 10% discount: 140 × 0.9 = ₹126",
+            "After 5% discount: 126 × 0.95 = ₹119.70",
+            "Profit % = 19.7%"
+          ],
+          "shortcut": "Multiply the factors: 1.4 × 0.9 × 0.95 = 1.197 → 19.7% profit.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-qa-11",
+          "topic": "lsb-interest",
+          "prompt": "Find the simple interest on ₹6,000 at 8% per annum for 3 years.",
+          "options": [
+            "₹1,240",
+            "₹1,520",
+            "₹1,440",
+            "₹1,360"
+          ],
+          "answer": "C",
+          "explanation": "SI = P × R × T ÷ 100 = 6000 × 8 × 3 ÷ 100 = ₹1,440.",
+          "steps": [
+            "SI = P × R × T ÷ 100",
+            "= 6000 × 8 × 3 ÷ 100 = ₹1,440"
+          ],
+          "shortcut": "8% of 6000 = 480 per year; × 3 years = 1440.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-qa-12",
+          "topic": "lsb-interest",
+          "prompt": "What is the difference between the compound interest and the simple interest on ₹5,000 for 2 years at 10% per annum?",
+          "options": [
+            "₹100",
+            "₹25",
+            "₹55",
+            "₹50"
+          ],
+          "answer": "D",
+          "explanation": "SI for 2 years = ₹1,000. CI = 5000 × 1.21 − 5000 = ₹1,050. The difference is ₹50 — the interest earned in year 2 on year 1's interest (10% of ₹500).",
+          "steps": [
+            "SI = 5000 × 10 × 2 ÷ 100 = ₹1,000",
+            "Amount at CI = 5000 × 1.1 × 1.1 = ₹6,050, so CI = ₹1,050",
+            "Difference = 1050 − 1000 = ₹50"
+          ],
+          "shortcut": "For 2 years: CI − SI = P × (R/100)² = 5000 × 1/100 = ₹50.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-qa-13",
+          "topic": "lsb-time-work",
+          "prompt": "Asha alone can paint a hall in 14 days and Babita alone can paint it in 21 days. How long will they take if they paint it together?",
+          "options": [
+            "8 days",
+            "8 2/5 days",
+            "17 1/2 days",
+            "7 days"
+          ],
+          "answer": "B",
+          "explanation": "Take total work = 42 units (LCM of 14 and 21). Asha does 3 units a day, Babita does 2, so together 5 units a day. 42 ÷ 5 = 8 2/5 days.",
+          "steps": [
+            "Total work = LCM(14, 21) = 42 units",
+            "Asha = 3 units/day, Babita = 2 units/day",
+            "Together = 5 units/day",
+            "Time = 42 ÷ 5 = 8 2/5 days"
+          ],
+          "shortcut": "Together time = (a × b)/(a + b) = 294/35 = 8.4 days.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-qa-14",
+          "topic": "lsb-time-work",
+          "prompt": "A and B together can do a work in 15 days, B and C together in 20 days, and A and C together in 12 days. In how many days can A, B and C together finish it?",
+          "options": [
+            "10 days",
+            "12 days",
+            "8 days",
+            "9 days"
+          ],
+          "answer": "A",
+          "explanation": "Take total work = 60 units. A+B = 4, B+C = 3, A+C = 5 units a day. Adding: 2(A+B+C) = 12, so A+B+C = 6 units a day. Time = 60 ÷ 6 = 10 days.",
+          "steps": [
+            "Total work = LCM(15, 20, 12) = 60 units",
+            "A+B = 4, B+C = 3, A+C = 5 units/day",
+            "2(A+B+C) = 12, so A+B+C = 6 units/day",
+            "Time = 60 ÷ 6 = 10 days"
+          ],
+          "shortcut": "Add the three pair-rates and halve: that is the rate of all three.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-qa-15",
+          "topic": "lsb-speed-distance",
+          "prompt": "A speed of 72 km/h is equal to how many metres per second?",
+          "options": [
+            "20 m/s",
+            "25 m/s",
+            "18 m/s",
+            "22 m/s"
+          ],
+          "answer": "A",
+          "explanation": "To change km/h into m/s, multiply by 5/18: 72 × 5/18 = 20 m/s.",
+          "steps": [
+            "km/h → m/s: multiply by 5/18",
+            "72 × 5 ÷ 18 = 20 m/s"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-qa-16",
+          "topic": "lsb-speed-distance",
+          "prompt": "A train 150 m long crosses a platform 250 m long in 20 seconds. What is the speed of the train?",
+          "options": [
+            "54 km/h",
+            "80 km/h",
+            "72 km/h",
+            "64 km/h"
+          ],
+          "answer": "C",
+          "explanation": "To cross a platform the train covers its own length plus the platform: 150 + 250 = 400 m in 20 s, i.e. 20 m/s. 20 × 18/5 = 72 km/h.",
+          "steps": [
+            "Distance = 150 + 250 = 400 m",
+            "Speed = 400 ÷ 20 = 20 m/s",
+            "20 × 18/5 = 72 km/h"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-qa-17",
+          "topic": "lsb-algebra",
+          "prompt": "If x + 1/x = 5, find the value of x² + 1/x².",
+          "options": [
+            "25",
+            "27",
+            "21",
+            "23"
+          ],
+          "answer": "D",
+          "explanation": "Square both sides: x² + 2 + 1/x² = 25, so x² + 1/x² = 23.",
+          "steps": [
+            "(x + 1/x)² = x² + 2 + 1/x²",
+            "25 = x² + 1/x² + 2",
+            "x² + 1/x² = 23"
+          ],
+          "shortcut": "x² + 1/x² = (x + 1/x)² − 2.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-qa-18",
+          "topic": "lsb-algebra",
+          "prompt": "If a + b + c = 12 and a² + b² + c² = 50, find the value of ab + bc + ca.",
+          "options": [
+            "94",
+            "47",
+            "45",
+            "52"
+          ],
+          "answer": "B",
+          "explanation": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca). So 144 = 50 + 2(ab + bc + ca), giving ab + bc + ca = 47.",
+          "steps": [
+            "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)",
+            "144 = 50 + 2(ab + bc + ca)",
+            "2(ab + bc + ca) = 94",
+            "ab + bc + ca = 47"
+          ],
+          "shortcut": "Don't forget to halve: 94 is a trap option.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-qa-19",
+          "topic": "lsb-geometry",
+          "prompt": "In triangle ABC, ∠A = 50° and the exterior angle at C is 120°. What is ∠B?",
+          "options": [
+            "60°",
+            "70°",
+            "80°",
+            "50°"
+          ],
+          "answer": "B",
+          "explanation": "An exterior angle equals the sum of the two opposite interior angles: ∠A + ∠B = 120°, so ∠B = 120° − 50° = 70°.",
+          "steps": [
+            "Exterior angle at C = ∠A + ∠B",
+            "120° = 50° + ∠B",
+            "∠B = 70°"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-qa-20",
+          "topic": "lsb-geometry",
+          "prompt": "Two circles of radii 10 cm and 17 cm intersect, and the distance between their centres is 21 cm. What is the length of their common chord?",
+          "options": [
+            "8 cm",
+            "12 cm",
+            "20 cm",
+            "16 cm"
+          ],
+          "answer": "D",
+          "explanation": "The common chord is perpendicular to the line of centres and is bisected by it. If the half-chord is h and its foot is d₁ from the first centre and d₂ from the second: d₁ + d₂ = 21 and d₂² − d₁² = 289 − 100 = 189. So d₂ − d₁ = 9, giving d₁ = 6 and d₂ = 15. Then h = √(100 − 36) = 8, and the chord is 16 cm.",
+          "steps": [
+            "d₁ + d₂ = 21 and h² = 10² − d₁² = 17² − d₂²",
+            "d₂² − d₁² = 189, so d₂ − d₁ = 189 ÷ 21 = 9",
+            "d₁ = 6, d₂ = 15",
+            "h = √(100 − 36) = 8",
+            "Common chord = 2h = 16 cm"
+          ],
+          "shortcut": "Check with the 6-8-10 and 8-15-17 right triangles: both give a half-chord of 8.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-qa-21",
+          "topic": "lsb-trigonometry",
+          "prompt": "Find the value of tan²60° − sin²45° + cos 0°.",
+          "options": [
+            "5/2",
+            "3",
+            "7/2",
+            "9/2"
+          ],
+          "answer": "C",
+          "explanation": "tan 60° = √3, so tan²60° = 3. sin 45° = 1/√2, so sin²45° = 1/2. cos 0° = 1. Total = 3 − 1/2 + 1 = 7/2.",
+          "steps": [
+            "tan²60° = 3",
+            "sin²45° = 1/2",
+            "cos 0° = 1",
+            "3 − 1/2 + 1 = 7/2"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-qa-22",
+          "topic": "lsb-trigonometry",
+          "prompt": "If sec θ + tan θ = 3, find the value of sin θ.",
+          "options": [
+            "3/5",
+            "3/4",
+            "5/13",
+            "4/5"
+          ],
+          "answer": "D",
+          "explanation": "Since sec²θ − tan²θ = 1, (sec θ + tan θ)(sec θ − tan θ) = 1, so sec θ − tan θ = 1/3. Adding: 2 sec θ = 10/3, so sec θ = 5/3. Subtracting: tan θ = 4/3. sin θ = tan θ ÷ sec θ = (4/3) ÷ (5/3) = 4/5.",
+          "steps": [
+            "sec θ − tan θ = 1 ÷ 3 = 1/3",
+            "sec θ = (3 + 1/3) ÷ 2 = 5/3",
+            "tan θ = (3 − 1/3) ÷ 2 = 4/3",
+            "sin θ = tan θ ÷ sec θ = 4/5"
+          ],
+          "shortcut": "If sec θ + tan θ = k, then sin θ = (k² − 1)/(k² + 1): (9 − 1)/(9 + 1) = 4/5.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-qa-23",
+          "topic": "lsb-mensuration",
+          "prompt": "The area of a circle is 616 cm². What is its circumference? (Take π = 22/7)",
+          "options": [
+            "88 cm",
+            "44 cm",
+            "176 cm",
+            "66 cm"
+          ],
+          "answer": "A",
+          "explanation": "πr² = 616 gives r² = 616 × 7/22 = 196, so r = 14 cm. Circumference = 2πr = 2 × 22/7 × 14 = 88 cm.",
+          "steps": [
+            "r² = 616 × 7 ÷ 22 = 196",
+            "r = 14 cm",
+            "Circumference = 2 × 22/7 × 14 = 88 cm"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-qa-24",
+          "topic": "lsb-mensuration",
+          "prompt": "A right circular cone has base radius 21 cm and height 20 cm. What is its curved surface area? (Take π = 22/7)",
+          "options": [
+            "1320 cm²",
+            "1914 cm²",
+            "3300 cm²",
+            "1386 cm²"
+          ],
+          "answer": "B",
+          "explanation": "Slant height l = √(21² + 20²) = √841 = 29 cm. Curved surface area = πrl = 22/7 × 21 × 29 = 66 × 29 = 1914 cm².",
+          "steps": [
+            "l = √(441 + 400) = √841 = 29 cm",
+            "CSA = πrl",
+            "= 22/7 × 21 × 29 = 1914 cm²"
+          ],
+          "shortcut": "20-21-29 is a Pythagorean triple. Don't use the height in πrl — 1320 cm² is that trap.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-qa-25",
+          "topic": "lsb-data-interpretation",
+          "prompt": "The bar chart shows the number of cups of tea and coffee (in hundreds) sold by a café in five years. What is the ratio of the total tea sold to the total coffee sold over the five years?",
+          "options": [
+            "11 : 15",
+            "15 : 11",
+            "5 : 4",
+            "3 : 2"
+          ],
+          "answer": "B",
+          "explanation": "Total tea = 120 + 150 + 165 + 180 + 210 = 825. Total coffee = 90 + 110 + 120 + 135 + 150 = 605. Divide both by 55: 825 : 605 = 15 : 11.",
+          "steps": [
+            "Tea total = 825",
+            "Coffee total = 605",
+            "825 : 605 = 165 : 121 (÷5) = 15 : 11 (÷11)"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "bar",
+            "title": "Cups sold by a café (hundreds)",
+            "categories": [
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "Tea",
+                "values": [
+                  120,
+                  150,
+                  165,
+                  180,
+                  210
+                ]
+              },
+              {
+                "name": "Coffee",
+                "values": [
+                  90,
+                  110,
+                  120,
+                  135,
+                  150
+                ]
+              }
+            ],
+            "unit": "hundred cups"
+          }
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "lm2-qa-01",
+          "topic": "lsb-number-system",
+          "prompt": "What is the HCF of 84, 126 and 210?",
+          "options": [
+            "21",
+            "14",
+            "42",
+            "84"
+          ],
+          "answer": "C",
+          "explanation": "84 = 2² × 3 × 7, 126 = 2 × 3² × 7, 210 = 2 × 3 × 5 × 7. The common factors are 2, 3 and 7, so HCF = 42.",
+          "steps": [
+            "84 = 2² × 3 × 7",
+            "126 = 2 × 3² × 7",
+            "210 = 2 × 3 × 5 × 7",
+            "HCF = 2 × 3 × 7 = 42"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-qa-02",
+          "topic": "lsb-number-system",
+          "prompt": "The LCM of two numbers is 360 and their HCF is 12. If one number is 72, what is the other number?",
+          "options": [
+            "48",
+            "30",
+            "90",
+            "60"
+          ],
+          "answer": "D",
+          "explanation": "Product of two numbers = HCF × LCM. So 72 × other = 12 × 360 = 4320, and the other number = 4320 ÷ 72 = 60.",
+          "steps": [
+            "HCF × LCM = product of the numbers",
+            "12 × 360 = 4320",
+            "Other number = 4320 ÷ 72 = 60"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-qa-03",
+          "topic": "lsb-simplification",
+          "prompt": "0.25 × 0.4 + 1.5 ÷ 0.3 = ?",
+          "options": [
+            "5.1",
+            "0.6",
+            "5.01",
+            "1.5"
+          ],
+          "answer": "A",
+          "explanation": "0.25 × 0.4 = 0.1 and 1.5 ÷ 0.3 = 5. Adding gives 5.1.",
+          "steps": [
+            "0.25 × 0.4 = 0.1",
+            "1.5 ÷ 0.3 = 15 ÷ 3 = 5",
+            "0.1 + 5 = 5.1"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-qa-04",
+          "topic": "lsb-simplification",
+          "prompt": "(3.5³ + 1.5³) ÷ (3.5² − 3.5 × 1.5 + 1.5²) = ?",
+          "options": [
+            "2",
+            "12.25",
+            "3.5",
+            "5"
+          ],
+          "answer": "D",
+          "explanation": "Use a³ + b³ = (a + b)(a² − ab + b²). The bracket cancels, leaving a + b = 3.5 + 1.5 = 5.",
+          "steps": [
+            "a³ + b³ = (a + b)(a² − ab + b²)",
+            "So the expression = a + b",
+            "3.5 + 1.5 = 5"
+          ],
+          "shortcut": "Spot the identity — never cube decimals in the exam.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-qa-05",
+          "topic": "lsb-percentage",
+          "prompt": "35% of a number is 147. What is the number?",
+          "options": [
+            "400",
+            "441",
+            "420",
+            "380"
+          ],
+          "answer": "C",
+          "explanation": "35% of x = 147, so x = 147 × 100 ÷ 35 = 420.",
+          "steps": [
+            "35% → 147",
+            "1% → 147 ÷ 35 = 4.2",
+            "100% → 420"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-qa-06",
+          "topic": "lsb-percentage",
+          "prompt": "In an election between two candidates, 10% of the voters on the list did not vote and 120 votes were invalid. The winner got 52% of the valid votes and won by 168 votes. How many voters were on the list?",
+          "options": [
+            "4,500",
+            "5,000",
+            "4,320",
+            "4,800"
+          ],
+          "answer": "D",
+          "explanation": "The winner got 52% and the loser 48% of valid votes, so the margin is 4% of valid votes = 168. Valid votes = 4,200. Votes polled = 4,200 + 120 = 4,320. These are 90% of the list, so the list has 4,320 ÷ 0.9 = 4,800 voters.",
+          "steps": [
+            "Margin = 52% − 48% = 4% of valid votes = 168",
+            "Valid votes = 168 ÷ 0.04 = 4,200",
+            "Votes polled = 4,200 + 120 invalid = 4,320",
+            "Votes polled = 90% of list → list = 4,320 ÷ 0.9 = 4,800"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-qa-07",
+          "topic": "lsb-ratio-average",
+          "prompt": "₹6,500 is divided among A, B and C in the ratio 1/2 : 1/3 : 1/4. What is B's share?",
+          "options": [
+            "₹3,000",
+            "₹2,000",
+            "₹1,500",
+            "₹2,400"
+          ],
+          "answer": "B",
+          "explanation": "Multiply each fraction by 12 (LCM of 2, 3, 4) to get 6 : 4 : 3. Total 13 parts = ₹6,500, so 1 part = ₹500 and B's share = 4 × 500 = ₹2,000.",
+          "steps": [
+            "1/2 : 1/3 : 1/4 × 12 → 6 : 4 : 3",
+            "Total parts = 13, 1 part = 6500 ÷ 13 = ₹500",
+            "B = 4 × 500 = ₹2,000"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-qa-08",
+          "topic": "lsb-ratio-average",
+          "prompt": "What is the average of all the odd numbers from 21 to 49 (both included)?",
+          "options": [
+            "34",
+            "35",
+            "36",
+            "37"
+          ],
+          "answer": "B",
+          "explanation": "The odd numbers 21, 23, …, 49 are equally spaced, so their average is the middle value: (21 + 49) ÷ 2 = 35.",
+          "steps": [
+            "The numbers form an evenly spaced list",
+            "Average = (first + last) ÷ 2",
+            "(21 + 49) ÷ 2 = 35"
+          ],
+          "shortcut": "For any evenly spaced list, average = (first + last) ÷ 2 — no need to add 15 numbers.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-qa-09",
+          "topic": "lsb-profit-loss",
+          "prompt": "By selling an article for ₹540, a man loses 10%. At what price should he sell it to gain 15%?",
+          "options": [
+            "₹621",
+            "₹690",
+            "₹660",
+            "₹720"
+          ],
+          "answer": "B",
+          "explanation": "A 10% loss means SP = 90% of CP, so CP = 540 ÷ 0.9 = ₹600. For a 15% gain, SP = 600 × 1.15 = ₹690.",
+          "steps": [
+            "90% of CP = 540 → CP = ₹600",
+            "Required SP = 115% of 600 = ₹690"
+          ],
+          "shortcut": "New SP = 540 × 115/90 = ₹690.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-qa-10",
+          "topic": "lsb-profit-loss",
+          "prompt": "A dishonest dealer sells his goods at 10% above cost price and also uses a 900 g weight in place of 1 kg. What is his total gain percentage?",
+          "options": [
+            "22 2/9%",
+            "21%",
+            "20%",
+            "11 1/9%"
+          ],
+          "answer": "A",
+          "explanation": "Let 1 g cost ₹1. He gives 900 g (cost ₹900) but charges for 1000 g at 10% above cost = ₹1,100. Gain = 200 on 900 = 22 2/9%.",
+          "steps": [
+            "Cost of goods given = ₹900",
+            "Money received = 1000 × 1.1 = ₹1,100",
+            "Gain = ₹200",
+            "Gain % = 200 ÷ 900 × 100 = 22 2/9%"
+          ],
+          "shortcut": "Gain % = (SP factor ÷ weight factor − 1) × 100 = (1.1 ÷ 0.9 − 1) × 100.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-qa-11",
+          "topic": "lsb-interest",
+          "prompt": "A sum of money amounts to ₹7,260 in 2 years at 10% per annum compound interest (compounded yearly). Find the sum.",
+          "options": [
+            "₹6,000",
+            "₹6,050",
+            "₹6,600",
+            "₹5,800"
+          ],
+          "answer": "A",
+          "explanation": "Amount = P × (1.1)² = 1.21P. So P = 7260 ÷ 1.21 = ₹6,000.",
+          "steps": [
+            "A = P(1 + R/100)ⁿ",
+            "7260 = P × 1.21",
+            "P = ₹6,000"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-qa-12",
+          "topic": "lsb-interest",
+          "prompt": "On a certain sum, the compound interest for 3 years at 20% per annum (compounded yearly) exceeds the simple interest for the same period by ₹256. What is the sum?",
+          "options": [
+            "₹1,600",
+            "₹2,560",
+            "₹2,000",
+            "₹2,400"
+          ],
+          "answer": "C",
+          "explanation": "For ₹100: amount after 3 years at 20% CI = 100 × 1.2³ = 172.80, so CI = 72.80. SI = 3 × 20 = 60. Difference = 12.80 per ₹100. So the sum = 256 ÷ 12.80 × 100 = ₹2,000.",
+          "steps": [
+            "On ₹100: CI = 172.8 − 100 = 72.8",
+            "On ₹100: SI = 60",
+            "Difference = ₹12.8 per ₹100",
+            "Sum = 256 × 100 ÷ 12.8 = ₹2,000"
+          ],
+          "shortcut": "3-year CI − SI = P × r²(300 + r)/100³ = P × 400 × 320 ÷ 1,000,000 = 0.128P.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-qa-13",
+          "topic": "lsb-time-work",
+          "prompt": "12 men can finish a work in 20 days. In how many days can 15 men finish the same work?",
+          "options": [
+            "25 days",
+            "18 days",
+            "15 days",
+            "16 days"
+          ],
+          "answer": "D",
+          "explanation": "Total work = 12 × 20 = 240 man-days. 15 men need 240 ÷ 15 = 16 days.",
+          "steps": [
+            "Work = 12 × 20 = 240 man-days",
+            "Days for 15 men = 240 ÷ 15 = 16 days"
+          ],
+          "shortcut": "M₁D₁ = M₂D₂.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-qa-14",
+          "topic": "lsb-time-work",
+          "prompt": "A water tank has an inlet that fills it in 12 hours and a leak that empties a full tank in 18 hours. Starting empty, with both working, how long will the tank take to fill?",
+          "options": [
+            "30 hours",
+            "6 hours",
+            "24 hours",
+            "36 hours"
+          ],
+          "answer": "D",
+          "explanation": "Take tank = 36 units (LCM of 12 and 18). The inlet adds 3 units/hour and the leak removes 2 units/hour. Net = 1 unit/hour, so the tank is full in 36 hours.",
+          "steps": [
+            "Tank = LCM(12, 18) = 36 units",
+            "Inlet = +3, leak = −2 units/hour",
+            "Net = 1 unit/hour → 36 hours"
+          ],
+          "shortcut": "Fill time with a leak = (a × b)/(b − a) = 216/6 = 36.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-qa-15",
+          "topic": "lsb-speed-distance",
+          "prompt": "A bus travels uphill from one town to another at 30 km/h and comes back downhill by the same road at 45 km/h. What is its average speed for the round trip?",
+          "options": [
+            "37.5 km/h",
+            "35 km/h",
+            "36 km/h",
+            "40 km/h"
+          ],
+          "answer": "C",
+          "explanation": "For equal distances, average speed = 2xy/(x + y) = 2 × 30 × 45 ÷ 75 = 36 km/h. It is not the simple average 37.5.",
+          "steps": [
+            "Equal distances → average speed = 2xy/(x + y)",
+            "= 2700 ÷ 75 = 36 km/h"
+          ],
+          "shortcut": "Check with a distance of 90 km: 3 h up + 2 h down = 5 h for 180 km → 36 km/h.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-qa-16",
+          "topic": "lsb-speed-distance",
+          "prompt": "A boat goes 30 km upstream and 44 km downstream in 10 hours. It also goes 40 km upstream and 55 km downstream in 13 hours. What is the speed of the boat in still water?",
+          "options": [
+            "3 km/h",
+            "11 km/h",
+            "8 km/h",
+            "6 km/h"
+          ],
+          "answer": "C",
+          "explanation": "Let u = 1/(upstream speed) and d = 1/(downstream speed). 30u + 44d = 10 and 40u + 55d = 13. Multiply the first by 4 and the second by 3: 120u + 176d = 40 and 120u + 165d = 39, so 11d = 1 and the downstream speed is 11 km/h. Then 30u = 6, so the upstream speed is 5 km/h. Boat speed = (11 + 5) ÷ 2 = 8 km/h.",
+          "steps": [
+            "30u + 44d = 10 and 40u + 55d = 13",
+            "Eliminate u: 11d = 1 → downstream speed = 11 km/h",
+            "30u = 10 − 4 = 6 → upstream speed = 5 km/h",
+            "Still water = (11 + 5) ÷ 2 = 8 km/h"
+          ],
+          "shortcut": "Try the options: boat 8 with stream 3 gives 30/5 + 44/11 = 6 + 4 = 10 ✓.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-qa-17",
+          "topic": "lsb-algebra",
+          "prompt": "If 3x − 7 = 2x + 5, what is the value of x?",
+          "options": [
+            "12",
+            "−2",
+            "2",
+            "6"
+          ],
+          "answer": "A",
+          "explanation": "Bring the x terms to one side and the numbers to the other: 3x − 2x = 5 + 7, so x = 12.",
+          "steps": [
+            "3x − 2x = 5 + 7",
+            "x = 12"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-qa-18",
+          "topic": "lsb-algebra",
+          "prompt": "If a − b = 4 and ab = 21, find the value of a³ − b³.",
+          "options": [
+            "280",
+            "343",
+            "252",
+            "316"
+          ],
+          "answer": "D",
+          "explanation": "a³ − b³ = (a − b)³ + 3ab(a − b) = 64 + 3 × 21 × 4 = 64 + 252 = 316.",
+          "steps": [
+            "a³ − b³ = (a − b)³ + 3ab(a − b)",
+            "(a − b)³ = 64",
+            "3ab(a − b) = 3 × 21 × 4 = 252",
+            "Total = 316"
+          ],
+          "shortcut": "a = 7, b = 3 fit (7 − 3 = 4, 7 × 3 = 21): 343 − 27 = 316.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-qa-19",
+          "topic": "lsb-geometry",
+          "prompt": "The sum of the interior angles of a polygon is 1440°. How many sides does it have?",
+          "options": [
+            "10",
+            "8",
+            "12",
+            "9"
+          ],
+          "answer": "A",
+          "explanation": "Sum of interior angles = (n − 2) × 180°. So n − 2 = 1440 ÷ 180 = 8, and n = 10.",
+          "steps": [
+            "(n − 2) × 180 = 1440",
+            "n − 2 = 8",
+            "n = 10"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-qa-20",
+          "topic": "lsb-geometry",
+          "prompt": "The two shorter sides of a right-angled triangle are 9 cm and 12 cm. What is the length of the hypotenuse?",
+          "options": [
+            "21 cm",
+            "15 cm",
+            "13 cm",
+            "17 cm"
+          ],
+          "answer": "B",
+          "explanation": "By Pythagoras, hypotenuse² = 9² + 12² = 81 + 144 = 225, so the hypotenuse is 15 cm.",
+          "steps": [
+            "h² = 81 + 144 = 225",
+            "h = 15 cm"
+          ],
+          "shortcut": "9-12-15 is the 3-4-5 triple multiplied by 3.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-qa-21",
+          "topic": "lsb-trigonometry",
+          "prompt": "If tan θ = 8/15 and θ is acute, find the value of sin θ + cos θ.",
+          "options": [
+            "23/17",
+            "7/17",
+            "17/23",
+            "15/17"
+          ],
+          "answer": "A",
+          "explanation": "tan θ = opposite/adjacent = 8/15. Hypotenuse = √(64 + 225) = 17. So sin θ = 8/17, cos θ = 15/17, and the sum = 23/17.",
+          "steps": [
+            "Opposite = 8, adjacent = 15",
+            "Hypotenuse = √289 = 17",
+            "sin θ + cos θ = 8/17 + 15/17 = 23/17"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-qa-22",
+          "topic": "lsb-trigonometry",
+          "prompt": "From the top of a building 60 m high, the angles of depression of the top and the bottom of a tower are 30° and 60° respectively. What is the height of the tower?",
+          "options": [
+            "20 m",
+            "40 m",
+            "30 m",
+            "45 m"
+          ],
+          "answer": "B",
+          "explanation": "Distance between building and tower = 60 ÷ tan 60° = 60/√3 = 20√3 m. From the building's top down to the tower's top: 20√3 × tan 30° = 20√3 × 1/√3 = 20 m. Tower = 60 − 20 = 40 m.",
+          "steps": [
+            "Gap d = 60 ÷ tan 60° = 20√3 m",
+            "Drop to tower top = d × tan 30° = 20 m",
+            "Tower height = 60 − 20 = 40 m"
+          ],
+          "shortcut": "With 30° and 60°, the drop is one-third of the building: tower = 2/3 × 60 = 40 m.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-qa-23",
+          "topic": "lsb-mensuration",
+          "prompt": "A square garden has a perimeter of 56 m. What is the area of the garden?",
+          "options": [
+            "112 m²",
+            "196 m²",
+            "224 m²",
+            "169 m²"
+          ],
+          "answer": "B",
+          "explanation": "Side = 56 ÷ 4 = 14 m. Area = 14 × 14 = 196 m².",
+          "steps": [
+            "Side = 56 ÷ 4 = 14 m",
+            "Area = 14² = 196 m²"
+          ],
+          "shortcut": "Perimeter ÷ 4 gives the side; never square the perimeter itself.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-qa-24",
+          "topic": "lsb-mensuration",
+          "prompt": "A solid metal sphere of radius 6 cm is melted and recast into a solid cylinder of radius 4 cm. What is the height of the cylinder?",
+          "options": [
+            "12 cm",
+            "24 cm",
+            "18 cm",
+            "9 cm"
+          ],
+          "answer": "C",
+          "explanation": "The volume stays the same. 4/3 × π × 6³ = π × 4² × h → 288π = 16πh → h = 18 cm.",
+          "steps": [
+            "Sphere volume = 4/3 × π × 216 = 288π",
+            "Cylinder volume = π × 16 × h",
+            "16h = 288 → h = 18 cm"
+          ],
+          "shortcut": "π cancels — never substitute 22/7 in melting questions.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-qa-25",
+          "topic": "lsb-data-interpretation",
+          "prompt": "The pie chart shows how a family divides its monthly income of ₹40,000. How much more does the family spend on Food than on Transport each month?",
+          "options": [
+            "₹6,000",
+            "₹10,000",
+            "₹8,000",
+            "₹4,000"
+          ],
+          "answer": "C",
+          "explanation": "Food is 30% and Transport is 10%, a difference of 20%. 20% of ₹40,000 = ₹8,000.",
+          "steps": [
+            "Food − Transport = 30% − 10% = 20%",
+            "20% of 40,000 = ₹8,000"
+          ],
+          "shortcut": "Subtract the percentages first, then convert to rupees once.",
+          "difficulty": "medium",
+          "figure": {
+            "type": "pie",
+            "title": "Monthly income of a family: ₹40,000 (%)",
+            "slices": [
+              {
+                "label": "Rent",
+                "value": 25
+              },
+              {
+                "label": "Food",
+                "value": 30
+              },
+              {
+                "label": "Education",
+                "value": 15
+              },
+              {
+                "label": "Transport",
+                "value": 10
+              },
+              {
+                "label": "Savings",
+                "value": 20
+              }
+            ],
+            "unit": "%"
+          }
+        }
+      ]
+    },
+    {
+      "mock": 3,
+      "questions": [
+        {
+          "id": "lm3-qa-01",
+          "topic": "lsb-number-system",
+          "prompt": "What is the unit digit of 8⁴⁷?",
+          "options": [
+            "2",
+            "8",
+            "4",
+            "6"
+          ],
+          "answer": "A",
+          "explanation": "Unit digits of powers of 8 repeat in the cycle 8, 4, 2, 6. 47 ÷ 4 leaves remainder 3, so the unit digit is the same as for 8³ = 512, i.e. 2.",
+          "steps": [
+            "Cycle of unit digits: 8, 4, 2, 6",
+            "47 ÷ 4 → remainder 3",
+            "Third in the cycle → unit digit = 2"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-qa-02",
+          "topic": "lsb-number-system",
+          "prompt": "Find the least number which leaves a remainder of 4 when divided by 6, 9 or 15, and is exactly divisible by 13.",
+          "options": [
+            "274",
+            "364",
+            "454",
+            "184"
+          ],
+          "answer": "B",
+          "explanation": "LCM of 6, 9, 15 = 90, so the number is 90k + 4. Try k = 1, 2, 3, 4: 94, 184, 274, 364. The first one divisible by 13 is 364 (= 13 × 28).",
+          "steps": [
+            "LCM(6, 9, 15) = 90",
+            "Number = 90k + 4",
+            "k = 1, 2, 3 give 94, 184, 274 — none divisible by 13",
+            "k = 4 gives 364 = 13 × 28"
+          ],
+          "shortcut": "90 = 91 − 1 leaves −1 on division by 13, so 90k + 4 needs 4 − k = 0 → k = 4.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-qa-03",
+          "topic": "lsb-simplification",
+          "prompt": "2 1/2 + 3 1/3 − 1 5/6 = ?",
+          "options": [
+            "3 1/2",
+            "4 1/6",
+            "5",
+            "4"
+          ],
+          "answer": "D",
+          "explanation": "Convert to sixths: 5/2 = 15/6, 10/3 = 20/6, and 11/6 stays. 15 + 20 − 11 = 24, and 24/6 = 4.",
+          "steps": [
+            "2 1/2 = 15/6, 3 1/3 = 20/6, 1 5/6 = 11/6",
+            "15 + 20 − 11 = 24",
+            "24/6 = 4"
+          ],
+          "shortcut": "Whole parts: 2 + 3 − 1 = 4; fraction parts: 1/2 + 1/3 − 5/6 = 0.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-qa-04",
+          "topic": "lsb-simplification",
+          "prompt": "√0.0169 × √1.44 = ?",
+          "options": [
+            "1.56",
+            "0.156",
+            "0.0156",
+            "0.0256"
+          ],
+          "answer": "B",
+          "explanation": "√0.0169 = 0.13 (13² = 169, and 4 decimal places become 2). √1.44 = 1.2. 0.13 × 1.2 = 0.156.",
+          "steps": [
+            "√0.0169 = 0.13",
+            "√1.44 = 1.2",
+            "0.13 × 1.2 = 0.156"
+          ],
+          "shortcut": "Count decimals: 2 + 1 = 3 places in the answer, and 13 × 12 = 156.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-qa-05",
+          "topic": "lsb-percentage",
+          "prompt": "In an examination, 35% of the students failed in Hindi, 45% failed in English and 20% failed in both. What percentage of students passed in both subjects?",
+          "options": [
+            "40%",
+            "20%",
+            "60%",
+            "35%"
+          ],
+          "answer": "A",
+          "explanation": "Students who failed in at least one subject = 35 + 45 − 20 = 60%. The rest, 40%, passed in both.",
+          "steps": [
+            "Failed in at least one = 35 + 45 − 20 = 60%",
+            "Passed in both = 100 − 60 = 40%"
+          ],
+          "shortcut": "60% is the trap: it is the failure figure, not the pass figure.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-qa-06",
+          "topic": "lsb-percentage",
+          "prompt": "What percentage of 1.5 kg is 120 g?",
+          "options": [
+            "12%",
+            "8%",
+            "80%",
+            "1.2%"
+          ],
+          "answer": "B",
+          "explanation": "Use the same unit: 1.5 kg = 1500 g. 120 ÷ 1500 × 100 = 8%.",
+          "steps": [
+            "1.5 kg = 1500 g",
+            "120 ÷ 1500 × 100 = 8%"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-qa-07",
+          "topic": "lsb-ratio-average",
+          "prompt": "The present ages of A and B are in the ratio 4 : 5. After 6 years, the ratio will be 5 : 6. What is A's present age?",
+          "options": [
+            "30 years",
+            "24 years",
+            "20 years",
+            "18 years"
+          ],
+          "answer": "B",
+          "explanation": "Let the ages be 4x and 5x. (4x + 6)/(5x + 6) = 5/6 → 24x + 36 = 25x + 30 → x = 6. A = 4 × 6 = 24 years.",
+          "steps": [
+            "Ages = 4x and 5x",
+            "6(4x + 6) = 5(5x + 6)",
+            "24x + 36 = 25x + 30 → x = 6",
+            "A = 24 years"
+          ],
+          "shortcut": "Check the options: A = 24 → B = 30; after 6 years 30 : 36 = 5 : 6 ✓.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-qa-08",
+          "topic": "lsb-ratio-average",
+          "prompt": "The monthly incomes of two friends P and Q are in the ratio 3 : 2, and their monthly expenditures are in the ratio 5 : 3. If each of them saves ₹2,000 a month, what is P's monthly income?",
+          "options": [
+            "₹8,000",
+            "₹10,000",
+            "₹12,000",
+            "₹15,000"
+          ],
+          "answer": "C",
+          "explanation": "Incomes 3x, 2x; expenditures 5y, 3y. 3x − 5y = 2000 and 2x − 3y = 2000. Multiply the first by 2 and the second by 3: 6x − 10y = 4000 and 6x − 9y = 6000. Subtracting, y = 2000. Then 2x = 2000 + 6000, so x = 4000 and P's income = ₹12,000.",
+          "steps": [
+            "3x − 5y = 2000 and 2x − 3y = 2000",
+            "6x − 10y = 4000 and 6x − 9y = 6000 → y = 2000",
+            "2x = 2000 + 3 × 2000 → x = 4000",
+            "P's income = 3 × 4000 = ₹12,000"
+          ],
+          "shortcut": "Check options: P = 12,000 → Q = 8,000; they spend 10,000 and 6,000 (5 : 3) and both save 2,000 ✓.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-qa-09",
+          "topic": "lsb-profit-loss",
+          "prompt": "The cost price of 12 pens is equal to the selling price of 10 pens. What is the profit percentage?",
+          "options": [
+            "16 2/3%",
+            "25%",
+            "20%",
+            "2%"
+          ],
+          "answer": "C",
+          "explanation": "Let each pen cost ₹1. Then 10 pens sell for ₹12 though they cost ₹10. Profit = 2 on 10 = 20%.",
+          "steps": [
+            "Let CP of 1 pen = ₹1, so CP of 10 pens = ₹10",
+            "SP of 10 pens = CP of 12 pens = ₹12",
+            "Profit % = 2 ÷ 10 × 100 = 20%"
+          ],
+          "shortcut": "Profit % = (difference ÷ pens sold) × 100 = 2/10 × 100.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-qa-10",
+          "topic": "lsb-profit-loss",
+          "prompt": "An article marked at ₹1,500 is sold at a discount of 20%, and the seller still makes a profit of 20%. What is the cost price?",
+          "options": [
+            "₹960",
+            "₹1,200",
+            "₹1,000",
+            "₹1,100"
+          ],
+          "answer": "C",
+          "explanation": "SP = 80% of 1500 = ₹1,200. This is 120% of CP, so CP = 1200 ÷ 1.2 = ₹1,000.",
+          "steps": [
+            "SP = 1500 × 0.8 = ₹1,200",
+            "SP = 1.2 × CP",
+            "CP = 1200 ÷ 1.2 = ₹1,000"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-qa-11",
+          "topic": "lsb-interest",
+          "prompt": "At what rate of simple interest per annum will ₹2,500 amount to ₹3,100 in 3 years?",
+          "options": [
+            "6%",
+            "7.5%",
+            "8%",
+            "9%"
+          ],
+          "answer": "C",
+          "explanation": "Interest = 3100 − 2500 = ₹600. R = SI × 100 ÷ (P × T) = 600 × 100 ÷ 7500 = 8%.",
+          "steps": [
+            "SI = 3100 − 2500 = ₹600",
+            "R = 600 × 100 ÷ (2500 × 3)",
+            "R = 8%"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-qa-12",
+          "topic": "lsb-interest",
+          "prompt": "A deposit of ₹10,000 earns 8% per annum compound interest, compounded every six months. What is the interest earned in 1 year?",
+          "options": [
+            "₹800",
+            "₹816",
+            "₹832",
+            "₹808"
+          ],
+          "answer": "B",
+          "explanation": "Compounding every six months means 4% per half-year for 2 half-years. Amount = 10000 × 1.04 × 1.04 = ₹10,816, so the interest = ₹816.",
+          "steps": [
+            "Rate per half-year = 4%, periods = 2",
+            "Amount = 10000 × 1.04² = ₹10,816",
+            "CI = 10816 − 10000 = ₹816"
+          ],
+          "shortcut": "Two periods at 4%: effective rate = 4 + 4 + 0.16 = 8.16%; 8.16% of 10,000 = 816.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-qa-13",
+          "topic": "lsb-time-work",
+          "prompt": "X can build a wall in 24 days and Y can build it in 36 days. They start together, but X leaves after 6 days. How many more days does Y need to finish the wall?",
+          "options": [
+            "21 days",
+            "18 days",
+            "24 days",
+            "15 days"
+          ],
+          "answer": "A",
+          "explanation": "Total work = 72 units (LCM of 24 and 36). X does 3 and Y does 2 units a day. In 6 days together they do 30 units. The remaining 42 units at Y's 2 units a day take 21 days.",
+          "steps": [
+            "Work = LCM(24, 36) = 72 units",
+            "X = 3, Y = 2 units/day",
+            "6 days together = 6 × 5 = 30 units",
+            "Left = 42 units ÷ 2 = 21 days"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-qa-14",
+          "topic": "lsb-time-work",
+          "prompt": "10 men or 15 women can complete a work in 12 days. In how many days will 6 men and 11 women complete the same work?",
+          "options": [
+            "10 days",
+            "8 days",
+            "12 days",
+            "9 days"
+          ],
+          "answer": "D",
+          "explanation": "10 men = 15 women, so 1 man = 1.5 women. 6 men and 11 women = 9 + 11 = 20 women. Work = 15 × 12 = 180 woman-days, so 20 women take 180 ÷ 20 = 9 days.",
+          "steps": [
+            "10 men = 15 women → 1 man = 1.5 women",
+            "6 men + 11 women = 9 + 11 = 20 women",
+            "Work = 15 × 12 = 180 woman-days",
+            "Days = 180 ÷ 20 = 9 days"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-qa-15",
+          "topic": "lsb-speed-distance",
+          "prompt": "A car covers 360 km in 4 hours 30 minutes. What is its speed?",
+          "options": [
+            "90 km/h",
+            "75 km/h",
+            "72 km/h",
+            "80 km/h"
+          ],
+          "answer": "D",
+          "explanation": "4 hours 30 minutes = 4.5 hours. Speed = 360 ÷ 4.5 = 80 km/h.",
+          "steps": [
+            "Time = 4.5 hours",
+            "Speed = 360 ÷ 4.5 = 80 km/h"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-qa-16",
+          "topic": "lsb-speed-distance",
+          "prompt": "A thief is spotted by a policeman from a distance of 200 m. The thief starts running at 10 km/h and the policeman chases him at 12 km/h. How far will the thief have run before he is caught?",
+          "options": [
+            "1200 m",
+            "800 m",
+            "1500 m",
+            "1000 m"
+          ],
+          "answer": "D",
+          "explanation": "The policeman gains 2 km/h on the thief. To close a gap of 0.2 km he needs 0.2 ÷ 2 = 0.1 hour. In 0.1 hour the thief runs 10 × 0.1 = 1 km = 1000 m.",
+          "steps": [
+            "Relative speed = 12 − 10 = 2 km/h",
+            "Time to catch = 0.2 ÷ 2 = 0.1 h",
+            "Thief's distance = 10 × 0.1 = 1 km = 1000 m"
+          ],
+          "shortcut": "1200 m is the policeman's distance — read which person the question asks about.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-qa-17",
+          "topic": "lsb-algebra",
+          "prompt": "If x = 3 + 2√2, find the value of x + 1/x.",
+          "options": [
+            "4√2",
+            "3",
+            "2√2",
+            "6"
+          ],
+          "answer": "D",
+          "explanation": "1/x = 1/(3 + 2√2) = (3 − 2√2)/(9 − 8) = 3 − 2√2. So x + 1/x = 3 + 2√2 + 3 − 2√2 = 6.",
+          "steps": [
+            "Rationalise: 1/x = 3 − 2√2",
+            "x + 1/x = (3 + 2√2) + (3 − 2√2)",
+            "= 6"
+          ],
+          "shortcut": "When x = a + √b and a² − b = 1 (here 9 − 8), x + 1/x = 2a.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-qa-18",
+          "topic": "lsb-algebra",
+          "prompt": "If x⁴ + 1/x⁴ = 119 and x > 1, find the value of x − 1/x.",
+          "options": [
+            "√13",
+            "11",
+            "9",
+            "3"
+          ],
+          "answer": "D",
+          "explanation": "x⁴ + 1/x⁴ = (x² + 1/x²)² − 2, so (x² + 1/x²)² = 121 and x² + 1/x² = 11. Then (x − 1/x)² = 11 − 2 = 9. Since x > 1, x − 1/x is positive, so it equals 3.",
+          "steps": [
+            "(x² + 1/x²)² = 119 + 2 = 121 → x² + 1/x² = 11",
+            "(x − 1/x)² = 11 − 2 = 9",
+            "x > 1 → x − 1/x = 3"
+          ],
+          "shortcut": "Climb down: 119 → +2 → √ = 11 → −2 → √ = 3.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-qa-19",
+          "topic": "lsb-geometry",
+          "prompt": "Each interior angle of a regular polygon is 144°. How many sides does the polygon have?",
+          "options": [
+            "8",
+            "9",
+            "12",
+            "10"
+          ],
+          "answer": "D",
+          "explanation": "Each exterior angle = 180° − 144° = 36°. The exterior angles of any polygon add up to 360°, so the number of sides = 360 ÷ 36 = 10.",
+          "steps": [
+            "Exterior angle = 180° − 144° = 36°",
+            "Sum of exterior angles = 360°",
+            "Sides = 360 ÷ 36 = 10"
+          ],
+          "shortcut": "Always switch to the exterior angle — it divides 360 directly.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-qa-20",
+          "topic": "lsb-geometry",
+          "prompt": "In triangle PQR, a line parallel to QR meets PQ at S and PR at T. If PS = 3 cm, SQ = 5 cm and PT = 4.5 cm, what is TR?",
+          "options": [
+            "2.7 cm",
+            "6 cm",
+            "7.5 cm",
+            "8 cm"
+          ],
+          "answer": "C",
+          "explanation": "By the Basic Proportionality Theorem, PS/SQ = PT/TR. So 3/5 = 4.5/TR, giving TR = 4.5 × 5 ÷ 3 = 7.5 cm.",
+          "steps": [
+            "ST ∥ QR → PS/SQ = PT/TR",
+            "3/5 = 4.5/TR",
+            "TR = 4.5 × 5 ÷ 3 = 7.5 cm"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-qa-21",
+          "topic": "lsb-trigonometry",
+          "prompt": "Find the value of sin 60° cos 30° + cos 60° sin 30°.",
+          "options": [
+            "1/2",
+            "√3/2",
+            "1",
+            "0"
+          ],
+          "answer": "C",
+          "explanation": "(√3/2)(√3/2) + (1/2)(1/2) = 3/4 + 1/4 = 1. It is also sin(60° + 30°) = sin 90° = 1.",
+          "steps": [
+            "sin 60° cos 30° = √3/2 × √3/2 = 3/4",
+            "cos 60° sin 30° = 1/2 × 1/2 = 1/4",
+            "3/4 + 1/4 = 1"
+          ],
+          "shortcut": "sin A cos B + cos A sin B = sin(A + B) = sin 90° = 1.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-qa-22",
+          "topic": "lsb-trigonometry",
+          "prompt": "If sin θ = 3/5 and θ is acute, find the value of tan θ + sec θ.",
+          "options": [
+            "2",
+            "7/4",
+            "8/5",
+            "3/2"
+          ],
+          "answer": "A",
+          "explanation": "sin θ = 3/5 gives a 3-4-5 triangle, so cos θ = 4/5. tan θ = 3/4 and sec θ = 5/4. Their sum = 8/4 = 2.",
+          "steps": [
+            "Opposite = 3, hypotenuse = 5 → adjacent = 4",
+            "tan θ = 3/4, sec θ = 5/4",
+            "tan θ + sec θ = 8/4 = 2"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-qa-23",
+          "topic": "lsb-mensuration",
+          "prompt": "What is the area of an equilateral triangle whose side is 12 cm?",
+          "options": [
+            "48√3 cm²",
+            "36√3 cm²",
+            "72 cm²",
+            "144√3 cm²"
+          ],
+          "answer": "B",
+          "explanation": "Area of an equilateral triangle = (√3/4) × side² = (√3/4) × 144 = 36√3 cm².",
+          "steps": [
+            "Area = √3/4 × a²",
+            "= √3/4 × 144 = 36√3 cm²"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-qa-24",
+          "topic": "lsb-mensuration",
+          "prompt": "A hemispherical bowl of internal radius 9 cm is full of liquid. The liquid is poured into cylindrical bottles of radius 1.5 cm and height 4 cm. How many bottles are needed to empty the bowl?",
+          "options": [
+            "54",
+            "48",
+            "60",
+            "27"
+          ],
+          "answer": "A",
+          "explanation": "Bowl volume = 2/3 × π × 9³ = 486π cm³. One bottle = π × 1.5² × 4 = 9π cm³. Number of bottles = 486π ÷ 9π = 54.",
+          "steps": [
+            "Hemisphere = 2/3 πr³ = 2/3 × 729π = 486π",
+            "Bottle = πr²h = π × 2.25 × 4 = 9π",
+            "Bottles = 486 ÷ 9 = 54"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-qa-25",
+          "topic": "lsb-data-interpretation",
+          "prompt": "The line graph shows the number of visitors (in thousands) to two museums, P and Q, from January to June. In which month was the percentage increase in visitors to museum P over the previous month the highest?",
+          "options": [
+            "April",
+            "May",
+            "February",
+            "March"
+          ],
+          "answer": "A",
+          "explanation": "For museum P: February 12 → 15 is +25%; March 15 → 18 is +20%; April 18 → 24 is +33.3%; May 24 → 30 is +25%; June 30 → 27 is a fall. The highest rise is in April.",
+          "steps": [
+            "Feb: 3/12 = 25%",
+            "Mar: 3/15 = 20%",
+            "Apr: 6/18 = 33.3%",
+            "May: 6/24 = 25%",
+            "Jun: a decrease",
+            "Highest = April"
+          ],
+          "shortcut": "The same jump on a smaller base is a bigger percentage: April's +6 on 18 beats May's +6 on 24.",
+          "difficulty": "medium",
+          "figure": {
+            "type": "line",
+            "title": "Visitors to museums P and Q (thousand)",
+            "categories": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun"
+            ],
+            "series": [
+              {
+                "name": "P",
+                "values": [
+                  12,
+                  15,
+                  18,
+                  24,
+                  30,
+                  27
+                ]
+              },
+              {
+                "name": "Q",
+                "values": [
+                  10,
+                  14,
+                  20,
+                  22,
+                  25,
+                  33
+                ]
+              }
+            ],
+            "unit": "thousand"
+          }
+        }
+      ]
+    }
+  ]
+}

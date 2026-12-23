@@ -1,0 +1,2526 @@
+{
+  "subject": {
+    "slug": "lsb-reasoning",
+    "name": "General Intelligence & Reasoning",
+    "description": "Analogies, series, coding, relations, directions and everyday logic — the SSC-style reasoning of Paper-I.",
+    "icon": "02",
+    "color": "lavender",
+    "position": 21,
+    "track": "ladakh"
+  },
+  "topics": [
+    {
+      "slug": "lsb-analogy",
+      "title": "Analogy",
+      "tagline": "Find the hidden link in the first pair, then copy the same link to the second pair.",
+      "position": 1,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "An analogy question shows a pair of things that are linked in some way, like 'Doctor : Hospital'. Then it gives a third thing and asks which item fits with it in the SAME way: 'Teacher : ?'. A doctor works in a hospital, so a teacher works in a school.",
+          "The sign ':' is read as 'is related to', and '::' is read as 'in the same way as'. So 'A : B :: C : ?' means 'A is to B as C is to what?'.",
+          "Analogies come in four main types: word meaning (synonyms, opposites, worker–place, tool–use, young ones, groups), number analogies (squares, cubes, n² − 1, n × (n + 1)), letter analogies (moving letters forward or backward in the alphabet) and 'choose the similar pair' questions.",
+          "The Ladakh SSB Paper-I usually has about 3 analogy questions out of 25 in General Intelligence. They are quick marks: most take 20–40 seconds once you know the common links."
+        ],
+        "real_life": "If a key opens a lock, then a password opens an account. You do not need to know anything new — you just notice the link 'X opens Y' and apply it again. That is all an analogy asks you to do.",
+        "key_concepts": [
+          {
+            "title": "Make a sentence for the first pair",
+            "body": "Say the link as a short sentence: 'A doctor WORKS IN a hospital'. Then put the third word into the same sentence: 'A teacher WORKS IN a ___'. The blank is your answer.",
+            "example": "Pen : Write :: Knife : ? → 'A pen is used to write' → 'A knife is used to cut' → Cut."
+          },
+          {
+            "title": "Common word links",
+            "body": "Worker–workplace, tool–use, young one (cow–calf), group (fish–school, cattle–herd), opposite (hot–cold), same meaning (big–large), instrument–what it measures (thermometer–temperature), maker–product (author–book)."
+          },
+          {
+            "title": "Number links",
+            "body": "Check squares (n²), cubes (n³), and their neighbours (n² ± 1, n³ ± 1), and products like n × (n + 1). Write down the first pair's rule and test it before using it.",
+            "example": "6 : 35 :: 8 : ? → 35 = 6² − 1 → 8² − 1 = 63."
+          },
+          {
+            "title": "Letter links use positions",
+            "body": "Change each letter to its alphabet number (A = 1 … Z = 26). Find how far each letter moves, then move the new letters the same way.",
+            "example": "CAT : DBU → every letter +1 → DOG : EPH."
+          },
+          {
+            "title": "Opposite letters",
+            "body": "Opposite letters add up to 27: A–Z, B–Y, C–X, D–W, E–V, F–U, G–T, H–S, I–R, J–Q, K–P, L–O, M–N.",
+            "example": "BDF : YWU — each letter is replaced by its opposite."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "EJOTY positions",
+            "trick": "Remember E = 5, J = 10, O = 15, T = 20, Y = 25. Any letter is a step or two from one of these.",
+            "example": "R = T − 2 = 18; L = J + 2 = 12."
+          },
+          {
+            "title": "Opposite pairs by 'BYCX'",
+            "trick": "Opposite of a letter = 27 − its position. Learn a few pairs by heart: 'AZ, BY, CX, DW, EV'.",
+            "example": "Opposite of G (7) = 27 − 7 = 20 = T."
+          },
+          {
+            "title": "Squares and cubes list",
+            "trick": "Know squares up to 30 and cubes up to 15. Most number analogies use them directly or ±1.",
+            "example": "343 = 7³, 729 = 9³, 1331 = 11³."
+          },
+          {
+            "title": "Test the rule on BOTH numbers",
+            "trick": "A number pair often fits two rules (×5 and n² + n both turn 4 into 20). Pick the option that fits the clearest rule, and check which options are even possible.",
+            "example": "5 : 30 → 5 × 6 = 30 (n × (n + 1)); 9 → 9 × 10 = 90."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Word analogy",
+            "how_to_spot": "Two words joined by ':' and a third word with '?'.",
+            "approach": "Make a sentence that links the first pair, then use the same sentence for the third word. If two options fit, make the sentence more exact."
+          },
+          {
+            "name": "Number analogy",
+            "how_to_spot": "Numbers like 8 : 64 :: 11 : ?",
+            "approach": "Test square, cube, ±1, and n × (n + 1) on the first pair; apply the rule that works to the third number."
+          },
+          {
+            "name": "Letter analogy",
+            "how_to_spot": "Letter groups like ACE : BDF :: GIK : ?",
+            "approach": "Write positions under each letter, find the move for each place, then apply it."
+          },
+          {
+            "name": "Choose the similar pair",
+            "how_to_spot": "'Select the pair that has the same relationship as …'",
+            "approach": "Find the rule of the given pair and test each option pair; only one should fit."
+          }
+        ],
+        "common_mistakes": [
+          "Using a loose link: 'Doctor and hospital are both medical' fits many answers. Use an exact link such as 'works in'.",
+          "Reversing the direction: 'Calf : Cow' is young–adult, not adult–young. Keep the order of the first pair.",
+          "Counting letter positions wrongly. Always write the numbers down instead of counting in your head.",
+          "Stopping at the first rule that fits one number pair without checking it against the options."
+        ],
+        "speed_tips": [
+          "For number analogies, first check if the second number is close to a square or cube of the first.",
+          "For letter analogies, check the first letter's move; often all letters move the same way.",
+          "If you cannot see the link in 40 seconds, mark it for review and move on."
+        ],
+        "remember": [
+          "A : B :: C : ? → make one sentence linking A to B, then use it for C.",
+          "A = 1 … Z = 26; EJOTY = 5, 10, 15, 20, 25.",
+          "Opposite letters add to 27.",
+          "Check n², n³, n² ± 1, n³ ± 1 and n × (n + 1) for numbers.",
+          "Paper-I gives about 3 analogy questions."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "4 : 16 :: 9 : ?",
+          "steps": [
+            "Find the link in 4 : 16. 4 × 4 = 16, so the second number is the square of the first.",
+            "Apply it to 9: 9 × 9 = 81."
+          ],
+          "answer": "81",
+          "options": [
+            "18",
+            "81",
+            "27",
+            "36"
+          ],
+          "correct": "B",
+          "shortcut": "Second number = square of the first.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "ACE : FHJ :: KMO : ?",
+          "steps": [
+            "Write positions: A=1, C=3, E=5 and F=6, H=8, J=10.",
+            "Each letter moves +5 (1→6, 3→8, 5→10).",
+            "K=11, M=13, O=15 → +5 → 16, 18, 20 = P, R, T."
+          ],
+          "answer": "PRT",
+          "options": [
+            "PQR",
+            "QSU",
+            "OQS",
+            "PRT"
+          ],
+          "correct": "D",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Cow : Calf :: Dog : ?",
+          "steps": [
+            "Link: a calf is the young one of a cow.",
+            "The young one of a dog is a puppy."
+          ],
+          "answer": "Puppy",
+          "options": [
+            "Puppy",
+            "Kitten",
+            "Cub",
+            "Foal"
+          ],
+          "correct": "A",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "6 : 35 :: 8 : ?",
+          "steps": [
+            "35 is 1 less than 36, and 36 = 6². So the rule is n² − 1.",
+            "8² − 1 = 64 − 1 = 63."
+          ],
+          "answer": "63",
+          "options": [
+            "48",
+            "64",
+            "63",
+            "65"
+          ],
+          "correct": "C",
+          "shortcut": "Look at the nearest square or cube when a number is one away from it.",
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-analogy-01",
+          "prompt": "Doctor : Hospital :: Teacher : ?",
+          "options": [
+            "School",
+            "Court",
+            "Factory",
+            "Bank"
+          ],
+          "answer": "A",
+          "explanation": "A doctor works in a hospital; in the same way a teacher works in a school.",
+          "steps": [
+            "Link: 'A doctor works in a hospital' (worker–workplace).",
+            "Same link: 'A teacher works in a school'."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-analogy-02",
+          "prompt": "8 : 64 :: 11 : ?",
+          "options": [
+            "111",
+            "132",
+            "101",
+            "121"
+          ],
+          "answer": "D",
+          "explanation": "64 = 8². So the second number is the square of the first: 11² = 121.",
+          "steps": [
+            "8 × 8 = 64 → rule is 'square'.",
+            "11 × 11 = 121."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-analogy-03",
+          "prompt": "Pen : Write :: Knife : ?",
+          "options": [
+            "Sharp",
+            "Kitchen",
+            "Cut",
+            "Steel"
+          ],
+          "answer": "C",
+          "explanation": "A pen is used to write; a knife is used to cut. The link is tool–use.",
+          "steps": [
+            "Sentence: 'A pen is used to write'.",
+            "'A knife is used to cut'."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-analogy-04",
+          "prompt": "AB : DE :: GH : ?",
+          "options": [
+            "IJ",
+            "JK",
+            "KL",
+            "JI"
+          ],
+          "answer": "B",
+          "explanation": "A→D and B→E are each +3. So G→J and H→K, giving JK.",
+          "steps": [
+            "A(1)→D(4) = +3; B(2)→E(5) = +3.",
+            "G(7)+3 = J(10); H(8)+3 = K(11) → JK."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-analogy-05",
+          "prompt": "Bird : Flock :: Fish : ?",
+          "options": [
+            "School",
+            "Herd",
+            "Swarm",
+            "Pack"
+          ],
+          "answer": "A",
+          "explanation": "A group of birds is a flock; a group of fish is called a school (or shoal).",
+          "steps": [
+            "Link: group name of the animal.",
+            "Birds → flock; fish → school."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-analogy-06",
+          "prompt": "7 : 343 :: 9 : ?",
+          "options": [
+            "81",
+            "649",
+            "739",
+            "729"
+          ],
+          "answer": "D",
+          "explanation": "343 = 7 × 7 × 7 = 7³. So 9³ = 729.",
+          "steps": [
+            "7³ = 343 → rule is 'cube'.",
+            "9³ = 9 × 9 × 9 = 729."
+          ],
+          "shortcut": "Learn cubes 1–15 by heart.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-analogy-07",
+          "prompt": "ACE : BDF :: GIK : ?",
+          "options": [
+            "HIJ",
+            "FHJ",
+            "HJL",
+            "HJK"
+          ],
+          "answer": "C",
+          "explanation": "Each letter of ACE moves one step forward to give BDF. G, I, K move to H, J, L.",
+          "steps": [
+            "A→B, C→D, E→F: each +1.",
+            "G→H, I→J, K→L → HJL."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-analogy-08",
+          "prompt": "6 : 35 :: 8 : ?",
+          "options": [
+            "64",
+            "63",
+            "65",
+            "72"
+          ],
+          "answer": "B",
+          "explanation": "35 = 6² − 1. So 8² − 1 = 64 − 1 = 63.",
+          "steps": [
+            "6² = 36, and 36 − 1 = 35 → rule n² − 1.",
+            "8² = 64, 64 − 1 = 63."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-analogy-09",
+          "prompt": "Mason : Wall :: Author : ?",
+          "options": [
+            "Book",
+            "Pen",
+            "Library",
+            "Reader"
+          ],
+          "answer": "A",
+          "explanation": "A mason builds a wall; an author writes (creates) a book. The link is maker–product.",
+          "steps": [
+            "Link: 'A mason makes a wall'.",
+            "'An author makes (writes) a book'. A pen is only a tool, not the product."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-analogy-10",
+          "prompt": "CAT : DBU :: DOG : ?",
+          "options": [
+            "EPG",
+            "CNF",
+            "FPH",
+            "EPH"
+          ],
+          "answer": "D",
+          "explanation": "Every letter of CAT moves +1 (C→D, A→B, T→U). So DOG becomes EPH.",
+          "steps": [
+            "C→D, A→B, T→U: each +1.",
+            "D→E, O→P, G→H → EPH."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-analogy-11",
+          "prompt": "3 : 28 :: 5 : ?",
+          "options": [
+            "125",
+            "130",
+            "126",
+            "127"
+          ],
+          "answer": "C",
+          "explanation": "28 = 3³ + 1 = 27 + 1. So 5³ + 1 = 125 + 1 = 126.",
+          "steps": [
+            "3³ = 27 and 27 + 1 = 28 → rule n³ + 1.",
+            "5³ = 125 → 125 + 1 = 126."
+          ],
+          "shortcut": "When a number is just above a cube, try n³ + 1.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-analogy-12",
+          "prompt": "Thermometer : Temperature :: Seismograph : ?",
+          "options": [
+            "Rainfall",
+            "Earthquakes",
+            "Wind speed",
+            "Humidity"
+          ],
+          "answer": "B",
+          "explanation": "A thermometer measures temperature; a seismograph records earthquakes (the shaking of the earth).",
+          "steps": [
+            "Link: instrument → what it measures.",
+            "Seismograph → earthquakes. (Rain gauge → rainfall, anemometer → wind speed, hygrometer → humidity.)"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-analogy-13",
+          "prompt": "BDF : YWU :: CEG : ?",
+          "options": [
+            "XVT",
+            "XUT",
+            "WVT",
+            "XVS"
+          ],
+          "answer": "A",
+          "explanation": "Each letter of BDF is replaced by its opposite letter (B↔Y, D↔W, F↔U). The opposites of C, E, G are X, V, T.",
+          "steps": [
+            "B(2)+Y(25) = 27, D(4)+W(23) = 27, F(6)+U(21) = 27 → opposite letters.",
+            "C(3)→27−3 = 24 = X; E(5)→22 = V; G(7)→20 = T → XVT."
+          ],
+          "shortcut": "Opposite letter = 27 − position.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-analogy-14",
+          "prompt": "5 : 30 :: 9 : ?",
+          "options": [
+            "81",
+            "99",
+            "72",
+            "90"
+          ],
+          "answer": "D",
+          "explanation": "30 = 5 × 6, i.e. the number × the next number. So 9 × 10 = 90.",
+          "steps": [
+            "5 × 6 = 30 → rule n × (n + 1) (same as n² + n: 25 + 5 = 30).",
+            "9 × 10 = 90."
+          ],
+          "shortcut": "n × (n + 1): 2, 6, 12, 20, 30, 42, 56, 72, 90 …",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-analogy-15",
+          "prompt": "Ephemeral : Permanent :: Scarce : ?",
+          "options": [
+            "Rare",
+            "Scanty",
+            "Abundant",
+            "Expensive"
+          ],
+          "answer": "C",
+          "explanation": "'Ephemeral' (lasting a very short time) is the opposite of 'permanent'. The opposite of 'scarce' (not enough) is 'abundant' (more than enough).",
+          "steps": [
+            "Link: the words are opposites (antonyms).",
+            "Opposite of scarce = abundant. 'Rare' and 'scanty' mean the same as scarce."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-classification",
+      "title": "Classification (Odd One Out)",
+      "tagline": "Three items share a property; find the one that does not belong.",
+      "position": 2,
+      "estimated_minutes": 25,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "In classification you get four items — words, numbers, letter groups or number pairs. Three of them belong to one group because they share a property. One is different. You must pick that odd one.",
+          "The trick is to find the property that THREE items share, not just something special about one item. For example, in 'Rose, Lotus, Lily, Mango', three are flowers and Mango is a fruit.",
+          "For numbers, check: prime or not, square or cube, even or odd, divisible by something, or a rule like 'middle digit = sum of the outer digits'. For letter groups, write the positions and look at the gaps between letters.",
+          "Expect about 3 classification questions in the Ladakh SSB Paper-I. They are usually among the easiest marks in the reasoning section."
+        ],
+        "real_life": "Think of a fruit basket with three apples and one onion. You spot the onion at once because the other three share something (they are fruits). Odd-one-out questions train exactly that habit of grouping.",
+        "key_concepts": [
+          {
+            "title": "Find the common property of three",
+            "body": "Look for what most items share. The one that breaks that shared rule is the answer.",
+            "example": "Mercury, Venus, Moon, Mars → three are planets, the Moon is a satellite."
+          },
+          {
+            "title": "Number properties to test",
+            "body": "Prime, square, cube, even/odd, multiple of a number, sum of digits, and pair rules like n : n² for number pairs.",
+            "example": "17, 23, 29, 33 → 33 = 3 × 11 is not prime; the rest are prime."
+          },
+          {
+            "title": "Letter-group gaps",
+            "body": "Write positions. Most groups move with the same gap (like +2, +2). The group whose gaps differ is the odd one.",
+            "example": "BD, FH, JL, MP → gaps 2, 2, 2, 3 → MP."
+          },
+          {
+            "title": "Number pairs",
+            "body": "Check how the second number comes from the first: square, cube, n² − 1, n × something.",
+            "example": "3-9, 5-25, 7-49, 8-56 → 8-56 is not n : n²."
+          },
+          {
+            "title": "General knowledge groups",
+            "body": "Some word sets use simple GK: states vs Union Territories, string vs percussion instruments, units of length vs mass.",
+            "example": "Ladakh, Puducherry, Chandigarh are Union Territories; Goa is a state."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Quick prime check",
+            "trick": "To check if a number below 100 is prime, test division by 2, 3, 5 and 7 only.",
+            "example": "91 = 7 × 13 → not prime; 97 is not divisible by 2, 3, 5, 7 → prime."
+          },
+          {
+            "title": "Squares and cubes list",
+            "trick": "Squares 1–30 and cubes 1–15 by heart let you spot the odd number in seconds.",
+            "example": "27, 64, 125, 144 → 144 = 12² is not a cube."
+          },
+          {
+            "title": "Opposite-letter sum = 27",
+            "trick": "Pairs like AZ, BY, CX add to 27. A pair that adds to anything else is odd.",
+            "example": "AZ, BY, CX, DV → D + V = 4 + 22 = 26 → DV is odd."
+          },
+          {
+            "title": "Read the options as one group",
+            "trick": "Name the group aloud: 'flowers', 'planets', 'string instruments'. The word that does not fit the name is the answer.",
+            "example": "Tabla, Sitar, Violin, Guitar → 'string instruments' → Tabla is odd."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Odd word",
+            "how_to_spot": "Four words, one is different in meaning or category.",
+            "approach": "Name the category of most of the words; pick the word outside it."
+          },
+          {
+            "name": "Odd number",
+            "how_to_spot": "Four numbers.",
+            "approach": "Test prime, square, cube, even/odd, divisibility and digit rules in that order."
+          },
+          {
+            "name": "Odd letter group",
+            "how_to_spot": "Groups like ACE, BDF, GIK, MOP.",
+            "approach": "Write positions and gaps under each group; the group with different gaps is odd."
+          },
+          {
+            "name": "Odd number pair",
+            "how_to_spot": "Pairs like 6-35, 8-63.",
+            "approach": "Find the rule that makes the second number from the first, then test all four pairs."
+          }
+        ],
+        "common_mistakes": [
+          "Picking an item because of a property only it has, while missing the rule the other three share.",
+          "Counting letter gaps in your head and slipping by one — write the numbers.",
+          "Forgetting that 1 is not prime and 2 is the only even prime.",
+          "Not checking every option: sometimes two items look odd at first, but only one breaks the main rule."
+        ],
+        "speed_tips": [
+          "Check the most common properties first (prime/square/cube for numbers, equal gaps for letters).",
+          "For words, the category is usually simple — don't overthink."
+        ],
+        "remember": [
+          "Find what THREE share; the fourth is the answer.",
+          "Test numbers for prime, square, cube, even/odd and divisibility.",
+          "Write letter positions and check the gaps.",
+          "Opposite letters add to 27.",
+          "Paper-I gives about 3 classification questions."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Find the odd one out: 36, 49, 64, 80",
+          "steps": [
+            "36 = 6², 49 = 7², 64 = 8².",
+            "80 is not a perfect square (8² = 64, 9² = 81)."
+          ],
+          "answer": "80",
+          "options": [
+            "36",
+            "49",
+            "80",
+            "64"
+          ],
+          "correct": "C",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Find the odd one out: BDF, HJL, NPR, TUW",
+          "steps": [
+            "BDF: 2, 4, 6 → gaps +2, +2. HJL: 8, 10, 12 → +2, +2. NPR: 14, 16, 18 → +2, +2.",
+            "TUW: 20, 21, 23 → gaps +1, +2. It breaks the pattern."
+          ],
+          "answer": "TUW",
+          "options": [
+            "TUW",
+            "BDF",
+            "HJL",
+            "NPR"
+          ],
+          "correct": "A",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Find the odd one out: Apple, Banana, Potato, Grapes",
+          "steps": [
+            "Apple, banana and grapes are fruits.",
+            "Potato is a vegetable (it grows under the ground)."
+          ],
+          "answer": "Potato",
+          "options": [
+            "Apple",
+            "Banana",
+            "Grapes",
+            "Potato"
+          ],
+          "correct": "D",
+          "difficulty": "easy"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-classification-01",
+          "prompt": "Find the odd one out:\nRose, Lotus, Lily, Mango",
+          "options": [
+            "Rose",
+            "Mango",
+            "Lotus",
+            "Lily"
+          ],
+          "answer": "B",
+          "explanation": "Rose, lotus and lily are flowers. Mango is a fruit.",
+          "steps": [
+            "Group name for most: flowers.",
+            "Mango is a fruit → odd one."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-classification-02",
+          "prompt": "Find the odd one out:\n4, 9, 16, 20",
+          "options": [
+            "20",
+            "4",
+            "9",
+            "16"
+          ],
+          "answer": "A",
+          "explanation": "4 = 2², 9 = 3², 16 = 4² are perfect squares. 20 is not.",
+          "steps": [
+            "4, 9, 16 are squares of 2, 3, 4.",
+            "20 lies between 16 and 25 → not a square."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-classification-03",
+          "prompt": "Find the odd one out:\nBD, FH, JL, MP",
+          "options": [
+            "BD",
+            "FH",
+            "JL",
+            "MP"
+          ],
+          "answer": "D",
+          "explanation": "In BD, FH and JL the second letter is 2 steps after the first. In MP it is 3 steps (M = 13, P = 16).",
+          "steps": [
+            "B(2)→D(4), F(6)→H(8), J(10)→L(12): gap 2.",
+            "M(13)→P(16): gap 3 → odd."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-classification-04",
+          "prompt": "Find the odd one out:\nMercury, Venus, Moon, Mars",
+          "options": [
+            "Mercury",
+            "Venus",
+            "Moon",
+            "Mars"
+          ],
+          "answer": "C",
+          "explanation": "Mercury, Venus and Mars are planets. The Moon is a natural satellite of the Earth.",
+          "steps": [
+            "Three are planets of the solar system.",
+            "The Moon goes around the Earth → satellite."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-classification-05",
+          "prompt": "Find the odd one out:\n3, 5, 7, 9",
+          "options": [
+            "3",
+            "9",
+            "5",
+            "7"
+          ],
+          "answer": "B",
+          "explanation": "3, 5 and 7 are prime numbers. 9 = 3 × 3 is not prime.",
+          "steps": [
+            "3, 5, 7 have no factors other than 1 and themselves.",
+            "9 = 3 × 3 → not prime."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-classification-06",
+          "prompt": "Find the odd one out:\n27, 64, 125, 144",
+          "options": [
+            "144",
+            "27",
+            "64",
+            "125"
+          ],
+          "answer": "A",
+          "explanation": "27 = 3³, 64 = 4³, 125 = 5³ are cubes. 144 = 12² is a square, not a cube.",
+          "steps": [
+            "27, 64, 125 are cubes of 3, 4, 5.",
+            "144 = 12 × 12, not a cube (5³ = 125, 6³ = 216)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-classification-07",
+          "prompt": "Find the odd one out:\nACE, BDF, GIK, MOP",
+          "options": [
+            "ACE",
+            "BDF",
+            "GIK",
+            "MOP"
+          ],
+          "answer": "D",
+          "explanation": "ACE, BDF and GIK each move +2, +2. MOP moves +2, +1 (M = 13, O = 15, P = 16).",
+          "steps": [
+            "ACE: 1, 3, 5; BDF: 2, 4, 6; GIK: 7, 9, 11 → +2, +2.",
+            "MOP: 13, 15, 16 → +2, +1 → odd."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-classification-08",
+          "prompt": "Find the odd one out:\nLadakh, Puducherry, Chandigarh, Goa",
+          "options": [
+            "Ladakh",
+            "Puducherry",
+            "Goa",
+            "Chandigarh"
+          ],
+          "answer": "C",
+          "explanation": "Ladakh, Puducherry and Chandigarh are Union Territories. Goa is a state (it became a state in 1987).",
+          "steps": [
+            "Ladakh became a Union Territory on 31 October 2019; Puducherry and Chandigarh are also UTs.",
+            "Goa is a full state → odd one."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-classification-09",
+          "prompt": "Find the odd one out:\n17, 23, 29, 33",
+          "options": [
+            "17",
+            "33",
+            "23",
+            "29"
+          ],
+          "answer": "B",
+          "explanation": "17, 23 and 29 are prime. 33 = 3 × 11 is not prime.",
+          "steps": [
+            "Test 2, 3, 5: 17, 23, 29 are not divisible by any of them.",
+            "33 = 3 × 11 → not prime."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-classification-10",
+          "prompt": "Find the odd number pair:\n3-9, 5-25, 7-49, 8-56",
+          "options": [
+            "8-56",
+            "3-9",
+            "5-25",
+            "7-49"
+          ],
+          "answer": "A",
+          "explanation": "In 3-9, 5-25 and 7-49 the second number is the square of the first. 8² = 64, not 56.",
+          "steps": [
+            "3² = 9, 5² = 25, 7² = 49.",
+            "8² = 64 ≠ 56 → odd pair."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-classification-11",
+          "prompt": "Find the odd one out:\n385, 462, 572, 394",
+          "options": [
+            "385",
+            "462",
+            "572",
+            "394"
+          ],
+          "answer": "D",
+          "explanation": "In 385, 462 and 572 the middle digit is the sum of the outer digits (3+5 = 8, 4+2 = 6, 5+2 = 7). In 394, 3 + 4 = 7, not 9.",
+          "steps": [
+            "385: 3 + 5 = 8 ✓; 462: 4 + 2 = 6 ✓; 572: 5 + 2 = 7 ✓.",
+            "394: 3 + 4 = 7 ≠ 9 → odd."
+          ],
+          "shortcut": "When numbers look unrelated, try digit rules (sum of outer digits, digit sum, etc.).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-classification-12",
+          "prompt": "Find the odd one out:\nDGJ, KNQ, PSV, RUY",
+          "options": [
+            "DGJ",
+            "KNQ",
+            "RUY",
+            "PSV"
+          ],
+          "answer": "C",
+          "explanation": "DGJ, KNQ and PSV move +3, +3. RUY moves +3, +4 (R = 18, U = 21, Y = 25).",
+          "steps": [
+            "DGJ: 4, 7, 10; KNQ: 11, 14, 17; PSV: 16, 19, 22 → +3, +3.",
+            "RUY: 18, 21, 25 → +3, +4 → odd."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-classification-13",
+          "prompt": "Find the odd one out:\nTabla, Sitar, Violin, Guitar",
+          "options": [
+            "Sitar",
+            "Tabla",
+            "Violin",
+            "Guitar"
+          ],
+          "answer": "B",
+          "explanation": "Sitar, violin and guitar are string instruments. The tabla is a percussion (drum) instrument.",
+          "steps": [
+            "Sitar, violin, guitar → sound comes from strings.",
+            "Tabla is struck with the hands → percussion → odd."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-classification-14",
+          "prompt": "Find the odd number pair:\n6-35, 8-63, 10-99, 12-145",
+          "options": [
+            "12-145",
+            "6-35",
+            "8-63",
+            "10-99"
+          ],
+          "answer": "A",
+          "explanation": "In the other pairs the second number is n² − 1 (36 − 1, 64 − 1, 100 − 1). For 12, it should be 144 − 1 = 143, not 145.",
+          "steps": [
+            "6² − 1 = 35, 8² − 1 = 63, 10² − 1 = 99.",
+            "12² − 1 = 143 ≠ 145 → odd pair."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-classification-15",
+          "prompt": "Find the odd one out:\nAZ, BY, CX, DV",
+          "options": [
+            "AZ",
+            "BY",
+            "CX",
+            "DV"
+          ],
+          "answer": "D",
+          "explanation": "AZ, BY and CX are opposite-letter pairs (positions add to 27). D + V = 4 + 22 = 26, so DV is not an opposite pair (D's opposite is W).",
+          "steps": [
+            "A+Z = 1+26 = 27, B+Y = 2+25 = 27, C+X = 3+24 = 27.",
+            "D+V = 4+22 = 26 → odd (should be DW)."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-series",
+      "title": "Number & Letter Series",
+      "tagline": "Spot the step from one term to the next, then take that step once more.",
+      "position": 3,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "A series is a list of numbers or letters that follows a rule, like 3, 7, 11, 15, ? (add 4 each time). You must find the rule and write the next term, a missing term, or find the one wrong term.",
+          "Most number series use one of a few rules: add or subtract a fixed number, add growing numbers (+2, +4, +6 …), multiply, multiply and add (×2 + 1), squares and cubes, or two series mixed together (alternate terms).",
+          "Letter series work the same way once you turn letters into positions (A = 1 … Z = 26). Alphanumeric series mix both: 'C3, F6, I9 …' just has a letter part and a number part with their own rules.",
+          "The Ladakh SSB Paper-I usually has about 3 series questions. They are pure practice: the more patterns you have seen, the faster you become."
+        ],
+        "real_life": "Your salary goes up by ₹2,000 every year: 20,000, 22,000, 24,000 … You can easily say next year's salary. A number series is the same idea — find the 'raise' and add it once more.",
+        "key_concepts": [
+          {
+            "title": "Differences first",
+            "body": "Subtract each term from the next. If the differences are equal, add the same again. If the differences themselves form a pattern (+5, +10, +15 …), continue that pattern.",
+            "example": "6, 11, 21, 36, 56 → differences 5, 10, 15, 20 → next difference 25 → 81."
+          },
+          {
+            "title": "Ratios when numbers grow fast",
+            "body": "If the numbers grow very quickly, divide instead: ×2, ×3, or ×2 + 1, ×1.5, ×2, ×2.5 …",
+            "example": "5, 11, 23, 47 → each term × 2 + 1 → 95."
+          },
+          {
+            "title": "Squares, cubes and their neighbours",
+            "body": "Look for n², n³, n² + 1, n³ − n and so on.",
+            "example": "2, 5, 10, 17, 26 → 1²+1, 2²+1, 3²+1 … → 6²+1 = 37."
+          },
+          {
+            "title": "Alternating series",
+            "body": "When the numbers jump up and down, split them into odd places and even places. Each part is its own easy series.",
+            "example": "1, 10, 3, 9, 5, 8, 7, ? → 1, 3, 5, 7 and 10, 9, 8, ? → 7."
+          },
+          {
+            "title": "Letters become numbers",
+            "body": "Write positions under the letters and treat it as a number series. Use 27 − n for backward patterns.",
+            "example": "B, E, I, N → 2, 5, 9, 14 → +3, +4, +5 → +6 → 20 = T."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Fast vs slow growth",
+            "trick": "Slow growth → think differences (+). Fast growth (doubling or more) → think multiplication.",
+            "example": "2, 6, 18, 54 grows ×3 → 162."
+          },
+          {
+            "title": "Fibonacci check",
+            "trick": "If each term is the sum of the two before it, it is a Fibonacci-type series.",
+            "example": "1, 1, 2, 3, 5, 8 → 13."
+          },
+          {
+            "title": "Wrong-term questions",
+            "trick": "Find the rule from the first few terms, then check each term. The term that breaks the rule is wrong — and the terms after it still follow the TRUE value.",
+            "example": "2, 3, 6, 16, 42, 123: differences should be 1, 3, 9, 27, 81, so the 4th term should be 15."
+          },
+          {
+            "title": "EJOTY",
+            "trick": "E = 5, J = 10, O = 15, T = 20, Y = 25 — the fastest way to find letter positions.",
+            "example": "S = T − 1 = 19."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Next number",
+            "how_to_spot": "A list of numbers ending with '?'.",
+            "approach": "Try differences, then ratios, then squares/cubes, then alternate terms."
+          },
+          {
+            "name": "Wrong number",
+            "how_to_spot": "'Find the wrong number in the series'.",
+            "approach": "Fix the rule from the terms that agree, then test each term."
+          },
+          {
+            "name": "Letter / alphanumeric series",
+            "how_to_spot": "Letters or letter-number blocks like AZ, BY … or C3, F6 …",
+            "approach": "Write positions; handle each place (first letter, second letter, number) as its own series."
+          }
+        ],
+        "common_mistakes": [
+          "Stopping after one difference row when a second row (differences of differences) would show the pattern.",
+          "Missing an alternating series because you compare every term with the next one.",
+          "In wrong-number questions, using the wrong term to build the rule.",
+          "Letter counting errors — always write the positions."
+        ],
+        "speed_tips": [
+          "Write the differences under the series on your rough sheet — the pattern usually jumps out.",
+          "If a series has 7 or more terms, suspect an alternating pattern.",
+          "Spend at most 45 seconds; series are a 'try and move' topic."
+        ],
+        "remember": [
+          "Differences → ratios → squares/cubes → alternate terms.",
+          "A = 1 … Z = 26; EJOTY = 5, 10, 15, 20, 25.",
+          "×2 + 1, ×3 − 1 type rules are common when numbers almost double.",
+          "Paper-I gives about 3 series questions."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "6, 11, 21, 36, 56, ?",
+          "steps": [
+            "Differences: 5, 10, 15, 20 — they grow by 5.",
+            "Next difference = 25 → 56 + 25 = 81."
+          ],
+          "answer": "81",
+          "options": [
+            "76",
+            "81",
+            "86",
+            "80"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "D, G, J, M, ?",
+          "steps": [
+            "Positions: 4, 7, 10, 13 → +3 each time.",
+            "13 + 3 = 16 = P."
+          ],
+          "answer": "P",
+          "options": [
+            "O",
+            "Q",
+            "N",
+            "P"
+          ],
+          "correct": "D",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "C3, F6, I9, L12, ?",
+          "steps": [
+            "Letters: C, F, I, L → 3, 6, 9, 12 → +3 → 15 = O.",
+            "Numbers: 3, 6, 9, 12 → +3 → 15. (The number is the letter's position.)"
+          ],
+          "answer": "O15",
+          "options": [
+            "P16",
+            "O15",
+            "N14",
+            "O16"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-series-01",
+          "prompt": "3, 7, 11, 15, ?",
+          "options": [
+            "18",
+            "21",
+            "19",
+            "17"
+          ],
+          "answer": "C",
+          "explanation": "Each term is 4 more than the one before: 15 + 4 = 19.",
+          "steps": [
+            "Differences: 4, 4, 4.",
+            "15 + 4 = 19."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-series-02",
+          "prompt": "2, 6, 18, 54, ?",
+          "options": [
+            "108",
+            "162",
+            "72",
+            "148"
+          ],
+          "answer": "B",
+          "explanation": "Each term is 3 times the previous one: 54 × 3 = 162.",
+          "steps": [
+            "6 = 2 × 3, 18 = 6 × 3, 54 = 18 × 3.",
+            "54 × 3 = 162."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-series-03",
+          "prompt": "A, C, E, G, ?",
+          "options": [
+            "I",
+            "H",
+            "J",
+            "K"
+          ],
+          "answer": "A",
+          "explanation": "Letters skip one each time (+2): G (7) + 2 = I (9).",
+          "steps": [
+            "Positions 1, 3, 5, 7 → +2.",
+            "7 + 2 = 9 = I."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-series-04",
+          "prompt": "1, 4, 9, 16, 25, ?",
+          "options": [
+            "30",
+            "35",
+            "49",
+            "36"
+          ],
+          "answer": "D",
+          "explanation": "These are squares: 1², 2², 3², 4², 5², so next is 6² = 36.",
+          "steps": [
+            "1 = 1², 4 = 2², … 25 = 5².",
+            "6² = 36."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-series-05",
+          "prompt": "Z, X, V, T, ?",
+          "options": [
+            "S",
+            "Q",
+            "R",
+            "P"
+          ],
+          "answer": "C",
+          "explanation": "Letters go backward by 2: T (20) − 2 = R (18).",
+          "steps": [
+            "26, 24, 22, 20 → −2.",
+            "20 − 2 = 18 = R."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-series-06",
+          "prompt": "2, 5, 10, 17, 26, ?",
+          "options": [
+            "35",
+            "37",
+            "36",
+            "39"
+          ],
+          "answer": "B",
+          "explanation": "Each term is n² + 1: 1+1, 4+1, 9+1, 16+1, 25+1, so next is 36 + 1 = 37. (Differences 3, 5, 7, 9, 11 also show this.)",
+          "steps": [
+            "Differences: 3, 5, 7, 9 → next 11.",
+            "26 + 11 = 37."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-series-07",
+          "prompt": "5, 11, 23, 47, ?",
+          "options": [
+            "95",
+            "94",
+            "71",
+            "93"
+          ],
+          "answer": "A",
+          "explanation": "Each term = previous × 2 + 1: 47 × 2 + 1 = 95.",
+          "steps": [
+            "5 × 2 + 1 = 11, 11 × 2 + 1 = 23, 23 × 2 + 1 = 47.",
+            "47 × 2 + 1 = 95."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-series-08",
+          "prompt": "B, E, I, N, ?",
+          "options": [
+            "S",
+            "U",
+            "R",
+            "T"
+          ],
+          "answer": "D",
+          "explanation": "Positions 2, 5, 9, 14 increase by +3, +4, +5, so next is +6: 14 + 6 = 20 = T.",
+          "steps": [
+            "B=2, E=5, I=9, N=14 → gaps 3, 4, 5.",
+            "Next gap 6 → 20 = T."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-series-09",
+          "prompt": "1, 1, 2, 3, 5, 8, ?",
+          "options": [
+            "11",
+            "12",
+            "13",
+            "16"
+          ],
+          "answer": "C",
+          "explanation": "Each term is the sum of the two before it (Fibonacci): 5 + 8 = 13.",
+          "steps": [
+            "1+1 = 2, 1+2 = 3, 2+3 = 5, 3+5 = 8.",
+            "5 + 8 = 13."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-series-10",
+          "prompt": "AZ, BY, CX, DW, ?",
+          "options": [
+            "EW",
+            "EV",
+            "FV",
+            "EU"
+          ],
+          "answer": "B",
+          "explanation": "First letters go forward (A, B, C, D → E); second letters go backward (Z, Y, X, W → V).",
+          "steps": [
+            "First letter +1: D → E.",
+            "Second letter −1: W → V → EV."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-series-11",
+          "prompt": "4, 6, 12, 30, 90, ?",
+          "options": [
+            "315",
+            "270",
+            "360",
+            "300"
+          ],
+          "answer": "A",
+          "explanation": "Multipliers increase by 0.5: ×1.5, ×2, ×2.5, ×3, so next is ×3.5: 90 × 3.5 = 315.",
+          "steps": [
+            "6/4 = 1.5, 12/6 = 2, 30/12 = 2.5, 90/30 = 3.",
+            "Next multiplier 3.5 → 90 × 3.5 = 315."
+          ],
+          "shortcut": "If the ratios are not whole numbers, check whether they grow by 0.5.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-series-12",
+          "prompt": "Find the wrong number in the series:\n2, 3, 6, 16, 42, 123",
+          "options": [
+            "6",
+            "42",
+            "123",
+            "16"
+          ],
+          "answer": "D",
+          "explanation": "The differences should be powers of 3: +1, +3, +9, +27, +81. So the series is 2, 3, 6, 15, 42, 123. The 4th term should be 15, not 16.",
+          "steps": [
+            "Correct series: 2 +1 = 3, 3 +3 = 6, 6 +9 = 15, 15 +27 = 42, 42 +81 = 123.",
+            "16 appears instead of 15 → 16 is wrong."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-series-13",
+          "prompt": "1, 10, 3, 9, 5, 8, 7, ?",
+          "options": [
+            "6",
+            "9",
+            "7",
+            "11"
+          ],
+          "answer": "C",
+          "explanation": "Two series are mixed. Odd places: 1, 3, 5, 7 (+2). Even places: 10, 9, 8, ? (−1). The missing term is in an even place, so it is 7.",
+          "steps": [
+            "Odd places: 1, 3, 5, 7.",
+            "Even places: 10, 9, 8 → next 7."
+          ],
+          "shortcut": "Numbers going up and down in turn → split into two series.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-series-14",
+          "prompt": "0, 6, 24, 60, 120, ?",
+          "options": [
+            "180",
+            "210",
+            "200",
+            "216"
+          ],
+          "answer": "B",
+          "explanation": "Each term is n³ − n: 1−1, 8−2, 27−3, 64−4, 125−5, so next is 216 − 6 = 210.",
+          "steps": [
+            "0 = 1³−1, 6 = 2³−2, 24 = 3³−3, 60 = 4³−4, 120 = 5³−5.",
+            "6³ − 6 = 216 − 6 = 210."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-series-15",
+          "prompt": "ZA, YC, XF, WJ, ?",
+          "options": [
+            "VO",
+            "VN",
+            "UO",
+            "VP"
+          ],
+          "answer": "A",
+          "explanation": "First letters go back by 1 (Z, Y, X, W → V). Second letters are 1, 3, 6, 10 (+2, +3, +4), so next is +5: 15 = O.",
+          "steps": [
+            "First letter: W − 1 = V.",
+            "Second letter: A(1), C(3), F(6), J(10) → +5 → O(15) → VO."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-coding-decoding",
+      "title": "Coding–Decoding",
+      "tagline": "Crack how a word was changed, then use the same change on a new word.",
+      "position": 4,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "In coding–decoding, a word is written in a secret way, like CAT → DBU. You must find the rule used and then code (or decode) another word with the same rule.",
+          "The common rules are: move every letter forward or backward (+1, −1, +2), write the word in reverse, replace each letter with its opposite letter (A↔Z, B↔Y), use different moves for different places (+1, +2, +3 …), swap neighbouring letters, or turn letters into numbers (A = 1 … Z = 26) and add them.",
+          "SSC-style papers also ask 'substitution' questions (if sky is called blue, blue is called green …) and 'code language' questions where a whole sentence is coded and you match each word to its code by comparing sentences.",
+          "Expect about 3 coding–decoding questions in the Ladakh SSB Paper-I. With practice each one takes 30–45 seconds."
+        ],
+        "real_life": "Children often play a game where they speak by moving each letter one step: 'HI' becomes 'IJ'. Anyone who knows the rule can read it. In an exam, you are given one coded word as a sample — that sample IS the rule book.",
+        "key_concepts": [
+          {
+            "title": "Write positions under both words",
+            "body": "Write the alphabet position of each letter of the word and its code. The difference for each place shows the rule.",
+            "example": "TABLE → UZCKF: T+1, A−1, B+1, L−1, E+1 → alternating +1/−1."
+          },
+          {
+            "title": "Reverse and shift",
+            "body": "If the code's letters look like the word's letters but in the opposite order, reverse first, then check for a shift.",
+            "example": "COLD → EMPD: reverse = DLOC, then each +1 = EMPD."
+          },
+          {
+            "title": "Opposite letters",
+            "body": "Each letter becomes the letter at 27 − position (A↔Z, M↔N).",
+            "example": "DOG → WLT (D4→W23, O15→L12, G7→T20)."
+          },
+          {
+            "title": "Letter-to-number codes",
+            "body": "Add the positions of the letters, or put them side by side. Check the rule with the given example before using it.",
+            "example": "CAT = 3 + 1 + 20 = 24; DOG = 4 + 15 + 7 = 26."
+          },
+          {
+            "title": "Code language (sentences)",
+            "body": "Compare two sentences: the word they share has the code they share. Remove known words one by one.",
+            "example": "'pit nar sa' = 'you are good' and 'sa ka lit' = 'good and bad' → 'sa' = 'good'."
+          },
+          {
+            "title": "Substitution",
+            "body": "When names are swapped ('sky is called blue'), first answer the real question, then replace the real answer with its new name.",
+            "example": "The sky's real colour is blue; if 'blue' is called 'green', the answer is green."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "EJOTY and opposite = 27 − n",
+            "trick": "E 5, J 10, O 15, T 20, Y 25 give positions instantly; opposite letter = 27 − n.",
+            "example": "Opposite of P (16) = 11 = K."
+          },
+          {
+            "title": "Check only the first two letters",
+            "trick": "Find the rule using the first two letters, then check the options' first two letters. Often only one option matches.",
+            "example": "GRACE with +1, +2, +3 … starts H, T → only HTDGJ starts with HT."
+          },
+          {
+            "title": "Wrap around the alphabet",
+            "trick": "After Z comes A again. Z + 1 = A, A − 1 = Z.",
+            "example": "TABLE → A − 1 = Z."
+          },
+          {
+            "title": "Sentence codes by overlap",
+            "trick": "Write each sentence under the other and circle the common word and the common code.",
+            "example": "Two sentences share 'good' and 'sa' → good = sa."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Letter shifting",
+            "how_to_spot": "One word and its code of the same length, letters close to the original.",
+            "approach": "Find the move for each place (+1, −1, +2, increasing moves) and apply it."
+          },
+          {
+            "name": "Reverse / swap / opposite",
+            "how_to_spot": "Code uses the same letters in a different order, or letters from the other end of the alphabet.",
+            "approach": "Check reverse, pair swaps, and 27 − n before trying anything else."
+          },
+          {
+            "name": "Number coding",
+            "how_to_spot": "A word equals a number (CAT = 24).",
+            "approach": "Test the sum of positions, then sum × 2 or other simple changes; confirm with every example given."
+          },
+          {
+            "name": "Code language and substitution",
+            "how_to_spot": "Sentences in code ('pit nar sa'), or 'X is called Y'.",
+            "approach": "Use sentence overlaps for codes; for substitution, answer the real question then rename."
+          }
+        ],
+        "common_mistakes": [
+          "Using the rule from one letter only — always check at least two or three letters.",
+          "Forgetting to wrap around after Z or before A.",
+          "In substitution questions, answering with the real word instead of its new name.",
+          "In number coding, choosing a rule that fits one example but not the second one."
+        ],
+        "speed_tips": [
+          "Write the alphabet with positions (A1 … Z26) once at the start of the exam on your rough sheet.",
+          "Eliminate options using the first letter or two instead of coding the whole word.",
+          "For sentence codes, solve only the word that is asked."
+        ],
+        "remember": [
+          "Write positions under word and code; look at the differences.",
+          "Try +n, −n, reverse, opposite (27 − n), pair-swaps and growing moves.",
+          "Z + 1 = A.",
+          "Substitution: real answer first, then its new name.",
+          "Paper-I gives about 3 coding–decoding questions."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "If MANGO is written as NBOHP, how is APPLE written in that code?",
+          "steps": [
+            "M→N, A→B, N→O, G→H, O→P: each letter +1.",
+            "A→B, P→Q, P→Q, L→M, E→F."
+          ],
+          "answer": "BQQMF",
+          "options": [
+            "BQQKF",
+            "ZOOKD",
+            "BQQMF",
+            "BPPMF"
+          ],
+          "correct": "C",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "If BAT is written as YZG, how is CUP written?",
+          "steps": [
+            "B(2)→Y(25), A(1)→Z(26), T(20)→G(7): each letter is replaced by its opposite (27 − n).",
+            "C(3)→X(24), U(21)→F(6), P(16)→K(11)."
+          ],
+          "answer": "XFK",
+          "options": [
+            "XFK",
+            "XGK",
+            "DVQ",
+            "XFL"
+          ],
+          "correct": "A",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "If water is called food, food is called tree, tree is called sky and sky is called wall, what do we drink?",
+          "steps": [
+            "In real life we drink water.",
+            "Water is called 'food' in this language, so the answer is food."
+          ],
+          "answer": "Food",
+          "options": [
+            "Food",
+            "Water",
+            "Tree",
+            "Sky"
+          ],
+          "correct": "A",
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-coding-decoding-01",
+          "prompt": "If CAT is written as DBU, how is DOG written in that code?",
+          "options": [
+            "EPG",
+            "CNF",
+            "FQI",
+            "EPH"
+          ],
+          "answer": "D",
+          "explanation": "Each letter moves one step forward (C→D, A→B, T→U). So DOG becomes EPH.",
+          "steps": [
+            "CAT → DBU: every letter +1.",
+            "D→E, O→P, G→H → EPH."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-coding-decoding-02",
+          "prompt": "If BOOK is written as ANNJ, how is WORD written in that code?",
+          "options": [
+            "XPSE",
+            "VNPC",
+            "VNQC",
+            "VMQC"
+          ],
+          "answer": "C",
+          "explanation": "Each letter moves one step back (B→A, O→N, K→J). So WORD becomes VNQC.",
+          "steps": [
+            "BOOK → ANNJ: every letter −1.",
+            "W→V, O→N, R→Q, D→C → VNQC."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-coding-decoding-03",
+          "prompt": "If GOLD is written as DLOG, how is FISH written in that code?",
+          "options": [
+            "HISF",
+            "HSIF",
+            "SHIF",
+            "FHSI"
+          ],
+          "answer": "B",
+          "explanation": "DLOG is GOLD written backwards. FISH written backwards is HSIF.",
+          "steps": [
+            "GOLD reversed = DLOG.",
+            "FISH reversed = HSIF."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-coding-decoding-04",
+          "prompt": "In a code, every letter is replaced by the letter two places after it (A → C, B → D). How is GOAL written?",
+          "options": [
+            "IQCN",
+            "HPBM",
+            "IQBN",
+            "JRDO"
+          ],
+          "answer": "A",
+          "explanation": "G+2 = I, O+2 = Q, A+2 = C, L+2 = N → IQCN.",
+          "steps": [
+            "G(7)+2 = I(9), O(15)+2 = Q(17).",
+            "A(1)+2 = C(3), L(12)+2 = N(14) → IQCN."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-coding-decoding-05",
+          "prompt": "If 3-1-20 stands for CAT, what does 4-15-7 stand for?",
+          "options": [
+            "DIG",
+            "COG",
+            "DOT",
+            "DOG"
+          ],
+          "answer": "D",
+          "explanation": "Each number is a letter's position (C = 3, A = 1, T = 20). 4 = D, 15 = O, 7 = G → DOG.",
+          "steps": [
+            "3-1-20 = C-A-T, so numbers are alphabet positions.",
+            "4 = D, 15 = O, 7 = G → DOG."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-coding-decoding-06",
+          "prompt": "If 'sky' is called 'blue', 'blue' is called 'green', 'green' is called 'white' and 'white' is called 'yellow', what is the colour of a clear sky?",
+          "options": [
+            "Blue",
+            "White",
+            "Green",
+            "Sky"
+          ],
+          "answer": "C",
+          "explanation": "A clear sky is really blue. In this language 'blue' is called 'green', so the answer is green.",
+          "steps": [
+            "Real answer: the sky is blue.",
+            "'Blue' is called 'green' → answer: green."
+          ],
+          "shortcut": "Answer the real question first, then rename it.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-coding-decoding-07",
+          "prompt": "If CAT = 24 and DOG = 26, then COW = ?",
+          "options": [
+            "39",
+            "41",
+            "42",
+            "45"
+          ],
+          "answer": "B",
+          "explanation": "The code is the sum of letter positions: C3 + A1 + T20 = 24; D4 + O15 + G7 = 26. So COW = 3 + 15 + 23 = 41.",
+          "steps": [
+            "Check: 3 + 1 + 20 = 24 and 4 + 15 + 7 = 26 → sum of positions.",
+            "C(3) + O(15) + W(23) = 41."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-coding-decoding-08",
+          "prompt": "If DOG is written as WLT, how is CAT written in that code?",
+          "options": [
+            "XZG",
+            "XZH",
+            "YZG",
+            "DBU"
+          ],
+          "answer": "A",
+          "explanation": "Each letter is replaced by its opposite letter (positions add to 27): D↔W, O↔L, G↔T. So C→X, A→Z, T→G.",
+          "steps": [
+            "D(4)+W(23) = 27, O(15)+L(12) = 27, G(7)+T(20) = 27 → opposite letters.",
+            "C(3)→X(24), A(1)→Z(26), T(20)→G(7) → XZG."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-coding-decoding-09",
+          "prompt": "If TABLE is written as UZCKF, how is CHAIR written in that code?",
+          "options": [
+            "DIBJS",
+            "BGZHQ",
+            "DGBJS",
+            "DGBHS"
+          ],
+          "answer": "D",
+          "explanation": "The letters move +1, −1, +1, −1, +1 in turn (T→U, A→Z, B→C, L→K, E→F). CHAIR → D, G, B, H, S.",
+          "steps": [
+            "T+1 = U, A−1 = Z, B+1 = C, L−1 = K, E+1 = F.",
+            "C+1 = D, H−1 = G, A+1 = B, I−1 = H, R+1 = S → DGBHS."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-coding-decoding-10",
+          "prompt": "In a code language:\n'pit nar sa' means 'you are good'\n'sa ka lit' means 'good and bad'\n'pit ri' means 'are welcome'\nWhat is the code for 'you'?",
+          "options": [
+            "pit",
+            "sa",
+            "nar",
+            "ka"
+          ],
+          "answer": "C",
+          "explanation": "Sentences 1 and 2 share 'good' and 'sa' → good = sa. Sentences 1 and 3 share 'are' and 'pit' → are = pit. The only code left in sentence 1 is 'nar' = you.",
+          "steps": [
+            "1 & 2: common word 'good', common code 'sa'.",
+            "1 & 3: common word 'are', common code 'pit'.",
+            "Sentence 1 left: you = nar."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-coding-decoding-11",
+          "prompt": "If COLD is written as EMPD, how is WARM written in that code?",
+          "options": [
+            "XBSN",
+            "NSBX",
+            "NSBW",
+            "MRAW"
+          ],
+          "answer": "B",
+          "explanation": "COLD is first reversed (DLOC) and then every letter moves +1 (EMPD). WARM reversed is MRAW; +1 gives NSBX.",
+          "steps": [
+            "COLD → reverse → DLOC → each +1 → EMPD.",
+            "WARM → reverse → MRAW → each +1 → NSBX."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-coding-decoding-12",
+          "prompt": "If FAITH is written as GCLXM, how is GRACE written in that code?",
+          "options": [
+            "HTDGJ",
+            "HSBDF",
+            "HTDGK",
+            "GTDGJ"
+          ],
+          "answer": "A",
+          "explanation": "The letters move +1, +2, +3, +4, +5 (F→G, A→C, I→L, T→X, H→M). GRACE → G+1 = H, R+2 = T, A+3 = D, C+4 = G, E+5 = J.",
+          "steps": [
+            "F+1 = G, A+2 = C, I+3 = L, T+4 = X, H+5 = M.",
+            "G+1 = H, R+2 = T, A+3 = D, C+4 = G, E+5 = J → HTDGJ."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-coding-decoding-13",
+          "prompt": "If ACT = 48 and BIG = 36, then SUN = ?",
+          "options": [
+            "54",
+            "104",
+            "112",
+            "108"
+          ],
+          "answer": "D",
+          "explanation": "The code is twice the sum of letter positions: ACT → (1 + 3 + 20) × 2 = 48; BIG → (2 + 9 + 7) × 2 = 36. SUN → (19 + 21 + 14) × 2 = 108.",
+          "steps": [
+            "ACT: 1 + 3 + 20 = 24, × 2 = 48. BIG: 2 + 9 + 7 = 18, × 2 = 36.",
+            "SUN: 19 + 21 + 14 = 54, × 2 = 108."
+          ],
+          "shortcut": "If the number is roughly double the letter sum, test ×2.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-coding-decoding-14",
+          "prompt": "In a code language:\n'tee see pee' means 'drink fruit juice'\n'see kee lee' means 'juice is sweet'\n'lee ree mee' means 'he is intelligent'\nWhat is the code for 'sweet'?",
+          "options": [
+            "see",
+            "lee",
+            "kee",
+            "tee"
+          ],
+          "answer": "C",
+          "explanation": "Sentences 1 and 2 share 'juice' and 'see' → juice = see. Sentences 2 and 3 share 'is' and 'lee' → is = lee. The remaining code in sentence 2 is 'kee' = sweet.",
+          "steps": [
+            "1 & 2: juice = see.",
+            "2 & 3: is = lee.",
+            "Sentence 2 left: sweet = kee."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-coding-decoding-15",
+          "prompt": "If PRINCE is written as RPNIEC, how is MASTER written in that code?",
+          "options": [
+            "AMSTRE",
+            "AMTSRE",
+            "RETSAM",
+            "AMTSER"
+          ],
+          "answer": "B",
+          "explanation": "The word is split into pairs and each pair is swapped: PR→RP, IN→NI, CE→EC. MASTER → MA→AM, ST→TS, ER→RE → AMTSRE.",
+          "steps": [
+            "PRINCE = PR | IN | CE → RP | NI | EC.",
+            "MASTER = MA | ST | ER → AM | TS | RE → AMTSRE."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-math-operations",
+      "title": "Mathematical Operations",
+      "tagline": "Swap the signs as told, then solve with BODMAS — slowly and neatly.",
+      "position": 5,
+      "estimated_minutes": 25,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "In these questions the usual signs (+, −, ×, ÷) are given new meanings, for example '+ means ×'. You must rewrite the expression with the real signs and then solve it using the BODMAS order.",
+          "BODMAS is the order of solving: Brackets, Of, Division, Multiplication, Addition, Subtraction. Division and multiplication are done from left to right before any addition or subtraction.",
+          "Related types: 'which two signs should be interchanged to make the equation correct', 'which equation is correct after the change', a made-up operation like '7 # 3 = 52' where you find the hidden rule, and number grids where a missing number follows a row rule.",
+          "The Ladakh SSB Paper-I usually has about 2 questions of this kind. They are pure care-and-calculation marks."
+        ],
+        "real_life": "Imagine a calculator whose keys were stuck back on in the wrong places — the '+' key now multiplies. Before typing you first think 'which key really does what'. That is exactly the first step of these questions.",
+        "key_concepts": [
+          {
+            "title": "Rewrite first, solve second",
+            "body": "Never solve with the printed signs. Write the expression again on rough paper with the real signs, then solve.",
+            "example": "If + means × and × means +: 6 + 4 × 3 → 6 × 4 + 3 = 27."
+          },
+          {
+            "title": "BODMAS",
+            "body": "÷ and × (left to right) come before + and −. Then do + and − from left to right.",
+            "example": "18 ÷ 3 × 2 + 4 − 1 = 6 × 2 + 4 − 1 = 12 + 4 − 1 = 15."
+          },
+          {
+            "title": "Interchanging signs",
+            "body": "Swap the two signs in the expression, solve with BODMAS and check if the two sides become equal. Test each option.",
+            "example": "16 × 4 + 3 ÷ 2 − 5 = 5 → swap × and ÷ → 16 ÷ 4 + 3 × 2 − 5 = 4 + 6 − 5 = 5 ✓."
+          },
+          {
+            "title": "Hidden operation rules",
+            "body": "When a new symbol like # or @ is used with examples, try a² + b, a² + b², a × b ± something, or writing the sum and difference side by side.",
+            "example": "7 # 3 = 52 and 5 # 2 = 27 → a² + b: 49 + 3 = 52, 25 + 2 = 27."
+          },
+          {
+            "title": "Missing number in a grid",
+            "body": "Each row (or column) follows the same rule. Find it in the complete rows, then use it on the row with the '?'.",
+            "example": "Rows 3, 4, 12 and 5, 6, 30 → third = first × second."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Write a small table of meanings",
+            "trick": "Write 'printed → real' for each sign once, e.g. '+ → ×, × → +'. Then rewrite the whole expression by looking at the table.",
+            "example": "Table: P → +, Q → −, R → ×. 12 P 5 R 3 Q 7 → 12 + 5 × 3 − 7."
+          },
+          {
+            "title": "Use the last digit to eliminate",
+            "trick": "In 'which equation is correct' questions, a quick unit-digit or odd/even check can reject options fast.",
+            "example": "If the rewritten sum must be odd, cross out options with an even right side."
+          },
+          {
+            "title": "Two rows to fix a rule",
+            "trick": "Never trust a grid rule after one row. It must work for every complete row.",
+            "example": "a² + b² gives 13 from (2, 3) and 41 from (4, 5) → rule fixed."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Sign substitution",
+            "how_to_spot": "'If + means ×, − means ÷ … then find the value of …'",
+            "approach": "Rewrite with real signs, then solve with BODMAS."
+          },
+          {
+            "name": "Interchange of signs",
+            "how_to_spot": "'Which two signs should be interchanged to make the equation correct?'",
+            "approach": "For each option, swap only those two signs, solve, and compare with the right side."
+          },
+          {
+            "name": "Which equation is correct",
+            "how_to_spot": "Four equations after a sign change.",
+            "approach": "Rewrite and solve each equation; only one should be true."
+          },
+          {
+            "name": "Hidden rule / missing number",
+            "how_to_spot": "New symbols like # with examples, or rows of numbers with a '?'.",
+            "approach": "Find a rule that fits every example, then apply it."
+          }
+        ],
+        "common_mistakes": [
+          "Solving left to right without BODMAS (doing + before ×).",
+          "Changing a sign twice — e.g. turning + into ×, then later turning that × into + again. Rewrite from the original only once.",
+          "Swapping more signs than the option asks for.",
+          "Choosing a grid rule that works for one row only."
+        ],
+        "speed_tips": [
+          "Rewrite the full expression on paper — mental sign-swapping causes most errors.",
+          "In interchange questions, start with the options whose swap changes the biggest part of the expression."
+        ],
+        "remember": [
+          "Rewrite with real signs first.",
+          "BODMAS: ÷ and × before + and −, left to right.",
+          "Test every complete row before trusting a grid rule.",
+          "Paper-I gives about 2 such questions."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "If '+' means '÷', '−' means '×', '×' means '+' and '÷' means '−', find 36 + 6 − 4 × 5 ÷ 2.",
+          "steps": [
+            "Rewrite: 36 ÷ 6 × 4 + 5 − 2.",
+            "36 ÷ 6 = 6; 6 × 4 = 24; 24 + 5 − 2 = 27."
+          ],
+          "answer": "27",
+          "options": [
+            "25",
+            "31",
+            "27",
+            "22"
+          ],
+          "correct": "C",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Which two signs should be interchanged to make the equation correct?\n20 × 5 + 3 ÷ 2 = 10",
+          "steps": [
+            "As given: 100 + 1.5 = 101.5 ≠ 10.",
+            "Swap × and ÷: 20 ÷ 5 + 3 × 2 = 4 + 6 = 10 ✓."
+          ],
+          "answer": "× and ÷",
+          "options": [
+            "+ and ÷",
+            "× and ÷",
+            "× and +",
+            "+ and −"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Find the missing number:\nRow 1: 2, 3, 7\nRow 2: 4, 5, 21\nRow 3: 6, 2, ?",
+          "steps": [
+            "Row 1: 2 × 3 + 1 = 7. Row 2: 4 × 5 + 1 = 21. Rule: first × second + 1.",
+            "Row 3: 6 × 2 + 1 = 13."
+          ],
+          "answer": "13",
+          "options": [
+            "12",
+            "14",
+            "8",
+            "13"
+          ],
+          "correct": "D",
+          "difficulty": "easy"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-math-operations-01",
+          "prompt": "If '+' means '×' and '×' means '+', find the value of 6 + 4 × 3.",
+          "options": [
+            "27",
+            "18",
+            "30",
+            "21"
+          ],
+          "answer": "A",
+          "explanation": "Rewrite: 6 × 4 + 3 = 24 + 3 = 27.",
+          "steps": [
+            "Replace signs: 6 + 4 × 3 → 6 × 4 + 3.",
+            "6 × 4 = 24; 24 + 3 = 27."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-math-operations-02",
+          "prompt": "If P means '+', Q means '−' and R means '×', find 12 P 5 R 3 Q 7.",
+          "options": [
+            "44",
+            "34",
+            "26",
+            "20"
+          ],
+          "answer": "D",
+          "explanation": "Rewrite: 12 + 5 × 3 − 7. BODMAS: 5 × 3 = 15, so 12 + 15 − 7 = 20.",
+          "steps": [
+            "12 P 5 R 3 Q 7 → 12 + 5 × 3 − 7.",
+            "5 × 3 = 15 → 12 + 15 − 7 = 20."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-math-operations-03",
+          "prompt": "If '−' means '+' and '+' means '−', find the value of 15 − 5 + 8.",
+          "options": [
+            "2",
+            "18",
+            "12",
+            "28"
+          ],
+          "answer": "C",
+          "explanation": "Rewrite: 15 + 5 − 8 = 12.",
+          "steps": [
+            "15 − 5 + 8 → 15 + 5 − 8.",
+            "20 − 8 = 12."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-math-operations-04",
+          "prompt": "Find the missing number:\nRow 1: 3, 4, 12\nRow 2: 5, 6, 30\nRow 3: 7, 8, ?",
+          "options": [
+            "15",
+            "56",
+            "54",
+            "64"
+          ],
+          "answer": "B",
+          "explanation": "In each row the third number = first × second (3 × 4 = 12, 5 × 6 = 30). So 7 × 8 = 56.",
+          "steps": [
+            "3 × 4 = 12, 5 × 6 = 30 → rule: multiply.",
+            "7 × 8 = 56."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-math-operations-05",
+          "prompt": "Find the value of 18 ÷ 3 × 2 + 4 − 1.",
+          "options": [
+            "15",
+            "6",
+            "7",
+            "13"
+          ],
+          "answer": "A",
+          "explanation": "BODMAS: ÷ and × first, left to right: 18 ÷ 3 = 6, 6 × 2 = 12. Then 12 + 4 − 1 = 15.",
+          "steps": [
+            "18 ÷ 3 = 6, then 6 × 2 = 12.",
+            "12 + 4 − 1 = 15."
+          ],
+          "shortcut": "÷ and × are done left to right — do not do 3 × 2 first.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-math-operations-06",
+          "prompt": "If '×' means '÷', '÷' means '+', '+' means '−' and '−' means '×', find the value of 24 × 6 ÷ 3 − 4 + 5.",
+          "options": [
+            "7",
+            "17",
+            "13",
+            "11"
+          ],
+          "answer": "D",
+          "explanation": "Rewrite: 24 ÷ 6 + 3 × 4 − 5 = 4 + 12 − 5 = 11.",
+          "steps": [
+            "24 × 6 ÷ 3 − 4 + 5 → 24 ÷ 6 + 3 × 4 − 5.",
+            "24 ÷ 6 = 4; 3 × 4 = 12; 4 + 12 − 5 = 11."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-math-operations-07",
+          "prompt": "Which two signs should be interchanged to make the following equation correct?\n16 × 4 + 3 ÷ 2 − 5 = 5",
+          "options": [
+            "+ and −",
+            "+ and ×",
+            "× and ÷",
+            "− and ÷"
+          ],
+          "answer": "C",
+          "explanation": "Swap × and ÷: 16 ÷ 4 + 3 × 2 − 5 = 4 + 6 − 5 = 5. The two sides become equal.",
+          "steps": [
+            "As given: 64 + 1.5 − 5 = 60.5 ≠ 5.",
+            "Swap × and ÷: 16 ÷ 4 + 3 × 2 − 5 = 4 + 6 − 5 = 5 ✓."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-math-operations-08",
+          "prompt": "Find the missing number:\nRow 1: 2, 3, 13\nRow 2: 4, 5, 41\nRow 3: 6, 7, ?",
+          "options": [
+            "84",
+            "85",
+            "42",
+            "89"
+          ],
+          "answer": "B",
+          "explanation": "Third number = (first)² + (second)²: 4 + 9 = 13, 16 + 25 = 41. So 36 + 49 = 85.",
+          "steps": [
+            "2² + 3² = 13; 4² + 5² = 41.",
+            "6² + 7² = 36 + 49 = 85."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-math-operations-09",
+          "prompt": "If 7 # 3 = 52 and 5 # 2 = 27, then 8 # 4 = ?",
+          "options": [
+            "68",
+            "72",
+            "60",
+            "66"
+          ],
+          "answer": "A",
+          "explanation": "The rule is a² + b: 49 + 3 = 52 and 25 + 2 = 27. So 8 # 4 = 64 + 4 = 68.",
+          "steps": [
+            "7² + 3 = 52; 5² + 2 = 27 → a # b = a² + b.",
+            "8² + 4 = 64 + 4 = 68."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-math-operations-10",
+          "prompt": "If A means '÷', B means '×', C means '+' and D means '−', find 48 A 8 B 3 C 10 D 4.",
+          "options": [
+            "20",
+            "16",
+            "28",
+            "24"
+          ],
+          "answer": "D",
+          "explanation": "Rewrite: 48 ÷ 8 × 3 + 10 − 4 = 6 × 3 + 10 − 4 = 18 + 10 − 4 = 24.",
+          "steps": [
+            "48 ÷ 8 × 3 + 10 − 4.",
+            "48 ÷ 8 = 6; 6 × 3 = 18; 18 + 10 − 4 = 24."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-math-operations-11",
+          "prompt": "Which two signs should be interchanged to make the following equation correct?\n12 + 4 × 3 ÷ 6 − 2 = 13",
+          "options": [
+            "× and −",
+            "+ and −",
+            "+ and ÷",
+            "÷ and −"
+          ],
+          "answer": "C",
+          "explanation": "Swap + and ÷: 12 ÷ 4 × 3 + 6 − 2 = 3 × 3 + 6 − 2 = 9 + 6 − 2 = 13.",
+          "steps": [
+            "As given: 12 + 12 ÷ 6 − 2 = 12 + 2 − 2 = 12 ≠ 13.",
+            "Swap + and ÷: 12 ÷ 4 × 3 + 6 − 2 = 9 + 6 − 2 = 13 ✓."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-math-operations-12",
+          "prompt": "Find the missing number:\nRow 1: 5, 4, 11\nRow 2: 7, 3, 11\nRow 3: 6, 5, 19\nRow 4: 9, 6, ?",
+          "options": [
+            "41",
+            "39",
+            "45",
+            "33"
+          ],
+          "answer": "B",
+          "explanation": "Third number = (first × second) − (first + second): 20 − 9 = 11, 21 − 10 = 11, 30 − 11 = 19. So 54 − 15 = 39.",
+          "steps": [
+            "5 × 4 − (5 + 4) = 11; 7 × 3 − (7 + 3) = 11; 6 × 5 − (6 + 5) = 19.",
+            "9 × 6 − (9 + 6) = 54 − 15 = 39."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-math-operations-13",
+          "prompt": "If '÷' means '−', '−' means '×', '×' means '+' and '+' means '÷', find the value of 60 + 12 × 4 − 3 ÷ 2.",
+          "options": [
+            "15",
+            "17",
+            "11",
+            "13"
+          ],
+          "answer": "A",
+          "explanation": "Rewrite: 60 ÷ 12 + 4 × 3 − 2 = 5 + 12 − 2 = 15.",
+          "steps": [
+            "60 + 12 × 4 − 3 ÷ 2 → 60 ÷ 12 + 4 × 3 − 2.",
+            "60 ÷ 12 = 5; 4 × 3 = 12; 5 + 12 − 2 = 15."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-math-operations-14",
+          "prompt": "If '+' means '−', '−' means '×', '×' means '÷' and '÷' means '+', which of the following equations is correct?",
+          "options": [
+            "20 − 2 ÷ 6 + 4 × 2 = 40",
+            "9 ÷ 3 × 3 − 5 + 2 = 10",
+            "16 + 4 × 2 − 3 ÷ 1 = 13",
+            "18 × 6 − 2 + 4 ÷ 3 = 5"
+          ],
+          "answer": "D",
+          "explanation": "Rewrite the correct one: 18 ÷ 6 × 2 − 4 + 3 = 3 × 2 − 4 + 3 = 6 − 4 + 3 = 5 ✓. The others give 44, 12 and 11.",
+          "steps": [
+            "18 × 6 − 2 + 4 ÷ 3 → 18 ÷ 6 × 2 − 4 + 3 = 5 ✓.",
+            "20 × 2 + 6 − 4 ÷ 2 = 40 + 6 − 2 = 44 (not 40).",
+            "9 + 3 ÷ 3 × 5 − 2 = 9 + 5 − 2 = 12 (not 10); 16 − 4 ÷ 2 × 3 + 1 = 16 − 6 + 1 = 11 (not 13)."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-math-operations-15",
+          "prompt": "If 9 @ 4 = 135 and 7 @ 2 = 95, then 8 @ 3 = ?",
+          "options": [
+            "511",
+            "245",
+            "115",
+            "1124"
+          ],
+          "answer": "C",
+          "explanation": "The answer is the sum written next to the difference: 9 + 4 = 13 and 9 − 4 = 5 → 135; 7 + 2 = 9 and 7 − 2 = 5 → 95. So 8 + 3 = 11 and 8 − 3 = 5 → 115.",
+          "steps": [
+            "9 @ 4: sum 13, difference 5 → '13' '5' = 135. 7 @ 2: 9 and 5 → 95.",
+            "8 @ 3: sum 11, difference 5 → 115."
+          ],
+          "shortcut": "If the answer is much bigger than any normal calculation, try writing two results side by side.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-calendar-clock",
+      "title": "Calendar & Clock",
+      "tagline": "Count odd days for dates; use 30h − 5.5m for clock angles.",
+      "position": 6,
+      "estimated_minutes": 35,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Calendar questions ask which day of the week a date falls on, or what day it will be after some days or years. The key idea is 'odd days' — the days left over after taking out complete weeks. 10 days = 1 week + 3 days, so 10 days later is 3 weekdays ahead.",
+          "A normal year has 365 days = 52 weeks + 1 odd day. A leap year has 366 days = 52 weeks + 2 odd days. So the same date moves 1 weekday forward after a normal year and 2 weekdays after a leap year.",
+          "Clock questions ask the angle between the hands, when the hands meet, the mirror image of a time, or how much a fast or slow clock has gained or lost. In one minute the minute hand moves 6° and the hour hand moves 0.5°.",
+          "The Ladakh SSB Paper-I usually has about 2 questions from this area. With a few formulas they are quick and sure marks."
+        ],
+        "real_life": "If your birthday is on a Monday this year (and February 29 does not come in between), next year it falls on a Tuesday. That is because 365 days is 52 full weeks plus one extra day — the 'odd day' that pushes your birthday one weekday ahead.",
+        "key_concepts": [
+          {
+            "title": "Odd days",
+            "body": "Odd days = number of days left after removing complete weeks (divide by 7, take the remainder). Normal year = 1 odd day, leap year = 2 odd days.",
+            "example": "100 days = 14 weeks + 2 days → 2 odd days."
+          },
+          {
+            "title": "Leap year rule",
+            "body": "A year is a leap year if it is divisible by 4, but century years (1800, 1900, 2100) must be divisible by 400.",
+            "example": "2000 is a leap year; 1900 and 2100 are not."
+          },
+          {
+            "title": "Clock angle formula",
+            "body": "Angle = |30 × H − 5.5 × M| degrees. If the result is above 180°, subtract it from 360° to get the smaller angle.",
+            "example": "4:20 → |120 − 110| = 10°."
+          },
+          {
+            "title": "Hands together",
+            "body": "The hands meet 11 times in 12 hours (22 times in a day). Between H and H + 1 o'clock they meet at 60H/11 minutes past H (the minute hand must gain 30H degrees at 5.5° per minute).",
+            "example": "Between 4 and 5: 20 × 12/11 = 240/11 = 21 9/11 minutes past 4."
+          },
+          {
+            "title": "Mirror image of a time",
+            "body": "Mirror time = 11:60 − given time (for times between 1:00 and 11:00). For times like 12:xx or 11:xx, use 23:60 − time.",
+            "example": "Mirror of 4:35 = 11:60 − 4:35 = 7:25."
+          },
+          {
+            "title": "Gaining and losing clocks",
+            "body": "Find the real time passed, then the gain or loss in that time using a simple ratio.",
+            "example": "Gains 10 min in 24 h → in 60 h it gains 10 × 60/24 = 25 min."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Century odd days",
+            "trick": "100 years = 5 odd days, 200 years = 3, 300 years = 1, 400 years = 0.",
+            "example": "This is why the calendar fully repeats every 400 years."
+          },
+          {
+            "title": "Month codes for odd days",
+            "trick": "Months with 31 days give 3 odd days, 30 days give 2, February gives 0 (or 1 in a leap year).",
+            "example": "January (31) + February (28) = 3 + 0 = 3 odd days."
+          },
+          {
+            "title": "Minute hand 6°, hour hand 0.5°",
+            "trick": "Every minute the gap between the hands changes by 5.5°.",
+            "example": "From 3:00 (90°) to 3:10 the gap shrinks by 55° → 35°."
+          },
+          {
+            "title": "Repeating calendars",
+            "trick": "A non-leap year's calendar repeats after 6 or 11 years (confirm by adding odd days to a multiple of 7); a leap year's after 28 years (if no century year in between).",
+            "example": "The calendar of 2019 is the same as 2030."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Day after N days or years",
+            "how_to_spot": "'If today is Monday, what day after 10 days?' or 'If 1 Jan 2023 was Sunday …'",
+            "approach": "Find the odd days (N mod 7, or 1/2 per year) and move forward."
+          },
+          {
+            "name": "Day of a given date",
+            "how_to_spot": "'What day was 15 August 1947?'",
+            "approach": "Count odd days for complete centuries, years, months and days, then convert: 0 = Sunday, 1 = Monday … 6 = Saturday."
+          },
+          {
+            "name": "Angle between hands",
+            "how_to_spot": "'What is the angle between the hands at 7:25?'",
+            "approach": "Use |30H − 5.5M|; take 360° minus it if it is above 180°."
+          },
+          {
+            "name": "Mirror time, meeting hands, gain/loss",
+            "how_to_spot": "'Mirror image', 'hands coincide', 'gains 10 minutes'.",
+            "approach": "Use 11:60 − time; 5H × 12/11; and simple ratio for gain or loss."
+          }
+        ],
+        "common_mistakes": [
+          "Treating 1900 or 2100 as leap years.",
+          "Counting the starting day itself when finding 'the day after N days'.",
+          "Forgetting that the hour hand also moves (at 4:20 it is not exactly on 4).",
+          "Using 12:00 − time for mirror images instead of 11:60 − time.",
+          "For year changes, checking the leap year of the wrong year (going from 1 Jan 2024 to 1 Jan 2025 passes through February 2024)."
+        ],
+        "speed_tips": [
+          "Learn: odd days 0–6 = Sunday … Saturday.",
+          "Memorise the angle formula |30H − 5.5M| — it solves most angle questions in one line.",
+          "For famous dates (15 August 1947 – Friday; 26 January 1950 – Thursday), knowing them saves time."
+        ],
+        "remember": [
+          "Normal year = 1 odd day; leap year = 2 odd days.",
+          "Century years are leap only if divisible by 400.",
+          "Angle = |30H − 5.5M|.",
+          "Hands coincide 11 times in 12 hours.",
+          "Mirror time = 11:60 − time.",
+          "Paper-I gives about 2 calendar and clock questions."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Find the angle between the hands of a clock at 2:30.",
+          "steps": [
+            "Angle = |30 × 2 − 5.5 × 30| = |60 − 165|.",
+            "= 105°."
+          ],
+          "answer": "105°",
+          "options": [
+            "75°",
+            "105°",
+            "90°",
+            "120°"
+          ],
+          "correct": "B",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "1 January 2024 was a Monday. What day was 1 January 2025?",
+          "steps": [
+            "2024 is a leap year (divisible by 4), so it has 2 odd days.",
+            "Monday + 2 days = Wednesday."
+          ],
+          "answer": "Wednesday",
+          "options": [
+            "Tuesday",
+            "Thursday",
+            "Monday",
+            "Wednesday"
+          ],
+          "correct": "D",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A clock shows 8:20. What time does its mirror image show?",
+          "steps": [
+            "Mirror time = 11:60 − 8:20.",
+            "= 3:40."
+          ],
+          "answer": "3:40",
+          "options": [
+            "3:40",
+            "4:40",
+            "3:20",
+            "4:20"
+          ],
+          "correct": "A",
+          "difficulty": "easy"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-calendar-clock-01",
+          "prompt": "What is the angle between the hands of a clock at 3:00?",
+          "options": [
+            "60°",
+            "90°",
+            "45°",
+            "120°"
+          ],
+          "answer": "B",
+          "explanation": "Angle = |30 × 3 − 5.5 × 0| = 90°.",
+          "steps": [
+            "Each hour mark is 30° apart.",
+            "3 hour marks × 30° = 90°."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-calendar-clock-02",
+          "prompt": "Which of the following is a leap year?",
+          "options": [
+            "2000",
+            "1900",
+            "2100",
+            "1800"
+          ],
+          "answer": "A",
+          "explanation": "Century years are leap years only if divisible by 400. 2000 ÷ 400 = 5, so 2000 is a leap year; 1800, 1900 and 2100 are not.",
+          "steps": [
+            "All four are century years → check division by 400.",
+            "Only 2000 is divisible by 400."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-calendar-clock-03",
+          "prompt": "If today is Monday, what day of the week will it be after 10 days?",
+          "options": [
+            "Wednesday",
+            "Friday",
+            "Tuesday",
+            "Thursday"
+          ],
+          "answer": "D",
+          "explanation": "10 days = 1 week + 3 days. Monday + 3 days = Thursday.",
+          "steps": [
+            "10 ÷ 7 = 1 week, remainder 3 odd days.",
+            "Monday → Tuesday, Wednesday, Thursday."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-calendar-clock-04",
+          "prompt": "How many odd days are there in a leap year?",
+          "options": [
+            "1",
+            "0",
+            "2",
+            "3"
+          ],
+          "answer": "C",
+          "explanation": "A leap year has 366 days = 52 weeks + 2 days, so it has 2 odd days.",
+          "steps": [
+            "366 ÷ 7 = 52 weeks, remainder 2.",
+            "Odd days = 2."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-calendar-clock-05",
+          "prompt": "A clock shows 3:00. What time will its mirror image show?",
+          "options": [
+            "3:00",
+            "9:00",
+            "6:00",
+            "12:00"
+          ],
+          "answer": "B",
+          "explanation": "Mirror time = 11:60 − 3:00 = 9:00 (the hour hand at 3 looks like it is at 9).",
+          "steps": [
+            "Use 11:60 − 3:00.",
+            "= 8:60 = 9:00."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-calendar-clock-06",
+          "prompt": "What is the angle between the hands of a clock at 4:20?",
+          "options": [
+            "10°",
+            "0°",
+            "20°",
+            "5°"
+          ],
+          "answer": "A",
+          "explanation": "Angle = |30 × 4 − 5.5 × 20| = |120 − 110| = 10°. The hour hand has moved past 4, so the hands do not overlap.",
+          "steps": [
+            "30 × 4 = 120; 5.5 × 20 = 110.",
+            "|120 − 110| = 10°."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-calendar-clock-07",
+          "prompt": "What day of the week was 15 August 1947?",
+          "options": [
+            "Thursday",
+            "Saturday",
+            "Monday",
+            "Friday"
+          ],
+          "answer": "D",
+          "explanation": "Odd days: 1600 years → 0; 300 years → 1; 46 years (11 leap + 35 normal) → 22 + 35 = 57 → 1; 1 Jan–15 Aug 1947 → 3+0+3+2+3+2+3+15 = 31 → 3. Total 0 + 1 + 1 + 3 = 5 → Friday.",
+          "steps": [
+            "Up to 1900: 1600 years (0) + 300 years (1) = 1 odd day.",
+            "1901–1946: 46 years with 11 leap years → 46 + 11 = 57 → 57 mod 7 = 1.",
+            "1947 up to 15 Aug: Jan 3 + Feb 0 + Mar 3 + Apr 2 + May 3 + Jun 2 + Jul 3 + 15 = 31 → 3.",
+            "Total 1 + 1 + 3 = 5 → Friday (0 = Sunday)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-calendar-clock-08",
+          "prompt": "1 January 2023 was a Sunday. What day was 1 January 2024?",
+          "options": [
+            "Tuesday",
+            "Sunday",
+            "Monday",
+            "Saturday"
+          ],
+          "answer": "C",
+          "explanation": "2023 is not a leap year, so it has 1 odd day. Sunday + 1 = Monday.",
+          "steps": [
+            "2023 has 365 days → 1 odd day.",
+            "Sunday + 1 day = Monday."
+          ],
+          "shortcut": "Going forward across February of a leap year adds 2 days; otherwise 1.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-calendar-clock-09",
+          "prompt": "A clock shows 4:35. What time will its mirror image show?",
+          "options": [
+            "8:25",
+            "7:25",
+            "7:35",
+            "6:25"
+          ],
+          "answer": "B",
+          "explanation": "Mirror time = 11:60 − 4:35 = 7:25.",
+          "steps": [
+            "11 h 60 min − 4 h 35 min.",
+            "= 7 h 25 min → 7:25."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-calendar-clock-10",
+          "prompt": "How many times do the hour hand and minute hand of a clock coincide in 12 hours?",
+          "options": [
+            "11",
+            "12",
+            "10",
+            "24"
+          ],
+          "answer": "A",
+          "explanation": "The minute hand gains 360° on the hour hand once every 12/11 hours, so in 12 hours the hands meet 11 times (the meeting between 11 and 12 happens at 12:00 itself).",
+          "steps": [
+            "Minute hand gains 5.5° per minute → one full lap every 720/11 minutes.",
+            "720 ÷ (720/11) = 11 times."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-calendar-clock-11",
+          "prompt": "What is the angle between the hands of a clock at 7:25?",
+          "options": [
+            "67.5°",
+            "77.5°",
+            "62.5°",
+            "72.5°"
+          ],
+          "answer": "D",
+          "explanation": "Angle = |30 × 7 − 5.5 × 25| = |210 − 137.5| = 72.5°.",
+          "steps": [
+            "30 × 7 = 210; 5.5 × 25 = 137.5.",
+            "210 − 137.5 = 72.5°."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-calendar-clock-12",
+          "prompt": "What day of the week was 26 January 1950?",
+          "options": [
+            "Wednesday",
+            "Friday",
+            "Thursday",
+            "Sunday"
+          ],
+          "answer": "C",
+          "explanation": "Odd days: up to 1900 → 1; 1901–1949: 49 years with 12 leap years → 49 + 12 = 61 → 5; 26 days of January 1950 → 5. Total 1 + 5 + 5 = 11 → 4 → Thursday.",
+          "steps": [
+            "1600 years (0) + 300 years (1) = 1 odd day.",
+            "49 years + 12 leap years = 61 → 61 mod 7 = 5.",
+            "26 January → 26 mod 7 = 5.",
+            "1 + 5 + 5 = 11 → 11 mod 7 = 4 → Thursday."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-calendar-clock-13",
+          "prompt": "At what time between 4 and 5 o'clock will the hands of a clock be together?",
+          "options": [
+            "20 minutes past 4",
+            "21 9/11 minutes past 4",
+            "21 3/11 minutes past 4",
+            "22 2/11 minutes past 4"
+          ],
+          "answer": "B",
+          "explanation": "At 4:00 the hands are 120° apart. The minute hand gains 5.5° per minute, so it catches up in 120 ÷ 5.5 = 240/11 = 21 9/11 minutes.",
+          "steps": [
+            "Gap at 4:00 = 30 × 4 = 120°.",
+            "Time = 120 ÷ 5.5 = 240/11 = 21 9/11 minutes past 4."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-calendar-clock-14",
+          "prompt": "A clock is set right at 8 a.m. on Monday. It gains 10 minutes every 24 hours. What time will it show at 8 p.m. on Wednesday (true time)?",
+          "options": [
+            "8:25 p.m.",
+            "8:20 p.m.",
+            "8:30 p.m.",
+            "8:15 p.m."
+          ],
+          "answer": "A",
+          "explanation": "From 8 a.m. Monday to 8 p.m. Wednesday is 60 hours. Gain = 10 × 60/24 = 25 minutes, so the clock shows 8:25 p.m.",
+          "steps": [
+            "Mon 8 a.m. → Wed 8 a.m. = 48 h; → Wed 8 p.m. = 60 h.",
+            "Gain = 10 × 60 ÷ 24 = 25 min → clock shows 8:25 p.m."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-calendar-clock-15",
+          "prompt": "The calendar of the year 2019 will be exactly the same as the calendar of which year?",
+          "options": [
+            "2025",
+            "2026",
+            "2029",
+            "2030"
+          ],
+          "answer": "D",
+          "explanation": "We need a non-leap year starting on the same weekday as 2019 (odd days adding up to a multiple of 7). 2019 → 2030 has 11 years with 3 leap years (2020, 2024, 2028): 8 + 6 = 14 odd days = 0. So 2030 matches.",
+          "steps": [
+            "Add odd days year by year from 2019: 1 (2019), 2 (2020), 1, 1, 1, 2 (2024), 1, 1, 1, 2 (2028), 1 (2029).",
+            "Total = 14 → multiple of 7 → 2030 starts on the same day; 2030 is also a non-leap year → same calendar."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

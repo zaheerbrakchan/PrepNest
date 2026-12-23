@@ -1,7 +1,61 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { ArrowLeft,ArrowRight,Clock3 } from "lucide-react";
-import { db,ensureSchema } from "@/lib/db";
+import { ArrowRight, PlayCircle } from "lucide-react";
+import { db, ensureSchema } from "@/lib/db";
 import { sessionUser } from "@/lib/local-auth";
-export const instant=false;
-export default async function HistoryPage(){await ensureSchema();const user=await sessionUser();if(!user)redirect("/login");const {rows:attempts}=await db.query("select id,title,status,started_at,score,accuracy,correct_count from prepnest.quiz_attempts where user_id=$1 order by started_at desc limit 100",[user.id]);return <main className="catalog-page"><Link href="/dashboard" className="back-link"><ArrowLeft size={15}/> Back to overview</Link><div className="eyebrow muted-eyebrow">YOUR PRACTICE JOURNEY</div><h1>Practice history</h1><p className="catalog-intro">Your sessions and results, all in one place.</p><div className="chapter-list">{attempts.map(a=><Link className="chapter-row" key={a.id} href={a.status==="in_progress"?`/quiz/${a.id}`:`/history/${a.id}`}><span className="chapter-index"><Clock3 size={16}/></span><span className="chapter-main"><b>{a.title}</b><small>{new Date(a.started_at).toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"})}</small></span><span className={`status-chip ${a.status}`}>{a.status==="in_progress"?"Resume":a.status.replace("_"," ")}</span><span className="chapter-meta">{a.correct_count||0} correct · {a.accuracy||0}%</span><span className="row-score">{a.score===null?"—":Number(a.score).toFixed(1)}</span><ArrowRight className="row-arrow" size={17}/></Link>)}</div>{!attempts.length&&<div className="empty-state"><Clock3 size={24}/><h2>Your first practice set is ahead</h2><p>Completed practice sessions will be saved here automatically.</p></div>}</main>}
+import { AppShell } from "@/components/app-shell";
+import { attemptExamSql, currentExam, examTitle } from "@/lib/exam";
+export const instant = false;
+
+export default async function HistoryPage() {
+  await ensureSchema();
+  const user = await sessionUser();
+  if (!user) redirect("/login");
+  const exam = await currentExam();
+  const { rows: attempts } = await db.query(
+    `select id,title,status,started_at,score,accuracy,correct_count,incorrect_count,unanswered_count,settings from prepnest.quiz_attempts a
+     where a.user_id=$1 and ${attemptExamSql("a")}=$2 order by started_at desc limit 100`,
+    [user.id, exam],
+  );
+  return (
+    <AppShell user={user} active="history">
+      <header className="pn-page-head">
+        <div>
+          <p className="pn-kicker">Your journey · {examTitle(exam).full}</p>
+          <h1>My results</h1>
+          <p className="pn-sub">Every practice set you&apos;ve taken, with full solutions saved.</p>
+        </div>
+      </header>
+      <div className="pn-card pn-table-card">
+        {attempts.map((a) => {
+          const acc = Math.round(Number(a.accuracy || 0));
+          return (
+            <Link className="pn-result-row" key={a.id} href={a.status === "in_progress" ? `/quiz/${a.id}` : `/history/${a.id}`}>
+              <span className={`pn-score-dot ${a.status === "in_progress" ? "live" : acc >= 75 ? "good" : acc >= 50 ? "mid" : "low"}`}>
+                {a.status === "in_progress" ? <PlayCircle size={18} /> : `${acc}%`}
+              </span>
+              <span className="pn-result-main">
+                <b>{a.title}</b>
+                <small>
+                  {new Date(a.started_at).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" })} · {a.settings?.time_limit_minutes ?? "?"} min
+                </small>
+              </span>
+              {a.status === "in_progress" ? (
+                <span className="pn-pill">Resume</span>
+              ) : (
+                <span className="pn-result-counts">
+                  <span className="pn-c-green">✓ {a.correct_count}</span>
+                  <span className="pn-c-coral">✗ {a.incorrect_count}</span>
+                  <span className="pn-muted">– {a.unanswered_count}</span>
+                  <b>{Number(a.score || 0).toFixed(2)}</b>
+                </span>
+              )}
+              <ArrowRight size={16} className="pn-muted" />
+            </Link>
+          );
+        })}
+        {!attempts.length && <p className="pn-muted pn-center" style={{ padding: 30 }}>Your first practice set is ahead. Results will be saved here automatically.</p>}
+      </div>
+    </AppShell>
+  );
+}

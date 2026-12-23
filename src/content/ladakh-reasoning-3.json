@@ -1,0 +1,5770 @@
+{
+  "subject": {
+    "slug": "lsb-reasoning",
+    "name": "General Intelligence & Reasoning",
+    "description": "Analogies, series, coding, relations, directions and everyday logic — the SSC-style reasoning of Paper-I.",
+    "icon": "02",
+    "color": "lavender",
+    "position": 21,
+    "track": "ladakh"
+  },
+  "topics": [
+    {
+      "slug": "lsb-non-verbal-reasoning",
+      "title": "Non-Verbal Reasoning (Figures)",
+      "tagline": "Mirror and water images, paper folding, hidden figures, figure series and counting shapes.",
+      "position": 13,
+      "estimated_minutes": 35,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Non-verbal reasoning means reasoning with pictures instead of words or numbers. You are shown small figures (shapes, arrows, letters, folded paper) and asked what happens to them: how they look in a mirror, what comes next in a series, how many triangles are hidden, and so on.",
+          "The official syllabus of the Ladakh SSB Paper-I lists non-verbal reasoning with figures. In SSC-style papers you usually get about 3 such questions out of the 25 in General Intelligence. They are quick marks once you know what to look for, because no calculation is needed.",
+          "The common types are: mirror images, water images, paper folding and cutting (where the holes appear after opening), embedded (hidden) figures, figure series (a shape turning or gaining a line at every step), counting figures (how many triangles or squares), and pattern completion (which piece completes a design).",
+          "The secret for every type is the same: do not look at the whole picture at once. Pick ONE small, clear part (a dot, a flag, the tip of an arrow, one hole) and follow only that part. Use it to cut the four answer figures down to one."
+        ],
+        "real_life": "When you stand in front of a mirror and raise your right hand, the person in the mirror raises the hand on the other side, but your head is still at the top. When you see a tree reflected in a still lake (like Pangong Tso on a calm day), the tree is upside down, but its left side stays on the left. These two everyday pictures are exactly what mirror-image and water-image questions test.",
+        "key_concepts": [
+          {
+            "title": "Mirror image (mirror on the right)",
+            "body": "A mirror placed on the right side (a vertical mirror) swaps LEFT and RIGHT only. Top stays top and bottom stays bottom. Something on the left of the figure appears on the right of the image, and words are written backwards.",
+            "example": "A flag that points to the right appears pointing to the left in the mirror; the flag is still at the top of the pole.",
+            "diagram": {
+              "type": "figures",
+              "note": "The dashed line is the mirror. Left and right swap; top and bottom stay the same.",
+              "panels": [
+                {
+                  "label": "Figure",
+                  "items": [
+                    {
+                      "k": "line",
+                      "x1": 30,
+                      "y1": 15,
+                      "x2": 30,
+                      "y2": 85
+                    },
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          30,
+                          15
+                        ],
+                        [
+                          65,
+                          27
+                        ],
+                        [
+                          30,
+                          40
+                        ]
+                      ],
+                      "fill": "solid"
+                    },
+                    {
+                      "k": "line",
+                      "x1": 18,
+                      "y1": 85,
+                      "x2": 45,
+                      "y2": 85
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 72,
+                      "cy": 74,
+                      "r": 7
+                    },
+                    {
+                      "k": "line",
+                      "x1": 97,
+                      "y1": 4,
+                      "x2": 97,
+                      "y2": 96,
+                      "dashed": true
+                    }
+                  ]
+                },
+                {
+                  "label": "Mirror image",
+                  "items": [
+                    {
+                      "k": "line",
+                      "x1": 30,
+                      "y1": 15,
+                      "x2": 30,
+                      "y2": 85
+                    },
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          30,
+                          15
+                        ],
+                        [
+                          65,
+                          27
+                        ],
+                        [
+                          30,
+                          40
+                        ]
+                      ],
+                      "fill": "solid"
+                    },
+                    {
+                      "k": "line",
+                      "x1": 18,
+                      "y1": 85,
+                      "x2": 45,
+                      "y2": 85
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 72,
+                      "cy": 74,
+                      "r": 7
+                    }
+                  ],
+                  "flip": "h"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Water image (mirror below)",
+            "body": "A water image is the reflection in water below the figure. It swaps TOP and BOTTOM only. Left stays left and right stays right. The figure looks upside down, but it is NOT turned around.",
+            "example": "The flag that was at the top of the pole is now at the bottom, and it still points to the right.",
+            "diagram": {
+              "type": "figures",
+              "note": "The dashed line is the water surface. Top and bottom swap; left and right stay the same.",
+              "panels": [
+                {
+                  "label": "Figure",
+                  "items": [
+                    {
+                      "k": "line",
+                      "x1": 30,
+                      "y1": 15,
+                      "x2": 30,
+                      "y2": 85
+                    },
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          30,
+                          15
+                        ],
+                        [
+                          65,
+                          27
+                        ],
+                        [
+                          30,
+                          40
+                        ]
+                      ],
+                      "fill": "solid"
+                    },
+                    {
+                      "k": "line",
+                      "x1": 18,
+                      "y1": 85,
+                      "x2": 45,
+                      "y2": 85
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 72,
+                      "cy": 74,
+                      "r": 7
+                    },
+                    {
+                      "k": "line",
+                      "x1": 4,
+                      "y1": 97,
+                      "x2": 96,
+                      "y2": 97,
+                      "dashed": true
+                    }
+                  ]
+                },
+                {
+                  "label": "Water image",
+                  "items": [
+                    {
+                      "k": "line",
+                      "x1": 30,
+                      "y1": 15,
+                      "x2": 30,
+                      "y2": 85
+                    },
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          30,
+                          15
+                        ],
+                        [
+                          65,
+                          27
+                        ],
+                        [
+                          30,
+                          40
+                        ]
+                      ],
+                      "fill": "solid"
+                    },
+                    {
+                      "k": "line",
+                      "x1": 18,
+                      "y1": 85,
+                      "x2": 45,
+                      "y2": 85
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 72,
+                      "cy": 74,
+                      "r": 7
+                    }
+                  ],
+                  "flip": "v"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Paper folding and punching",
+            "body": "When folded paper is punched, the hole goes through every layer. When you open the paper, every fold works like a mirror: each hole gets a partner on the other side of the fold line, at the same distance from it. Open the folds one by one, starting from the last fold.",
+            "example": "Fold a square in half (left half onto right half) and punch one hole. When opened there are 2 holes, one on each side of the fold, at the same height.",
+            "diagram": {
+              "type": "figures",
+              "note": "The hole at the right gets a partner on the left, the same distance from the fold.",
+              "panels": [
+                {
+                  "label": "Fold",
+                  "items": [
+                    {
+                      "k": "rect",
+                      "x": 10,
+                      "y": 10,
+                      "w": 80,
+                      "h": 80
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 50,
+                      "y2": 90,
+                      "dashed": true
+                    },
+                    {
+                      "k": "arrow",
+                      "x1": 20,
+                      "y1": 50,
+                      "x2": 75,
+                      "y2": 50
+                    }
+                  ]
+                },
+                {
+                  "label": "Punch",
+                  "items": [
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 90,
+                      "y2": 10
+                    },
+                    {
+                      "k": "line",
+                      "x1": 90,
+                      "y1": 10,
+                      "x2": 90,
+                      "y2": 90
+                    },
+                    {
+                      "k": "line",
+                      "x1": 90,
+                      "y1": 90,
+                      "x2": 50,
+                      "y2": 90
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 50,
+                      "y2": 90,
+                      "dashed": true
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 70,
+                      "cy": 35,
+                      "r": 4
+                    }
+                  ]
+                },
+                {
+                  "label": "Open",
+                  "items": [
+                    {
+                      "k": "rect",
+                      "x": 10,
+                      "y": 10,
+                      "w": 80,
+                      "h": 80
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 50,
+                      "y2": 90,
+                      "dashed": true
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 30,
+                      "cy": 35,
+                      "r": 4
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 70,
+                      "cy": 35,
+                      "r": 4
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "title": "Embedded (hidden) figures",
+            "body": "An embedded-figure question gives a small figure (X) and asks which bigger figure contains it. The hidden figure must appear with the SAME size, the SAME shape and the SAME direction (not turned, not mirrored). Look for its most special part first, such as a right angle or a slanting line going the same way.",
+            "example": "A right-angled triangle with its right angle at the bottom-left is hidden in the bottom-left quarter of the square below.",
+            "diagram": {
+              "type": "figures",
+              "note": "The shaded part is the same triangle: same size, same direction.",
+              "panels": [
+                {
+                  "label": "Find this (X)",
+                  "items": [
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          35,
+                          35
+                        ],
+                        [
+                          35,
+                          65
+                        ],
+                        [
+                          65,
+                          65
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Hidden here",
+                  "items": [
+                    {
+                      "k": "rect",
+                      "x": 20,
+                      "y": 20,
+                      "w": 60,
+                      "h": 60
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 20,
+                      "x2": 50,
+                      "y2": 80
+                    },
+                    {
+                      "k": "line",
+                      "x1": 20,
+                      "y1": 50,
+                      "x2": 80,
+                      "y2": 50
+                    },
+                    {
+                      "k": "line",
+                      "x1": 20,
+                      "y1": 50,
+                      "x2": 50,
+                      "y2": 80
+                    },
+                    {
+                      "k": "line",
+                      "x1": 80,
+                      "y1": 50,
+                      "x2": 50,
+                      "y2": 80
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 65,
+                      "cy": 35,
+                      "r": 8
+                    },
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          20,
+                          50
+                        ],
+                        [
+                          20,
+                          80
+                        ],
+                        [
+                          50,
+                          80
+                        ]
+                      ],
+                      "fill": "shade"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "title": "Figure series: turning and adding",
+            "body": "In a figure series, the figure changes by the same rule at every step. The most common rules are: it turns by 45° (one-eighth of a full turn) or 90° (a quarter turn), clockwise or anticlockwise; a line, dot or shape is added at each step; or a small part moves from corner to corner. Find the rule from figures 1 → 2 → 3, then apply it once more.",
+            "example": "An arrow pointing up turns 45° clockwise each time: up, north-east, right, south-east…",
+            "diagram": {
+              "type": "figures",
+              "note": "Each step the arrow turns 45° clockwise.",
+              "panels": [
+                {
+                  "label": "1",
+                  "items": [
+                    {
+                      "k": "arrow",
+                      "x1": 50,
+                      "y1": 76,
+                      "x2": 50,
+                      "y2": 24
+                    }
+                  ]
+                },
+                {
+                  "label": "2",
+                  "items": [
+                    {
+                      "k": "arrow",
+                      "x1": 31.62,
+                      "y1": 68.38,
+                      "x2": 68.38,
+                      "y2": 31.62
+                    }
+                  ]
+                },
+                {
+                  "label": "3",
+                  "items": [
+                    {
+                      "k": "arrow",
+                      "x1": 24,
+                      "y1": 50,
+                      "x2": 76,
+                      "y2": 50
+                    }
+                  ]
+                },
+                {
+                  "label": "4",
+                  "items": [
+                    {
+                      "k": "arrow",
+                      "x1": 31.62,
+                      "y1": 31.62,
+                      "x2": 68.38,
+                      "y2": 68.38
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "title": "Counting figures",
+            "body": "To count triangles (or squares), go in a fixed order so that nothing is counted twice: first the smallest single pieces, then shapes made of two pieces, then three pieces, and so on up to the whole figure. Write the number for each size and add.",
+            "example": "A triangle with one line from its top corner to the base has 2 small triangles + 1 whole triangle = 3 triangles.",
+            "diagram": {
+              "type": "figures",
+              "note": "2 small + 1 whole = 3 triangles.",
+              "panels": [
+                {
+                  "label": "Figure",
+                  "items": [
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          50,
+                          10
+                        ],
+                        [
+                          10,
+                          90
+                        ],
+                        [
+                          90,
+                          90
+                        ]
+                      ]
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 50,
+                      "y2": 90
+                    }
+                  ]
+                },
+                {
+                  "label": "Small 1",
+                  "items": [
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          50,
+                          10
+                        ],
+                        [
+                          10,
+                          90
+                        ],
+                        [
+                          90,
+                          90
+                        ]
+                      ]
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 50,
+                      "y2": 90
+                    },
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          50,
+                          10
+                        ],
+                        [
+                          10,
+                          90
+                        ],
+                        [
+                          50,
+                          90
+                        ]
+                      ],
+                      "fill": "shade"
+                    }
+                  ]
+                },
+                {
+                  "label": "Small 2",
+                  "items": [
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          50,
+                          10
+                        ],
+                        [
+                          10,
+                          90
+                        ],
+                        [
+                          90,
+                          90
+                        ]
+                      ]
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 50,
+                      "y2": 90
+                    },
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          50,
+                          10
+                        ],
+                        [
+                          50,
+                          90
+                        ],
+                        [
+                          90,
+                          90
+                        ]
+                      ],
+                      "fill": "shade"
+                    }
+                  ]
+                },
+                {
+                  "label": "Whole",
+                  "items": [
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          50,
+                          10
+                        ],
+                        [
+                          10,
+                          90
+                        ],
+                        [
+                          90,
+                          90
+                        ]
+                      ]
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 50,
+                      "y2": 90
+                    },
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          50,
+                          10
+                        ],
+                        [
+                          10,
+                          90
+                        ],
+                        [
+                          90,
+                          90
+                        ]
+                      ],
+                      "fill": "shade"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "title": "Pattern completion",
+            "body": "A design has one part missing. Most such designs are symmetric: the right half is the mirror image of the left half, and the bottom half is the water image of the top half. So the missing quarter is the mirror image of the quarter beside it.",
+            "example": "In the design below, each quarter is a reflection of its neighbour across the middle lines.",
+            "diagram": {
+              "type": "figures",
+              "note": "Left and right halves are mirror images; top and bottom halves are water images.",
+              "panels": [
+                {
+                  "label": "Complete design",
+                  "items": [
+                    {
+                      "k": "rect",
+                      "x": 10,
+                      "y": 10,
+                      "w": 80,
+                      "h": 80
+                    },
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          10,
+                          50
+                        ],
+                        [
+                          10,
+                          32
+                        ],
+                        [
+                          26,
+                          50
+                        ]
+                      ],
+                      "fill": "solid"
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 24,
+                      "cy": 22,
+                      "r": 6
+                    },
+                    {
+                      "k": "line",
+                      "x1": 36,
+                      "y1": 10,
+                      "x2": 50,
+                      "y2": 24
+                    },
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          90,
+                          50
+                        ],
+                        [
+                          90,
+                          32
+                        ],
+                        [
+                          74,
+                          50
+                        ]
+                      ],
+                      "fill": "solid"
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 76,
+                      "cy": 22,
+                      "r": 6
+                    },
+                    {
+                      "k": "line",
+                      "x1": 64,
+                      "y1": 10,
+                      "x2": 50,
+                      "y2": 24
+                    },
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          10,
+                          50
+                        ],
+                        [
+                          10,
+                          68
+                        ],
+                        [
+                          26,
+                          50
+                        ]
+                      ],
+                      "fill": "solid"
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 24,
+                      "cy": 78,
+                      "r": 6
+                    },
+                    {
+                      "k": "line",
+                      "x1": 36,
+                      "y1": 90,
+                      "x2": 50,
+                      "y2": 76
+                    },
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          90,
+                          50
+                        ],
+                        [
+                          90,
+                          68
+                        ],
+                        [
+                          74,
+                          50
+                        ]
+                      ],
+                      "fill": "solid"
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 76,
+                      "cy": 78,
+                      "r": 6
+                    },
+                    {
+                      "k": "line",
+                      "x1": 64,
+                      "y1": 90,
+                      "x2": 50,
+                      "y2": 76
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Mirror keeps up/down, water keeps left/right",
+            "trick": "Mirror image (mirror on the right): only left and right change. Water image: only top and bottom change. If an answer figure has changed BOTH, it is a turned (rotated) figure, not a reflection, so cross it out.",
+            "example": "For a mirror image, any answer where the top part has moved to the bottom is wrong straight away.",
+            "diagram": {
+              "type": "figures",
+              "note": "In the mirror the word reads backwards; in water it is upside down but still in order.",
+              "panels": [
+                {
+                  "label": "Figure",
+                  "items": [
+                    {
+                      "k": "text",
+                      "x": 50,
+                      "y": 50,
+                      "t": "RAT",
+                      "size": 26
+                    }
+                  ]
+                },
+                {
+                  "label": "Mirror",
+                  "items": [
+                    {
+                      "k": "text",
+                      "x": 50,
+                      "y": 50,
+                      "t": "RAT",
+                      "size": 26
+                    }
+                  ],
+                  "flip": "h"
+                },
+                {
+                  "label": "Water",
+                  "items": [
+                    {
+                      "k": "text",
+                      "x": 50,
+                      "y": 50,
+                      "t": "RAT",
+                      "size": 26
+                    }
+                  ],
+                  "flip": "v"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Letters that do not change",
+            "trick": "In a mirror, A H I M O T U V W X Y look the same. In water, B C D E H I K O X look the same (in simple capital letters). Use these to check answers fast.",
+            "example": "The mirror image of TOY still reads TOY letter by letter, but the order is reversed: YOT is how it appears from left to right.",
+            "diagram": {
+              "type": "figures",
+              "note": "Each letter keeps its shape; only the order of the mirrored word is reversed.",
+              "panels": [
+                {
+                  "label": "Figure",
+                  "items": [
+                    {
+                      "k": "text",
+                      "x": 50,
+                      "y": 50,
+                      "t": "AHOTX",
+                      "size": 18
+                    }
+                  ]
+                },
+                {
+                  "label": "Mirror",
+                  "items": [
+                    {
+                      "k": "text",
+                      "x": 50,
+                      "y": 50,
+                      "t": "AHOTX",
+                      "size": 18
+                    }
+                  ],
+                  "flip": "h"
+                },
+                {
+                  "label": "Figure",
+                  "items": [
+                    {
+                      "k": "text",
+                      "x": 50,
+                      "y": 50,
+                      "t": "BCDEK",
+                      "size": 18
+                    }
+                  ]
+                },
+                {
+                  "label": "Water",
+                  "items": [
+                    {
+                      "k": "text",
+                      "x": 50,
+                      "y": 50,
+                      "t": "BCDEK",
+                      "size": 18
+                    }
+                  ],
+                  "flip": "v"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Count the holes first",
+            "trick": "Number of holes after opening = holes punched × 2 for every fold that the punch went through (one fold → ×2, two folds → ×4, three folds → ×8). Cross out answer figures with the wrong number of holes before you look at positions.",
+            "example": "Folded twice and punched once → 1 × 2 × 2 = 4 holes.",
+            "diagram": {
+              "type": "figures",
+              "note": "Two folds → 1 × 2 × 2 = 4 holes.",
+              "panels": [
+                {
+                  "label": "Folded twice",
+                  "items": [
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 50,
+                      "x2": 90,
+                      "y2": 50,
+                      "dashed": true
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 50,
+                      "x2": 50,
+                      "y2": 90,
+                      "dashed": true
+                    },
+                    {
+                      "k": "line",
+                      "x1": 90,
+                      "y1": 50,
+                      "x2": 90,
+                      "y2": 90
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 90,
+                      "x2": 90,
+                      "y2": 90
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 72,
+                      "cy": 68,
+                      "r": 4
+                    }
+                  ]
+                },
+                {
+                  "label": "Opened",
+                  "items": [
+                    {
+                      "k": "rect",
+                      "x": 10,
+                      "y": 10,
+                      "w": 80,
+                      "h": 80
+                    },
+                    {
+                      "k": "line",
+                      "x1": 10,
+                      "y1": 50,
+                      "x2": 90,
+                      "y2": 50,
+                      "dashed": true
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 50,
+                      "y2": 90,
+                      "dashed": true
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 28,
+                      "cy": 32,
+                      "r": 4
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 28,
+                      "cy": 68,
+                      "r": 4
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 72,
+                      "cy": 32,
+                      "r": 4
+                    },
+                    {
+                      "k": "circle",
+                      "cx": 72,
+                      "cy": 68,
+                      "r": 4
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "title": "Triangles with lines from one corner",
+            "trick": "If a triangle has k lines drawn from its top corner to the base, it has (k + 1) × (k + 2) ÷ 2 triangles. With k lines the base is cut into (k + 1) parts, and the count is 1 + 2 + … + (k + 1).",
+            "example": "2 lines from the top → 3 × 4 ÷ 2 = 6 triangles. 3 lines → 4 × 5 ÷ 2 = 10 triangles.",
+            "diagram": {
+              "type": "figures",
+              "note": "1 + 2 + 3 = 6 and 1 + 2 + 3 + 4 = 10.",
+              "panels": [
+                {
+                  "label": "2 lines: 6",
+                  "items": [
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          50,
+                          10
+                        ],
+                        [
+                          10,
+                          90
+                        ],
+                        [
+                          90,
+                          90
+                        ]
+                      ]
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 36.67,
+                      "y2": 90
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 63.33,
+                      "y2": 90
+                    }
+                  ]
+                },
+                {
+                  "label": "3 lines: 10",
+                  "items": [
+                    {
+                      "k": "poly",
+                      "points": [
+                        [
+                          50,
+                          10
+                        ],
+                        [
+                          10,
+                          90
+                        ],
+                        [
+                          90,
+                          90
+                        ]
+                      ]
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 30,
+                      "y2": 90
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 50,
+                      "y2": 90
+                    },
+                    {
+                      "k": "line",
+                      "x1": 50,
+                      "y1": 10,
+                      "x2": 70,
+                      "y2": 90
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "title": "Track one tip when a figure turns",
+            "trick": "For turning figures, follow just one point (the arrow tip or a dot). 90° = a quarter turn (up → right → down → left for clockwise). 45° = half of that (up → north-east → right). Two 45° turns make one 90° turn.",
+            "example": "Up, then 3 turns of 45° clockwise → north-east, right, south-east.",
+            "diagram": {
+              "type": "figures",
+              "note": "Follow only the arrow tip.",
+              "panels": [
+                {
+                  "label": "Start",
+                  "items": [
+                    {
+                      "k": "arrow",
+                      "x1": 50,
+                      "y1": 76,
+                      "x2": 50,
+                      "y2": 24
+                    }
+                  ]
+                },
+                {
+                  "label": "90° clockwise",
+                  "items": [
+                    {
+                      "k": "arrow",
+                      "x1": 24,
+                      "y1": 50,
+                      "x2": 76,
+                      "y2": 50
+                    }
+                  ]
+                },
+                {
+                  "label": "180°",
+                  "items": [
+                    {
+                      "k": "arrow",
+                      "x1": 50,
+                      "y1": 24,
+                      "x2": 50,
+                      "y2": 76
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Mirror / water image",
+            "how_to_spot": "'Which answer figure is the mirror image of the given figure (mirror on the right)?' or 'Choose the water image'.",
+            "approach": "Pick one part near a corner. For a mirror, move it to the opposite side (left ↔ right) at the same height. For water, move it to the opposite top/bottom at the same left/right position. Keep only the answer where that part sits correctly, then check one more part."
+          },
+          {
+            "name": "Paper folding and punching",
+            "how_to_spot": "A square sheet with dashed fold lines and arrows, then a folded piece with small circles (holes). 'How will the paper look when unfolded?'",
+            "approach": "First count the holes (punched × 2 per fold). Then open the last fold first: each hole gets a mirror partner across that fold line. Repeat for each earlier fold."
+          },
+          {
+            "name": "Embedded figure",
+            "how_to_spot": "'Which answer figure contains figure (X) hidden in it?'",
+            "approach": "Find the most special part of X (a right angle, a slanting line, a corner). Search each answer figure for it in exactly the same direction and size. Turned or mirrored copies do not count."
+          },
+          {
+            "name": "Figure series",
+            "how_to_spot": "Figures 1, 2, 3 and a '?' box: 'Which figure comes next?'",
+            "approach": "Compare 1 → 2 and 2 → 3. Ask: did it turn (how much, which way)? Was a line or dot added? Did a part move to the next corner? Apply the same change to figure 3."
+          },
+          {
+            "name": "Counting figures",
+            "how_to_spot": "'How many triangles (or squares) are there in the given figure?'",
+            "approach": "Count systematically: single pieces first, then shapes made of 2 pieces, 3 pieces, and finally the whole. Use the shortcut formulas where they fit."
+          },
+          {
+            "name": "Pattern completion",
+            "how_to_spot": "A design with one quarter replaced by '?': 'Which piece completes the pattern?'",
+            "approach": "Check if the design is symmetric. The missing piece is usually the mirror image of the piece beside it and the water image of the piece above or below it."
+          }
+        ],
+        "common_mistakes": [
+          "Mixing up mirror and water images: a mirror on the right changes left/right only, water changes top/bottom only.",
+          "Choosing a TURNED figure as the mirror image. A rotated figure changes both left/right and top/bottom.",
+          "In a mirrored word, reversing only the order of the letters, or only flipping each letter. Both happen together.",
+          "In paper folding, forgetting that every fold doubles the holes, or reflecting the hole across the wrong fold line.",
+          "Accepting a hidden figure that is turned or mirrored. An embedded figure must keep the same size and direction.",
+          "Counting triangles randomly and counting some twice. Always count from the smallest pieces upward."
+        ],
+        "speed_tips": [
+          "Use the elimination method: one wrong detail is enough to cross out an answer figure, so you rarely need to check every part.",
+          "For paper folding, count holes first. This often removes two answers in two seconds.",
+          "For counting triangles, learn the ready answers: a rectangle with both diagonals has 8 triangles; a triangle with k lines from one corner has (k + 1)(k + 2) ÷ 2.",
+          "Spend at most 45 seconds on a figure question. If it is still unclear, mark it and come back; the 0.25 negative mark makes guessing costly."
+        ],
+        "remember": [
+          "Mirror on the right: left ↔ right, top and bottom stay.",
+          "Water image: top ↔ bottom, left and right stay.",
+          "Mirror + water together = the figure turned 180° (half a turn).",
+          "Each fold doubles the holes; open the last fold first.",
+          "A hidden figure must have the same size and the same direction.",
+          "45° = one-eighth turn, 90° = quarter turn, 180° = half turn.",
+          "Rectangle with both diagonals = 8 triangles; 3 × 3 square grid = 14 squares.",
+          "Paper-I usually has about 3 non-verbal figure questions."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "An arrow points towards the top-right corner of the page (north-east). A mirror is placed on the right side of it. In the mirror image, which way does the arrow point?",
+          "steps": [
+            "A mirror on the right swaps left and right only. Top and bottom stay the same.",
+            "The arrow points UP and to the RIGHT. 'Up' stays up.",
+            "'Right' becomes 'left'. So the image points up and to the left.",
+            "Up and to the left is north-west."
+          ],
+          "answer": "The arrow points north-west (towards the top-left corner).",
+          "options": [
+            "North-west (top-left)",
+            "North-east (top-right)",
+            "South-east (bottom-right)",
+            "South-west (bottom-left)"
+          ],
+          "correct": "A",
+          "shortcut": "Mirror on the right: change only the left/right part of the direction.",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "figures",
+            "note": "Up stays up; right becomes left, so north-east becomes north-west.",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 75,
+                    "x2": 75,
+                    "y2": 25
+                  },
+                  {
+                    "k": "line",
+                    "x1": 97,
+                    "y1": 4,
+                    "x2": 97,
+                    "y2": 96,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "label": "Mirror image",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 75,
+                    "x2": 75,
+                    "y2": 25
+                  }
+                ],
+                "flip": "h"
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "A square sheet of paper is folded in half, top half onto the bottom half. It is folded again, left half onto the right half. Then one hole is punched through the folded paper. When the paper is fully opened, how many holes are there and where?",
+          "steps": [
+            "Count first: 1 hole × 2 (first fold) × 2 (second fold) = 4 holes.",
+            "Open the last fold (left–right) first: the hole gets a partner on the left side, the same distance from the middle line. Now there are 2 holes in the bottom half.",
+            "Open the first fold (top–bottom): each of these 2 holes gets a partner in the top half. Now there are 4 holes.",
+            "So there is one hole in each quarter of the sheet, placed symmetrically."
+          ],
+          "answer": "4 holes, one in each quarter of the sheet.",
+          "options": [
+            "2 holes, both in the bottom half",
+            "1 hole only",
+            "4 holes, one in each quarter of the sheet",
+            "8 holes, two in each quarter"
+          ],
+          "correct": "C",
+          "shortcut": "Holes = punched × 2 for each fold = 1 × 2 × 2 = 4.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "figures",
+            "note": "1 hole × 2 × 2 = 4 holes, one in each quarter.",
+            "panels": [
+              {
+                "label": "Fold 1",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50,
+                    "dashed": true
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 30,
+                    "y1": 20,
+                    "x2": 30,
+                    "y2": 75
+                  }
+                ]
+              },
+              {
+                "label": "Fold 2",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 90,
+                    "x2": 10,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 10,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 50,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 20,
+                    "y1": 70,
+                    "x2": 75,
+                    "y2": 70
+                  }
+                ]
+              },
+              {
+                "label": "Punch",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50,
+                    "dashed": true
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 50,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 90,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 70,
+                    "r": 4
+                  }
+                ]
+              },
+              {
+                "label": "Open",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 30,
+                    "cy": 30,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 30,
+                    "cy": 70,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 30,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 70,
+                    "r": 4
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "A triangle has 2 straight lines drawn from its top corner down to its base, cutting the base into 3 parts. How many triangles are there in the figure?",
+          "steps": [
+            "Single pieces: the lines cut the triangle into 3 small triangles → 3.",
+            "Two pieces side by side make a triangle: left + middle, middle + right → 2.",
+            "All three pieces together make the whole triangle → 1.",
+            "Total = 3 + 2 + 1 = 6."
+          ],
+          "answer": "6 triangles",
+          "options": [
+            "3",
+            "6",
+            "4",
+            "5"
+          ],
+          "correct": "B",
+          "shortcut": "k lines from one corner → (k + 1)(k + 2) ÷ 2 = 3 × 4 ÷ 2 = 6.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "figures",
+            "note": "One example of each size is shaded: 3 + 2 + 1 = 6.",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        90,
+                        90
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 36.67,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 63.33,
+                    "y2": 90
+                  }
+                ]
+              },
+              {
+                "label": "1 piece (3)",
+                "items": [
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        90,
+                        90
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 36.67,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 63.33,
+                    "y2": 90
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        36.67,
+                        90
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              },
+              {
+                "label": "2 pieces (2)",
+                "items": [
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        90,
+                        90
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 36.67,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 63.33,
+                    "y2": 90
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        63.33,
+                        90
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              },
+              {
+                "label": "Whole (1)",
+                "items": [
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        90,
+                        90
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 36.67,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 63.33,
+                    "y2": 90
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        90,
+                        90
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "In a figure series, figure 1 is an arrow pointing up (north). In every next figure the arrow turns 45° clockwise. Which way does the arrow point in figure 5?",
+          "steps": [
+            "45° is one-eighth of a full turn: up → north-east → right → south-east → down.",
+            "Figure 1 is up. Figure 2: north-east. Figure 3: east (right). Figure 4: south-east.",
+            "Figure 5: one more 45° turn from south-east → south (down).",
+            "Check: figure 5 has 4 turns of 45° = 180°, which is a half turn, so up becomes down."
+          ],
+          "answer": "South (pointing down).",
+          "options": [
+            "South-east",
+            "East (right)",
+            "South-west",
+            "South (down)"
+          ],
+          "correct": "D",
+          "shortcut": "Figure n has (n − 1) turns. 4 × 45° = 180° = half turn: up becomes down.",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "figures",
+            "note": "Up, north-east, east, south-east, south.",
+            "panels": [
+              {
+                "label": "1",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 76,
+                    "x2": 50,
+                    "y2": 24
+                  }
+                ]
+              },
+              {
+                "label": "2",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 31.62,
+                    "y1": 68.38,
+                    "x2": 68.38,
+                    "y2": 31.62
+                  }
+                ]
+              },
+              {
+                "label": "3",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 24,
+                    "y1": 50,
+                    "x2": 76,
+                    "y2": 50
+                  }
+                ]
+              },
+              {
+                "label": "4",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 31.62,
+                    "y1": 31.62,
+                    "x2": 68.38,
+                    "y2": 68.38
+                  }
+                ]
+              },
+              {
+                "label": "5",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 24,
+                    "x2": 50,
+                    "y2": 76
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-non-verbal-reasoning-01",
+          "prompt": "Which answer figure is the mirror image of the given figure when the mirror is placed on the right (the dashed line)?",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "B",
+          "explanation": "A mirror on the right swaps left and right only. The flag must stay at the top of the pole but now point to the left, and the small circle must move from the bottom-right to the bottom-left. Only figure (B) shows this. Figure (A) is the water image (upside down), figure (C) is the same figure unchanged, and figure (D) is the figure turned upside down by half a turn.",
+          "steps": [
+            "Mirror on the right: left ↔ right, top and bottom stay.",
+            "The flag is at the TOP and points RIGHT → in the image it stays at the top and points LEFT.",
+            "The circle is at the bottom-right → it moves to the bottom-left.",
+            "Only figure (B) matches. (A) = water image, (C) = unchanged, (D) = turned 180°."
+          ],
+          "shortcut": "Mirror: the top part must still be at the top. Cross out every answer where the flag has gone down.",
+          "difficulty": "easy",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 15,
+                    "x2": 30,
+                    "y2": 85
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        30,
+                        15
+                      ],
+                      [
+                        65,
+                        27
+                      ],
+                      [
+                        30,
+                        40
+                      ]
+                    ],
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 18,
+                    "y1": 85,
+                    "x2": 45,
+                    "y2": 85
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 74,
+                    "r": 7
+                  },
+                  {
+                    "k": "line",
+                    "x1": 97,
+                    "y1": 4,
+                    "x2": 97,
+                    "y2": 96,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 15,
+                    "x2": 30,
+                    "y2": 85
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        30,
+                        15
+                      ],
+                      [
+                        65,
+                        27
+                      ],
+                      [
+                        30,
+                        40
+                      ]
+                    ],
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 18,
+                    "y1": 85,
+                    "x2": 45,
+                    "y2": 85
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 74,
+                    "r": 7
+                  }
+                ],
+                "flip": "v",
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 15,
+                    "x2": 30,
+                    "y2": 85
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        30,
+                        15
+                      ],
+                      [
+                        65,
+                        27
+                      ],
+                      [
+                        30,
+                        40
+                      ]
+                    ],
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 18,
+                    "y1": 85,
+                    "x2": 45,
+                    "y2": 85
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 74,
+                    "r": 7
+                  }
+                ],
+                "flip": "h",
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 15,
+                    "x2": 30,
+                    "y2": 85
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        30,
+                        15
+                      ],
+                      [
+                        65,
+                        27
+                      ],
+                      [
+                        30,
+                        40
+                      ]
+                    ],
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 18,
+                    "y1": 85,
+                    "x2": 45,
+                    "y2": 85
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 74,
+                    "r": 7
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 70,
+                    "y1": 85,
+                    "x2": 70,
+                    "y2": 15
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        70,
+                        85
+                      ],
+                      [
+                        35,
+                        73
+                      ],
+                      [
+                        70,
+                        60
+                      ]
+                    ],
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 82,
+                    "y1": 15,
+                    "x2": 55,
+                    "y2": 15
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 26,
+                    "r": 7
+                  }
+                ],
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Left and right swap; the flag stays at the top.",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 15,
+                    "x2": 30,
+                    "y2": 85
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        30,
+                        15
+                      ],
+                      [
+                        65,
+                        27
+                      ],
+                      [
+                        30,
+                        40
+                      ]
+                    ],
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 18,
+                    "y1": 85,
+                    "x2": 45,
+                    "y2": 85
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 74,
+                    "r": 7
+                  },
+                  {
+                    "k": "line",
+                    "x1": 97,
+                    "y1": 4,
+                    "x2": 97,
+                    "y2": 96,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "label": "Mirror image",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 15,
+                    "x2": 30,
+                    "y2": 85
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        30,
+                        15
+                      ],
+                      [
+                        65,
+                        27
+                      ],
+                      [
+                        30,
+                        40
+                      ]
+                    ],
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 18,
+                    "y1": 85,
+                    "x2": 45,
+                    "y2": 85
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 74,
+                    "r": 7
+                  }
+                ],
+                "flip": "h"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-02",
+          "prompt": "Which answer figure is the water image of the given figure? (The dashed line is the water surface below the figure.)",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "D",
+          "explanation": "A water image swaps top and bottom only. The arrow that points up-right must point down-right, the black square moves from the bottom-right to the top-right, and the short line moves from the top-left to the bottom-left. That is figure (D). Figure (A) is the mirror image, figure (B) is unchanged, and figure (C) is the figure turned 90° clockwise.",
+          "steps": [
+            "Water image: top ↔ bottom, left and right stay.",
+            "Black square: bottom-right → top-right.",
+            "Arrow: points up-right → points down-right.",
+            "Only figure (D) has both. (A) = mirror image, (B) = unchanged, (C) = turned 90°."
+          ],
+          "shortcut": "Water image keeps left/right: the black square must stay on the right side.",
+          "difficulty": "easy",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 75,
+                    "x2": 70,
+                    "y2": 25
+                  },
+                  {
+                    "k": "rect",
+                    "x": 62,
+                    "y": 62,
+                    "w": 18,
+                    "h": 18,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 15,
+                    "y1": 20,
+                    "x2": 40,
+                    "y2": 20
+                  },
+                  {
+                    "k": "line",
+                    "x1": 4,
+                    "y1": 97,
+                    "x2": 96,
+                    "y2": 97,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 75,
+                    "x2": 70,
+                    "y2": 25
+                  },
+                  {
+                    "k": "rect",
+                    "x": 62,
+                    "y": 62,
+                    "w": 18,
+                    "h": 18,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 15,
+                    "y1": 20,
+                    "x2": 40,
+                    "y2": 20
+                  }
+                ],
+                "flip": "h",
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 75,
+                    "x2": 70,
+                    "y2": 25
+                  },
+                  {
+                    "k": "rect",
+                    "x": 62,
+                    "y": 62,
+                    "w": 18,
+                    "h": 18,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 15,
+                    "y1": 20,
+                    "x2": 40,
+                    "y2": 20
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 25,
+                    "x2": 75,
+                    "y2": 70
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        38,
+                        62
+                      ],
+                      [
+                        38,
+                        80
+                      ],
+                      [
+                        20,
+                        80
+                      ],
+                      [
+                        20,
+                        62
+                      ]
+                    ],
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 15,
+                    "x2": 80,
+                    "y2": 40
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 75,
+                    "x2": 70,
+                    "y2": 25
+                  },
+                  {
+                    "k": "rect",
+                    "x": 62,
+                    "y": 62,
+                    "w": 18,
+                    "h": 18,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 15,
+                    "y1": 20,
+                    "x2": 40,
+                    "y2": 20
+                  }
+                ],
+                "flip": "v",
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Top and bottom swap; left and right stay.",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 75,
+                    "x2": 70,
+                    "y2": 25
+                  },
+                  {
+                    "k": "rect",
+                    "x": 62,
+                    "y": 62,
+                    "w": 18,
+                    "h": 18,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 15,
+                    "y1": 20,
+                    "x2": 40,
+                    "y2": 20
+                  },
+                  {
+                    "k": "line",
+                    "x1": 4,
+                    "y1": 97,
+                    "x2": 96,
+                    "y2": 97,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "label": "Water image",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 75,
+                    "x2": 70,
+                    "y2": 25
+                  },
+                  {
+                    "k": "rect",
+                    "x": 62,
+                    "y": 62,
+                    "w": 18,
+                    "h": 18,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 15,
+                    "y1": 20,
+                    "x2": 40,
+                    "y2": 20
+                  }
+                ],
+                "flip": "v"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-03",
+          "prompt": "A square sheet of paper is folded along the dashed line, left half onto the right half, as shown. A hole is then punched in the folded paper. Which answer figure shows the paper when it is opened?",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "A",
+          "explanation": "One fold doubles the hole, so there are 2 holes. Opening the fold works like a mirror on the fold line: the hole on the right gets a partner on the left, at the same height and the same distance from the middle. That is figure (A). Figure (B) has only 1 hole, figure (C) reflects the hole up and down instead of left and right, and figure (D) puts the partner at the wrong height.",
+          "steps": [
+            "Count: 1 hole × 2 (one fold) = 2 holes. Figure (B) is out.",
+            "The fold line is the vertical middle line, so the partner hole is on the LEFT at the same height.",
+            "Figure (A) matches. (C) and (D) put the second hole at the wrong height."
+          ],
+          "shortcut": "Holes after opening = 1 × 2 = 2, mirrored across the fold line.",
+          "difficulty": "easy",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Fold",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 20,
+                    "y1": 50,
+                    "x2": 75,
+                    "y2": 50
+                  }
+                ]
+              },
+              {
+                "label": "Punch",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 10
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 90,
+                    "x2": 50,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 35,
+                    "r": 4
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 30,
+                    "cy": 35,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 35,
+                    "r": 4
+                  }
+                ],
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 35,
+                    "r": 4
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 35,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 65,
+                    "r": 4
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 30,
+                    "cy": 65,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 35,
+                    "r": 4
+                  }
+                ],
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "The hole is copied across the fold line.",
+            "panels": [
+              {
+                "label": "Punch",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 10
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 90,
+                    "x2": 50,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 35,
+                    "r": 4
+                  }
+                ]
+              },
+              {
+                "label": "Opened",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 30,
+                    "cy": 35,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 35,
+                    "r": 4
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-04",
+          "prompt": "How many triangles are there in the given figure (a rectangle with both its diagonals drawn)?",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "answer": "C",
+          "explanation": "The two diagonals cut the rectangle into 4 small triangles. Two small triangles next to each other make a bigger triangle that has one side of the rectangle as its base and the opposite corner as its top: there are 4 such triangles. Total = 4 + 4 = 8.",
+          "steps": [
+            "Small triangles (meeting at the centre): 4.",
+            "Bigger triangles made of 2 small ones (each is half the rectangle, cut by a diagonal): 4.",
+            "Total = 4 + 4 = 8."
+          ],
+          "shortcut": "A rectangle (or square) with both diagonals always has 8 triangles.",
+          "difficulty": "easy",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 15,
+                    "y": 25,
+                    "w": 70,
+                    "h": 50
+                  },
+                  {
+                    "k": "line",
+                    "x1": 15,
+                    "y1": 25,
+                    "x2": 85,
+                    "y2": 75
+                  },
+                  {
+                    "k": "line",
+                    "x1": 85,
+                    "y1": 25,
+                    "x2": 15,
+                    "y2": 75
+                  }
+                ]
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "4 small + 4 big = 8 triangles (one of each kind shaded).",
+            "panels": [
+              {
+                "label": "Small (4)",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 15,
+                    "y": 25,
+                    "w": 70,
+                    "h": 50
+                  },
+                  {
+                    "k": "line",
+                    "x1": 15,
+                    "y1": 25,
+                    "x2": 85,
+                    "y2": 75
+                  },
+                  {
+                    "k": "line",
+                    "x1": 85,
+                    "y1": 25,
+                    "x2": 15,
+                    "y2": 75
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        15,
+                        25
+                      ],
+                      [
+                        85,
+                        25
+                      ],
+                      [
+                        50,
+                        50
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              },
+              {
+                "label": "Big (4)",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 15,
+                    "y": 25,
+                    "w": 70,
+                    "h": 50
+                  },
+                  {
+                    "k": "line",
+                    "x1": 15,
+                    "y1": 25,
+                    "x2": 85,
+                    "y2": 75
+                  },
+                  {
+                    "k": "line",
+                    "x1": 85,
+                    "y1": 25,
+                    "x2": 15,
+                    "y2": 75
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        15,
+                        25
+                      ],
+                      [
+                        85,
+                        25
+                      ],
+                      [
+                        15,
+                        75
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-05",
+          "prompt": "The first box shows a series of three figures (top-left, then top-right, then bottom-left). Which answer figure should come in place of the '?'",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "B",
+          "explanation": "The arrow turns 90° clockwise (a quarter turn) at each step: up → right → down. One more quarter turn clockwise makes it point left. That is figure (B).",
+          "steps": [
+            "Figure 1: up. Figure 2: right. Figure 3: down.",
+            "Rule: each step turns the arrow 90° clockwise.",
+            "Next: down → left. Figure (B)."
+          ],
+          "shortcut": "Clockwise quarter turns go up → right → down → left.",
+          "difficulty": "easy",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Series",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 0,
+                    "x2": 50,
+                    "y2": 100
+                  },
+                  {
+                    "k": "line",
+                    "x1": 0,
+                    "y1": 50,
+                    "x2": 100,
+                    "y2": 50
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 38,
+                    "x2": 25,
+                    "y2": 12
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 62,
+                    "y1": 25,
+                    "x2": 88,
+                    "y2": 25
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 62,
+                    "x2": 25,
+                    "y2": 88
+                  },
+                  {
+                    "k": "text",
+                    "x": 75,
+                    "y": 75,
+                    "t": "?",
+                    "size": 22
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 76,
+                    "x2": 50,
+                    "y2": 24
+                  }
+                ],
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 76,
+                    "y1": 50,
+                    "x2": 24,
+                    "y2": 50
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 24,
+                    "y1": 50,
+                    "x2": 76,
+                    "y2": 50
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 24,
+                    "x2": 50,
+                    "y2": 76
+                  }
+                ],
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Up, right, down, left: a quarter turn clockwise each time.",
+            "panels": [
+              {
+                "label": "1",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 76,
+                    "x2": 50,
+                    "y2": 24
+                  }
+                ]
+              },
+              {
+                "label": "2",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 24,
+                    "y1": 50,
+                    "x2": 76,
+                    "y2": 50
+                  }
+                ]
+              },
+              {
+                "label": "3",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 24,
+                    "x2": 50,
+                    "y2": 76
+                  }
+                ]
+              },
+              {
+                "label": "4",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 76,
+                    "y1": 50,
+                    "x2": 24,
+                    "y2": 50
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-06",
+          "prompt": "Which answer figure is the mirror image of 'RK7' when the mirror is placed on the right side?",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "A",
+          "explanation": "In a mirror on the right, two things happen together: the order is reversed (7 comes first on the left) AND every character is drawn backwards. Only figure (A) shows both. Figure (B) flips each character but keeps the old order, figure (C) reverses the order but does not flip the characters, and figure (D) is the water image (upside down).",
+          "steps": [
+            "Mirror image of a word = order reversed + each letter flipped left to right.",
+            "So the image starts with a backwards 7 on the left and ends with a backwards R on the right.",
+            "Figure (A). (B) = letters flipped only, (C) = order reversed only, (D) = water image."
+          ],
+          "shortcut": "Look at the first and last characters only: a backwards 7 must be on the LEFT.",
+          "difficulty": "medium",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "RK7",
+                    "size": 26
+                  },
+                  {
+                    "k": "line",
+                    "x1": 97,
+                    "y1": 4,
+                    "x2": 97,
+                    "y2": 96,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "RK7",
+                    "size": 26
+                  }
+                ],
+                "flip": "h",
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "7KR",
+                    "size": 26
+                  }
+                ],
+                "flip": "h",
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "7KR",
+                    "size": 26
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "RK7",
+                    "size": 26
+                  }
+                ],
+                "flip": "v",
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Order reversed and each character flipped.",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "RK7",
+                    "size": 26
+                  },
+                  {
+                    "k": "line",
+                    "x1": 97,
+                    "y1": 4,
+                    "x2": 97,
+                    "y2": 96,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "label": "Mirror image",
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "RK7",
+                    "size": 26
+                  }
+                ],
+                "flip": "h"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-07",
+          "prompt": "A square sheet is folded twice as shown: first along line 1 (top half onto the bottom half), then along line 2 (left half onto the right half). One hole is punched in the folded paper. Which answer figure shows the paper when it is opened?",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "D",
+          "explanation": "Two folds → 1 × 2 × 2 = 4 holes, so figures (A) (2 holes) and (C) (3 holes) are out. The hole was punched well away from both fold lines (about halfway into the folded quarter), so after opening all 4 holes stay well away from the middle lines; they are not bunched near the centre as in figure (B). Figure (D) is correct.",
+          "steps": [
+            "Count: 1 × 2 × 2 = 4 holes. (A) and (C) are out.",
+            "Open fold 2 (left–right): the hole gets a partner on the left, at the same height.",
+            "Open fold 1 (top–bottom): both holes get partners in the top half.",
+            "The holes are far from the middle lines, just like the punched hole, so figure (D), not (B)."
+          ],
+          "shortcut": "Count holes first (×2 per fold), then check their distance from the fold lines.",
+          "difficulty": "medium",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Folds",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50,
+                    "dashed": true
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 18,
+                    "x2": 25,
+                    "y2": 72
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 35,
+                    "y1": 80,
+                    "x2": 78,
+                    "y2": 80
+                  },
+                  {
+                    "k": "text",
+                    "x": 17,
+                    "y": 30,
+                    "t": "1",
+                    "size": 12
+                  },
+                  {
+                    "k": "text",
+                    "x": 62,
+                    "y": 72,
+                    "t": "2",
+                    "size": 12
+                  }
+                ]
+              },
+              {
+                "label": "Punch",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50,
+                    "dashed": true
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 50,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 90,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 68,
+                    "r": 4
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 68,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 68,
+                    "r": 4
+                  }
+                ],
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 42,
+                    "cy": 42,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 42,
+                    "cy": 58,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 58,
+                    "cy": 42,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 58,
+                    "cy": 58,
+                    "r": 4
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 68,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 68,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 32,
+                    "r": 4
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 32,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 68,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 32,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 68,
+                    "r": 4
+                  }
+                ],
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Open the last fold first: 1 → 2 → 4 holes.",
+            "panels": [
+              {
+                "label": "Open fold 2",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50,
+                    "dashed": true
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 10,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 90,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 50,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 68,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 68,
+                    "r": 4
+                  }
+                ]
+              },
+              {
+                "label": "Open fold 1",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50,
+                    "dashed": true
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 32,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 68,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 32,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 68,
+                    "r": 4
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-08",
+          "prompt": "Which answer figure contains figure (X) hidden in it, with the same size and the same direction?",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "C",
+          "explanation": "Figure (X) is a right-angled triangle with its right angle at the bottom-left and its slanting side going from top-left down to bottom-right. In figure (C), the bottom-left quarter has exactly this slanting line, which makes the same triangle with sides of the same length. In figures (A) and (B) the slanting lines go the other way (from bottom-left up to top-right), so the right angles are at the wrong corners. In figure (D) the triangle is smaller than (X).",
+          "steps": [
+            "Special part of (X): the slanting side goes from top-left DOWN to bottom-right, with the right angle at the bottom-left.",
+            "Figures (A) and (B): slanting lines go the other way → turned or mirrored triangles only.",
+            "Figure (D): the triangle has the right direction but its sides are shorter.",
+            "Figure (C): the bottom-left quarter has the same triangle, same size, same direction."
+          ],
+          "shortcut": "Check the direction of the slanting line first; it removes mirrored copies at once.",
+          "difficulty": "medium",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "(X)",
+                "items": [
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        35,
+                        35
+                      ],
+                      [
+                        35,
+                        65
+                      ],
+                      [
+                        65,
+                        65
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 20,
+                    "w": 60,
+                    "h": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 20,
+                    "x2": 50,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 50,
+                    "x2": 80,
+                    "y2": 50
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 80,
+                    "x2": 80,
+                    "y2": 20
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 65,
+                    "cy": 65,
+                    "r": 8
+                  }
+                ],
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 20,
+                    "w": 60,
+                    "h": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 20,
+                    "x2": 50,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 50,
+                    "x2": 80,
+                    "y2": 50
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 50,
+                    "x2": 50,
+                    "y2": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 35,
+                    "cy": 35,
+                    "r": 8
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 20,
+                    "w": 60,
+                    "h": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 20,
+                    "x2": 50,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 50,
+                    "x2": 80,
+                    "y2": 50
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 50,
+                    "x2": 50,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 50,
+                    "x2": 50,
+                    "y2": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 65,
+                    "cy": 35,
+                    "r": 8
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 20,
+                    "w": 60,
+                    "h": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 60,
+                    "x2": 80,
+                    "y2": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 40,
+                    "y1": 20,
+                    "x2": 40,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 60,
+                    "x2": 40,
+                    "y2": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 62,
+                    "cy": 40,
+                    "r": 8
+                  }
+                ],
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "The shaded triangle in figure (C) matches (X) exactly.",
+            "panels": [
+              {
+                "label": "(X)",
+                "items": [
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        35,
+                        35
+                      ],
+                      [
+                        35,
+                        65
+                      ],
+                      [
+                        65,
+                        65
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "Found in (C)",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 20,
+                    "w": 60,
+                    "h": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 20,
+                    "x2": 50,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 50,
+                    "x2": 80,
+                    "y2": 50
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 50,
+                    "x2": 50,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 50,
+                    "x2": 50,
+                    "y2": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 65,
+                    "cy": 35,
+                    "r": 8
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        20,
+                        50
+                      ],
+                      [
+                        20,
+                        80
+                      ],
+                      [
+                        50,
+                        80
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-09",
+          "prompt": "How many triangles are there in the given figure? (A triangle with two lines from its top corner to the base, and one line across it.)",
+          "options": [
+            "9",
+            "12",
+            "10",
+            "15"
+          ],
+          "answer": "B",
+          "explanation": "The two lines from the top cut the big triangle into 3 slices, which give 1 + 2 + 3 = 6 triangles that reach the base. The line across cuts off a smaller top triangle that has the same 3 slices, giving another 6 triangles. The pieces below the cross line are not triangles (they have 4 sides). Total = 6 + 6 = 12.",
+          "steps": [
+            "Triangles with the full base (bottom line): 3 single + 2 double + 1 whole = 6.",
+            "Triangles with the cross line as base: again 3 + 2 + 1 = 6.",
+            "Shapes between the cross line and the base have 4 sides, so they do not count.",
+            "Total = 6 + 6 = 12."
+          ],
+          "shortcut": "Lines from the top corner give (k + 1)(k + 2) ÷ 2 = 6 per base line. Two base lines (the base and the cross line) → 6 × 2 = 12.",
+          "difficulty": "medium",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        90,
+                        90
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 30,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 70,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 50,
+                    "x2": 70,
+                    "y2": 50
+                  }
+                ]
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "6 triangles on each of the two base lines = 12.",
+            "panels": [
+              {
+                "label": "On the base (6)",
+                "items": [
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        90,
+                        90
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 30,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 70,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 50,
+                    "x2": 70,
+                    "y2": 50
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        90,
+                        90
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              },
+              {
+                "label": "On cross line (6)",
+                "items": [
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        90,
+                        90
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 30,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 70,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 50,
+                    "x2": 70,
+                    "y2": 50
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        30,
+                        50
+                      ],
+                      [
+                        70,
+                        50
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-10",
+          "prompt": "The first box shows a series of three figures (top-left, then top-right, then bottom-left). Which answer figure comes in place of the '?'",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "A",
+          "explanation": "At each step ONE new line is added and the old lines stay: figure 1 has one diagonal, figure 2 adds the second diagonal, figure 3 adds the up-down middle line. So the next figure keeps all three lines and adds the remaining middle line (left to right). That is figure (A): 4 lines. Figure (B) adds nothing, figure (C) has 4 lines but has lost the second diagonal, and figure (D) has 5 lines.",
+          "steps": [
+            "Count lines inside the square: 1, 2, 3 → the next must have 4.",
+            "Old lines never disappear, so both diagonals and the up-down line must still be there.",
+            "The line still missing is the left-to-right middle line.",
+            "Figure (A). (B) = 3 lines, (C) = lost a diagonal, (D) = 5 lines."
+          ],
+          "shortcut": "Count the lines: 1, 2, 3, so 4. Then check no old line vanished.",
+          "difficulty": "medium",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Series",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 0,
+                    "x2": 50,
+                    "y2": 100
+                  },
+                  {
+                    "k": "line",
+                    "x1": 0,
+                    "y1": 50,
+                    "x2": 100,
+                    "y2": 50
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        10
+                      ],
+                      [
+                        40,
+                        10
+                      ],
+                      [
+                        40,
+                        40
+                      ],
+                      [
+                        10,
+                        40
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 10,
+                    "x2": 40,
+                    "y2": 40
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        60,
+                        10
+                      ],
+                      [
+                        90,
+                        10
+                      ],
+                      [
+                        90,
+                        40
+                      ],
+                      [
+                        60,
+                        40
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "line",
+                    "x1": 60,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 40
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 10,
+                    "x2": 60,
+                    "y2": 40
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        60
+                      ],
+                      [
+                        40,
+                        60
+                      ],
+                      [
+                        40,
+                        90
+                      ],
+                      [
+                        10,
+                        90
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 60,
+                    "x2": 40,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 40,
+                    "y1": 60,
+                    "x2": 10,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 25,
+                    "y1": 60,
+                    "x2": 25,
+                    "y2": 90
+                  },
+                  {
+                    "k": "text",
+                    "x": 75,
+                    "y": 75,
+                    "t": "?",
+                    "size": 22
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 20,
+                    "w": 60,
+                    "h": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 20,
+                    "x2": 80,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 20,
+                    "x2": 20,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 20,
+                    "x2": 50,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 50,
+                    "x2": 80,
+                    "y2": 50
+                  }
+                ],
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 20,
+                    "w": 60,
+                    "h": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 20,
+                    "x2": 80,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 20,
+                    "x2": 20,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 20,
+                    "x2": 50,
+                    "y2": 80
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 20,
+                    "w": 60,
+                    "h": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 20,
+                    "x2": 80,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 20,
+                    "x2": 50,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 50,
+                    "x2": 80,
+                    "y2": 50
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 35,
+                    "x2": 80,
+                    "y2": 35
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 20,
+                    "w": 60,
+                    "h": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 20,
+                    "x2": 80,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 20,
+                    "x2": 20,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 20,
+                    "x2": 50,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 50,
+                    "x2": 80,
+                    "y2": 50
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 35,
+                    "x2": 80,
+                    "y2": 35
+                  }
+                ],
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "One line is added at each step.",
+            "panels": [
+              {
+                "label": "1",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 20,
+                    "w": 60,
+                    "h": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 20,
+                    "x2": 80,
+                    "y2": 80
+                  }
+                ]
+              },
+              {
+                "label": "2",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 20,
+                    "w": 60,
+                    "h": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 20,
+                    "x2": 80,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 20,
+                    "x2": 20,
+                    "y2": 80
+                  }
+                ]
+              },
+              {
+                "label": "3",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 20,
+                    "w": 60,
+                    "h": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 20,
+                    "x2": 80,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 20,
+                    "x2": 20,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 20,
+                    "x2": 50,
+                    "y2": 80
+                  }
+                ]
+              },
+              {
+                "label": "4",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 20,
+                    "w": 60,
+                    "h": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 20,
+                    "x2": 80,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 20,
+                    "x2": 20,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 20,
+                    "x2": 50,
+                    "y2": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 50,
+                    "x2": 80,
+                    "y2": 50
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-11",
+          "prompt": "Which answer figure is the water image of 'B4F9'?",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "C",
+          "explanation": "A water image turns every character upside down but keeps the order from left to right: B stays first and 9 stays last. Figure (C) shows this. Figure (A) is the mirror image (order reversed), figure (B) is upside down but with the order reversed, and figure (D) has an upside-down E in place of the F. B looks almost the same in water, so use 4, F and 9 to decide.",
+          "steps": [
+            "Water image: top ↔ bottom only. The order of characters does NOT change.",
+            "So B must still be on the left and 9 on the right. (A) and (B) have the order reversed.",
+            "The F upside down has its long arm at the BOTTOM.",
+            "(D) shows an E (three arms), so it is wrong. Answer: figure (C)."
+          ],
+          "shortcut": "Water image keeps the order; check the last character first: the 9 upside down has its loop at the bottom.",
+          "difficulty": "hard",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "B4F9",
+                    "size": 24
+                  },
+                  {
+                    "k": "line",
+                    "x1": 4,
+                    "y1": 97,
+                    "x2": 96,
+                    "y2": 97,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "B4F9",
+                    "size": 24
+                  }
+                ],
+                "flip": "h",
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "9F4B",
+                    "size": 24
+                  }
+                ],
+                "flip": "v",
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "B4F9",
+                    "size": 24
+                  }
+                ],
+                "flip": "v",
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "B4E9",
+                    "size": 24
+                  }
+                ],
+                "flip": "v",
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Upside down, same order.",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "B4F9",
+                    "size": 24
+                  },
+                  {
+                    "k": "line",
+                    "x1": 4,
+                    "y1": 97,
+                    "x2": 96,
+                    "y2": 97,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "label": "Water image",
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "B4F9",
+                    "size": 24
+                  }
+                ],
+                "flip": "v"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-12",
+          "prompt": "A square sheet is folded along the diagonal, line 1 (the bottom-left half onto the top-right half). The triangle is folded again along line 2, as shown. A hole is punched in the folded paper. Which answer figure shows the paper when it is opened?",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "D",
+          "explanation": "Two folds → 4 holes, so figures (A) and (B) (2 holes each) are out. Open fold 2 first: the hole near the middle of the right edge gets a partner across line 2, near the middle of the top edge. Then open fold 1 (the diagonal): these two holes get partners near the middle of the bottom edge and the middle of the left edge. So the 4 holes sit at the middles of the 4 sides, in a plus (+) shape. Figure (C) puts them near the corners. Answer: figure (D).",
+          "steps": [
+            "Count: 1 × 2 × 2 = 4 holes. (A) and (B) have only 2.",
+            "Open fold 2 (line 2): the hole near the middle of the right side gets a partner near the middle of the top side.",
+            "Open fold 1 (the diagonal): right-side hole ↔ bottom-side hole, top-side hole ↔ left-side hole.",
+            "4 holes at the middles of the four sides → figure (D), not the corner pattern in (C)."
+          ],
+          "shortcut": "A diagonal fold swaps 'right side' with 'bottom side' and 'top side' with 'left side'.",
+          "difficulty": "hard",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Folds",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 50,
+                    "dashed": true
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 18,
+                    "y1": 78,
+                    "x2": 46,
+                    "y2": 50
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 40,
+                    "y1": 25,
+                    "x2": 66,
+                    "y2": 51
+                  },
+                  {
+                    "k": "text",
+                    "x": 16,
+                    "y": 60,
+                    "t": "1",
+                    "size": 12
+                  },
+                  {
+                    "k": "text",
+                    "x": 32,
+                    "y": 18,
+                    "t": "2",
+                    "size": 12
+                  }
+                ]
+              },
+              {
+                "label": "Punch",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 90,
+                    "x2": 50,
+                    "y2": 50,
+                    "dashed": true
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 10,
+                    "dashed": true
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 78,
+                    "cy": 50,
+                    "r": 4
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 78,
+                    "cy": 50,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 50,
+                    "cy": 78,
+                    "r": 4
+                  }
+                ],
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 78,
+                    "cy": 50,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 50,
+                    "cy": 22,
+                    "r": 4
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 30,
+                    "cy": 30,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 30,
+                    "cy": 70,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 30,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 70,
+                    "r": 4
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 22,
+                    "cy": 50,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 50,
+                    "cy": 22,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 50,
+                    "cy": 78,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 78,
+                    "cy": 50,
+                    "r": 4
+                  }
+                ],
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "1 hole → 2 holes → 4 holes at the middles of the sides.",
+            "panels": [
+              {
+                "label": "Open fold 2",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 10
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 90,
+                    "x2": 10,
+                    "y2": 10,
+                    "dashed": true
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 50,
+                    "dashed": true
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 78,
+                    "cy": 50,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 50,
+                    "cy": 22,
+                    "r": 4
+                  }
+                ]
+              },
+              {
+                "label": "Open fold 1",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 22,
+                    "cy": 50,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 50,
+                    "cy": 22,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 50,
+                    "cy": 78,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 78,
+                    "cy": 50,
+                    "r": 4
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-13",
+          "prompt": "How many triangles are there in the given figure? (A square with both diagonals and both middle lines drawn.)",
+          "options": [
+            "16",
+            "8",
+            "12",
+            "20"
+          ],
+          "answer": "A",
+          "explanation": "Count by size. The 4 lines through the centre cut the square into 8 small triangles. Two small triangles joined together make 4 medium triangles (each has one full side of the square as its base and the centre as its top). Each diagonal cuts the whole square into 2 large triangles, giving 4 large triangles. Total = 8 + 4 + 4 = 16.",
+          "steps": [
+            "Smallest triangles (8 around the centre): 8.",
+            "Two small ones joined, with a full side of the square as base and the centre as the top: 4.",
+            "Half of the whole square, cut by a diagonal: 4 (each diagonal makes 2).",
+            "Total = 8 + 4 + 4 = 16."
+          ],
+          "shortcut": "Square with both diagonals and both middle lines = 16 triangles. Remember it as a ready answer.",
+          "difficulty": "hard",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 10,
+                    "x2": 10,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50
+                  }
+                ]
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "8 small + 4 medium + 4 large = 16 (one of each kind shaded).",
+            "panels": [
+              {
+                "label": "Small (8)",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 10,
+                    "x2": 10,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        10
+                      ],
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        50,
+                        50
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              },
+              {
+                "label": "Medium (4)",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 10,
+                    "x2": 10,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        10
+                      ],
+                      [
+                        90,
+                        10
+                      ],
+                      [
+                        50,
+                        50
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              },
+              {
+                "label": "Large (4)",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 10,
+                    "x2": 90,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 10,
+                    "x2": 10,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        10
+                      ],
+                      [
+                        90,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-14",
+          "prompt": "One quarter of the design (marked '?') is missing. Which answer figure, drawn larger, completes the design?",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "B",
+          "explanation": "The design is symmetric: the top-right quarter is the mirror image of the top-left quarter, and the bottom-left quarter is the water image of the top-left. So the missing bottom-right quarter must be the mirror image of the bottom-left quarter: the shaded triangle sits in the outer bottom-right corner and the dot sits close to the vertical middle line, level with the dot in the bottom-left quarter. That is figure (B). Figure (A) is the top-left quarter copied without turning, figure (C) is the top-right quarter copied downwards, and figure (D) is the bottom-left quarter copied sideways.",
+          "steps": [
+            "Top-left and top-right quarters are mirror images (left ↔ right).",
+            "Top-left and bottom-left quarters are water images (top ↔ bottom).",
+            "So the bottom-right quarter = mirror image of the bottom-left quarter: triangle in the outer corner (bottom-right), dot close to the vertical middle line.",
+            "Figure (B). (A), (C) and (D) are copies that were not reflected."
+          ],
+          "shortcut": "In a symmetric design, the shaded corner pieces always sit in the outer corners.",
+          "difficulty": "hard",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Design",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        10
+                      ],
+                      [
+                        36,
+                        10
+                      ],
+                      [
+                        10,
+                        24
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 40,
+                    "cy": 30,
+                    "r": 4,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        90,
+                        10
+                      ],
+                      [
+                        64,
+                        10
+                      ],
+                      [
+                        90,
+                        24
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 60,
+                    "cy": 30,
+                    "r": 4,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        36,
+                        90
+                      ],
+                      [
+                        10,
+                        76
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 40,
+                    "cy": 70,
+                    "r": 4,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50,
+                    "dashed": true
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 50,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "text",
+                    "x": 70,
+                    "y": 70,
+                    "t": "?",
+                    "size": 22
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        10
+                      ],
+                      [
+                        62,
+                        10
+                      ],
+                      [
+                        10,
+                        38
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 50,
+                    "r": 8,
+                    "fill": "solid"
+                  }
+                ],
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        90,
+                        90
+                      ],
+                      [
+                        38,
+                        90
+                      ],
+                      [
+                        90,
+                        62
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 30,
+                    "cy": 50,
+                    "r": 8,
+                    "fill": "solid"
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        90,
+                        10
+                      ],
+                      [
+                        38,
+                        10
+                      ],
+                      [
+                        90,
+                        38
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 30,
+                    "cy": 50,
+                    "r": 8,
+                    "fill": "solid"
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        62,
+                        90
+                      ],
+                      [
+                        10,
+                        62
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 50,
+                    "r": 8,
+                    "fill": "solid"
+                  }
+                ],
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Each quarter is the reflection of its neighbour.",
+            "panels": [
+              {
+                "label": "Complete design",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        10
+                      ],
+                      [
+                        36,
+                        10
+                      ],
+                      [
+                        10,
+                        24
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 40,
+                    "cy": 30,
+                    "r": 4,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        90,
+                        10
+                      ],
+                      [
+                        64,
+                        10
+                      ],
+                      [
+                        90,
+                        24
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 60,
+                    "cy": 30,
+                    "r": 4,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        36,
+                        90
+                      ],
+                      [
+                        10,
+                        76
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 40,
+                    "cy": 70,
+                    "r": 4,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        90,
+                        90
+                      ],
+                      [
+                        64,
+                        90
+                      ],
+                      [
+                        90,
+                        76
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 60,
+                    "cy": 70,
+                    "r": 4,
+                    "fill": "solid"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-non-verbal-reasoning-15",
+          "prompt": "The first box shows a series of three figures (top-left, then top-right, then bottom-left). Which answer figure comes in place of the '?'",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "C",
+          "explanation": "Two things change together. The arrow turns 45° clockwise each step: up → north-east → right, so next it points south-east (down-right). The black dot moves one corner clockwise each step: top-left → top-right → bottom-right, so next it is at the bottom-left. Only figure (C) has both. In figure (A) the dot went back to the top-left, in figure (B) the arrow turned 90° (points straight down), and in figure (D) the arrow turned back to north-east.",
+          "steps": [
+            "Arrow: up → north-east → right = 45° clockwise each step → next: south-east.",
+            "Dot: top-left → top-right → bottom-right = one corner clockwise → next: bottom-left.",
+            "Figure (C) has the arrow down-right and the dot bottom-left. (A) dot wrong; (B) and (D) arrow wrong."
+          ],
+          "shortcut": "When two parts move, solve them one at a time and cross out answers after each.",
+          "difficulty": "hard",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Series",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 0,
+                    "x2": 50,
+                    "y2": 100
+                  },
+                  {
+                    "k": "line",
+                    "x1": 0,
+                    "y1": 50,
+                    "x2": 100,
+                    "y2": 50
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 38,
+                    "x2": 25,
+                    "y2": 12
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 9,
+                    "cy": 9,
+                    "r": 3,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 65.81,
+                    "y1": 34.19,
+                    "x2": 84.19,
+                    "y2": 15.81
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 91,
+                    "cy": 9,
+                    "r": 3,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 12,
+                    "y1": 75,
+                    "x2": 38,
+                    "y2": 75
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 41,
+                    "cy": 91,
+                    "r": 3,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "text",
+                    "x": 75,
+                    "y": 75,
+                    "t": "?",
+                    "size": 22
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 31.62,
+                    "y1": 31.62,
+                    "x2": 68.38,
+                    "y2": 68.38
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 18,
+                    "cy": 18,
+                    "r": 6,
+                    "fill": "solid"
+                  }
+                ],
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 24,
+                    "x2": 50,
+                    "y2": 76
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 18,
+                    "cy": 82,
+                    "r": 6,
+                    "fill": "solid"
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 31.62,
+                    "y1": 31.62,
+                    "x2": 68.38,
+                    "y2": 68.38
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 18,
+                    "cy": 82,
+                    "r": 6,
+                    "fill": "solid"
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 31.62,
+                    "y1": 68.38,
+                    "x2": 68.38,
+                    "y2": 31.62
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 18,
+                    "cy": 82,
+                    "r": 6,
+                    "fill": "solid"
+                  }
+                ],
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Arrow +45° clockwise; dot one corner clockwise.",
+            "panels": [
+              {
+                "label": "1",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 76,
+                    "x2": 50,
+                    "y2": 24
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 18,
+                    "cy": 18,
+                    "r": 6,
+                    "fill": "solid"
+                  }
+                ]
+              },
+              {
+                "label": "2",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 31.62,
+                    "y1": 68.38,
+                    "x2": 68.38,
+                    "y2": 31.62
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 82,
+                    "cy": 18,
+                    "r": 6,
+                    "fill": "solid"
+                  }
+                ]
+              },
+              {
+                "label": "3",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 24,
+                    "y1": 50,
+                    "x2": 76,
+                    "y2": 50
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 82,
+                    "cy": 82,
+                    "r": 6,
+                    "fill": "solid"
+                  }
+                ]
+              },
+              {
+                "label": "4",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 31.62,
+                    "y1": 31.62,
+                    "x2": 68.38,
+                    "y2": 68.38
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 18,
+                    "cy": 82,
+                    "r": 6,
+                    "fill": "solid"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

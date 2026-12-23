@@ -1,30 +1,81 @@
 import { Pool } from "pg";
+import { seedContent, seedMocks, seedPyq } from "@/lib/content";
+import { seedAdmin } from "@/lib/admin-seed";
 
-const globalPool=globalThis as typeof globalThis&{prepnestPool?:Pool;prepnestSchemaReady?:Promise<void>};
-export const db=globalPool.prepnestPool??new Pool({connectionString:process.env.DATABASE_URL,max:10,ssl:false});
-if(process.env.NODE_ENV!=="production")globalPool.prepnestPool=db;
+const globalPool = globalThis as typeof globalThis & { prepnestPool?: Pool; prepnestSchemaReady?: Promise<void> };
+// SSL follows the connection string (sslmode=require for hosted databases such as Neon, sslmode=disable locally).
+export const db = globalPool.prepnestPool ?? new Pool({ connectionString: process.env.DATABASE_URL, max: Number(process.env.DB_POOL_MAX || 5) });
+if (process.env.NODE_ENV !== "production") globalPool.prepnestPool = db;
 
-const schemaSql=`
+// Everything lives in the isolated `prepnest` schema. Statements are idempotent, so this runs safely on every start.
+const schemaSql = `
 create extension if not exists pgcrypto;
 create schema if not exists prepnest;
 create table if not exists prepnest.profiles(id uuid primary key default gen_random_uuid(),email text not null unique,display_name text not null,role text not null default 'learner' check(role in ('admin','learner')),password_hash text not null,created_at timestamptz not null default now());
 create table if not exists prepnest.subjects(id uuid primary key default gen_random_uuid(),name text not null,slug text not null unique,description text,color text not null default 'peach',icon text,position int not null default 0,published boolean not null default true,created_at timestamptz not null default now());
 create table if not exists prepnest.chapters(id uuid primary key default gen_random_uuid(),subject_id uuid not null references prepnest.subjects(id) on delete cascade,title text not null,slug text not null,description text,day_number int,estimated_minutes int not null default 20,position int not null default 0,lesson jsonb not null default '{}'::jsonb,published boolean not null default true,unique(subject_id,slug));
+alter table prepnest.chapters add column if not exists importance text;
 create table if not exists prepnest.solved_examples(id uuid primary key default gen_random_uuid(),chapter_id uuid not null references prepnest.chapters(id) on delete cascade,prompt text not null,steps jsonb not null default '[]',answer text not null,shortcut text,position int not null default 0,published boolean not null default true);
+alter table prepnest.solved_examples add column if not exists seed_key text unique;
+alter table prepnest.solved_examples add column if not exists difficulty text;
+alter table prepnest.solved_examples add column if not exists diagram jsonb;
+alter table prepnest.solved_examples add column if not exists options jsonb;
+alter table prepnest.solved_examples add column if not exists correct_answer text;
 create table if not exists prepnest.questions(id uuid primary key default gen_random_uuid(),chapter_id uuid not null references prepnest.chapters(id) on delete cascade,prompt text not null,options jsonb not null,correct_answer text not null,explanation text not null default '',solution_steps jsonb not null default '[]',shortcut text,difficulty text not null default 'medium',source_type text not null default 'practice',exam text,exam_year int,shift text,source text,published boolean not null default true,created_at timestamptz not null default now());
+alter table prepnest.questions add column if not exists seed_key text unique;
+alter table prepnest.questions add column if not exists passage text;
+alter table prepnest.questions add column if not exists diagram jsonb;
+alter table prepnest.questions add column if not exists created_by uuid references prepnest.profiles(id) on delete set null;
 create index if not exists questions_bank_idx on prepnest.questions(chapter_id,published,difficulty,source_type);
 create table if not exists prepnest.chapter_progress(user_id uuid not null references prepnest.profiles(id) on delete cascade,chapter_id uuid not null references prepnest.chapters(id) on delete cascade,status text not null default 'in_progress',started_at timestamptz not null default now(),completed_at timestamptz,updated_at timestamptz not null default now(),primary key(user_id,chapter_id));
 create table if not exists prepnest.quiz_attempts(id uuid primary key default gen_random_uuid(),user_id uuid not null references prepnest.profiles(id) on delete cascade,title text not null,chapter_ids uuid[] not null,settings jsonb not null default '{}',status text not null default 'in_progress',started_at timestamptz not null default now(),deadline_at timestamptz,submitted_at timestamptz,score numeric(8,2),correct_count int,incorrect_count int,unanswered_count int,accuracy numeric(5,2),duration_seconds int);
 create index if not exists quiz_attempts_user_date_idx on prepnest.quiz_attempts(user_id,started_at desc);
 create table if not exists prepnest.quiz_attempt_items(attempt_id uuid not null references prepnest.quiz_attempts(id) on delete cascade,question_id uuid references prepnest.questions(id) on delete set null,position int not null,prompt text not null,options jsonb not null,correct_answer text not null,explanation text not null,solution_steps jsonb not null,shortcut text,difficulty text not null,source_type text not null,user_answer text,marked_for_review boolean not null default false,is_correct boolean,primary key(attempt_id,position));
-insert into prepnest.subjects(name,slug,description,icon,color,position) values
-('Quantitative Aptitude','quantitative-aptitude','Build confidence with numbers, patterns and practical problem solving.','01','peach',1),('Reasoning Ability','reasoning-ability','Sharpen your logic, spot relationships and think through each clue.','02','lavender',2),('English Language','english-language','Strengthen your reading, grammar and command of language.','03','mint',3) on conflict(slug) do nothing;
-insert into prepnest.chapters(subject_id,title,slug,description,day_number,position) select s.id,x.title,x.slug,x.description,x.day_no,x.pos from (values
-('quantitative-aptitude','Simplification and Approximation','simplification-approximation','Build accuracy with order of operations and estimation.',1,1),('quantitative-aptitude','Number Series','number-series','Recognise patterns and find the missing term.',2,2),('quantitative-aptitude','Quadratic Equations','quadratic-equations','Solve and compare roots with confidence.',3,3),('reasoning-ability','Inequality','inequality','Read symbol relationships and draw valid conclusions.',1,1),('reasoning-ability','Syllogism','syllogism','Use logical statements to test what must be true.',2,2),('reasoning-ability','Coding-Decoding','coding-decoding','Find the rule behind coded words and sequences.',3,3),('english-language','Error Spotting','error-spotting','Notice grammar, usage and sentence structure issues.',1,1),('english-language','Cloze Test','cloze-test','Use context and grammar to complete a passage.',2,2)
-) x(subject_slug,title,slug,description,day_no,pos) join prepnest.subjects s on s.slug=x.subject_slug on conflict(subject_id,slug) do nothing;
-update prepnest.chapters set lesson=jsonb_build_object('intro','Simplification questions test whether you can combine arithmetic operations quickly and accurately. Use order of operations and estimate where possible.','sections',jsonb_build_array(jsonb_build_object('heading','Use the order of operations','body','Evaluate brackets first, then exponents and roots, multiplication and division left to right, then addition and subtraction.','items',jsonb_build_array('Work inside grouping symbols first.','Do multiplication and division in the order they appear.','Do addition and subtraction last.')),jsonb_build_object('heading','Work with percentages','body','A percent is a fraction out of one hundred. Reduce before multiplying when possible.','items',jsonb_build_array('10% is one tenth.','25% is one quarter.','Estimate first to catch decimal errors.')))) where slug='simplification-approximation' and lesson='{}'::jsonb;
-insert into prepnest.questions(chapter_id,prompt,options,correct_answer,explanation,solution_steps,difficulty,source_type) select c.id,x.prompt,x.options::jsonb,x.answer,x.explanation,x.steps::jsonb,x.difficulty,'practice' from (values
-('Which value does 6 + 4 × 3 simplify to?','[{"id":"A","text":"30"},{"id":"B","text":"18"},{"id":"C","text":"24"},{"id":"D","text":"10"}]','B','Multiplication comes before addition.','["Multiply 4 by 3 to get 12.","Add 6 to get 18."]','easy'),('Evaluate (48 ÷ 6) + 7 × 2.','[{"id":"A","text":"30"},{"id":"B","text":"22"},{"id":"C","text":"23"},{"id":"D","text":"18"}]','B','Evaluate division and multiplication before adding.','["48 ÷ 6 = 8.","7 × 2 = 14.","8 + 14 = 22."]','easy'),('What is 25% of 240 plus 16?','[{"id":"A","text":"60"},{"id":"B","text":"76"},{"id":"C","text":"84"},{"id":"D","text":"64"}]','B','One quarter of 240 is 60.','["25% of 240 = 240 ÷ 4 = 60.","60 + 16 = 76."]','easy'),('Find √144 + 3².','[{"id":"A","text":"21"},{"id":"B","text":"25"},{"id":"C","text":"18"},{"id":"D","text":"27"}]','A','The root and exponent come before addition.','["√144 = 12.","3² = 9.","12 + 9 = 21."]','easy'),('Calculate 75% of 80 + 2/5 of 50.','[{"id":"A","text":"70"},{"id":"B","text":"80"},{"id":"C","text":"90"},{"id":"D","text":"65"}]','B','Evaluate each part before addition.','["75% of 80 = 60.","2/5 of 50 = 20.","60 + 20 = 80."]','medium'),('Simplify (18² − 12²) ÷ (18 − 12).','[{"id":"A","text":"24"},{"id":"B","text":"30"},{"id":"C","text":"36"},{"id":"D","text":"6"}]','B','Use a²−b²=(a−b)(a+b).','["The expression simplifies to 18 + 12.","The value is 30."]','medium'),('What is 36% of 250?','[{"id":"A","text":"80"},{"id":"B","text":"90"},{"id":"C","text":"96"},{"id":"D","text":"75"}]','B','36% is 0.36.','["250 × 36/100 = 90."]','medium'),('Evaluate 17 × 19.','[{"id":"A","text":"313"},{"id":"B","text":"323"},{"id":"C","text":"333"},{"id":"D","text":"343"}]','B','Use 17 × (20 − 1).','["17 × 20 = 340.","340 − 17 = 323."]','medium'),('Find 1/3 of 90 + 20% of 150.','[{"id":"A","text":"50"},{"id":"B","text":"60"},{"id":"C","text":"65"},{"id":"D","text":"75"}]','B','Evaluate each part before addition.','["1/3 of 90 = 30.","20% of 150 = 30.","30 + 30 = 60."]','medium'),('Calculate (5/8 + 3/4) × 16.','[{"id":"A","text":"20"},{"id":"B","text":"22"},{"id":"C","text":"24"},{"id":"D","text":"26"}]','B','Use a common denominator for the fractions.','["3/4 = 6/8, so the sum is 11/8.","11/8 × 16 = 22."]','hard')
-) x(prompt,options,answer,explanation,steps,difficulty) join prepnest.chapters c on c.slug='simplification-approximation' where not exists(select 1 from prepnest.questions q where q.chapter_id=c.id);
+alter table prepnest.quiz_attempt_items add column if not exists passage text;
+alter table prepnest.quiz_attempt_items add column if not exists diagram jsonb;
+alter table prepnest.quiz_attempt_items add column if not exists time_spent_seconds int not null default 0;
+create table if not exists prepnest.ai_explanations(id uuid primary key default gen_random_uuid(),user_id uuid not null references prepnest.profiles(id) on delete cascade,kind text not null,ref text not null,request text,response text not null,model text,created_at timestamptz not null default now());
+alter table prepnest.ai_explanations add column if not exists diagram jsonb;
+alter table prepnest.ai_explanations alter column response drop not null;
+create index if not exists ai_explanations_ref_idx on prepnest.ai_explanations(user_id,kind,ref,created_at desc);
+create table if not exists prepnest.mock_tests(id uuid primary key default gen_random_uuid(),seed_key text unique,title text not null,paper jsonb not null,position int not null default 0,published boolean not null default true,created_at timestamptz not null default now());
+alter table prepnest.quiz_attempts add column if not exists kind text not null default 'practice';
+alter table prepnest.quiz_attempts add column if not exists mock_id uuid references prepnest.mock_tests(id) on delete set null;
+alter table prepnest.quiz_attempts add column if not exists current_section int not null default 0;
+alter table prepnest.quiz_attempts add column if not exists section_scores jsonb;
+alter table prepnest.quiz_attempt_items add column if not exists section text;
+alter table prepnest.quiz_attempt_items add column if not exists marks numeric(8,4) not null default 1;
+alter table prepnest.quiz_attempt_items add column if not exists topic text;
+create index if not exists quiz_attempts_user_kind_idx on prepnest.quiz_attempts(user_id,kind,started_at desc);
+alter table prepnest.subjects add column if not exists track text not null default 'prelims';
+alter table prepnest.subjects add column if not exists kind text not null default 'mcq';
+alter table prepnest.questions add column if not exists figure jsonb;
+alter table prepnest.quiz_attempt_items add column if not exists figure jsonb;
+alter table prepnest.mock_tests add column if not exists exam text not null default 'prelims';
+create table if not exists prepnest.writing_tasks(id uuid primary key default gen_random_uuid(),seed_key text unique not null,chapter_id uuid references prepnest.chapters(id) on delete cascade,exam text not null default 'mains',mock_no int,position int not null default 0,kind text not null,prompt text not null,passage text,word_limit int not null,minutes int not null,marks int not null,model_answer text not null,points jsonb not null default '[]');
+create table if not exists prepnest.writing_attempts(id uuid primary key default gen_random_uuid(),user_id uuid not null references prepnest.profiles(id) on delete cascade,task_id uuid not null references prepnest.writing_tasks(id) on delete cascade,answer text not null,words int not null,seconds int not null default 0,score numeric(5,2),max_score int,created_at timestamptz not null default now());
+create index if not exists writing_attempts_user_idx on prepnest.writing_attempts(user_id,created_at desc);
+alter table prepnest.chapter_progress add column if not exists sections text[] not null default '{}';
+alter table prepnest.questions add column if not exists exam_stage text;
+alter table prepnest.questions add column if not exists source_note text;
+alter table prepnest.writing_tasks add column if not exists exam_label text;
+create index if not exists questions_pyq_idx on prepnest.questions(chapter_id) where source_type='pyq';
+alter table prepnest.profiles add column if not exists must_change_password boolean not null default false;
+create table if not exists prepnest.app_meta(key text primary key,value text not null,updated_at timestamptz not null default now());
 `;
-export async function ensureSchema(){if(!globalPool.prepnestSchemaReady)globalPool.prepnestSchemaReady=db.query(schemaSql).then(()=>{}).catch(e=>{globalPool.prepnestSchemaReady=undefined;throw e});return globalPool.prepnestSchemaReady;}
+
+export async function ensureSchema() {
+  if (!globalPool.prepnestSchemaReady) {
+    globalPool.prepnestSchemaReady = (async () => {
+      await db.query(schemaSql);
+      await seedAdmin(db);
+      await seedContent(db);
+      await seedMocks(db);
+      await seedPyq(db);
+    })().catch((e) => {
+      globalPool.prepnestSchemaReady = undefined;
+      throw e;
+    });
+  }
+  return globalPool.prepnestSchemaReady;
+}

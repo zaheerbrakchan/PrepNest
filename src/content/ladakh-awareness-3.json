@@ -1,0 +1,464 @@
+{
+  "subject": {
+    "slug": "lsb-awareness",
+    "name": "General Awareness",
+    "description": "Ladakh, Indian history, geography, polity, economy, science and static GK — checked facts only.",
+    "icon": "landmark",
+    "color": "sky",
+    "position": 22,
+    "track": "ladakh"
+  },
+  "topics": [
+    {
+      "slug": "lsb-current-affairs",
+      "title": "Current Affairs (Ladakh & India, 2025–26)",
+      "tagline": "Dated news on Ladakh's new districts, rules, crafts and projects, plus India's big events of 2025–26 — facts as of December 2026.",
+      "position": 11,
+      "estimated_minutes": 35,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Current affairs means important events of the last one to two years. The official LSSSSB syllabus for Paper-I lists 'current events' under General Awareness, so a few of the 25 General Awareness questions can be about recent happenings in Ladakh and in India. All facts in this topic are as of December 2026, and every fact carries its date.",
+          "Current affairs is different from static GK. Static GK never changes (the capital of India stays New Delhi). Current affairs keeps moving: a new district is created, a new award is given, a new record is set. So you must learn each fact WITH its month and year, and keep adding new facts every month until your exam.",
+          "How to prepare: keep one notebook (or one file) with a page for each month. Each month, write 10–15 short lines under fixed headings — Ladakh, Government and schemes, Economy, Science and space, Sports, Awards. Use one reliable source daily: PIB (pib.gov.in), All India Radio news (newsonair.gov.in), DD News, or a national newspaper such as The Hindu or The Indian Express.",
+          "What gets asked: (1) Ladakh news — new districts, new rules, festivals, GI tags, big projects. (2) 'Firsts' — first Indian to do something, first title won. (3) Who won / who became — big tournaments, major awards, constitutional posts. (4) Numbers that stay fixed — 15 years, 85 per cent, eight districts. Gossip, political quarrels and day-to-day prices are NOT asked.",
+          "Revise smartly: in the last month before the exam, read only your monthly notes, newest month first. Questions usually come from the last 12–18 months, with extra weight on news about Ladakh itself."
+        ],
+        "real_life": "Think of current affairs like a family WhatsApp group. Old news (when Grandfather was born) never changes — that is static GK. But every week there is fresh news: a cousin got a job, a new baby was born, someone moved to a new town. If you read the group only once a year, you will be lost. If you read it every day and note the big news with its date, you always know what is going on. Do the same with Ladakh and India news: a little every day, with the date written next to it.",
+        "key_concepts": [
+          {
+            "title": "Ladakh's new districts (2024–2026)",
+            "body": "On 26 August 2024 the Ministry of Home Affairs approved five new districts for Ladakh. On 27 April 2026 the Lieutenant Governor approved the notification creating them, taking Ladakh from two districts (Leh and Kargil) to seven. From Leh came Nubra (headquarters Diskit), Sham (Khaltse) and Changthang (Nyoma). From Kargil came Zanskar (Padum) and Drass (Drass-Ranbirpura). On 16 October 2026, Sankoo was notified as the eighth district, carved out of Kargil, along with its own Hill Development Council. On 4 December 2026, polling was held for the eight Ladakh Autonomous Hill Development Councils.",
+            "example": "Chain to remember: 2 districts → 7 (April 2026) → 8 (Sankoo, October 2026)."
+          },
+          {
+            "title": "Languages, jobs and domicile (June 2025)",
+            "body": "On 3 June 2025 new regulations for Ladakh were notified. (1) The Ladakh Official Languages Regulation, 2025 made English, Hindi, Urdu, Bhoti and Purgi the official languages, with special efforts promised for other native languages such as Shina, Brokskat, Balti and Ladakhi. (2) For the first time, a domicile condition was set for government jobs: an outsider must have lived in Ladakh for 15 years counted from 31 October 2019, or studied there for 7 years and appeared in the Class 10 or 12 exam there. (3) Total reservation was capped at 85 per cent (not counting the 10 per cent EWS quota). (4) Not less than one-third of the seats in the Hill Councils were reserved for women.",
+            "example": "Number pegs: 5 languages, 15 years, 85 per cent, one-third women."
+          },
+          {
+            "title": "Ladakh culture, crafts and sports (2026)",
+            "body": "In January 2026, Leh hosted the ice events of the Khelo India Winter Games: on 26 January 2026 the Indian Army beat Chandigarh 3–2 to keep the men's ice hockey gold, ITBP beat Ladakh in extra time for the women's gold, and Haryana finished top of the Leh leg with Ladakh second. In June 2026 (release of 18–19 June), eight traditional Ladakhi crafts got Geographical Indication (GI) tags, including Ladakh Pashmina Textile, Pabu of Ladakh, Ladakh Likir Pottery and Ladakh Chilling Metal Work. On 23 June 2026 the 30th Sindhu Darshan Yatra began at Sindhu Ghat, Leh, together with the first-ever Sindhu Kumbh on the banks of the Indus.",
+            "example": "GI tag = a legal 'made only here' label for a product linked to one region."
+          },
+          {
+            "title": "Big projects in Ladakh",
+            "body": "Zojila tunnel: on 9 June 2026 the tunnel achieved its final breakthrough (the two digging ends met). It will give all-weather road connectivity between Kashmir and Ladakh, but as of December 2026 it is not yet open to traffic. Green energy: on 18 October 2023 the Union Cabinet approved the Green Energy Corridor Phase-II transmission line to carry power from a planned 13 GW renewable energy project with 12 GWh battery storage at Pang in Ladakh, through a high-voltage DC line to Kaithal in Haryana.",
+            "example": "Breakthrough means the digging is through; opening to vehicles comes later."
+          },
+          {
+            "title": "India: governance and economy (2025–2026)",
+            "body": "On 12 September 2025, C. P. Radhakrishnan took oath as the 15th Vice President of India (term up to 2030). On 24 November 2025, Justice Surya Kant became the 53rd Chief Justice of India. From 22 September 2025, GST was simplified to two main rates, 5 per cent and 18 per cent, with a special 40 per cent rate for sin and luxury goods. From 21 November 2025, the four Labour Codes came into force, replacing 29 older labour laws. Census 2027, India's first digital census, began its first phase (houselisting and housing census) between April and September 2026, with self-enumeration online; the population count is in February 2027 and will include caste data.",
+            "example": "GST 2.0 = '5 and 18' from Navratri day, 22 September 2025."
+          },
+          {
+            "title": "Science and space (2025)",
+            "body": "On 25 June 2025, Group Captain Shubhanshu Shukla flew on the Axiom-4 mission (as pilot) and became the first Indian astronaut to visit the International Space Station; the crew returned with a splashdown on 15 July 2025. On 30 July 2025, NISAR — the NASA-ISRO Synthetic Aperture Radar satellite for watching Earth — was launched on GSLV-F16 from Sriharikota.",
+            "example": "Rakesh Sharma (1984) = first Indian in space; Shubhanshu Shukla (2025) = first Indian on the ISS."
+          },
+          {
+            "title": "Sports and awards (2025–2026)",
+            "body": "On 28 July 2025, Divya Deshmukh (19) won the FIDE Women's World Cup in Batumi, beating Koneru Humpy, and became a Grandmaster. On 2 November 2025, India's women won their first ODI World Cup, beating South Africa by 52 runs in Navi Mumbai. On 26 November 2025, Ahmedabad was awarded the 2030 Commonwealth Games. On 8 March 2026, India beat New Zealand by 96 runs in Ahmedabad to win the men's T20 World Cup for a record third time. In October 2026, India finished fourth at the Asian Games in Aichi-Nagoya, Japan, with 85 medals (21 gold). Awards: on 14 March 2026 Tamil poet R. Vairamuthu was named for the 60th Jnanpith Award (2025); on 16 September 2026 Kannada actor Anant Nag was named for the Dadasaheb Phalke Award (2024 cycle).",
+            "example": "Women's ODI World Cup → 2 Nov 2025 → first title; Men's T20 World Cup → 8 Mar 2026 → third title."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Date + place + 'first'",
+            "trick": "For every news item write three things: when (month and year), where, and whether it is a 'first'. Exam questions are built from exactly these three.",
+            "example": "Shubhanshu Shukla — June 2025 — ISS — first Indian on the ISS."
+          },
+          {
+            "title": "District chain 2-7-8",
+            "trick": "Ladakh's districts went 2 → 7 → 8. Five new ones in April 2026 (three from Leh: Nubra, Sham, Changthang; two from Kargil: Zanskar, Drass), then Sankoo from Kargil in October 2026.",
+            "example": "Any option saying 'Sankoo was carved from Leh' is wrong — it came from Kargil."
+          },
+          {
+            "title": "Language list 'E-H-U-B-P'",
+            "trick": "English, Hindi, Urdu, Bhoti, Purgi = the five official languages (June 2025). Balti, Shina, Brokskat and Ladakhi are to be promoted but are NOT in the list of five.",
+            "example": "'Which is not an official language of Ladakh?' → Balti."
+          },
+          {
+            "title": "Number pegs for the 2025 rules",
+            "trick": "5 languages, 15 years domicile, 85 per cent reservation cap, one-third seats for women in Hill Councils.",
+            "example": "If an option says '30 years of residence', it is wrong — the rule says 15."
+          },
+          {
+            "title": "Cricket pair",
+            "trick": "Women: ODI World Cup, 2 November 2025, beat South Africa (first title). Men: T20 World Cup, 8 March 2026, beat New Zealand (third title).",
+            "example": "Do not swap the opponents — SA for the women, NZ for the men."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Which / who one-liner",
+            "how_to_spot": "Asks for one name, place or district linked to a recent date.",
+            "approach": "Recall the month-page in your notes; remove options from other years first."
+          },
+          {
+            "name": "Odd one out from a list",
+            "how_to_spot": "'Which of these is NOT …' — official languages, new districts, GI products.",
+            "approach": "Recite the full list from memory (E-H-U-B-P, the five districts) and pick the option that is missing."
+          },
+          {
+            "name": "Number question",
+            "how_to_spot": "Asks 'how many years / per cent / districts / medals'.",
+            "approach": "Use your number pegs (15, 85, one-third, 8, 85 medals). Distractors are usually nearby numbers."
+          },
+          {
+            "name": "Project status",
+            "how_to_spot": "Asks what happened to a project — approved, breakthrough, opened.",
+            "approach": "Know the exact stage and date: Zojila tunnel breakthrough 9 June 2026, not yet opened as of December 2026."
+          }
+        ],
+        "common_mistakes": [
+          "Learning a fact without its date — then mixing up the 2024 approval of Ladakh's new districts with their April 2026 notification.",
+          "Mixing up who replaced whom: the 59th Jnanpith (2024) went to Vinod Kumar Shukla, the 60th (2025) to R. Vairamuthu.",
+          "Thinking a tunnel 'breakthrough' means it is open for traffic.",
+          "Reading many websites and remembering none — stick to one or two reliable sources and your own monthly notes.",
+          "Spending time on political quarrels or opinion pieces; exams ask neutral facts."
+        ],
+        "speed_tips": [
+          "Current affairs questions are recall questions — answer in 15–20 seconds or skip; do not burn time guessing.",
+          "Eliminate options from the wrong year first; often two options can be removed on date alone.",
+          "Since 0.25 marks are cut for a wrong answer, guess only if you can remove two options."
+        ],
+        "remember": [
+          "All facts in this topic are as of December 2026; keep adding new months until your exam.",
+          "27 April 2026: five new districts — Ladakh now had seven. 16 October 2026: Sankoo became the eighth district (from Kargil).",
+          "3 June 2025: five official languages (English, Hindi, Urdu, Bhoti, Purgi); 15-year domicile; 85 per cent reservation cap; one-third Hill Council seats for women.",
+          "9 June 2026: Zojila tunnel final breakthrough. June 2026: eight Ladakhi crafts got GI tags.",
+          "Shubhanshu Shukla (Axiom-4, June–July 2025): first Indian on the ISS. NISAR launched on GSLV-F16 on 30 July 2025.",
+          "GST two main rates 5 and 18 per cent from 22 September 2025; four Labour Codes from 21 November 2025.",
+          "India won the Women's ODI World Cup (2 Nov 2025) and the men's T20 World Cup (8 Mar 2026); Ahmedabad will host the 2030 Commonwealth Games."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "On 2 November 2025, India's women won their first ODI World Cup. Which team did they beat in the final?",
+          "steps": [
+            "The final was played on 2 November 2025 at Navi Mumbai.",
+            "India scored 298/7 and bowled out South Africa for 246, winning by 52 runs.",
+            "Do not mix it up with the men's T20 World Cup final of 8 March 2026, where India beat New Zealand."
+          ],
+          "answer": "South Africa",
+          "options": [
+            "Australia",
+            "England",
+            "New Zealand",
+            "South Africa"
+          ],
+          "correct": "D",
+          "shortcut": "Women — SA (Nov 2025); Men — NZ (Mar 2026).",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Who took oath as the 15th Vice President of India on 12 September 2025?",
+          "steps": [
+            "Jagdeep Dhankhar resigned as Vice President in July 2025, so an election was held.",
+            "On 12 September 2025, President Droupadi Murmu gave the oath to C. P. Radhakrishnan, earlier Governor of Maharashtra.",
+            "The Vice President is also Chairman of the Rajya Sabha; his term runs to 2030."
+          ],
+          "answer": "CP Radhakrishnan",
+          "options": [
+            "Jagdeep Dhankhar",
+            "CP Radhakrishnan",
+            "M. Venkaiah Naidu",
+            "Om Birla"
+          ],
+          "correct": "B",
+          "shortcut": "Dhankhar (14th) → Radhakrishnan (15th).",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Census 2027 is India's first digital census. When was its first phase (houselisting and housing census) carried out?",
+          "steps": [
+            "The census has two phases.",
+            "Phase 1, houselisting and housing census, ran between April and September 2026 (each state chose a 30-day window), with an online self-enumeration option first.",
+            "Phase 2, the population count, is set for February 2027 and will include caste data."
+          ],
+          "answer": "Between April and September 2026",
+          "options": [
+            "Between April and September 2026",
+            "In February 2027",
+            "Between October and December 2025",
+            "In March 2021"
+          ],
+          "correct": "A",
+          "shortcut": "Houses first (2026), people next (Feb 2027).",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "On 14 March 2026, the Bharatiya Jnanpith named the winner of the 60th Jnanpith Award (for 2025). Who was it?",
+          "steps": [
+            "The 59th Jnanpith (2024) went to Hindi writer Vinod Kumar Shukla — a common slip is to pick him.",
+            "The 60th Jnanpith (2025), announced on 14 March 2026, went to Tamil poet and lyricist R. Vairamuthu.",
+            "Anant Nag received the Dadasaheb Phalke Award (cinema), not the Jnanpith (literature)."
+          ],
+          "answer": "R. Vairamuthu",
+          "options": [
+            "Vinod Kumar Shukla",
+            "Gulzar",
+            "R. Vairamuthu",
+            "Anant Nag"
+          ],
+          "correct": "C",
+          "shortcut": "Jnanpith = literature; Phalke = cinema.",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-current-affairs-01",
+          "prompt": "In October 2026, which place was notified as the eighth district of Ladakh?",
+          "options": [
+            "Sankoo",
+            "Drass",
+            "Nubra",
+            "Zanskar"
+          ],
+          "answer": "A",
+          "explanation": "On 16 October 2026 the Ladakh administration notified Sankoo as the eighth district, carved out of Kargil. Drass, Nubra and Zanskar were among the five districts created in April 2026. (Source: newsonair.gov.in, 16 Oct 2026)",
+          "steps": [
+            "Five new districts came in April 2026 (Nubra, Sham, Changthang, Zanskar, Drass).",
+            "The eighth one, in October 2026, was Sankoo."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-current-affairs-02",
+          "prompt": "On 8 March 2026, India won the men's T20 World Cup for a record third time. Whom did India beat in the final?",
+          "options": [
+            "Australia",
+            "South Africa",
+            "New Zealand",
+            "England"
+          ],
+          "answer": "C",
+          "explanation": "India beat New Zealand by 96 runs in the final at Ahmedabad on 8 March 2026, becoming the first team to win three T20 World Cups and the first to defend the title. (Source: newsonair.gov.in, 8 Mar 2026)",
+          "steps": [
+            "Men's T20 final, March 2026 → New Zealand.",
+            "South Africa was the opponent in the women's ODI final of November 2025."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-current-affairs-03",
+          "prompt": "Which Indian flew on the Axiom-4 mission in June 2025 and became the first Indian astronaut to visit the International Space Station?",
+          "options": [
+            "Rakesh Sharma",
+            "Shubhanshu Shukla",
+            "Prasanth Balakrishnan Nair",
+            "Sunita Williams"
+          ],
+          "answer": "B",
+          "explanation": "Group Captain Shubhanshu Shukla, an ISRO Gaganyatri, was pilot of Axiom-4, which launched on 25 June 2025; he returned with the crew on 15 July 2025. Rakesh Sharma (1984) was the first Indian in space but never went to the ISS. (Source: isro.gov.in, July 2025)",
+          "steps": [
+            "Rakesh Sharma = first Indian in space (1984).",
+            "Shubhanshu Shukla = first Indian on the ISS (2025)."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-current-affairs-04",
+          "prompt": "Which Indian city was awarded the 2030 Commonwealth Games on 26 November 2025?",
+          "options": [
+            "New Delhi",
+            "Mumbai",
+            "Hyderabad",
+            "Ahmedabad"
+          ],
+          "answer": "D",
+          "explanation": "The Commonwealth Sport General Assembly in Glasgow awarded the centenary 2030 Games to Ahmedabad (Amdavad) on 26 November 2025. New Delhi hosted the Games in 2010. (Source: newsonair.gov.in, 26 Nov 2025)",
+          "steps": [
+            "2010 → New Delhi; 2030 (centenary) → Ahmedabad."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-current-affairs-05",
+          "prompt": "The Zojila tunnel achieved its final breakthrough on 9 June 2026. It is meant to give all-weather road connectivity between Kashmir and which region?",
+          "options": [
+            "Ladakh",
+            "Himachal Pradesh",
+            "Sikkim",
+            "Uttarakhand"
+          ],
+          "answer": "A",
+          "explanation": "The Zojila tunnel crosses the Zoji La pass on the Srinagar–Leh road and will give all-weather connectivity between Kashmir and Ladakh. The breakthrough on 9 June 2026 means digging is through; as of December 2026 it is not yet open to traffic. (Source: newsonair.gov.in, 9 Jun 2026)",
+          "steps": [
+            "Zoji La is on the Srinagar–Kargil–Leh road.",
+            "So the tunnel links Kashmir and Ladakh."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-current-affairs-06",
+          "prompt": "The Ladakh Official Languages Regulation, 2025 (June 2025) named five official languages. Which of the following is NOT one of them?",
+          "options": [
+            "Bhoti",
+            "Purgi",
+            "Balti",
+            "Urdu"
+          ],
+          "answer": "C",
+          "explanation": "The five official languages are English, Hindi, Urdu, Bhoti and Purgi. Balti, Shina, Brokskat and Ladakhi are to get special promotion but are not in the list of five. (Source: newsonair.gov.in, 4 Jun 2025)",
+          "steps": [
+            "Recite E-H-U-B-P: English, Hindi, Urdu, Bhoti, Purgi.",
+            "Balti is missing from that list."
+          ],
+          "difficulty": "medium",
+          "shortcut": "E-H-U-B-P."
+        },
+        {
+          "id": "lsb-current-affairs-07",
+          "prompt": "Under the domicile rules notified for Ladakh on 3 June 2025, a person from outside must have lived in Ladakh continuously for how many years (counted from 31 October 2019) to get domicile for government jobs?",
+          "options": [
+            "15 years",
+            "7 years",
+            "10 years",
+            "30 years"
+          ],
+          "answer": "A",
+          "explanation": "The rule asks for 15 years of residence from 31 October 2019, or 7 years of study in Ladakh with the Class 10 or 12 exam taken there. 10 years applies to central government staff who served in Ladakh (for their children). (Source: theprint.in, 3 Jun 2025)",
+          "steps": [
+            "15 years residence is the main route.",
+            "7 years is the study route; 10 years is for children of central staff — both are traps."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-current-affairs-08",
+          "prompt": "When five new districts of Ladakh were notified in April 2026, which town became the headquarters of Zanskar district?",
+          "options": [
+            "Diskit",
+            "Padum",
+            "Khaltse",
+            "Nyoma"
+          ],
+          "answer": "B",
+          "explanation": "Zanskar district has its headquarters at Padum. Diskit is the headquarters of Nubra, Khaltse of Sham and Nyoma of Changthang. (Source: ladakh.gov.in, 27 Apr 2026)",
+          "steps": [
+            "Pair each district with its town: Nubra–Diskit, Sham–Khaltse, Changthang–Nyoma, Zanskar–Padum, Drass–Drass-Ranbirpura."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-current-affairs-09",
+          "prompt": "From 22 September 2025, the GST system was simplified. What are its two main tax rates now?",
+          "options": [
+            "12 per cent and 28 per cent",
+            "5 per cent and 12 per cent",
+            "18 per cent and 28 per cent",
+            "5 per cent and 18 per cent"
+          ],
+          "answer": "D",
+          "explanation": "The 56th GST Council meeting (3 September 2025) replaced the four slabs (5, 12, 18, 28 per cent) with two main rates, 5 and 18 per cent, plus a special 40 per cent rate for sin and luxury goods, effective 22 September 2025. (Source: pib.gov.in, Sep 2025)",
+          "steps": [
+            "Old slabs: 5, 12, 18, 28.",
+            "12 and 28 were removed; 5 and 18 remain."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-current-affairs-10",
+          "prompt": "The four Labour Codes came into force on 21 November 2025. How many existing labour laws did they bring together and replace?",
+          "options": [
+            "12",
+            "15",
+            "29",
+            "44"
+          ],
+          "answer": "C",
+          "explanation": "The Ministry of Labour and Employment said the Code on Wages, the Industrial Relations Code, the Code on Social Security and the Occupational Safety, Health and Working Conditions Code rationalised 29 existing labour laws. (Source: pib.gov.in, 21 Nov 2025)",
+          "steps": [
+            "4 codes ← 29 old laws."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-current-affairs-11",
+          "prompt": "At the Khelo India Winter Games 2026 in Leh, which team won the men's ice hockey gold on 26 January 2026?",
+          "options": [
+            "ITBP",
+            "Indian Army",
+            "Ladakh",
+            "Chandigarh"
+          ],
+          "answer": "B",
+          "explanation": "The Indian Army beat Chandigarh 3–2 in the final to keep its title; Ladakh took bronze. ITBP won the women's gold by beating Ladakh. Haryana topped the overall Leh leg, with Ladakh second. (Source: greaterkashmir.com, 27 Jan 2026)",
+          "steps": [
+            "Men's gold → Army (beat Chandigarh).",
+            "Women's gold → ITBP (beat Ladakh)."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-current-affairs-12",
+          "prompt": "In June 2026, how many traditional Ladakhi handicraft products together received Geographical Indication (GI) tags?",
+          "options": [
+            "8",
+            "4",
+            "6",
+            "10"
+          ],
+          "answer": "A",
+          "explanation": "The Ladakh administration announced on 18–19 June 2026 that eight products got GI tags: Ladakh Challi Textiles, Ladakh Thigma, Ladakh Painting, Pabu of Ladakh, Ladakh Nambu Textile, Ladakh Pashmina Textile, Ladakh Chilling Metal Work and Ladakh Likir Pottery. (Source: ladakh.gov.in, 19 Jun 2026)",
+          "steps": [
+            "Eight crafts in one go — remember 'eight crafts, eighth district' for 2026."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-current-affairs-13",
+          "prompt": "NISAR, the joint NASA-ISRO Earth-observation radar satellite, was launched on 30 July 2025 from Sriharikota on which rocket?",
+          "options": [
+            "PSLV-C61",
+            "LVM3-M5",
+            "SSLV-D3",
+            "GSLV-F16"
+          ],
+          "answer": "D",
+          "explanation": "NISAR lifted off on GSLV-F16 on 30 July 2025 from Satish Dhawan Space Centre, Sriharikota. It was the first time a GSLV placed a satellite in a Sun-synchronous polar orbit. (Source: pib.gov.in, 30 Jul 2025)",
+          "steps": [
+            "NISAR → GSLV-F16 (the 'F16' flight)."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-current-affairs-14",
+          "prompt": "At the Asian Games 2026 held in Aichi-Nagoya, Japan (closing in October 2026), what was India's position in the medal table?",
+          "options": [
+            "Second",
+            "Third",
+            "Fourth",
+            "Fifth"
+          ],
+          "answer": "C",
+          "explanation": "India finished fourth with 85 medals (21 gold, 27 silver, 37 bronze), edging Uzbekistan on silver count; China topped the table. (Source: ddnews.gov.in, Oct 2026)",
+          "steps": [
+            "85 medals, 21 gold → fourth place."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-current-affairs-15",
+          "prompt": "On 4 December 2026, polling was held across Ladakh for how many Autonomous Hill Development Councils?",
+          "options": [
+            "2",
+            "5",
+            "7",
+            "8"
+          ],
+          "answer": "D",
+          "explanation": "With eight districts, Ladakh now has eight Hill Development Councils (Leh and Kargil plus six new ones), and polling for all eight was held on 4 December 2026 at more than 1,380 polling stations. (Source: newsonair.gov.in, 4 Dec 2026)",
+          "steps": [
+            "Districts went 2 → 7 → 8 in 2026.",
+            "One council per district → 8 councils."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

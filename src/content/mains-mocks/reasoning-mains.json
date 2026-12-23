@@ -1,0 +1,3343 @@
+{
+  "section": "reasoning-mains",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "mains-m1-rea-01",
+          "passage": "Eight persons — J, K, L, M, N, O, R and S — live in a four-storey building. The ground floor is numbered 1 and the top floor is numbered 4. Each floor has two flats: Flat A on the west side and Flat B on the east side. Flat A of each floor is exactly above Flat A of the floor below it, and the same is true for Flat B. One person lives in each flat, and each person has a different profession: Doctor, Lawyer, Pilot, Banker, Chef, Singer, Painter and Teacher. ('Directly above/below' means in the same type of flat, on the floor just above/below.)\n• J lives in Flat B. N and K both live in Flat A, and N lives on a floor below K.\n• L lives on floor 1. O does not live on the top floor.\n• Only one floor is between the floors of K and J.\n• The Banker lives in Flat B on an odd-numbered floor, and on a floor above S's floor.\n• J lives directly above the Banker.\n• The Pilot lives on the same floor as J, but J is not the Pilot.\n• R lives directly below the Pilot.\n• The Lawyer lives in Flat A, directly below the Singer. L lives on the same floor as the Lawyer.\n• The Teacher lives in Flat B, directly above the Painter.\n• J is not the Doctor.",
+          "prompt": "Who lives in Flat A of floor 3?",
+          "options": [
+            "R",
+            "O",
+            "K",
+            "M",
+            "S"
+          ],
+          "answer": "A",
+          "explanation": "Final table — Floor 4: M (Pilot), J (Chef); Floor 3: R (Doctor), O (Banker); Floor 2: K (Singer), S (Teacher); Floor 1: N (Lawyer), L (Painter). (Flat A listed first.) Flat A of floor 3 belongs to R.",
+          "steps": [
+            "Banker is in Flat B on floor 1 or 3, and J is directly above. Banker is above S, so Banker ≠ floor 1 → Banker = 3B, J = 4B.",
+            "Pilot is on floor 4 but is not J → Pilot = 4A, and R (directly below) = 3A.",
+            "One floor between K and J → K on floor 2 → 2A. N below K in Flat A → 1A. L on floor 1 → 1B.",
+            "M, O, S fill 2B, 3B, 4A. S is below the Banker → S = 2B. O not on top → O = 3B (Banker), M = 4A (Pilot).",
+            "Lawyer (Flat A) is on L's floor → N = Lawyer, K = Singer. Teacher directly above Painter in Flat B → S Teacher, L Painter. J is not Doctor → J Chef, R Doctor."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved building",
+            "headers": [
+              "Floor",
+              "Flat A (west)",
+              "Flat B (east)"
+            ],
+            "rows": [
+              [
+                "4",
+                "M – Pilot",
+                "J – Chef"
+              ],
+              [
+                "3",
+                "R – Doctor",
+                "O – Banker"
+              ],
+              [
+                "2",
+                "K – Singer",
+                "S – Teacher"
+              ],
+              [
+                "1",
+                "N – Lawyer",
+                "L – Painter"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-02",
+          "passage": "Eight persons — J, K, L, M, N, O, R and S — live in a four-storey building. The ground floor is numbered 1 and the top floor is numbered 4. Each floor has two flats: Flat A on the west side and Flat B on the east side. Flat A of each floor is exactly above Flat A of the floor below it, and the same is true for Flat B. One person lives in each flat, and each person has a different profession: Doctor, Lawyer, Pilot, Banker, Chef, Singer, Painter and Teacher. ('Directly above/below' means in the same type of flat, on the floor just above/below.)\n• J lives in Flat B. N and K both live in Flat A, and N lives on a floor below K.\n• L lives on floor 1. O does not live on the top floor.\n• Only one floor is between the floors of K and J.\n• The Banker lives in Flat B on an odd-numbered floor, and on a floor above S's floor.\n• J lives directly above the Banker.\n• The Pilot lives on the same floor as J, but J is not the Pilot.\n• R lives directly below the Pilot.\n• The Lawyer lives in Flat A, directly below the Singer. L lives on the same floor as the Lawyer.\n• The Teacher lives in Flat B, directly above the Painter.\n• J is not the Doctor.",
+          "prompt": "What is the profession of S?",
+          "options": [
+            "Painter",
+            "Singer",
+            "Teacher",
+            "Banker",
+            "Doctor"
+          ],
+          "answer": "C",
+          "explanation": "Final table — Floor 4: M (Pilot), J (Chef); Floor 3: R (Doctor), O (Banker); Floor 2: K (Singer), S (Teacher); Floor 1: N (Lawyer), L (Painter). (Flat A listed first.) S lives in Flat B of floor 2 and is the Teacher.",
+          "steps": [
+            "S = 2B (below the Banker on 3B; 4A goes to M).",
+            "Teacher (Flat B) is directly above the Painter: only 2B over 1B is free.",
+            "So S is the Teacher and L the Painter."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved building",
+            "headers": [
+              "Floor",
+              "Flat A (west)",
+              "Flat B (east)"
+            ],
+            "rows": [
+              [
+                "4",
+                "M – Pilot",
+                "J – Chef"
+              ],
+              [
+                "3",
+                "R – Doctor",
+                "O – Banker"
+              ],
+              [
+                "2",
+                "K – Singer",
+                "S – Teacher"
+              ],
+              [
+                "1",
+                "N – Lawyer",
+                "L – Painter"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-03",
+          "passage": "Eight persons — J, K, L, M, N, O, R and S — live in a four-storey building. The ground floor is numbered 1 and the top floor is numbered 4. Each floor has two flats: Flat A on the west side and Flat B on the east side. Flat A of each floor is exactly above Flat A of the floor below it, and the same is true for Flat B. One person lives in each flat, and each person has a different profession: Doctor, Lawyer, Pilot, Banker, Chef, Singer, Painter and Teacher. ('Directly above/below' means in the same type of flat, on the floor just above/below.)\n• J lives in Flat B. N and K both live in Flat A, and N lives on a floor below K.\n• L lives on floor 1. O does not live on the top floor.\n• Only one floor is between the floors of K and J.\n• The Banker lives in Flat B on an odd-numbered floor, and on a floor above S's floor.\n• J lives directly above the Banker.\n• The Pilot lives on the same floor as J, but J is not the Pilot.\n• R lives directly below the Pilot.\n• The Lawyer lives in Flat A, directly below the Singer. L lives on the same floor as the Lawyer.\n• The Teacher lives in Flat B, directly above the Painter.\n• J is not the Doctor.",
+          "prompt": "Who lives directly below the Chef?",
+          "options": [
+            "O",
+            "R",
+            "S",
+            "M",
+            "K"
+          ],
+          "answer": "A",
+          "explanation": "Final table — Floor 4: M (Pilot), J (Chef); Floor 3: R (Doctor), O (Banker); Floor 2: K (Singer), S (Teacher); Floor 1: N (Lawyer), L (Painter). (Flat A listed first.) The Chef is J in Flat B of floor 4. Directly below is Flat B of floor 3 — O.",
+          "steps": [
+            "J is not the Doctor → J is the Chef (4B).",
+            "Directly below 4B is 3B → O."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved building",
+            "headers": [
+              "Floor",
+              "Flat A (west)",
+              "Flat B (east)"
+            ],
+            "rows": [
+              [
+                "4",
+                "M – Pilot",
+                "J – Chef"
+              ],
+              [
+                "3",
+                "R – Doctor",
+                "O – Banker"
+              ],
+              [
+                "2",
+                "K – Singer",
+                "S – Teacher"
+              ],
+              [
+                "1",
+                "N – Lawyer",
+                "L – Painter"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-04",
+          "passage": "Eight persons — J, K, L, M, N, O, R and S — live in a four-storey building. The ground floor is numbered 1 and the top floor is numbered 4. Each floor has two flats: Flat A on the west side and Flat B on the east side. Flat A of each floor is exactly above Flat A of the floor below it, and the same is true for Flat B. One person lives in each flat, and each person has a different profession: Doctor, Lawyer, Pilot, Banker, Chef, Singer, Painter and Teacher. ('Directly above/below' means in the same type of flat, on the floor just above/below.)\n• J lives in Flat B. N and K both live in Flat A, and N lives on a floor below K.\n• L lives on floor 1. O does not live on the top floor.\n• Only one floor is between the floors of K and J.\n• The Banker lives in Flat B on an odd-numbered floor, and on a floor above S's floor.\n• J lives directly above the Banker.\n• The Pilot lives on the same floor as J, but J is not the Pilot.\n• R lives directly below the Pilot.\n• The Lawyer lives in Flat A, directly below the Singer. L lives on the same floor as the Lawyer.\n• The Teacher lives in Flat B, directly above the Painter.\n• J is not the Doctor.",
+          "prompt": "How many persons live on the floors below the floor of the Doctor?",
+          "options": [
+            "Two",
+            "Three",
+            "Five",
+            "Four",
+            "Six"
+          ],
+          "answer": "D",
+          "explanation": "Final table — Floor 4: M (Pilot), J (Chef); Floor 3: R (Doctor), O (Banker); Floor 2: K (Singer), S (Teacher); Floor 1: N (Lawyer), L (Painter). (Flat A listed first.) The Doctor (R) is on floor 3. Floors 1 and 2 have two persons each → four persons.",
+          "steps": [
+            "Doctor = R on floor 3.",
+            "Floors below: 1 and 2, two flats each.",
+            "Total = 4."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved building",
+            "headers": [
+              "Floor",
+              "Flat A (west)",
+              "Flat B (east)"
+            ],
+            "rows": [
+              [
+                "4",
+                "M – Pilot",
+                "J – Chef"
+              ],
+              [
+                "3",
+                "R – Doctor",
+                "O – Banker"
+              ],
+              [
+                "2",
+                "K – Singer",
+                "S – Teacher"
+              ],
+              [
+                "1",
+                "N – Lawyer",
+                "L – Painter"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-05",
+          "passage": "Eight persons — J, K, L, M, N, O, R and S — live in a four-storey building. The ground floor is numbered 1 and the top floor is numbered 4. Each floor has two flats: Flat A on the west side and Flat B on the east side. Flat A of each floor is exactly above Flat A of the floor below it, and the same is true for Flat B. One person lives in each flat, and each person has a different profession: Doctor, Lawyer, Pilot, Banker, Chef, Singer, Painter and Teacher. ('Directly above/below' means in the same type of flat, on the floor just above/below.)\n• J lives in Flat B. N and K both live in Flat A, and N lives on a floor below K.\n• L lives on floor 1. O does not live on the top floor.\n• Only one floor is between the floors of K and J.\n• The Banker lives in Flat B on an odd-numbered floor, and on a floor above S's floor.\n• J lives directly above the Banker.\n• The Pilot lives on the same floor as J, but J is not the Pilot.\n• R lives directly below the Pilot.\n• The Lawyer lives in Flat A, directly below the Singer. L lives on the same floor as the Lawyer.\n• The Teacher lives in Flat B, directly above the Painter.\n• J is not the Doctor.",
+          "prompt": "Which of the following combinations is correct?",
+          "options": [
+            "Floor 4 – Flat A – J – Pilot",
+            "Floor 1 – Flat B – N – Painter",
+            "Floor 2 – Flat A – K – Singer",
+            "Floor 3 – Flat B – R – Banker",
+            "Floor 2 – Flat B – S – Lawyer"
+          ],
+          "answer": "C",
+          "explanation": "Final table — Floor 4: M (Pilot), J (Chef); Floor 3: R (Doctor), O (Banker); Floor 2: K (Singer), S (Teacher); Floor 1: N (Lawyer), L (Painter). (Flat A listed first.) Only 'Floor 2 – Flat A – K – Singer' matches the table.",
+          "steps": [
+            "4A is M (Pilot), not J.",
+            "1B is L, not N; 3B is O, not R; S is the Teacher, not the Lawyer.",
+            "2A = K, the Singer ✓."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved building",
+            "headers": [
+              "Floor",
+              "Flat A (west)",
+              "Flat B (east)"
+            ],
+            "rows": [
+              [
+                "4",
+                "M – Pilot",
+                "J – Chef"
+              ],
+              [
+                "3",
+                "R – Doctor",
+                "O – Banker"
+              ],
+              [
+                "2",
+                "K – Singer",
+                "S – Teacher"
+              ],
+              [
+                "1",
+                "N – Lawyer",
+                "L – Painter"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-06",
+          "passage": "Seven boxes — P, Q, R, S, T, U and V — are kept one above another in a single stack. The bottom position is numbered 1 and the top position is numbered 7. Each box has a different colour — Red, Blue, Green, Yellow, White, Black and Orange — and a different weight — 10, 15, 20, 25, 30, 35 and 40 kg.\n• Only two boxes are kept between P and R, and R is below P.\n• U is kept immediately above R. S is kept immediately below P.\n• The Green box is kept immediately above U.\n• Q and T are kept next to each other. V is not at the top.\n• P is the Orange box. The Red box is kept immediately above or immediately below the Orange box.\n• The Black box is at the top. The White box is kept immediately above the Red box. T is not White.\n• R is not Yellow. The Yellow box weighs 30 kg and the Orange box weighs 35 kg.\n• The heaviest box is kept immediately above the lightest box, but the heaviest box is not at the top.\n• The total weight of the top box and the bottom box is 45 kg.\n• The Blue box is lighter than the box at the top.",
+          "prompt": "Which box is kept immediately below the White box?",
+          "options": [
+            "P",
+            "T",
+            "S",
+            "V",
+            "U"
+          ],
+          "answer": "D",
+          "explanation": "Final stack (7 → 1): T Black 25 kg, Q White 40 kg, V Red 10 kg, P Orange 35 kg, S Green 15 kg, U Yellow 30 kg, R Blue 20 kg. White is Q at 6; position 5 is V.",
+          "steps": [
+            "Black is at the top, so P (Orange) is not 7. Red next to P with White just above Red: Red cannot be below P (White would land on P) → Red = P+1, White = P+2.",
+            "R is 3 below P, U = R+1, S = P−1 → only P = 4 works: R 1, U 2, S 3, P 4, Red 5, White 6, Black 7. Green above U → S Green.",
+            "Q and T must be adjacent among 5, 6, 7 and V is not on top → V = 5 (Red). T is not White → T 7 (Black), Q 6 (White). R not Yellow → R Blue, U Yellow.",
+            "Heaviest just above lightest and not on top: only positions 6 over 5 are both free → Q 40, V 10.",
+            "Top + bottom = 45 from {15, 20, 25} → 20 and 25. Blue (R, bottom) is lighter than the top → R 20, T 25, S 15."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top → bottom)",
+            "headers": [
+              "Position",
+              "Box",
+              "Colour",
+              "Weight"
+            ],
+            "rows": [
+              [
+                "7",
+                "T",
+                "Black",
+                "25 kg"
+              ],
+              [
+                "6",
+                "Q",
+                "White",
+                "40 kg"
+              ],
+              [
+                "5",
+                "V",
+                "Red",
+                "10 kg"
+              ],
+              [
+                "4",
+                "P",
+                "Orange",
+                "35 kg"
+              ],
+              [
+                "3",
+                "S",
+                "Green",
+                "15 kg"
+              ],
+              [
+                "2",
+                "U",
+                "Yellow",
+                "30 kg"
+              ],
+              [
+                "1",
+                "R",
+                "Blue",
+                "20 kg"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-07",
+          "passage": "Seven boxes — P, Q, R, S, T, U and V — are kept one above another in a single stack. The bottom position is numbered 1 and the top position is numbered 7. Each box has a different colour — Red, Blue, Green, Yellow, White, Black and Orange — and a different weight — 10, 15, 20, 25, 30, 35 and 40 kg.\n• Only two boxes are kept between P and R, and R is below P.\n• U is kept immediately above R. S is kept immediately below P.\n• The Green box is kept immediately above U.\n• Q and T are kept next to each other. V is not at the top.\n• P is the Orange box. The Red box is kept immediately above or immediately below the Orange box.\n• The Black box is at the top. The White box is kept immediately above the Red box. T is not White.\n• R is not Yellow. The Yellow box weighs 30 kg and the Orange box weighs 35 kg.\n• The heaviest box is kept immediately above the lightest box, but the heaviest box is not at the top.\n• The total weight of the top box and the bottom box is 45 kg.\n• The Blue box is lighter than the box at the top.",
+          "prompt": "What is the weight of box T?",
+          "options": [
+            "20 kg",
+            "25 kg",
+            "15 kg",
+            "40 kg",
+            "10 kg"
+          ],
+          "answer": "B",
+          "explanation": "Final stack (7 → 1): T Black 25 kg, Q White 40 kg, V Red 10 kg, P Orange 35 kg, S Green 15 kg, U Yellow 30 kg, R Blue 20 kg. T is at the top and weighs 25 kg.",
+          "steps": [
+            "Top + bottom = 45 kg → 20 and 25.",
+            "Blue (R, bottom) is lighter than the top box → R 20 kg.",
+            "T (top) = 25 kg."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top → bottom)",
+            "headers": [
+              "Position",
+              "Box",
+              "Colour",
+              "Weight"
+            ],
+            "rows": [
+              [
+                "7",
+                "T",
+                "Black",
+                "25 kg"
+              ],
+              [
+                "6",
+                "Q",
+                "White",
+                "40 kg"
+              ],
+              [
+                "5",
+                "V",
+                "Red",
+                "10 kg"
+              ],
+              [
+                "4",
+                "P",
+                "Orange",
+                "35 kg"
+              ],
+              [
+                "3",
+                "S",
+                "Green",
+                "15 kg"
+              ],
+              [
+                "2",
+                "U",
+                "Yellow",
+                "30 kg"
+              ],
+              [
+                "1",
+                "R",
+                "Blue",
+                "20 kg"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-08",
+          "passage": "Seven boxes — P, Q, R, S, T, U and V — are kept one above another in a single stack. The bottom position is numbered 1 and the top position is numbered 7. Each box has a different colour — Red, Blue, Green, Yellow, White, Black and Orange — and a different weight — 10, 15, 20, 25, 30, 35 and 40 kg.\n• Only two boxes are kept between P and R, and R is below P.\n• U is kept immediately above R. S is kept immediately below P.\n• The Green box is kept immediately above U.\n• Q and T are kept next to each other. V is not at the top.\n• P is the Orange box. The Red box is kept immediately above or immediately below the Orange box.\n• The Black box is at the top. The White box is kept immediately above the Red box. T is not White.\n• R is not Yellow. The Yellow box weighs 30 kg and the Orange box weighs 35 kg.\n• The heaviest box is kept immediately above the lightest box, but the heaviest box is not at the top.\n• The total weight of the top box and the bottom box is 45 kg.\n• The Blue box is lighter than the box at the top.",
+          "prompt": "How many boxes are kept between the Green box and the heaviest box?",
+          "options": [
+            "One",
+            "Three",
+            "Two",
+            "None",
+            "Four"
+          ],
+          "answer": "C",
+          "explanation": "Final stack (7 → 1): T Black 25 kg, Q White 40 kg, V Red 10 kg, P Orange 35 kg, S Green 15 kg, U Yellow 30 kg, R Blue 20 kg. Green (S) is at 3 and the heaviest (Q, 40 kg) at 6. Positions 4 and 5 lie between → two boxes.",
+          "steps": [
+            "Green = S = position 3.",
+            "Heaviest = Q = position 6.",
+            "Between: P and V → 2."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top → bottom)",
+            "headers": [
+              "Position",
+              "Box",
+              "Colour",
+              "Weight"
+            ],
+            "rows": [
+              [
+                "7",
+                "T",
+                "Black",
+                "25 kg"
+              ],
+              [
+                "6",
+                "Q",
+                "White",
+                "40 kg"
+              ],
+              [
+                "5",
+                "V",
+                "Red",
+                "10 kg"
+              ],
+              [
+                "4",
+                "P",
+                "Orange",
+                "35 kg"
+              ],
+              [
+                "3",
+                "S",
+                "Green",
+                "15 kg"
+              ],
+              [
+                "2",
+                "U",
+                "Yellow",
+                "30 kg"
+              ],
+              [
+                "1",
+                "R",
+                "Blue",
+                "20 kg"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-09",
+          "passage": "Seven boxes — P, Q, R, S, T, U and V — are kept one above another in a single stack. The bottom position is numbered 1 and the top position is numbered 7. Each box has a different colour — Red, Blue, Green, Yellow, White, Black and Orange — and a different weight — 10, 15, 20, 25, 30, 35 and 40 kg.\n• Only two boxes are kept between P and R, and R is below P.\n• U is kept immediately above R. S is kept immediately below P.\n• The Green box is kept immediately above U.\n• Q and T are kept next to each other. V is not at the top.\n• P is the Orange box. The Red box is kept immediately above or immediately below the Orange box.\n• The Black box is at the top. The White box is kept immediately above the Red box. T is not White.\n• R is not Yellow. The Yellow box weighs 30 kg and the Orange box weighs 35 kg.\n• The heaviest box is kept immediately above the lightest box, but the heaviest box is not at the top.\n• The total weight of the top box and the bottom box is 45 kg.\n• The Blue box is lighter than the box at the top.",
+          "prompt": "What is the total weight of all the boxes kept above P?",
+          "options": [
+            "75 kg",
+            "65 kg",
+            "80 kg",
+            "70 kg",
+            "85 kg"
+          ],
+          "answer": "A",
+          "explanation": "Final stack (7 → 1): T Black 25 kg, Q White 40 kg, V Red 10 kg, P Orange 35 kg, S Green 15 kg, U Yellow 30 kg, R Blue 20 kg. Above P: V 10 + Q 40 + T 25 = 75 kg.",
+          "steps": [
+            "Boxes above P (position 4): V, Q, T.",
+            "Weights: 10 + 40 + 25.",
+            "Total = 75 kg."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top → bottom)",
+            "headers": [
+              "Position",
+              "Box",
+              "Colour",
+              "Weight"
+            ],
+            "rows": [
+              [
+                "7",
+                "T",
+                "Black",
+                "25 kg"
+              ],
+              [
+                "6",
+                "Q",
+                "White",
+                "40 kg"
+              ],
+              [
+                "5",
+                "V",
+                "Red",
+                "10 kg"
+              ],
+              [
+                "4",
+                "P",
+                "Orange",
+                "35 kg"
+              ],
+              [
+                "3",
+                "S",
+                "Green",
+                "15 kg"
+              ],
+              [
+                "2",
+                "U",
+                "Yellow",
+                "30 kg"
+              ],
+              [
+                "1",
+                "R",
+                "Blue",
+                "20 kg"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-10",
+          "passage": "Seven boxes — P, Q, R, S, T, U and V — are kept one above another in a single stack. The bottom position is numbered 1 and the top position is numbered 7. Each box has a different colour — Red, Blue, Green, Yellow, White, Black and Orange — and a different weight — 10, 15, 20, 25, 30, 35 and 40 kg.\n• Only two boxes are kept between P and R, and R is below P.\n• U is kept immediately above R. S is kept immediately below P.\n• The Green box is kept immediately above U.\n• Q and T are kept next to each other. V is not at the top.\n• P is the Orange box. The Red box is kept immediately above or immediately below the Orange box.\n• The Black box is at the top. The White box is kept immediately above the Red box. T is not White.\n• R is not Yellow. The Yellow box weighs 30 kg and the Orange box weighs 35 kg.\n• The heaviest box is kept immediately above the lightest box, but the heaviest box is not at the top.\n• The total weight of the top box and the bottom box is 45 kg.\n• The Blue box is lighter than the box at the top.",
+          "prompt": "Which of the following statements is true?",
+          "options": [
+            "Q is the Black box",
+            "The lightest box is kept immediately below P",
+            "S weighs 20 kg",
+            "The Yellow box is kept immediately below the Green box",
+            "R is kept immediately below the Blue box"
+          ],
+          "answer": "D",
+          "explanation": "Final stack (7 → 1): T Black 25 kg, Q White 40 kg, V Red 10 kg, P Orange 35 kg, S Green 15 kg, U Yellow 30 kg, R Blue 20 kg. Yellow (U, at 2) is just below Green (S, at 3) — true. Q is White, not Black. The lightest box (V) is just ABOVE P, not below. S weighs 15 kg. R itself is the Blue box.",
+          "steps": [
+            "Yellow = U at 2, Green = S at 3 → true.",
+            "Q = White; lightest V is at 5 (above P); S = 15 kg; R is the Blue box → all false."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top → bottom)",
+            "headers": [
+              "Position",
+              "Box",
+              "Colour",
+              "Weight"
+            ],
+            "rows": [
+              [
+                "7",
+                "T",
+                "Black",
+                "25 kg"
+              ],
+              [
+                "6",
+                "Q",
+                "White",
+                "40 kg"
+              ],
+              [
+                "5",
+                "V",
+                "Red",
+                "10 kg"
+              ],
+              [
+                "4",
+                "P",
+                "Orange",
+                "35 kg"
+              ],
+              [
+                "3",
+                "S",
+                "Green",
+                "15 kg"
+              ],
+              [
+                "2",
+                "U",
+                "Yellow",
+                "30 kg"
+              ],
+              [
+                "1",
+                "R",
+                "Blue",
+                "20 kg"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-11",
+          "passage": "Eight persons — A, B, C, D, E, F, G and H — have appointments with a bank manager in four months of the same year — March, June, September and December. In each month, one person has an appointment on the 8th and another on the 19th. Each person is from a different city — Pune, Agra, Delhi, Goa, Leh, Kochi, Surat and Patna.\n• E's appointment is on the 8th of a month that has 30 days.\n• B's appointment is immediately after E's appointment.\n• Only one person has an appointment between A and B.\n• D's appointment is on 19 December.\n• C's appointment is on the 19th of a month, and before H's appointment. H's appointment is not in December.\n• G's appointment is in a month that has 31 days, and after A's appointment. G and F do not have appointments in the same month.\n• B is from Kochi. Only one person has an appointment between the persons from Goa and Kochi, and the person from Goa comes earlier.\n• The person from Pune has an appointment on the 8th of a month, and exactly three persons have appointments between the persons from Pune and Leh, with Leh later.\n• The persons from Surat and Patna have appointments in the same month, and Surat comes first.\n• The person from Delhi has an appointment immediately after the person from Agra. A is not from Agra.",
+          "prompt": "Who has an appointment on 8 June?",
+          "options": [
+            "A",
+            "C",
+            "H",
+            "F",
+            "G"
+          ],
+          "answer": "C",
+          "explanation": "Final schedule: 8 Mar F-Pune, 19 Mar C-Agra, 8 Jun H-Delhi, 19 Jun A-Goa, 8 Sep E-Leh, 19 Sep B-Kochi, 8 Dec G-Surat, 19 Dec D-Patna. H has the appointment on 8 June.",
+          "steps": [
+            "June and September have 30 days → E is on 8 Jun or 8 Sep, and B comes just after E (19th of the same month).",
+            "Case E = 8 Jun, B = 19 Jun: if A = 19 Mar, the only free 19th for C is 19 Sep and H would be pushed into December ✗. If A = 19 Sep, then C = 19 Mar, H = 8 Sep, G = 8 Dec, F = 8 Mar, Goa = 19 Mar — but every way of placing Pune–Leh leaves Agra and Delhi on non-consecutive dates ✗.",
+            "So E = 8 Sep, B = 19 Sep, A = 19 Jun (19 Dec is D). C is on a 19th before H → C = 19 Mar, H = 8 Jun (not December).",
+            "G is in a 31-day month after A → G = 8 Dec. F = 8 Mar.",
+            "Kochi = B (19 Sep) → Goa = A (19 Jun). Pune on an 8th with Leh 4 places later → Pune 8 Mar (F), Leh 8 Sep (E). Surat–Patna in December (G, D); Agra–Delhi = 19 Mar (C), 8 Jun (H)."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved schedule",
+            "headers": [
+              "Date",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "8 March",
+                "F",
+                "Pune"
+              ],
+              [
+                "19 March",
+                "C",
+                "Agra"
+              ],
+              [
+                "8 June",
+                "H",
+                "Delhi"
+              ],
+              [
+                "19 June",
+                "A",
+                "Goa"
+              ],
+              [
+                "8 September",
+                "E",
+                "Leh"
+              ],
+              [
+                "19 September",
+                "B",
+                "Kochi"
+              ],
+              [
+                "8 December",
+                "G",
+                "Surat"
+              ],
+              [
+                "19 December",
+                "D",
+                "Patna"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-12",
+          "passage": "Eight persons — A, B, C, D, E, F, G and H — have appointments with a bank manager in four months of the same year — March, June, September and December. In each month, one person has an appointment on the 8th and another on the 19th. Each person is from a different city — Pune, Agra, Delhi, Goa, Leh, Kochi, Surat and Patna.\n• E's appointment is on the 8th of a month that has 30 days.\n• B's appointment is immediately after E's appointment.\n• Only one person has an appointment between A and B.\n• D's appointment is on 19 December.\n• C's appointment is on the 19th of a month, and before H's appointment. H's appointment is not in December.\n• G's appointment is in a month that has 31 days, and after A's appointment. G and F do not have appointments in the same month.\n• B is from Kochi. Only one person has an appointment between the persons from Goa and Kochi, and the person from Goa comes earlier.\n• The person from Pune has an appointment on the 8th of a month, and exactly three persons have appointments between the persons from Pune and Leh, with Leh later.\n• The persons from Surat and Patna have appointments in the same month, and Surat comes first.\n• The person from Delhi has an appointment immediately after the person from Agra. A is not from Agra.",
+          "prompt": "Which city is G from?",
+          "options": [
+            "Patna",
+            "Pune",
+            "Delhi",
+            "Leh",
+            "Surat"
+          ],
+          "answer": "E",
+          "explanation": "Final schedule: 8 Mar F-Pune, 19 Mar C-Agra, 8 Jun H-Delhi, 19 Jun A-Goa, 8 Sep E-Leh, 19 Sep B-Kochi, 8 Dec G-Surat, 19 Dec D-Patna. G (8 December) and D (19 December) are from Surat and Patna; Surat comes first → G is from Surat.",
+          "steps": [
+            "G = 8 Dec, D = 19 Dec.",
+            "Surat and Patna share a month with Surat first.",
+            "G → Surat."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved schedule",
+            "headers": [
+              "Date",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "8 March",
+                "F",
+                "Pune"
+              ],
+              [
+                "19 March",
+                "C",
+                "Agra"
+              ],
+              [
+                "8 June",
+                "H",
+                "Delhi"
+              ],
+              [
+                "19 June",
+                "A",
+                "Goa"
+              ],
+              [
+                "8 September",
+                "E",
+                "Leh"
+              ],
+              [
+                "19 September",
+                "B",
+                "Kochi"
+              ],
+              [
+                "8 December",
+                "G",
+                "Surat"
+              ],
+              [
+                "19 December",
+                "D",
+                "Patna"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-13",
+          "passage": "Eight persons — A, B, C, D, E, F, G and H — have appointments with a bank manager in four months of the same year — March, June, September and December. In each month, one person has an appointment on the 8th and another on the 19th. Each person is from a different city — Pune, Agra, Delhi, Goa, Leh, Kochi, Surat and Patna.\n• E's appointment is on the 8th of a month that has 30 days.\n• B's appointment is immediately after E's appointment.\n• Only one person has an appointment between A and B.\n• D's appointment is on 19 December.\n• C's appointment is on the 19th of a month, and before H's appointment. H's appointment is not in December.\n• G's appointment is in a month that has 31 days, and after A's appointment. G and F do not have appointments in the same month.\n• B is from Kochi. Only one person has an appointment between the persons from Goa and Kochi, and the person from Goa comes earlier.\n• The person from Pune has an appointment on the 8th of a month, and exactly three persons have appointments between the persons from Pune and Leh, with Leh later.\n• The persons from Surat and Patna have appointments in the same month, and Surat comes first.\n• The person from Delhi has an appointment immediately after the person from Agra. A is not from Agra.",
+          "prompt": "How many persons have appointments between the person from Pune and the person from Kochi?",
+          "options": [
+            "Three",
+            "Four",
+            "Five",
+            "Two",
+            "Six"
+          ],
+          "answer": "B",
+          "explanation": "Final schedule: 8 Mar F-Pune, 19 Mar C-Agra, 8 Jun H-Delhi, 19 Jun A-Goa, 8 Sep E-Leh, 19 Sep B-Kochi, 8 Dec G-Surat, 19 Dec D-Patna. Pune = 8 Mar, Kochi = 19 Sep. Between them: 19 Mar, 8 Jun, 19 Jun, 8 Sep → four persons.",
+          "steps": [
+            "Pune = F, 8 March.",
+            "Kochi = B, 19 September.",
+            "Four appointments lie between."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved schedule",
+            "headers": [
+              "Date",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "8 March",
+                "F",
+                "Pune"
+              ],
+              [
+                "19 March",
+                "C",
+                "Agra"
+              ],
+              [
+                "8 June",
+                "H",
+                "Delhi"
+              ],
+              [
+                "19 June",
+                "A",
+                "Goa"
+              ],
+              [
+                "8 September",
+                "E",
+                "Leh"
+              ],
+              [
+                "19 September",
+                "B",
+                "Kochi"
+              ],
+              [
+                "8 December",
+                "G",
+                "Surat"
+              ],
+              [
+                "19 December",
+                "D",
+                "Patna"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-14",
+          "passage": "Eight persons — A, B, C, D, E, F, G and H — have appointments with a bank manager in four months of the same year — March, June, September and December. In each month, one person has an appointment on the 8th and another on the 19th. Each person is from a different city — Pune, Agra, Delhi, Goa, Leh, Kochi, Surat and Patna.\n• E's appointment is on the 8th of a month that has 30 days.\n• B's appointment is immediately after E's appointment.\n• Only one person has an appointment between A and B.\n• D's appointment is on 19 December.\n• C's appointment is on the 19th of a month, and before H's appointment. H's appointment is not in December.\n• G's appointment is in a month that has 31 days, and after A's appointment. G and F do not have appointments in the same month.\n• B is from Kochi. Only one person has an appointment between the persons from Goa and Kochi, and the person from Goa comes earlier.\n• The person from Pune has an appointment on the 8th of a month, and exactly three persons have appointments between the persons from Pune and Leh, with Leh later.\n• The persons from Surat and Patna have appointments in the same month, and Surat comes first.\n• The person from Delhi has an appointment immediately after the person from Agra. A is not from Agra.",
+          "prompt": "Who has an appointment immediately before the person from Leh?",
+          "options": [
+            "A",
+            "H",
+            "B",
+            "C",
+            "E"
+          ],
+          "answer": "A",
+          "explanation": "Final schedule: 8 Mar F-Pune, 19 Mar C-Agra, 8 Jun H-Delhi, 19 Jun A-Goa, 8 Sep E-Leh, 19 Sep B-Kochi, 8 Dec G-Surat, 19 Dec D-Patna. Leh = E on 8 Sep. Just before is 19 Jun — A.",
+          "steps": [
+            "Leh = E (8 September).",
+            "Previous appointment = 19 June = A."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved schedule",
+            "headers": [
+              "Date",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "8 March",
+                "F",
+                "Pune"
+              ],
+              [
+                "19 March",
+                "C",
+                "Agra"
+              ],
+              [
+                "8 June",
+                "H",
+                "Delhi"
+              ],
+              [
+                "19 June",
+                "A",
+                "Goa"
+              ],
+              [
+                "8 September",
+                "E",
+                "Leh"
+              ],
+              [
+                "19 September",
+                "B",
+                "Kochi"
+              ],
+              [
+                "8 December",
+                "G",
+                "Surat"
+              ],
+              [
+                "19 December",
+                "D",
+                "Patna"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-15",
+          "passage": "Eight persons — A, B, C, D, E, F, G and H — have appointments with a bank manager in four months of the same year — March, June, September and December. In each month, one person has an appointment on the 8th and another on the 19th. Each person is from a different city — Pune, Agra, Delhi, Goa, Leh, Kochi, Surat and Patna.\n• E's appointment is on the 8th of a month that has 30 days.\n• B's appointment is immediately after E's appointment.\n• Only one person has an appointment between A and B.\n• D's appointment is on 19 December.\n• C's appointment is on the 19th of a month, and before H's appointment. H's appointment is not in December.\n• G's appointment is in a month that has 31 days, and after A's appointment. G and F do not have appointments in the same month.\n• B is from Kochi. Only one person has an appointment between the persons from Goa and Kochi, and the person from Goa comes earlier.\n• The person from Pune has an appointment on the 8th of a month, and exactly three persons have appointments between the persons from Pune and Leh, with Leh later.\n• The persons from Surat and Patna have appointments in the same month, and Surat comes first.\n• The person from Delhi has an appointment immediately after the person from Agra. A is not from Agra.",
+          "prompt": "Which of the following combinations is correct?",
+          "options": [
+            "8 June – H – Goa",
+            "19 June – A – Delhi",
+            "8 December – D – Surat",
+            "8 March – F – Leh",
+            "19 March – C – Agra"
+          ],
+          "answer": "E",
+          "explanation": "Final schedule: 8 Mar F-Pune, 19 Mar C-Agra, 8 Jun H-Delhi, 19 Jun A-Goa, 8 Sep E-Leh, 19 Sep B-Kochi, 8 Dec G-Surat, 19 Dec D-Patna. Only '19 March – C – Agra' matches.",
+          "steps": [
+            "H is from Delhi, A from Goa.",
+            "8 December is G, not D; F is from Pune.",
+            "19 March – C – Agra ✓."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved schedule",
+            "headers": [
+              "Date",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "8 March",
+                "F",
+                "Pune"
+              ],
+              [
+                "19 March",
+                "C",
+                "Agra"
+              ],
+              [
+                "8 June",
+                "H",
+                "Delhi"
+              ],
+              [
+                "19 June",
+                "A",
+                "Goa"
+              ],
+              [
+                "8 September",
+                "E",
+                "Leh"
+              ],
+              [
+                "19 September",
+                "B",
+                "Kochi"
+              ],
+              [
+                "8 December",
+                "G",
+                "Surat"
+              ],
+              [
+                "19 December",
+                "D",
+                "Patna"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m1-rea-16",
+          "passage": "Eight persons — L, M, N, O, P, Q, R and S — sit around a circular table. Some of them face the centre and the others face away from the centre (outside).\n• L faces the centre. N sits second to the left of L and faces the same direction as L.\n• M sits opposite L and faces the centre.\n• R is an immediate neighbour of both L and N, and faces the direction opposite to L.\n• Q sits immediately to the right of M and faces the same direction as R.\n• P sits immediately to the right of L.\n• S sits immediately to the left of O.\n• The two immediate neighbours of M face opposite directions.\n• P and O face the same direction, but S faces the direction opposite to P.\n• Exactly four persons face the centre.",
+          "prompt": "Who sits second to the right of S?",
+          "options": [
+            "O",
+            "Q",
+            "N",
+            "P",
+            "R"
+          ],
+          "answer": "B",
+          "explanation": "Clockwise from L: L (centre), R (outside), N (centre), Q (outside), M (centre), S (centre), O (outside), P (outside). S faces the centre, so S's right is anticlockwise: M, then Q.",
+          "steps": [
+            "Fix L at the top facing the centre: for L, left is clockwise. N is second to L's left; R sits between L and N and faces outside.",
+            "M is opposite L facing the centre. Q is immediately right of M (anticlockwise for M) → Q sits between N and M, facing outside like R.",
+            "P is immediately right of L (anticlockwise) → P is L's other neighbour. S and O fill the two seats between M and P.",
+            "M's neighbours face opposite ways; Q faces outside → the seat on M's other side faces the centre.",
+            "Four face the centre: L, N, M and that seat. P and O face the same way, S opposite to P → S faces the centre (next to M) and O, P face outside. Check: S is immediately left of O (O faces outside, so left is anticlockwise) ✓."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "circle",
+            "title": "Solved seating",
+            "seats": [
+              "L",
+              "R",
+              "N",
+              "Q",
+              "M",
+              "S",
+              "O",
+              "P"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "center",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "outside"
+            ],
+            "note": "Clockwise from the top. Facing the centre: left = clockwise. Facing outside: left = anticlockwise."
+          },
+          "topic": "advanced-seating"
+        },
+        {
+          "id": "mains-m1-rea-17",
+          "passage": "Eight persons — L, M, N, O, P, Q, R and S — sit around a circular table. Some of them face the centre and the others face away from the centre (outside).\n• L faces the centre. N sits second to the left of L and faces the same direction as L.\n• M sits opposite L and faces the centre.\n• R is an immediate neighbour of both L and N, and faces the direction opposite to L.\n• Q sits immediately to the right of M and faces the same direction as R.\n• P sits immediately to the right of L.\n• S sits immediately to the left of O.\n• The two immediate neighbours of M face opposite directions.\n• P and O face the same direction, but S faces the direction opposite to P.\n• Exactly four persons face the centre.",
+          "prompt": "Who sits third to the left of P?",
+          "options": [
+            "N",
+            "S",
+            "M",
+            "Q",
+            "O"
+          ],
+          "answer": "C",
+          "explanation": "Clockwise from L: L (centre), R (outside), N (centre), Q (outside), M (centre), S (centre), O (outside), P (outside). P faces outside, so P's left is anticlockwise: O, S, then M.",
+          "steps": [
+            "P faces outside → left = anticlockwise.",
+            "P → O → S → M.",
+            "Third to the left = M."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "circle",
+            "title": "Solved seating",
+            "seats": [
+              "L",
+              "R",
+              "N",
+              "Q",
+              "M",
+              "S",
+              "O",
+              "P"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "center",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "outside"
+            ],
+            "note": "Clockwise from the top. Facing the centre: left = clockwise. Facing outside: left = anticlockwise."
+          },
+          "topic": "advanced-seating"
+        },
+        {
+          "id": "mains-m1-rea-18",
+          "passage": "Eight persons — L, M, N, O, P, Q, R and S — sit around a circular table. Some of them face the centre and the others face away from the centre (outside).\n• L faces the centre. N sits second to the left of L and faces the same direction as L.\n• M sits opposite L and faces the centre.\n• R is an immediate neighbour of both L and N, and faces the direction opposite to L.\n• Q sits immediately to the right of M and faces the same direction as R.\n• P sits immediately to the right of L.\n• S sits immediately to the left of O.\n• The two immediate neighbours of M face opposite directions.\n• P and O face the same direction, but S faces the direction opposite to P.\n• Exactly four persons face the centre.",
+          "prompt": "How many persons sit between R and O when counted from the left of R?",
+          "options": [
+            "Two",
+            "One",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "answer": "A",
+          "explanation": "Clockwise from L: L (centre), R (outside), N (centre), Q (outside), M (centre), S (centre), O (outside), P (outside). R faces outside, so R's left is anticlockwise: L, P, then O → two persons in between.",
+          "steps": [
+            "R faces outside → left = anticlockwise.",
+            "R → L → P → O.",
+            "Between: L, P = 2."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "circle",
+            "title": "Solved seating",
+            "seats": [
+              "L",
+              "R",
+              "N",
+              "Q",
+              "M",
+              "S",
+              "O",
+              "P"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "center",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "outside"
+            ],
+            "note": "Clockwise from the top. Facing the centre: left = clockwise. Facing outside: left = anticlockwise."
+          },
+          "topic": "advanced-seating"
+        },
+        {
+          "id": "mains-m1-rea-19",
+          "passage": "Eight persons — L, M, N, O, P, Q, R and S — sit around a circular table. Some of them face the centre and the others face away from the centre (outside).\n• L faces the centre. N sits second to the left of L and faces the same direction as L.\n• M sits opposite L and faces the centre.\n• R is an immediate neighbour of both L and N, and faces the direction opposite to L.\n• Q sits immediately to the right of M and faces the same direction as R.\n• P sits immediately to the right of L.\n• S sits immediately to the left of O.\n• The two immediate neighbours of M face opposite directions.\n• P and O face the same direction, but S faces the direction opposite to P.\n• Exactly four persons face the centre.",
+          "prompt": "What is the position of Q with respect to N?",
+          "options": [
+            "Immediately to the right of N",
+            "Second to the left of N",
+            "Second to the right of N",
+            "Immediately to the left of N",
+            "Opposite N"
+          ],
+          "answer": "D",
+          "explanation": "Clockwise from L: L (centre), R (outside), N (centre), Q (outside), M (centre), S (centre), O (outside), P (outside). N faces the centre, so N's left is clockwise — the next seat clockwise is Q.",
+          "steps": [
+            "N faces the centre → left = clockwise.",
+            "Clockwise neighbour of N = Q.",
+            "Q is immediately to the left of N."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "circle",
+            "title": "Solved seating",
+            "seats": [
+              "L",
+              "R",
+              "N",
+              "Q",
+              "M",
+              "S",
+              "O",
+              "P"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "center",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "outside"
+            ],
+            "note": "Clockwise from the top. Facing the centre: left = clockwise. Facing outside: left = anticlockwise."
+          },
+          "topic": "advanced-seating"
+        },
+        {
+          "id": "mains-m1-rea-20",
+          "passage": "Eight persons — L, M, N, O, P, Q, R and S — sit around a circular table. Some of them face the centre and the others face away from the centre (outside).\n• L faces the centre. N sits second to the left of L and faces the same direction as L.\n• M sits opposite L and faces the centre.\n• R is an immediate neighbour of both L and N, and faces the direction opposite to L.\n• Q sits immediately to the right of M and faces the same direction as R.\n• P sits immediately to the right of L.\n• S sits immediately to the left of O.\n• The two immediate neighbours of M face opposite directions.\n• P and O face the same direction, but S faces the direction opposite to P.\n• Exactly four persons face the centre.",
+          "prompt": "Which of the following statements is true?",
+          "options": [
+            "S and R face the same direction",
+            "O sits second to the left of M",
+            "N sits opposite S",
+            "P sits immediately to the left of O",
+            "Only two persons sit between Q and P when counted from the right of Q"
+          ],
+          "answer": "B",
+          "explanation": "Clockwise from L: L (centre), R (outside), N (centre), Q (outside), M (centre), S (centre), O (outside), P (outside). M faces the centre, so M's left is clockwise: S, then O → O is second to the left of M (true). S faces the centre but R faces outside; N sits opposite O, not S; the person on O's left is S, not P; from Q's right there are three persons (M, S, O) before P, not two.",
+          "steps": [
+            "M faces the centre → left = clockwise: S, O → true.",
+            "S (centre) vs R (outside) → different.",
+            "N is opposite O; O's left neighbour is S; Q to P (right side) has 3 persons between."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "circle",
+            "title": "Solved seating",
+            "seats": [
+              "L",
+              "R",
+              "N",
+              "Q",
+              "M",
+              "S",
+              "O",
+              "P"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "center",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "outside"
+            ],
+            "note": "Clockwise from the top. Facing the centre: left = clockwise. Facing outside: left = anticlockwise."
+          },
+          "topic": "advanced-seating"
+        },
+        {
+          "id": "mains-m1-rea-21",
+          "passage": "A word and number arrangement machine rearranges an input line step by step, following a fixed rule. Here is an illustration:\nInput: 39 desk 74 pen 15 ink 62 book 28 cap\nStep I: book 39 desk pen 15 ink 62 28 cap 74\nStep II: book cap 39 desk pen 15 ink 28 62 74\nStep III: book cap desk pen 15 ink 28 39 62 74\nStep IV: book cap desk ink pen 15 28 39 62 74\n(Step IV is the last step for this input.)\nUsing the same rule, answer the questions for this input:\nInput: 45 tree 81 mango 26 lake 93 fish 12 rock",
+          "prompt": "How many steps are needed to complete the arrangement of the given input?",
+          "options": [
+            "Four",
+            "Three",
+            "Five",
+            "Six",
+            "Seven"
+          ],
+          "answer": "A",
+          "explanation": "Rule: in each step, the word that comes first in dictionary order (among those not yet arranged) goes to the next place from the left, and the largest remaining number goes to the next place from the right. The steps are:\nInput: 45 tree 81 mango 26 lake 93 fish 12 rock\nStep I: fish 45 tree 81 mango 26 lake 12 rock 93\nStep II: fish lake 45 tree mango 26 12 rock 81 93\nStep III: fish lake mango tree 26 12 rock 45 81 93\nStep IV: fish lake mango rock tree 12 26 45 81 93\nAfter Step IV all words and numbers are in place.",
+          "steps": [
+            "Rule: in each step, the word that comes first in dictionary order (among those not yet arranged) goes to the next place from the left, and the largest remaining number goes to the next place from the right.",
+            "Five words and five numbers; one of each is fixed per step.",
+            "After Step IV the last word and number are already in place → 4 steps."
+          ],
+          "difficulty": "easy",
+          "topic": "input-output"
+        },
+        {
+          "id": "mains-m1-rea-22",
+          "passage": "A word and number arrangement machine rearranges an input line step by step, following a fixed rule. Here is an illustration:\nInput: 39 desk 74 pen 15 ink 62 book 28 cap\nStep I: book 39 desk pen 15 ink 62 28 cap 74\nStep II: book cap 39 desk pen 15 ink 28 62 74\nStep III: book cap desk pen 15 ink 28 39 62 74\nStep IV: book cap desk ink pen 15 28 39 62 74\n(Step IV is the last step for this input.)\nUsing the same rule, answer the questions for this input:\nInput: 45 tree 81 mango 26 lake 93 fish 12 rock",
+          "prompt": "Which step reads: 'fish lake 45 tree mango 26 12 rock 81 93'?",
+          "options": [
+            "Step I",
+            "Step III",
+            "Step II",
+            "Step IV",
+            "Input"
+          ],
+          "answer": "C",
+          "explanation": "Rule: in each step, the word that comes first in dictionary order (among those not yet arranged) goes to the next place from the left, and the largest remaining number goes to the next place from the right.\nInput: 45 tree 81 mango 26 lake 93 fish 12 rock\nStep I: fish 45 tree 81 mango 26 lake 12 rock 93\nStep II: fish lake 45 tree mango 26 12 rock 81 93\nStep III: fish lake mango tree 26 12 rock 45 81 93\nStep IV: fish lake mango rock tree 12 26 45 81 93",
+          "steps": [
+            "Step I: fish to the left, 93 to the right.",
+            "Step II: lake next on the left, 81 next on the right → matches."
+          ],
+          "difficulty": "easy",
+          "topic": "input-output"
+        },
+        {
+          "id": "mains-m1-rea-23",
+          "passage": "A word and number arrangement machine rearranges an input line step by step, following a fixed rule. Here is an illustration:\nInput: 39 desk 74 pen 15 ink 62 book 28 cap\nStep I: book 39 desk pen 15 ink 62 28 cap 74\nStep II: book cap 39 desk pen 15 ink 28 62 74\nStep III: book cap desk pen 15 ink 28 39 62 74\nStep IV: book cap desk ink pen 15 28 39 62 74\n(Step IV is the last step for this input.)\nUsing the same rule, answer the questions for this input:\nInput: 45 tree 81 mango 26 lake 93 fish 12 rock",
+          "prompt": "In Step III, which element is third to the right of 'tree'?",
+          "options": [
+            "26",
+            "12",
+            "45",
+            "rock",
+            "81"
+          ],
+          "answer": "D",
+          "explanation": "Rule: in each step, the word that comes first in dictionary order (among those not yet arranged) goes to the next place from the left, and the largest remaining number goes to the next place from the right. Step III: fish lake mango tree 26 12 rock 45 81 93. To the right of 'tree': 26, 12, rock → third is 'rock'.",
+          "steps": [
+            "Step III: fish lake mango tree 26 12 rock 45 81 93",
+            "Right of tree: 26 (1st), 12 (2nd), rock (3rd)."
+          ],
+          "difficulty": "medium",
+          "topic": "input-output"
+        },
+        {
+          "id": "mains-m1-rea-24",
+          "passage": "A word and number arrangement machine rearranges an input line step by step, following a fixed rule. Here is an illustration:\nInput: 39 desk 74 pen 15 ink 62 book 28 cap\nStep I: book 39 desk pen 15 ink 62 28 cap 74\nStep II: book cap 39 desk pen 15 ink 28 62 74\nStep III: book cap desk pen 15 ink 28 39 62 74\nStep IV: book cap desk ink pen 15 28 39 62 74\n(Step IV is the last step for this input.)\nUsing the same rule, answer the questions for this input:\nInput: 45 tree 81 mango 26 lake 93 fish 12 rock",
+          "prompt": "In Step I, how many elements are there between 'tree' and 'lake'?",
+          "options": [
+            "Two",
+            "Four",
+            "One",
+            "Five",
+            "Three"
+          ],
+          "answer": "E",
+          "explanation": "Rule: in each step, the word that comes first in dictionary order (among those not yet arranged) goes to the next place from the left, and the largest remaining number goes to the next place from the right. Step I: fish 45 tree 81 mango 26 lake 12 rock 93. Between 'tree' and 'lake': 81, mango, 26 → three.",
+          "steps": [
+            "Step I: fish 45 tree 81 mango 26 lake 12 rock 93",
+            "Between tree and lake: 81, mango, 26 = 3."
+          ],
+          "difficulty": "medium",
+          "topic": "input-output"
+        },
+        {
+          "id": "mains-m1-rea-25",
+          "passage": "A word and number arrangement machine rearranges an input line step by step, following a fixed rule. Here is an illustration:\nInput: 39 desk 74 pen 15 ink 62 book 28 cap\nStep I: book 39 desk pen 15 ink 62 28 cap 74\nStep II: book cap 39 desk pen 15 ink 28 62 74\nStep III: book cap desk pen 15 ink 28 39 62 74\nStep IV: book cap desk ink pen 15 28 39 62 74\n(Step IV is the last step for this input.)\nUsing the same rule, answer the questions for this input:\nInput: 45 tree 81 mango 26 lake 93 fish 12 rock",
+          "prompt": "In which of the following are 'tree' and '26' placed immediately next to each other?",
+          "options": [
+            "Input",
+            "Step I",
+            "Step II",
+            "Step III",
+            "Step IV"
+          ],
+          "answer": "D",
+          "explanation": "Rule: in each step, the word that comes first in dictionary order (among those not yet arranged) goes to the next place from the left, and the largest remaining number goes to the next place from the right.\nInput: 45 tree 81 mango 26 lake 93 fish 12 rock\nStep I: fish 45 tree 81 mango 26 lake 12 rock 93\nStep II: fish lake 45 tree mango 26 12 rock 81 93\nStep III: fish lake mango tree 26 12 rock 45 81 93\nStep IV: fish lake mango rock tree 12 26 45 81 93\nOnly in Step III do 'tree' and '26' sit side by side.",
+          "steps": [
+            "Input/Step I/Step II: 81 or mango sits between tree and 26.",
+            "Step III: …mango tree 26 12… → adjacent.",
+            "Step IV: 12 sits between them again."
+          ],
+          "difficulty": "hard",
+          "topic": "input-output"
+        },
+        {
+          "id": "mains-m1-rea-26",
+          "passage": "A bank studied its branches in one city. Branches that stayed open on Saturdays opened 20% more new savings accounts last year than branches that were closed on Saturdays. The bank's regional head concluded: 'If we open all our branches on Saturdays, new savings accounts in the city will rise.'",
+          "prompt": "Which of the following, if true, most strengthens the regional head's conclusion?",
+          "options": [
+            "The Saturday branches and the other branches are similar in size, location and number of staff.",
+            "Most new accounts at the Saturday branches were opened on weekdays, not on Saturdays.",
+            "Staff working on Saturdays are paid extra for the day.",
+            "Several private banks in the city also open on Saturdays.",
+            "Many customers now prefer to open accounts through mobile apps."
+          ],
+          "answer": "A",
+          "explanation": "The argument says 'Saturday opening caused more accounts'. It is strongest if the two groups of branches are otherwise alike — then the extra accounts are likely due to Saturday opening, not location or size. The weekday option weakens it; the others are irrelevant.",
+          "steps": [
+            "Conclusion: Saturday opening → more accounts.",
+            "A strengthener removes other possible reasons (size, location).",
+            "'Similar branches' does exactly this; the 'weekday' option points the other way."
+          ],
+          "difficulty": "medium",
+          "topic": "critical-reasoning"
+        },
+        {
+          "id": "mains-m1-rea-27",
+          "passage": "In the last two years, UPI payments in a district rose sharply, while cash withdrawals from ATMs in the district fell by 30%. A report concluded that people in the district now prefer digital payments to cash for daily spending.",
+          "prompt": "Which of the following, if true, most weakens the report's conclusion?",
+          "options": [
+            "Most UPI payments in the district are small payments for groceries and travel.",
+            "The population of the district grew slightly during the two years.",
+            "During the same period, half the ATMs in the district were shut down and people began taking cash from banking correspondents in local shops.",
+            "Neighbouring districts also saw a rise in UPI use.",
+            "More shopkeepers in the district now display QR codes."
+          ],
+          "answer": "C",
+          "explanation": "The report uses 'fewer ATM withdrawals' as proof that people use less cash. If ATMs were shut and people simply got cash elsewhere, cash use may not have fallen at all — the evidence breaks. The grocery and QR options support the report; the others are irrelevant.",
+          "steps": [
+            "Evidence: ATM withdrawals fell → less cash use.",
+            "Find another reason for the fall: fewer ATMs, cash taken from shops instead.",
+            "That option breaks the link → strongest weakener."
+          ],
+          "difficulty": "medium",
+          "topic": "critical-reasoning"
+        },
+        {
+          "id": "mains-m1-rea-28",
+          "passage": "To reduce loan defaults among small farmers, a cooperative bank has decided to send an SMS reminder in the local language three days before each instalment is due.",
+          "prompt": "Which of the following is an assumption on which the bank's decision is based?",
+          "options": [
+            "All farmers in the area own smartphones with internet access.",
+            "SMS reminders will completely end loan defaults.",
+            "Farmers prefer messages in English to messages in the local language.",
+            "The bank will stop lending to any farmer who misses an instalment.",
+            "Some farmers miss instalments because they forget the due date, not only because they lack money."
+          ],
+          "answer": "E",
+          "explanation": "A reminder helps only if forgetting is at least one reason for missed payments — the bank must take this for granted. Smartphones are not needed for SMS, and 'completely end' is too strong; an assumption only needs the plan to help, not to solve everything.",
+          "steps": [
+            "Plan: remind farmers before the due date.",
+            "This makes sense only if some defaults happen due to forgetting.",
+            "'Completely end defaults' is an extreme claim — not required."
+          ],
+          "difficulty": "hard",
+          "topic": "critical-reasoning"
+        },
+        {
+          "id": "mains-m1-rea-29",
+          "passage": "Last quarter, a small finance bank raised its fixed deposit rate for senior citizens by 0.5 percentage point. It did not change the rates for other customers. In the next two months, deposits from senior citizens grew by 18%, while deposits from other customers grew by only 3%.",
+          "prompt": "Consider this inference in the light of the passage: 'The higher interest rate was one of the reasons for the faster growth in deposits from senior citizens.' Mark the inference as definitely true, probably true, data inadequate, probably false or definitely false.",
+          "options": [
+            "Definitely true",
+            "Probably true",
+            "Data inadequate",
+            "Probably false",
+            "Definitely false"
+          ],
+          "answer": "B",
+          "explanation": "The passage shows a rate rise only for seniors followed by a much faster rise in their deposits. This makes the inference likely, but the passage never says the rate caused it (there could be other reasons) → Probably true.",
+          "steps": [
+            "Facts: rate up only for seniors; seniors' deposits grew 18% vs 3%.",
+            "The link is strongly suggested but not stated.",
+            "Likely but not certain → Probably true."
+          ],
+          "difficulty": "medium",
+          "topic": "critical-reasoning"
+        },
+        {
+          "id": "mains-m1-rea-30",
+          "passage": "A survey of 2,000 bank customers in a state found that 40% of rural customers could not complete an online fund transfer without help, compared with only 8% of urban customers.",
+          "prompt": "Which of the following is the most suitable course of action for banks in the state?",
+          "options": [
+            "Close rural branches so that customers are forced to learn online banking.",
+            "Run simple digital-literacy camps in the local language at rural branches.",
+            "Stop online fund transfers for rural customers.",
+            "Make online transfers compulsory for all customers.",
+            "Ask urban customers to teach rural customers how to transfer money."
+          ],
+          "answer": "B",
+          "explanation": "The problem is that many rural customers lack the skill to use online transfers. Training camps directly reduce the problem and are practical for banks. Closing branches or banning/forcing transfers makes things worse, and depending on urban customers is not practical.",
+          "steps": [
+            "Problem: rural customers need help with online transfers.",
+            "A good course of action is practical and reduces the problem.",
+            "Digital-literacy camps fit; the rest are harsh or impractical."
+          ],
+          "difficulty": "easy",
+          "topic": "critical-reasoning"
+        },
+        {
+          "id": "mains-m1-rea-31",
+          "prompt": "Statement: A bank advertisement says, 'Open a salary account with us and get free accident insurance cover of ₹10 lakh.'\nAssumptions:\nI. Free benefits attract people when they choose a bank account.\nII. Many salaried people see or read bank advertisements.\nWhich of the assumptions is/are implicit in the statement?",
+          "options": [
+            "Only assumption I is implicit",
+            "Only assumption II is implicit",
+            "Either I or II is implicit",
+            "Neither I nor II is implicit",
+            "Both I and II are implicit"
+          ],
+          "answer": "E",
+          "explanation": "An assumption is implicit if the speaker must take it for granted. The bank offers a free cover only because it believes such benefits attract customers (I), and it advertises only because it expects people to see the ad (II). Both are implicit.",
+          "steps": [
+            "Ask: why would the bank make this offer? It believes free benefits attract → I implicit.",
+            "Why advertise at all? It expects people to see the ad → II implicit.",
+            "Both are implicit."
+          ],
+          "difficulty": "easy",
+          "topic": "statement-based"
+        },
+        {
+          "id": "mains-m1-rea-32",
+          "prompt": "Statement: Many ATMs in a hill district remain without cash for several days during heavy snowfall, causing hardship to residents.\nCourses of action:\nI. Banks should load extra cash in the district's ATMs before the snowfall season and arrange other cash points such as banking correspondents.\nII. All ATMs in the hill district should be shut down permanently.\nWhich of the courses of action logically follow(s)?",
+          "options": [
+            "Only I follows",
+            "Only II follows",
+            "Either I or II follows",
+            "Neither I nor II follows",
+            "Both I and II follow"
+          ],
+          "answer": "A",
+          "explanation": "A course of action follows if it is practical and reduces the problem. I prepares for the known problem and gives people other ways to get cash. II is extreme — it removes ATMs altogether and makes the hardship worse.",
+          "steps": [
+            "Problem: ATMs run dry in snowfall.",
+            "I: practical, reduces the problem → follows.",
+            "II: extreme, worsens the problem → does not follow."
+          ],
+          "difficulty": "easy",
+          "topic": "statement-based"
+        },
+        {
+          "id": "mains-m1-rea-33",
+          "prompt": "Statement I: Retail prices of cooking oil fell in most cities last month.\nStatement II: Shortly before that, the government had cut the import duty on edible oils by half.\nRead both statements and decide their relationship.",
+          "options": [
+            "Statement I is the cause and statement II is its effect",
+            "Statement II is the cause and statement I is its effect",
+            "Both the statements I and II are independent causes",
+            "Both the statements I and II are effects of independent causes",
+            "Both the statements I and II are effects of some common cause"
+          ],
+          "answer": "B",
+          "explanation": "Cutting import duty lowers the cost of imported oil, which brings retail prices down. The duty cut (II) came first and explains the price fall (I). So II is the cause and I is its effect.",
+          "steps": [
+            "Which came first? The duty cut (II).",
+            "Lower duty → lower cost → lower retail price (I).",
+            "II is the cause, I is the effect."
+          ],
+          "difficulty": "medium",
+          "topic": "statement-based"
+        },
+        {
+          "id": "mains-m1-rea-34",
+          "prompt": "Should all cash transactions above ₹2,000 be banned in India?\nArguments:\nI. Yes, this will completely end black money in the country.\nII. No, all Indians are against digital payments.\nWhich of the arguments is/are strong?",
+          "options": [
+            "Only argument I is strong",
+            "Only argument II is strong",
+            "Either I or II is strong",
+            "Neither I nor II is strong",
+            "Both I and II are strong"
+          ],
+          "answer": "D",
+          "explanation": "A strong argument is important and directly related to the question, and does not rest on exaggerated claims. I claims a ban will 'completely' end black money — an overstatement. II says 'all Indians' oppose digital payments — an untrue sweeping claim. Both are weak.",
+          "steps": [
+            "I uses an absolute claim ('completely end') → weak.",
+            "II is a false generalisation ('all Indians') → weak.",
+            "Neither argument is strong."
+          ],
+          "difficulty": "medium",
+          "topic": "statement-based"
+        },
+        {
+          "id": "mains-m1-rea-35",
+          "prompt": "Statement: Many complaints have been received that the recovery agents of a private bank are harassing borrowers who are late in paying their instalments.\nCourses of action:\nI. The RBI should examine the complaints and act against the bank if the charges are found true.\nII. The bank should train its recovery agents and make them follow the fair-practices code.\nWhich of the courses of action logically follow(s)?",
+          "options": [
+            "Only I follows",
+            "Only II follows",
+            "Either I or II follows",
+            "Neither I nor II follows",
+            "Both I and II follow"
+          ],
+          "answer": "E",
+          "explanation": "Both actions are practical and come from the right authority. The RBI (the regulator) can check the complaints and punish only if they are true (I). The bank can fix the cause by training agents (II). Both reduce the problem, so both follow.",
+          "steps": [
+            "I: regulator verifies first, then acts → reasonable → follows.",
+            "II: bank fixes its own agents' behaviour → follows.",
+            "Both follow."
+          ],
+          "difficulty": "hard",
+          "topic": "statement-based"
+        },
+        {
+          "id": "mains-m1-rea-36",
+          "passage": "In these questions the symbols @, #, $, % and & are used as follows:\n'A @ B' means 'A is not smaller than B'.\n'A # B' means 'A is neither greater than nor equal to B'.\n'A $ B' means 'A is neither smaller than nor greater than B'.\n'A % B' means 'A is not greater than B'.\n'A & B' means 'A is neither smaller than nor equal to B'.\nAssume the statements are true and decide which conclusion(s) definitely follow.",
+          "prompt": "Statements: J @ K, K $ L, L & M, N % M, O # N\nConclusions:\nI. J & L\nII. L $ J",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "C",
+          "explanation": "Decoded: J ≥ K = L > M ≥ N > O. So J ≥ L. 'J > L' alone and 'L = J' alone are not sure, but together they cover J ≥ L → Either I or II follows.",
+          "steps": [
+            "Decode: @ = '≥', # = '<', $ = '=', % = '≤', & = '>'.",
+            "Chain: J ≥ K = L > M ≥ N > O.",
+            "J vs L: J ≥ L.",
+            "I (J > L) and II (J = L) together make J ≥ L → Either I or II."
+          ],
+          "difficulty": "medium",
+          "topic": "advanced-logic"
+        },
+        {
+          "id": "mains-m1-rea-37",
+          "passage": "In these questions the symbols @, #, $, % and & are used as follows:\n'A @ B' means 'A is not smaller than B'.\n'A # B' means 'A is neither greater than nor equal to B'.\n'A $ B' means 'A is neither smaller than nor greater than B'.\n'A % B' means 'A is not greater than B'.\n'A & B' means 'A is neither smaller than nor equal to B'.\nAssume the statements are true and decide which conclusion(s) definitely follow.",
+          "prompt": "Statements: A # B, B % C, C & D, E @ D, F $ E\nConclusions:\nI. A # E\nII. F & B",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "D",
+          "explanation": "Decoded: A < B ≤ C > D ≤ E = F. Going from A to E the signs change direction at C (… C > D ≤ E), so A and E cannot be compared. The same break stops F vs B. Neither follows.",
+          "steps": [
+            "Decode: @ = '≥', # = '<', $ = '=', % = '≤', & = '>'.",
+            "Chain: A < B ≤ C > D ≤ E = F.",
+            "A to E: '<, ≤' then '>, ≤' → direction changes → no relation.",
+            "F to B: F = E ≥ D < C ≥ B → no relation.",
+            "Neither follows."
+          ],
+          "difficulty": "hard",
+          "topic": "advanced-logic"
+        },
+        {
+          "id": "mains-m1-rea-38",
+          "prompt": "Statements:\nOnly a few banks are branches.\nAll branches are offices.\nNo office is a vault.\nConclusions:\nI. All banks are offices.\nII. Some banks are not vaults.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "B",
+          "explanation": "'Only a few banks are branches' means some banks are branches and some are not. The banks that are branches are offices, and no office is a vault — so those banks are not vaults (II true). The other banks may lie outside offices, so I is not definite.",
+          "steps": [
+            "Some banks are branches → offices → never vaults → II true.",
+            "Banks outside branches may or may not be offices → I not definite.",
+            "Only II follows."
+          ],
+          "difficulty": "medium",
+          "topic": "advanced-logic"
+        },
+        {
+          "id": "mains-m1-rea-39",
+          "prompt": "Statements:\nSome coins are notes.\nOnly a few notes are cheques.\nNo cheque is a draft.\nConclusions:\nI. Some notes are not drafts.\nII. All coins being cheques is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "E",
+          "explanation": "The notes that are cheques can never be drafts → some notes are not drafts (I true). Coins can be drawn completely inside cheques, overlapping only the cheque part of notes; 'only a few notes are cheques' is still true → II is possible. Both follow.",
+          "steps": [
+            "Notes ∩ cheques is not empty, and cheques never touch drafts → I true.",
+            "Put all coins inside cheques, touching the notes–cheques overlap → no statement is broken → II possible.",
+            "Both follow."
+          ],
+          "difficulty": "hard",
+          "topic": "advanced-logic"
+        },
+        {
+          "id": "mains-m1-rea-40",
+          "prompt": "In which direction is point K with respect to point M?\nI. Point K is 5 m to the north of point L. Point L is 6 m to the east of point N.\nII. Point M is 6 m to the south of point N.\nDecide whether the data in the statements is sufficient to answer the question.",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not sufficient",
+            "Statement II alone is sufficient, but statement I alone is not sufficient",
+            "Either statement I alone or statement II alone is sufficient",
+            "Neither statement I nor statement II is sufficient, even together",
+            "Both statements I and II together are sufficient, but neither alone is sufficient"
+          ],
+          "answer": "E",
+          "explanation": "I alone places K but says nothing about M. II alone places M but says nothing about K. Together (take N as the start): L is 6 m east of N, K is 5 m north of L, and M is 6 m south of N. K is east of M and north of M → K is north-east of M. Both statements are needed.",
+          "steps": [
+            "I alone: no M → not sufficient. II alone: no K → not sufficient.",
+            "Together: K is 6 m east and 11 m north of M.",
+            "K is north-east of M → both together are sufficient."
+          ],
+          "difficulty": "medium",
+          "topic": "advanced-logic"
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "mains-m2-rea-01",
+          "passage": "Seven employees — Q, R, S, T, U, V and W — of a bank were born in different years: 1968, 1975, 1981, 1987, 1994, 1999 and 2004. Each works in a different department — Credit, Treasury, Audit, HR, IT, Legal and Retail. Ages are calculated as on 31 December 2026 (age = 2026 − year of birth).\n• The sum of the ages of T and V is 54 years.\n• R is 5 years older than V.\n• Only two employees are older than Q.\n• The difference between the ages of S and U is 19 years. S is older than W.\n• The employee in HR is 7 years older than the employee in IT.\n• The employee in Treasury is older than Q but is not the oldest.\n• The employee in Legal is younger than the employee in IT. V does not work in Legal.\n• The oldest employee works in Credit. V does not work in Audit.",
+          "prompt": "In which year was U born?",
+          "options": [
+            "1981",
+            "1994",
+            "1987",
+            "1975",
+            "1968"
+          ],
+          "answer": "C",
+          "explanation": "Final table: 1968 (58) S-Credit, 1975 (51) W-Treasury, 1981 (45) Q-Audit, 1987 (39) U-HR, 1994 (32) T-IT, 1999 (27) R-Legal, 2004 (22) V-Retail. U is 39 years old → born in 1987.",
+          "steps": [
+            "Ages: 58, 51, 45, 39, 32, 27, 22. T + V = 54 → only 32 + 22. R = V + 5 → V = 22, R = 27, T = 32.",
+            "Only two older than Q → Q = 45. S and U differ by 19 from {58, 51, 39} → 58 and 39. S older than W → S 58, U 39, W 51.",
+            "HR − IT = 7 → (58, 51) or (39, 32). Treasury is older than Q but not the oldest → W (51) is Treasury → HR = U, IT = T.",
+            "Legal younger than IT and not V → R Legal. Oldest (S) → Credit. V not Audit → Q Audit, V Retail."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table",
+            "headers": [
+              "Year",
+              "Age",
+              "Employee",
+              "Department"
+            ],
+            "rows": [
+              [
+                "1968",
+                "58",
+                "S",
+                "Credit"
+              ],
+              [
+                "1975",
+                "51",
+                "W",
+                "Treasury"
+              ],
+              [
+                "1981",
+                "45",
+                "Q",
+                "Audit"
+              ],
+              [
+                "1987",
+                "39",
+                "U",
+                "HR"
+              ],
+              [
+                "1994",
+                "32",
+                "T",
+                "IT"
+              ],
+              [
+                "1999",
+                "27",
+                "R",
+                "Legal"
+              ],
+              [
+                "2004",
+                "22",
+                "V",
+                "Retail"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-02",
+          "passage": "Seven employees — Q, R, S, T, U, V and W — of a bank were born in different years: 1968, 1975, 1981, 1987, 1994, 1999 and 2004. Each works in a different department — Credit, Treasury, Audit, HR, IT, Legal and Retail. Ages are calculated as on 31 December 2026 (age = 2026 − year of birth).\n• The sum of the ages of T and V is 54 years.\n• R is 5 years older than V.\n• Only two employees are older than Q.\n• The difference between the ages of S and U is 19 years. S is older than W.\n• The employee in HR is 7 years older than the employee in IT.\n• The employee in Treasury is older than Q but is not the oldest.\n• The employee in Legal is younger than the employee in IT. V does not work in Legal.\n• The oldest employee works in Credit. V does not work in Audit.",
+          "prompt": "Who is 6 years younger than the employee in Treasury?",
+          "options": [
+            "Q",
+            "U",
+            "S",
+            "T",
+            "R"
+          ],
+          "answer": "A",
+          "explanation": "Final table: 1968 (58) S-Credit, 1975 (51) W-Treasury, 1981 (45) Q-Audit, 1987 (39) U-HR, 1994 (32) T-IT, 1999 (27) R-Legal, 2004 (22) V-Retail. Treasury = W, aged 51. 51 − 6 = 45 → Q.",
+          "steps": [
+            "Treasury = W (51 years).",
+            "51 − 6 = 45 → Q."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table",
+            "headers": [
+              "Year",
+              "Age",
+              "Employee",
+              "Department"
+            ],
+            "rows": [
+              [
+                "1968",
+                "58",
+                "S",
+                "Credit"
+              ],
+              [
+                "1975",
+                "51",
+                "W",
+                "Treasury"
+              ],
+              [
+                "1981",
+                "45",
+                "Q",
+                "Audit"
+              ],
+              [
+                "1987",
+                "39",
+                "U",
+                "HR"
+              ],
+              [
+                "1994",
+                "32",
+                "T",
+                "IT"
+              ],
+              [
+                "1999",
+                "27",
+                "R",
+                "Legal"
+              ],
+              [
+                "2004",
+                "22",
+                "V",
+                "Retail"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-03",
+          "passage": "Seven employees — Q, R, S, T, U, V and W — of a bank were born in different years: 1968, 1975, 1981, 1987, 1994, 1999 and 2004. Each works in a different department — Credit, Treasury, Audit, HR, IT, Legal and Retail. Ages are calculated as on 31 December 2026 (age = 2026 − year of birth).\n• The sum of the ages of T and V is 54 years.\n• R is 5 years older than V.\n• Only two employees are older than Q.\n• The difference between the ages of S and U is 19 years. S is older than W.\n• The employee in HR is 7 years older than the employee in IT.\n• The employee in Treasury is older than Q but is not the oldest.\n• The employee in Legal is younger than the employee in IT. V does not work in Legal.\n• The oldest employee works in Credit. V does not work in Audit.",
+          "prompt": "What is the sum of the ages of the employees in Audit and Legal?",
+          "options": [
+            "67 years",
+            "77 years",
+            "72 years",
+            "84 years",
+            "66 years"
+          ],
+          "answer": "C",
+          "explanation": "Final table: 1968 (58) S-Credit, 1975 (51) W-Treasury, 1981 (45) Q-Audit, 1987 (39) U-HR, 1994 (32) T-IT, 1999 (27) R-Legal, 2004 (22) V-Retail. Audit = Q (45), Legal = R (27) → 72 years.",
+          "steps": [
+            "Audit = Q, 45 years.",
+            "Legal = R, 27 years.",
+            "45 + 27 = 72."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table",
+            "headers": [
+              "Year",
+              "Age",
+              "Employee",
+              "Department"
+            ],
+            "rows": [
+              [
+                "1968",
+                "58",
+                "S",
+                "Credit"
+              ],
+              [
+                "1975",
+                "51",
+                "W",
+                "Treasury"
+              ],
+              [
+                "1981",
+                "45",
+                "Q",
+                "Audit"
+              ],
+              [
+                "1987",
+                "39",
+                "U",
+                "HR"
+              ],
+              [
+                "1994",
+                "32",
+                "T",
+                "IT"
+              ],
+              [
+                "1999",
+                "27",
+                "R",
+                "Legal"
+              ],
+              [
+                "2004",
+                "22",
+                "V",
+                "Retail"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-04",
+          "passage": "Seven employees — Q, R, S, T, U, V and W — of a bank were born in different years: 1968, 1975, 1981, 1987, 1994, 1999 and 2004. Each works in a different department — Credit, Treasury, Audit, HR, IT, Legal and Retail. Ages are calculated as on 31 December 2026 (age = 2026 − year of birth).\n• The sum of the ages of T and V is 54 years.\n• R is 5 years older than V.\n• Only two employees are older than Q.\n• The difference between the ages of S and U is 19 years. S is older than W.\n• The employee in HR is 7 years older than the employee in IT.\n• The employee in Treasury is older than Q but is not the oldest.\n• The employee in Legal is younger than the employee in IT. V does not work in Legal.\n• The oldest employee works in Credit. V does not work in Audit.",
+          "prompt": "How many employees are younger than the employee in HR?",
+          "options": [
+            "Two",
+            "Four",
+            "One",
+            "Five",
+            "Three"
+          ],
+          "answer": "E",
+          "explanation": "Final table: 1968 (58) S-Credit, 1975 (51) W-Treasury, 1981 (45) Q-Audit, 1987 (39) U-HR, 1994 (32) T-IT, 1999 (27) R-Legal, 2004 (22) V-Retail. HR = U (born 1987). T, R and V were born later → three.",
+          "steps": [
+            "HR = U, born 1987.",
+            "Born after 1987: T, R, V → 3."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table",
+            "headers": [
+              "Year",
+              "Age",
+              "Employee",
+              "Department"
+            ],
+            "rows": [
+              [
+                "1968",
+                "58",
+                "S",
+                "Credit"
+              ],
+              [
+                "1975",
+                "51",
+                "W",
+                "Treasury"
+              ],
+              [
+                "1981",
+                "45",
+                "Q",
+                "Audit"
+              ],
+              [
+                "1987",
+                "39",
+                "U",
+                "HR"
+              ],
+              [
+                "1994",
+                "32",
+                "T",
+                "IT"
+              ],
+              [
+                "1999",
+                "27",
+                "R",
+                "Legal"
+              ],
+              [
+                "2004",
+                "22",
+                "V",
+                "Retail"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-05",
+          "passage": "Seven employees — Q, R, S, T, U, V and W — of a bank were born in different years: 1968, 1975, 1981, 1987, 1994, 1999 and 2004. Each works in a different department — Credit, Treasury, Audit, HR, IT, Legal and Retail. Ages are calculated as on 31 December 2026 (age = 2026 − year of birth).\n• The sum of the ages of T and V is 54 years.\n• R is 5 years older than V.\n• Only two employees are older than Q.\n• The difference between the ages of S and U is 19 years. S is older than W.\n• The employee in HR is 7 years older than the employee in IT.\n• The employee in Treasury is older than Q but is not the oldest.\n• The employee in Legal is younger than the employee in IT. V does not work in Legal.\n• The oldest employee works in Credit. V does not work in Audit.",
+          "prompt": "What is the difference between the ages of the employee in Credit and the employee in Retail?",
+          "options": [
+            "29 years",
+            "31 years",
+            "36 years",
+            "26 years",
+            "19 years"
+          ],
+          "answer": "C",
+          "explanation": "Final table: 1968 (58) S-Credit, 1975 (51) W-Treasury, 1981 (45) Q-Audit, 1987 (39) U-HR, 1994 (32) T-IT, 1999 (27) R-Legal, 2004 (22) V-Retail. Credit = S (58), Retail = V (22) → 58 − 22 = 36 years.",
+          "steps": [
+            "Credit = S (oldest, 58).",
+            "Retail = V (22).",
+            "Difference = 36 years."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table",
+            "headers": [
+              "Year",
+              "Age",
+              "Employee",
+              "Department"
+            ],
+            "rows": [
+              [
+                "1968",
+                "58",
+                "S",
+                "Credit"
+              ],
+              [
+                "1975",
+                "51",
+                "W",
+                "Treasury"
+              ],
+              [
+                "1981",
+                "45",
+                "Q",
+                "Audit"
+              ],
+              [
+                "1987",
+                "39",
+                "U",
+                "HR"
+              ],
+              [
+                "1994",
+                "32",
+                "T",
+                "IT"
+              ],
+              [
+                "1999",
+                "27",
+                "R",
+                "Legal"
+              ],
+              [
+                "2004",
+                "22",
+                "V",
+                "Retail"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-06",
+          "passage": "Some boxes are kept one above another in a single stack. Only seven of them are named — G, H, I, J, K, L and M; the other boxes are unnamed. The total number of boxes is not known.\n• Only three boxes are kept above G.\n• Two boxes are kept between G and H, and H is below G.\n• No box is kept below J.\n• The number of boxes between J and H is the same as the number of boxes between H and G.\n• L is kept immediately above H.\n• Only one box is kept between K and G.\n• I is kept immediately above K.\n• The number of boxes kept above M is the same as the number of boxes kept below L.",
+          "prompt": "How many boxes are there in the stack?",
+          "options": [
+            "10",
+            "9",
+            "11",
+            "12",
+            "13"
+          ],
+          "answer": "A",
+          "explanation": "Stack (top → bottom): I, K, (unnamed), G, M, L, H, (unnamed), (unnamed), J — 10 boxes in all.",
+          "steps": [
+            "J is at the bottom (position 1). Two boxes between H and G, and the same number between J and H → H = 4, G = 7.",
+            "Only three boxes above G → total = 7 + 3 = 10.",
+            "L is just above H → L = 5. One box between K and G → K = 5 or 9; 5 is L → K = 9, and I just above K → I = 10.",
+            "Boxes below L = 4 → boxes above M = 4 → M = 10 − 4 = 6.",
+            "Positions 2, 3 and 8 hold unnamed boxes."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top → bottom)",
+            "headers": [
+              "Position from bottom",
+              "Box"
+            ],
+            "rows": [
+              [
+                "10",
+                "I"
+              ],
+              [
+                "9",
+                "K"
+              ],
+              [
+                "8",
+                "(unnamed)"
+              ],
+              [
+                "7",
+                "G"
+              ],
+              [
+                "6",
+                "M"
+              ],
+              [
+                "5",
+                "L"
+              ],
+              [
+                "4",
+                "H"
+              ],
+              [
+                "3",
+                "(unnamed)"
+              ],
+              [
+                "2",
+                "(unnamed)"
+              ],
+              [
+                "1",
+                "J"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-07",
+          "passage": "Some boxes are kept one above another in a single stack. Only seven of them are named — G, H, I, J, K, L and M; the other boxes are unnamed. The total number of boxes is not known.\n• Only three boxes are kept above G.\n• Two boxes are kept between G and H, and H is below G.\n• No box is kept below J.\n• The number of boxes between J and H is the same as the number of boxes between H and G.\n• L is kept immediately above H.\n• Only one box is kept between K and G.\n• I is kept immediately above K.\n• The number of boxes kept above M is the same as the number of boxes kept below L.",
+          "prompt": "How many boxes are kept between L and K?",
+          "options": [
+            "Two",
+            "Four",
+            "One",
+            "Five",
+            "Three"
+          ],
+          "answer": "E",
+          "explanation": "Stack (top → bottom): I, K, (unnamed), G, M, L, H, (unnamed), (unnamed), J — 10 boxes in all. L is at 5 and K at 9 → positions 6, 7, 8 lie between → three boxes.",
+          "steps": [
+            "L = 5, K = 9.",
+            "Between: 6 (M), 7 (G), 8 (unnamed) → 3."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top → bottom)",
+            "headers": [
+              "Position from bottom",
+              "Box"
+            ],
+            "rows": [
+              [
+                "10",
+                "I"
+              ],
+              [
+                "9",
+                "K"
+              ],
+              [
+                "8",
+                "(unnamed)"
+              ],
+              [
+                "7",
+                "G"
+              ],
+              [
+                "6",
+                "M"
+              ],
+              [
+                "5",
+                "L"
+              ],
+              [
+                "4",
+                "H"
+              ],
+              [
+                "3",
+                "(unnamed)"
+              ],
+              [
+                "2",
+                "(unnamed)"
+              ],
+              [
+                "1",
+                "J"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-08",
+          "passage": "Some boxes are kept one above another in a single stack. Only seven of them are named — G, H, I, J, K, L and M; the other boxes are unnamed. The total number of boxes is not known.\n• Only three boxes are kept above G.\n• Two boxes are kept between G and H, and H is below G.\n• No box is kept below J.\n• The number of boxes between J and H is the same as the number of boxes between H and G.\n• L is kept immediately above H.\n• Only one box is kept between K and G.\n• I is kept immediately above K.\n• The number of boxes kept above M is the same as the number of boxes kept below L.",
+          "prompt": "Which box is kept immediately below G?",
+          "options": [
+            "L",
+            "H",
+            "K",
+            "M",
+            "(unnamed)"
+          ],
+          "answer": "D",
+          "explanation": "Stack (top → bottom): I, K, (unnamed), G, M, L, H, (unnamed), (unnamed), J — 10 boxes in all. G is at 7; position 6 is M.",
+          "steps": [
+            "G = 7.",
+            "Position 6 = M."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top → bottom)",
+            "headers": [
+              "Position from bottom",
+              "Box"
+            ],
+            "rows": [
+              [
+                "10",
+                "I"
+              ],
+              [
+                "9",
+                "K"
+              ],
+              [
+                "8",
+                "(unnamed)"
+              ],
+              [
+                "7",
+                "G"
+              ],
+              [
+                "6",
+                "M"
+              ],
+              [
+                "5",
+                "L"
+              ],
+              [
+                "4",
+                "H"
+              ],
+              [
+                "3",
+                "(unnamed)"
+              ],
+              [
+                "2",
+                "(unnamed)"
+              ],
+              [
+                "1",
+                "J"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-09",
+          "passage": "Some boxes are kept one above another in a single stack. Only seven of them are named — G, H, I, J, K, L and M; the other boxes are unnamed. The total number of boxes is not known.\n• Only three boxes are kept above G.\n• Two boxes are kept between G and H, and H is below G.\n• No box is kept below J.\n• The number of boxes between J and H is the same as the number of boxes between H and G.\n• L is kept immediately above H.\n• Only one box is kept between K and G.\n• I is kept immediately above K.\n• The number of boxes kept above M is the same as the number of boxes kept below L.",
+          "prompt": "How many unnamed boxes are there in the stack?",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "One",
+            "Five"
+          ],
+          "answer": "B",
+          "explanation": "Stack (top → bottom): I, K, (unnamed), G, M, L, H, (unnamed), (unnamed), J — 10 boxes in all. 10 boxes − 7 named = 3 unnamed (positions 2, 3 and 8).",
+          "steps": [
+            "Total = 10.",
+            "Named = 7.",
+            "Unnamed = 3."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top → bottom)",
+            "headers": [
+              "Position from bottom",
+              "Box"
+            ],
+            "rows": [
+              [
+                "10",
+                "I"
+              ],
+              [
+                "9",
+                "K"
+              ],
+              [
+                "8",
+                "(unnamed)"
+              ],
+              [
+                "7",
+                "G"
+              ],
+              [
+                "6",
+                "M"
+              ],
+              [
+                "5",
+                "L"
+              ],
+              [
+                "4",
+                "H"
+              ],
+              [
+                "3",
+                "(unnamed)"
+              ],
+              [
+                "2",
+                "(unnamed)"
+              ],
+              [
+                "1",
+                "J"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-10",
+          "passage": "Some boxes are kept one above another in a single stack. Only seven of them are named — G, H, I, J, K, L and M; the other boxes are unnamed. The total number of boxes is not known.\n• Only three boxes are kept above G.\n• Two boxes are kept between G and H, and H is below G.\n• No box is kept below J.\n• The number of boxes between J and H is the same as the number of boxes between H and G.\n• L is kept immediately above H.\n• Only one box is kept between K and G.\n• I is kept immediately above K.\n• The number of boxes kept above M is the same as the number of boxes kept below L.",
+          "prompt": "Which of the following statements is true?",
+          "options": [
+            "I is kept immediately above G",
+            "Only three boxes are kept above M",
+            "M is kept immediately below L",
+            "Exactly two boxes are kept between J and H",
+            "Only two boxes are kept between H and M"
+          ],
+          "answer": "D",
+          "explanation": "Stack (top → bottom): I, K, (unnamed), G, M, L, H, (unnamed), (unnamed), J — 10 boxes in all. J (1) and H (4) have positions 2 and 3 between them → two boxes: true. Position 8 (unnamed) is above G, not I. Four boxes are above M. M is above L. Only L lies between H and M.",
+          "steps": [
+            "J = 1, H = 4 → two boxes between ✓.",
+            "Above G is an unnamed box; four boxes are above M; M (6) is above L (5); one box between H and M."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top → bottom)",
+            "headers": [
+              "Position from bottom",
+              "Box"
+            ],
+            "rows": [
+              [
+                "10",
+                "I"
+              ],
+              [
+                "9",
+                "K"
+              ],
+              [
+                "8",
+                "(unnamed)"
+              ],
+              [
+                "7",
+                "G"
+              ],
+              [
+                "6",
+                "M"
+              ],
+              [
+                "5",
+                "L"
+              ],
+              [
+                "4",
+                "H"
+              ],
+              [
+                "3",
+                "(unnamed)"
+              ],
+              [
+                "2",
+                "(unnamed)"
+              ],
+              [
+                "1",
+                "J"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-11",
+          "passage": "Six students — B, C, D, E, F and G — scored different marks in a test: 58, 64, 71, 77, 85 and 92 (not necessarily in this order). Each of them likes a different subject — Maths, Physics, Chemistry, Biology, History and Civics.\n• B scored more marks than only two students.\n• E scored more than B but less than F.\n• G scored less than B.\n• The difference between the marks of F and D is 27.\n• The student who likes History scored 13 marks more than the student who likes Physics.\n• The student who likes Chemistry scored more than the one who likes Physics but less than the one who likes History. G does not like Chemistry.\n• The student who likes Maths scored 7 marks more than the student who likes Biology.",
+          "prompt": "Who scored 77 marks?",
+          "options": [
+            "E",
+            "B",
+            "F",
+            "G",
+            "C"
+          ],
+          "answer": "A",
+          "explanation": "Final table: C 92 Maths, F 85 Biology, E 77 History, B 71 Chemistry, G 64 Physics, D 58 Civics. E scored 77.",
+          "steps": [
+            "B scored more than only two → B is third from the bottom = 71.",
+            "E and F are above B with F > E. F − D = 27: from F ∈ {77, 85, 92}, only 85 − 58 works → F 85, D 58.",
+            "G < B → G 64. E is between B and F → E 77. C gets 92.",
+            "History − Physics = 13 → (77, 64) or (71, 58). If (71, 58), Chemistry would be 64 = G, but G is not Chemistry ✗. So History E 77, Physics G 64, Chemistry B 71.",
+            "Maths − Biology = 7 among C 92, F 85, D 58 → Maths C, Biology F. D likes Civics."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table (highest → lowest)",
+            "headers": [
+              "Marks",
+              "Student",
+              "Subject"
+            ],
+            "rows": [
+              [
+                "92",
+                "C",
+                "Maths"
+              ],
+              [
+                "85",
+                "F",
+                "Biology"
+              ],
+              [
+                "77",
+                "E",
+                "History"
+              ],
+              [
+                "71",
+                "B",
+                "Chemistry"
+              ],
+              [
+                "64",
+                "G",
+                "Physics"
+              ],
+              [
+                "58",
+                "D",
+                "Civics"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-12",
+          "passage": "Six students — B, C, D, E, F and G — scored different marks in a test: 58, 64, 71, 77, 85 and 92 (not necessarily in this order). Each of them likes a different subject — Maths, Physics, Chemistry, Biology, History and Civics.\n• B scored more marks than only two students.\n• E scored more than B but less than F.\n• G scored less than B.\n• The difference between the marks of F and D is 27.\n• The student who likes History scored 13 marks more than the student who likes Physics.\n• The student who likes Chemistry scored more than the one who likes Physics but less than the one who likes History. G does not like Chemistry.\n• The student who likes Maths scored 7 marks more than the student who likes Biology.",
+          "prompt": "Which subject does F like?",
+          "options": [
+            "Maths",
+            "History",
+            "Biology",
+            "Civics",
+            "Chemistry"
+          ],
+          "answer": "C",
+          "explanation": "Final table: C 92 Maths, F 85 Biology, E 77 History, B 71 Chemistry, G 64 Physics, D 58 Civics. Maths − Biology = 7 fits only C (92) and F (85) → F likes Biology.",
+          "steps": [
+            "F scored 85.",
+            "Maths − Biology = 7 → 92 and 85.",
+            "F → Biology."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table (highest → lowest)",
+            "headers": [
+              "Marks",
+              "Student",
+              "Subject"
+            ],
+            "rows": [
+              [
+                "92",
+                "C",
+                "Maths"
+              ],
+              [
+                "85",
+                "F",
+                "Biology"
+              ],
+              [
+                "77",
+                "E",
+                "History"
+              ],
+              [
+                "71",
+                "B",
+                "Chemistry"
+              ],
+              [
+                "64",
+                "G",
+                "Physics"
+              ],
+              [
+                "58",
+                "D",
+                "Civics"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-13",
+          "passage": "Six students — B, C, D, E, F and G — scored different marks in a test: 58, 64, 71, 77, 85 and 92 (not necessarily in this order). Each of them likes a different subject — Maths, Physics, Chemistry, Biology, History and Civics.\n• B scored more marks than only two students.\n• E scored more than B but less than F.\n• G scored less than B.\n• The difference between the marks of F and D is 27.\n• The student who likes History scored 13 marks more than the student who likes Physics.\n• The student who likes Chemistry scored more than the one who likes Physics but less than the one who likes History. G does not like Chemistry.\n• The student who likes Maths scored 7 marks more than the student who likes Biology.",
+          "prompt": "What is the difference between the marks of the students who like Maths and Physics?",
+          "options": [
+            "21",
+            "28",
+            "27",
+            "15",
+            "34"
+          ],
+          "answer": "B",
+          "explanation": "Final table: C 92 Maths, F 85 Biology, E 77 History, B 71 Chemistry, G 64 Physics, D 58 Civics. Maths = C (92), Physics = G (64) → 28.",
+          "steps": [
+            "Maths = 92.",
+            "Physics = 64.",
+            "92 − 64 = 28."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table (highest → lowest)",
+            "headers": [
+              "Marks",
+              "Student",
+              "Subject"
+            ],
+            "rows": [
+              [
+                "92",
+                "C",
+                "Maths"
+              ],
+              [
+                "85",
+                "F",
+                "Biology"
+              ],
+              [
+                "77",
+                "E",
+                "History"
+              ],
+              [
+                "71",
+                "B",
+                "Chemistry"
+              ],
+              [
+                "64",
+                "G",
+                "Physics"
+              ],
+              [
+                "58",
+                "D",
+                "Civics"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-14",
+          "passage": "Six students — B, C, D, E, F and G — scored different marks in a test: 58, 64, 71, 77, 85 and 92 (not necessarily in this order). Each of them likes a different subject — Maths, Physics, Chemistry, Biology, History and Civics.\n• B scored more marks than only two students.\n• E scored more than B but less than F.\n• G scored less than B.\n• The difference between the marks of F and D is 27.\n• The student who likes History scored 13 marks more than the student who likes Physics.\n• The student who likes Chemistry scored more than the one who likes Physics but less than the one who likes History. G does not like Chemistry.\n• The student who likes Maths scored 7 marks more than the student who likes Biology.",
+          "prompt": "How many students scored more than the student who likes Chemistry?",
+          "options": [
+            "Two",
+            "Four",
+            "One",
+            "Five",
+            "Three"
+          ],
+          "answer": "E",
+          "explanation": "Final table: C 92 Maths, F 85 Biology, E 77 History, B 71 Chemistry, G 64 Physics, D 58 Civics. Chemistry = B (71). E, F and C scored more → three.",
+          "steps": [
+            "Chemistry = B with 71.",
+            "Above 71: 77, 85, 92 → 3 students."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table (highest → lowest)",
+            "headers": [
+              "Marks",
+              "Student",
+              "Subject"
+            ],
+            "rows": [
+              [
+                "92",
+                "C",
+                "Maths"
+              ],
+              [
+                "85",
+                "F",
+                "Biology"
+              ],
+              [
+                "77",
+                "E",
+                "History"
+              ],
+              [
+                "71",
+                "B",
+                "Chemistry"
+              ],
+              [
+                "64",
+                "G",
+                "Physics"
+              ],
+              [
+                "58",
+                "D",
+                "Civics"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-15",
+          "passage": "Six students — B, C, D, E, F and G — scored different marks in a test: 58, 64, 71, 77, 85 and 92 (not necessarily in this order). Each of them likes a different subject — Maths, Physics, Chemistry, Biology, History and Civics.\n• B scored more marks than only two students.\n• E scored more than B but less than F.\n• G scored less than B.\n• The difference between the marks of F and D is 27.\n• The student who likes History scored 13 marks more than the student who likes Physics.\n• The student who likes Chemistry scored more than the one who likes Physics but less than the one who likes History. G does not like Chemistry.\n• The student who likes Maths scored 7 marks more than the student who likes Biology.",
+          "prompt": "What are the total marks of D and the student who likes History?",
+          "options": [
+            "129",
+            "142",
+            "135",
+            "122",
+            "143"
+          ],
+          "answer": "C",
+          "explanation": "Final table: C 92 Maths, F 85 Biology, E 77 History, B 71 Chemistry, G 64 Physics, D 58 Civics. D = 58, History = E (77) → 135.",
+          "steps": [
+            "D = 58.",
+            "History = E = 77.",
+            "58 + 77 = 135."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table (highest → lowest)",
+            "headers": [
+              "Marks",
+              "Student",
+              "Subject"
+            ],
+            "rows": [
+              [
+                "92",
+                "C",
+                "Maths"
+              ],
+              [
+                "85",
+                "F",
+                "Biology"
+              ],
+              [
+                "77",
+                "E",
+                "History"
+              ],
+              [
+                "71",
+                "B",
+                "Chemistry"
+              ],
+              [
+                "64",
+                "G",
+                "Physics"
+              ],
+              [
+                "58",
+                "D",
+                "Civics"
+              ]
+            ]
+          },
+          "topic": "advanced-puzzles"
+        },
+        {
+          "id": "mains-m2-rea-16",
+          "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• P sits at one of the corners. U sits immediately to the left of P.\n• T sits diagonally opposite P.\n• W sits immediately to the right of T.\n• Q sits at the middle of the side opposite to U.\n• V sits second to the left of T.\n• S sits immediately to the right of P.",
+          "prompt": "Who sits second to the right of Q?",
+          "options": [
+            "T",
+            "W",
+            "P",
+            "U",
+            "S"
+          ],
+          "answer": "E",
+          "explanation": "Clockwise from the top-left corner: P (corner), U (side), R (corner), W (side), T (corner), Q (side), V (corner), S (side). Q faces outside, so Q's right is clockwise: V, then S.",
+          "steps": [
+            "Corner persons face the centre (left = clockwise); side persons face outside (left = anticlockwise).",
+            "Put P at the top-left corner. U is immediately left of P → U at the middle of the top side. S is immediately right of P → S at the middle of the left side.",
+            "T is diagonally opposite P → bottom-right corner. W is immediately right of T (anticlockwise) → middle of the right side.",
+            "Q sits at the middle of the side opposite U → bottom side. V is second to the left of T (clockwise) → bottom-left corner.",
+            "R takes the last seat — the top-right corner."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved square table (top view)",
+            "headers": [
+              "Left",
+              "Middle",
+              "Right"
+            ],
+            "rows": [
+              [
+                "P (faces centre)",
+                "U (faces outside)",
+                "R (faces centre)"
+              ],
+              [
+                "S (faces outside)",
+                "TABLE",
+                "W (faces outside)"
+              ],
+              [
+                "V (faces centre)",
+                "Q (faces outside)",
+                "T (faces centre)"
+              ]
+            ]
+          },
+          "topic": "advanced-seating"
+        },
+        {
+          "id": "mains-m2-rea-17",
+          "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• P sits at one of the corners. U sits immediately to the left of P.\n• T sits diagonally opposite P.\n• W sits immediately to the right of T.\n• Q sits at the middle of the side opposite to U.\n• V sits second to the left of T.\n• S sits immediately to the right of P.",
+          "prompt": "Who sits immediately to the left of W?",
+          "options": [
+            "T",
+            "U",
+            "Q",
+            "R",
+            "S"
+          ],
+          "answer": "D",
+          "explanation": "Clockwise from the top-left corner: P (corner), U (side), R (corner), W (side), T (corner), Q (side), V (corner), S (side). W faces outside, so W's left is anticlockwise → R.",
+          "steps": [
+            "W sits at a side → faces outside.",
+            "Left = anticlockwise → R."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved square table (top view)",
+            "headers": [
+              "Left",
+              "Middle",
+              "Right"
+            ],
+            "rows": [
+              [
+                "P (faces centre)",
+                "U (faces outside)",
+                "R (faces centre)"
+              ],
+              [
+                "S (faces outside)",
+                "TABLE",
+                "W (faces outside)"
+              ],
+              [
+                "V (faces centre)",
+                "Q (faces outside)",
+                "T (faces centre)"
+              ]
+            ]
+          },
+          "topic": "advanced-seating"
+        },
+        {
+          "id": "mains-m2-rea-18",
+          "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• P sits at one of the corners. U sits immediately to the left of P.\n• T sits diagonally opposite P.\n• W sits immediately to the right of T.\n• Q sits at the middle of the side opposite to U.\n• V sits second to the left of T.\n• S sits immediately to the right of P.",
+          "prompt": "How many persons sit between R and V when counted from the right of R?",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "One",
+            "Five"
+          ],
+          "answer": "B",
+          "explanation": "Clockwise from the top-left corner: P (corner), U (side), R (corner), W (side), T (corner), Q (side), V (corner), S (side). R sits at a corner (faces the centre), so R's right is anticlockwise: U, P, S, then V → three persons.",
+          "steps": [
+            "R faces the centre → right = anticlockwise.",
+            "R → U → P → S → V.",
+            "Between: 3."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved square table (top view)",
+            "headers": [
+              "Left",
+              "Middle",
+              "Right"
+            ],
+            "rows": [
+              [
+                "P (faces centre)",
+                "U (faces outside)",
+                "R (faces centre)"
+              ],
+              [
+                "S (faces outside)",
+                "TABLE",
+                "W (faces outside)"
+              ],
+              [
+                "V (faces centre)",
+                "Q (faces outside)",
+                "T (faces centre)"
+              ]
+            ]
+          },
+          "topic": "advanced-seating"
+        },
+        {
+          "id": "mains-m2-rea-19",
+          "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• P sits at one of the corners. U sits immediately to the left of P.\n• T sits diagonally opposite P.\n• W sits immediately to the right of T.\n• Q sits at the middle of the side opposite to U.\n• V sits second to the left of T.\n• S sits immediately to the right of P.",
+          "prompt": "What is the position of T with respect to Q?",
+          "options": [
+            "Immediately to the left of Q",
+            "Immediately to the right of Q",
+            "Second to the left of Q",
+            "Second to the right of Q",
+            "Third to the right of Q"
+          ],
+          "answer": "A",
+          "explanation": "Clockwise from the top-left corner: P (corner), U (side), R (corner), W (side), T (corner), Q (side), V (corner), S (side). Q faces outside, so Q's left is anticlockwise — the next seat that way is T.",
+          "steps": [
+            "Q faces outside → left = anticlockwise.",
+            "Anticlockwise neighbour of Q = T."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved square table (top view)",
+            "headers": [
+              "Left",
+              "Middle",
+              "Right"
+            ],
+            "rows": [
+              [
+                "P (faces centre)",
+                "U (faces outside)",
+                "R (faces centre)"
+              ],
+              [
+                "S (faces outside)",
+                "TABLE",
+                "W (faces outside)"
+              ],
+              [
+                "V (faces centre)",
+                "Q (faces outside)",
+                "T (faces centre)"
+              ]
+            ]
+          },
+          "topic": "advanced-seating"
+        },
+        {
+          "id": "mains-m2-rea-20",
+          "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• P sits at one of the corners. U sits immediately to the left of P.\n• T sits diagonally opposite P.\n• W sits immediately to the right of T.\n• Q sits at the middle of the side opposite to U.\n• V sits second to the left of T.\n• S sits immediately to the right of P.",
+          "prompt": "Which of the following statements is true?",
+          "options": [
+            "R sits second to the right of U",
+            "V sits immediately to the left of Q",
+            "S and W face the same direction",
+            "P and V face different directions",
+            "U sits third to the left of T"
+          ],
+          "answer": "C",
+          "explanation": "Clockwise from the top-left corner: P (corner), U (side), R (corner), W (side), T (corner), Q (side), V (corner), S (side). S and W both sit at the middle of sides, so both face outside — true. Second to the right of U (clockwise for U) is W, not R. V is on Q's right, not left. P and V both sit at corners and face the centre. Third to the left of T is S, not U.",
+          "steps": [
+            "S and W are side seats → both face outside ✓.",
+            "U's second right = W; Q's left = T; P and V both face the centre; T's third left = S."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved square table (top view)",
+            "headers": [
+              "Left",
+              "Middle",
+              "Right"
+            ],
+            "rows": [
+              [
+                "P (faces centre)",
+                "U (faces outside)",
+                "R (faces centre)"
+              ],
+              [
+                "S (faces outside)",
+                "TABLE",
+                "W (faces outside)"
+              ],
+              [
+                "V (faces centre)",
+                "Q (faces outside)",
+                "T (faces centre)"
+              ]
+            ]
+          },
+          "topic": "advanced-seating"
+        },
+        {
+          "id": "mains-m2-rea-21",
+          "passage": "A word arrangement machine rearranges an input line of words step by step, following a fixed rule. Here is an illustration:\nInput: equity tax insurance bond investment rupee savings dividend\nStep I: investment equity insurance bond rupee savings dividend tax\nStep II: investment insurance equity rupee savings dividend bond tax\nStep III: investment insurance dividend equity savings rupee bond tax\nStep IV: investment insurance dividend savings equity rupee bond tax\n(Step IV is the last step for this input.)\nUsing the same rule, answer the questions for this input:\nInput: credit fee inflation loan settlement asset deposit interest",
+          "prompt": "Which of the following is the last step of the arrangement?",
+          "options": [
+            "settlement inflation interest credit deposit asset loan fee",
+            "settlement inflation interest deposit credit asset loan fee",
+            "settlement inflation interest deposit credit asset fee loan",
+            "settlement interest inflation deposit credit asset loan fee",
+            "settlement inflation interest credit deposit loan asset fee"
+          ],
+          "answer": "B",
+          "explanation": "Rule: in each step, the longest word not yet arranged goes to the next place from the left, and the shortest word not yet arranged goes to the next place from the right.\nInput: credit fee inflation loan settlement asset deposit interest\nStep I: settlement credit inflation loan asset deposit interest fee\nStep II: settlement inflation credit asset deposit interest loan fee\nStep III: settlement inflation interest credit deposit asset loan fee\nStep IV: settlement inflation interest deposit credit asset loan fee",
+          "steps": [
+            "Rule: in each step, the longest word not yet arranged goes to the next place from the left, and the shortest word not yet arranged goes to the next place from the right.",
+            "Lengths: settlement 10, inflation 9, interest 8, deposit 7, credit 6, asset 5, loan 4, fee 3.",
+            "Final: longest to shortest from left to right."
+          ],
+          "difficulty": "medium",
+          "topic": "input-output"
+        },
+        {
+          "id": "mains-m2-rea-22",
+          "passage": "A word arrangement machine rearranges an input line of words step by step, following a fixed rule. Here is an illustration:\nInput: equity tax insurance bond investment rupee savings dividend\nStep I: investment equity insurance bond rupee savings dividend tax\nStep II: investment insurance equity rupee savings dividend bond tax\nStep III: investment insurance dividend equity savings rupee bond tax\nStep IV: investment insurance dividend savings equity rupee bond tax\n(Step IV is the last step for this input.)\nUsing the same rule, answer the questions for this input:\nInput: credit fee inflation loan settlement asset deposit interest",
+          "prompt": "In Step II, which word is second to the left of 'interest'?",
+          "options": [
+            "asset",
+            "deposit",
+            "credit",
+            "loan",
+            "inflation"
+          ],
+          "answer": "A",
+          "explanation": "Rule: in each step, the longest word not yet arranged goes to the next place from the left, and the shortest word not yet arranged goes to the next place from the right. Step II: settlement inflation credit asset deposit interest loan fee. Left of 'interest': deposit, then asset.",
+          "steps": [
+            "Step II: settlement inflation credit asset deposit interest loan fee",
+            "Second to the left of interest = asset."
+          ],
+          "difficulty": "easy",
+          "topic": "input-output"
+        },
+        {
+          "id": "mains-m2-rea-23",
+          "passage": "A word arrangement machine rearranges an input line of words step by step, following a fixed rule. Here is an illustration:\nInput: equity tax insurance bond investment rupee savings dividend\nStep I: investment equity insurance bond rupee savings dividend tax\nStep II: investment insurance equity rupee savings dividend bond tax\nStep III: investment insurance dividend equity savings rupee bond tax\nStep IV: investment insurance dividend savings equity rupee bond tax\n(Step IV is the last step for this input.)\nUsing the same rule, answer the questions for this input:\nInput: credit fee inflation loan settlement asset deposit interest",
+          "prompt": "Which word is fourth from the right end in Step III?",
+          "options": [
+            "asset",
+            "credit",
+            "loan",
+            "deposit",
+            "interest"
+          ],
+          "answer": "D",
+          "explanation": "Rule: in each step, the longest word not yet arranged goes to the next place from the left, and the shortest word not yet arranged goes to the next place from the right. Step III: settlement inflation interest credit deposit asset loan fee. From the right: fee, loan, asset, deposit.",
+          "steps": [
+            "Step III: settlement inflation interest credit deposit asset loan fee",
+            "Counting from the right: fee (1), loan (2), asset (3), deposit (4)."
+          ],
+          "difficulty": "medium",
+          "topic": "input-output"
+        },
+        {
+          "id": "mains-m2-rea-24",
+          "passage": "A word arrangement machine rearranges an input line of words step by step, following a fixed rule. Here is an illustration:\nInput: equity tax insurance bond investment rupee savings dividend\nStep I: investment equity insurance bond rupee savings dividend tax\nStep II: investment insurance equity rupee savings dividend bond tax\nStep III: investment insurance dividend equity savings rupee bond tax\nStep IV: investment insurance dividend savings equity rupee bond tax\n(Step IV is the last step for this input.)\nUsing the same rule, answer the questions for this input:\nInput: credit fee inflation loan settlement asset deposit interest",
+          "prompt": "In which of the following is 'credit' the fourth word from the left?",
+          "options": [
+            "Input",
+            "Step I",
+            "Step II",
+            "Step IV",
+            "Step III"
+          ],
+          "answer": "E",
+          "explanation": "Rule: in each step, the longest word not yet arranged goes to the next place from the left, and the shortest word not yet arranged goes to the next place from the right.\nInput: credit fee inflation loan settlement asset deposit interest\nStep I: settlement credit inflation loan asset deposit interest fee\nStep II: settlement inflation credit asset deposit interest loan fee\nStep III: settlement inflation interest credit deposit asset loan fee\nStep IV: settlement inflation interest deposit credit asset loan fee\nOnly in Step III is 'credit' the fourth word.",
+          "steps": [
+            "credit is 1st in the input, 2nd in Step I, 3rd in Step II.",
+            "Step III: settlement inflation interest credit… → 4th ✓.",
+            "Step IV: deposit moves ahead, credit becomes 5th."
+          ],
+          "difficulty": "hard",
+          "topic": "input-output"
+        },
+        {
+          "id": "mains-m2-rea-25",
+          "passage": "A word arrangement machine rearranges an input line of words step by step, following a fixed rule. Here is an illustration:\nInput: equity tax insurance bond investment rupee savings dividend\nStep I: investment equity insurance bond rupee savings dividend tax\nStep II: investment insurance equity rupee savings dividend bond tax\nStep III: investment insurance dividend equity savings rupee bond tax\nStep IV: investment insurance dividend savings equity rupee bond tax\n(Step IV is the last step for this input.)\nUsing the same rule, answer the questions for this input:\nInput: credit fee inflation loan settlement asset deposit interest",
+          "prompt": "How many words are there between 'credit' and 'fee' in Step I?",
+          "options": [
+            "Five",
+            "Four",
+            "Six",
+            "Three",
+            "Two"
+          ],
+          "answer": "A",
+          "explanation": "Rule: in each step, the longest word not yet arranged goes to the next place from the left, and the shortest word not yet arranged goes to the next place from the right. Step I: settlement credit inflation loan asset deposit interest fee. Between 'credit' and 'fee': inflation, loan, asset, deposit, interest → five.",
+          "steps": [
+            "Step I: settlement credit inflation loan asset deposit interest fee",
+            "Count words between credit and fee → 5."
+          ],
+          "difficulty": "medium",
+          "topic": "input-output"
+        },
+        {
+          "id": "mains-m2-rea-26",
+          "passage": "A public sector bank has decided to open 'women-only' branches, fully staffed by women, in three districts, to increase the number of women who hold bank accounts there.",
+          "prompt": "Which of the following is an assumption on which the bank's decision is based?",
+          "options": [
+            "Men will not be allowed to open accounts anywhere in these districts.",
+            "Some women in these districts hesitate to visit regular branches and would feel more comfortable in branches run by women.",
+            "All women in these districts already have bank accounts.",
+            "Women-only branches will earn bigger profits than other branches.",
+            "Women employees are better at banking work than men."
+          ],
+          "answer": "B",
+          "explanation": "The plan expects more women to open accounts if branches are run by women. That makes sense only if some women hold back from regular branches — the bank must take this for granted. 'All women already have accounts' would make the plan pointless; profit and 'better at work' are not needed.",
+          "steps": [
+            "Goal: more women account holders.",
+            "Means: branches run by women.",
+            "Link needed: some women avoid regular branches → this is the assumption."
+          ],
+          "difficulty": "medium",
+          "topic": "critical-reasoning"
+        },
+        {
+          "id": "mains-m2-rea-27",
+          "passage": "A state government claims that its free laptop scheme for college students has improved learning. It points out that the pass percentage in final-year university exams rose from 72% to 81% in the year after the scheme began.",
+          "prompt": "Which of the following, if true, most weakens the government's claim?",
+          "options": [
+            "Most students used the laptops to attend online classes and read notes.",
+            "The scheme cost the state ₹500 crore.",
+            "Students of private colleges did not receive laptops.",
+            "In the same year, the university made the exam pattern easier and lowered the pass marks from 40 to 33.",
+            "The pass percentage had stayed at about 72% for three years before the scheme."
+          ],
+          "answer": "D",
+          "explanation": "The claim uses a higher pass percentage as proof of better learning due to laptops. An easier exam and lower pass marks explain the rise without any learning gain, so the proof falls apart. The 'online classes' and 'stayed at 72%' options support the claim; cost and private colleges are irrelevant.",
+          "steps": [
+            "Claim: laptops → better results.",
+            "A weakener gives another reason for the higher pass rate.",
+            "Easier exam and lower pass marks → strongest weakener."
+          ],
+          "difficulty": "medium",
+          "topic": "critical-reasoning"
+        },
+        {
+          "id": "mains-m2-rea-28",
+          "passage": "A payments company says that adding a voice-based payment option in regional languages to its app will increase digital payments among elderly people in small towns.",
+          "prompt": "Which of the following, if true, most strengthens the company's claim?",
+          "options": [
+            "Many elderly people find voice commands confusing to use.",
+            "Voice assistants are popular among young users in big cities.",
+            "In a trial in two small towns, elderly users made three times more digital payments after the voice option was added.",
+            "The company has a large market share in metro cities.",
+            "Regional-language newspapers carry many advertisements for payment apps."
+          ],
+          "answer": "C",
+          "explanation": "The best strengthener is direct evidence that the change works for the exact group in question. A trial with elderly users in small towns showing a big rise does this. 'Voice commands are confusing' weakens the claim; the rest talk about other groups or are irrelevant.",
+          "steps": [
+            "Claim: voice option → more payments by elderly in small towns.",
+            "Look for evidence about that exact group.",
+            "The small-town trial gives it → strongest."
+          ],
+          "difficulty": "easy",
+          "topic": "critical-reasoning"
+        },
+        {
+          "id": "mains-m2-rea-29",
+          "passage": "Gold loans given by banks in India grew by 25% last year, while personal loans grew by 12%. Banks say most of the new gold loans were taken by small traders and farmers who needed money quickly.",
+          "prompt": "Consider this inference in the light of the passage: 'Last year, personal loans grew faster than gold loans.' Mark the inference as definitely true, probably true, data inadequate, probably false or definitely false.",
+          "options": [
+            "Definitely true",
+            "Probably true",
+            "Data inadequate",
+            "Probably false",
+            "Definitely false"
+          ],
+          "answer": "E",
+          "explanation": "The passage says gold loans grew by 25% and personal loans by only 12%. So personal loans grew more slowly. The inference directly contradicts the given facts → Definitely false.",
+          "steps": [
+            "Gold loans: +25%. Personal loans: +12%.",
+            "Personal loans grew slower, not faster.",
+            "Contradicts the passage → Definitely false."
+          ],
+          "difficulty": "easy",
+          "topic": "critical-reasoning"
+        },
+        {
+          "id": "mains-m2-rea-30",
+          "passage": "Over five years, the number of bank branches in a rural block doubled. Yet a survey found that the share of families borrowing from private moneylenders did not fall at all.",
+          "prompt": "Which of the following can best explain this situation?",
+          "options": [
+            "The new branches have air-conditioned halls and token machines.",
+            "Moneylenders charge much higher interest than banks.",
+            "Most families in the block now have savings accounts.",
+            "The number of branches in the block doubled in five years.",
+            "Moneylenders give loans within hours without paperwork, while bank loans need documents and several visits to the branch."
+          ],
+          "answer": "E",
+          "explanation": "We need a reason why families still prefer moneylenders even with more banks nearby. Speed and no paperwork explain it. 'Higher interest' is a reason to AVOID moneylenders, so it deepens the puzzle instead of explaining it; the others do not explain the borrowing choice.",
+          "steps": [
+            "Puzzle: more branches, but moneylender use unchanged.",
+            "Need an advantage moneylenders still have.",
+            "Quick loans without paperwork → best explanation."
+          ],
+          "difficulty": "hard",
+          "topic": "critical-reasoning"
+        },
+        {
+          "id": "mains-m2-rea-31",
+          "prompt": "Statement: The RBI has advised banks to publish the names of wilful defaulters on their websites.\nAssumptions:\nI. All defaulters will repay their loans once their names are published.\nII. Public naming may put pressure on wilful defaulters to repay.\nWhich of the assumptions is/are implicit in the statement?",
+          "options": [
+            "Only assumption I is implicit",
+            "Only assumption II is implicit",
+            "Either I or II is implicit",
+            "Neither I nor II is implicit",
+            "Both I and II are implicit"
+          ],
+          "answer": "B",
+          "explanation": "An assumption is something the advisor must take for granted. The RBI only needs to believe naming may create pressure to repay (II). It need not believe that ALL defaulters will repay — I is too strong, so it is not implicit.",
+          "steps": [
+            "Why publish names? To put pressure on defaulters → II implicit.",
+            "'All will repay' is an extreme claim not needed for the advice → I not implicit.",
+            "Only II."
+          ],
+          "difficulty": "medium",
+          "topic": "statement-based"
+        },
+        {
+          "id": "mains-m2-rea-32",
+          "prompt": "Statement: A few customers complained that the passbook printing machine at a bank branch was not working for two days.\nCourses of action:\nI. The branch manager should be suspended immediately.\nII. The bank should stop issuing passbooks to all its customers.\nWhich of the courses of action logically follow(s)?",
+          "options": [
+            "Only I follows",
+            "Only II follows",
+            "Either I or II follows",
+            "Neither I nor II follows",
+            "Both I and II follow"
+          ],
+          "answer": "D",
+          "explanation": "A course of action must be practical and must solve the problem. Suspending the manager for a two-day machine fault is too harsh, and stopping passbooks for everyone punishes all customers instead of fixing the machine. Neither follows; the sensible step would be to repair the machine.",
+          "steps": [
+            "Problem: one machine not working.",
+            "I: harsh, does not fix the machine → no.",
+            "II: extreme, hurts everyone → no. Neither follows."
+          ],
+          "difficulty": "easy",
+          "topic": "statement-based"
+        },
+        {
+          "id": "mains-m2-rea-33",
+          "prompt": "Statement I: Many flights to and from Srinagar were cancelled on Monday.\nStatement II: Schools across the Kashmir valley remained closed on Monday.\nRead both statements and decide their relationship.",
+          "options": [
+            "Statement I is the cause and statement II is its effect",
+            "Statement II is the cause and statement I is its effect",
+            "Both the statements I and II are independent causes",
+            "Both the statements I and II are effects of independent causes",
+            "Both the statements I and II are effects of some common cause"
+          ],
+          "answer": "E",
+          "explanation": "Flight cancellations do not cause school closures, and school closures do not cancel flights. Both are likely results of one common reason, such as heavy snowfall on Monday. So both are effects of a common cause.",
+          "steps": [
+            "Does I cause II, or II cause I? No.",
+            "Both happened on the same day in the same region.",
+            "A single reason (e.g. heavy snowfall) explains both → common cause."
+          ],
+          "difficulty": "medium",
+          "topic": "statement-based"
+        },
+        {
+          "id": "mains-m2-rea-34",
+          "prompt": "Should banks charge a fee for every cash withdrawal made at the branch counter?\nArguments:\nI. Yes, it will push customers towards digital channels and reduce crowding at branches.\nII. No, banks should never charge customers for any service.\nWhich of the arguments is/are strong?",
+          "options": [
+            "Only argument I is strong",
+            "Only argument II is strong",
+            "Either I or II is strong",
+            "Neither I nor II is strong",
+            "Both I and II are strong"
+          ],
+          "answer": "A",
+          "explanation": "A strong argument is important and directly related to the question. I gives a real, relevant benefit (less crowding, more digital use). II makes a sweeping claim — 'never … any service' — that is not realistic and does not deal with this particular fee, so it is weak.",
+          "steps": [
+            "I: practical and related → strong.",
+            "II: absolute words ('never', 'any') → weak.",
+            "Only I is strong."
+          ],
+          "difficulty": "medium",
+          "topic": "statement-based"
+        },
+        {
+          "id": "mains-m2-rea-35",
+          "prompt": "Statement: Notice in a bank branch — 'Customers are requested to update their KYC documents before 31 March to avoid freezing of their accounts.'\nAssumptions:\nI. All customers of the branch have outdated KYC documents.\nII. Customers would like to avoid their accounts being frozen.\nWhich of the assumptions is/are implicit in the statement?",
+          "options": [
+            "Only assumption I is implicit",
+            "Only assumption II is implicit",
+            "Either I or II is implicit",
+            "Neither I nor II is implicit",
+            "Both I and II are implicit"
+          ],
+          "answer": "B",
+          "explanation": "The notice warns about freezing because the bank takes for granted that customers want to avoid it (II). The notice is addressed to everyone, but it does not assume that EVERY customer's KYC is outdated — those already updated simply ignore it. So I is not implicit.",
+          "steps": [
+            "Why mention freezing? Customers want to avoid it → II implicit.",
+            "A general notice does not mean every customer is outdated → I not implicit.",
+            "Only II."
+          ],
+          "difficulty": "hard",
+          "topic": "statement-based"
+        },
+        {
+          "id": "mains-m2-rea-36",
+          "passage": "In these questions the symbols %, @, #, $ and & are used as follows:\n'A % B' means 'A is neither smaller than nor equal to B'.\n'A @ B' means 'A is not greater than B'.\n'A # B' means 'A is neither greater than nor smaller than B'.\n'A $ B' means 'A is not smaller than B'.\n'A & B' means 'A is neither greater than nor equal to B'.\nAssume the statements are true and decide which conclusion(s) definitely follow.",
+          "prompt": "Statements: D % E, E $ F, F # G, H & G, I @ H\nConclusions:\nI. D % I\nII. I # F",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "A",
+          "explanation": "Decoded: D > E ≥ F = G > H ≥ I. So D > I (I true). I ≤ H < G = F gives I < F, so 'I = F' is false. Only I follows.",
+          "steps": [
+            "Decode: % = '>', @ = '≤', # = '=', $ = '≥', & = '<'.",
+            "Chain: D > E ≥ F = G > H ≥ I.",
+            "I: D > I → true.",
+            "II: actually I < F, so I = F is false.",
+            "Only I follows."
+          ],
+          "difficulty": "medium",
+          "topic": "advanced-logic"
+        },
+        {
+          "id": "mains-m2-rea-37",
+          "passage": "In these questions the symbols %, @, #, $ and & are used as follows:\n'A % B' means 'A is neither smaller than nor equal to B'.\n'A @ B' means 'A is not greater than B'.\n'A # B' means 'A is neither greater than nor smaller than B'.\n'A $ B' means 'A is not smaller than B'.\n'A & B' means 'A is neither greater than nor equal to B'.\nAssume the statements are true and decide which conclusion(s) definitely follow.",
+          "prompt": "Statements: P & Q, Q @ R, S $ R, S % T, U # T\nConclusions:\nI. P & T\nII. S % U",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "B",
+          "explanation": "Decoded: P < Q ≤ R ≤ S > T = U. P and T: the path P < … ≤ S then S > T changes direction → no relation (I does not follow). S > T = U → S > U (II follows).",
+          "steps": [
+            "Decode: % = '>', @ = '≤', # = '=', $ = '≥', & = '<'.",
+            "Chain: P < Q ≤ R ≤ S > T = U.",
+            "I: P vs T — direction changes at S → no relation.",
+            "II: S > T = U → S > U → true.",
+            "Only II follows."
+          ],
+          "difficulty": "hard",
+          "topic": "advanced-logic"
+        },
+        {
+          "id": "mains-m2-rea-38",
+          "prompt": "Statements:\nOnly a few pens are pencils.\nNo pencil is an eraser.\nSome erasers are sharpeners.\nConclusions:\nI. Some sharpeners are pens.\nII. No sharpener is a pen.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "C",
+          "explanation": "Pens and sharpeners are not linked by any definite statement, so neither 'Some sharpeners are pens' nor 'No sharpener is a pen' is certain alone. But they form a complementary pair about the same two groups — one of them must be true → Either I or II follows.",
+          "steps": [
+            "Pens–pencils, pencils–erasers (none), erasers–sharpeners: no definite pens–sharpeners link.",
+            "I alone: not sure. II alone: not sure.",
+            "'Some' and 'No' on the same pair → one must be true → Either I or II."
+          ],
+          "difficulty": "hard",
+          "topic": "advanced-logic"
+        },
+        {
+          "id": "mains-m2-rea-39",
+          "prompt": "Statements:\nAll cards are tokens.\nOnly a few tokens are coins.\nNo coin is a ticket.\nConclusions:\nI. All tokens being coins is a possibility.\nII. Some cards are tickets.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "D",
+          "explanation": "'Only a few tokens are coins' means some tokens are NOT coins, so 'all tokens are coins' is impossible — I fails. Cards may or may not touch tickets (no statement links them) — II is not definite. Neither follows.",
+          "steps": [
+            "'Only a few tokens are coins' → some tokens are not coins → I impossible.",
+            "Cards–tickets: no definite link → II not sure.",
+            "Neither follows."
+          ],
+          "difficulty": "medium",
+          "topic": "advanced-logic"
+        },
+        {
+          "id": "mains-m2-rea-40",
+          "prompt": "Among six friends P, Q, R, S, T and U, each of a different height, who is the tallest?\nI. S is taller than P, Q and R.\nII. U is taller than S.\nIII. T is taller than U.\nDecide which statement(s) are needed to answer the question.",
+          "options": [
+            "Only statements I and II together are sufficient",
+            "Only statements II and III together are sufficient",
+            "Only statements I and III together are sufficient",
+            "All three statements I, II and III together are needed",
+            "Even all three statements together are not sufficient"
+          ],
+          "answer": "D",
+          "explanation": "I + II give U > S > P, Q, R, but T is unknown. II + III give T > U > S, but P, Q, R are unknown. I + III cannot be joined. With all three: T > U > S > P, Q, R → T is the tallest. All three are needed.",
+          "steps": [
+            "Each pair leaves at least one person unplaced.",
+            "All three: T > U > S > (P, Q, R).",
+            "T is the tallest → all three needed."
+          ],
+          "difficulty": "hard",
+          "topic": "advanced-logic"
+        }
+      ]
+    }
+  ]
+}

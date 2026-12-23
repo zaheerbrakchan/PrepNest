@@ -1,0 +1,2329 @@
+{
+  "subject": {
+    "name": "Banking & Economy Awareness",
+    "slug": "banking-awareness",
+    "track": "mains",
+    "position": 14,
+    "description": "Banking, RBI, financial institutions, payments, schemes, economy and markets — the facts and ideas the mains General/Banking Awareness test asks.",
+    "icon": "landmark",
+    "color": "sky"
+  },
+  "topics": [
+    {
+      "slug": "financial-inclusion-schemes",
+      "title": "Financial Inclusion & Government Schemes",
+      "tagline": "Jan Dhan, insurance, pension, Mudra and more — who each scheme is for and what it gives.",
+      "position": 6,
+      "estimated_minutes": 35,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Financial inclusion means bringing every person — even the poorest villager or a street vendor — into the formal banking system. It means having a bank account, being able to save, borrow at fair rates, get insurance and a pension, and send or receive money safely.",
+          "Without it, poor people keep cash at home, borrow from moneylenders at very high interest and have no protection when a family member dies or gets hurt. Government schemes and RBI rules try to close this gap.",
+          "The schemes follow a ladder: first an account (PMJDY), then cheap insurance (PMJJBY, PMSBY), then old-age pension (APY), then small business loans (Mudra, Stand-Up India, PM SVANidhi), and special savings for girls (Sukanya Samriddhi). Government money then reaches the account directly (DBT).",
+          "In the exam, questions ask: who is the scheme for, what does it give, which body runs it, and how it is designed. Exact enrolment numbers change every month, so learn the design, not the counts."
+        ],
+        "real_life": "Think of Ramesh, a vegetable vendor in Anantnag. He opens a zero-balance Jan Dhan account and gets a RuPay card. His gas subsidy now lands straight in that account (DBT). For a small yearly premium auto-debited from the account he has life cover (PMJJBY) and accident cover (PMSBY). He joins APY so he gets a fixed pension after 60. He takes a small PM SVANidhi loan to buy a cart, and later a Shishu Mudra loan to open a small shop. His daughter gets a Sukanya Samriddhi account. That is financial inclusion, step by step.",
+        "key_concepts": [
+          {
+            "title": "PMJDY — Pradhan Mantri Jan Dhan Yojana (2014)",
+            "body": "National Mission for Financial Inclusion, launched on 28 August 2014. Gives a basic savings bank account with zero minimum balance, a RuPay debit card with built-in accident insurance cover, and an overdraft facility for eligible account holders. It is the base on which DBT and the insurance and pension schemes are built.",
+            "example": "A daily-wage worker opens a Jan Dhan account with ₹0 balance and gets a RuPay card the same week."
+          },
+          {
+            "title": "PMJJBY and PMSBY — cheap insurance (2015)",
+            "body": "Both launched in May 2015 for bank or post office account holders, with a one-year cover (1 June to 31 May) renewed every year and premium auto-debited from the account. PMJJBY = life insurance: ₹2 lakh paid on death due to ANY cause; join between 18 and 50 years. PMSBY = accident insurance: ₹2 lakh on accidental death or full disability, ₹1 lakh on partial permanent disability; age 18 to 70.",
+            "example": "Jeevan Jyoti → 'Jeevan' = life (any death). Suraksha → safety from accidents."
+          },
+          {
+            "title": "APY — Atal Pension Yojana (2015)",
+            "body": "A pension scheme mainly for workers in the unorganised sector. Join between 18 and 40 years, pay a monthly/quarterly/half-yearly contribution, and get a guaranteed minimum monthly pension of ₹1,000 to ₹5,000 (you choose the slab) after age 60. It is administered by PFRDA through the NPS structure. From 1 October 2022, income-tax payers cannot join.",
+            "example": "A 25-year-old tailor picks the ₹3,000 pension slab; the earlier you join, the smaller the monthly contribution."
+          },
+          {
+            "title": "PM Mudra Yojana (2015) — loans for micro businesses",
+            "body": "Collateral-free loans to non-corporate, non-farm small and micro enterprises (shops, small manufacturers, service units, and activities allied to agriculture). MUDRA (Micro Units Development & Refinance Agency) is a subsidiary of SIDBI. It does not lend directly; it refinances banks, NBFCs and MFIs that lend. Categories: Shishu up to ₹50,000; Kishore ₹50,000 to ₹5 lakh; Tarun ₹5 lakh to ₹10 lakh (a higher 'Tarun Plus' slab for good repayers of Tarun loans was added later).",
+            "example": "Shishu (baby) → Kishore (teenager) → Tarun (young adult): the loan grows as the business grows."
+          },
+          {
+            "title": "Stand-Up India (2016) and PM SVANidhi (2020)",
+            "body": "Stand-Up India: bank loans from ₹10 lakh to ₹1 crore for setting up a greenfield (brand-new) enterprise, with each bank branch expected to give at least one such loan to an SC/ST borrower and at least one to a woman borrower. PM SVANidhi (June 2020): small working-capital loans for street vendors to restart after the COVID-19 lockdown, given in steps — a bigger loan becomes available after the earlier one is repaid on time — with interest subsidy and cashback for digital transactions. It is run by the Ministry of Housing and Urban Affairs.",
+            "example": "A woman entrepreneur starting a new food-processing unit → Stand-Up India. A chaatwala needing ₹10,000 for stock → PM SVANidhi."
+          },
+          {
+            "title": "Sukanya Samriddhi Yojana (2015)",
+            "body": "Small savings scheme for the girl child, launched in January 2015 under 'Beti Bachao Beti Padhao'. A parent/guardian opens it for a girl below 10 years; normally up to two girls per family (exception for twins/triplets). Deposits are made for 15 years; the account matures 21 years after opening. Up to 50% can be withdrawn for her education after she turns 18. Deposits, interest and maturity amount are all tax-free (EEE). The interest rate is notified by the government every quarter.",
+            "example": "Account opened when the girl is 4 → matures when she is 25."
+          },
+          {
+            "title": "DBT, Business Correspondents and financial literacy",
+            "body": "Direct Benefit Transfer (started 1 January 2013) sends subsidies and benefits straight into beneficiaries' bank accounts, cutting middlemen and leakages; it rests on the JAM trinity — Jan Dhan accounts, Aadhaar and Mobile. Business Correspondents (allowed by RBI in 2006) are agents who provide banking services, including cash deposit and withdrawal, in places without a branch; Business Facilitators only help with non-cash work like spreading awareness and collecting forms. Financial literacy is spread through RBI's Financial Literacy Week, Centres for Financial Literacy and the National Strategy for Financial Education. RBI also publishes a Financial Inclusion Index (FI-Index) on a 0–100 scale built from Access, Usage (highest weight) and Quality.",
+            "example": "A BC agent with a micro-ATM in a village lets a pensioner withdraw cash using Aadhaar and fingerprint."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Name tells the cover",
+            "trick": "Jeevan Jyoti = life (death from any cause). Suraksha Bima = accident only. Atal Pension = pension. Jan Dhan = account.",
+            "example": "'Death due to illness' → only PMJJBY pays, not PMSBY."
+          },
+          {
+            "title": "Age ladder",
+            "trick": "APY 18–40, PMJJBY 18–50, PMSBY 18–70, Sukanya: girl below 10.",
+            "example": "A 55-year-old can join PMSBY but not PMJJBY or APY."
+          },
+          {
+            "title": "Mudra growth story",
+            "trick": "Shishu ≤ ₹50k → Kishore ₹50k–5L → Tarun ₹5L–10L. MUDRA refinances; it is SIDBI's child.",
+            "example": "₹3 lakh loan for a mobile repair shop → Kishore."
+          },
+          {
+            "title": "Who runs what",
+            "trick": "APY → PFRDA. MUDRA → SIDBI subsidiary. PM SVANidhi → Housing & Urban Affairs ministry. Sukanya → small savings (post office and banks).",
+            "example": "'Regulator of APY?' → PFRDA, not IRDAI."
+          },
+          {
+            "title": "Years cluster",
+            "trick": "2014 Jan Dhan; 2015 the big wave (Sukanya in Jan; Mudra in April; PMJJBY, PMSBY, APY in May); 2016 Stand-Up India; 2020 SVANidhi; DBT 2013.",
+            "example": "Which scheme came last? → PM SVANidhi (2020)."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Scheme ↔ beneficiary",
+            "how_to_spot": "'Which scheme is meant for street vendors / girl child / unorganised workers?'",
+            "approach": "Match the person to the scheme: vendor → SVANidhi, girl → Sukanya, unorganised worker pension → APY, SC/ST or woman greenfield → Stand-Up India."
+          },
+          {
+            "name": "Scheme features",
+            "how_to_spot": "Asks for age limit, cover type, loan category, maturity period.",
+            "approach": "Use the age ladder and the name trick. For Mudra use Shishu/Kishore/Tarun limits."
+          },
+          {
+            "name": "Implementing body",
+            "how_to_spot": "'administered by', 'subsidiary of', 'regulated by'.",
+            "approach": "Recall the who-runs-what list. Eliminate regulators of other sectors (SEBI, IRDAI)."
+          },
+          {
+            "name": "Correct / incorrect statement",
+            "how_to_spot": "'Which of the following is NOT correct about…'",
+            "approach": "Check each statement against the core design. One detail (age, cover, who lends) will be wrong."
+          }
+        ],
+        "common_mistakes": [
+          "Mixing PMJJBY (death from any cause) with PMSBY (accident only).",
+          "Thinking MUDRA lends directly to borrowers — it refinances banks, NBFCs and MFIs.",
+          "Writing the wrong regulator for APY: it is PFRDA, not IRDAI or SEBI.",
+          "Saying Sukanya matures at age 21 of the girl — it matures 21 years from the date of opening.",
+          "Confusing Business Correspondents (can handle cash) with Business Facilitators (no cash)."
+        ],
+        "speed_tips": [
+          "First read who the beneficiary is; that alone usually decides the scheme.",
+          "For age questions, write 40-50-70 on rough paper (APY-PMJJBY-PMSBY).",
+          "In 'NOT correct' questions, look for words like 'directly', 'minimum balance', 'only' — they often hide the wrong statement."
+        ],
+        "remember": [
+          "PMJDY (28 Aug 2014): zero-balance account + RuPay card with accident cover + overdraft.",
+          "PMJJBY: life, any cause, 18–50. PMSBY: accident, 18–70. Both one-year renewable, auto-debit.",
+          "APY: 18–40, pension ₹1,000–₹5,000 after 60, PFRDA; income-tax payers excluded from Oct 2022.",
+          "Mudra: Shishu ≤ ₹50k, Kishore ₹50k–₹5L, Tarun ₹5L–₹10L; MUDRA = SIDBI subsidiary, refinances.",
+          "Stand-Up India: ₹10 lakh–₹1 crore, greenfield, SC/ST and women, at least one each per branch.",
+          "PM SVANidhi (2020): street vendors, step-up working-capital loans, MoHUA.",
+          "Sukanya: girl < 10, deposit 15 years, matures 21 years from opening, EEE.",
+          "DBT (2013) rests on JAM: Jan Dhan, Aadhaar, Mobile.",
+          "BC = agent who can handle cash; BF = only facilitation."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A 45-year-old shopkeeper wants cover so that his family gets money if he dies of any cause, including illness. Which scheme fits, and why not the other insurance scheme?",
+          "steps": [
+            "Death due to any cause = life insurance.",
+            "PMJJBY is the life cover scheme; joining age is 18–50, so 45 is allowed.",
+            "PMSBY pays only for accidental death or disability, so death from illness is not covered."
+          ],
+          "answer": "PMJJBY — it covers death due to any cause; PMSBY covers accidents only.",
+          "options": [
+            "PMSBY — it covers death due to any cause; PMJJBY covers accidents only",
+            "Atal Pension Yojana — it pays his family a pension after his death",
+            "PMJJBY — but it covers only accidental death",
+            "PMJJBY — it covers death due to any cause; PMSBY covers accidents only",
+            "Neither — at 45 he is too old to join either scheme"
+          ],
+          "correct": "D",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Shabnam needs ₹4 lakh to expand her tailoring unit. Under which Mudra category will this loan fall, and who actually gives her the money?",
+          "steps": [
+            "Shishu is up to ₹50,000; Kishore is ₹50,000 to ₹5 lakh; Tarun is ₹5 lakh to ₹10 lakh.",
+            "₹4 lakh lies between ₹50,000 and ₹5 lakh → Kishore.",
+            "MUDRA does not lend directly; a bank, NBFC or MFI lends and MUDRA refinances it."
+          ],
+          "answer": "Kishore category; the loan is given by a bank/NBFC/MFI, refinanced by MUDRA.",
+          "options": [
+            "Shishu; given directly by MUDRA",
+            "Kishore; given by a bank/NBFC/MFI, refinanced by MUDRA",
+            "Tarun; given by a bank/NBFC/MFI, refinanced by MUDRA",
+            "Kishore; given directly by MUDRA",
+            "Tarun; given directly by MUDRA"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A Sukanya Samriddhi account is opened for a girl aged 6. Till what age of the girl must deposits be made, and at what age does it mature?",
+          "steps": [
+            "Deposits are made for 15 years from opening → 6 + 15 = 21 years of age.",
+            "The account matures 21 years from opening → 6 + 21 = 27 years of age."
+          ],
+          "answer": "Deposits till she is 21; the account matures when she is 27.",
+          "options": [
+            "Deposits till she is 21; matures when she is 27",
+            "Deposits till she is 15; matures when she is 21",
+            "Deposits till she is 21; matures when she is 21",
+            "Deposits till she is 18; matures when she is 21",
+            "Deposits till she is 20; matures when she is 26"
+          ],
+          "correct": "A",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Explain how PMJDY, Aadhaar and mobile phones together make DBT work.",
+          "steps": [
+            "Jan Dhan gives every family a bank account to receive money.",
+            "Aadhaar identifies the right beneficiary and links to the account, so fake or duplicate names are removed.",
+            "Mobile phones give alerts and access; together (JAM) the subsidy goes straight to the right account without middlemen."
+          ],
+          "answer": "JAM — Jan Dhan (account) + Aadhaar (identity) + Mobile (access) — lets benefits reach the right person directly, cutting leakages.",
+          "options": [
+            "JAM — Jan Dhan (identity) + Aadhaar (account) + Mobile (cash withdrawal) lets agents pay beneficiaries",
+            "They let ration shops hand out the subsidy in cash",
+            "They route the money through local middlemen who verify beneficiaries",
+            "Mobile wallets replace bank accounts, so Jan Dhan accounts are not needed",
+            "JAM — Jan Dhan (account) + Aadhaar (identity) + Mobile (access) lets benefits reach the right person directly"
+          ],
+          "correct": "E",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "financial-inclusion-schemes-01",
+          "prompt": "What is the main objective of the Pradhan Mantri Jan Dhan Yojana (PMJDY)?",
+          "options": [
+            "To give every household access to a basic bank account",
+            "To regulate microfinance institutions",
+            "To provide pension to retired government employees",
+            "To give housing loans to the urban poor",
+            "To provide crop insurance to farmers"
+          ],
+          "answer": "A",
+          "explanation": "PMJDY is the National Mission for Financial Inclusion. Its core aim is a basic bank account for every household.",
+          "steps": [
+            "PMJDY is the National Mission for Financial Inclusion.",
+            "Its core aim is a basic bank account for every household."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-inclusion-schemes-02",
+          "prompt": "Under the Pradhan Mantri Mudra Yojana, the 'Shishu' category covers loans of:",
+          "options": [
+            "₹50,000 to ₹5 lakh",
+            "₹5 lakh to ₹10 lakh",
+            "Up to ₹50,000",
+            "Up to ₹1 lakh",
+            "₹10 lakh to ₹20 lakh"
+          ],
+          "answer": "C",
+          "explanation": "Shishu is the smallest Mudra category, for loans up to ₹50,000. Kishore and Tarun are the bigger categories.",
+          "steps": [
+            "Shishu is the smallest Mudra category, for loans up to ₹50,000.",
+            "Kishore and Tarun are the bigger categories."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-inclusion-schemes-03",
+          "prompt": "A Sukanya Samriddhi account can be opened for:",
+          "options": [
+            "Any woman above 18 years of age",
+            "A girl child below 10 years of age",
+            "A boy or girl below 5 years of age",
+            "A girl child below 18 years of age",
+            "A woman senior citizen"
+          ],
+          "answer": "B",
+          "explanation": "Sukanya Samriddhi is a savings scheme for the girl child. A parent or guardian opens it before the girl turns 10.",
+          "steps": [
+            "Sukanya Samriddhi is a savings scheme for the girl child.",
+            "A parent or guardian opens it before the girl turns 10."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-inclusion-schemes-04",
+          "prompt": "The Pradhan Mantri Suraksha Bima Yojana (PMSBY) provides:",
+          "options": [
+            "Life cover for death due to any cause",
+            "Crop insurance",
+            "A monthly pension after age 60",
+            "Health insurance for hospital bills",
+            "Accident insurance cover"
+          ],
+          "answer": "E",
+          "explanation": "PMSBY is an accident insurance scheme. It pays on accidental death or disability; death from illness is covered by PMJJBY, not PMSBY.",
+          "steps": [
+            "PMSBY is an accident insurance scheme.",
+            "It pays on accidental death or disability; death from illness is covered by PMJJBY, not PMSBY."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-inclusion-schemes-05",
+          "prompt": "The Atal Pension Yojana (APY) is administered by:",
+          "options": [
+            "SIDBI",
+            "NABARD",
+            "IRDAI",
+            "PFRDA",
+            "SEBI"
+          ],
+          "answer": "D",
+          "explanation": "APY runs through the NPS structure. So the Pension Fund Regulatory and Development Authority (PFRDA) administers it.",
+          "steps": [
+            "APY runs through the NPS structure.",
+            "So the Pension Fund Regulatory and Development Authority (PFRDA) administers it."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-inclusion-schemes-06",
+          "prompt": "What is the entry age range for joining the Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?",
+          "options": [
+            "18 to 50 years",
+            "10 to 60 years",
+            "18 to 40 years",
+            "18 to 70 years",
+            "21 to 65 years"
+          ],
+          "answer": "A",
+          "explanation": "PMJJBY allows joining from 18 to 50 years. 18–70 is PMSBY and 18–40 is APY.",
+          "steps": [
+            "PMJJBY allows joining from 18 to 50 years.",
+            "18–70 is PMSBY and 18–40 is APY."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-inclusion-schemes-07",
+          "prompt": "The Stand-Up India scheme supports bank loans for which purpose?",
+          "options": [
+            "Providing export credit to multinational companies",
+            "Giving crop loans to all farmers",
+            "Setting up a new (greenfield) enterprise by SC/ST or women entrepreneurs",
+            "Expanding existing large companies",
+            "Building houses for economically weaker sections"
+          ],
+          "answer": "C",
+          "explanation": "Stand-Up India gives ₹10 lakh–₹1 crore loans for greenfield enterprises. It targets SC/ST and women entrepreneurs.",
+          "steps": [
+            "Stand-Up India gives ₹10 lakh–₹1 crore loans for greenfield enterprises.",
+            "It targets SC/ST and women entrepreneurs."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-inclusion-schemes-08",
+          "prompt": "PM SVANidhi scheme is meant for which group?",
+          "options": [
+            "Rural self-help groups",
+            "MSME exporters",
+            "Landless agricultural labourers",
+            "Street vendors",
+            "Technology start-up founders"
+          ],
+          "answer": "D",
+          "explanation": "PM SVANidhi was launched in 2020 to give small working-capital loans to street vendors so they could restart their business.",
+          "steps": [
+            "PM SVANidhi was launched in 2020 to give small working-capital loans to street vendors so they could restart their business."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-inclusion-schemes-09",
+          "prompt": "MUDRA (Micro Units Development & Refinance Agency) is a subsidiary of:",
+          "options": [
+            "RBI",
+            "SIDBI",
+            "State Bank of India",
+            "EXIM Bank",
+            "NABARD"
+          ],
+          "answer": "B",
+          "explanation": "MUDRA was set up as a subsidiary of SIDBI. SIDBI is the main financial institution for small industries.",
+          "steps": [
+            "MUDRA was set up as a subsidiary of SIDBI.",
+            "SIDBI is the main financial institution for small industries."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-inclusion-schemes-10",
+          "prompt": "Which of the following can carry out cash deposit and withdrawal on behalf of a bank in a village without a branch?",
+          "options": [
+            "Credit Information Company",
+            "Lead District Manager",
+            "Banking Ombudsman",
+            "Business Facilitator",
+            "Business Correspondent"
+          ],
+          "answer": "E",
+          "explanation": "RBI's 2006 model allows Business Correspondents to handle cash for banks. Business Facilitators only do non-cash work like awareness and form collection.",
+          "steps": [
+            "RBI's 2006 model allows Business Correspondents to handle cash for banks.",
+            "Business Facilitators only do non-cash work like awareness and form collection."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-inclusion-schemes-11",
+          "prompt": "The 'JAM trinity', which forms the base of Direct Benefit Transfer, stands for:",
+          "options": [
+            "Jan Dhan, Ayushman Bharat, MGNREGA",
+            "Jan Suraksha, Aadhaar, Mobile",
+            "Jeevan Jyoti, Aadhaar, Mudra",
+            "Jan Dhan, Aadhaar, Mobile",
+            "Jan Dhan, Atal Pension, Mudra"
+          ],
+          "answer": "D",
+          "explanation": "JAM = Jan Dhan accounts + Aadhaar identity + Mobile access. Together they send benefits straight to the right person.",
+          "steps": [
+            "JAM = Jan Dhan accounts + Aadhaar identity + Mobile access.",
+            "Together they send benefits straight to the right person."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "financial-inclusion-schemes-12",
+          "prompt": "Which of the following statements about the Sukanya Samriddhi Yojana is correct?",
+          "options": [
+            "Only the deposits are tax-free; the maturity amount is taxable",
+            "The scheme is regulated by SEBI",
+            "The account matures 21 years after the date of opening",
+            "Deposits must be made every year for 21 years",
+            "It can be opened for up to five girls in one family"
+          ],
+          "answer": "C",
+          "explanation": "Sukanya matures 21 years from opening, while deposits are needed only for 15 years. It has EEE status, so maturity is also tax-free.",
+          "steps": [
+            "Sukanya matures 21 years from opening, while deposits are needed only for 15 years.",
+            "It has EEE status, so maturity is also tax-free."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "financial-inclusion-schemes-13",
+          "prompt": "With effect from 1 October 2022, which of the following persons is NOT eligible to join the Atal Pension Yojana?",
+          "options": [
+            "A self-employed person",
+            "A person having a savings bank account",
+            "A worker in the unorganised sector",
+            "A person aged between 18 and 40 years",
+            "A person who is an income-tax payer"
+          ],
+          "answer": "E",
+          "explanation": "From 1 October 2022, income-tax payers were excluded from APY. The scheme is kept for the unorganised, lower-income workers it was designed for.",
+          "steps": [
+            "From 1 October 2022, income-tax payers were excluded from APY.",
+            "The scheme is kept for the unorganised, lower-income workers it was designed for."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "financial-inclusion-schemes-14",
+          "prompt": "Which statement about the Pradhan Mantri Mudra Yojana is correct?",
+          "options": [
+            "MUDRA refinances banks, NBFCs and MFIs; it does not lend directly to micro units",
+            "The scheme mainly finances large corporates",
+            "MUDRA gives loans directly to every borrower from its own branches",
+            "Mudra loans always need collateral security",
+            "Mudra loans are given only for crop cultivation"
+          ],
+          "answer": "A",
+          "explanation": "MUDRA is a refinance agency: banks, NBFCs and MFIs lend, and MUDRA refinances them. The loans are collateral-free and for non-corporate micro units.",
+          "steps": [
+            "MUDRA is a refinance agency: banks, NBFCs and MFIs lend, and MUDRA refinances them.",
+            "The loans are collateral-free and for non-corporate micro units."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "financial-inclusion-schemes-15",
+          "prompt": "RBI's Financial Inclusion Index (FI-Index) is built on three parameters. Which one carries the highest weight?",
+          "options": [
+            "Access",
+            "Usage",
+            "Quality",
+            "Penetration",
+            "Literacy"
+          ],
+          "answer": "B",
+          "explanation": "The FI-Index uses Access, Usage and Quality, and Usage has the highest weight. Having an account is not enough; people must actually use it.",
+          "steps": [
+            "The FI-Index uses Access, Usage and Quality, and Usage has the highest weight.",
+            "Having an account is not enough; people must actually use it."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "indian-economy",
+      "title": "Indian Economy Basics",
+      "tagline": "GDP, inflation, deficits, budget, GST, BoP, NITI Aayog and the Finance Commission — in plain words.",
+      "position": 7,
+      "estimated_minutes": 40,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "The economy is simply everything a country produces, earns, spends and saves. Mains asks you to understand the basic measuring tools: how big the economy is (GDP), how fast prices rise (inflation), how the government earns and spends (budget, deficits, taxes) and how India deals with the rest of the world (balance of payments).",
+          "You do not need to remember this year's figures — they change every year. You need to know the definitions, the formulas, and which body does what. Questions like 'Who publishes WPI?' or 'What is primary deficit?' are asked again and again.",
+          "Learn each idea with a small number example. If you can calculate fiscal deficit or GDP from made-up numbers, you have really understood it."
+        ],
+        "real_life": "Think of the government as a big family. Its salary is tax revenue, its household spending is revenue expenditure (salaries, interest, subsidies), and its investments are capital expenditure (roads, dams). If it spends more than it earns and has to borrow, that borrowing is the fiscal deficit. Out of that borrowing, the part needed just to pay interest on old loans tells you how much of the deficit is 'old debt'; the rest is the primary deficit.",
+        "key_concepts": [
+          {
+            "title": "GDP, GVA, GNP and friends",
+            "body": "GDP = market value of all final goods and services produced inside the country in a year. GNP = GDP + net factor income from abroad (what Indians earn abroad minus what foreigners earn in India). Net = Gross − depreciation (NDP, NNP). GVA = value of output − intermediate consumption; GDP = GVA at basic prices + product taxes − product subsidies. Real GDP uses constant (base-year) prices; nominal GDP uses current prices; GDP deflator = nominal ÷ real × 100. In India, the National Statistics Office (NSO) under MoSPI publishes GDP estimates.",
+            "example": "GVA ₹200, product taxes ₹25, product subsidies ₹5 → GDP = 200 + 25 − 5 = ₹220."
+          },
+          {
+            "title": "Inflation — CPI and WPI",
+            "body": "Inflation is a general rise in prices. CPI (Consumer Price Index) measures retail prices paid by households and includes services; CPI (Rural, Urban, Combined) is published by NSO (MoSPI). CPI for industrial workers and for agricultural/rural labourers is published by the Labour Bureau. WPI (Wholesale Price Index) measures wholesale prices of goods only — no services — and is published by the Office of the Economic Adviser, DPIIT, Ministry of Commerce & Industry. RBI's inflation target is set in terms of CPI (Combined).",
+            "example": "A haircut's price is in CPI but not in WPI, because WPI has no services."
+          },
+          {
+            "title": "Kinds of inflation words",
+            "body": "Demand-pull: too much money chasing too few goods. Cost-push: costs (fuel, wages) rise. Core inflation: headline inflation minus volatile food and fuel. Deflation: prices actually fall. Disinflation: inflation rate falls but prices still rise. Stagflation: high inflation + low growth + high unemployment. Hyperinflation: extremely rapid price rise.",
+            "example": "Inflation falls from 6% to 4% → disinflation (prices are still rising, just slower)."
+          },
+          {
+            "title": "Deficits and the FRBM Act",
+            "body": "Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts) = the government's total borrowing need. Revenue deficit = revenue expenditure − revenue receipts. Primary deficit = fiscal deficit − interest payments. Effective revenue deficit = revenue deficit − grants for creation of capital assets. The Fiscal Responsibility and Budget Management (FRBM) Act, 2003 sets the framework for reducing deficits and debt (targets have been revised over time, so learn the idea, not the number).",
+            "example": "Expenditure 45, revenue receipts 30, non-debt capital receipts 2, interest 10 → FD = 13, PD = 3."
+          },
+          {
+            "title": "Union Budget",
+            "body": "The Constitution calls it the Annual Financial Statement (Article 112). It is presented on 1 February since 2017, and the separate Railway Budget was merged into it from 2017. It has a Revenue Budget (revenue receipts and revenue expenditure) and a Capital Budget (capital receipts like borrowings and disinvestment, and capital expenditure). Money goes out of the Consolidated Fund of India (Article 266) only through an Appropriation Act; the Finance Bill carries tax proposals. The Contingency Fund (Article 267) is for urgent unforeseen spending.",
+            "example": "Salaries and interest → revenue expenditure; building a highway → capital expenditure."
+          },
+          {
+            "title": "Taxes and GST",
+            "body": "Direct taxes (income tax, corporation tax) are paid by the person on whom they fall — administered by CBDT. Indirect taxes (GST, customs) can be passed on to the buyer — administered by CBIC. GST came through the 101st Constitutional Amendment Act, 2016, and started on 1 July 2017. It is a destination-based tax with input tax credit. Intra-state sale: CGST + SGST (or UTGST); inter-state sale: IGST collected by the Centre. The GST Council (Article 279A) is chaired by the Union Finance Minister with state finance ministers as members; decisions need a three-fourths majority of weighted votes — Centre's vote = one-third, all states together = two-thirds. Alcoholic liquor for human consumption is kept outside GST by the Constitution.",
+            "example": "A Srinagar trader sells to a Delhi buyer → IGST. Sells within Srinagar → CGST + SGST."
+          },
+          {
+            "title": "BoP, NITI Aayog and the Finance Commission",
+            "body": "Balance of Payments records all transactions with the world. Current account: trade in goods and services, income (like interest, dividends) and transfers (like remittances). Capital account: FDI, FPI, loans (ECBs), banking capital such as NRI deposits. NITI Aayog replaced the Planning Commission on 1 January 2015; it is a policy think tank created by a Cabinet resolution (not constitutional), chaired by the Prime Minister, and it does not allocate funds to states. The Finance Commission is a constitutional body (Article 280), set up by the President every five years, recommending how tax revenue is shared between Centre and states and among states, and grants-in-aid (Article 275).",
+            "example": "Money sent home by a nurse working in Dubai → current account (transfers). A foreign company building a factory in India → capital account (FDI)."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Deficit chain",
+            "trick": "FD = borrowings. PD = FD − interest. RD = revenue exp − revenue receipts. ERD = RD − capital-asset grants.",
+            "example": "FD 13, interest 10 → PD 3."
+          },
+          {
+            "title": "Who publishes which index",
+            "trick": "CPI → NSO (MoSPI); CPI-IW/AL/RL → Labour Bureau; WPI → Economic Adviser, DPIIT (Commerce Ministry); GDP → NSO.",
+            "example": "'WPI is released by NSO' → false."
+          },
+          {
+            "title": "GST Council 1/3 + 2/3 = 3/4",
+            "trick": "Centre 1/3 weight, states 2/3; decisions need 3/4 of weighted votes, so neither the Centre nor the states alone can pass a decision.",
+            "example": "States alone have only 2/3 < 3/4 → they need the Centre's support."
+          },
+          {
+            "title": "Article numbers set",
+            "trick": "112 Budget, 110 Money Bill, 266 Consolidated Fund & Public Account, 267 Contingency Fund, 279A GST Council, 280 Finance Commission, 275 grants-in-aid.",
+            "example": "'Finance Commission under Article 280' → true."
+          },
+          {
+            "title": "Gross → Net, Domestic → National",
+            "trick": "Gross − depreciation = Net. Domestic + net factor income from abroad = National.",
+            "example": "NNP = GDP + NFIA − depreciation."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Definition / formula",
+            "how_to_spot": "'Primary deficit is…', 'GNP equals…'",
+            "approach": "Write the formula chain and match. Watch which items are 'revenue' and which are 'capital'."
+          },
+          {
+            "name": "Small calculation",
+            "how_to_spot": "Made-up budget or national income numbers are given.",
+            "approach": "Plug into the formula step by step. Check sign of subsidies and interest."
+          },
+          {
+            "name": "Which body / article",
+            "how_to_spot": "'published by', 'chaired by', 'under Article'.",
+            "approach": "Use the who-publishes list and the article set."
+          },
+          {
+            "name": "Classification",
+            "how_to_spot": "'Which is a direct tax / current account item / capital expenditure?'",
+            "approach": "Ask: Can the tax be passed on? Is the BoP item a flow of income or a flow of investment/loans? Does the spending create an asset?"
+          }
+        ],
+        "common_mistakes": [
+          "Saying WPI includes services — it does not; CPI does.",
+          "Treating borrowings as revenue receipts — borrowings are capital receipts and are the fiscal deficit itself.",
+          "Thinking NITI Aayog distributes money to states like the old Planning Commission did — it is only a think tank.",
+          "Confusing disinflation (slower price rise) with deflation (prices fall).",
+          "Putting remittances in the capital account — they are current account transfers."
+        ],
+        "speed_tips": [
+          "For any deficit calculation, first find fiscal deficit; the others follow from it.",
+          "In GST questions, decide intra-state vs inter-state first.",
+          "Never answer with this year's numbers from memory in a concept question — the options test the definition."
+        ],
+        "remember": [
+          "GDP = within borders; GNP = GDP + NFIA; Net = Gross − depreciation.",
+          "GDP = GVA + product taxes − product subsidies; deflator = nominal/real × 100.",
+          "CPI: NSO (MoSPI), includes services. WPI: Office of Economic Adviser, DPIIT, goods only.",
+          "FD = total exp − (revenue receipts + non-debt capital receipts); PD = FD − interest.",
+          "FRBM Act 2003. Budget = Annual Financial Statement, Art 112, 1 February.",
+          "GST: 101st Amendment 2016, from 1 July 2017; Council Art 279A, chaired by Union FM; 3/4 weighted vote.",
+          "IGST on inter-state supply; CGST + SGST on intra-state supply.",
+          "NITI Aayog: 1 Jan 2015, PM chairs, think tank. Finance Commission: Art 280, every 5 years.",
+          "BoP: current account (goods, services, income, transfers) vs capital account (FDI, FPI, loans)."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A government has revenue receipts of ₹30 lakh crore, non-debt capital receipts of ₹2 lakh crore, total expenditure of ₹45 lakh crore and interest payments of ₹10 lakh crore. Find the fiscal deficit and the primary deficit.",
+          "steps": [
+            "Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts)",
+            "= 45 − (30 + 2) = ₹13 lakh crore",
+            "Primary deficit = fiscal deficit − interest = 13 − 10 = ₹3 lakh crore"
+          ],
+          "answer": "Fiscal deficit ₹13 lakh crore; primary deficit ₹3 lakh crore.",
+          "options": [
+            "Fiscal deficit ₹15 lakh crore; primary deficit ₹5 lakh crore",
+            "Fiscal deficit ₹13 lakh crore; primary deficit ₹23 lakh crore",
+            "Fiscal deficit ₹13 lakh crore; primary deficit ₹3 lakh crore",
+            "Fiscal deficit ₹3 lakh crore; primary deficit ₹13 lakh crore",
+            "Fiscal deficit ₹13 lakh crore; primary deficit ₹10 lakh crore"
+          ],
+          "correct": "C",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Nominal GDP is ₹300 and real GDP is ₹250. What is the GDP deflator, and what does it say?",
+          "steps": [
+            "GDP deflator = nominal GDP ÷ real GDP × 100",
+            "= 300 ÷ 250 × 100 = 120",
+            "Prices are 20% higher than in the base year."
+          ],
+          "answer": "Deflator = 120; the price level is 20% above the base year.",
+          "options": [
+            "Deflator = 120; the price level is 20% above the base year",
+            "Deflator = 83.3; the price level is 16.7% below the base year",
+            "Deflator = 120; the price level is 20% below the base year",
+            "Deflator = 125; the price level is 25% above the base year",
+            "Deflator = 50; the price level is ₹50 above the base year"
+          ],
+          "correct": "A",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "In a GST Council meeting, all states vote 'yes' and the Centre votes 'no'. Is the proposal passed?",
+          "steps": [
+            "Weights: Centre = 1/3 of votes cast, all states together = 2/3.",
+            "A decision needs at least 3/4 of the weighted votes.",
+            "States alone have 2/3 ≈ 66.7%, which is less than 75%."
+          ],
+          "answer": "No — without the Centre the states reach only 2/3, below the required 3/4.",
+          "options": [
+            "Yes — the states hold 2/3 of the votes, a clear majority",
+            "Yes — all the states together outvote the Centre",
+            "No — without the Centre the states reach only 2/3, below the required 3/4",
+            "No — every GST Council decision must be unanimous",
+            "Yes — only a simple majority of votes cast is needed"
+          ],
+          "correct": "C",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Classify: (i) remittance from a son in Saudi Arabia, (ii) a US company buying 30% stake in an Indian firm, (iii) export of software services.",
+          "steps": [
+            "(i) Remittance = current transfer → current account.",
+            "(ii) Buying a large stake for lasting interest = FDI → capital account.",
+            "(iii) Software export = trade in services → current account."
+          ],
+          "answer": "(i) current, (ii) capital, (iii) current.",
+          "options": [
+            "(i) capital, (ii) capital, (iii) current",
+            "(i) current, (ii) current, (iii) capital",
+            "(i) current, (ii) capital, (iii) capital",
+            "(i) capital, (ii) current, (iii) current",
+            "(i) current, (ii) capital, (iii) current"
+          ],
+          "correct": "E",
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "indian-economy-01",
+          "prompt": "In India, the Consumer Price Index (Rural, Urban and Combined) is compiled and released by:",
+          "options": [
+            "Reserve Bank of India",
+            "National Statistics Office (MoSPI)",
+            "Finance Commission",
+            "NITI Aayog",
+            "Office of the Economic Adviser, DPIIT"
+          ],
+          "answer": "B",
+          "explanation": "CPI (Rural, Urban, Combined) is released by NSO under MoSPI. WPI is the one released by the Office of the Economic Adviser, DPIIT.",
+          "steps": [
+            "CPI (Rural, Urban, Combined) is released by NSO under MoSPI.",
+            "WPI is the one released by the Office of the Economic Adviser, DPIIT."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "indian-economy-02",
+          "prompt": "The Wholesale Price Index (WPI) in India is released by:",
+          "options": [
+            "National Statistics Office",
+            "Labour Bureau",
+            "Reserve Bank of India",
+            "Central Board of Direct Taxes",
+            "Office of the Economic Adviser, DPIIT, Ministry of Commerce and Industry"
+          ],
+          "answer": "E",
+          "explanation": "WPI is compiled by the Office of the Economic Adviser in DPIIT under the Ministry of Commerce and Industry.",
+          "steps": [
+            "WPI is compiled by the Office of the Economic Adviser in DPIIT under the Ministry of Commerce and Industry."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "indian-economy-03",
+          "prompt": "GST was rolled out across India from:",
+          "options": [
+            "1 July 2017",
+            "8 November 2016",
+            "1 February 2017",
+            "1 January 2016",
+            "1 April 2017"
+          ],
+          "answer": "A",
+          "explanation": "GST began on 1 July 2017, after the 101st Constitutional Amendment Act, 2016.",
+          "steps": [
+            "GST began on 1 July 2017, after the 101st Constitutional Amendment Act, 2016."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "indian-economy-04",
+          "prompt": "NITI Aayog replaced which body in January 2015?",
+          "options": [
+            "Tariff Commission",
+            "Forward Markets Commission",
+            "Planning Commission",
+            "Finance Commission",
+            "Competition Commission"
+          ],
+          "answer": "C",
+          "explanation": "NITI Aayog took the place of the Planning Commission on 1 January 2015, as a policy think tank.",
+          "steps": [
+            "NITI Aayog took the place of the Planning Commission on 1 January 2015, as a policy think tank."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "indian-economy-05",
+          "prompt": "Which of the following is a direct tax?",
+          "options": [
+            "Central excise duty",
+            "Goods and Services Tax",
+            "GST compensation cess",
+            "Income tax",
+            "Customs duty"
+          ],
+          "answer": "D",
+          "explanation": "Income tax is paid by the person who earns the income and cannot be passed on. The others are indirect taxes.",
+          "steps": [
+            "Income tax is paid by the person who earns the income and cannot be passed on.",
+            "The others are indirect taxes."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "indian-economy-06",
+          "prompt": "Fiscal deficit of the government is equal to:",
+          "options": [
+            "Total expenditure minus tax revenue only",
+            "Total expenditure minus total receipts other than borrowings",
+            "Fiscal deficit minus interest payments",
+            "Revenue expenditure minus revenue receipts",
+            "Imports minus exports"
+          ],
+          "answer": "B",
+          "explanation": "Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts). It shows how much the government must borrow.",
+          "steps": [
+            "Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts).",
+            "It shows how much the government must borrow."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "indian-economy-07",
+          "prompt": "Primary deficit is calculated as:",
+          "options": [
+            "Revenue deficit minus grants for capital assets",
+            "Fiscal deficit plus interest payments",
+            "Revenue expenditure minus revenue receipts",
+            "Fiscal deficit minus interest payments",
+            "Total expenditure minus capital receipts"
+          ],
+          "answer": "D",
+          "explanation": "Primary deficit removes interest on past loans from the fiscal deficit. It shows the borrowing caused by current policies.",
+          "steps": [
+            "Primary deficit removes interest on past loans from the fiscal deficit.",
+            "It shows the borrowing caused by current policies."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "indian-economy-08",
+          "prompt": "Gross National Product (GNP) is equal to:",
+          "options": [
+            "GDP plus indirect taxes",
+            "GDP minus subsidies",
+            "GDP plus net factor income from abroad",
+            "GDP plus depreciation",
+            "GDP minus depreciation"
+          ],
+          "answer": "C",
+          "explanation": "GNP adds what citizens earn abroad and subtracts what foreigners earn here. So GNP = GDP + net factor income from abroad.",
+          "steps": [
+            "GNP adds what citizens earn abroad and subtracts what foreigners earn here.",
+            "So GNP = GDP + net factor income from abroad."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "indian-economy-09",
+          "prompt": "The GST Council is chaired by:",
+          "options": [
+            "Chairman of the Finance Commission",
+            "Governor of RBI",
+            "Prime Minister",
+            "President of India",
+            "Union Finance Minister"
+          ],
+          "answer": "E",
+          "explanation": "Under Article 279A, the Union Finance Minister chairs the GST Council. State finance ministers are members.",
+          "steps": [
+            "Under Article 279A, the Union Finance Minister chairs the GST Council.",
+            "State finance ministers are members."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "indian-economy-10",
+          "prompt": "The Finance Commission is constituted under which Article of the Constitution?",
+          "options": [
+            "Article 280",
+            "Article 266",
+            "Article 279A",
+            "Article 112",
+            "Article 110"
+          ],
+          "answer": "A",
+          "explanation": "Article 280 provides for a Finance Commission every five years. Article 279A is the GST Council and 112 is the Budget.",
+          "steps": [
+            "Article 280 provides for a Finance Commission every five years.",
+            "Article 279A is the GST Council and 112 is the Budget."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "indian-economy-11",
+          "prompt": "In the GST Council, the vote of the Central Government carries what weight of the total votes cast?",
+          "options": [
+            "Two-thirds",
+            "One-third",
+            "One-half",
+            "Equal to the vote of one state",
+            "One-fourth"
+          ],
+          "answer": "B",
+          "explanation": "The Centre has one-third weight and all states together two-thirds. Decisions need three-fourths, so both sides must agree.",
+          "steps": [
+            "The Centre has one-third weight and all states together two-thirds.",
+            "Decisions need three-fourths, so both sides must agree."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "indian-economy-12",
+          "prompt": "A government's revenue receipts are ₹30 lakh crore, non-debt capital receipts ₹2 lakh crore, total expenditure ₹45 lakh crore and interest payments ₹10 lakh crore. What is the primary deficit?",
+          "options": [
+            "₹13 lakh crore",
+            "₹23 lakh crore",
+            "₹3 lakh crore",
+            "₹5 lakh crore",
+            "₹15 lakh crore"
+          ],
+          "answer": "C",
+          "explanation": "Fiscal deficit = 45 − (30 + 2) = 13. Primary deficit = 13 − 10 = ₹3 lakh crore.",
+          "steps": [
+            "Fiscal deficit = 45 − (30 + 2) = 13",
+            "Primary deficit = fiscal deficit − interest = 13 − 10 = 3"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "indian-economy-13",
+          "prompt": "GVA at basic prices is ₹200 crore, product taxes are ₹25 crore and product subsidies are ₹5 crore. What is GDP?",
+          "options": [
+            "₹200 crore",
+            "₹180 crore",
+            "₹225 crore",
+            "₹220 crore",
+            "₹230 crore"
+          ],
+          "answer": "D",
+          "explanation": "GDP = GVA at basic prices + product taxes − product subsidies = 200 + 25 − 5 = ₹220 crore.",
+          "steps": [
+            "GDP = GVA + product taxes − product subsidies",
+            "= 200 + 25 − 5 = 220"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "indian-economy-14",
+          "prompt": "Which of the following is recorded in the current account of India's balance of payments?",
+          "options": [
+            "Remittances sent home by Indians working abroad",
+            "External commercial borrowings by an Indian firm",
+            "Deposits made by NRIs in Indian banks",
+            "Foreign direct investment into an Indian company",
+            "Purchase of Indian shares by foreign portfolio investors"
+          ],
+          "answer": "A",
+          "explanation": "Remittances are current transfers, so they go in the current account. FDI, FPI, ECBs and NRI deposits are capital account flows.",
+          "steps": [
+            "Remittances are current transfers, so they go in the current account.",
+            "FDI, FPI, ECBs and NRI deposits are capital account flows."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "indian-economy-15",
+          "prompt": "Integrated GST (IGST) is levied on:",
+          "options": [
+            "Intra-state supply, collected by the state",
+            "Only services supplied within a Union Territory",
+            "Alcoholic liquor for human consumption",
+            "Only exports, collected by the states",
+            "Inter-state supply of goods and services, and it is collected by the Centre"
+          ],
+          "answer": "E",
+          "explanation": "IGST applies when goods or services move from one state to another. The Centre collects it and the states' share is settled later.",
+          "steps": [
+            "IGST applies when goods or services move from one state to another.",
+            "The Centre collects it and the states' share is settled later."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "financial-markets",
+      "title": "Financial Markets",
+      "tagline": "Money market, capital market, stock exchanges, mutual funds, bonds and SEBI — where money is borrowed and invested.",
+      "position": 8,
+      "estimated_minutes": 35,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "A financial market is a place (today mostly electronic) where people who have spare money meet people who need money. Savers lend or invest; borrowers — companies, banks, the government — raise funds.",
+          "It is split by time. The money market is for short-term money, up to one year: banks borrowing overnight, companies borrowing for a few months. The capital market is for long-term money, more than one year: shares, bonds, debentures.",
+          "Each market has a guardian. RBI regulates the money market and the government securities market; SEBI regulates the securities (stock and bond) market and protects investors.",
+          "Mains asks about instruments (who issues them, for how long, at a discount or with interest), market types, indices, mutual funds, and the basic bond price–yield rule."
+        ],
+        "real_life": "A bank finds at 5 pm that it is short of cash for tonight — it borrows in the call money market and repays tomorrow. A big company needs money for 3 months to pay suppliers — it issues Commercial Paper. The government needs money for 91 days — RBI auctions T-bills for it. A young company wants money to grow for years — it comes out with an IPO. You, with ₹2,000 a month, start a SIP in a mutual fund that buys shares for you.",
+        "key_concepts": [
+          {
+            "title": "Money market — call, notice, term money",
+            "body": "Short-term (up to one year) market, regulated by RBI. Call money = borrowed/lent for one day (overnight). Notice money = 2 to 14 days. Term money = 15 days to one year. In the call/notice market only banks and primary dealers can both borrow and lend.",
+            "example": "Bank A borrows ₹500 crore at 6 pm and returns it next morning → call money."
+          },
+          {
+            "title": "T-bills, CP and CD",
+            "body": "Treasury Bills: short-term borrowing of the Central Government, issued by RBI in 91-day, 182-day and 364-day tenors; zero-coupon — sold at a discount and repaid at face value. Commercial Paper (CP): unsecured promissory note issued by companies, NBFCs and all-India financial institutions, for 7 days to one year, at a discount. Certificate of Deposit (CD): negotiable money market instrument issued at a discount by banks (7 days to one year) and select all-India FIs (1 to 3 years).",
+            "example": "A 91-day T-bill of face value ₹100 sold at ₹98 → investor earns ₹2 at maturity."
+          },
+          {
+            "title": "Repo market",
+            "body": "A repo is a collateralised loan: one party sells securities and agrees to buy them back at a fixed price on a fixed date. The difference in price is the interest. A reverse repo is the same deal seen from the lender's side. Banks and others also do repo among themselves (for example on the tri-party repo platform TREPS run by CCIL).",
+            "example": "Bank sells G-secs worth ₹100 today, buys them back for ₹100.02 tomorrow → it borrowed overnight against securities."
+          },
+          {
+            "title": "Capital market — primary and secondary",
+            "body": "Primary market = new securities are issued for the first time and money goes to the company. IPO: an unlisted company offers shares to the public for the first time and gets listed. FPO: an already listed company issues more shares to the public. Rights issue: new shares offered to existing shareholders in proportion to their holdings. Secondary market = already-issued securities are traded between investors on stock exchanges; the company gets no new money.",
+            "example": "Company sells shares in IPO → primary. You later buy those shares from another investor on NSE → secondary."
+          },
+          {
+            "title": "Exchanges, indices and depositories",
+            "body": "BSE (founded 1875, Asia's oldest stock exchange) and NSE (set up in 1992) are India's main exchanges. Sensex = BSE index of 30 large companies (base year 1978–79 = 100). Nifty 50 = NSE index of 50 companies. Indices use free-float market capitalisation. Shares are held in electronic (demat) form with two depositories: NSDL and CDSL.",
+            "example": "'Sensex fell 500 points' = prices of those 30 big BSE stocks, weighted, went down."
+          },
+          {
+            "title": "Mutual funds",
+            "body": "A mutual fund pools money from many investors and invests it in shares, bonds etc. through an Asset Management Company (AMC). NAV (Net Asset Value) per unit = (market value of assets − liabilities) ÷ number of units. Open-ended funds allow entry and exit any time; close-ended funds have a fixed maturity. Types: equity, debt, hybrid, index funds, ETFs. ELSS = equity tax-saving fund with a 3-year lock-in. SIP = investing a fixed amount regularly. SEBI regulates mutual funds; AMFI is the industry association, not a regulator.",
+            "example": "Assets ₹110 crore, liabilities ₹10 crore, 5 crore units → NAV = 100 ÷ 5 = ₹20."
+          },
+          {
+            "title": "Bonds, G-secs and SEBI",
+            "body": "A bond is a loan to the issuer: face value, coupon (interest rate on face value) and maturity. Bond prices and yields move in opposite directions — when market rates rise, old bonds with lower coupons fall in price. Current yield = annual coupon ÷ market price. Government securities (G-secs) are issued by RBI on behalf of the government: T-bills (short-term) and dated securities (long-term); states issue State Development Loans. Masala bonds are rupee-denominated bonds issued outside India. SEBI was set up in 1988 and given statutory powers by the SEBI Act, 1992; HQ Mumbai. It regulates exchanges, brokers, mutual funds, depositories and credit rating agencies, and protects investors.",
+            "example": "₹1,000 bond, 8% coupon, price ₹800 → current yield = 80 ÷ 800 = 10%."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "One-year line",
+            "trick": "≤ 1 year = money market (call, T-bill, CP, CD, repo). > 1 year = capital market (shares, bonds, debentures).",
+            "example": "364-day T-bill → money market; 10-year G-sec → capital market."
+          },
+          {
+            "title": "Call–Notice–Term",
+            "trick": "1 day / 2–14 days / 15 days–1 year.",
+            "example": "A 10-day interbank loan → notice money."
+          },
+          {
+            "title": "Issuers by name",
+            "trick": "T-bill = Treasury (government). Commercial Paper = commercial firms. Certificate of Deposit = deposit-takers (banks).",
+            "example": "'CD is issued by corporates' → false."
+          },
+          {
+            "title": "See-saw rule",
+            "trick": "Interest rates ↑ → bond prices ↓; rates ↓ → prices ↑. Yield and price always move opposite.",
+            "example": "RBI cuts rates → prices of existing G-secs go up."
+          },
+          {
+            "title": "IPO vs FPO vs Rights",
+            "trick": "IPO = first time, unlisted → listed. FPO = listed company, public again. Rights = only existing shareholders.",
+            "example": "A listed bank sells new shares to everyone → FPO."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Instrument facts",
+            "how_to_spot": "Who issues it, tenor, discount or coupon.",
+            "approach": "Use the 'issuers by name' trick and the tenor table."
+          },
+          {
+            "name": "Market type",
+            "how_to_spot": "'Which is a money market / capital market / primary market activity?'",
+            "approach": "Apply the one-year line; for primary vs secondary, ask whether the company receives fresh money."
+          },
+          {
+            "name": "Small calculations",
+            "how_to_spot": "NAV, current yield, T-bill discount yield.",
+            "approach": "NAV = (assets − liabilities) ÷ units. Current yield = coupon ÷ price. T-bill yield ≈ (discount ÷ price) × (365 ÷ days) × 100."
+          },
+          {
+            "name": "Regulator / institution",
+            "how_to_spot": "'regulated by', 'industry body', 'depository'.",
+            "approach": "SEBI for securities and MFs; RBI for money market and G-secs; AMFI = MF industry body; NSDL/CDSL = depositories."
+          }
+        ],
+        "common_mistakes": [
+          "Thinking T-bills pay a coupon — they are issued at a discount and redeemed at face value.",
+          "Mixing CP (companies) and CD (banks).",
+          "Saying bond prices rise when interest rates rise — it is the opposite.",
+          "Calling AMFI the regulator of mutual funds — SEBI is the regulator.",
+          "Calling secondary-market trading 'raising capital' — the company gets money only in the primary market."
+        ],
+        "speed_tips": [
+          "Tenor in the question (overnight, 91 days, 10 years) usually decides the market type at once.",
+          "In calculation questions, eliminate options that ignore the discount or the liabilities.",
+          "Remember 30 (Sensex) and 50 (Nifty) — the index names tell you the exchange: S&P BSE Sensex, NSE Nifty."
+        ],
+        "remember": [
+          "Money market ≤ 1 year (RBI); capital market > 1 year (SEBI for securities).",
+          "Call 1 day, notice 2–14 days, term 15 days–1 year; only banks and PDs borrow and lend in call/notice.",
+          "T-bills: 91/182/364 days, issued by RBI for the Centre, at a discount.",
+          "CP: companies, NBFCs, FIs; 7 days–1 year; unsecured. CD: banks (7 days–1 year), FIs (1–3 years); negotiable.",
+          "IPO = first issue; FPO = listed company's further issue; rights = existing shareholders.",
+          "Sensex 30 (BSE, 1875); Nifty 50 (NSE, 1992). Depositories: NSDL, CDSL.",
+          "NAV = (assets − liabilities) ÷ units; ELSS lock-in 3 years; AMFI is not a regulator.",
+          "Bond price and yield move opposite; masala bond = rupee bond issued abroad.",
+          "SEBI: set up 1988, statutory by SEBI Act 1992, HQ Mumbai."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A mutual fund scheme holds investments worth ₹220 crore, has liabilities of ₹20 crore and has issued 8 crore units. Find the NAV per unit.",
+          "steps": [
+            "Net assets = 220 − 20 = ₹200 crore",
+            "NAV = net assets ÷ units = 200 ÷ 8 = ₹25"
+          ],
+          "answer": "₹25 per unit",
+          "options": [
+            "₹27.50 per unit",
+            "₹25 per unit",
+            "₹22.50 per unit",
+            "₹30 per unit",
+            "₹2.50 per unit"
+          ],
+          "correct": "B",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A 91-day T-bill of face value ₹100 is bought for ₹98. What is the approximate annualised yield?",
+          "steps": [
+            "Gain = 100 − 98 = ₹2 on an investment of ₹98",
+            "Return for 91 days = 2 ÷ 98 = 2.04%",
+            "Annualise: 2.04% × 365 ÷ 91 ≈ 8.19%"
+          ],
+          "answer": "About 8.19% a year",
+          "options": [
+            "About 2.04% a year",
+            "About 8.02% a year",
+            "About 24.5% a year",
+            "About 8.19% a year",
+            "About 4.08% a year"
+          ],
+          "correct": "D",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "A bond of face value ₹1,000 pays an 8% coupon. Market rates rise and its price falls to ₹800. What is its current yield, and why did the price fall?",
+          "steps": [
+            "Annual coupon = 8% of ₹1,000 = ₹80 (fixed).",
+            "Current yield = 80 ÷ 800 = 10%.",
+            "New bonds now pay more, so buyers pay less for the old 8% bond until its yield matches the market."
+          ],
+          "answer": "Current yield 10%; price fell because yields rose (price and yield move opposite).",
+          "options": [
+            "Current yield 8%; price fell because yields rose",
+            "Current yield 8%; price fell because yields fell",
+            "Current yield 10%; price fell because yields fell (price and yield move together)",
+            "Current yield 12.5%; price fell because yields rose",
+            "Current yield 10%; price fell because yields rose (price and yield move opposite)"
+          ],
+          "correct": "E",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Classify each as money market or capital market: (i) 10-day interbank loan, (ii) IPO of a cement company, (iii) 182-day T-bill, (iv) 5-year corporate bond.",
+          "steps": [
+            "Apply the one-year line.",
+            "(i) 10 days and (iii) 182 days are ≤ 1 year → money market.",
+            "(ii) shares and (iv) a 5-year bond are long-term → capital market."
+          ],
+          "answer": "(i) and (iii) money market; (ii) and (iv) capital market.",
+          "options": [
+            "(i) and (iii) money market; (ii) and (iv) capital market",
+            "(i) money market; (ii), (iii) and (iv) capital market",
+            "(i), (iii) and (iv) money market; (ii) capital market",
+            "(ii) and (iv) money market; (i) and (iii) capital market",
+            "(i) and (ii) money market; (iii) and (iv) capital market"
+          ],
+          "correct": "A",
+          "difficulty": "easy"
+        }
+      ],
+      "questions": [
+        {
+          "id": "financial-markets-01",
+          "prompt": "The money market deals in funds and instruments with a maturity of:",
+          "options": [
+            "Five to ten years",
+            "No fixed maturity at all",
+            "More than one year",
+            "Only one day",
+            "Up to one year"
+          ],
+          "answer": "E",
+          "explanation": "The money market is for short-term funds, up to one year. Longer-term funds are raised in the capital market.",
+          "steps": [
+            "The money market is for short-term funds, up to one year.",
+            "Longer-term funds are raised in the capital market."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-markets-02",
+          "prompt": "Treasury Bills in India are issued by:",
+          "options": [
+            "NABARD",
+            "RBI on behalf of the Central Government",
+            "Commercial banks",
+            "SEBI",
+            "State governments directly"
+          ],
+          "answer": "B",
+          "explanation": "T-bills are short-term borrowing of the Central Government. RBI issues them through auctions as the government's banker.",
+          "steps": [
+            "T-bills are short-term borrowing of the Central Government.",
+            "RBI issues them through auctions as the government's banker."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-markets-03",
+          "prompt": "The BSE Sensex is made up of how many stocks?",
+          "options": [
+            "500",
+            "20",
+            "30",
+            "100",
+            "50"
+          ],
+          "answer": "C",
+          "explanation": "Sensex tracks 30 large companies listed on BSE. Nifty 50 tracks 50 companies on NSE.",
+          "steps": [
+            "Sensex tracks 30 large companies listed on BSE.",
+            "Nifty 50 tracks 50 companies on NSE."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-markets-04",
+          "prompt": "An Initial Public Offer (IPO) means:",
+          "options": [
+            "The first sale of shares to the public by an unlisted company",
+            "New shares offered only to existing shareholders",
+            "A further issue of shares by a listed company",
+            "A company buying back its own shares",
+            "Shares changing hands between investors on an exchange"
+          ],
+          "answer": "A",
+          "explanation": "In an IPO a company sells shares to the public for the first time and then gets listed.",
+          "steps": [
+            "In an IPO a company sells shares to the public for the first time and then gets listed."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-markets-05",
+          "prompt": "Which body regulates the securities market in India?",
+          "options": [
+            "PFRDA",
+            "NABARD",
+            "RBI",
+            "SEBI",
+            "IRDAI"
+          ],
+          "answer": "D",
+          "explanation": "SEBI regulates stock exchanges, brokers, mutual funds and other securities market players, and protects investors.",
+          "steps": [
+            "SEBI regulates stock exchanges, brokers, mutual funds and other securities market players, and protects investors."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "financial-markets-06",
+          "prompt": "In the Indian money market, 'notice money' refers to funds borrowed or lent for:",
+          "options": [
+            "15 days to one year",
+            "One day (overnight)",
+            "One to three years",
+            "Exactly 91 days",
+            "2 to 14 days"
+          ],
+          "answer": "E",
+          "explanation": "Call money is overnight, notice money is 2–14 days and term money is 15 days to one year.",
+          "steps": [
+            "Call money is overnight, notice money is 2–14 days and term money is 15 days to one year."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-markets-07",
+          "prompt": "Commercial Paper (CP) is:",
+          "options": [
+            "A currency note issued by RBI",
+            "An unsecured short-term promissory note issued by companies, NBFCs and all-India financial institutions",
+            "A deposit receipt issued only by banks",
+            "A long-term bond issued by the government",
+            "A share certificate issued by mutual funds"
+          ],
+          "answer": "B",
+          "explanation": "CP is an unsecured money market instrument, issued at a discount by companies, NBFCs and FIs. Banks issue CDs, not CPs.",
+          "steps": [
+            "CP is an unsecured money market instrument, issued at a discount by companies, NBFCs and FIs.",
+            "Banks issue CDs, not CPs."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-markets-08",
+          "prompt": "Treasury Bills in India are currently issued in which three tenors?",
+          "options": [
+            "91 days, 182 days and 364 days",
+            "30 days, 60 days and 90 days",
+            "91 days, 273 days and 2 years",
+            "7 days, 14 days and 28 days",
+            "1 year, 3 years and 5 years"
+          ],
+          "answer": "A",
+          "explanation": "T-bills come in 91-day, 182-day and 364-day tenors. All are under one year, so they are money market instruments.",
+          "steps": [
+            "T-bills come in 91-day, 182-day and 364-day tenors.",
+            "All are under one year, so they are money market instruments."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-markets-09",
+          "prompt": "A mutual fund scheme has assets worth ₹110 crore, liabilities of ₹10 crore and 5 crore units. What is its NAV per unit?",
+          "options": [
+            "₹25",
+            "₹2",
+            "₹22",
+            "₹20",
+            "₹18"
+          ],
+          "answer": "D",
+          "explanation": "NAV = (110 − 10) ÷ 5 = ₹20. Liabilities must be deducted before dividing by units.",
+          "steps": [
+            "Net assets = 110 − 10 = 100 crore",
+            "NAV = 100 ÷ 5 = ₹20"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-markets-10",
+          "prompt": "A Follow-on Public Offer (FPO) is:",
+          "options": [
+            "The removal of a company from the stock exchange",
+            "A sale of shares among employees only",
+            "A fresh issue of shares to the public by a company that is already listed",
+            "An offer of shares only to existing shareholders",
+            "The first issue of shares by an unlisted company"
+          ],
+          "answer": "C",
+          "explanation": "An FPO comes after the company is already listed. The first-ever public issue is the IPO.",
+          "steps": [
+            "An FPO comes after the company is already listed.",
+            "The first-ever public issue is the IPO."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "financial-markets-11",
+          "prompt": "If market interest rates rise, the price of an existing fixed-coupon bond generally:",
+          "options": [
+            "Falls",
+            "Becomes zero",
+            "Stays exactly the same",
+            "Doubles",
+            "Rises"
+          ],
+          "answer": "A",
+          "explanation": "Price and yield move in opposite directions. Higher market rates make old low-coupon bonds less attractive, so their price falls.",
+          "steps": [
+            "Price and yield move in opposite directions.",
+            "Higher market rates make old low-coupon bonds less attractive, so their price falls."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "financial-markets-12",
+          "prompt": "A 91-day Treasury Bill of face value ₹100 is issued at ₹98. What is its approximate annualised yield (365-day basis)?",
+          "options": [
+            "9.10%",
+            "8.19%",
+            "7.50%",
+            "8.02%",
+            "2.04%"
+          ],
+          "answer": "B",
+          "explanation": "Gain ₹2 on ₹98 for 91 days = 2.04%. Annualised: 2.04% × 365/91 ≈ 8.19%.",
+          "steps": [
+            "Return = 2 ÷ 98 = 2.04% for 91 days",
+            "Annual ≈ 2.04 × 365 ÷ 91 ≈ 8.19%"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "financial-markets-13",
+          "prompt": "Which statement about Certificates of Deposit (CDs) is correct?",
+          "options": [
+            "They are non-transferable and cannot be traded",
+            "They always have a maturity of more than five years",
+            "They are issued only by non-financial companies",
+            "They are issued by RBI to raise money for the government",
+            "They are negotiable money market instruments issued at a discount by banks and select financial institutions"
+          ],
+          "answer": "E",
+          "explanation": "CDs are issued at a discount by banks (7 days–1 year) and select FIs (1–3 years). Being negotiable, they can be traded.",
+          "steps": [
+            "CDs are issued at a discount by banks (7 days–1 year) and select FIs (1–3 years).",
+            "Being negotiable, they can be traded."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "financial-markets-14",
+          "prompt": "What is the lock-in period of an Equity Linked Savings Scheme (ELSS) mutual fund?",
+          "options": [
+            "7 years",
+            "5 years",
+            "No lock-in",
+            "3 years",
+            "1 year"
+          ],
+          "answer": "D",
+          "explanation": "ELSS is a tax-saving equity fund with a 3-year lock-in, the shortest among common tax-saving options.",
+          "steps": [
+            "ELSS is a tax-saving equity fund with a 3-year lock-in, the shortest among common tax-saving options."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "financial-markets-15",
+          "prompt": "In India's call and notice money market, which participants can both borrow and lend?",
+          "options": [
+            "Individual investors",
+            "Mutual funds and insurance companies",
+            "Banks and primary dealers",
+            "All NBFCs",
+            "Non-financial corporates"
+          ],
+          "answer": "C",
+          "explanation": "RBI restricts the call/notice market so that only banks and primary dealers can both borrow and lend there.",
+          "steps": [
+            "RBI restricts the call/notice market so that only banks and primary dealers can both borrow and lend there."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "international-organisations",
+      "title": "International Financial Organisations",
+      "tagline": "IMF, World Bank, BIS, ADB, AIIB, NDB, WTO, FATF and OECD — what they do, where they sit, and India's place.",
+      "position": 9,
+      "estimated_minutes": 30,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Countries borrow, trade and invest across borders, so they need common rules and common lenders. International financial organisations provide them: some lend money (World Bank, ADB, AIIB, NDB), some keep the money system stable (IMF, BIS), some set rules for trade (WTO) or against dirty money (FATF), and some share policy ideas (OECD).",
+          "For each body, learn four things: (1) what it does, (2) when and why it was set up, (3) where its headquarters is, (4) India's role. These facts do not change, so they are safe and scoring.",
+          "Leaders of these bodies and their latest reports change often — the exam may ask them in current affairs, but here we learn only the stable base."
+        ],
+        "real_life": "Imagine a country runs out of dollars to pay for oil imports — the IMF lends it short-term money (as India borrowed in 1991). A state wants a big metro or irrigation project — the World Bank, ADB or AIIB may give a long-term loan. Indian banks follow capital rules called Basel III — those come from the Basel Committee hosted by BIS. When India exports rice, WTO rules apply. When a bank checks your KYC, part of the reason is FATF standards against money laundering.",
+        "key_concepts": [
+          {
+            "title": "IMF — the money doctor",
+            "body": "Born from the Bretton Woods Conference (1944) together with the World Bank; HQ Washington, D.C. It promotes international monetary cooperation and exchange-rate stability and lends to members facing balance-of-payments problems. Each member has a quota that largely decides its contribution, voting power and access to loans. It created the SDR (Special Drawing Right), a reserve asset valued on a basket of five currencies: US dollar, euro, Chinese renminbi, Japanese yen and pound sterling. India is a founding member. Flagship reports: World Economic Outlook, Global Financial Stability Report.",
+            "example": "IMF = short-term BoP help for countries; World Bank = long-term development projects."
+          },
+          {
+            "title": "World Bank Group — five institutions",
+            "body": "HQ Washington, D.C. (1) IBRD (1944): loans to middle-income governments. (2) IDA (1960): concessional loans and grants to the poorest countries. (3) IFC (1956): invests in and lends to the private sector. (4) MIGA (1988): political-risk insurance and guarantees for foreign investors. (5) ICSID (1966): settles investment disputes between governments and foreign investors. India is a member of the first four but NOT of ICSID.",
+            "example": "A private hospital chain in India gets funding from IFC, not IBRD."
+          },
+          {
+            "title": "BIS and the Basel norms",
+            "body": "Bank for International Settlements, set up in 1930, HQ Basel, Switzerland — the 'bank for central banks'. RBI is a member. It hosts the Basel Committee on Banking Supervision (BCBS), which framed Basel I (1988), Basel II (2004) and Basel III (after the 2008 crisis) — global standards on bank capital adequacy, liquidity (LCR, NSFR) and leverage.",
+            "example": "When RBI asks banks to keep enough capital against risky loans, it is applying Basel norms."
+          },
+          {
+            "title": "Regional development banks — ADB, AIIB, NDB",
+            "body": "ADB (Asian Development Bank): 1966, HQ Manila, Philippines; India is a founding member; Japan and the USA are the largest shareholders. AIIB (Asian Infrastructure Investment Bank): China-led, started 2016, HQ Beijing; India is a founding member and the second-largest shareholder after China. NDB (New Development Bank): created by the BRICS countries (agreed in 2014), HQ Shanghai; the five founding members hold equal shares; its first President was India's K.V. Kamath.",
+            "example": "Manila → ADB, Beijing → AIIB, Shanghai → NDB (both Chinese cities, don't mix them up)."
+          },
+          {
+            "title": "WTO — rules of world trade",
+            "body": "World Trade Organization, set up on 1 January 1995 (Marrakesh Agreement), replacing GATT; HQ Geneva. Highest body: Ministerial Conference (meets at least once every two years); the General Council runs day-to-day work; the Dispute Settlement Body settles trade disputes. Key agreements: Agriculture (AoA, with amber/blue/green boxes for subsidies), TRIPS (intellectual property), TRIMS (investment measures), GATS (services). Principles: Most-Favoured-Nation (no discrimination between trading partners) and national treatment. India is a founding member.",
+            "example": "A patent dispute over a medicine → TRIPS."
+          },
+          {
+            "title": "FATF and OECD — both in Paris",
+            "body": "FATF (Financial Action Task Force): set up in 1989 at the G7 summit in Paris; secretariat in Paris. It sets global standards against money laundering and terrorist financing (the FATF Recommendations). It keeps two public lists: 'grey list' = jurisdictions under increased monitoring; 'black list' = high-risk jurisdictions subject to a call for action. India became a full member in 2010. OECD (Organisation for Economic Co-operation and Development): 1961 (successor to the OEEC), HQ Paris; a club of mostly developed economies sharing policy research (Economic Outlook, PISA tests). India is NOT a member but a 'key partner'.",
+            "example": "A country put on the FATF grey list finds foreign banks more cautious in dealing with it."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "HQ map",
+            "trick": "Washington = IMF + World Bank. Basel = BIS. Geneva = WTO. Paris = OECD + FATF. Manila = ADB. Beijing = AIIB. Shanghai = NDB.",
+            "example": "'NDB HQ Beijing' → wrong; it is Shanghai."
+          },
+          {
+            "title": "Birth years in order",
+            "trick": "1930 BIS → 1944 Bretton Woods (IMF, IBRD) → 1961 OECD → 1966 ADB → 1989 FATF → 1995 WTO → 2014–16 NDB and AIIB.",
+            "example": "Oldest of the list → BIS."
+          },
+          {
+            "title": "World Bank by purpose",
+            "trick": "IBRD = governments; IDA = poorest (soft loans); IFC = private firms; MIGA = insurance; ICSID = disputes (India not a member).",
+            "example": "'Political risk guarantee' → MIGA."
+          },
+          {
+            "title": "India's place",
+            "trick": "Founding member: IMF, World Bank, ADB, AIIB, NDB, WTO. Second-largest in AIIB. Not a member: OECD (key partner), ICSID. FATF full member since 2010.",
+            "example": "'India is an OECD member' → false."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Headquarters",
+            "how_to_spot": "'headquartered at', 'located in'.",
+            "approach": "Use the HQ map. Beware the Beijing/Shanghai and Geneva/Basel traps."
+          },
+          {
+            "name": "Function match",
+            "how_to_spot": "'Which body lends to the private sector / settles trade disputes / sets AML standards?'",
+            "approach": "Recall the one-line purpose of each body."
+          },
+          {
+            "name": "India's role",
+            "how_to_spot": "'India is NOT a member of…', 'second-largest shareholder…'.",
+            "approach": "Use the India's-place list."
+          },
+          {
+            "name": "Statement check",
+            "how_to_spot": "'Which statement is correct about IMF/ADB…?'",
+            "approach": "Test each option against year, HQ, purpose and India's role; usually one detail is swapped."
+          }
+        ],
+        "common_mistakes": [
+          "Saying WTO is in Paris or BIS is in Geneva.",
+          "Mixing AIIB (Beijing) and NDB (Shanghai).",
+          "Thinking IMF funds roads and dams — that is the World Bank's job.",
+          "Assuming India is a member of OECD or ICSID.",
+          "Confusing FATF's grey list (increased monitoring) with the black list (call for action)."
+        ],
+        "speed_tips": [
+          "Make one line on rough paper: Wash-IMF/WB, Basel-BIS, Geneva-WTO, Paris-OECD/FATF, Manila-ADB, Beijing-AIIB, Shanghai-NDB.",
+          "If an option is about long-term project loans, think World Bank group or regional banks, not IMF or BIS."
+        ],
+        "remember": [
+          "IMF & IBRD: Bretton Woods 1944, HQ Washington; IMF quota decides voting; SDR basket = USD, EUR, CNY, JPY, GBP.",
+          "World Bank Group: IBRD, IDA, IFC, MIGA, ICSID — India not in ICSID.",
+          "BIS: 1930, Basel; hosts BCBS → Basel I, II, III.",
+          "ADB: 1966, Manila; India founding member.",
+          "AIIB: 2016, Beijing; India founding member, second-largest shareholder.",
+          "NDB: BRICS, Shanghai; equal shares of founders; first President K.V. Kamath.",
+          "WTO: 1 Jan 1995, Geneva, replaced GATT; Ministerial Conference is top body.",
+          "FATF: 1989, Paris; grey list vs black list; India member since 2010.",
+          "OECD: 1961, Paris; India is a key partner, not a member."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Match the need to the body: (i) insurance against expropriation for a foreign investor, (ii) soft loan to a very poor country, (iii) equity investment in a private Indian company.",
+          "steps": [
+            "(i) Political-risk insurance → MIGA.",
+            "(ii) Concessional loans to the poorest → IDA.",
+            "(iii) Private-sector investment → IFC."
+          ],
+          "answer": "(i) MIGA, (ii) IDA, (iii) IFC.",
+          "options": [
+            "(i) IFC, (ii) IDA, (iii) MIGA",
+            "(i) MIGA, (ii) IBRD, (iii) IFC",
+            "(i) IDA, (ii) MIGA, (iii) IFC",
+            "(i) MIGA, (ii) IDA, (iii) IFC",
+            "(i) ICSID, (ii) IDA, (iii) IFC"
+          ],
+          "correct": "D",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Arrange BIS, WTO, ADB and OECD in order of their founding.",
+          "steps": [
+            "Recall the years: BIS 1930, OECD 1961, ADB 1966, WTO 1995.",
+            "Sort from the earliest year to the latest."
+          ],
+          "answer": "BIS → OECD → ADB → WTO",
+          "options": [
+            "BIS → ADB → OECD → WTO",
+            "BIS → OECD → ADB → WTO",
+            "OECD → BIS → ADB → WTO",
+            "WTO → ADB → OECD → BIS",
+            "BIS → OECD → WTO → ADB"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Which two organisations in our list have their headquarters in Paris, and what does each do?",
+          "steps": [
+            "FATF has its secretariat in Paris — it sets standards against money laundering and terror financing.",
+            "OECD is headquartered in Paris — it is a policy forum of mostly developed economies."
+          ],
+          "answer": "FATF (anti-money-laundering standards) and OECD (economic policy co-operation).",
+          "options": [
+            "IMF (balance-of-payments support) and OECD (economic policy co-operation)",
+            "FATF (anti-money-laundering standards) and BIS (central bank co-operation)",
+            "FATF (anti-money-laundering standards) and OECD (economic policy co-operation)",
+            "WTO (trade rules) and FATF (anti-money-laundering standards)",
+            "OECD (economic policy co-operation) and ADB (development loans in Asia)"
+          ],
+          "correct": "C",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Explain the difference between the IMF and the World Bank in one line each.",
+          "steps": [
+            "IMF: keeps the international monetary system stable and gives short-term balance-of-payments support.",
+            "World Bank: gives long-term loans and grants for development projects and poverty reduction."
+          ],
+          "answer": "IMF = macro stability and BoP help; World Bank = long-term development finance.",
+          "options": [
+            "IMF = long-term development finance; World Bank = macro stability and BoP help",
+            "IMF = macro stability and BoP help; World Bank = long-term development finance",
+            "IMF = global trade rules; World Bank = co-operation among central banks",
+            "IMF = loans to private companies; World Bank = setting anti-money-laundering standards",
+            "IMF = long-term project loans for Asia only; World Bank = short-term BoP help for Europe only"
+          ],
+          "correct": "B",
+          "difficulty": "easy"
+        }
+      ],
+      "questions": [
+        {
+          "id": "international-organisations-01",
+          "prompt": "Where is the headquarters of the International Monetary Fund (IMF)?",
+          "options": [
+            "Washington, D.C.",
+            "Paris",
+            "Basel",
+            "New York",
+            "Geneva"
+          ],
+          "answer": "A",
+          "explanation": "The IMF, like the World Bank, is headquartered in Washington, D.C. Both came out of the Bretton Woods Conference.",
+          "steps": [
+            "C.",
+            "Both came out of the Bretton Woods Conference."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "international-organisations-02",
+          "prompt": "The Bank for International Settlements (BIS) is headquartered in:",
+          "options": [
+            "Vienna, Austria",
+            "Geneva, Switzerland",
+            "Brussels, Belgium",
+            "Zurich, Switzerland",
+            "Basel, Switzerland"
+          ],
+          "answer": "E",
+          "explanation": "BIS sits in Basel, which is why its bank capital standards are called the Basel norms.",
+          "steps": [
+            "BIS sits in Basel, which is why its bank capital standards are called the Basel norms."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "international-organisations-03",
+          "prompt": "The Asian Development Bank (ADB) is headquartered in:",
+          "options": [
+            "Singapore",
+            "Manila",
+            "Bangkok",
+            "Beijing",
+            "Tokyo"
+          ],
+          "answer": "B",
+          "explanation": "ADB was set up in 1966 with its headquarters in Manila, Philippines.",
+          "steps": [
+            "ADB was set up in 1966 with its headquarters in Manila, Philippines."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "international-organisations-04",
+          "prompt": "The headquarters of the Asian Infrastructure Investment Bank (AIIB) is in:",
+          "options": [
+            "New Delhi",
+            "Manila",
+            "Beijing",
+            "Hong Kong",
+            "Shanghai"
+          ],
+          "answer": "C",
+          "explanation": "AIIB is headquartered in Beijing. Shanghai is the HQ of the BRICS New Development Bank.",
+          "steps": [
+            "AIIB is headquartered in Beijing.",
+            "Shanghai is the HQ of the BRICS New Development Bank."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "international-organisations-05",
+          "prompt": "The World Trade Organization (WTO) is headquartered in:",
+          "options": [
+            "Paris",
+            "Vienna",
+            "New York",
+            "Geneva",
+            "Washington, D.C."
+          ],
+          "answer": "D",
+          "explanation": "WTO's headquarters is in Geneva, Switzerland.",
+          "steps": [
+            "WTO's headquarters is in Geneva, Switzerland."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "international-organisations-06",
+          "prompt": "The New Development Bank (NDB), set up by the BRICS countries, is headquartered in:",
+          "options": [
+            "Shanghai",
+            "Beijing",
+            "New Delhi",
+            "Moscow",
+            "Johannesburg"
+          ],
+          "answer": "A",
+          "explanation": "NDB's headquarters is in Shanghai, China. Do not confuse it with AIIB, which is in Beijing.",
+          "steps": [
+            "NDB's headquarters is in Shanghai, China.",
+            "Do not confuse it with AIIB, which is in Beijing."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "international-organisations-07",
+          "prompt": "Which World Bank Group institution lends to and invests in the private sector?",
+          "options": [
+            "Multilateral Investment Guarantee Agency (MIGA)",
+            "International Bank for Reconstruction and Development (IBRD)",
+            "International Finance Corporation (IFC)",
+            "International Development Association (IDA)",
+            "International Centre for Settlement of Investment Disputes (ICSID)"
+          ],
+          "answer": "C",
+          "explanation": "IFC is the private-sector arm of the World Bank Group. IBRD and IDA lend to governments.",
+          "steps": [
+            "IFC is the private-sector arm of the World Bank Group.",
+            "IBRD and IDA lend to governments."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "international-organisations-08",
+          "prompt": "The Financial Action Task Force (FATF) was established in 1989 by:",
+          "options": [
+            "The BIS",
+            "The United Nations",
+            "The IMF",
+            "The G7",
+            "The OECD"
+          ],
+          "answer": "D",
+          "explanation": "FATF was created at the G7 summit in Paris in 1989 to fight money laundering.",
+          "steps": [
+            "FATF was created at the G7 summit in Paris in 1989 to fight money laundering."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "international-organisations-09",
+          "prompt": "The WTO replaced which arrangement in 1995?",
+          "options": [
+            "The IMF",
+            "GATT (General Agreement on Tariffs and Trade)",
+            "The OEEC",
+            "UNCTAD",
+            "The Bretton Woods fixed exchange-rate system"
+          ],
+          "answer": "B",
+          "explanation": "WTO began on 1 January 1995 and took over from GATT, which had governed world trade since 1948.",
+          "steps": [
+            "WTO began on 1 January 1995 and took over from GATT, which had governed world trade since 1948."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "international-organisations-10",
+          "prompt": "The International Development Association (IDA) mainly provides:",
+          "options": [
+            "Political-risk insurance to investors",
+            "Short-term balance-of-payments support",
+            "Loans to private companies",
+            "Settlement of investment disputes",
+            "Concessional loans and grants to the poorest countries"
+          ],
+          "answer": "E",
+          "explanation": "IDA is the World Bank's soft-loan window for the poorest countries, with very low or zero interest and long repayment periods.",
+          "steps": [
+            "IDA is the World Bank's soft-loan window for the poorest countries, with very low or zero interest and long repayment periods."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "international-organisations-11",
+          "prompt": "India is NOT a member of which World Bank Group institution?",
+          "options": [
+            "IBRD",
+            "IDA",
+            "ICSID",
+            "MIGA",
+            "IFC"
+          ],
+          "answer": "C",
+          "explanation": "India is a member of IBRD, IDA, IFC and MIGA but has not joined ICSID, the investment-dispute body.",
+          "steps": [
+            "India is a member of IBRD, IDA, IFC and MIGA but has not joined ICSID, the investment-dispute body."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "international-organisations-12",
+          "prompt": "The Basel III norms on bank capital and liquidity are framed by:",
+          "options": [
+            "Financial Action Task Force",
+            "World Bank",
+            "OECD",
+            "International Monetary Fund",
+            "Basel Committee on Banking Supervision (BCBS), hosted by BIS"
+          ],
+          "answer": "E",
+          "explanation": "The Basel Committee, hosted by BIS in Basel, framed Basel I, II and III. National regulators like RBI apply them.",
+          "steps": [
+            "The Basel Committee, hosted by BIS in Basel, framed Basel I, II and III.",
+            "National regulators like RBI apply them."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "international-organisations-13",
+          "prompt": "What is India's status in the OECD?",
+          "options": [
+            "It is a suspended member",
+            "It is not a member but is a 'key partner'",
+            "It has been a full member since 1961",
+            "It is an associate member with full voting rights",
+            "It was a founding member of the OEEC"
+          ],
+          "answer": "B",
+          "explanation": "OECD members are mostly developed economies. India is not a member but works with it as a key partner.",
+          "steps": [
+            "OECD members are mostly developed economies.",
+            "India is not a member but works with it as a key partner."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "international-organisations-14",
+          "prompt": "Which of the following currencies is NOT part of the IMF's SDR basket?",
+          "options": [
+            "US dollar",
+            "Euro",
+            "Chinese renminbi",
+            "Indian rupee",
+            "Japanese yen"
+          ],
+          "answer": "D",
+          "explanation": "The SDR basket has five currencies: US dollar, euro, Chinese renminbi, Japanese yen and pound sterling. The rupee is not one of them.",
+          "steps": [
+            "The SDR basket has five currencies: US dollar, euro, Chinese renminbi, Japanese yen and pound sterling.",
+            "The rupee is not one of them."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "international-organisations-15",
+          "prompt": "Which statement correctly describes India's position in the AIIB?",
+          "options": [
+            "India is a founding member and the second-largest shareholder",
+            "India is a founding member with the smallest share",
+            "India is the largest shareholder",
+            "India is only an observer",
+            "India is not a member of AIIB"
+          ],
+          "answer": "A",
+          "explanation": "India joined AIIB as a founding member and holds the second-largest share after China.",
+          "steps": [
+            "India joined AIIB as a founding member and holds the second-largest share after China."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "banking-laws",
+      "title": "Banking Laws & Customer Protection",
+      "tagline": "RBI Act, BR Act, NI Act (cheque bounce), SARFAESI, IBC, DICGC, PMLA, FEMA and the RBI Ombudsman.",
+      "position": 10,
+      "estimated_minutes": 40,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Banking runs on laws. One law creates the RBI, another tells banks what they may and may not do, others deal with cheques, recovering bad loans, insuring deposits, stopping black money and controlling foreign exchange.",
+          "Mains questions ask: which Act does what, the year, a few famous sections, and who enforces it. You do not need to read the Acts — learn each law as a short story: problem → law → tool it gives → who uses it.",
+          "These laws also protect you as a customer: deposit insurance (DICGC), a free complaint system (RBI Ombudsman), and punishment for cheque bounce (NI Act Section 138)."
+        ],
+        "real_life": "Asif pays his supplier with a cheque, but his account has too little money and the cheque bounces. The supplier sends a legal notice under Section 138 of the NI Act. Meanwhile Asif's bank, whose home loan to him has turned NPA, sends a 60-day notice under SARFAESI. A big company that owes many banks goes to the NCLT under the IBC. If Asif's bank itself failed, DICGC would pay his deposit up to the insured limit. And if the bank charged him wrongly and ignored his complaint for 30 days, he could approach the RBI Ombudsman free of cost.",
+        "key_concepts": [
+          {
+            "title": "RBI Act, 1934",
+            "body": "Created the Reserve Bank of India, which started working on 1 April 1935 and was nationalised on 1 January 1949. Key sections: Sec 7 — the Central Government may give directions to RBI after consulting the Governor; Sec 22 — RBI's sole right to issue bank notes; Sec 26 — legal tender character of notes (26(2) is used to withdraw notes, as in demonetisation); Sec 42 — CRR; Sec 45-IA — registration of NBFCs; Sec 45ZB — Monetary Policy Committee (added in 2016). Scheduled banks are those listed in the Second Schedule of this Act.",
+            "example": "'Who gives RBI the power to fix CRR?' → Sec 42 of the RBI Act."
+          },
+          {
+            "title": "Banking Regulation Act, 1949",
+            "body": "Passed as the Banking Companies Act, 1949 and renamed in 1966. It is the main law controlling banks. Sec 5(b) defines 'banking' — accepting deposits from the public, repayable on demand or otherwise and withdrawable by cheque, draft or otherwise, for lending or investment. Sec 6 — business banks may do; Sec 22 — RBI licence needed to do banking; Sec 24 — SLR; Sec 35A — RBI's power to issue directions; Sec 35AA (2017) — RBI can direct banks to start insolvency under IBC; Sec 45 — RBI can seek a moratorium and amalgamation/reconstruction of a weak bank. A 2020 amendment brought cooperative banks under stronger RBI control.",
+            "example": "CRR → RBI Act Sec 42; SLR → BR Act Sec 24 (pair them)."
+          },
+          {
+            "title": "Negotiable Instruments Act, 1881 — cheque bounce",
+            "body": "Covers three instruments: promissory note (Sec 4, two parties — maker and payee), bill of exchange (Sec 5, three parties — drawer, drawee, payee) and cheque (Sec 6 — a bill of exchange drawn on a specified banker and payable on demand). Sec 138: dishonour of a cheque for insufficient funds is a criminal offence — up to 2 years' imprisonment, or fine up to twice the cheque amount, or both. Steps: payee sends a written demand notice within 30 days of learning of the dishonour; the drawer gets 15 days to pay; if he does not, the complaint is filed within one month after that. Sec 139 presumes the cheque was for a debt; Sec 143A (2018) lets the court order interim compensation.",
+            "example": "Bounce informed on 1 March → notice by 31 March → drawer has 15 days from receiving it to pay."
+          },
+          {
+            "title": "SARFAESI Act, 2002 and IBC, 2016 — recovering bad loans",
+            "body": "SARFAESI (Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest) lets banks and financial institutions enforce security on an NPA without going to court: Sec 13(2) notice gives the borrower 60 days to pay; if not, under Sec 13(4) the lender can take possession and sell the asset. It does not apply to agricultural land, to loans below ₹1 lakh, or where the dues are less than 20% of principal and interest. It also provides for Asset Reconstruction Companies (registered with RBI). Borrowers can appeal to the Debts Recovery Tribunal. IBC (Insolvency and Bankruptcy Code, 2016) gives time-bound resolution: corporate insolvency (CIRP) within 180 days + 90 days extension, with an outer limit of 330 days including litigation (2019 amendment). NCLT is the adjudicating authority for companies and LLPs (appeal to NCLAT); DRT for individuals and partnership firms. IBBI is the regulator. A resolution plan needs 66% vote of the Committee of Creditors.",
+            "example": "Home loan NPA → SARFAESI notice. A company owing many lenders → IBC at NCLT."
+          },
+          {
+            "title": "DICGC Act, 1961 — deposit insurance",
+            "body": "The Deposit Insurance and Credit Guarantee Corporation is a wholly owned subsidiary of RBI. It insures deposits (savings, current, fixed, recurring) in commercial banks — including foreign bank branches in India, small finance banks, payments banks and RRBs — and cooperative banks, up to a fixed limit per depositor per bank covering principal and interest (the limit was raised to ₹5 lakh in 2020; always check the latest figure). The premium is paid by banks, not depositors. Deposits of governments and inter-bank deposits are not covered. A 2021 amendment allows interim payment to depositors within 90 days when a bank is put under restrictions.",
+            "example": "Two accounts in the same bank in the same capacity are added together for the limit; accounts in different banks are insured separately."
+          },
+          {
+            "title": "PMLA, 2002 and FEMA, 1999",
+            "body": "Prevention of Money Laundering Act (in force from 1 July 2005) fights turning black money white. Stages of laundering: placement → layering → integration. Banks must follow KYC and report to FIU-IND: Cash Transaction Reports (cash above ₹10 lakh) and Suspicious Transaction Reports. The Enforcement Directorate (ED) investigates and can attach property. FEMA (Foreign Exchange Management Act, 1999, in force from 1 June 2000) replaced the strict FERA, 1973. Its aim is to facilitate external trade and payments and develop the forex market. Contraventions are civil (penalties), not criminal. RBI frames rules (for example the Liberalised Remittance Scheme); ED enforces.",
+            "example": "FERA = Regulation (control, criminal). FEMA = Management (facilitation, civil)."
+          },
+          {
+            "title": "RBI Integrated Ombudsman Scheme, 2021",
+            "body": "Launched in November 2021 as 'One Nation, One Ombudsman'. It merged three schemes — the Banking Ombudsman Scheme 2006, the Ombudsman Scheme for NBFCs 2018 and the Ombudsman Scheme for Digital Transactions 2019 — and covers banks, NBFCs, payment system participants and credit information companies. The customer must first complain to the bank/entity; if there is no reply within 30 days or the reply is unsatisfactory, the customer can complain to the RBI Ombudsman online, free of cost. Complaints are received at a Centralised Receipt and Processing Centre. The first Banking Ombudsman Scheme dates from 1995.",
+            "example": "Bank wrongly deducts charges, ignores the complaint for a month → file on RBI's complaint portal."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Year ladder",
+            "trick": "1881 NI → 1934 RBI → 1949 BR → 1961 DICGC → 1999 FEMA → 2002 SARFAESI & PMLA → 2016 IBC → 2021 RB-IOS.",
+            "example": "Two Acts of 2002: SARFAESI and PMLA."
+          },
+          {
+            "title": "Section pairs",
+            "trick": "RBI Act: 22 notes, 26 legal tender, 42 CRR. BR Act: 5(b) banking, 22 licence, 24 SLR, 35A directions.",
+            "example": "'Sec 24 of BR Act' → SLR."
+          },
+          {
+            "title": "Cheque bounce 30-15-30",
+            "trick": "Notice within 30 days → drawer 15 days to pay → complaint within one month (≈30 days). Punishment: up to 2 years or 2× amount.",
+            "example": "Memorise as '30-15-30, two-two'."
+          },
+          {
+            "title": "Who sits where",
+            "trick": "Companies' insolvency → NCLT (appeal NCLAT). Individuals → DRT (appeal DRAT). Money laundering → ED, reports to FIU-IND. Deposits → DICGC (RBI's subsidiary).",
+            "example": "A partnership firm's insolvency → DRT."
+          },
+          {
+            "title": "60-day SARFAESI",
+            "trick": "13(2) notice = 60 days to pay; 13(4) = take possession. No agri land.",
+            "example": "Notice dated 1 June → lender can act after 60 days."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Act ↔ purpose / year",
+            "how_to_spot": "'Which Act deals with…', 'enacted in…'.",
+            "approach": "Use the year ladder and the one-line purpose of each Act."
+          },
+          {
+            "name": "Famous sections",
+            "how_to_spot": "'Section 138', 'Section 24', 'Section 42'.",
+            "approach": "Recall the section pairs; check the Act named in the question — the same number means different things in different Acts."
+          },
+          {
+            "name": "Time limits",
+            "how_to_spot": "Days in SARFAESI, cheque bounce, IBC, Ombudsman.",
+            "approach": "SARFAESI 60; cheque 30/15/30; IBC 180+90, max 330; Ombudsman 30 days wait."
+          },
+          {
+            "name": "Forum / enforcer",
+            "how_to_spot": "'adjudicating authority', 'investigating agency', 'regulator'.",
+            "approach": "Use the 'who sits where' list."
+          }
+        ],
+        "common_mistakes": [
+          "Mixing Sec 22 of the RBI Act (note issue) with Sec 22 of the BR Act (licensing).",
+          "Putting CRR under the BR Act — CRR is RBI Act Sec 42; SLR is BR Act Sec 24.",
+          "Thinking FEMA violations are criminal — they are civil; FERA was the criminal law.",
+          "Saying IBC cases of companies go to DRT — companies go to NCLT; individuals and partnership firms go to DRT.",
+          "Believing depositors pay the DICGC premium — banks pay it."
+        ],
+        "speed_tips": [
+          "Read which Act the question names before matching a section number.",
+          "For time-limit questions, check whether the question asks about the payee's notice (30) or the drawer's payment window (15).",
+          "Eliminate options with wrong years first — the year ladder settles many questions in seconds."
+        ],
+        "remember": [
+          "RBI Act 1934: RBI from 1 Apr 1935; Sec 22 notes, 26 legal tender, 42 CRR, 45ZB MPC; Second Schedule = scheduled banks.",
+          "BR Act 1949: 5(b) banking, 22 licence, 24 SLR, 35A directions, 35AA IBC direction, 45 moratorium/amalgamation.",
+          "NI Act 1881: promissory note, bill of exchange, cheque; Sec 138 bounce → 2 years or 2× amount; 30-15-30.",
+          "SARFAESI 2002: 13(2) 60-day notice, 13(4) possession; not agri land; ARCs.",
+          "IBC 2016: 180+90 days, outer 330; NCLT/NCLAT for companies, DRT for individuals; IBBI regulator; CoC 66%.",
+          "DICGC: RBI subsidiary; per depositor per bank limit; banks pay premium.",
+          "PMLA 2002 (from 2005): placement-layering-integration; FIU-IND gets CTR/STR; ED investigates.",
+          "FEMA 1999 (from June 2000): replaced FERA; civil; RBI rules, ED enforces.",
+          "RB-IOS Nov 2021: merged 3 schemes; complain to entity first, 30 days, then Ombudsman, free."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Ravi's cheque of ₹50,000 to Imran bounces for insufficient funds. Imran learns of it on 5 March. Describe the steps under Section 138 and the maximum punishment.",
+          "steps": [
+            "Imran must send a written demand notice within 30 days, i.e. by 4 April.",
+            "Ravi gets 15 days from receiving the notice to pay.",
+            "If Ravi does not pay, Imran files a complaint within one month after those 15 days.",
+            "Punishment: up to 2 years' jail, or fine up to ₹1,00,000 (twice the amount), or both."
+          ],
+          "answer": "Notice within 30 days → 15 days to pay → complaint within a month; up to 2 years and/or fine up to ₹1 lakh.",
+          "options": [
+            "Notice within 15 days → 30 days to pay → complaint within a month; up to 2 years and/or fine up to ₹1 lakh",
+            "Notice within 30 days → 15 days to pay → complaint within a month; up to 1 year and/or fine up to ₹50,000",
+            "Notice within 30 days → 30 days to pay → complaint within 3 months; up to 2 years and/or fine up to ₹1 lakh",
+            "No notice needed → complaint within 30 days; up to 7 years and fine up to ₹5 lakh",
+            "Notice within 30 days → 15 days to pay → complaint within a month; up to 2 years and/or fine up to ₹1 lakh"
+          ],
+          "correct": "E",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Match the problem to the law: (i) bank wants to sell a defaulter's mortgaged shop without going to court, (ii) a large company owes ₹500 crore to many lenders, (iii) a trader is laundering cash through many accounts.",
+          "steps": [
+            "(i) Enforcing security without court → SARFAESI Act, 2002.",
+            "(ii) Time-bound corporate insolvency → IBC, 2016 at NCLT.",
+            "(iii) Money laundering → PMLA, 2002; banks file STRs with FIU-IND, ED investigates."
+          ],
+          "answer": "(i) SARFAESI, (ii) IBC, (iii) PMLA.",
+          "options": [
+            "(i) IBC, (ii) SARFAESI, (iii) PMLA",
+            "(i) SARFAESI, (ii) PMLA, (iii) IBC",
+            "(i) SARFAESI, (ii) IBC, (iii) PMLA",
+            "(i) PMLA, (ii) IBC, (iii) SARFAESI",
+            "(i) SARFAESI, (ii) IBC, (iii) FEMA"
+          ],
+          "correct": "C",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Which statutory ratio does each of these give RBI power over: Section 42 of the RBI Act and Section 24 of the BR Act?",
+          "steps": [
+            "RBI Act Sec 42 → Cash Reserve Ratio (cash kept with RBI).",
+            "BR Act Sec 24 → Statutory Liquidity Ratio (liquid assets kept by the bank itself)."
+          ],
+          "answer": "Sec 42 RBI Act = CRR; Sec 24 BR Act = SLR.",
+          "options": [
+            "Sec 42 RBI Act = CRR; Sec 24 BR Act = SLR",
+            "Sec 42 RBI Act = SLR; Sec 24 BR Act = CRR",
+            "Sec 42 RBI Act = Repo rate; Sec 24 BR Act = SLR",
+            "Sec 42 RBI Act = CRR; Sec 24 BR Act = Bank rate",
+            "Sec 42 RBI Act = Bank rate; Sec 24 BR Act = Repo rate"
+          ],
+          "correct": "A",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A customer complained to her bank about a failed UPI debit not being reversed. The bank has not replied for 35 days. What can she do, and does it cost anything?",
+          "steps": [
+            "Under the RBI Integrated Ombudsman Scheme, 2021, she first had to complain to the bank — done.",
+            "No reply within 30 days → she can file a complaint with the RBI Ombudsman online.",
+            "The scheme is free of cost."
+          ],
+          "answer": "File with the RBI Ombudsman (RB-IOS 2021) — allowed after 30 days without a reply, free of charge.",
+          "options": [
+            "File with the RBI Ombudsman only after 60 days, paying a ₹500 fee",
+            "File with the RBI Ombudsman after 30 days, paying a fee of 1% of the disputed amount",
+            "Go only to the consumer court; the Ombudsman cannot hear UPI complaints",
+            "File with the RBI Ombudsman (RB-IOS 2021) — allowed after 30 days without a reply, free of charge",
+            "Wait one year before approaching the RBI Ombudsman, free of charge"
+          ],
+          "correct": "D",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "banking-laws-01",
+          "prompt": "Section 138 of the Negotiable Instruments Act, 1881 deals with:",
+          "options": [
+            "Crossing of cheques",
+            "Dishonour of a cheque for insufficiency of funds",
+            "Forgery of currency notes",
+            "Definition of a promissory note",
+            "Licensing of banks"
+          ],
+          "answer": "B",
+          "explanation": "Section 138 makes bouncing of a cheque for lack of funds a criminal offence. It is the famous 'cheque bounce' section.",
+          "steps": [
+            "Section 138 makes bouncing of a cheque for lack of funds a criminal offence.",
+            "It is the famous 'cheque bounce' section."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-laws-02",
+          "prompt": "The SARFAESI Act was enacted in:",
+          "options": [
+            "1999",
+            "1949",
+            "2002",
+            "1993",
+            "2016"
+          ],
+          "answer": "C",
+          "explanation": "The SARFAESI Act came in 2002. It lets banks enforce security on bad loans without going to court.",
+          "steps": [
+            "The SARFAESI Act came in 2002.",
+            "It lets banks enforce security on bad loans without going to court."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-laws-03",
+          "prompt": "Which body regulates insolvency professionals and processes under the Insolvency and Bankruptcy Code, 2016?",
+          "options": [
+            "SEBI",
+            "Competition Commission of India",
+            "Debt Recovery Tribunal",
+            "RBI",
+            "Insolvency and Bankruptcy Board of India (IBBI)"
+          ],
+          "answer": "E",
+          "explanation": "IBBI is the regulator under IBC. NCLT and DRT are adjudicating authorities, not regulators.",
+          "steps": [
+            "IBBI is the regulator under IBC.",
+            "NCLT and DRT are adjudicating authorities, not regulators."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-laws-04",
+          "prompt": "The Foreign Exchange Management Act (FEMA), 1999 replaced:",
+          "options": [
+            "FERA, 1973",
+            "RDB Act, 1993",
+            "PMLA, 2002",
+            "MRTP Act, 1969",
+            "COFEPOSA, 1974"
+          ],
+          "answer": "A",
+          "explanation": "FEMA replaced the Foreign Exchange Regulation Act (FERA), 1973, moving from strict control to management of foreign exchange.",
+          "steps": [
+            "FEMA replaced the Foreign Exchange Regulation Act (FERA), 1973, moving from strict control to management of foreign exchange."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-laws-05",
+          "prompt": "The Reserve Bank of India was established under:",
+          "options": [
+            "The State Bank of India Act, 1955",
+            "The Reserve Bank of India Act, 1949",
+            "The Banking Regulation Act, 1949",
+            "The Reserve Bank of India Act, 1934",
+            "The Companies Act, 1956"
+          ],
+          "answer": "D",
+          "explanation": "The RBI Act, 1934 created the RBI, which began operations on 1 April 1935.",
+          "steps": [
+            "The RBI Act, 1934 created the RBI, which began operations on 1 April 1935."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "banking-laws-06",
+          "prompt": "Which three instruments are covered as negotiable instruments under the Negotiable Instruments Act, 1881?",
+          "options": [
+            "Promissory note, fixed deposit receipt and bill of exchange",
+            "Promissory note, bill of exchange and cheque",
+            "Cheque, demand draft and share certificate",
+            "Bond, debenture and cheque",
+            "Currency note, cheque and insurance policy"
+          ],
+          "answer": "B",
+          "explanation": "The NI Act defines the promissory note (Sec 4), bill of exchange (Sec 5) and cheque (Sec 6).",
+          "steps": [
+            "The NI Act defines the promissory note (Sec 4), bill of exchange (Sec 5) and cheque (Sec 6)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-laws-07",
+          "prompt": "Under Section 13(2) of the SARFAESI Act, how many days does a defaulting borrower get to repay after the lender's notice?",
+          "options": [
+            "15 days",
+            "30 days",
+            "90 days",
+            "60 days",
+            "180 days"
+          ],
+          "answer": "D",
+          "explanation": "The 13(2) notice gives the borrower 60 days to clear dues. After that the lender may take possession under 13(4).",
+          "steps": [
+            "The 13(2) notice gives the borrower 60 days to clear dues.",
+            "After that the lender may take possession under 13(4)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-laws-08",
+          "prompt": "Under PMLA rules, banks must report cash transactions above what value to FIU-IND as Cash Transaction Reports?",
+          "options": [
+            "₹1 crore",
+            "₹2 lakh",
+            "₹10 lakh",
+            "₹50,000",
+            "₹5 lakh"
+          ],
+          "answer": "C",
+          "explanation": "Cash transactions of more than ₹10 lakh (or connected series adding up to it in a month) must be reported to FIU-IND.",
+          "steps": [
+            "Cash transactions of more than ₹10 lakh (or connected series adding up to it in a month) must be reported to FIU-IND."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-laws-09",
+          "prompt": "Under the IBC, the adjudicating authority for insolvency of companies is:",
+          "options": [
+            "IBBI",
+            "Securities Appellate Tribunal",
+            "Debt Recovery Tribunal (DRT)",
+            "High Court",
+            "National Company Law Tribunal (NCLT)"
+          ],
+          "answer": "E",
+          "explanation": "Company and LLP insolvency cases go to NCLT, with appeals to NCLAT. DRT handles individuals and partnership firms.",
+          "steps": [
+            "Company and LLP insolvency cases go to NCLT, with appeals to NCLAT.",
+            "DRT handles individuals and partnership firms."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-laws-10",
+          "prompt": "The Deposit Insurance and Credit Guarantee Corporation (DICGC) is:",
+          "options": [
+            "A wholly owned subsidiary of the RBI",
+            "A part of LIC",
+            "A private insurance company",
+            "A wing of SEBI",
+            "A department of the Ministry of Finance"
+          ],
+          "answer": "A",
+          "explanation": "DICGC is fully owned by RBI and insures bank deposits. Banks pay its premium.",
+          "steps": [
+            "DICGC is fully owned by RBI and insures bank deposits.",
+            "Banks pay its premium."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "banking-laws-11",
+          "prompt": "After a cheque bounces, within how many days must the payee send a written demand notice, and how many days does the drawer then get to pay?",
+          "options": [
+            "60 days; 30 days",
+            "30 days; 30 days",
+            "30 days; 15 days",
+            "90 days; 15 days",
+            "15 days; 30 days"
+          ],
+          "answer": "C",
+          "explanation": "Under Section 138, the payee sends notice within 30 days of learning of the dishonour, and the drawer has 15 days from receiving it to pay.",
+          "steps": [
+            "Under Section 138, the payee sends notice within 30 days of learning of the dishonour, and the drawer has 15 days from receiving it to pay."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "banking-laws-12",
+          "prompt": "Which section of the Banking Regulation Act, 1949 defines 'banking'?",
+          "options": [
+            "Section 5(b)",
+            "Section 35A",
+            "Section 24",
+            "Section 45",
+            "Section 22"
+          ],
+          "answer": "A",
+          "explanation": "Section 5(b) defines banking as accepting public deposits, repayable on demand or otherwise and withdrawable by cheque etc., for lending or investment.",
+          "steps": [
+            ", for lending or investment."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "banking-laws-13",
+          "prompt": "Which of the following was NOT merged into the RBI Integrated Ombudsman Scheme, 2021?",
+          "options": [
+            "Banking Ombudsman Scheme, 2006",
+            "Insurance Ombudsman scheme",
+            "None of these — all three RBI schemes listed were merged",
+            "Ombudsman Scheme for Digital Transactions, 2019",
+            "Ombudsman Scheme for NBFCs, 2018"
+          ],
+          "answer": "B",
+          "explanation": "RB-IOS merged RBI's three ombudsman schemes for banks, NBFCs and digital transactions. The Insurance Ombudsman is under the insurance sector, not RBI.",
+          "steps": [
+            "RB-IOS merged RBI's three ombudsman schemes for banks, NBFCs and digital transactions.",
+            "The Insurance Ombudsman is under the insurance sector, not RBI."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "banking-laws-14",
+          "prompt": "After the 2019 amendment to the IBC, what is the outer time limit for completing the corporate insolvency resolution process, including litigation?",
+          "options": [
+            "90 days",
+            "180 days",
+            "365 days",
+            "330 days",
+            "270 days"
+          ],
+          "answer": "D",
+          "explanation": "CIRP is 180 days plus a 90-day extension, and the 2019 amendment set an outer limit of 330 days including legal delays.",
+          "steps": [
+            "CIRP is 180 days plus a 90-day extension, and the 2019 amendment set an outer limit of 330 days including legal delays."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "banking-laws-15",
+          "prompt": "Which section of the Banking Regulation Act empowers RBI to direct banks to start insolvency proceedings under the IBC against a defaulter?",
+          "options": [
+            "Section 22",
+            "Section 5(b)",
+            "Section 6",
+            "Section 24",
+            "Section 35AA"
+          ],
+          "answer": "E",
+          "explanation": "Section 35AA, inserted in 2017, lets the Central Government authorise RBI to direct banks to start IBC proceedings on default.",
+          "steps": [
+            "Section 35AA, inserted in 2017, lets the Central Government authorise RBI to direct banks to start IBC proceedings on default."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

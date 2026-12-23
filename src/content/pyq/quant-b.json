@@ -1,0 +1,1700 @@
+{
+  "pyqs": {
+    "interest": [
+      {
+        "id": "pyq-interest-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "Gopi puts ₹X in scheme A at 15% per annum simple interest for 2 years. He then puts the whole amount he gets from A into scheme B at 10% per annum compound interest for 2 years. The interest from A is ₹32.40 more than the interest from B. What is X?",
+        "options": [
+          "₹800",
+          "₹1,000",
+          "₹1,200",
+          "₹1,500",
+          "₹1,800"
+        ],
+        "answer": "C",
+        "explanation": "Interest from A is 30% of X. The amount 1.3X earns 21% in B, which is 0.273X. The gap 0.027X = 32.4, so X = ₹1,200.",
+        "steps": [
+          "Interest from A = X × 15 × 2 ÷ 100 = 0.3X",
+          "Amount from A = X + 0.3X = 1.3X",
+          "CI at 10% for 2 years = 10 + 10 + (10 × 10 ÷ 100) = 21%",
+          "Interest from B = 21% of 1.3X = 0.273X",
+          "0.3X − 0.273X = 0.027X = 32.4",
+          "X = 32.4 ÷ 0.027 = ₹1,200"
+        ],
+        "shortcut": "Two-year CI rate = R + R + R²/100. For 10% that is 21%.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-interest-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "prompt": "₹12,200 is split into two parts. One part goes into scheme A at 10% per annum compound interest for 2 years. The rest goes into scheme B at 10% per annum simple interest for 4 years. Both schemes give the same interest. How much was put into scheme A?",
+        "options": [
+          "₹4,200",
+          "₹4,350",
+          "₹8,000",
+          "₹8,500",
+          "₹4,340"
+        ],
+        "answer": "C",
+        "explanation": "Scheme A earns 21% in 2 years and scheme B earns 40% in 4 years. Equal interest means 21% of A = 40% of (12,200 − A), which gives A = ₹8,000.",
+        "steps": [
+          "CI at 10% for 2 years = 21% of the sum",
+          "SI at 10% for 4 years = 40% of the sum",
+          "21% × A = 40% × (12,200 − A)",
+          "21A + 40A = 40 × 12,200",
+          "61A = 4,88,000 → A = ₹8,000"
+        ],
+        "shortcut": "Parts are in the inverse ratio of their rates: A : B = 40 : 21. So A = 12,200 × 40/61 = 8,000.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-interest-03",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "A sum earns ₹2,400 as simple interest in 5 years at 32% per annum. The same sum, put at (R + 12)% per annum compound interest (compounded yearly), becomes ₹2,535 after 2 years. Find R.",
+        "options": [
+          "15",
+          "18",
+          "22",
+          "26",
+          "32"
+        ],
+        "answer": "B",
+        "explanation": "5 years at 32% is 160% of the sum, so the sum is ₹1,500. 1,500 grows to 2,535, a factor of 1.69 = 1.3², so the CI rate is 30% and R = 18.",
+        "steps": [
+          "SI for 5 years at 32% = 160% of P",
+          "160% of P = 2,400 → P = 1,500",
+          "1,500 × (1 + r)² = 2,535 → (1 + r)² = 1.69",
+          "1 + r = 1.3 → rate = 30%",
+          "R + 12 = 30 → R = 18"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-interest-04",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (16 October, shift 2)",
+        "prompt": "A borrows ₹1,500 from a bank at 10% per annum simple interest for 3 years. He lends the same money to B at 15% per annum simple interest for the same 3 years. What is A's total gain?",
+        "options": [
+          "₹225",
+          "₹250",
+          "₹275",
+          "₹325",
+          "₹375"
+        ],
+        "answer": "A",
+        "explanation": "A earns 5% more than he pays each year. 5% of 1,500 for 3 years is ₹225.",
+        "steps": [
+          "Interest A pays = 1,500 × 10 × 3 ÷ 100 = ₹450",
+          "Interest A gets = 1,500 × 15 × 3 ÷ 100 = ₹675",
+          "Gain = 675 − 450 = ₹225"
+        ],
+        "shortcut": "Gain = P × (difference in rates) × T ÷ 100 = 1,500 × 5 × 3 ÷ 100.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-interest-05",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (16 October, shift 2)",
+        "prompt": "A and B each borrow the same principal. A pays 10% per annum simple interest for 4 years. B pays 5% per annum compound interest for 2 years. Together their amounts come to ₹20,020. What is the principal?",
+        "options": [
+          "₹2,500",
+          "₹5,000",
+          "₹6,000",
+          "₹7,500",
+          "₹8,000"
+        ],
+        "answer": "E",
+        "explanation": "A's amount is 1.4P and B's amount is 1.1025P. Together 2.5025P = 20,020, so P = ₹8,000.",
+        "steps": [
+          "A's amount = P + 40% of P = 1.4P",
+          "B's amount = P × 1.05 × 1.05 = 1.1025P",
+          "1.4P + 1.1025P = 2.5025P",
+          "2.5025P = 20,020 → P = ₹8,000"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-interest-06",
+        "exam": "SBI PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Prelims 2022 (17 December, shift 1)",
+        "prompt": "Out of ₹47,000, a man puts one part at 12% per annum simple interest for 2 years and the rest at 15% per annum compound interest for 2 years. The compound interest is ₹532.50 more than the simple interest. How much did he put at compound interest?",
+        "options": [
+          "₹21,000",
+          "₹22,000",
+          "₹23,000",
+          "₹24,000",
+          "₹25,000"
+        ],
+        "answer": "A",
+        "explanation": "SI part earns 24% and the CI part earns 32.25% in 2 years. Solving 32.25% of (47,000 − x) − 24% of x = 532.5 gives x = ₹26,000, so the CI part is ₹21,000.",
+        "steps": [
+          "Let the SI part = x, so the CI part = 47,000 − x",
+          "SI for 2 years at 12% = 24% of x",
+          "CI for 2 years at 15% = 15 + 15 + 2.25 = 32.25%",
+          "0.3225(47,000 − x) − 0.24x = 532.5",
+          "15,157.5 − 0.5625x = 532.5 → x = 26,000",
+          "CI part = 47,000 − 26,000 = ₹21,000"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-interest-07",
+        "exam": "IBPS RRB PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Prelims 2025 (23 November, shift 1)",
+        "prompt": "A man puts ₹P at 10% per annum simple interest for 3 years and earns ₹960. If he had put ₹(P + 400) at 10% per annum compound interest for 2 years, what amount would he get?",
+        "options": [
+          "₹4,424",
+          "₹4,536",
+          "₹4,356",
+          "₹4,562",
+          "₹4,882"
+        ],
+        "answer": "C",
+        "explanation": "30% of P is 960, so P = 3,200. Then 3,600 × 1.21 = ₹4,356.",
+        "steps": [
+          "SI for 3 years at 10% = 30% of P",
+          "30% of P = 960 → P = 3,200",
+          "New sum = 3,200 + 400 = 3,600",
+          "Amount after 2 years at 10% CI = 3,600 × 1.1 × 1.1",
+          "= 3,600 × 1.21 = ₹4,356"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "time-work": [
+      {
+        "id": "pyq-time-work-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "7 men and 15 women can finish a job in 15 days. 18 men and 20 women can finish the same job in 8 days. X men and 20 women can finish it in 10 days. Find X.",
+        "options": [
+          "12",
+          "16",
+          "18",
+          "20",
+          "24"
+        ],
+        "answer": "A",
+        "explanation": "Solving the two equations gives one man's daily work = 1/240 and one woman's = 1/400. Then X/240 + 20/400 = 1/10, so X = 12.",
+        "steps": [
+          "Let 1 man do m and 1 woman do w of the job per day",
+          "7m + 15w = 1/15 and 18m + 20w = 1/8",
+          "Solving: m = 1/240, w = 1/400",
+          "X men + 20 women in 10 days: X/240 + 20/400 = 1/10",
+          "X/240 = 1/10 − 1/20 = 1/20 → X = 12"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-time-work-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "prompt": "A, B and C together finish a job in 4 days. B alone takes 24 days. C's efficiency is 300% more than B's. What is the difference between the days A alone and C alone take to finish the job?",
+        "options": [
+          "11",
+          "12",
+          "15",
+          "18",
+          "20"
+        ],
+        "answer": "D",
+        "explanation": "Take the job as 24 units. All three do 6 units a day, B does 1, C does 4 (300% more = 4 times), so A does 1. A takes 24 days and C takes 6 days: difference 18.",
+        "steps": [
+          "Total work = LCM(4, 24) = 24 units",
+          "A + B + C = 24 ÷ 4 = 6 units/day",
+          "B = 24 ÷ 24 = 1 unit/day",
+          "300% more than B = 4 times B → C = 4 units/day",
+          "A = 6 − 1 − 4 = 1 unit/day",
+          "A takes 24 days, C takes 24 ÷ 4 = 6 days → difference = 18 days"
+        ],
+        "shortcut": "'300% more' means 1 + 3 = 4 times, not 3 times.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-time-work-03",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "4 men and 3 women finish a job in 6 days. 5 men and 7 women finish the same job in 4 days. 1 man and 1 woman together would finish it in x days. Which perfect square is nearest to 14x?",
+        "options": [
+          "225",
+          "324",
+          "441",
+          "625",
+          "729"
+        ],
+        "answer": "B",
+        "explanation": "One man does 5/156 and one woman 1/78 of the job a day. Together they do 7/156, so x = 156/7 and 14x = 312. The nearest perfect square is 324.",
+        "steps": [
+          "4m + 3w = 1/6 and 5m + 7w = 1/4",
+          "Multiply the first by 7 and the second by 3: 28m + 21w = 7/6, 15m + 21w = 3/4",
+          "Subtract: 13m = 5/12 → m = 5/156",
+          "w = (1/6 − 20/156) ÷ 3 = 1/78",
+          "m + w = 5/156 + 2/156 = 7/156 → x = 156/7",
+          "14x = 312 → nearest perfect square is 324 (18²)"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-time-work-04",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "Pipe A fills a tank in 22 hours. Pipe B fills half the tank in 14 hours. Pipe C empties the full tank in 14 hours. All three are opened at 5:00 am, and C is closed after 3 hours. At about what time will the tank be full?",
+        "options": [
+          "5:00 pm",
+          "6:00 pm",
+          "7:30 pm",
+          "8:00 pm",
+          "8:30 pm"
+        ],
+        "answer": "D",
+        "explanation": "In the first 3 hours the tank gets only 9/308 full. A and B then fill the rest at 25/308 per hour, taking about 12 more hours. The tank is full about 15 hours after 5 am, around 8 pm.",
+        "steps": [
+          "B fills the full tank in 28 hours",
+          "Take the tank as 308 units (LCM of 22, 28, 14)",
+          "A = 14, B = 11, C = −22 units/hour",
+          "First 3 hours: 3 × (14 + 11 − 22) = 9 units",
+          "Left = 299 units at 25 units/hour ≈ 11.96 hours",
+          "Total ≈ 3 + 12 = 15 hours → 5 am + 15 h ≈ 8:00 pm"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-time-work-05",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (16 October, shift 2)",
+        "prompt": "Tap A fills a tank in 60 minutes and tap B empties it in 75 minutes. The tank is half full. Ravi wants to fill it but opens B by mistake. He notices after half an hour, closes B and opens A. How many minutes does A take to fill the tank completely?",
+        "options": [
+          "48",
+          "50",
+          "54",
+          "60",
+          "64"
+        ],
+        "answer": "C",
+        "explanation": "In 30 minutes B empties 30/75 = 2/5 of the tank, leaving 1/2 − 2/5 = 1/10. A must fill 9/10 of the tank, which takes 0.9 × 60 = 54 minutes.",
+        "steps": [
+          "B empties 1/75 of the tank per minute",
+          "In 30 minutes B empties 30/75 = 2/5",
+          "Tank left = 1/2 − 2/5 = 1/10",
+          "A must fill 1 − 1/10 = 9/10",
+          "Time = 9/10 × 60 = 54 minutes"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-time-work-06",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (16 October, shift 2)",
+        "prompt": "A, B and C can finish a job in 10, 20 and 30 days respectively. D can undo (destroy) the same job in 15 days. If all four work together, how long will it take to finish the job?",
+        "options": [
+          "40/7 days",
+          "50/7 days",
+          "60/7 days",
+          "20/3 days",
+          "70/9 days"
+        ],
+        "answer": "C",
+        "explanation": "Take the job as 60 units. A, B and C add 6 + 3 + 2 = 11 units a day and D removes 4, so the net is 7 units a day. Time = 60/7 days.",
+        "steps": [
+          "Total work = LCM(10, 20, 30, 15) = 60 units",
+          "A = 6, B = 3, C = 2 units/day",
+          "D destroys 60 ÷ 15 = 4 units/day",
+          "Net = 6 + 3 + 2 − 4 = 7 units/day",
+          "Time = 60 ÷ 7 = 60/7 days"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-time-work-07",
+        "exam": "IBPS RRB PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Prelims 2025 (23 November, shift 1)",
+        "prompt": "A and B together finish a job in 20 days. A alone finishes it in 30 days. B alone completes 40% of the job in (Y + 5) days. Find Y.",
+        "options": [
+          "17",
+          "19",
+          "20",
+          "23",
+          "25"
+        ],
+        "answer": "B",
+        "explanation": "B's daily work = 1/20 − 1/30 = 1/60, so B alone takes 60 days. 40% of the job takes 24 days, so Y + 5 = 24 and Y = 19.",
+        "steps": [
+          "B's rate = 1/20 − 1/30 = 1/60",
+          "B alone takes 60 days",
+          "40% of 60 days = 24 days",
+          "Y + 5 = 24 → Y = 19"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "time-speed-distance": [
+      {
+        "id": "pyq-time-speed-distance-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "A train runs at 72 km/h and crosses a platform in 25 seconds. It passes an athlete running at 18 km/h in the same direction in 10 seconds. How long is the platform?",
+        "options": [
+          "150 m",
+          "350 m",
+          "400 m",
+          "450 m",
+          "500 m"
+        ],
+        "answer": "B",
+        "explanation": "Relative speed with the athlete is 15 m/s, so the train is 150 m long. In 25 seconds the train covers 500 m, which is train + platform, so the platform is 350 m.",
+        "steps": [
+          "72 km/h = 20 m/s; 18 km/h = 5 m/s",
+          "Same direction → relative speed = 20 − 5 = 15 m/s",
+          "Train length = 15 × 10 = 150 m",
+          "Train + platform = 20 × 25 = 500 m",
+          "Platform = 500 − 150 = 350 m"
+        ],
+        "shortcut": "km/h × 5/18 = m/s.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-time-speed-distance-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1); the stream speed was missing from the recalled text; 1 km/h is the value that matches the reported answer",
+        "prompt": "A boat goes X km downstream in 2 hours and comes back the same X km upstream in 3 hours. The speed of the stream is 1 km/h. Find 2X.",
+        "options": [
+          "12",
+          "18",
+          "24",
+          "30",
+          "36"
+        ],
+        "answer": "C",
+        "explanation": "Downstream speed is X/2 and upstream speed is X/3. Their difference is twice the stream speed: X/2 − X/3 = X/6 = 2, so X = 12 and 2X = 24.",
+        "steps": [
+          "Downstream speed = X/2, upstream speed = X/3",
+          "Downstream − upstream = 2 × stream speed",
+          "X/2 − X/3 = X/6 = 2 × 1 = 2",
+          "X = 12 → 2X = 24"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-time-speed-distance-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "prompt": "Train A crosses a 230 m platform in 29 seconds. Train B crosses a 150 m platform in 24 seconds. Train B is 450 m long and overtakes train A (same direction) in 160 seconds. Train B is faster. How long will train A take to cross a 50 m bridge?",
+        "options": [
+          "16 seconds",
+          "17 seconds",
+          "20 seconds",
+          "22 seconds",
+          "25 seconds"
+        ],
+        "answer": "C",
+        "explanation": "Train B's speed is 600/24 = 25 m/s. Solving the overtaking equation gives train A = 350 m long at 20 m/s. It covers 350 + 50 = 400 m in 20 seconds.",
+        "steps": [
+          "Speed of B = (450 + 150) ÷ 24 = 25 m/s",
+          "Let A be l m long: speed of A = (l + 230) ÷ 29",
+          "Overtaking: (450 + l) ÷ (25 − speed of A) = 160",
+          "Solving gives l = 350 m and speed of A = 580 ÷ 29 = 20 m/s",
+          "Time for the bridge = (350 + 50) ÷ 20 = 20 seconds"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-time-speed-distance-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "prompt": "A boat's speed in still water and its upstream speed are in the ratio 4 : 3. The boat goes 560 km downstream in 7 hours. How long will it take to go 480 km upstream?",
+        "options": [
+          "5 hours",
+          "7 hours",
+          "8 hours",
+          "9 hours",
+          "10 hours"
+        ],
+        "answer": "E",
+        "explanation": "If the boat's speed is 4 parts, the upstream speed is 3 parts, so the stream is 1 part and downstream is 5 parts. 5 parts = 80 km/h, so 1 part = 16 and upstream = 48 km/h. 480 ÷ 48 = 10 hours.",
+        "steps": [
+          "Boat = 4k, upstream = 3k → stream = k",
+          "Downstream = 4k + k = 5k",
+          "Downstream speed = 560 ÷ 7 = 80 km/h → k = 16",
+          "Upstream = 3 × 16 = 48 km/h",
+          "Time = 480 ÷ 48 = 10 hours"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-time-speed-distance-05",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "An old man walks on a foggy road at x km/h and can see only 600 m ahead. A car going at 15 km/h overtakes him from behind, and he can see the car for 216 seconds. Find the man's speed.",
+        "options": [
+          "2 km/h",
+          "3 km/h",
+          "4 km/h",
+          "5 km/h",
+          "6 km/h"
+        ],
+        "answer": "D",
+        "explanation": "After passing him, the car stays visible until it is 600 m ahead. It gains 0.6 km in 216 s = 0.06 h, so the relative speed is 10 km/h and x = 15 − 10 = 5 km/h.",
+        "steps": [
+          "216 seconds = 216 ÷ 3600 = 0.06 hour",
+          "The car must get 600 m = 0.6 km ahead",
+          "Relative speed = 0.6 ÷ 0.06 = 10 km/h",
+          "15 − x = 10 → x = 5 km/h"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-time-speed-distance-06",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "A boat goes x km upstream and then comes back part of the way downstream, taking 6 hours in all. The boat's speed in still water and the stream's speed are in the ratio 8 : 1. The upstream distance is 50 km more than the downstream distance. In still water the boat covers (3x + 60) km in 12 hours. Find x.",
+        "options": [
+          "120 km",
+          "128 km",
+          "140 km",
+          "150 km",
+          "158 km"
+        ],
+        "answer": "C",
+        "explanation": "With x = 140 the boat's speed is 480/12 = 40 km/h and the stream is 5 km/h. Upstream 140 km at 35 km/h takes 4 h, and downstream 90 km at 45 km/h takes 2 h: 6 hours in total, as required.",
+        "steps": [
+          "Let the stream = s, boat = 8s → upstream 7s, downstream 9s",
+          "Boat speed = (3x + 60) ÷ 12, so 8s = (3x + 60) ÷ 12",
+          "Time: x ÷ 7s + (x − 50) ÷ 9s = 6",
+          "Solving gives x = 140 and s = 5",
+          "Check: 140 ÷ 35 = 4 h, 90 ÷ 45 = 2 h → 6 h ✓"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-time-speed-distance-07",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "Cars M and N both go from P to Q, 250 km apart. M leaves 1 hour before N. Each car does the first 100 km at 50 km/h, the next 50 km at 25 km/h and the rest at 20 km/h. When M reaches Q, how far is N from the halfway point between P and Q?",
+        "options": [
+          "45 km",
+          "60 km",
+          "75 km",
+          "90 km",
+          "105 km"
+        ],
+        "answer": "E",
+        "explanation": "M takes 2 + 2 + 5 = 9 hours, so N has been driving for 8 hours. In 8 hours N covers 100 + 50 + 4 × 20 = 230 km. The halfway point is at 125 km, so N is 105 km past it.",
+        "steps": [
+          "M's time: 100 ÷ 50 = 2 h, 50 ÷ 25 = 2 h, 100 ÷ 20 = 5 h → 9 h",
+          "N started 1 h later, so N has driven 8 h",
+          "N: 2 h → 100 km, 2 more h → 150 km, 4 h at 20 km/h → 80 km",
+          "N is at 230 km from P",
+          "Halfway = 125 km → distance = 230 − 125 = 105 km"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-time-speed-distance-08",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (16 October, shift 2)",
+        "prompt": "A boat goes from P to Q and comes back to P in 12 hours. The stream flows at 5 km/h and the boat's speed in still water is 10 km/h. What is the distance from P to Q?",
+        "options": [
+          "25 km",
+          "35 km",
+          "45 km",
+          "55 km",
+          "60 km"
+        ],
+        "answer": "C",
+        "explanation": "Downstream speed is 15 km/h and upstream is 5 km/h. d/15 + d/5 = 12 gives 4d/15 = 12, so d = 45 km.",
+        "steps": [
+          "Downstream = 10 + 5 = 15 km/h",
+          "Upstream = 10 − 5 = 5 km/h",
+          "d/15 + d/5 = 12",
+          "d/15 + 3d/15 = 4d/15 = 12",
+          "d = 45 km"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "ages": [
+      {
+        "id": "pyq-ages-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "The present ages of P and Q add up to 64 years, and those of R and Q add up to 56 years. R will be 32 years old after 12 years. The ratio of P's age after 12 years to Q's age 6 years ago is 4 : X. Find X.",
+        "options": [
+          "1",
+          "3",
+          "5",
+          "7",
+          "9"
+        ],
+        "answer": "B",
+        "explanation": "R is 20 now, so Q = 36 and P = 28. P after 12 years is 40 and Q six years ago was 30. 40 : 30 = 4 : 3, so X = 3.",
+        "steps": [
+          "R now = 32 − 12 = 20",
+          "Q = 56 − 20 = 36",
+          "P = 64 − 36 = 28",
+          "P after 12 years = 40; Q 6 years ago = 30",
+          "40 : 30 = 4 : 3 → X = 3"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-ages-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "prompt": "The ratio of P's present age to Q's age 4 years ago is 2 : 1. R's present age is the average of P's and Q's present ages. 16 years ago R was 10 years old. Find the sum of the present ages of P, Q and R.",
+        "options": [
+          "66 years",
+          "78 years",
+          "82 years",
+          "99 years",
+          "102 years"
+        ],
+        "answer": "B",
+        "explanation": "R is 26 now. If Q four years ago was x, then P = 2x and Q = x + 4, so R = (3x + 4)/2 = 26 gives x = 16. P = 32, Q = 20, R = 26, total 78.",
+        "steps": [
+          "R now = 10 + 16 = 26",
+          "Let Q 4 years ago = x → P = 2x, Q now = x + 4",
+          "R = (2x + x + 4) ÷ 2 = 26 → 3x + 4 = 52 → x = 16",
+          "P = 32, Q = 20, R = 26",
+          "Sum = 32 + 20 + 26 = 78 years"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-ages-03",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "A mother is four times as old as her son. After 8 years the ratio of their ages will be 16 : 5. If x is the square of the son's present age, find x + 2.",
+        "options": [
+          "450",
+          "480",
+          "481",
+          "485",
+          "486"
+        ],
+        "answer": "E",
+        "explanation": "Let the son be s. (4s + 8)/(s + 8) = 16/5 gives 20s + 40 = 16s + 128, so s = 22. x = 484 and x + 2 = 486.",
+        "steps": [
+          "Son = s, mother = 4s",
+          "After 8 years: (4s + 8) : (s + 8) = 16 : 5",
+          "5(4s + 8) = 16(s + 8) → 20s + 40 = 16s + 128",
+          "4s = 88 → s = 22",
+          "x = 22² = 484 → x + 2 = 486"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-ages-04",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (16 October, shift 2)",
+        "prompt": "Ramiya got married 8 years ago. Her present age is 6/5 times her age at marriage. At the time of her marriage her brother was 10 years younger than her. Find the ratio of Ramiya's present age to her brother's age at the time of her marriage.",
+        "options": [
+          "2 : 7",
+          "4 : 7",
+          "7 : 9",
+          "8 : 5",
+          "6 : 5"
+        ],
+        "answer": "D",
+        "explanation": "If she was x at marriage, x + 8 = 6x/5 gives x = 40. She is 48 now and her brother was 30 then. 48 : 30 = 8 : 5.",
+        "steps": [
+          "Age at marriage = x, present age = x + 8",
+          "x + 8 = 6x/5 → 5x + 40 = 6x → x = 40",
+          "Present age = 48",
+          "Brother at that time = 40 − 10 = 30",
+          "48 : 30 = 8 : 5"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-ages-05",
+        "exam": "SBI PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Prelims 2022 (17 December, shift 1)",
+        "prompt": "The average present age of A, B and C is 29 years. A is 2 years younger than B, and B is 8 years younger than C. Find A's present age.",
+        "options": [
+          "21 years",
+          "22 years",
+          "24 years",
+          "25 years",
+          "27 years"
+        ],
+        "answer": "D",
+        "explanation": "The three ages add to 87. Writing them as (B − 2) + B + (B + 8) = 87 gives B = 27, so A = 25.",
+        "steps": [
+          "Sum of ages = 29 × 3 = 87",
+          "A = B − 2, C = B + 8",
+          "(B − 2) + B + (B + 8) = 87 → 3B + 6 = 87",
+          "B = 27 → A = 25 years"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "mixture-alligation": [
+      {
+        "id": "pyq-mixture-alligation-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "prompt": "Mixture A has milk and water in the ratio 9 : 5. Mixture B has 20% more milk than A. A has 25% more water than B. Together the two mixtures have 54 litres of water. How many litres is mixture A?",
+        "options": [
+          "64 litres",
+          "72 litres",
+          "75 litres",
+          "80 litres",
+          "84 litres"
+        ],
+        "answer": "E",
+        "explanation": "Let A have 9k milk and 5k water. B's water is 5k ÷ 1.25 = 4k. 5k + 4k = 54 gives k = 6, so A = 14 × 6 = 84 litres.",
+        "steps": [
+          "A: milk = 9k, water = 5k",
+          "A's water is 25% more than B's → B's water = 5k ÷ 1.25 = 4k",
+          "Total water: 5k + 4k = 9k = 54 → k = 6",
+          "Mixture A = 9k + 5k = 14k = 84 litres"
+        ],
+        "shortcut": "Milk in B is extra information; only the water condition is needed.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-mixture-alligation-02",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "Vessel A holds (2x + 360) litres of milk and water in the ratio 7 : 5. Vessel B holds 200 litres of milk and water in the ratio 3 : 2. When both are mixed, milk and water are in the ratio 47 : 33. Find x.",
+        "options": [
+          "80",
+          "100",
+          "120",
+          "125",
+          "150"
+        ],
+        "answer": "C",
+        "explanation": "B has 120 L milk and 80 L water. With x = 120, A is 600 L (350 milk, 250 water). Total milk 470 and water 330 give 47 : 33.",
+        "steps": [
+          "B: milk = 3/5 × 200 = 120, water = 80",
+          "Let A = V litres: milk = 7V/12, water = 5V/12",
+          "(7V/12 + 120) : (5V/12 + 80) = 47 : 33",
+          "33(7V/12 + 120) = 47(5V/12 + 80) → V = 600",
+          "2x + 360 = 600 → x = 120"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-mixture-alligation-03",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (16 October, shift 2)",
+        "prompt": "A mixture has milk and water in the ratio 7 : 8. After 5 litres of milk and 10 litres of water are added, water and milk are in the ratio 3 : 2. How much mixture was there at first?",
+        "options": [
+          "15 litres",
+          "30 litres",
+          "32 litres",
+          "45 litres",
+          "60 litres"
+        ],
+        "answer": "A",
+        "explanation": "With milk 7k and water 8k: (8k + 10)/(7k + 5) = 3/2 gives 16k + 20 = 21k + 15, so k = 1. The mixture was 15 litres.",
+        "steps": [
+          "Milk = 7k, water = 8k",
+          "After adding: water = 8k + 10, milk = 7k + 5",
+          "2(8k + 10) = 3(7k + 5) → 16k + 20 = 21k + 15",
+          "5k = 5 → k = 1",
+          "Initial mixture = 15k = 15 litres"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-mixture-alligation-04",
+        "exam": "SBI PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Prelims 2022 (17 December, shift 1)",
+        "prompt": "A container has 90 litres of milk and 18 litres of water. X litres of the mixture are taken out and 6 litres of water are added. The ratio of milk to water becomes 5 : 2. Find X.",
+        "options": [
+          "18",
+          "24",
+          "36",
+          "72",
+          "90"
+        ],
+        "answer": "D",
+        "explanation": "The mixture is 5 : 1, so taking out X removes 5X/6 milk and X/6 water. 2(90 − 5X/6) = 5(24 − X/6) gives X = 72.",
+        "steps": [
+          "Milk : water = 90 : 18 = 5 : 1",
+          "After removing X: milk = 90 − 5X/6, water = 18 − X/6",
+          "After adding 6 L water: water = 24 − X/6",
+          "2(90 − 5X/6) = 5(24 − X/6) → 180 − 5X/3 = 120 − 5X/6",
+          "60 = 5X/6 → X = 72"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-mixture-alligation-05",
+        "exam": "IBPS RRB PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Prelims 2025 (23 November, shift 1)",
+        "prompt": "A vessel has milk and water in the ratio 5 : 3. 16 litres of the mixture are taken out and 4 litres of water are added. The ratio becomes 3 : 2. How much milk was there at first?",
+        "options": [
+          "42 litres",
+          "48 litres",
+          "70 litres",
+          "75 litres",
+          "80 litres"
+        ],
+        "answer": "C",
+        "explanation": "Taking out 16 L removes 10 L milk and 6 L water. (5k − 10)/(3k − 2) = 3/2 gives k = 14, so the milk was 70 litres.",
+        "steps": [
+          "Milk = 5k, water = 3k",
+          "16 L removed: 10 L milk and 6 L water",
+          "Milk = 5k − 10, water = 3k − 6 + 4 = 3k − 2",
+          "2(5k − 10) = 3(3k − 2) → 10k − 20 = 9k − 6 → k = 14",
+          "Initial milk = 5 × 14 = 70 litres"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "mensuration": [
+      {
+        "id": "pyq-mensuration-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1); the recalled wording of the path was unclear; it is restated as two 4 m paths along the shorter sides, which gives the reported answer",
+        "prompt": "A rectangular park is twice as long as it is broad. Outside the park, a 4 m wide path runs along each of its two shorter sides. One of these paths has an area of 352 m². Find the length of the park.",
+        "options": [
+          "88 m",
+          "92 m",
+          "176 m",
+          "180 m",
+          "184 m"
+        ],
+        "answer": "C",
+        "explanation": "Each path is a strip 4 m wide along a breadth, so its area is 4 × breadth = 352. The breadth is 88 m and the length is 176 m.",
+        "steps": [
+          "Let breadth = b, length = 2b",
+          "One path = b × 4 = 352 m²",
+          "b = 88 m",
+          "Length = 2 × 88 = 176 m"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-mensuration-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024",
+        "prompt": "The areas of a square and a rectangle are in the ratio 3 : 2. The side of the square equals the length of the rectangle. The rectangle's perimeter is 40 m. Find its breadth.",
+        "options": [
+          "8 m",
+          "10 m",
+          "12 m",
+          "15 m",
+          "17 m"
+        ],
+        "answer": "A",
+        "explanation": "Side × side : side × breadth = 3 : 2, so length : breadth = 3 : 2. With 2(3k + 2k) = 40, k = 4 and the breadth is 8 m.",
+        "steps": [
+          "Square side = l (length of rectangle)",
+          "l² : (l × b) = 3 : 2 → l : b = 3 : 2",
+          "Let l = 3k, b = 2k",
+          "2(3k + 2k) = 40 → k = 4",
+          "Breadth = 2k = 8 m"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-mensuration-03",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "A circle has an area of 2464 cm². A rectangle's breadth and the circle's radius are in the ratio 6 : 7. The circle's circumference equals the rectangle's perimeter. Find the area of the rectangle.",
+        "options": [
+          "1536 cm²",
+          "1546 cm²",
+          "1556 cm²",
+          "1566 cm²",
+          "1576 cm²"
+        ],
+        "answer": "A",
+        "explanation": "r² = 2464 × 7/22 = 784, so r = 28 and the breadth is 24. Circumference 176 = 2(l + 24) gives l = 64. Area = 64 × 24 = 1536 cm².",
+        "steps": [
+          "πr² = 2464 → r² = 2464 × 7 ÷ 22 = 784 → r = 28 cm",
+          "Breadth = 6/7 × 28 = 24 cm",
+          "Circumference = 2 × 22/7 × 28 = 176 cm",
+          "2(l + 24) = 176 → l = 64 cm",
+          "Area = 64 × 24 = 1536 cm²"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-mensuration-04",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (16 October, shift 2)",
+        "prompt": "The areas of a circle and a square add up to 5450 cm². The circle's diameter is 70 cm. What is the difference between the circle's circumference and the square's perimeter?",
+        "options": [
+          "50 cm",
+          "60 cm",
+          "75 cm",
+          "120 cm",
+          "90 cm"
+        ],
+        "answer": "B",
+        "explanation": "The circle's area is 3850, so the square's area is 1600 and its side 40 (perimeter 160). The circumference is 220. Difference = 60 cm.",
+        "steps": [
+          "r = 35 → circle area = 22/7 × 35 × 35 = 3850 cm²",
+          "Square area = 5450 − 3850 = 1600 → side = 40 cm",
+          "Square perimeter = 160 cm",
+          "Circumference = 22/7 × 70 = 220 cm",
+          "Difference = 220 − 160 = 60 cm"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-mensuration-05",
+        "exam": "SBI PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Prelims 2022 (17 December, shift 1)",
+        "prompt": "The lengths of rectangles P and Q add up to 60 cm. Their breadths are 16 cm and 12 cm. The areas of P and Q are in the ratio 8 : 3. Find the difference between their perimeters.",
+        "options": [
+          "32 cm",
+          "48 cm",
+          "56 cm",
+          "64 cm",
+          "72 cm"
+        ],
+        "answer": "B",
+        "explanation": "16l : 12(60 − l) = 8 : 3 gives l = 40, so Q's length is 20. Perimeters are 112 and 64, a difference of 48 cm.",
+        "steps": [
+          "Let P's length = l, Q's length = 60 − l",
+          "16l : 12(60 − l) = 8 : 3 → 48l = 96(60 − l)",
+          "l = 40, Q's length = 20",
+          "P's perimeter = 2(40 + 16) = 112; Q's = 2(20 + 12) = 64",
+          "Difference = 48 cm"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-mensuration-06",
+        "exam": "IBPS RRB PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Prelims 2025 (23 November, shift 1)",
+        "prompt": "A rectangle has a perimeter of 74 cm. Its length is 4 cm more than twice its breadth. Find its area.",
+        "options": [
+          "226 cm²",
+          "258 cm²",
+          "286 cm²",
+          "294 cm²",
+          "304 cm²"
+        ],
+        "answer": "C",
+        "explanation": "Length + breadth = 37 and length = 2b + 4, so 3b + 4 = 37 and b = 11. Length = 26, area = 286 cm².",
+        "steps": [
+          "l + b = 74 ÷ 2 = 37",
+          "l = 2b + 4 → 3b + 4 = 37 → b = 11",
+          "l = 26",
+          "Area = 26 × 11 = 286 cm²"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "number-system": [
+      {
+        "id": "pyq-number-system-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "Four consecutive multiples of 4 have an average of 30. A second list has five consecutive even numbers, and its smallest number equals the second-smallest number of the first list. What is the largest number of the second list?",
+        "options": [
+          "30",
+          "32",
+          "34",
+          "36",
+          "38"
+        ],
+        "answer": "D",
+        "explanation": "The multiples of 4 are 24, 28, 32, 36. The even list starts at 28: 28, 30, 32, 34, 36, so the largest is 36.",
+        "steps": [
+          "Let the multiples be 4n, 4n + 4, 4n + 8, 4n + 12",
+          "Average = 4n + 6 = 30 → n = 6",
+          "First list: 24, 28, 32, 36",
+          "Second list starts at 28: 28, 30, 32, 34, 36",
+          "Largest = 36"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-number-system-02",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "Five consecutive even numbers have an average of 60. In a list of five consecutive odd numbers, the second-smallest is 4 more than 5/12 of the third-largest even number. Find the difference between the largest numbers of the two lists.",
+        "options": [
+          "27",
+          "29",
+          "31",
+          "33",
+          "37"
+        ],
+        "answer": "B",
+        "explanation": "The even numbers are 56 to 64, and the third-largest is 60. 5/12 × 60 + 4 = 29 is the second odd number, so the odd list is 27 to 35. 64 − 35 = 29.",
+        "steps": [
+          "Even list: 56, 58, 60, 62, 64 (middle = average = 60)",
+          "Third-largest even = 60",
+          "5/12 × 60 + 4 = 25 + 4 = 29",
+          "Odd list: 27, 29, 31, 33, 35",
+          "Difference of largest = 64 − 35 = 29"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-number-system-03",
+        "exam": "IBPS RRB PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Prelims 2025 (23 November, shift 1); the recalled text said N had multiples of 8, which cannot average 62; it is changed to multiples of 4 so the reported answer holds",
+        "prompt": "Set M has five consecutive multiples of 6. Set N has four consecutive multiples of 4. The average of N is 4 less than the average of M. The average of the smallest and largest numbers of M is 66. Find the sum of the numbers in N.",
+        "options": [
+          "216",
+          "240",
+          "248",
+          "296",
+          "303"
+        ],
+        "answer": "C",
+        "explanation": "In an evenly spaced list, the average equals the average of the first and last numbers, so M's average is 66. N's average is 62, so its sum is 4 × 62 = 248 (56, 60, 64, 68).",
+        "steps": [
+          "M is evenly spaced → its average = (smallest + largest) ÷ 2 = 66",
+          "M = 54, 60, 66, 72, 78",
+          "N's average = 66 − 4 = 62",
+          "Sum of N = 4 × 62 = 248",
+          "Check: N = 56, 60, 64, 68"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "probability": [
+      {
+        "id": "pyq-probability-01",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "All the red face cards are removed from a pack of 52 cards. One card is then drawn at random. What is the probability that it is a face card?",
+        "options": [
+          "3/46",
+          "3/23",
+          "6/23",
+          "3/26",
+          "4/23"
+        ],
+        "answer": "B",
+        "explanation": "There are 6 red face cards, so 46 cards remain and 6 of them (the black face cards) are face cards. Probability = 6/46 = 3/23.",
+        "steps": [
+          "A pack has 12 face cards: 6 red and 6 black",
+          "Remove the 6 red face cards → 52 − 6 = 46 cards",
+          "Face cards left = 6 (black ones)",
+          "Probability = 6/46 = 3/23"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "data-interpretation": [
+      {
+        "id": "pyq-data-interpretation-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024; the chart values are taken from the reported solution because the chart itself was an image",
+        "passage": "The line graph shows one-third of the items sold by five shops (A, B, C, D and E) in 2021 and 2022. Multiply a value by 3 to get the items actually sold. In 2023, each shop sold 20% more items than it sold in 2021.",
+        "prompt": "Items sold by D in 2023 are about what percent less than items sold by A in 2022?",
+        "options": [
+          "8%",
+          "11%",
+          "15%",
+          "19%",
+          "23%"
+        ],
+        "answer": "B",
+        "explanation": "D sold 1872 items in 2023 and A sold 2100 in 2022. (2100 − 1872)/2100 × 100 ≈ 10.9%, which is about 11%.",
+        "steps": [
+          "D in 2021 = 520 × 3 = 1560 → D in 2023 = 1.2 × 1560 = 1872",
+          "A in 2022 = 700 × 3 = 2100",
+          "Difference = 2100 − 1872 = 228",
+          "228 ÷ 2100 × 100 ≈ 10.9% ≈ 11%"
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "line",
+          "title": "One-third of the items sold by shops A–E",
+          "note": "Each point is one-third of the items actually sold. In 2023 each shop sold 20% more than in 2021.",
+          "categories": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "series": [
+            {
+              "name": "2021",
+              "values": [
+                600,
+                420,
+                300,
+                520,
+                280
+              ]
+            },
+            {
+              "name": "2022",
+              "values": [
+                700,
+                540,
+                360,
+                200,
+                480
+              ]
+            }
+          ],
+          "unit": "items"
+        }
+      },
+      {
+        "id": "pyq-data-interpretation-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024; the chart values are taken from the reported solution because the chart itself was an image",
+        "passage": "The line graph shows one-third of the items sold by five shops (A, B, C, D and E) in 2021 and 2022. Multiply a value by 3 to get the items actually sold. In 2023, each shop sold 20% more items than it sold in 2021.",
+        "prompt": "Find the ratio of items sold by B in 2022 to items sold by C in 2023.",
+        "options": [
+          "1 : 2",
+          "2 : 3",
+          "3 : 2",
+          "3 : 4",
+          "4 : 5"
+        ],
+        "answer": "C",
+        "explanation": "B in 2022 = 1620 and C in 2023 = 1080. 1620 : 1080 = 3 : 2.",
+        "steps": [
+          "B in 2022 = 540 × 3 = 1620",
+          "C in 2021 = 300 × 3 = 900 → C in 2023 = 1.2 × 900 = 1080",
+          "1620 : 1080 = 3 : 2"
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "line",
+          "title": "One-third of the items sold by shops A–E",
+          "note": "Each point is one-third of the items actually sold. In 2023 each shop sold 20% more than in 2021.",
+          "categories": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "series": [
+            {
+              "name": "2021",
+              "values": [
+                600,
+                420,
+                300,
+                520,
+                280
+              ]
+            },
+            {
+              "name": "2022",
+              "values": [
+                700,
+                540,
+                360,
+                200,
+                480
+              ]
+            }
+          ],
+          "unit": "items"
+        }
+      },
+      {
+        "id": "pyq-data-interpretation-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024; the chart values are taken from the reported solution because the chart itself was an image",
+        "passage": "The line graph shows one-third of the items sold by five shops (A, B, C, D and E) in 2021 and 2022. Multiply a value by 3 to get the items actually sold. In 2023, each shop sold 20% more items than it sold in 2021.",
+        "prompt": "What is the difference between the items sold by D and E together in 2023 and the items sold by A and B together in 2021?",
+        "options": [
+          "100",
+          "150",
+          "158",
+          "180",
+          "194"
+        ],
+        "answer": "D",
+        "explanation": "A + B in 2021 = 1800 + 1260 = 3060. D + E in 2023 = 1872 + 1008 = 2880. Difference = 180.",
+        "steps": [
+          "A + B in 2021 = (600 + 420) × 3 = 3060",
+          "D + E in 2021 = (520 + 280) × 3 = 2400",
+          "D + E in 2023 = 1.2 × 2400 = 2880",
+          "3060 − 2880 = 180"
+        ],
+        "shortcut": "Add the one-third values first, then multiply once.",
+        "difficulty": "easy",
+        "figure": {
+          "type": "line",
+          "title": "One-third of the items sold by shops A–E",
+          "note": "Each point is one-third of the items actually sold. In 2023 each shop sold 20% more than in 2021.",
+          "categories": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "series": [
+            {
+              "name": "2021",
+              "values": [
+                600,
+                420,
+                300,
+                520,
+                280
+              ]
+            },
+            {
+              "name": "2022",
+              "values": [
+                700,
+                540,
+                360,
+                200,
+                480
+              ]
+            }
+          ],
+          "unit": "items"
+        }
+      },
+      {
+        "id": "pyq-data-interpretation-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024; the chart values are taken from the reported solution because the chart itself was an image",
+        "passage": "The line graph shows one-third of the items sold by five shops (A, B, C, D and E) in 2021 and 2022. Multiply a value by 3 to get the items actually sold. In 2023, each shop sold 20% more items than it sold in 2021.",
+        "prompt": "Find the total number of items sold by A, B and C in 2023.",
+        "options": [
+          "4235",
+          "4450",
+          "4752",
+          "4898",
+          "4980"
+        ],
+        "answer": "C",
+        "explanation": "In 2021 A, B and C sold (600 + 420 + 300) × 3 = 3960 items. 20% more is 4752.",
+        "steps": [
+          "A + B + C in 2021 = (600 + 420 + 300) × 3 = 3960",
+          "2023 = 1.2 × 3960 = 4752"
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "line",
+          "title": "One-third of the items sold by shops A–E",
+          "note": "Each point is one-third of the items actually sold. In 2023 each shop sold 20% more than in 2021.",
+          "categories": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "series": [
+            {
+              "name": "2021",
+              "values": [
+                600,
+                420,
+                300,
+                520,
+                280
+              ]
+            },
+            {
+              "name": "2022",
+              "values": [
+                700,
+                540,
+                360,
+                200,
+                480
+              ]
+            }
+          ],
+          "unit": "items"
+        }
+      },
+      {
+        "id": "pyq-data-interpretation-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024; the chart values are taken from the reported solution because the chart itself was an image",
+        "passage": "The line graph shows one-third of the items sold by five shops (A, B, C, D and E) in 2021 and 2022. Multiply a value by 3 to get the items actually sold. In 2023, each shop sold 20% more items than it sold in 2021.",
+        "prompt": "Items sold by B and D together in 2023 are how many fewer than the items sold by A in all three years together?",
+        "options": [
+          "2058",
+          "2100",
+          "2150",
+          "2194",
+          "2676"
+        ],
+        "answer": "E",
+        "explanation": "A sold 1800 + 2100 + 2160 = 6060 items in the three years. B and D sold 1512 + 1872 = 3384 in 2023. Difference = 2676.",
+        "steps": [
+          "A: 2021 = 1800, 2022 = 2100, 2023 = 2160 → total 6060",
+          "B in 2023 = 1.2 × 1260 = 1512",
+          "D in 2023 = 1.2 × 1560 = 1872",
+          "6060 − (1512 + 1872) = 6060 − 3384 = 2676"
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "line",
+          "title": "One-third of the items sold by shops A–E",
+          "note": "Each point is one-third of the items actually sold. In 2023 each shop sold 20% more than in 2021.",
+          "categories": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "series": [
+            {
+              "name": "2021",
+              "values": [
+                600,
+                420,
+                300,
+                520,
+                280
+              ]
+            },
+            {
+              "name": "2022",
+              "values": [
+                700,
+                540,
+                360,
+                200,
+                480
+              ]
+            }
+          ],
+          "unit": "items"
+        }
+      },
+      {
+        "id": "pyq-data-interpretation-06",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (16 October, shift 2)",
+        "passage": "The table shows how the male and female employees of a company are split by education level. Each percentage is out of all the males or all the females. The company has 16,000 male and 20,000 female employees.",
+        "prompt": "What is the average of the number of undergraduate male employees and undergraduate female employees?",
+        "options": [
+          "5400",
+          "5900",
+          "6100",
+          "6300",
+          "6700"
+        ],
+        "answer": "B",
+        "explanation": "Undergraduate males = 4800 and females = 7000. Their average is 11,800 ÷ 2 = 5900.",
+        "steps": [
+          "UG males = 30% of 16,000 = 4800",
+          "UG females = 35% of 20,000 = 7000",
+          "Average = (4800 + 7000) ÷ 2 = 5900"
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "grid",
+          "title": "Employees of a company by education (% of all males / all females)",
+          "headers": [
+            "Education",
+            "Male",
+            "Female"
+          ],
+          "rows": [
+            [
+              "Undergraduate",
+              "30%",
+              "35%"
+            ],
+            [
+              "Graduate",
+              "55%",
+              "45%"
+            ],
+            [
+              "Postgraduate",
+              "15%",
+              "20%"
+            ],
+            [
+              "Total employees",
+              "16,000",
+              "20,000"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-data-interpretation-07",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (16 October, shift 2)",
+        "passage": "The table shows how the male and female employees of a company are split by education level. Each percentage is out of all the males or all the females. The company has 16,000 male and 20,000 female employees.",
+        "prompt": "Postgraduate employees are about what percent of all the employees of the company?",
+        "options": [
+          "12%",
+          "15%",
+          "18%",
+          "22%",
+          "26%"
+        ],
+        "answer": "C",
+        "explanation": "There are 2400 + 4000 = 6400 postgraduates out of 36,000 employees. 6400/36,000 × 100 ≈ 17.8%, about 18%.",
+        "steps": [
+          "PG males = 15% of 16,000 = 2400",
+          "PG females = 20% of 20,000 = 4000",
+          "Total PG = 6400; total employees = 36,000",
+          "6400 ÷ 36,000 × 100 ≈ 17.8% ≈ 18%"
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "grid",
+          "title": "Employees of a company by education (% of all males / all females)",
+          "headers": [
+            "Education",
+            "Male",
+            "Female"
+          ],
+          "rows": [
+            [
+              "Undergraduate",
+              "30%",
+              "35%"
+            ],
+            [
+              "Graduate",
+              "55%",
+              "45%"
+            ],
+            [
+              "Postgraduate",
+              "15%",
+              "20%"
+            ],
+            [
+              "Total employees",
+              "16,000",
+              "20,000"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-data-interpretation-08",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (16 October, shift 2)",
+        "passage": "The table shows how the male and female employees of a company are split by education level. Each percentage is out of all the males or all the females. The company has 16,000 male and 20,000 female employees.",
+        "prompt": "Find the ratio of postgraduate female employees to postgraduate male employees.",
+        "options": [
+          "1 : 1",
+          "2 : 3",
+          "3 : 2",
+          "5 : 3",
+          "4 : 3"
+        ],
+        "answer": "D",
+        "explanation": "PG females = 4000 and PG males = 2400. 4000 : 2400 = 5 : 3.",
+        "steps": [
+          "PG females = 20% of 20,000 = 4000",
+          "PG males = 15% of 16,000 = 2400",
+          "4000 : 2400 = 5 : 3 (divide by 800)"
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "grid",
+          "title": "Employees of a company by education (% of all males / all females)",
+          "headers": [
+            "Education",
+            "Male",
+            "Female"
+          ],
+          "rows": [
+            [
+              "Undergraduate",
+              "30%",
+              "35%"
+            ],
+            [
+              "Graduate",
+              "55%",
+              "45%"
+            ],
+            [
+              "Postgraduate",
+              "15%",
+              "20%"
+            ],
+            [
+              "Total employees",
+              "16,000",
+              "20,000"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-data-interpretation-09",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (16 October, shift 2)",
+        "passage": "The table shows how the male and female employees of a company are split by education level. Each percentage is out of all the males or all the females. The company has 16,000 male and 20,000 female employees.",
+        "prompt": "Undergraduate male employees are about what percent fewer than undergraduate female employees?",
+        "options": [
+          "21%",
+          "24%",
+          "27%",
+          "31%",
+          "34%"
+        ],
+        "answer": "D",
+        "explanation": "UG males = 4800 and UG females = 7000. (7000 − 4800)/7000 × 100 ≈ 31.4%, about 31%.",
+        "steps": [
+          "UG males = 4800, UG females = 7000",
+          "Difference = 2200",
+          "'Fewer than females' → divide by females: 2200 ÷ 7000 × 100 ≈ 31.4%",
+          "About 31%"
+        ],
+        "shortcut": "In 'X is what % less than Y', Y is always the base.",
+        "difficulty": "medium",
+        "figure": {
+          "type": "grid",
+          "title": "Employees of a company by education (% of all males / all females)",
+          "headers": [
+            "Education",
+            "Male",
+            "Female"
+          ],
+          "rows": [
+            [
+              "Undergraduate",
+              "30%",
+              "35%"
+            ],
+            [
+              "Graduate",
+              "55%",
+              "45%"
+            ],
+            [
+              "Postgraduate",
+              "15%",
+              "20%"
+            ],
+            [
+              "Total employees",
+              "16,000",
+              "20,000"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-data-interpretation-10",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (16 October, shift 2)",
+        "passage": "The table shows how the male and female employees of a company are split by education level. Each percentage is out of all the males or all the females. The company has 16,000 male and 20,000 female employees.",
+        "prompt": "What is the difference between the number of graduate female employees and graduate male employees?",
+        "options": [
+          "100",
+          "150",
+          "180",
+          "200",
+          "250"
+        ],
+        "answer": "D",
+        "explanation": "Graduate females = 9000 and graduate males = 8800. Difference = 200.",
+        "steps": [
+          "Graduate females = 45% of 20,000 = 9000",
+          "Graduate males = 55% of 16,000 = 8800",
+          "9000 − 8800 = 200"
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "grid",
+          "title": "Employees of a company by education (% of all males / all females)",
+          "headers": [
+            "Education",
+            "Male",
+            "Female"
+          ],
+          "rows": [
+            [
+              "Undergraduate",
+              "30%",
+              "35%"
+            ],
+            [
+              "Graduate",
+              "55%",
+              "45%"
+            ],
+            [
+              "Postgraduate",
+              "15%",
+              "20%"
+            ],
+            [
+              "Total employees",
+              "16,000",
+              "20,000"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

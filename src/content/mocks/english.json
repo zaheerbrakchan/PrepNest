@@ -1,0 +1,1962 @@
+{
+  "section": "english",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "m1-eng-01",
+          "topic": "reading-comprehension",
+          "passage": "For a farmer in a rain-fed village, the weather is not small talk; it is the difference between a year of progress and a year of debt. A single failed monsoon can wipe out the savings of a family that has worked for a decade. As the climate grows more erratic, with heavier downpours in some weeks and long dry spells in others, this old uncertainty has become sharper. Bankers who lend to farmers are discovering that a risk they once treated as occasional is now almost routine.\n\nCrop insurance was designed to soften precisely such blows. In theory, a farmer pays a modest premium, and if the harvest fails because of drought, flood or pests, the insurer compensates the loss. In practice, the scheme has often disappointed those it was meant to protect. Claims are assessed through crop-cutting experiments in a few sample fields, and the results can take months to reach the farmer. By the time the money arrives, the next sowing season has passed and the family has already borrowed from a moneylender at a ruinous rate of interest. Many farmers, understandably, have come to see the premium as a fee that buys paperwork rather than protection.\n\nTechnology offers a partial remedy. Satellite images, weather stations and soil-moisture sensors can now estimate crop damage across an entire district within days. Some insurers have begun to experiment with 'parametric' policies, which pay out automatically when rainfall falls below a pre-agreed level, without anyone needing to inspect a field. The appeal is obvious: payment is quick, transparent and free from the suspicion of favouritism. Yet the approach has a weakness of its own. A rain gauge placed ten kilometres away may record normal rainfall while a particular farm remains parched, leaving the farmer with a genuine loss and no claim.\n\nThe lesson is not that insurance has failed, but that it cannot work in isolation. Banks can link insurance to the loans they already give, so that a payout clears the farmer's dues before interest piles up. Local-language helplines can explain policy terms that are currently buried in fine print. Above all, farmers need to be consulted when policies are designed, because they understand the patterns of their own fields better than any distant model. Protection that is fast but inaccurate, or accurate but slow, will not win their trust; only a system that is both fast and accurate is likely to make the premium feel worth paying.",
+          "prompt": "Which of the following best expresses the main idea of the passage?",
+          "options": [
+            "Crop insurance has failed completely and should be withdrawn.",
+            "Satellite technology has fully solved the problem of assessing crop damage.",
+            "Farmers should stop borrowing from banks and depend on moneylenders instead.",
+            "Crop insurance can protect farmers from growing climate risk only if it becomes both quick and accurate and is backed by banks and farmers' own knowledge.",
+            "The monsoon has become more regular and predictable in recent years."
+          ],
+          "answer": "D",
+          "explanation": "The passage shows the problems of crop insurance (slow claims, inaccurate parametric pay-outs) and ends by saying a system must be both fast and accurate, supported by banks and farmers. That is the main idea.",
+          "steps": [
+            "Read the first and last paragraphs — they carry the main idea.",
+            "Last paragraph: insurance 'cannot work in isolation'; it must be fast AND accurate.",
+            "'Failed completely' is too extreme — the author says 'the lesson is not that insurance has failed'.",
+            "'Fully solved' is wrong — technology is only 'a partial remedy'."
+          ],
+          "shortcut": "Avoid options with extreme words like 'completely' or 'fully'.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-02",
+          "topic": "reading-comprehension",
+          "passage": "For a farmer in a rain-fed village, the weather is not small talk; it is the difference between a year of progress and a year of debt. A single failed monsoon can wipe out the savings of a family that has worked for a decade. As the climate grows more erratic, with heavier downpours in some weeks and long dry spells in others, this old uncertainty has become sharper. Bankers who lend to farmers are discovering that a risk they once treated as occasional is now almost routine.\n\nCrop insurance was designed to soften precisely such blows. In theory, a farmer pays a modest premium, and if the harvest fails because of drought, flood or pests, the insurer compensates the loss. In practice, the scheme has often disappointed those it was meant to protect. Claims are assessed through crop-cutting experiments in a few sample fields, and the results can take months to reach the farmer. By the time the money arrives, the next sowing season has passed and the family has already borrowed from a moneylender at a ruinous rate of interest. Many farmers, understandably, have come to see the premium as a fee that buys paperwork rather than protection.\n\nTechnology offers a partial remedy. Satellite images, weather stations and soil-moisture sensors can now estimate crop damage across an entire district within days. Some insurers have begun to experiment with 'parametric' policies, which pay out automatically when rainfall falls below a pre-agreed level, without anyone needing to inspect a field. The appeal is obvious: payment is quick, transparent and free from the suspicion of favouritism. Yet the approach has a weakness of its own. A rain gauge placed ten kilometres away may record normal rainfall while a particular farm remains parched, leaving the farmer with a genuine loss and no claim.\n\nThe lesson is not that insurance has failed, but that it cannot work in isolation. Banks can link insurance to the loans they already give, so that a payout clears the farmer's dues before interest piles up. Local-language helplines can explain policy terms that are currently buried in fine print. Above all, farmers need to be consulted when policies are designed, because they understand the patterns of their own fields better than any distant model. Protection that is fast but inaccurate, or accurate but slow, will not win their trust; only a system that is both fast and accurate is likely to make the premium feel worth paying.",
+          "prompt": "According to the passage, why have many farmers come to see the premium as 'a fee that buys paperwork rather than protection'?",
+          "options": [
+            "Because the premium is higher than the value of the whole harvest.",
+            "Because insurers have stopped accepting claims for drought.",
+            "Because the government has made the premium illegal.",
+            "Because satellite images always show that there was no damage.",
+            "Because claims are settled so slowly that the money often arrives after the farmer has already been forced to borrow."
+          ],
+          "answer": "E",
+          "explanation": "The second paragraph says the claim results 'can take months'. By then the sowing season is over and the family has already borrowed from a moneylender. So the insurance does not help when help is needed.",
+          "steps": [
+            "Find the phrase in paragraph 2.",
+            "The sentences just before it explain the reason: results take months; the farmer has already borrowed.",
+            "None of the other reasons is given in the passage."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-eng-03",
+          "topic": "reading-comprehension",
+          "passage": "For a farmer in a rain-fed village, the weather is not small talk; it is the difference between a year of progress and a year of debt. A single failed monsoon can wipe out the savings of a family that has worked for a decade. As the climate grows more erratic, with heavier downpours in some weeks and long dry spells in others, this old uncertainty has become sharper. Bankers who lend to farmers are discovering that a risk they once treated as occasional is now almost routine.\n\nCrop insurance was designed to soften precisely such blows. In theory, a farmer pays a modest premium, and if the harvest fails because of drought, flood or pests, the insurer compensates the loss. In practice, the scheme has often disappointed those it was meant to protect. Claims are assessed through crop-cutting experiments in a few sample fields, and the results can take months to reach the farmer. By the time the money arrives, the next sowing season has passed and the family has already borrowed from a moneylender at a ruinous rate of interest. Many farmers, understandably, have come to see the premium as a fee that buys paperwork rather than protection.\n\nTechnology offers a partial remedy. Satellite images, weather stations and soil-moisture sensors can now estimate crop damage across an entire district within days. Some insurers have begun to experiment with 'parametric' policies, which pay out automatically when rainfall falls below a pre-agreed level, without anyone needing to inspect a field. The appeal is obvious: payment is quick, transparent and free from the suspicion of favouritism. Yet the approach has a weakness of its own. A rain gauge placed ten kilometres away may record normal rainfall while a particular farm remains parched, leaving the farmer with a genuine loss and no claim.\n\nThe lesson is not that insurance has failed, but that it cannot work in isolation. Banks can link insurance to the loans they already give, so that a payout clears the farmer's dues before interest piles up. Local-language helplines can explain policy terms that are currently buried in fine print. Above all, farmers need to be consulted when policies are designed, because they understand the patterns of their own fields better than any distant model. Protection that is fast but inaccurate, or accurate but slow, will not win their trust; only a system that is both fast and accurate is likely to make the premium feel worth paying.",
+          "prompt": "What is the main weakness of 'parametric' policies as described in the passage?",
+          "options": [
+            "They take many months to pay the farmer.",
+            "They require an officer to inspect every field.",
+            "A rainfall reading taken some distance away may not match the real condition of a particular farm.",
+            "They are open to favouritism by local officials.",
+            "They pay out only when there is a flood, not a drought."
+          ],
+          "answer": "C",
+          "explanation": "The passage says a rain gauge 'ten kilometres away may record normal rainfall while a particular farm remains parched'. So the farmer has a real loss but gets no claim.",
+          "steps": [
+            "Look for 'Yet the approach has a weakness of its own'.",
+            "The next sentence explains it: the gauge is far away and may show normal rain.",
+            "Quick payment, no inspection and no favouritism are listed as STRENGTHS, so those options are traps."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-04",
+          "topic": "reading-comprehension",
+          "passage": "For a farmer in a rain-fed village, the weather is not small talk; it is the difference between a year of progress and a year of debt. A single failed monsoon can wipe out the savings of a family that has worked for a decade. As the climate grows more erratic, with heavier downpours in some weeks and long dry spells in others, this old uncertainty has become sharper. Bankers who lend to farmers are discovering that a risk they once treated as occasional is now almost routine.\n\nCrop insurance was designed to soften precisely such blows. In theory, a farmer pays a modest premium, and if the harvest fails because of drought, flood or pests, the insurer compensates the loss. In practice, the scheme has often disappointed those it was meant to protect. Claims are assessed through crop-cutting experiments in a few sample fields, and the results can take months to reach the farmer. By the time the money arrives, the next sowing season has passed and the family has already borrowed from a moneylender at a ruinous rate of interest. Many farmers, understandably, have come to see the premium as a fee that buys paperwork rather than protection.\n\nTechnology offers a partial remedy. Satellite images, weather stations and soil-moisture sensors can now estimate crop damage across an entire district within days. Some insurers have begun to experiment with 'parametric' policies, which pay out automatically when rainfall falls below a pre-agreed level, without anyone needing to inspect a field. The appeal is obvious: payment is quick, transparent and free from the suspicion of favouritism. Yet the approach has a weakness of its own. A rain gauge placed ten kilometres away may record normal rainfall while a particular farm remains parched, leaving the farmer with a genuine loss and no claim.\n\nThe lesson is not that insurance has failed, but that it cannot work in isolation. Banks can link insurance to the loans they already give, so that a payout clears the farmer's dues before interest piles up. Local-language helplines can explain policy terms that are currently buried in fine print. Above all, farmers need to be consulted when policies are designed, because they understand the patterns of their own fields better than any distant model. Protection that is fast but inaccurate, or accurate but slow, will not win their trust; only a system that is both fast and accurate is likely to make the premium feel worth paying.",
+          "prompt": "With which of the following statements would the author most likely agree?",
+          "options": [
+            "Parametric policies should replace all other forms of crop insurance.",
+            "Banks should avoid lending to farmers in rain-fed areas.",
+            "Computer models understand farmland better than farmers do.",
+            "A quick claim process is of limited value if it often fails to recognise genuine losses.",
+            "Crop insurance is useful only for farmers who never borrow money."
+          ],
+          "answer": "D",
+          "explanation": "The author says protection that is 'fast but inaccurate' will not win trust. So speed alone is not enough if real losses are missed — the author would agree with this statement.",
+          "steps": [
+            "Read the last line: 'fast but inaccurate, or accurate but slow, will not win their trust'.",
+            "This means speed without accuracy has little value.",
+            "The author says farmers understand their fields 'better than any distant model' — so the 'computer models' option is the opposite.",
+            "'Replace all other forms' is extreme; the author points out a weakness of parametric policies."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-eng-05",
+          "topic": "reading-comprehension",
+          "passage": "For a farmer in a rain-fed village, the weather is not small talk; it is the difference between a year of progress and a year of debt. A single failed monsoon can wipe out the savings of a family that has worked for a decade. As the climate grows more erratic, with heavier downpours in some weeks and long dry spells in others, this old uncertainty has become sharper. Bankers who lend to farmers are discovering that a risk they once treated as occasional is now almost routine.\n\nCrop insurance was designed to soften precisely such blows. In theory, a farmer pays a modest premium, and if the harvest fails because of drought, flood or pests, the insurer compensates the loss. In practice, the scheme has often disappointed those it was meant to protect. Claims are assessed through crop-cutting experiments in a few sample fields, and the results can take months to reach the farmer. By the time the money arrives, the next sowing season has passed and the family has already borrowed from a moneylender at a ruinous rate of interest. Many farmers, understandably, have come to see the premium as a fee that buys paperwork rather than protection.\n\nTechnology offers a partial remedy. Satellite images, weather stations and soil-moisture sensors can now estimate crop damage across an entire district within days. Some insurers have begun to experiment with 'parametric' policies, which pay out automatically when rainfall falls below a pre-agreed level, without anyone needing to inspect a field. The appeal is obvious: payment is quick, transparent and free from the suspicion of favouritism. Yet the approach has a weakness of its own. A rain gauge placed ten kilometres away may record normal rainfall while a particular farm remains parched, leaving the farmer with a genuine loss and no claim.\n\nThe lesson is not that insurance has failed, but that it cannot work in isolation. Banks can link insurance to the loans they already give, so that a payout clears the farmer's dues before interest piles up. Local-language helplines can explain policy terms that are currently buried in fine print. Above all, farmers need to be consulted when policies are designed, because they understand the patterns of their own fields better than any distant model. Protection that is fast but inaccurate, or accurate but slow, will not win their trust; only a system that is both fast and accurate is likely to make the premium feel worth paying.",
+          "prompt": "Which of the following is the most suitable title for the passage?",
+          "options": [
+            "The End of the Indian Monsoon",
+            "Why Farmers Should Stay Away from Banks",
+            "How Satellites Have Replaced Farmers",
+            "A History of Moneylending in India",
+            "Insuring the Harvest: The Need for Speed, Accuracy and Trust"
+          ],
+          "answer": "E",
+          "explanation": "The passage is about crop insurance for farmers and how it must become fast, accurate and trusted. The first title covers all of this.",
+          "steps": [
+            "A good title covers the whole passage, not one line.",
+            "The whole passage is about crop insurance and its problems and solutions.",
+            "Monsoon, satellites and moneylenders are only small details."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-eng-06",
+          "topic": "reading-comprehension",
+          "passage": "For a farmer in a rain-fed village, the weather is not small talk; it is the difference between a year of progress and a year of debt. A single failed monsoon can wipe out the savings of a family that has worked for a decade. As the climate grows more erratic, with heavier downpours in some weeks and long dry spells in others, this old uncertainty has become sharper. Bankers who lend to farmers are discovering that a risk they once treated as occasional is now almost routine.\n\nCrop insurance was designed to soften precisely such blows. In theory, a farmer pays a modest premium, and if the harvest fails because of drought, flood or pests, the insurer compensates the loss. In practice, the scheme has often disappointed those it was meant to protect. Claims are assessed through crop-cutting experiments in a few sample fields, and the results can take months to reach the farmer. By the time the money arrives, the next sowing season has passed and the family has already borrowed from a moneylender at a ruinous rate of interest. Many farmers, understandably, have come to see the premium as a fee that buys paperwork rather than protection.\n\nTechnology offers a partial remedy. Satellite images, weather stations and soil-moisture sensors can now estimate crop damage across an entire district within days. Some insurers have begun to experiment with 'parametric' policies, which pay out automatically when rainfall falls below a pre-agreed level, without anyone needing to inspect a field. The appeal is obvious: payment is quick, transparent and free from the suspicion of favouritism. Yet the approach has a weakness of its own. A rain gauge placed ten kilometres away may record normal rainfall while a particular farm remains parched, leaving the farmer with a genuine loss and no claim.\n\nThe lesson is not that insurance has failed, but that it cannot work in isolation. Banks can link insurance to the loans they already give, so that a payout clears the farmer's dues before interest piles up. Local-language helplines can explain policy terms that are currently buried in fine print. Above all, farmers need to be consulted when policies are designed, because they understand the patterns of their own fields better than any distant model. Protection that is fast but inaccurate, or accurate but slow, will not win their trust; only a system that is both fast and accurate is likely to make the premium feel worth paying.",
+          "prompt": "Which word is closest in meaning to 'erratic' as used in the passage ('As the climate grows more erratic')?",
+          "options": [
+            "unpredictable",
+            "steady",
+            "gentle",
+            "pleasant",
+            "uniform"
+          ],
+          "answer": "A",
+          "explanation": "The passage explains erratic with an example: heavy rain in some weeks and long dry spells in others. Weather that changes without a pattern is unpredictable.",
+          "steps": [
+            "Read the words after 'erratic': heavier downpours in some weeks, dry spells in others.",
+            "That shows no fixed pattern → unpredictable.",
+            "Steady and uniform are opposites."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-eng-07",
+          "topic": "reading-comprehension",
+          "passage": "For a farmer in a rain-fed village, the weather is not small talk; it is the difference between a year of progress and a year of debt. A single failed monsoon can wipe out the savings of a family that has worked for a decade. As the climate grows more erratic, with heavier downpours in some weeks and long dry spells in others, this old uncertainty has become sharper. Bankers who lend to farmers are discovering that a risk they once treated as occasional is now almost routine.\n\nCrop insurance was designed to soften precisely such blows. In theory, a farmer pays a modest premium, and if the harvest fails because of drought, flood or pests, the insurer compensates the loss. In practice, the scheme has often disappointed those it was meant to protect. Claims are assessed through crop-cutting experiments in a few sample fields, and the results can take months to reach the farmer. By the time the money arrives, the next sowing season has passed and the family has already borrowed from a moneylender at a ruinous rate of interest. Many farmers, understandably, have come to see the premium as a fee that buys paperwork rather than protection.\n\nTechnology offers a partial remedy. Satellite images, weather stations and soil-moisture sensors can now estimate crop damage across an entire district within days. Some insurers have begun to experiment with 'parametric' policies, which pay out automatically when rainfall falls below a pre-agreed level, without anyone needing to inspect a field. The appeal is obvious: payment is quick, transparent and free from the suspicion of favouritism. Yet the approach has a weakness of its own. A rain gauge placed ten kilometres away may record normal rainfall while a particular farm remains parched, leaving the farmer with a genuine loss and no claim.\n\nThe lesson is not that insurance has failed, but that it cannot work in isolation. Banks can link insurance to the loans they already give, so that a payout clears the farmer's dues before interest piles up. Local-language helplines can explain policy terms that are currently buried in fine print. Above all, farmers need to be consulted when policies are designed, because they understand the patterns of their own fields better than any distant model. Protection that is fast but inaccurate, or accurate but slow, will not win their trust; only a system that is both fast and accurate is likely to make the premium feel worth paying.",
+          "prompt": "Which word or phrase is closest in meaning to 'parched' as used in the passage ('a particular farm remains parched')?",
+          "options": [
+            "flooded",
+            "highly fertile",
+            "deserted",
+            "freshly ploughed",
+            "extremely dry"
+          ],
+          "answer": "E",
+          "explanation": "The gauge records normal rain, but the farm is 'parched' and the farmer has a loss. So parched means very dry, without water.",
+          "steps": [
+            "The sentence contrasts 'normal rainfall' far away with the farm's condition.",
+            "The farm suffered a loss because it did not get rain → very dry.",
+            "'Flooded' is the opposite; the others do not fit the loss from low rain."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-08",
+          "topic": "reading-comprehension",
+          "passage": "For a farmer in a rain-fed village, the weather is not small talk; it is the difference between a year of progress and a year of debt. A single failed monsoon can wipe out the savings of a family that has worked for a decade. As the climate grows more erratic, with heavier downpours in some weeks and long dry spells in others, this old uncertainty has become sharper. Bankers who lend to farmers are discovering that a risk they once treated as occasional is now almost routine.\n\nCrop insurance was designed to soften precisely such blows. In theory, a farmer pays a modest premium, and if the harvest fails because of drought, flood or pests, the insurer compensates the loss. In practice, the scheme has often disappointed those it was meant to protect. Claims are assessed through crop-cutting experiments in a few sample fields, and the results can take months to reach the farmer. By the time the money arrives, the next sowing season has passed and the family has already borrowed from a moneylender at a ruinous rate of interest. Many farmers, understandably, have come to see the premium as a fee that buys paperwork rather than protection.\n\nTechnology offers a partial remedy. Satellite images, weather stations and soil-moisture sensors can now estimate crop damage across an entire district within days. Some insurers have begun to experiment with 'parametric' policies, which pay out automatically when rainfall falls below a pre-agreed level, without anyone needing to inspect a field. The appeal is obvious: payment is quick, transparent and free from the suspicion of favouritism. Yet the approach has a weakness of its own. A rain gauge placed ten kilometres away may record normal rainfall while a particular farm remains parched, leaving the farmer with a genuine loss and no claim.\n\nThe lesson is not that insurance has failed, but that it cannot work in isolation. Banks can link insurance to the loans they already give, so that a payout clears the farmer's dues before interest piles up. Local-language helplines can explain policy terms that are currently buried in fine print. Above all, farmers need to be consulted when policies are designed, because they understand the patterns of their own fields better than any distant model. Protection that is fast but inaccurate, or accurate but slow, will not win their trust; only a system that is both fast and accurate is likely to make the premium feel worth paying.",
+          "prompt": "Which of the following is NOT mentioned in the passage as a way of estimating crop damage quickly?",
+          "options": [
+            "Satellite images",
+            "Drone surveys of each individual field",
+            "Weather stations",
+            "Soil-moisture sensors",
+            "Rainfall measured against a pre-agreed level"
+          ],
+          "answer": "B",
+          "explanation": "The passage mentions satellite images, weather stations, soil-moisture sensors and rainfall levels for parametric policies. Drones are never mentioned.",
+          "steps": [
+            "Go to paragraph 3 and tick each tool that appears.",
+            "Satellite images ✓, weather stations ✓, soil-moisture sensors ✓, rainfall level ✓.",
+            "Drones — not in the passage → answer."
+          ],
+          "shortcut": "In NOT-mentioned questions, tick off options from the passage; the one left is the answer.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-09",
+          "topic": "cloze-test",
+          "passage": "Every year, thousands of people lose money to online fraud, and in most cases the criminals do not (1) any computer system. They simply persuade the victim to share a one-time password or to click on a fake link. Such scams succeed because they (2) on fear and urgency: a message warns that a bank account will be blocked unless the customer acts within minutes. A person who is (3) is far less likely to stop and check the facts. Banks have repeatedly made it clear that they never ask for passwords over the phone, (4) these warnings often fail to reach the people who need them most. Experts believe that awareness must be (5) in simple language and repeated regularly, just as road-safety messages are. After all, an alert customer is the strongest (6) against fraud.",
+          "prompt": "Which word fits blank (1)?",
+          "options": [
+            "design",
+            "repair",
+            "hack",
+            "purchase",
+            "install"
+          ],
+          "answer": "C",
+          "explanation": "The next sentence says criminals 'simply persuade the victim' instead. So they do not break into (hack) any computer system.",
+          "steps": [
+            "Topic: online fraud by criminals.",
+            "'Simply persuade the victim' is the contrast → they don't need to break into systems.",
+            "Hack = break into a computer system. Design/repair/purchase/install do not fit criminals."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-eng-10",
+          "topic": "cloze-test",
+          "passage": "Every year, thousands of people lose money to online fraud, and in most cases the criminals do not (1) any computer system. They simply persuade the victim to share a one-time password or to click on a fake link. Such scams succeed because they (2) on fear and urgency: a message warns that a bank account will be blocked unless the customer acts within minutes. A person who is (3) is far less likely to stop and check the facts. Banks have repeatedly made it clear that they never ask for passwords over the phone, (4) these warnings often fail to reach the people who need them most. Experts believe that awareness must be (5) in simple language and repeated regularly, just as road-safety messages are. After all, an alert customer is the strongest (6) against fraud.",
+          "prompt": "Which word fits blank (2)?",
+          "options": [
+            "play",
+            "put",
+            "look",
+            "take",
+            "call"
+          ],
+          "answer": "A",
+          "explanation": "'Play on' (someone's fear) means to use that feeling to get what you want. Scams use fear and urgency, so 'they play on fear and urgency'.",
+          "steps": [
+            "The blank is followed by 'on fear and urgency' → a phrasal verb.",
+            "Play on = take advantage of a feeling.",
+            "Put on, look on, take on, call on have different meanings."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-11",
+          "topic": "cloze-test",
+          "passage": "Every year, thousands of people lose money to online fraud, and in most cases the criminals do not (1) any computer system. They simply persuade the victim to share a one-time password or to click on a fake link. Such scams succeed because they (2) on fear and urgency: a message warns that a bank account will be blocked unless the customer acts within minutes. A person who is (3) is far less likely to stop and check the facts. Banks have repeatedly made it clear that they never ask for passwords over the phone, (4) these warnings often fail to reach the people who need them most. Experts believe that awareness must be (5) in simple language and repeated regularly, just as road-safety messages are. After all, an alert customer is the strongest (6) against fraud.",
+          "prompt": "Which word fits blank (3)?",
+          "options": [
+            "relaxed",
+            "cautious",
+            "well-informed",
+            "panicked",
+            "patient"
+          ],
+          "answer": "D",
+          "explanation": "The message creates fear. A frightened (panicked) person does not stop to check facts. Relaxed, cautious, informed or patient people WOULD check.",
+          "steps": [
+            "The sentence says this person is 'far less likely to stop and check'.",
+            "The scam uses fear → the person is panicked.",
+            "All the other words describe people who would check calmly."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-eng-12",
+          "topic": "cloze-test",
+          "passage": "Every year, thousands of people lose money to online fraud, and in most cases the criminals do not (1) any computer system. They simply persuade the victim to share a one-time password or to click on a fake link. Such scams succeed because they (2) on fear and urgency: a message warns that a bank account will be blocked unless the customer acts within minutes. A person who is (3) is far less likely to stop and check the facts. Banks have repeatedly made it clear that they never ask for passwords over the phone, (4) these warnings often fail to reach the people who need them most. Experts believe that awareness must be (5) in simple language and repeated regularly, just as road-safety messages are. After all, an alert customer is the strongest (6) against fraud.",
+          "prompt": "Which word fits blank (4)?",
+          "options": [
+            "because",
+            "so",
+            "yet",
+            "unless",
+            "since"
+          ],
+          "answer": "C",
+          "explanation": "Banks give warnings, but the warnings do not reach people — these two ideas contrast. 'Yet' (= but) joins contrasting ideas.",
+          "steps": [
+            "Idea 1: banks warn customers. Idea 2: warnings fail to reach people.",
+            "These are opposite in direction → contrast word.",
+            "'Yet' shows contrast; because/since/so show cause or result; unless shows condition."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-13",
+          "topic": "cloze-test",
+          "passage": "Every year, thousands of people lose money to online fraud, and in most cases the criminals do not (1) any computer system. They simply persuade the victim to share a one-time password or to click on a fake link. Such scams succeed because they (2) on fear and urgency: a message warns that a bank account will be blocked unless the customer acts within minutes. A person who is (3) is far less likely to stop and check the facts. Banks have repeatedly made it clear that they never ask for passwords over the phone, (4) these warnings often fail to reach the people who need them most. Experts believe that awareness must be (5) in simple language and repeated regularly, just as road-safety messages are. After all, an alert customer is the strongest (6) against fraud.",
+          "prompt": "Which word fits blank (5)?",
+          "options": [
+            "conceived",
+            "concealed",
+            "convinced",
+            "conferred",
+            "conveyed"
+          ],
+          "answer": "E",
+          "explanation": "Awareness must be passed on (conveyed) to people in simple language. Concealed means hidden — the opposite. Convinced is used for people, not messages. Conceived and conferred do not fit.",
+          "steps": [
+            "Meaning needed: awareness should be communicated in simple language.",
+            "Conveyed = communicated / passed on ✓.",
+            "Concealed = hidden ✗; convinced = persuaded (a person) ✗; conceived = imagined/planned ✗; conferred = given (an award/title) ✗."
+          ],
+          "shortcut": "Look-alike options: say each one in the sentence and check the meaning.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-eng-14",
+          "topic": "cloze-test",
+          "passage": "Every year, thousands of people lose money to online fraud, and in most cases the criminals do not (1) any computer system. They simply persuade the victim to share a one-time password or to click on a fake link. Such scams succeed because they (2) on fear and urgency: a message warns that a bank account will be blocked unless the customer acts within minutes. A person who is (3) is far less likely to stop and check the facts. Banks have repeatedly made it clear that they never ask for passwords over the phone, (4) these warnings often fail to reach the people who need them most. Experts believe that awareness must be (5) in simple language and repeated regularly, just as road-safety messages are. After all, an alert customer is the strongest (6) against fraud.",
+          "prompt": "Which word fits blank (6)?",
+          "options": [
+            "defiance",
+            "deference",
+            "dependence",
+            "defence",
+            "diffidence"
+          ],
+          "answer": "D",
+          "explanation": "An alert customer protects against fraud — that is a 'defence against fraud'. Defiance = open refusal to obey; deference = respect; diffidence = shyness.",
+          "steps": [
+            "The phrase is 'the strongest ______ against fraud'.",
+            "Something that protects against an attack = defence.",
+            "Defiance, deference, dependence and diffidence only look similar; their meanings do not fit."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-eng-15",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Despite of the heavy rain, / (B) the branch remained open / (C) and served customers / (D) till late evening.",
+          "options": [
+            "(A) Despite of the heavy rain,",
+            "(B) the branch remained open",
+            "(C) and served customers",
+            "(D) till late evening.",
+            "(E) No error"
+          ],
+          "answer": "A",
+          "explanation": "'Despite' is never followed by 'of'. Say 'Despite the heavy rain' or 'In spite of the heavy rain'.",
+          "steps": [
+            "Check the preposition after 'despite'.",
+            "Correct forms: 'despite + noun' OR 'in spite of + noun'.",
+            "'Despite of' mixes the two → error in (A)."
+          ],
+          "shortcut": "Despite = in spite of. Never 'despite of'.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-eng-16",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The manager, along with his team, / (B) are expected / (C) to visit the new branch / (D) next Monday.",
+          "options": [
+            "(A) The manager, along with his team,",
+            "(B) are expected",
+            "(C) to visit the new branch",
+            "(D) next Monday.",
+            "(E) No error"
+          ],
+          "answer": "B",
+          "explanation": "When a subject is joined by 'along with', the verb agrees with the FIRST subject. 'The manager' is singular, so it should be 'is expected'.",
+          "steps": [
+            "Find the main subject: 'The manager'.",
+            "'along with his team' is extra information; it does not change the subject.",
+            "Singular subject → singular verb 'is', not 'are' → error in (B)."
+          ],
+          "shortcut": "along with / together with / as well as / accompanied by → verb follows the first subject.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-17",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) It is the bank's policy / (B) that every customer / (C) be informed of / (D) any change in charges.",
+          "options": [
+            "(A) It is the bank's policy",
+            "(B) that every customer",
+            "(C) be informed of",
+            "(D) any change in charges.",
+            "(E) No error"
+          ],
+          "answer": "E",
+          "explanation": "After words like 'policy that', 'insist that', 'it is necessary that', we use the base form of the verb ('be') for all subjects. 'Every customer be informed' is correct. So there is no error.",
+          "steps": [
+            "(C) 'be informed' may look strange, but it is the subjunctive form.",
+            "After a rule, demand or suggestion + that, English uses the base form: '(should) be'.",
+            "Check other parts — all correct.",
+            "Answer: No error."
+          ],
+          "shortcut": "demand/insist/suggest/policy + that + subject + base verb (be, go, submit).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-eng-18",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Had the farmers received / (B) the compensation on time, / (C) they would not borrow / (D) from moneylenders last year.",
+          "options": [
+            "(A) Had the farmers received",
+            "(B) the compensation on time,",
+            "(C) they would not borrow",
+            "(D) from moneylenders last year.",
+            "(E) No error"
+          ],
+          "answer": "C",
+          "explanation": "'Had the farmers received…' talks about the past (last year). Its result must also be in the past: 'they would not have borrowed'.",
+          "steps": [
+            "'Had + subject + V3' = an unreal past condition (third conditional).",
+            "The time is 'last year' → past result.",
+            "Third conditional result: would have + V3.",
+            "'would not borrow' → 'would not have borrowed' → error in (C)."
+          ],
+          "shortcut": "Had + V3 … → would have + V3.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-19",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Every one of the forty clerks / (B) who were trained last month / (C) in the new software / (D) have been posted to rural branches.",
+          "options": [
+            "(A) Every one of the forty clerks",
+            "(B) who were trained last month",
+            "(C) in the new software",
+            "(D) have been posted to rural branches.",
+            "(E) No error"
+          ],
+          "answer": "D",
+          "explanation": "The real subject is 'Every one', which is singular. So the verb must be 'has been posted', not 'have been posted'. ('who were trained' is correct because it describes the clerks.)",
+          "steps": [
+            "Main subject: 'Every one (of the forty clerks)'.",
+            "'Every one' is singular → needs 'has'.",
+            "'who were trained' describes 'clerks' (plural) — correct.",
+            "'have been posted' → 'has been posted' → error in (D)."
+          ],
+          "shortcut": "Every one of / each of / one of + plural noun → singular main verb.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-eng-20",
+          "topic": "fillers",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nThe bank has decided to ______ its interest rates on fixed deposits in order to attract more savers.",
+          "options": [
+            "cut",
+            "raise",
+            "lower",
+            "freeze",
+            "waive"
+          ],
+          "answer": "B",
+          "explanation": "Savers are attracted by HIGHER interest. So the bank will raise its rates. Cutting or lowering would push savers away.",
+          "steps": [
+            "Purpose: 'to attract more savers'.",
+            "Savers want more interest → increase.",
+            "Raise = increase ✓; cut/lower = decrease ✗; freeze = keep same ✗; waive = give up (charges) ✗."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-eng-21",
+          "topic": "fillers",
+          "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\nThe minister's speech was ______ on promises but ______ on details, leaving the audience unsure of what would actually change.",
+          "options": [
+            "long, short",
+            "short, long",
+            "silent, loud",
+            "poor, rich",
+            "brief, generous"
+          ],
+          "answer": "A",
+          "explanation": "The audience was unsure what would change — so the speech had many promises but few details. 'Long on promises but short on details' gives exactly this contrast.",
+          "steps": [
+            "'but' shows the two blanks are opposites.",
+            "Result: audience unsure → details were missing.",
+            "So: many promises (long), few details (short).",
+            "'short, long' is the reverse — it would make the audience clear, not unsure."
+          ],
+          "shortcut": "'Long on X, short on Y' = plenty of X, little of Y.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-22",
+          "topic": "fillers",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nThe auditor's report was so ______ that it left no room for doubt about who was responsible for the losses.",
+          "options": [
+            "ambivalent",
+            "unequivocal",
+            "cryptic",
+            "tentative",
+            "perfunctory"
+          ],
+          "answer": "B",
+          "explanation": "'Left no room for doubt' means the report was completely clear. Unequivocal = clear, with only one meaning.",
+          "steps": [
+            "Clue: 'left no room for doubt'.",
+            "We need a word meaning 'completely clear'.",
+            "Unequivocal ✓. Ambivalent = mixed feelings; cryptic = hard to understand; tentative = not certain; perfunctory = done carelessly."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-eng-23",
+          "topic": "fillers",
+          "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\nAlthough the new policy was ______ as a relief for small borrowers, its strict conditions ______ most of them from applying.",
+          "options": [
+            "criticised, encouraged",
+            "hailed, invited",
+            "dismissed, prevented",
+            "hailed, discouraged",
+            "rejected, helped"
+          ],
+          "answer": "D",
+          "explanation": "'Although' shows contrast: the policy was praised (hailed) as a relief, but its strict conditions stopped (discouraged) people from applying. Also, 'discourage … from applying' is the correct phrase.",
+          "steps": [
+            "'Although' → the two parts must contrast.",
+            "Blank 1 positive (praised) → hailed.",
+            "Blank 2 negative + fits 'from applying' → discouraged.",
+            "'invited … from' and 'encouraged … from' are wrong phrases; 'dismissed as a relief' makes no sense."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-24",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Today, many such libraries stand almost empty, their shelves gathering dust.\n(B) Not long ago, the public library was the busiest place in many small towns.\n(C) Students crowded its reading room, and retired people came every morning to read the newspapers.\n(D) This decline is often blamed on the internet, but poor upkeep and outdated collections are just as responsible.\n(E) If they are to survive, libraries must offer what a phone cannot: a quiet space, guidance and a sense of community.",
+          "prompt": "Which of the following should be the FIRST sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "B",
+          "explanation": "(B) introduces the topic — the busy library of the past — and has no word like 'its', 'such' or 'this' pointing back. Correct order: B → C → A → D → E.",
+          "steps": [
+            "(B) 'Not long ago…' sets the scene and has no word pointing back → first.",
+            "(C) 'its reading room' — 'its' means the library in (B) → B–C.",
+            "(A) 'Today, many such libraries…' contrasts the busy past with the empty present → C–A.",
+            "(D) 'This decline' refers to the empty libraries in (A) → A–D.",
+            "(E) 'If they are to survive…' gives the solution and closes the paragraph → last.",
+            "Correct order: B → C → A → D → E."
+          ],
+          "shortcut": "Sentences with 'its', 'such', 'this', 'they' cannot open the paragraph.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-eng-25",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Today, many such libraries stand almost empty, their shelves gathering dust.\n(B) Not long ago, the public library was the busiest place in many small towns.\n(C) Students crowded its reading room, and retired people came every morning to read the newspapers.\n(D) This decline is often blamed on the internet, but poor upkeep and outdated collections are just as responsible.\n(E) If they are to survive, libraries must offer what a phone cannot: a quiet space, guidance and a sense of community.",
+          "prompt": "Which of the following should be the THIRD sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "A",
+          "explanation": "After describing the busy past (B, C), sentence (A) 'Today, many such libraries stand almost empty' brings the contrast. Correct order: B → C → A → D → E.",
+          "steps": [
+            "(B) 'Not long ago…' sets the scene and has no word pointing back → first.",
+            "(C) 'its reading room' — 'its' means the library in (B) → B–C.",
+            "(A) 'Today, many such libraries…' contrasts the busy past with the empty present → C–A.",
+            "(D) 'This decline' refers to the empty libraries in (A) → A–D.",
+            "(E) 'If they are to survive…' gives the solution and closes the paragraph → last.",
+            "Correct order: B → C → A → D → E."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-26",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Today, many such libraries stand almost empty, their shelves gathering dust.\n(B) Not long ago, the public library was the busiest place in many small towns.\n(C) Students crowded its reading room, and retired people came every morning to read the newspapers.\n(D) This decline is often blamed on the internet, but poor upkeep and outdated collections are just as responsible.\n(E) If they are to survive, libraries must offer what a phone cannot: a quiet space, guidance and a sense of community.",
+          "prompt": "Which sentence comes immediately AFTER sentence (A) in the rearranged paragraph?",
+          "options": [
+            "B",
+            "C",
+            "D",
+            "E",
+            "None — (A) is the last sentence"
+          ],
+          "answer": "C",
+          "explanation": "(A) describes empty libraries; (D) begins with 'This decline', which refers to exactly that. So (D) comes right after (A). Correct order: B → C → A → D → E.",
+          "steps": [
+            "(B) 'Not long ago…' sets the scene and has no word pointing back → first.",
+            "(C) 'its reading room' — 'its' means the library in (B) → B–C.",
+            "(A) 'Today, many such libraries…' contrasts the busy past with the empty present → C–A.",
+            "(D) 'This decline' refers to the empty libraries in (A) → A–D.",
+            "(E) 'If they are to survive…' gives the solution and closes the paragraph → last.",
+            "Correct order: B → C → A → D → E."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-27",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Today, many such libraries stand almost empty, their shelves gathering dust.\n(B) Not long ago, the public library was the busiest place in many small towns.\n(C) Students crowded its reading room, and retired people came every morning to read the newspapers.\n(D) This decline is often blamed on the internet, but poor upkeep and outdated collections are just as responsible.\n(E) If they are to survive, libraries must offer what a phone cannot: a quiet space, guidance and a sense of community.",
+          "prompt": "Which of the following is the correct sequence of the sentences?",
+          "options": [
+            "BACDE",
+            "CBADE",
+            "BCDAE",
+            "BCAED",
+            "BCADE"
+          ],
+          "answer": "E",
+          "explanation": "Correct order: B → C → A → D → E. Past (B, C) → present (A) → reason (D) → solution (E).",
+          "steps": [
+            "(B) 'Not long ago…' sets the scene and has no word pointing back → first.",
+            "(C) 'its reading room' — 'its' means the library in (B) → B–C.",
+            "(A) 'Today, many such libraries…' contrasts the busy past with the empty present → C–A.",
+            "(D) 'This decline' refers to the empty libraries in (A) → A–D.",
+            "(E) 'If they are to survive…' gives the solution and closes the paragraph → last.",
+            "Correct order: B → C → A → D → E."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-28",
+          "topic": "word-swap",
+          "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nThe LOAN (A) on the INTEREST (B) was so high that the BORROWER (C) could barely pay the monthly INSTALMENT (D).",
+          "options": [
+            "B–C",
+            "C–D",
+            "A–B",
+            "A–D",
+            "No swap required"
+          ],
+          "answer": "C",
+          "explanation": "Interest is charged on a loan, not a loan on interest. Swap LOAN and INTEREST: 'The interest on the loan was so high that the borrower could barely pay the monthly instalment.'",
+          "steps": [
+            "Read the sentence for meaning: 'The loan on the interest' sounds wrong.",
+            "Interest is charged on a loan → swap (A) and (B).",
+            "Check: 'The interest on the loan was so high…' ✓"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-29",
+          "topic": "misspelt-words",
+          "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nThe BANK (A) has made it COMPULSARY (B) for every CUSTOMER (C) to update the ADDRESS (D) linked to the account.",
+          "options": [
+            "bank",
+            "compulsary",
+            "customer",
+            "address",
+            "All correct"
+          ],
+          "answer": "B",
+          "explanation": "The correct spelling is 'compulsory' — it ends in '-sory', not '-sary'.",
+          "steps": [
+            "Check each word slowly.",
+            "bank ✓, customer ✓, address ✓ (double d, double s).",
+            "'compulsary' ✗ → correct: compulsory."
+          ],
+          "shortcut": "compulsory, advisory, sensory — all end in -sory.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-eng-30",
+          "topic": "vocabulary",
+          "prompt": "Choose the word most SIMILAR in meaning to: CIRCUMSPECT",
+          "options": [
+            "Cautious",
+            "Careless",
+            "Talkative",
+            "Generous",
+            "Ambitious"
+          ],
+          "answer": "A",
+          "explanation": "Circumspect means thinking carefully about risks before acting — cautious. ('circum' = around, 'spect' = look: one who looks around before acting.)",
+          "steps": [
+            "Break the word: circum (around) + spect (look).",
+            "Someone who looks all around before acting = careful, cautious.",
+            "Careless is the opposite."
+          ],
+          "shortcut": "Example: 'Be circumspect when sharing bank details online.'",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "m2-eng-01",
+          "topic": "reading-comprehension",
+          "passage": "A decade ago, a customer with a question about a loan would have waited in a queue to speak to a clerk. Today the same question is often answered within seconds by a chatbot that never sleeps, never loses its temper and can talk to thousands of people at once. Banks have embraced artificial intelligence with remarkable speed, using it not only to answer queries but also to detect suspicious transactions, assess credit applications and predict which customers might stop repaying.\n\nThe benefits are real. Software that scans millions of transactions can spot patterns of fraud that no team of human auditors could notice in time. Automated credit scoring has allowed banks to lend to people who have no formal salary slip but leave a reliable trail of digital payments. For a country where millions still lack access to formal credit, this is no small achievement.\n\nYet the same systems raise questions that are harder to answer than any customer query. An algorithm learns from past data, and past data carries past prejudices. If a bank has historically lent less to people from certain areas, a model trained on its records may quietly continue that pattern, now hidden behind the respectable label of objectivity. Worse, many of these models are so complex that even their designers cannot fully explain why a particular application was rejected. A customer who is refused a loan by a person can at least ask for a reason; a customer refused by a machine may receive only a polite, meaningless message.\n\nThere is also the question of work. Routine jobs such as data entry and basic customer support are shrinking, and young graduates who once saw these posts as a first step into banking are finding that step removed. Optimists argue that new roles will emerge in data analysis and technology management, as they have after every earlier wave of automation. That may well prove true over time, but the transition will be painful for those whose skills no longer match the openings.\n\nNone of this means that banks should turn their backs on artificial intelligence. It means that efficiency cannot be the only test. Regulators are beginning to insist that automated decisions be explainable and regularly checked for bias, and that a human remain answerable for every outcome. A machine may calculate risk faster than any officer, but trust, once lost, is not something it can calculate its way back to.",
+          "prompt": "Which of the following best expresses the main idea of the passage?",
+          "options": [
+            "Artificial intelligence should be banned from banking because it destroys jobs.",
+            "Chatbots are better than human staff at every banking task.",
+            "Artificial intelligence brings banks real benefits, but its use must be made fair, explainable and accountable.",
+            "Automated credit scoring has completely ended financial exclusion in India.",
+            "Regulators should have no say in how banks use technology."
+          ],
+          "answer": "C",
+          "explanation": "The author lists the benefits of AI, then its problems (bias, no explanation, job loss), and concludes that banks should not reject AI but must make it explainable, checked for bias and answerable to humans.",
+          "steps": [
+            "Paragraph 2: benefits. Paragraphs 3–4: problems. Paragraph 5: balanced conclusion.",
+            "The main idea must include both sides.",
+            "'Banned' is against the last paragraph ('None of this means that banks should turn their backs').",
+            "'Completely ended' is extreme; the passage says it is 'no small achievement', not total success."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-02",
+          "topic": "reading-comprehension",
+          "passage": "A decade ago, a customer with a question about a loan would have waited in a queue to speak to a clerk. Today the same question is often answered within seconds by a chatbot that never sleeps, never loses its temper and can talk to thousands of people at once. Banks have embraced artificial intelligence with remarkable speed, using it not only to answer queries but also to detect suspicious transactions, assess credit applications and predict which customers might stop repaying.\n\nThe benefits are real. Software that scans millions of transactions can spot patterns of fraud that no team of human auditors could notice in time. Automated credit scoring has allowed banks to lend to people who have no formal salary slip but leave a reliable trail of digital payments. For a country where millions still lack access to formal credit, this is no small achievement.\n\nYet the same systems raise questions that are harder to answer than any customer query. An algorithm learns from past data, and past data carries past prejudices. If a bank has historically lent less to people from certain areas, a model trained on its records may quietly continue that pattern, now hidden behind the respectable label of objectivity. Worse, many of these models are so complex that even their designers cannot fully explain why a particular application was rejected. A customer who is refused a loan by a person can at least ask for a reason; a customer refused by a machine may receive only a polite, meaningless message.\n\nThere is also the question of work. Routine jobs such as data entry and basic customer support are shrinking, and young graduates who once saw these posts as a first step into banking are finding that step removed. Optimists argue that new roles will emerge in data analysis and technology management, as they have after every earlier wave of automation. That may well prove true over time, but the transition will be painful for those whose skills no longer match the openings.\n\nNone of this means that banks should turn their backs on artificial intelligence. It means that efficiency cannot be the only test. Regulators are beginning to insist that automated decisions be explainable and regularly checked for bias, and that a human remain answerable for every outcome. A machine may calculate risk faster than any officer, but trust, once lost, is not something it can calculate its way back to.",
+          "prompt": "According to the passage, how has automated credit scoring helped some borrowers?",
+          "options": [
+            "It has allowed banks to lend to people who have no salary slip but have a reliable record of digital payments.",
+            "It has reduced the interest rate on every loan.",
+            "It has made repayment of loans unnecessary.",
+            "It has guaranteed a loan to everyone who applies.",
+            "It has helped borrowers hide their past defaults."
+          ],
+          "answer": "A",
+          "explanation": "Paragraph 2 says automated credit scoring 'has allowed banks to lend to people who have no formal salary slip but leave a reliable trail of digital payments'.",
+          "steps": [
+            "Find 'Automated credit scoring' in paragraph 2.",
+            "Read that sentence — it gives the answer directly.",
+            "The other options are never stated."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-eng-03",
+          "topic": "reading-comprehension",
+          "passage": "A decade ago, a customer with a question about a loan would have waited in a queue to speak to a clerk. Today the same question is often answered within seconds by a chatbot that never sleeps, never loses its temper and can talk to thousands of people at once. Banks have embraced artificial intelligence with remarkable speed, using it not only to answer queries but also to detect suspicious transactions, assess credit applications and predict which customers might stop repaying.\n\nThe benefits are real. Software that scans millions of transactions can spot patterns of fraud that no team of human auditors could notice in time. Automated credit scoring has allowed banks to lend to people who have no formal salary slip but leave a reliable trail of digital payments. For a country where millions still lack access to formal credit, this is no small achievement.\n\nYet the same systems raise questions that are harder to answer than any customer query. An algorithm learns from past data, and past data carries past prejudices. If a bank has historically lent less to people from certain areas, a model trained on its records may quietly continue that pattern, now hidden behind the respectable label of objectivity. Worse, many of these models are so complex that even their designers cannot fully explain why a particular application was rejected. A customer who is refused a loan by a person can at least ask for a reason; a customer refused by a machine may receive only a polite, meaningless message.\n\nThere is also the question of work. Routine jobs such as data entry and basic customer support are shrinking, and young graduates who once saw these posts as a first step into banking are finding that step removed. Optimists argue that new roles will emerge in data analysis and technology management, as they have after every earlier wave of automation. That may well prove true over time, but the transition will be painful for those whose skills no longer match the openings.\n\nNone of this means that banks should turn their backs on artificial intelligence. It means that efficiency cannot be the only test. Regulators are beginning to insist that automated decisions be explainable and regularly checked for bias, and that a human remain answerable for every outcome. A machine may calculate risk faster than any officer, but trust, once lost, is not something it can calculate its way back to.",
+          "prompt": "What does the author mean by saying that an unfair pattern may be 'hidden behind the respectable label of objectivity'?",
+          "options": [
+            "Machines are always more objective than human officers.",
+            "Banks deliberately hide their records from regulators.",
+            "Customers respect machine decisions more than human ones.",
+            "It is impossible for anyone to be objective in banking.",
+            "Biased decisions may look fair simply because a machine, not a person, has made them."
+          ],
+          "answer": "E",
+          "explanation": "The model learns old prejudices from past data, but because a computer gives the result, people assume it is neutral (objective). So the bias is hidden behind the machine's image of fairness.",
+          "steps": [
+            "Context: models learn 'past prejudices' from past data.",
+            "'Respectable label of objectivity' = the belief that machines are neutral.",
+            "So the bias continues but looks fair.",
+            "'Machines are always more objective' is exactly the belief the author is questioning."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-eng-04",
+          "topic": "reading-comprehension",
+          "passage": "A decade ago, a customer with a question about a loan would have waited in a queue to speak to a clerk. Today the same question is often answered within seconds by a chatbot that never sleeps, never loses its temper and can talk to thousands of people at once. Banks have embraced artificial intelligence with remarkable speed, using it not only to answer queries but also to detect suspicious transactions, assess credit applications and predict which customers might stop repaying.\n\nThe benefits are real. Software that scans millions of transactions can spot patterns of fraud that no team of human auditors could notice in time. Automated credit scoring has allowed banks to lend to people who have no formal salary slip but leave a reliable trail of digital payments. For a country where millions still lack access to formal credit, this is no small achievement.\n\nYet the same systems raise questions that are harder to answer than any customer query. An algorithm learns from past data, and past data carries past prejudices. If a bank has historically lent less to people from certain areas, a model trained on its records may quietly continue that pattern, now hidden behind the respectable label of objectivity. Worse, many of these models are so complex that even their designers cannot fully explain why a particular application was rejected. A customer who is refused a loan by a person can at least ask for a reason; a customer refused by a machine may receive only a polite, meaningless message.\n\nThere is also the question of work. Routine jobs such as data entry and basic customer support are shrinking, and young graduates who once saw these posts as a first step into banking are finding that step removed. Optimists argue that new roles will emerge in data analysis and technology management, as they have after every earlier wave of automation. That may well prove true over time, but the transition will be painful for those whose skills no longer match the openings.\n\nNone of this means that banks should turn their backs on artificial intelligence. It means that efficiency cannot be the only test. Regulators are beginning to insist that automated decisions be explainable and regularly checked for bias, and that a human remain answerable for every outcome. A machine may calculate risk faster than any officer, but trust, once lost, is not something it can calculate its way back to.",
+          "prompt": "Why does the author compare a customer refused a loan by a person with one refused by a machine?",
+          "options": [
+            "To prove that human officers reject more loans than machines do.",
+            "To show that automated decisions may leave customers without a meaningful explanation.",
+            "To suggest that machines are more polite than people.",
+            "To argue that customers should never apply for loans online.",
+            "To show that machines approve loans more quickly."
+          ],
+          "answer": "B",
+          "explanation": "The person can be asked for a reason; the machine gives 'only a polite, meaningless message'. The comparison shows the problem of no real explanation.",
+          "steps": [
+            "Read the comparison at the end of paragraph 3.",
+            "Person → can ask for a reason. Machine → meaningless message.",
+            "The point: lack of a meaningful explanation.",
+            "'More polite' picks up a word but misses the point."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-05",
+          "topic": "reading-comprehension",
+          "passage": "A decade ago, a customer with a question about a loan would have waited in a queue to speak to a clerk. Today the same question is often answered within seconds by a chatbot that never sleeps, never loses its temper and can talk to thousands of people at once. Banks have embraced artificial intelligence with remarkable speed, using it not only to answer queries but also to detect suspicious transactions, assess credit applications and predict which customers might stop repaying.\n\nThe benefits are real. Software that scans millions of transactions can spot patterns of fraud that no team of human auditors could notice in time. Automated credit scoring has allowed banks to lend to people who have no formal salary slip but leave a reliable trail of digital payments. For a country where millions still lack access to formal credit, this is no small achievement.\n\nYet the same systems raise questions that are harder to answer than any customer query. An algorithm learns from past data, and past data carries past prejudices. If a bank has historically lent less to people from certain areas, a model trained on its records may quietly continue that pattern, now hidden behind the respectable label of objectivity. Worse, many of these models are so complex that even their designers cannot fully explain why a particular application was rejected. A customer who is refused a loan by a person can at least ask for a reason; a customer refused by a machine may receive only a polite, meaningless message.\n\nThere is also the question of work. Routine jobs such as data entry and basic customer support are shrinking, and young graduates who once saw these posts as a first step into banking are finding that step removed. Optimists argue that new roles will emerge in data analysis and technology management, as they have after every earlier wave of automation. That may well prove true over time, but the transition will be painful for those whose skills no longer match the openings.\n\nNone of this means that banks should turn their backs on artificial intelligence. It means that efficiency cannot be the only test. Regulators are beginning to insist that automated decisions be explainable and regularly checked for bias, and that a human remain answerable for every outcome. A machine may calculate risk faster than any officer, but trust, once lost, is not something it can calculate its way back to.",
+          "prompt": "The tone of the passage can best be described as:",
+          "options": [
+            "alarmist and hostile",
+            "uncritically enthusiastic",
+            "balanced and thoughtful",
+            "indifferent and casual",
+            "humorous and mocking"
+          ],
+          "answer": "C",
+          "explanation": "The author praises the benefits ('The benefits are real') and also discusses the risks calmly, ending with a fair suggestion. That is a balanced, thoughtful tone.",
+          "steps": [
+            "Does the author only praise? No — risks are discussed.",
+            "Does the author only attack? No — benefits are accepted and AI is not rejected.",
+            "Both sides, calm language → balanced and thoughtful."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-06",
+          "topic": "reading-comprehension",
+          "passage": "A decade ago, a customer with a question about a loan would have waited in a queue to speak to a clerk. Today the same question is often answered within seconds by a chatbot that never sleeps, never loses its temper and can talk to thousands of people at once. Banks have embraced artificial intelligence with remarkable speed, using it not only to answer queries but also to detect suspicious transactions, assess credit applications and predict which customers might stop repaying.\n\nThe benefits are real. Software that scans millions of transactions can spot patterns of fraud that no team of human auditors could notice in time. Automated credit scoring has allowed banks to lend to people who have no formal salary slip but leave a reliable trail of digital payments. For a country where millions still lack access to formal credit, this is no small achievement.\n\nYet the same systems raise questions that are harder to answer than any customer query. An algorithm learns from past data, and past data carries past prejudices. If a bank has historically lent less to people from certain areas, a model trained on its records may quietly continue that pattern, now hidden behind the respectable label of objectivity. Worse, many of these models are so complex that even their designers cannot fully explain why a particular application was rejected. A customer who is refused a loan by a person can at least ask for a reason; a customer refused by a machine may receive only a polite, meaningless message.\n\nThere is also the question of work. Routine jobs such as data entry and basic customer support are shrinking, and young graduates who once saw these posts as a first step into banking are finding that step removed. Optimists argue that new roles will emerge in data analysis and technology management, as they have after every earlier wave of automation. That may well prove true over time, but the transition will be painful for those whose skills no longer match the openings.\n\nNone of this means that banks should turn their backs on artificial intelligence. It means that efficiency cannot be the only test. Regulators are beginning to insist that automated decisions be explainable and regularly checked for bias, and that a human remain answerable for every outcome. A machine may calculate risk faster than any officer, but trust, once lost, is not something it can calculate its way back to.",
+          "prompt": "Which word or phrase is closest in meaning to 'embraced' as used in the passage ('Banks have embraced artificial intelligence')?",
+          "options": [
+            "adopted eagerly",
+            "hugged",
+            "rejected",
+            "questioned",
+            "postponed"
+          ],
+          "answer": "A",
+          "explanation": "Banks started using AI quickly and willingly ('with remarkable speed'). So embraced here means adopted eagerly, not the physical meaning 'hugged'.",
+          "steps": [
+            "Read the sentence: banks embraced AI 'with remarkable speed', using it for many tasks.",
+            "So they took it up willingly → adopted eagerly.",
+            "'Hugged' is the literal meaning — a trap; rejected is the opposite."
+          ],
+          "shortcut": "In vocabulary-in-context, choose the meaning that fits THIS sentence, not the dictionary's first meaning.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-eng-07",
+          "topic": "reading-comprehension",
+          "passage": "A decade ago, a customer with a question about a loan would have waited in a queue to speak to a clerk. Today the same question is often answered within seconds by a chatbot that never sleeps, never loses its temper and can talk to thousands of people at once. Banks have embraced artificial intelligence with remarkable speed, using it not only to answer queries but also to detect suspicious transactions, assess credit applications and predict which customers might stop repaying.\n\nThe benefits are real. Software that scans millions of transactions can spot patterns of fraud that no team of human auditors could notice in time. Automated credit scoring has allowed banks to lend to people who have no formal salary slip but leave a reliable trail of digital payments. For a country where millions still lack access to formal credit, this is no small achievement.\n\nYet the same systems raise questions that are harder to answer than any customer query. An algorithm learns from past data, and past data carries past prejudices. If a bank has historically lent less to people from certain areas, a model trained on its records may quietly continue that pattern, now hidden behind the respectable label of objectivity. Worse, many of these models are so complex that even their designers cannot fully explain why a particular application was rejected. A customer who is refused a loan by a person can at least ask for a reason; a customer refused by a machine may receive only a polite, meaningless message.\n\nThere is also the question of work. Routine jobs such as data entry and basic customer support are shrinking, and young graduates who once saw these posts as a first step into banking are finding that step removed. Optimists argue that new roles will emerge in data analysis and technology management, as they have after every earlier wave of automation. That may well prove true over time, but the transition will be painful for those whose skills no longer match the openings.\n\nNone of this means that banks should turn their backs on artificial intelligence. It means that efficiency cannot be the only test. Regulators are beginning to insist that automated decisions be explainable and regularly checked for bias, and that a human remain answerable for every outcome. A machine may calculate risk faster than any officer, but trust, once lost, is not something it can calculate its way back to.",
+          "prompt": "Which word is closest in meaning to 'answerable' as used in the passage ('a human remain answerable for every outcome')?",
+          "options": [
+            "available",
+            "questionable",
+            "agreeable",
+            "accountable",
+            "replaceable"
+          ],
+          "answer": "D",
+          "explanation": "Regulators want a person to be responsible for each decision — someone who must explain and take responsibility. That is 'accountable'.",
+          "steps": [
+            "The sentence is about who takes responsibility for machine decisions.",
+            "Answerable for = responsible for = accountable.",
+            "'Questionable' means doubtful — it only looks similar."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-08",
+          "topic": "reading-comprehension",
+          "passage": "A decade ago, a customer with a question about a loan would have waited in a queue to speak to a clerk. Today the same question is often answered within seconds by a chatbot that never sleeps, never loses its temper and can talk to thousands of people at once. Banks have embraced artificial intelligence with remarkable speed, using it not only to answer queries but also to detect suspicious transactions, assess credit applications and predict which customers might stop repaying.\n\nThe benefits are real. Software that scans millions of transactions can spot patterns of fraud that no team of human auditors could notice in time. Automated credit scoring has allowed banks to lend to people who have no formal salary slip but leave a reliable trail of digital payments. For a country where millions still lack access to formal credit, this is no small achievement.\n\nYet the same systems raise questions that are harder to answer than any customer query. An algorithm learns from past data, and past data carries past prejudices. If a bank has historically lent less to people from certain areas, a model trained on its records may quietly continue that pattern, now hidden behind the respectable label of objectivity. Worse, many of these models are so complex that even their designers cannot fully explain why a particular application was rejected. A customer who is refused a loan by a person can at least ask for a reason; a customer refused by a machine may receive only a polite, meaningless message.\n\nThere is also the question of work. Routine jobs such as data entry and basic customer support are shrinking, and young graduates who once saw these posts as a first step into banking are finding that step removed. Optimists argue that new roles will emerge in data analysis and technology management, as they have after every earlier wave of automation. That may well prove true over time, but the transition will be painful for those whose skills no longer match the openings.\n\nNone of this means that banks should turn their backs on artificial intelligence. It means that efficiency cannot be the only test. Regulators are beginning to insist that automated decisions be explainable and regularly checked for bias, and that a human remain answerable for every outcome. A machine may calculate risk faster than any officer, but trust, once lost, is not something it can calculate its way back to.",
+          "prompt": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "The author is certain that no new jobs will be created by automation.",
+            "Optimists expect new jobs to appear in data analysis and technology management.",
+            "Regulators want machines to replace human officers completely.",
+            "Fraud-detection software is slower than human auditors.",
+            "Designers of the models can always explain why an application was rejected."
+          ],
+          "answer": "B",
+          "explanation": "Paragraph 4 says, 'Optimists argue that new roles will emerge in data analysis and technology management'. All the other options go against the passage.",
+          "steps": [
+            "Check each option against the passage.",
+            "Author 'certain no new jobs' ✗ — the author says it 'may well prove true'.",
+            "Regulators want a human to remain answerable ✗ replace humans.",
+            "Software spots fraud that humans could not notice in time ✗ slower.",
+            "Designers 'cannot fully explain' ✗ always explain."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-eng-09",
+          "topic": "cloze-test",
+          "passage": "Wetlands are often (1) as useless marshes, fit only to be drained and built upon. In reality, they are among the most productive ecosystems on earth. They act like giant sponges, absorbing excess rainwater and (2) the risk of floods in nearby towns. They also filter out pollutants, (3) the water that finally reaches our rivers is cleaner. Thousands of migratory birds depend on them during the harsh winter months. Despite these services, wetlands across the country have shrunk (4) over the last few decades, as encroachment and garbage dumping have gone largely unchecked. Restoring them requires more than occasional cleanliness drives; it demands that local communities be given a real (5) in their protection. When people benefit from a healthy wetland through fishing or tourism, they become its most (6) guardians.",
+          "prompt": "Which word fits blank (1)?",
+          "options": [
+            "admired",
+            "preserved",
+            "worshipped",
+            "rewarded",
+            "dismissed"
+          ],
+          "answer": "E",
+          "explanation": "'Dismissed as useless' means wrongly thought of as useless. The next sentence ('In reality…') corrects this wrong view.",
+          "steps": [
+            "The blank is followed by 'as useless marshes'.",
+            "'In reality, they are among the most productive…' → the first sentence gives a WRONG, negative view.",
+            "dismissed as = rejected as unimportant ✓. The other words are positive and do not go with 'useless'."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-10",
+          "topic": "cloze-test",
+          "passage": "Wetlands are often (1) as useless marshes, fit only to be drained and built upon. In reality, they are among the most productive ecosystems on earth. They act like giant sponges, absorbing excess rainwater and (2) the risk of floods in nearby towns. They also filter out pollutants, (3) the water that finally reaches our rivers is cleaner. Thousands of migratory birds depend on them during the harsh winter months. Despite these services, wetlands across the country have shrunk (4) over the last few decades, as encroachment and garbage dumping have gone largely unchecked. Restoring them requires more than occasional cleanliness drives; it demands that local communities be given a real (5) in their protection. When people benefit from a healthy wetland through fishing or tourism, they become its most (6) guardians.",
+          "prompt": "Which word fits blank (2)?",
+          "options": [
+            "reducing",
+            "increasing",
+            "reduced",
+            "reduces",
+            "reduction"
+          ],
+          "answer": "A",
+          "explanation": "'absorbing … and reducing' — both verbs must be in the same -ing form (parallel structure). Sponges that soak up water lower (reduce) flood risk.",
+          "steps": [
+            "Meaning: soaking up rain makes floods LESS likely → reduce.",
+            "Form: it is joined by 'and' to 'absorbing' → -ing form.",
+            "'reducing' ✓; 'increasing' has the wrong meaning."
+          ],
+          "shortcut": "Words joined by 'and' should be in the same form.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-eng-11",
+          "topic": "cloze-test",
+          "passage": "Wetlands are often (1) as useless marshes, fit only to be drained and built upon. In reality, they are among the most productive ecosystems on earth. They act like giant sponges, absorbing excess rainwater and (2) the risk of floods in nearby towns. They also filter out pollutants, (3) the water that finally reaches our rivers is cleaner. Thousands of migratory birds depend on them during the harsh winter months. Despite these services, wetlands across the country have shrunk (4) over the last few decades, as encroachment and garbage dumping have gone largely unchecked. Restoring them requires more than occasional cleanliness drives; it demands that local communities be given a real (5) in their protection. When people benefit from a healthy wetland through fishing or tourism, they become its most (6) guardians.",
+          "prompt": "Which word or phrase fits blank (3)?",
+          "options": [
+            "even though",
+            "unless",
+            "as if",
+            "so that",
+            "in case"
+          ],
+          "answer": "D",
+          "explanation": "Filtering pollutants has a result: cleaner water. 'So that' shows purpose/result.",
+          "steps": [
+            "Action: wetlands filter pollutants. Result: river water is cleaner.",
+            "Result/purpose link → 'so that'.",
+            "even though = contrast ✗; unless = condition ✗; as if = imaginary comparison ✗; in case = precaution ✗."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-12",
+          "topic": "cloze-test",
+          "passage": "Wetlands are often (1) as useless marshes, fit only to be drained and built upon. In reality, they are among the most productive ecosystems on earth. They act like giant sponges, absorbing excess rainwater and (2) the risk of floods in nearby towns. They also filter out pollutants, (3) the water that finally reaches our rivers is cleaner. Thousands of migratory birds depend on them during the harsh winter months. Despite these services, wetlands across the country have shrunk (4) over the last few decades, as encroachment and garbage dumping have gone largely unchecked. Restoring them requires more than occasional cleanliness drives; it demands that local communities be given a real (5) in their protection. When people benefit from a healthy wetland through fishing or tourism, they become its most (6) guardians.",
+          "prompt": "Which word fits blank (4)?",
+          "options": [
+            "alarming",
+            "alarmed",
+            "alarmingly",
+            "alarm",
+            "alarms"
+          ],
+          "answer": "C",
+          "explanation": "The blank describes HOW the wetlands have shrunk — a verb. A word that describes a verb is an adverb, usually ending in -ly: 'shrunk alarmingly'.",
+          "steps": [
+            "The word describes the verb 'shrunk'.",
+            "Verb is described by an adverb (-ly).",
+            "Only 'alarmingly' is an adverb."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-13",
+          "topic": "cloze-test",
+          "passage": "Wetlands are often (1) as useless marshes, fit only to be drained and built upon. In reality, they are among the most productive ecosystems on earth. They act like giant sponges, absorbing excess rainwater and (2) the risk of floods in nearby towns. They also filter out pollutants, (3) the water that finally reaches our rivers is cleaner. Thousands of migratory birds depend on them during the harsh winter months. Despite these services, wetlands across the country have shrunk (4) over the last few decades, as encroachment and garbage dumping have gone largely unchecked. Restoring them requires more than occasional cleanliness drives; it demands that local communities be given a real (5) in their protection. When people benefit from a healthy wetland through fishing or tourism, they become its most (6) guardians.",
+          "prompt": "Which word fits blank (5)?",
+          "options": [
+            "stake",
+            "stock",
+            "stack",
+            "stalk",
+            "steak"
+          ],
+          "answer": "A",
+          "explanation": "'To have a stake in something' means to have a share or personal interest in it. Communities must have a real stake (interest) in protecting wetlands — the next sentence about benefits confirms this.",
+          "steps": [
+            "Phrase: 'a real ______ in their protection'.",
+            "Idiom: have a stake in = have a share/interest in.",
+            "Stock, stack, stalk and steak only look or sound similar."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-eng-14",
+          "topic": "cloze-test",
+          "passage": "Wetlands are often (1) as useless marshes, fit only to be drained and built upon. In reality, they are among the most productive ecosystems on earth. They act like giant sponges, absorbing excess rainwater and (2) the risk of floods in nearby towns. They also filter out pollutants, (3) the water that finally reaches our rivers is cleaner. Thousands of migratory birds depend on them during the harsh winter months. Despite these services, wetlands across the country have shrunk (4) over the last few decades, as encroachment and garbage dumping have gone largely unchecked. Restoring them requires more than occasional cleanliness drives; it demands that local communities be given a real (5) in their protection. When people benefit from a healthy wetland through fishing or tourism, they become its most (6) guardians.",
+          "prompt": "Which word fits blank (6)?",
+          "options": [
+            "careless",
+            "reluctant",
+            "indifferent",
+            "committed",
+            "temporary"
+          ],
+          "answer": "D",
+          "explanation": "When people benefit from the wetland, they protect it with full heart — they become its most committed (dedicated) guardians.",
+          "steps": [
+            "Cause: people benefit from the wetland.",
+            "Result: they care for it strongly.",
+            "committed = dedicated ✓; the others are negative or do not fit 'guardians'."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-eng-15",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) An university / (B) in the city / (C) has started / (D) a new course in banking.",
+          "options": [
+            "(A) An university",
+            "(B) in the city",
+            "(C) has started",
+            "(D) a new course in banking.",
+            "(E) No error"
+          ],
+          "answer": "A",
+          "explanation": "'University' begins with a 'yu' sound (a consonant sound), so we use 'a', not 'an': 'A university'.",
+          "steps": [
+            "Choose a/an by the first SOUND, not the first letter.",
+            "'University' sounds like 'yoo-ni-versity' → consonant sound.",
+            "So 'a university' → error in (A)."
+          ],
+          "shortcut": "a university, a European, a one-day match; but an hour, an MBA.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-eng-16",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Of the two proposals, / (B) the second one / (C) is the best / (D) in every respect.",
+          "options": [
+            "(A) Of the two proposals,",
+            "(B) the second one",
+            "(C) is the best",
+            "(D) in every respect.",
+            "(E) No error"
+          ],
+          "answer": "C",
+          "explanation": "When we compare only TWO things, we use the comparative form ('better'), not the superlative ('best'). Say 'is the better'.",
+          "steps": [
+            "'Of the two proposals' → comparing two things.",
+            "Two things → comparative (better); three or more → superlative (best).",
+            "'the best' → 'the better' → error in (C)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-17",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The members of the committee / (B) discussed the proposal / (C) in detail but could not / (D) arrive to a decision.",
+          "options": [
+            "(A) The members of the committee",
+            "(B) discussed the proposal",
+            "(C) in detail but could not",
+            "(D) arrive to a decision.",
+            "(E) No error"
+          ],
+          "answer": "D",
+          "explanation": "The correct phrase is 'arrive at a decision'. 'Arrive' takes 'at' (small place/point) or 'in' (country/big city), never 'to'.",
+          "steps": [
+            "Check the preposition after 'arrive'.",
+            "arrive at a decision / arrive at the station / arrive in Delhi.",
+            "'arrive to' is wrong → error in (D)."
+          ],
+          "shortcut": "We 'reach' a decision or 'arrive at' a decision.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-18",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Having finished the audit, / (B) the report was submitted / (C) to the head office / (D) by the team.",
+          "options": [
+            "(A) Having finished the audit,",
+            "(B) the report was submitted",
+            "(C) to the head office",
+            "(D) by the team.",
+            "(E) No error"
+          ],
+          "answer": "B",
+          "explanation": "'Having finished the audit' must describe the subject of the main clause. Here the subject is 'the report', but a report cannot finish an audit. The team did. Correct: 'Having finished the audit, the team submitted the report to the head office.' The problem is in part (B).",
+          "steps": [
+            "Ask: who finished the audit? → the team.",
+            "The subject right after the comma must be that doer.",
+            "Part (B) makes 'the report' the subject → wrong (dangling participle).",
+            "Error in (B)."
+          ],
+          "shortcut": "After an '-ing' opening phrase, the next noun must be the person/thing doing that action.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-eng-19",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Not until the results were declared / (B) did the students / (C) realise how / (D) tough the competition had been.",
+          "options": [
+            "(A) Not until the results were declared",
+            "(B) did the students",
+            "(C) realise how",
+            "(D) tough the competition had been.",
+            "(E) No error"
+          ],
+          "answer": "E",
+          "explanation": "When a sentence starts with 'Not until…', the main clause is inverted: 'did the students realise'. This is correct. 'had been' is also correct because the competition came before the realising. So there is no error.",
+          "steps": [
+            "'Not until' at the start → helping verb comes before the subject.",
+            "'did the students realise' ✓ (did + base verb).",
+            "'had been' for the earlier action ✓.",
+            "No error."
+          ],
+          "shortcut": "Not until / Never / Seldom / Hardly at the start → inverted order (did + subject + verb).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-eng-20",
+          "topic": "fillers",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nThe new branch manager is very ______; she listens patiently to every customer's complaint.",
+          "options": [
+            "arrogant",
+            "rude",
+            "approachable",
+            "impatient",
+            "careless"
+          ],
+          "answer": "C",
+          "explanation": "The second part explains the first: she listens patiently to everyone. A person who is easy to talk to is approachable.",
+          "steps": [
+            "The semicolon (;) means the second part explains the first.",
+            "Listens patiently → easy to talk to → approachable.",
+            "All other options are negative."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-eng-21",
+          "topic": "fillers",
+          "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\nThe minister's ______ remarks about farmers drew sharp criticism, and he was forced to ______ them the next day.",
+          "options": [
+            "kind, repeat",
+            "insensitive, withdraw",
+            "thoughtful, defend",
+            "insensitive, celebrate",
+            "humble, publish"
+          ],
+          "answer": "B",
+          "explanation": "Remarks that draw sharp criticism must be hurtful — insensitive. After criticism, a person is forced to take back (withdraw) the remarks.",
+          "steps": [
+            "'drew sharp criticism' → blank 1 is negative: insensitive.",
+            "'was forced to' → something he did not want: withdraw (take back).",
+            "'insensitive, celebrate' fails at blank 2; the others fail at blank 1."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-22",
+          "topic": "fillers",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nInstead of addressing the real issue, the spokesperson gave a(n) ______ reply that avoided every direct question.",
+          "options": [
+            "candid",
+            "forthright",
+            "emphatic",
+            "succinct",
+            "evasive"
+          ],
+          "answer": "E",
+          "explanation": "A reply that avoids direct questions is 'evasive'. Candid and forthright mean honest and direct — the opposite.",
+          "steps": [
+            "Clue: 'avoided every direct question' and 'Instead of addressing the real issue'.",
+            "Avoiding = evasive.",
+            "candid/forthright = open and direct ✗; emphatic = forceful ✗; succinct = short and clear ✗."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-eng-23",
+          "topic": "fillers",
+          "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\nThe scheme's success was ______ to its simplicity: the forms were short, and the benefits were ______ directly into beneficiaries' bank accounts.",
+          "options": [
+            "attributed, debited",
+            "contributed, credited",
+            "attributed, credited",
+            "distributed, withdrawn",
+            "related, deducted"
+          ],
+          "answer": "C",
+          "explanation": "'Attributed to' means 'said to be caused by' — success caused by simplicity. Money put INTO an account is 'credited'. Debited/withdrawn/deducted mean taking money out.",
+          "steps": [
+            "Blank 1 + 'to its simplicity' → 'attributed to' (caused by). 'Contributed to' cannot be used like this.",
+            "Blank 2: benefits put into accounts → credited.",
+            "Only 'attributed, credited' fits both."
+          ],
+          "shortcut": "Credit = money in; debit = money out.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-eng-24",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Their decline began when government support came to focus heavily on rice and wheat.\n(B) For centuries, millets such as bajra, jowar and ragi were the staple food of millions of Indians.\n(C) Recently, however, nutritionists have drawn attention to their remarkable benefits.\n(D) As these crops became cheaper and more widely available, millets came to be seen as the food of the poor.\n(E) Rich in fibre and minerals, millets also need far less water than rice.\n(F) This makes them an ideal crop for a country facing both lifestyle diseases and water shortages.",
+          "prompt": "Which of the following should be the FIRST sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "B",
+          "explanation": "(B) introduces millets and their long history without any pointing word. Correct order: B → A → D → C → E → F.",
+          "steps": [
+            "(B) introduces millets and their long history; it has no pointing word → first.",
+            "(A) 'Their decline' — 'their' = millets in (B) → B–A.",
+            "(D) 'these crops' = rice and wheat mentioned in (A) → A–D.",
+            "(C) 'Recently, however…' turns from the bad image in (D) to the good news → D–C.",
+            "(E) lists the benefits that (C) talks about → C–E.",
+            "(F) 'This makes them an ideal crop' sums up (E) and concludes → last.",
+            "Correct order: B → A → D → C → E → F."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-eng-25",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Their decline began when government support came to focus heavily on rice and wheat.\n(B) For centuries, millets such as bajra, jowar and ragi were the staple food of millions of Indians.\n(C) Recently, however, nutritionists have drawn attention to their remarkable benefits.\n(D) As these crops became cheaper and more widely available, millets came to be seen as the food of the poor.\n(E) Rich in fibre and minerals, millets also need far less water than rice.\n(F) This makes them an ideal crop for a country facing both lifestyle diseases and water shortages.",
+          "prompt": "Which of the following should be the THIRD sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F"
+          ],
+          "answer": "D",
+          "explanation": "(D) says 'these crops' — the rice and wheat named in (A). So it follows B → A. Correct order: B → A → D → C → E → F.",
+          "steps": [
+            "(B) introduces millets and their long history; it has no pointing word → first.",
+            "(A) 'Their decline' — 'their' = millets in (B) → B–A.",
+            "(D) 'these crops' = rice and wheat mentioned in (A) → A–D.",
+            "(C) 'Recently, however…' turns from the bad image in (D) to the good news → D–C.",
+            "(E) lists the benefits that (C) talks about → C–E.",
+            "(F) 'This makes them an ideal crop' sums up (E) and concludes → last.",
+            "Correct order: B → A → D → C → E → F."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-26",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Their decline began when government support came to focus heavily on rice and wheat.\n(B) For centuries, millets such as bajra, jowar and ragi were the staple food of millions of Indians.\n(C) Recently, however, nutritionists have drawn attention to their remarkable benefits.\n(D) As these crops became cheaper and more widely available, millets came to be seen as the food of the poor.\n(E) Rich in fibre and minerals, millets also need far less water than rice.\n(F) This makes them an ideal crop for a country facing both lifestyle diseases and water shortages.",
+          "prompt": "Which of the following should be the LAST (SIXTH) sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F"
+          ],
+          "answer": "E",
+          "explanation": "(F) 'This makes them an ideal crop…' sums up all the benefits and gives the conclusion. Correct order: B → A → D → C → E → F.",
+          "steps": [
+            "(B) introduces millets and their long history; it has no pointing word → first.",
+            "(A) 'Their decline' — 'their' = millets in (B) → B–A.",
+            "(D) 'these crops' = rice and wheat mentioned in (A) → A–D.",
+            "(C) 'Recently, however…' turns from the bad image in (D) to the good news → D–C.",
+            "(E) lists the benefits that (C) talks about → C–E.",
+            "(F) 'This makes them an ideal crop' sums up (E) and concludes → last.",
+            "Correct order: B → A → D → C → E → F."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-27",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Their decline began when government support came to focus heavily on rice and wheat.\n(B) For centuries, millets such as bajra, jowar and ragi were the staple food of millions of Indians.\n(C) Recently, however, nutritionists have drawn attention to their remarkable benefits.\n(D) As these crops became cheaper and more widely available, millets came to be seen as the food of the poor.\n(E) Rich in fibre and minerals, millets also need far less water than rice.\n(F) This makes them an ideal crop for a country facing both lifestyle diseases and water shortages.",
+          "prompt": "Which of the following pairs of sentences appear one right after the other (in this order) in the rearranged paragraph?",
+          "options": [
+            "C–A",
+            "B–C",
+            "E–D",
+            "D–C",
+            "A–F"
+          ],
+          "answer": "D",
+          "explanation": "(D) ends with millets being seen as 'the food of the poor'; (C) begins 'Recently, however…' and turns to the good news. So D is directly followed by C. Correct order: B → A → D → C → E → F.",
+          "steps": [
+            "(B) introduces millets and their long history; it has no pointing word → first.",
+            "(A) 'Their decline' — 'their' = millets in (B) → B–A.",
+            "(D) 'these crops' = rice and wheat mentioned in (A) → A–D.",
+            "(C) 'Recently, however…' turns from the bad image in (D) to the good news → D–C.",
+            "(E) lists the benefits that (C) talks about → C–E.",
+            "(F) 'This makes them an ideal crop' sums up (E) and concludes → last.",
+            "Correct order: B → A → D → C → E → F."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-eng-28",
+          "topic": "sentence-improvement",
+          "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nHaving worked night shifts for years, she is used TO WORK late hours at the bank.",
+          "options": [
+            "to working",
+            "for working",
+            "to worked",
+            "with work",
+            "No improvement needed"
+          ],
+          "answer": "A",
+          "explanation": "'Be used to' means 'be in the habit of'. Here 'to' is a preposition, so it is followed by the -ing form: 'is used to working'.",
+          "steps": [
+            "Spot the structure: 'is used to' (= is accustomed to).",
+            "In this phrase 'to' is a preposition → verb + ing.",
+            "'to work' → 'to working'."
+          ],
+          "shortcut": "used to + V1 = past habit (I used to work). be/get used to + V-ing = accustomed to (I am used to working).",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-29",
+          "topic": "vocabulary",
+          "prompt": "Choose the option that best expresses the meaning of the idiom: TO CUT CORNERS",
+          "options": [
+            "To take a short path across a field",
+            "To reduce prices for customers",
+            "To divide work equally among people",
+            "To turn sharply while driving",
+            "To do something cheaply or quickly by skipping important steps"
+          ],
+          "answer": "E",
+          "explanation": "'To cut corners' means to save time or money by leaving out necessary steps, usually lowering quality or safety. Example: 'The builder cut corners, so the wall cracked in a year.'",
+          "steps": [
+            "Idioms do not have their literal meaning.",
+            "Think of the example: a builder who cuts corners skips steps to save money.",
+            "So: doing something cheaply/quickly by skipping steps."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-eng-30",
+          "topic": "word-swap",
+          "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nThe CROPS (A) of vegetables ROSE (B) sharply after the heavy FLOODS (C) DESTROYED (D) the PRICES (E).",
+          "options": [
+            "B–D",
+            "A–E",
+            "A–C",
+            "C–E",
+            "No swap required"
+          ],
+          "answer": "B",
+          "explanation": "Prices rise; floods destroy crops. Swap CROPS and PRICES: 'The prices of vegetables rose sharply after the heavy floods destroyed the crops.'",
+          "steps": [
+            "'Crops of vegetables rose' and 'destroyed the prices' make no sense.",
+            "Floods destroy crops; prices rise → swap (A) and (E).",
+            "Check the new sentence — meaningful ✓."
+          ],
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "mock": 3,
+      "questions": [
+        {
+          "id": "m3-eng-01",
+          "topic": "reading-comprehension",
+          "passage": "In many Indian cities, the morning begins with the sound of a water tanker. Families line up with buckets, and those who can afford it pay private suppliers for what was once drawn freely from a well in the courtyard. The crisis is often described as a shortage of rain, but the numbers tell a different story. Several of these cities receive more rainfall each year than places in Europe that never run dry. The problem lies less in how much water falls from the sky than in what happens to it after it lands.\n\nFor most of history, rainwater soaked slowly into the ground through fields, ponds and open soil, replenishing the aquifers beneath. Rapid urbanisation has sealed much of that surface under concrete and asphalt. Rain now rushes into drains and out of the city within hours, carrying away the very resource that residents will later pay to buy. At the same time, borewells have grown deeper every decade, pumping out water that took centuries to accumulate. A city that draws more from its aquifers than the rain can return is, in effect, living on its savings without earning any income.\n\nThe solutions are neither new nor glamorous. Traditional step-wells and village tanks were built precisely to capture monsoon water and let it seep into the earth. Several cities have made rooftop rainwater harvesting compulsory for new buildings, and where the rule is actually enforced, falling water tables have begun to stabilise. Reviving lakes that were filled in for construction, and treating wastewater for reuse in industry and gardening, can further ease the burden.\n\nWhat holds back progress is not a lack of knowledge but a lack of urgency. Water is cheap, or even free, for those connected to municipal pipelines, and cheap things are easily wasted. Meanwhile, the poorest households, who are often left out of the network, pay the highest prices to tankers. Any serious reform must therefore address both conservation and fairness: pricing that discourages waste among heavy users while protecting a basic minimum for every family.\n\nIt is tempting to wait for a good monsoon to wash the problem away. But a single wet year cannot refill aquifers that have been emptied over a generation. The choice before our cities is simple, if uncomfortable: start treating every drop as valuable now, or learn its value later, when there is far less of it left.",
+          "prompt": "Which of the following best expresses the main idea of the passage?",
+          "options": [
+            "City water shortages come mainly from poor management of rainwater and groundwater, and fixing them needs both conservation and fair pricing.",
+            "Indian cities face water shortages mainly because they receive very little rainfall.",
+            "Water tankers should be banned in all Indian cities.",
+            "European cities have solved their water problems through advanced technology.",
+            "Traditional step-wells are of no use in modern cities."
+          ],
+          "answer": "A",
+          "explanation": "The author says the problem is not how much rain falls but what happens to it, and that reform must address both conservation and fairness. That is the main idea.",
+          "steps": [
+            "Paragraph 1: the problem is 'less in how much water falls… than in what happens to it'.",
+            "Paragraphs 2–4: causes, solutions and the need for fair pricing.",
+            "'Very little rainfall' is directly contradicted by the passage.",
+            "Tankers, Europe and step-wells are small details or distortions."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-02",
+          "topic": "reading-comprehension",
+          "passage": "In many Indian cities, the morning begins with the sound of a water tanker. Families line up with buckets, and those who can afford it pay private suppliers for what was once drawn freely from a well in the courtyard. The crisis is often described as a shortage of rain, but the numbers tell a different story. Several of these cities receive more rainfall each year than places in Europe that never run dry. The problem lies less in how much water falls from the sky than in what happens to it after it lands.\n\nFor most of history, rainwater soaked slowly into the ground through fields, ponds and open soil, replenishing the aquifers beneath. Rapid urbanisation has sealed much of that surface under concrete and asphalt. Rain now rushes into drains and out of the city within hours, carrying away the very resource that residents will later pay to buy. At the same time, borewells have grown deeper every decade, pumping out water that took centuries to accumulate. A city that draws more from its aquifers than the rain can return is, in effect, living on its savings without earning any income.\n\nThe solutions are neither new nor glamorous. Traditional step-wells and village tanks were built precisely to capture monsoon water and let it seep into the earth. Several cities have made rooftop rainwater harvesting compulsory for new buildings, and where the rule is actually enforced, falling water tables have begun to stabilise. Reviving lakes that were filled in for construction, and treating wastewater for reuse in industry and gardening, can further ease the burden.\n\nWhat holds back progress is not a lack of knowledge but a lack of urgency. Water is cheap, or even free, for those connected to municipal pipelines, and cheap things are easily wasted. Meanwhile, the poorest households, who are often left out of the network, pay the highest prices to tankers. Any serious reform must therefore address both conservation and fairness: pricing that discourages waste among heavy users while protecting a basic minimum for every family.\n\nIt is tempting to wait for a good monsoon to wash the problem away. But a single wet year cannot refill aquifers that have been emptied over a generation. The choice before our cities is simple, if uncomfortable: start treating every drop as valuable now, or learn its value later, when there is far less of it left.",
+          "prompt": "According to the passage, what happens to rainwater in heavily built-up cities?",
+          "options": [
+            "It is stored in step-wells in every building.",
+            "It is sold to private tanker suppliers.",
+            "It rushes into drains and leaves the city within hours instead of soaking into the ground.",
+            "It soaks slowly into the ground through concrete.",
+            "It is pumped directly into borewells."
+          ],
+          "answer": "C",
+          "explanation": "Paragraph 2 says concrete and asphalt have sealed the ground, so 'Rain now rushes into drains and out of the city within hours'.",
+          "steps": [
+            "Go to paragraph 2.",
+            "Find: 'Rain now rushes into drains and out of the city within hours'.",
+            "'Soaks slowly into the ground' was true in the past, not now — trap."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-eng-03",
+          "topic": "reading-comprehension",
+          "passage": "In many Indian cities, the morning begins with the sound of a water tanker. Families line up with buckets, and those who can afford it pay private suppliers for what was once drawn freely from a well in the courtyard. The crisis is often described as a shortage of rain, but the numbers tell a different story. Several of these cities receive more rainfall each year than places in Europe that never run dry. The problem lies less in how much water falls from the sky than in what happens to it after it lands.\n\nFor most of history, rainwater soaked slowly into the ground through fields, ponds and open soil, replenishing the aquifers beneath. Rapid urbanisation has sealed much of that surface under concrete and asphalt. Rain now rushes into drains and out of the city within hours, carrying away the very resource that residents will later pay to buy. At the same time, borewells have grown deeper every decade, pumping out water that took centuries to accumulate. A city that draws more from its aquifers than the rain can return is, in effect, living on its savings without earning any income.\n\nThe solutions are neither new nor glamorous. Traditional step-wells and village tanks were built precisely to capture monsoon water and let it seep into the earth. Several cities have made rooftop rainwater harvesting compulsory for new buildings, and where the rule is actually enforced, falling water tables have begun to stabilise. Reviving lakes that were filled in for construction, and treating wastewater for reuse in industry and gardening, can further ease the burden.\n\nWhat holds back progress is not a lack of knowledge but a lack of urgency. Water is cheap, or even free, for those connected to municipal pipelines, and cheap things are easily wasted. Meanwhile, the poorest households, who are often left out of the network, pay the highest prices to tankers. Any serious reform must therefore address both conservation and fairness: pricing that discourages waste among heavy users while protecting a basic minimum for every family.\n\nIt is tempting to wait for a good monsoon to wash the problem away. But a single wet year cannot refill aquifers that have been emptied over a generation. The choice before our cities is simple, if uncomfortable: start treating every drop as valuable now, or learn its value later, when there is far less of it left.",
+          "prompt": "What does the author mean by saying that such a city is 'living on its savings without earning any income'?",
+          "options": [
+            "It is using up groundwater collected over a long time faster than rain can replace it.",
+            "It has stopped collecting taxes from its residents.",
+            "Its residents save money because water is supplied free.",
+            "It earns money by selling water to tankers.",
+            "It borrows money from banks to pay for water projects."
+          ],
+          "answer": "A",
+          "explanation": "The aquifer is like a savings account filled over centuries. Pumping out more than the rain puts back is like spending savings without any new income — sooner or later it will run out.",
+          "steps": [
+            "This is a comparison (metaphor), not about real money.",
+            "Savings = groundwater collected over centuries; income = rain that refills it.",
+            "City takes out more than rain returns → savings shrink.",
+            "Options about taxes, tankers and banks take the words literally."
+          ],
+          "shortcut": "For metaphor questions, match each part of the comparison to the real thing in the passage.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-eng-04",
+          "topic": "reading-comprehension",
+          "passage": "In many Indian cities, the morning begins with the sound of a water tanker. Families line up with buckets, and those who can afford it pay private suppliers for what was once drawn freely from a well in the courtyard. The crisis is often described as a shortage of rain, but the numbers tell a different story. Several of these cities receive more rainfall each year than places in Europe that never run dry. The problem lies less in how much water falls from the sky than in what happens to it after it lands.\n\nFor most of history, rainwater soaked slowly into the ground through fields, ponds and open soil, replenishing the aquifers beneath. Rapid urbanisation has sealed much of that surface under concrete and asphalt. Rain now rushes into drains and out of the city within hours, carrying away the very resource that residents will later pay to buy. At the same time, borewells have grown deeper every decade, pumping out water that took centuries to accumulate. A city that draws more from its aquifers than the rain can return is, in effect, living on its savings without earning any income.\n\nThe solutions are neither new nor glamorous. Traditional step-wells and village tanks were built precisely to capture monsoon water and let it seep into the earth. Several cities have made rooftop rainwater harvesting compulsory for new buildings, and where the rule is actually enforced, falling water tables have begun to stabilise. Reviving lakes that were filled in for construction, and treating wastewater for reuse in industry and gardening, can further ease the burden.\n\nWhat holds back progress is not a lack of knowledge but a lack of urgency. Water is cheap, or even free, for those connected to municipal pipelines, and cheap things are easily wasted. Meanwhile, the poorest households, who are often left out of the network, pay the highest prices to tankers. Any serious reform must therefore address both conservation and fairness: pricing that discourages waste among heavy users while protecting a basic minimum for every family.\n\nIt is tempting to wait for a good monsoon to wash the problem away. But a single wet year cannot refill aquifers that have been emptied over a generation. The choice before our cities is simple, if uncomfortable: start treating every drop as valuable now, or learn its value later, when there is far less of it left.",
+          "prompt": "Why does the author mention places in Europe in the first paragraph?",
+          "options": [
+            "To suggest that Indian cities should import water from Europe.",
+            "To praise European cities for their step-wells.",
+            "To show that the water crisis is not simply caused by low rainfall.",
+            "To prove that it rains more in Europe than in India.",
+            "To show that Europe is facing a bigger crisis than India."
+          ],
+          "answer": "C",
+          "explanation": "Some Indian cities get MORE rain than European places that never run dry. This shows that the real problem is how water is managed, not the amount of rain.",
+          "steps": [
+            "Read the sentences around 'Europe'.",
+            "Before: 'often described as a shortage of rain, but the numbers tell a different story'.",
+            "The Europe example supports this → rainfall is not the real problem.",
+            "'It rains more in Europe' is the opposite of what is said."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-eng-05",
+          "topic": "reading-comprehension",
+          "passage": "In many Indian cities, the morning begins with the sound of a water tanker. Families line up with buckets, and those who can afford it pay private suppliers for what was once drawn freely from a well in the courtyard. The crisis is often described as a shortage of rain, but the numbers tell a different story. Several of these cities receive more rainfall each year than places in Europe that never run dry. The problem lies less in how much water falls from the sky than in what happens to it after it lands.\n\nFor most of history, rainwater soaked slowly into the ground through fields, ponds and open soil, replenishing the aquifers beneath. Rapid urbanisation has sealed much of that surface under concrete and asphalt. Rain now rushes into drains and out of the city within hours, carrying away the very resource that residents will later pay to buy. At the same time, borewells have grown deeper every decade, pumping out water that took centuries to accumulate. A city that draws more from its aquifers than the rain can return is, in effect, living on its savings without earning any income.\n\nThe solutions are neither new nor glamorous. Traditional step-wells and village tanks were built precisely to capture monsoon water and let it seep into the earth. Several cities have made rooftop rainwater harvesting compulsory for new buildings, and where the rule is actually enforced, falling water tables have begun to stabilise. Reviving lakes that were filled in for construction, and treating wastewater for reuse in industry and gardening, can further ease the burden.\n\nWhat holds back progress is not a lack of knowledge but a lack of urgency. Water is cheap, or even free, for those connected to municipal pipelines, and cheap things are easily wasted. Meanwhile, the poorest households, who are often left out of the network, pay the highest prices to tankers. Any serious reform must therefore address both conservation and fairness: pricing that discourages waste among heavy users while protecting a basic minimum for every family.\n\nIt is tempting to wait for a good monsoon to wash the problem away. But a single wet year cannot refill aquifers that have been emptied over a generation. The choice before our cities is simple, if uncomfortable: start treating every drop as valuable now, or learn its value later, when there is far less of it left.",
+          "prompt": "The tone of the author in the passage is best described as:",
+          "options": [
+            "concerned but constructive",
+            "indifferent and detached",
+            "light-hearted and humorous",
+            "hopeless and despairing",
+            "admiring and celebratory"
+          ],
+          "answer": "A",
+          "explanation": "The author is worried about the crisis ('lack of urgency', 'far less of it left') but also offers clear solutions. So the tone is concerned but constructive.",
+          "steps": [
+            "Is the author worried? Yes → concerned.",
+            "Does the author give solutions? Yes (rainwater harvesting, lakes, pricing) → constructive.",
+            "'Hopeless' is wrong because solutions are given."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-06",
+          "topic": "reading-comprehension",
+          "passage": "In many Indian cities, the morning begins with the sound of a water tanker. Families line up with buckets, and those who can afford it pay private suppliers for what was once drawn freely from a well in the courtyard. The crisis is often described as a shortage of rain, but the numbers tell a different story. Several of these cities receive more rainfall each year than places in Europe that never run dry. The problem lies less in how much water falls from the sky than in what happens to it after it lands.\n\nFor most of history, rainwater soaked slowly into the ground through fields, ponds and open soil, replenishing the aquifers beneath. Rapid urbanisation has sealed much of that surface under concrete and asphalt. Rain now rushes into drains and out of the city within hours, carrying away the very resource that residents will later pay to buy. At the same time, borewells have grown deeper every decade, pumping out water that took centuries to accumulate. A city that draws more from its aquifers than the rain can return is, in effect, living on its savings without earning any income.\n\nThe solutions are neither new nor glamorous. Traditional step-wells and village tanks were built precisely to capture monsoon water and let it seep into the earth. Several cities have made rooftop rainwater harvesting compulsory for new buildings, and where the rule is actually enforced, falling water tables have begun to stabilise. Reviving lakes that were filled in for construction, and treating wastewater for reuse in industry and gardening, can further ease the burden.\n\nWhat holds back progress is not a lack of knowledge but a lack of urgency. Water is cheap, or even free, for those connected to municipal pipelines, and cheap things are easily wasted. Meanwhile, the poorest households, who are often left out of the network, pay the highest prices to tankers. Any serious reform must therefore address both conservation and fairness: pricing that discourages waste among heavy users while protecting a basic minimum for every family.\n\nIt is tempting to wait for a good monsoon to wash the problem away. But a single wet year cannot refill aquifers that have been emptied over a generation. The choice before our cities is simple, if uncomfortable: start treating every drop as valuable now, or learn its value later, when there is far less of it left.",
+          "prompt": "Which word is closest in meaning to 'replenishing' as used in the passage ('replenishing the aquifers beneath')?",
+          "options": [
+            "draining",
+            "polluting",
+            "measuring",
+            "freezing",
+            "refilling"
+          ],
+          "answer": "E",
+          "explanation": "Rainwater soaking into the ground fills up the underground water again. Replenish = fill again = refill.",
+          "steps": [
+            "Rain soaks into the ground → the underground store gets filled.",
+            "Replenishing = filling again.",
+            "'Draining' is the opposite."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-eng-07",
+          "topic": "reading-comprehension",
+          "passage": "In many Indian cities, the morning begins with the sound of a water tanker. Families line up with buckets, and those who can afford it pay private suppliers for what was once drawn freely from a well in the courtyard. The crisis is often described as a shortage of rain, but the numbers tell a different story. Several of these cities receive more rainfall each year than places in Europe that never run dry. The problem lies less in how much water falls from the sky than in what happens to it after it lands.\n\nFor most of history, rainwater soaked slowly into the ground through fields, ponds and open soil, replenishing the aquifers beneath. Rapid urbanisation has sealed much of that surface under concrete and asphalt. Rain now rushes into drains and out of the city within hours, carrying away the very resource that residents will later pay to buy. At the same time, borewells have grown deeper every decade, pumping out water that took centuries to accumulate. A city that draws more from its aquifers than the rain can return is, in effect, living on its savings without earning any income.\n\nThe solutions are neither new nor glamorous. Traditional step-wells and village tanks were built precisely to capture monsoon water and let it seep into the earth. Several cities have made rooftop rainwater harvesting compulsory for new buildings, and where the rule is actually enforced, falling water tables have begun to stabilise. Reviving lakes that were filled in for construction, and treating wastewater for reuse in industry and gardening, can further ease the burden.\n\nWhat holds back progress is not a lack of knowledge but a lack of urgency. Water is cheap, or even free, for those connected to municipal pipelines, and cheap things are easily wasted. Meanwhile, the poorest households, who are often left out of the network, pay the highest prices to tankers. Any serious reform must therefore address both conservation and fairness: pricing that discourages waste among heavy users while protecting a basic minimum for every family.\n\nIt is tempting to wait for a good monsoon to wash the problem away. But a single wet year cannot refill aquifers that have been emptied over a generation. The choice before our cities is simple, if uncomfortable: start treating every drop as valuable now, or learn its value later, when there is far less of it left.",
+          "prompt": "Which word or phrase is closest in meaning to 'glamorous' as used in the passage ('The solutions are neither new nor glamorous')?",
+          "options": [
+            "costly",
+            "attractive and exciting",
+            "effective",
+            "old-fashioned",
+            "complicated"
+          ],
+          "answer": "B",
+          "explanation": "The author means the solutions (step-wells, tanks, rooftop harvesting) are simple and ordinary — not exciting or eye-catching. Glamorous = attractive and exciting.",
+          "steps": [
+            "'Neither new nor glamorous' — the solutions are old and plain.",
+            "Glamorous = attractive, exciting, eye-catching.",
+            "'Effective' is a trap — the author does think they work, but that is not the meaning of the word."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-08",
+          "topic": "reading-comprehension",
+          "passage": "In many Indian cities, the morning begins with the sound of a water tanker. Families line up with buckets, and those who can afford it pay private suppliers for what was once drawn freely from a well in the courtyard. The crisis is often described as a shortage of rain, but the numbers tell a different story. Several of these cities receive more rainfall each year than places in Europe that never run dry. The problem lies less in how much water falls from the sky than in what happens to it after it lands.\n\nFor most of history, rainwater soaked slowly into the ground through fields, ponds and open soil, replenishing the aquifers beneath. Rapid urbanisation has sealed much of that surface under concrete and asphalt. Rain now rushes into drains and out of the city within hours, carrying away the very resource that residents will later pay to buy. At the same time, borewells have grown deeper every decade, pumping out water that took centuries to accumulate. A city that draws more from its aquifers than the rain can return is, in effect, living on its savings without earning any income.\n\nThe solutions are neither new nor glamorous. Traditional step-wells and village tanks were built precisely to capture monsoon water and let it seep into the earth. Several cities have made rooftop rainwater harvesting compulsory for new buildings, and where the rule is actually enforced, falling water tables have begun to stabilise. Reviving lakes that were filled in for construction, and treating wastewater for reuse in industry and gardening, can further ease the burden.\n\nWhat holds back progress is not a lack of knowledge but a lack of urgency. Water is cheap, or even free, for those connected to municipal pipelines, and cheap things are easily wasted. Meanwhile, the poorest households, who are often left out of the network, pay the highest prices to tankers. Any serious reform must therefore address both conservation and fairness: pricing that discourages waste among heavy users while protecting a basic minimum for every family.\n\nIt is tempting to wait for a good monsoon to wash the problem away. But a single wet year cannot refill aquifers that have been emptied over a generation. The choice before our cities is simple, if uncomfortable: start treating every drop as valuable now, or learn its value later, when there is far less of it left.",
+          "prompt": "Which of the following is NOT suggested in the passage as a way to ease the water crisis?",
+          "options": [
+            "Building large dams to bring water from distant rivers",
+            "Making rooftop rainwater harvesting compulsory",
+            "Reviving lakes that were filled in for construction",
+            "Treating wastewater for reuse in industry and gardening",
+            "Pricing that discourages waste among heavy users"
+          ],
+          "answer": "A",
+          "explanation": "Rooftop harvesting, reviving lakes, treating wastewater and fair pricing are all suggested. Large dams are never mentioned.",
+          "steps": [
+            "Tick each option in paragraphs 3 and 4.",
+            "Rooftop harvesting ✓, reviving lakes ✓, wastewater ✓, pricing ✓.",
+            "Dams — not mentioned → answer."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-09",
+          "topic": "cloze-test",
+          "passage": "Micro and small enterprises employ more people than almost any other sector of the economy, yet many of them struggle to (1) a loan from a bank. The main reason is not a lack of business but a lack of records. A tailor or a tea-stall owner may earn a steady income, but without audited accounts or property to offer as (2), the bank sees only risk. As a result, such entrepreneurs often turn to informal lenders who charge (3) rates of interest. Digital payments are slowly changing this picture. Every sale paid online leaves a trail, (4) lenders can now use to judge whether a borrower is likely to repay. Some banks have also (5) the documentation required for small loans, cutting the waiting time from weeks to days. If these efforts continue, the gap between small businesses and formal credit could narrow (6).",
+          "prompt": "Which word fits blank (1)?",
+          "options": [
+            "offer",
+            "reject",
+            "forgive",
+            "cancel",
+            "obtain"
+          ],
+          "answer": "E",
+          "explanation": "The passage is about small businesses finding it hard to GET bank loans. Obtain = get.",
+          "steps": [
+            "Next sentences: banks see 'only risk', so these owners turn to informal lenders.",
+            "So they find it hard to get loans → obtain.",
+            "Offer, reject, forgive, cancel are things a bank does, not a borrower."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-eng-10",
+          "topic": "cloze-test",
+          "passage": "Micro and small enterprises employ more people than almost any other sector of the economy, yet many of them struggle to (1) a loan from a bank. The main reason is not a lack of business but a lack of records. A tailor or a tea-stall owner may earn a steady income, but without audited accounts or property to offer as (2), the bank sees only risk. As a result, such entrepreneurs often turn to informal lenders who charge (3) rates of interest. Digital payments are slowly changing this picture. Every sale paid online leaves a trail, (4) lenders can now use to judge whether a borrower is likely to repay. Some banks have also (5) the documentation required for small loans, cutting the waiting time from weeks to days. If these efforts continue, the gap between small businesses and formal credit could narrow (6).",
+          "prompt": "Which word fits blank (2)?",
+          "options": [
+            "collision",
+            "collateral",
+            "colleague",
+            "collection",
+            "column"
+          ],
+          "answer": "B",
+          "explanation": "Property given to a bank as security for a loan is called 'collateral'. If the borrower does not repay, the bank can take it.",
+          "steps": [
+            "Phrase: 'property to offer as ______' to a bank.",
+            "Security for a loan = collateral.",
+            "The other words only look similar (collision = crash, colleague = co-worker)."
+          ],
+          "shortcut": "Banking word: collateral = security given against a loan.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-eng-11",
+          "topic": "cloze-test",
+          "passage": "Micro and small enterprises employ more people than almost any other sector of the economy, yet many of them struggle to (1) a loan from a bank. The main reason is not a lack of business but a lack of records. A tailor or a tea-stall owner may earn a steady income, but without audited accounts or property to offer as (2), the bank sees only risk. As a result, such entrepreneurs often turn to informal lenders who charge (3) rates of interest. Digital payments are slowly changing this picture. Every sale paid online leaves a trail, (4) lenders can now use to judge whether a borrower is likely to repay. Some banks have also (5) the documentation required for small loans, cutting the waiting time from weeks to days. If these efforts continue, the gap between small businesses and formal credit could narrow (6).",
+          "prompt": "Which word fits blank (3)?",
+          "options": [
+            "nominal",
+            "modest",
+            "exorbitant",
+            "negligible",
+            "reasonable"
+          ],
+          "answer": "C",
+          "explanation": "Turning to informal lenders is shown as a bad result ('As a result'). Moneylenders charge very high (exorbitant) interest. All other options mean low or fair.",
+          "steps": [
+            "'As a result' of being refused by banks → a forced, bad choice.",
+            "Informal lenders are known for very high interest.",
+            "exorbitant = far too high ✓; nominal/modest/negligible/reasonable = low or fair ✗."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-12",
+          "topic": "cloze-test",
+          "passage": "Micro and small enterprises employ more people than almost any other sector of the economy, yet many of them struggle to (1) a loan from a bank. The main reason is not a lack of business but a lack of records. A tailor or a tea-stall owner may earn a steady income, but without audited accounts or property to offer as (2), the bank sees only risk. As a result, such entrepreneurs often turn to informal lenders who charge (3) rates of interest. Digital payments are slowly changing this picture. Every sale paid online leaves a trail, (4) lenders can now use to judge whether a borrower is likely to repay. Some banks have also (5) the documentation required for small loans, cutting the waiting time from weeks to days. If these efforts continue, the gap between small businesses and formal credit could narrow (6).",
+          "prompt": "Which word fits blank (4)?",
+          "options": [
+            "who",
+            "which",
+            "where",
+            "what",
+            "whose"
+          ],
+          "answer": "B",
+          "explanation": "The blank refers back to 'a trail' (a thing) and is the object of 'use'. For things, we use 'which': 'a trail, which lenders can now use'.",
+          "steps": [
+            "The word refers to 'a trail' → a thing.",
+            "Things → which; people → who.",
+            "'what' cannot follow a noun like this; 'where' is for places; 'whose' shows possession."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-13",
+          "topic": "cloze-test",
+          "passage": "Micro and small enterprises employ more people than almost any other sector of the economy, yet many of them struggle to (1) a loan from a bank. The main reason is not a lack of business but a lack of records. A tailor or a tea-stall owner may earn a steady income, but without audited accounts or property to offer as (2), the bank sees only risk. As a result, such entrepreneurs often turn to informal lenders who charge (3) rates of interest. Digital payments are slowly changing this picture. Every sale paid online leaves a trail, (4) lenders can now use to judge whether a borrower is likely to repay. Some banks have also (5) the documentation required for small loans, cutting the waiting time from weeks to days. If these efforts continue, the gap between small businesses and formal credit could narrow (6).",
+          "prompt": "Which word fits blank (5)?",
+          "options": [
+            "complicated",
+            "multiplied",
+            "magnified",
+            "simplified",
+            "intensified"
+          ],
+          "answer": "D",
+          "explanation": "Waiting time went down from weeks to days, so the paperwork must have been made easier — simplified.",
+          "steps": [
+            "Result: 'cutting the waiting time from weeks to days'.",
+            "So the documents were made easier → simplified.",
+            "The other words mean making something bigger or harder."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-eng-14",
+          "topic": "cloze-test",
+          "passage": "Micro and small enterprises employ more people than almost any other sector of the economy, yet many of them struggle to (1) a loan from a bank. The main reason is not a lack of business but a lack of records. A tailor or a tea-stall owner may earn a steady income, but without audited accounts or property to offer as (2), the bank sees only risk. As a result, such entrepreneurs often turn to informal lenders who charge (3) rates of interest. Digital payments are slowly changing this picture. Every sale paid online leaves a trail, (4) lenders can now use to judge whether a borrower is likely to repay. Some banks have also (5) the documentation required for small loans, cutting the waiting time from weeks to days. If these efforts continue, the gap between small businesses and formal credit could narrow (6).",
+          "prompt": "Which word fits blank (6)?",
+          "options": [
+            "considerable",
+            "consider",
+            "considerate",
+            "considering",
+            "considerably"
+          ],
+          "answer": "E",
+          "explanation": "The blank describes the verb 'narrow' (how much the gap narrows). A verb is described by an adverb: 'narrow considerably' (= a lot).",
+          "steps": [
+            "The word describes the verb 'narrow'.",
+            "Verb → adverb (-ly) → considerably.",
+            "considerable = adjective; considerate = kind (a different word)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-15",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The children / (B) were playing / (C) in the park / (D) when it begun to rain.",
+          "options": [
+            "(A) The children",
+            "(B) were playing",
+            "(C) in the park",
+            "(D) when it begun to rain.",
+            "(E) No error"
+          ],
+          "answer": "D",
+          "explanation": "The past tense of 'begin' is 'began'; 'begun' is the past participle and needs 'has/have/had'. Say 'when it began to rain'.",
+          "steps": [
+            "Verb forms: begin – began – begun.",
+            "There is no helping verb before it → use simple past 'began'.",
+            "'begun' → 'began' → error in (D)."
+          ],
+          "shortcut": "V3 (begun, gone, written) always needs has/have/had or is/was.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-eng-16",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The scheme is meant / (B) for those farmers / (C) whom the officials believe / (D) are most in need.",
+          "options": [
+            "(A) The scheme is meant",
+            "(B) for those farmers",
+            "(C) whom the officials believe",
+            "(D) are most in need.",
+            "(E) No error"
+          ],
+          "answer": "C",
+          "explanation": "Remove the inserted words 'the officials believe': '…farmers who are most in need'. The word is the subject of 'are', so it must be 'who', not 'whom'.",
+          "steps": [
+            "Cover the extra words 'the officials believe'.",
+            "Remaining: 'farmers ___ are most in need'.",
+            "The blank is the subject of 'are' → 'who' (subject form).",
+            "'whom' → 'who' → error in (C)."
+          ],
+          "shortcut": "Who = he/she/they (subject); whom = him/her/them (object).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-eng-17",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Hardly anyone raised / (B) no objection / (C) to the proposal / (D) at the meeting.",
+          "options": [
+            "(A) Hardly anyone raised",
+            "(B) no objection",
+            "(C) to the proposal",
+            "(D) at the meeting.",
+            "(E) No error"
+          ],
+          "answer": "B",
+          "explanation": "'Hardly' is already a negative word. Adding 'no' makes a double negative. It should be 'raised any objection'.",
+          "steps": [
+            "'Hardly' = almost not → negative.",
+            "Do not use two negatives together.",
+            "'no objection' → 'any objection' → error in (B)."
+          ],
+          "shortcut": "hardly/scarcely/barely + any (not 'no').",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-18",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The cost of living / (B) in big cities / (C) is much higher / (D) than small towns.",
+          "options": [
+            "(A) The cost of living",
+            "(B) in big cities",
+            "(C) is much higher",
+            "(D) than small towns.",
+            "(E) No error"
+          ],
+          "answer": "D",
+          "explanation": "We must compare like with like: the cost of living in big cities with the cost of living IN small towns, not with the towns themselves. Correct: 'than in small towns' (or 'than that in small towns').",
+          "steps": [
+            "What is being compared? The cost of living (in cities).",
+            "It must be compared with the cost of living (in towns), not with 'small towns'.",
+            "Add 'in' / 'that in' → error in (D)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-19",
+          "topic": "error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The jury / (B) were divided / (C) in their opinions / (D) about the verdict.",
+          "options": [
+            "(A) The jury",
+            "(B) were divided",
+            "(C) in their opinions",
+            "(D) about the verdict.",
+            "(E) No error"
+          ],
+          "answer": "E",
+          "explanation": "A collective noun like 'jury' takes a plural verb when its members act separately or disagree. Here the members are 'divided in their opinions', so 'were' and 'their' are correct. No error.",
+          "steps": [
+            "'Jury' is a collective noun.",
+            "Acting as one unit → singular (The jury has given its verdict).",
+            "Members differing among themselves → plural (The jury were divided in their opinions).",
+            "Here they are divided → plural is correct → No error."
+          ],
+          "shortcut": "Collective noun: one unit → singular; members disagreeing → plural.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-eng-20",
+          "topic": "fillers",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nAsif was ______ for his excellent work during the audit and was soon promoted to branch manager.",
+          "options": [
+            "punished",
+            "scolded",
+            "praised",
+            "suspended",
+            "fined"
+          ],
+          "answer": "C",
+          "explanation": "Excellent work and a promotion go together with something positive. He was praised. All the other words are punishments.",
+          "steps": [
+            "Clues: 'excellent work' and 'promoted' → positive.",
+            "praised ✓; punished/scolded/suspended/fined are negative ✗."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-eng-21",
+          "topic": "fillers",
+          "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\nThe road was ______ by the landslide, so travellers had to ______ a longer route through the hills.",
+          "options": [
+            "blocked, take",
+            "cleared, take",
+            "blocked, avoid",
+            "widened, follow",
+            "opened, skip"
+          ],
+          "answer": "A",
+          "explanation": "A landslide blocks a road. Because of that ('so'), travellers had to take a longer route.",
+          "steps": [
+            "Landslide → road blocked (negative).",
+            "'so' → result: they had to use another road → take a longer route.",
+            "'blocked, avoid' fails: they cannot 'have to avoid' the route they must use."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-22",
+          "topic": "fillers",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nThough the two economists disagreed on almost everything, their debate remained ______, with neither side resorting to personal attacks.",
+          "options": [
+            "acrimonious",
+            "hostile",
+            "vitriolic",
+            "civil",
+            "chaotic"
+          ],
+          "answer": "D",
+          "explanation": "'Though they disagreed' + 'neither side resorting to personal attacks' → the debate stayed polite. Civil = polite and respectful. The other words mean bitter or angry.",
+          "steps": [
+            "'Though' → contrast: they disagreed, but the debate was still polite.",
+            "'No personal attacks' confirms politeness.",
+            "civil ✓; acrimonious/vitriolic/hostile = bitter, angry ✗; chaotic = disorderly ✗."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-eng-23",
+          "topic": "fillers",
+          "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\nThe speaker's ______ arguments ______ even the sceptics in the audience.",
+          "options": [
+            "weak, convinced",
+            "compelling, convinced",
+            "compelling, bored",
+            "confusing, persuaded",
+            "feeble, impressed"
+          ],
+          "answer": "B",
+          "explanation": "'Even the sceptics' (people who doubt) were won over — so the arguments were strong (compelling) and they convinced them.",
+          "steps": [
+            "'even the sceptics' → something surprising and positive happened.",
+            "Strong arguments → convince doubters.",
+            "Weak/confusing/feeble arguments cannot convince or impress sceptics; 'compelling, bored' does not match."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-24",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) The reason lies in the power of compounding, under which interest is earned not only on the original amount but also on the interest already added.\n(B) Over twenty or thirty years, this snowball effect can turn modest monthly savings into a surprisingly large sum.\n(C) Most young people believe that saving can wait until they earn a bigger salary.\n(D) The lesson is clear: when it comes to saving, starting early matters more than starting big.\n(E) Yet financial planners point out that a small amount saved early often grows larger than a big amount saved late.",
+          "prompt": "Which of the following should be the SECOND sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "E",
+          "explanation": "(C) states the common belief; (E) 'Yet financial planners point out…' answers it. So (E) is second. Correct order: C → E → A → B → D.",
+          "steps": [
+            "(C) states a common belief and has no linking word pointing back → first.",
+            "(E) 'Yet financial planners point out…' contradicts that belief → C–E.",
+            "(A) 'The reason lies in…' explains the surprising claim in (E) → E–A.",
+            "(B) 'this snowball effect' refers to compounding in (A) → A–B.",
+            "(D) 'The lesson is clear' draws the conclusion → last.",
+            "Correct order: C → E → A → B → D."
+          ],
+          "shortcut": "'Yet' / 'However' usually comes right after the idea it contradicts.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-25",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) The reason lies in the power of compounding, under which interest is earned not only on the original amount but also on the interest already added.\n(B) Over twenty or thirty years, this snowball effect can turn modest monthly savings into a surprisingly large sum.\n(C) Most young people believe that saving can wait until they earn a bigger salary.\n(D) The lesson is clear: when it comes to saving, starting early matters more than starting big.\n(E) Yet financial planners point out that a small amount saved early often grows larger than a big amount saved late.",
+          "prompt": "Which of the following should be the FOURTH sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "B",
+          "explanation": "(B) mentions 'this snowball effect', which refers to compounding explained in (A). So (B) comes right after (A), in fourth place. Correct order: C → E → A → B → D.",
+          "steps": [
+            "(C) states a common belief and has no linking word pointing back → first.",
+            "(E) 'Yet financial planners point out…' contradicts that belief → C–E.",
+            "(A) 'The reason lies in…' explains the surprising claim in (E) → E–A.",
+            "(B) 'this snowball effect' refers to compounding in (A) → A–B.",
+            "(D) 'The lesson is clear' draws the conclusion → last.",
+            "Correct order: C → E → A → B → D."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-26",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) The reason lies in the power of compounding, under which interest is earned not only on the original amount but also on the interest already added.\n(B) Over twenty or thirty years, this snowball effect can turn modest monthly savings into a surprisingly large sum.\n(C) Most young people believe that saving can wait until they earn a bigger salary.\n(D) The lesson is clear: when it comes to saving, starting early matters more than starting big.\n(E) Yet financial planners point out that a small amount saved early often grows larger than a big amount saved late.",
+          "prompt": "Which of the following should be the LAST sentence after rearrangement?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "D",
+          "explanation": "(D) 'The lesson is clear…' sums up the whole paragraph, so it comes last. Correct order: C → E → A → B → D.",
+          "steps": [
+            "(C) states a common belief and has no linking word pointing back → first.",
+            "(E) 'Yet financial planners point out…' contradicts that belief → C–E.",
+            "(A) 'The reason lies in…' explains the surprising claim in (E) → E–A.",
+            "(B) 'this snowball effect' refers to compounding in (A) → A–B.",
+            "(D) 'The lesson is clear' draws the conclusion → last.",
+            "Correct order: C → E → A → B → D."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-eng-27",
+          "topic": "para-jumbles",
+          "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) The reason lies in the power of compounding, under which interest is earned not only on the original amount but also on the interest already added.\n(B) Over twenty or thirty years, this snowball effect can turn modest monthly savings into a surprisingly large sum.\n(C) Most young people believe that saving can wait until they earn a bigger salary.\n(D) The lesson is clear: when it comes to saving, starting early matters more than starting big.\n(E) Yet financial planners point out that a small amount saved early often grows larger than a big amount saved late.",
+          "prompt": "Which of the following is the correct sequence of the sentences?",
+          "options": [
+            "CAEBD",
+            "ECABD",
+            "CEABD",
+            "CEBAD",
+            "CEADB"
+          ],
+          "answer": "C",
+          "explanation": "Correct order: C → E → A → B → D. Belief (C) → contradiction (E) → reason (A) → result over time (B) → lesson (D).",
+          "steps": [
+            "(C) states a common belief and has no linking word pointing back → first.",
+            "(E) 'Yet financial planners point out…' contradicts that belief → C–E.",
+            "(A) 'The reason lies in…' explains the surprising claim in (E) → E–A.",
+            "(B) 'this snowball effect' refers to compounding in (A) → A–B.",
+            "(D) 'The lesson is clear' draws the conclusion → last.",
+            "Correct order: C → E → A → B → D."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-28",
+          "topic": "sentence-improvement",
+          "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nThe reason he failed the interview WAS BECAUSE he had not prepared at all.",
+          "options": [
+            "was that",
+            "is because of",
+            "was due to that",
+            "being that",
+            "No improvement needed"
+          ],
+          "answer": "A",
+          "explanation": "'The reason … was because' repeats the same idea twice ('reason' and 'because' both give cause). The correct form is 'The reason … was that…'.",
+          "steps": [
+            "'Reason' already means 'cause'.",
+            "'because' also means 'cause' → repetition (redundancy).",
+            "Correct pattern: The reason (why) … is/was that …",
+            "Answer: 'was that'."
+          ],
+          "shortcut": "Say 'The reason is that…', never 'The reason is because…'.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-eng-29",
+          "topic": "misspelt-words",
+          "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nThe SEMINAR (A) on financial LITERACY (B) was attended by a large AUDIENCE (C) of young ENTREPRENUERS (D).",
+          "options": [
+            "seminar",
+            "literacy",
+            "audience",
+            "entreprenuers",
+            "All correct"
+          ],
+          "answer": "D",
+          "explanation": "The correct spelling is 'entrepreneurs' — it ends in '-eurs' (e-n-t-r-e-p-r-e-n-e-u-r-s).",
+          "steps": [
+            "Check each word.",
+            "seminar ✓, literacy ✓, audience ✓.",
+            "'entreprenuers' ✗ → correct: entrepreneurs (…neurs)."
+          ],
+          "shortcut": "Break it: entre-pre-neur. The ending is '-neur', like 'amateur'.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-eng-30",
+          "topic": "vocabulary",
+          "prompt": "Choose the word most OPPOSITE in meaning to: LOQUACIOUS",
+          "options": [
+            "Talkative",
+            "Garrulous",
+            "Cheerful",
+            "Chatty",
+            "Reticent"
+          ],
+          "answer": "E",
+          "explanation": "Loquacious means very talkative. Its opposite is 'reticent' — one who does not speak much or share feelings easily. Talkative, garrulous and chatty are synonyms (traps).",
+          "steps": [
+            "Loquacious = talks a lot ('loqu' = speak, as in eloquent).",
+            "Opposite = quiet, reserved = reticent.",
+            "Talkative, garrulous, chatty are SIMILAR words — traps in an OPPOSITE question."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

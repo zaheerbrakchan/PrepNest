@@ -1,0 +1,2730 @@
+{
+  "subject": {
+    "slug": "lsb-awareness",
+    "name": "General Awareness",
+    "description": "Ladakh, Indian history, geography, polity, economy, science and static GK — checked facts only.",
+    "icon": "landmark",
+    "color": "sky",
+    "position": 22,
+    "track": "ladakh"
+  },
+  "topics": [
+    {
+      "slug": "lsb-ladakh-history",
+      "title": "Ladakh: History",
+      "tagline": "From the early kingdom and the Namgyal kings to the Dogras, the border wars and Union Territory status.",
+      "position": 1,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Ladakh history is the story of your own land: who ruled it, which treaties shaped it, which wars were fought on its passes and how it became a Union Territory. The Ladakh SSB Paper-I usually asks about 2 questions on it in the General Awareness section.",
+          "Think of it as five chapters. (1) An early kingdom set up around the 10th century, after the old Tibetan Empire broke up. (2) The Namgyal kings, from about the 15th century, who built Leh Palace and signed the Treaty of Tingmosgang (1684) with Tibet. (3) The Dogra period, starting with Zorawar Singh's campaign in 1834. (4) Wars after 1947 — 1947–48, 1962, Siachen (1984) and Kargil (1999). (5) The road to Union Territory status on 31 October 2019.",
+          "Questions are mostly direct: a name, a year, a treaty or an operation. If you learn the time-line in order, you can also answer 'arrange in order' and 'which pair is correct' questions.",
+          "Learn only the firm facts given here. Some old dates (for example the exact founding year of some monasteries) differ from book to book, and exam setters avoid them too."
+        ],
+        "real_life": "Think of your family's history told by a grandparent: first the old house (early kingdom), then the famous ancestor who built the big house (Sengge Namgyal and Leh Palace), then the time outsiders took over the land (the Dogras), then the hard years of fighting (the wars), and finally the family getting its own separate home (Union Territory in 2019). If you remember the story in order, every date has a place to sit.",
+        "key_concepts": [
+          {
+            "title": "Early kingdom (Maryul)",
+            "body": "After the Tibetan Empire broke up in the 9th century, a member of the old Tibetan royal line, Nyima-gon, set up rule in western Tibet. Around the 10th century his son Lhachen Palgyigon received Maryul — the early Ladakh kingdom. This first line of kings ruled for centuries.",
+            "example": "'Maryul' is an old name for the Ladakh kingdom.",
+            "diagram": {
+              "type": "timeline",
+              "title": "Early Ladakh kingdom",
+              "events": [
+                {
+                  "when": "9th century",
+                  "label": "Tibetan Empire breaks up; Nyima-gon sets up rule in western Tibet"
+                },
+                {
+                  "when": "c. 10th century",
+                  "label": "His son Lhachen Palgyigon receives Maryul, the early Ladakh kingdom"
+                },
+                {
+                  "when": "c. 1460",
+                  "label": "Namgyal dynasty begins"
+                }
+              ]
+            }
+          },
+          {
+            "title": "The Namgyal dynasty",
+            "body": "The Namgyal ('victorious') dynasty began around the 15th century (traditionally c. 1460) and ruled until the Dogra conquest in the 19th century. Its most famous king, Sengge Namgyal (17th century), completed Leh Palace and moved the royal court from Shey to Leh. He also invited the lama Stagtsang Raspa, who founded Hemis Monastery.",
+            "example": "Leh Palace — started by Tsewang Namgyal, completed by Sengge Namgyal.",
+            "diagram": {
+              "type": "timeline",
+              "title": "The Namgyal dynasty",
+              "events": [
+                {
+                  "when": "c. 1460",
+                  "label": "Namgyal ('victorious') dynasty begins"
+                },
+                {
+                  "when": "17th century",
+                  "label": "Sengge Namgyal completes Leh Palace and moves the court from Shey to Leh"
+                },
+                {
+                  "when": "1684",
+                  "label": "Treaty of Tingmosgang with Tibet"
+                },
+                {
+                  "when": "1834",
+                  "label": "Dogra conquest begins; Namgyal kings lose power, royal family moves to Stok"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Treaty of Tingmosgang (1684)",
+            "body": "Between 1679 and 1684 Ladakh fought the Tibet–Ladakh–Mughal war. It ended with the Treaty of Tingmosgang (1684) between Ladakh and Tibet. The treaty fixed the Ladakh–Tibet border and set trade terms, including the pashmina wool trade.",
+            "example": "Tingmosgang = 1684 = Ladakh + Tibet.",
+            "diagram": {
+              "type": "timeline",
+              "title": "Tibet–Ladakh–Mughal war",
+              "events": [
+                {
+                  "when": "1679",
+                  "label": "Tibet–Ladakh–Mughal war begins"
+                },
+                {
+                  "when": "1684",
+                  "label": "Treaty of Tingmosgang (Ladakh + Tibet): border fixed, trade terms incl. pashmina"
+                }
+              ]
+            }
+          },
+          {
+            "title": "The Dogra period",
+            "body": "In 1834 Zorawar Singh, general of the Dogra ruler Gulab Singh of Jammu, began the conquest of Ladakh. The Namgyal kings lost power and the royal family moved to Stok Palace. Zorawar Singh then pushed into western Tibet, which led to the Dogra–Tibetan war (1841–42) and the Treaty of Chushul (1842). After the Treaty of Amritsar (1846), Ladakh became part of Gulab Singh's princely state of Jammu and Kashmir.",
+            "example": "1834 Zorawar Singh → 1842 Treaty of Chushul → 1846 Treaty of Amritsar.",
+            "diagram": {
+              "type": "timeline",
+              "title": "The Dogra period",
+              "events": [
+                {
+                  "when": "1834",
+                  "label": "Zorawar Singh, Gulab Singh's general, begins the conquest of Ladakh"
+                },
+                {
+                  "when": "1841–42",
+                  "label": "Dogra–Tibetan war in western Tibet"
+                },
+                {
+                  "when": "1842",
+                  "label": "Treaty of Chushul ends the war"
+                },
+                {
+                  "when": "1846",
+                  "label": "Treaty of Amritsar: Ladakh becomes part of Gulab Singh's J&K state"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Wars after 1947",
+            "body": "1947–48: raiders took Kargil, Dras and Zoji La; in Operation Bison (November 1948) the Indian Army used tanks at Zoji La and recaptured Dras and Kargil. Chewang Rinchen of Nubra became the youngest-ever winner of the Maha Vir Chakra (he won it twice). 1962: the Battle of Rezang La near Chushul (18 November 1962); Major Shaitan Singh got the Param Vir Chakra after his death. 1984: Operation Meghdoot (13 April 1984) secured the Siachen Glacier. 1999: the Kargil War (Operation Vijay) — Tololing and Tiger Hill; Kargil Vijay Diwas is on 26 July.",
+            "example": "Bison 1948 (tanks, Zoji La) · Rezang La 1962 · Meghdoot 1984 (Siachen) · Vijay 1999 (Kargil).",
+            "diagram": {
+              "type": "timeline",
+              "title": "Wars after 1947",
+              "events": [
+                {
+                  "when": "1947–48",
+                  "label": "Raiders take Kargil, Dras and Zoji La"
+                },
+                {
+                  "when": "November 1948",
+                  "label": "Operation Bison: tanks at Zoji La; Dras and Kargil recaptured"
+                },
+                {
+                  "when": "18 November 1962",
+                  "label": "Battle of Rezang La near Chushul; Major Shaitan Singh, Param Vir Chakra"
+                },
+                {
+                  "when": "13 April 1984",
+                  "label": "Operation Meghdoot secures the Siachen Glacier"
+                },
+                {
+                  "when": "1999",
+                  "label": "Kargil War (Operation Vijay): Tololing, Tiger Hill"
+                },
+                {
+                  "when": "26 July",
+                  "label": "Kargil Vijay Diwas, every year"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Road to Union Territory",
+            "body": "1 July 1979: the Ladakh district was split into Leh and Kargil districts. 1995: the Ladakh Autonomous Hill Development Council (LAHDC) Leh came into being; LAHDC Kargil followed in July 2003. 31 October 2019: Ladakh became a Union Territory under the Jammu and Kashmir Reorganisation Act, 2019. In April 2026 five new districts were created, and Sankoo followed in October 2026, so Ladakh now has eight districts.",
+            "example": "1979 split → 1995 LAHDC Leh → 2003 LAHDC Kargil → 2019 UT → 2026 eight districts.",
+            "diagram": {
+              "type": "timeline",
+              "title": "Road to Union Territory",
+              "events": [
+                {
+                  "when": "1 July 1979",
+                  "label": "Ladakh district split into Leh and Kargil districts"
+                },
+                {
+                  "when": "1995",
+                  "label": "LAHDC Leh comes into being"
+                },
+                {
+                  "when": "July 2003",
+                  "label": "LAHDC Kargil comes into being"
+                },
+                {
+                  "when": "31 October 2019",
+                  "label": "Ladakh becomes a Union Territory (J&K Reorganisation Act, 2019)"
+                },
+                {
+                  "when": "April 2026",
+                  "label": "Five new districts created"
+                },
+                {
+                  "when": "16 October 2026",
+                  "label": "Sankoo notified: Ladakh now has eight districts"
+                }
+              ]
+            }
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "The 4-8 time-line",
+            "trick": "Remember the big years in order: 1684 → 1834 → 1842 → 1948 → 1962 → 1984 → 1999 → 2019. Say them like a phone number: '1684-1834-1842 … 1948-62-84-99 … 2019'.",
+            "example": "Q: Which came first, Treaty of Chushul or Treaty of Tingmosgang? 1684 is before 1842 → Tingmosgang first."
+          },
+          {
+            "title": "Treaty = partner",
+            "trick": "Tingmosgang (1684) and Chushul (1842) were both with Tibet. Amritsar (1846) was between the British and Gulab Singh. If the question is about Ladakh and Tibet, think of the first two.",
+            "example": "'Treaty that ended the Tibet–Ladakh–Mughal war' → Tingmosgang."
+          },
+          {
+            "title": "Operation name hook",
+            "trick": "Bison = big animal = tanks rolling over Zoji La (1948). Meghdoot = 'cloud messenger' = high clouds of Siachen (1984). Vijay = victory in Kargil (1999).",
+            "example": "'Operation launched on 13 April 1984' → clouds → Meghdoot → Siachen."
+          },
+          {
+            "title": "Leh before Kargil",
+            "trick": "For hill councils, Leh came first (1995) and Kargil second (2003) — alphabetically K comes before L, so remember it is the opposite: 'Leh Leads'.",
+            "example": "LAHDC Kargil formed in? → 2003."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Direct fact (who / when / which treaty)",
+            "how_to_spot": "A single name or year is asked: 'Who led…', 'In which year…', 'Which treaty…'.",
+            "approach": "Find the chapter (kingdom, Dogra, war, UT) first, then pick the fact. Eliminate options from the wrong century."
+          },
+          {
+            "name": "Chronological order",
+            "how_to_spot": "Three or four events with 'arrange in the correct order'.",
+            "approach": "Write the year next to each event on rough paper, then sort. Even one sure pair (e.g. 1684 before 1834) usually removes two options."
+          },
+          {
+            "name": "Operation / battle matching",
+            "how_to_spot": "An operation name or a battle is given and you must match the place or year.",
+            "approach": "Use the hooks: Bison–Zoji La–1948, Rezang La–Chushul–1962, Meghdoot–Siachen–1984, Vijay–Kargil–1999."
+          }
+        ],
+        "common_mistakes": [
+          "Mixing up the Treaty of Tingmosgang (1684, ended the Tibet–Ladakh–Mughal war) with the Treaty of Chushul (1842, after the Dogra–Tibetan war).",
+          "Thinking Ladakh became a UT on 5 August 2019 — that is when the plan was announced in Parliament; the UT came into being on 31 October 2019.",
+          "Saying LAHDC Kargil came first — Leh's council came in 1995, Kargil's in 2003.",
+          "Confusing Zorawar Singh (Dogra general who conquered Ladakh) with Hari Singh Nalwa (Sikh general in the north-west).",
+          "Linking Operation Meghdoot with Kargil — Meghdoot (1984) was about the Siachen Glacier; Kargil 1999 was Operation Vijay."
+        ],
+        "speed_tips": [
+          "History questions take 10–15 seconds if you know the time-line; do not spend more than 30 seconds — guess smartly by century and move on.",
+          "When two options are close (1995 vs 2003, 1834 vs 1842), recall the hook sentence for that chapter before choosing.",
+          "Remember there is a 0.25 negative mark: skip only if you cannot remove even one option."
+        ],
+        "remember": [
+          "Early Ladakh kingdom (Maryul) — around the 10th century.",
+          "Namgyal dynasty — from c. 15th century; Sengge Namgyal completed Leh Palace (17th century).",
+          "Treaty of Tingmosgang — 1684, Ladakh and Tibet.",
+          "Zorawar Singh (general of Gulab Singh) — conquest of Ladakh from 1834; Treaty of Chushul 1842.",
+          "Operation Bison 1948 — tanks at Zoji La.",
+          "Rezang La — 18 November 1962, Major Shaitan Singh, PVC.",
+          "Operation Meghdoot — 13 April 1984, Siachen.",
+          "Kargil Vijay Diwas — 26 July (1999 war).",
+          "Leh and Kargil districts — 1 July 1979; LAHDC Leh 1995, LAHDC Kargil 2003.",
+          "Union Territory of Ladakh — 31 October 2019."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Arrange in the correct order: (1) Treaty of Chushul (2) Treaty of Tingmosgang (3) Operation Meghdoot (4) Ladakh district split into Leh and Kargil.",
+          "steps": [
+            "Write the year of each: Chushul 1842, Tingmosgang 1684, Meghdoot 1984, split 1979.",
+            "Sort the years: 1684, 1842, 1979, 1984.",
+            "So the order is 2, 1, 4, 3."
+          ],
+          "answer": "2, 1, 4, 3",
+          "options": [
+            "1, 2, 4, 3",
+            "2, 1, 4, 3",
+            "2, 1, 3, 4",
+            "2, 4, 1, 3"
+          ],
+          "correct": "B",
+          "shortcut": "Treaties are old (1600s–1800s); the split (1979) comes just before Meghdoot (1984).",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "timeline",
+            "title": "Put the events on a line",
+            "note": "Read top to bottom: 2, 1, 4, 3",
+            "events": [
+              {
+                "when": "1684",
+                "label": "(2) Treaty of Tingmosgang"
+              },
+              {
+                "when": "1842",
+                "label": "(1) Treaty of Chushul"
+              },
+              {
+                "when": "1 July 1979",
+                "label": "(4) Ladakh district split into Leh and Kargil"
+              },
+              {
+                "when": "13 April 1984",
+                "label": "(3) Operation Meghdoot"
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "Who led the Dogra conquest of Ladakh that began in 1834?",
+          "steps": [
+            "1834 belongs to the Dogra chapter.",
+            "The Dogra ruler was Gulab Singh; his general in Ladakh was Zorawar Singh."
+          ],
+          "answer": "Zorawar Singh, general of Gulab Singh",
+          "options": [
+            "Hari Singh Nalwa, general of Ranjit Singh",
+            "Sengge Namgyal, king of Ladakh",
+            "Maharaja Hari Singh",
+            "Zorawar Singh, general of Gulab Singh"
+          ],
+          "correct": "D",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Which operation of 1948 is famous for the use of tanks at Zoji La?",
+          "steps": [
+            "1948 = the first war after Independence; Zoji La is the pass between Kashmir and Ladakh.",
+            "Indian tanks crossed Zoji La in November 1948 in Operation Bison, after which Dras and Kargil were recaptured."
+          ],
+          "answer": "Operation Bison",
+          "options": [
+            "Operation Bison",
+            "Operation Meghdoot",
+            "Operation Vijay",
+            "Operation Polo"
+          ],
+          "correct": "A",
+          "shortcut": "Bison = big, heavy animal = tanks.",
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-ladakh-history-01",
+          "prompt": "On which date did Ladakh become a Union Territory?",
+          "options": [
+            "31 October 2019",
+            "5 August 2019",
+            "15 August 2019",
+            "26 January 2020"
+          ],
+          "answer": "A",
+          "explanation": "Ladakh became a Union Territory on 31 October 2019 under the Jammu and Kashmir Reorganisation Act, 2019. 5 August 2019 was when the plan was announced in Parliament.",
+          "steps": [
+            "The Reorganisation Act, 2019 created two UTs — Jammu and Kashmir, and Ladakh.",
+            "They came into being on the 'appointed day', 31 October 2019."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-history-02",
+          "prompt": "The Treaty of Tingmosgang (1684) was signed between Ladakh and:",
+          "options": [
+            "The Mughal Empire",
+            "The British East India Company",
+            "Tibet",
+            "The Sikh Empire"
+          ],
+          "answer": "C",
+          "explanation": "The Treaty of Tingmosgang (1684) was between the Kingdom of Ladakh and Tibet. It ended the Tibet–Ladakh–Mughal war and fixed the Ladakh–Tibet border.",
+          "steps": [
+            "1684 → Tibet–Ladakh–Mughal war (1679–84) ended.",
+            "The two sides of the treaty were Ladakh and Tibet."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-history-03",
+          "prompt": "Which general of Gulab Singh began the Dogra conquest of Ladakh in 1834?",
+          "options": [
+            "Hari Singh Nalwa",
+            "Zorawar Singh",
+            "Banda Singh Bahadur",
+            "Maharaja Ranjit Singh"
+          ],
+          "answer": "B",
+          "explanation": "Zorawar Singh, the Dogra general of Gulab Singh of Jammu, began the conquest of Ladakh in 1834.",
+          "steps": [
+            "1834 is the Dogra chapter.",
+            "Gulab Singh's general in Ladakh was Zorawar Singh."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-history-04",
+          "prompt": "Kargil Vijay Diwas, which marks India's victory in the 1999 Kargil War, is observed every year on:",
+          "options": [
+            "15 January",
+            "13 April",
+            "18 November",
+            "26 July"
+          ],
+          "answer": "D",
+          "explanation": "Kargil Vijay Diwas is observed on 26 July, the day in 1999 when the Kargil War (Operation Vijay) officially ended in India's favour.",
+          "steps": [
+            "Operation Vijay ended on 26 July 1999.",
+            "The day is marked every year, mainly at the Kargil War Memorial in Dras."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-history-05",
+          "prompt": "Which Namgyal king completed Leh Palace in the 17th century and moved the royal court from Shey to Leh?",
+          "options": [
+            "Gulab Singh",
+            "Zorawar Singh",
+            "Sengge Namgyal",
+            "Lhachen Palgyigon"
+          ],
+          "answer": "C",
+          "explanation": "Sengge Namgyal, the famous 'Lion King' of the Namgyal dynasty, completed Leh Palace in the 17th century and shifted the court from Shey to Leh.",
+          "steps": [
+            "Gulab Singh and Zorawar Singh were Dogras, not Namgyal kings.",
+            "Lhachen Palgyigon belongs to the early (10th-century) kingdom.",
+            "So the answer is Sengge Namgyal."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-history-06",
+          "prompt": "The rule of the Namgyal kings over Ladakh came to an end after the conquest of Ladakh by the:",
+          "options": [
+            "Dogras of Jammu",
+            "Mughals",
+            "Tibetans",
+            "British"
+          ],
+          "answer": "A",
+          "explanation": "From 1834 the Dogra general Zorawar Singh conquered Ladakh for Gulab Singh of Jammu. The Namgyal kings lost power and the royal family moved to Stok Palace.",
+          "steps": [
+            "The Mughals and Tibetans fought in the 1679–84 war, but the Namgyals kept ruling after it.",
+            "The Namgyal rule ended with the Dogra conquest (from 1834)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ladakh-history-07",
+          "prompt": "On 1 July 1979, the Ladakh district of Jammu and Kashmir was divided into which two districts?",
+          "options": [
+            "Leh and Nubra",
+            "Kargil and Zanskar",
+            "Leh and Changthang",
+            "Leh and Kargil"
+          ],
+          "answer": "D",
+          "explanation": "On 1 July 1979 the single Ladakh district was split into Leh and Kargil districts. Nubra, Zanskar and Changthang became separate districts only in 2026.",
+          "steps": [
+            "Before 1979 there was one Ladakh district.",
+            "It was split into Leh and Kargil, which remained Ladakh's only two districts until 2026."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ladakh-history-08",
+          "prompt": "The Ladakh Autonomous Hill Development Council (LAHDC), Leh, first came into being in:",
+          "options": [
+            "2003",
+            "1995",
+            "1979",
+            "2019"
+          ],
+          "answer": "B",
+          "explanation": "LAHDC Leh was set up under the LAHDC Act, 1995 and came into being with its first elections in August 1995. LAHDC Kargil followed in 2003.",
+          "steps": [
+            "Leh's council came first — 1995.",
+            "Kargil's came in 2003; 1979 was the district split; 2019 was UT status."
+          ],
+          "difficulty": "medium",
+          "shortcut": "Leh Leads: Leh 1995, Kargil 2003."
+        },
+        {
+          "id": "lsb-ladakh-history-09",
+          "prompt": "The Battle of Rezang La (18 November 1962), in which Major Shaitan Singh won the Param Vir Chakra, was fought on the approach to which area of Ladakh?",
+          "options": [
+            "Kargil",
+            "Chushul",
+            "Siachen",
+            "Dras"
+          ],
+          "answer": "B",
+          "explanation": "Rezang La is a pass on the south-eastern approach to the Chushul valley. C Company of 13 Kumaon, led by Major Shaitan Singh, defended it during the 1962 war.",
+          "steps": [
+            "1962 war = war with China, in eastern Ladakh.",
+            "Rezang La guards Chushul."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ladakh-history-10",
+          "prompt": "Operation Meghdoot, launched on 13 April 1984, is linked with:",
+          "options": [
+            "The Kargil heights",
+            "Zoji La pass",
+            "Pangong Tso",
+            "The Siachen Glacier"
+          ],
+          "answer": "D",
+          "explanation": "Operation Meghdoot (13 April 1984) was the Indian Army and Air Force operation that secured the Siachen Glacier.",
+          "steps": [
+            "Kargil heights = Operation Vijay (1999).",
+            "Zoji La = Operation Bison (1948).",
+            "Meghdoot = Siachen (1984)."
+          ],
+          "difficulty": "medium",
+          "shortcut": "Meghdoot = 'cloud messenger' → the high, cloudy Siachen."
+        },
+        {
+          "id": "lsb-ladakh-history-11",
+          "prompt": "The Treaty of Tingmosgang (1684) brought an end to which war?",
+          "options": [
+            "The Tibet–Ladakh–Mughal war",
+            "The Dogra–Tibetan war",
+            "The First Anglo-Sikh war",
+            "The Kargil war"
+          ],
+          "answer": "A",
+          "explanation": "The Tibet–Ladakh–Mughal war (1679–1684) ended with the Treaty of Tingmosgang in 1684. The Dogra–Tibetan war (1841–42) ended with the Treaty of Chushul.",
+          "steps": [
+            "Match the year: 1684 falls right after the 1679–84 war.",
+            "The Dogra–Tibetan war came much later and ended with the Treaty of Chushul (1842)."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ladakh-history-12",
+          "prompt": "In Operation Bison (November 1948), the Indian Army surprised the raiders at Zoji La by using:",
+          "options": [
+            "Helicopter gunships",
+            "Hovercraft on the frozen river",
+            "Tanks at very high altitude",
+            "Cruise missiles"
+          ],
+          "answer": "C",
+          "explanation": "In Operation Bison, Indian tanks were taken over the high Zoji La pass in November 1948 — a surprise that helped recapture Dras and Kargil.",
+          "steps": [
+            "Operation Bison = 1947–48 war, Zoji La.",
+            "Its famous feature was the use of tanks at that height."
+          ],
+          "difficulty": "hard",
+          "shortcut": "Bison = heavy animal = tanks."
+        },
+        {
+          "id": "lsb-ladakh-history-13",
+          "prompt": "Chewang Rinchen of Nubra is remembered as the youngest-ever recipient of which gallantry award, which he received twice?",
+          "options": [
+            "Param Vir Chakra",
+            "Ashoka Chakra",
+            "Kirti Chakra",
+            "Maha Vir Chakra"
+          ],
+          "answer": "D",
+          "explanation": "Chewang Rinchen is the youngest-ever recipient of the Maha Vir Chakra and one of the few soldiers to receive it twice. His first award was for the 1947–48 war.",
+          "steps": [
+            "He won it first in 1947–48 as a young soldier.",
+            "He later received a second Maha Vir Chakra."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ladakh-history-14",
+          "prompt": "Arrange in the correct order of time:\n1. Treaty of Tingmosgang\n2. Dogra conquest of Ladakh begins\n3. Ladakh district split into Leh and Kargil\n4. Ladakh becomes a Union Territory",
+          "options": [
+            "2, 1, 3, 4",
+            "1, 2, 3, 4",
+            "1, 3, 2, 4",
+            "2, 1, 4, 3"
+          ],
+          "answer": "B",
+          "explanation": "Tingmosgang 1684 → Dogra conquest begins 1834 → district split 1979 → Union Territory 2019.",
+          "steps": [
+            "Write the years: 1 = 1684, 2 = 1834, 3 = 1979, 4 = 2019.",
+            "Sort: 1684, 1834, 1979, 2019 → 1, 2, 3, 4."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "timeline",
+            "title": "Put the events on a line",
+            "note": "Read top to bottom: 1, 2, 3, 4",
+            "events": [
+              {
+                "when": "1684",
+                "label": "(1) Treaty of Tingmosgang"
+              },
+              {
+                "when": "1834",
+                "label": "(2) Dogra conquest of Ladakh begins"
+              },
+              {
+                "when": "1 July 1979",
+                "label": "(3) Ladakh district split into Leh and Kargil"
+              },
+              {
+                "when": "31 October 2019",
+                "label": "(4) Ladakh becomes a Union Territory"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-ladakh-history-15",
+          "prompt": "The Treaty of Chushul (1842) was signed after which conflict?",
+          "options": [
+            "The Dogra–Tibetan war (1841–42)",
+            "The Tibet–Ladakh–Mughal war (1679–84)",
+            "The Kargil war (1999)",
+            "The India–China war (1962)"
+          ],
+          "answer": "A",
+          "explanation": "After Zorawar Singh pushed into western Tibet, the Dogra–Tibetan war (1841–42) followed. It ended with the Treaty of Chushul, signed in September 1842.",
+          "steps": [
+            "1842 is in the Dogra period.",
+            "The war just before it was the Dogra–Tibetan war of 1841–42."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "timeline",
+            "title": "The Dogra period",
+            "events": [
+              {
+                "when": "1834",
+                "label": "Zorawar Singh, Gulab Singh's general, begins the conquest of Ladakh"
+              },
+              {
+                "when": "1841–42",
+                "label": "Dogra–Tibetan war in western Tibet"
+              },
+              {
+                "when": "1842",
+                "label": "Treaty of Chushul ends the war"
+              },
+              {
+                "when": "1846",
+                "label": "Treaty of Amritsar: Ladakh becomes part of Gulab Singh's J&K state"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lsb-ladakh-geography",
+      "title": "Ladakh: Geography",
+      "tagline": "Ranges, passes, rivers, lakes, glaciers and wildlife of India's largest Union Territory.",
+      "position": 2,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Ladakh geography covers the land you live on: its mountain ranges, high passes, rivers, lakes, glaciers, climate, valleys and wildlife. Expect about 2 Paper-I questions from this topic.",
+          "Ladakh is India's largest Union Territory by area (about 59,000 sq km), but it has very few people — about 2.74 lakh in the 2011 Census. It is a high-altitude cold desert: very little rain, very cold winters and strong sun.",
+          "From north to south you meet the Karakoram range, the Ladakh range, the Indus valley, the Zanskar range and then the Great Himalaya. The Indus flows through the middle from south-east to north-west.",
+          "Most questions are 'which pass connects…', 'which river joins…', 'which lake is a Ramsar site…' or 'which animal is the state animal…'. A mental map makes all of these easy."
+        ],
+        "real_life": "Picture Ladakh as a big house with thick walls: the Karakoram is the back wall (north), the Great Himalaya is the front wall (south), and the Indus is the long corridor running through the middle. The passes (La) are the doors between rooms — Khardung La is the door from Leh to the Nubra room, Zoji La is the front door from Kashmir.",
+        "key_concepts": [
+          {
+            "title": "Ranges and climate",
+            "body": "North to south: Karakoram → Ladakh range → Indus valley → Zanskar range → Great Himalaya. The Great Himalaya blocks the monsoon, so Ladakh is a cold desert with little rain. Dras (Kargil side), the 'Gateway to Ladakh', is one of the coldest inhabited places in India.",
+            "example": "Cold desert = dry like a desert, but freezing cold in winter.",
+            "diagram": {
+              "type": "grid",
+              "title": "Ranges from north to south",
+              "headers": [
+                "#",
+                "From north to south"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Karakoram (north)"
+                ],
+                [
+                  "2",
+                  "Ladakh range"
+                ],
+                [
+                  "3",
+                  "Indus valley (between the ranges)"
+                ],
+                [
+                  "4",
+                  "Zanskar range"
+                ],
+                [
+                  "5",
+                  "Great Himalaya (south): blocks the monsoon"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "Passes (La)",
+            "body": "Zoji La — on the Srinagar–Leh route, between Kashmir and Dras. Fotu La — the highest point on the Srinagar–Leh highway. Khardung La — on the road from Leh to the Nubra valley. Pensi La — links the Suru valley with the Zanskar valley. Chang La — on the road from Leh towards Pangong Tso. Tanglang La — on the Leh–Manali road.",
+            "example": "'La' means pass: Khardung La = Khardung pass.",
+            "diagram": {
+              "type": "grid",
+              "title": "Passes of Ladakh ('La' = pass)",
+              "headers": [
+                "Pass",
+                "Where it is"
+              ],
+              "rows": [
+                [
+                  "Zoji La",
+                  "Srinagar–Leh route, between Kashmir and Dras"
+                ],
+                [
+                  "Fotu La",
+                  "Highest point on the Srinagar–Leh highway"
+                ],
+                [
+                  "Khardung La",
+                  "Road from Leh to the Nubra valley"
+                ],
+                [
+                  "Pensi La",
+                  "Links the Suru valley with the Zanskar valley"
+                ],
+                [
+                  "Chang La",
+                  "Road from Leh towards Pangong Tso"
+                ],
+                [
+                  "Tanglang La",
+                  "Leh–Manali road"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "Rivers",
+            "body": "The Indus enters India in Ladakh near Demchok and flows north-west past Leh. The Zanskar river joins the Indus near Nimmu (the 'Sangam'). The Suru and Dras rivers flow in Kargil district. The Shyok and the Nubra flow in the north; the Siachen Glacier is the source of the Nubra river. In winter the frozen Zanskar becomes the famous Chadar trek.",
+            "example": "Indus + Zanskar meet at Nimmu, near Leh.",
+            "diagram": {
+              "type": "grid",
+              "title": "Rivers of Ladakh",
+              "headers": [
+                "River",
+                "Key fact"
+              ],
+              "rows": [
+                [
+                  "Indus",
+                  "Enters India near Demchok; flows north-west past Leh"
+                ],
+                [
+                  "Zanskar",
+                  "Joins the Indus near Nimmu (the 'Sangam'); frozen in winter = Chadar trek"
+                ],
+                [
+                  "Suru",
+                  "Flows in Kargil district"
+                ],
+                [
+                  "Dras",
+                  "Flows in Kargil district"
+                ],
+                [
+                  "Shyok",
+                  "Flows in the north"
+                ],
+                [
+                  "Nubra",
+                  "Flows in the north; source is the Siachen Glacier"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "Lakes and glaciers",
+            "body": "Pangong Tso — a long (about 134 km) high-altitude brackish lake that stretches from Ladakh into Tibet (China). Tso Moriri — Ramsar site since 2002; a breeding ground of the black-necked crane. Tso Kar — Ramsar site since 2020 (Ladakh's second). Siachen Glacier — in the Karakoram, secured in Operation Meghdoot (1984). Drang-Drung Glacier — near Pensi La in Zanskar. The Nun–Kun massif (Nun, 7,135 m) towers over the Suru valley.",
+            "example": "Ramsar order: Tso Moriri (2002) then Tso Kar (2020).",
+            "diagram": {
+              "type": "grid",
+              "title": "Lakes and glaciers",
+              "headers": [
+                "Name",
+                "Key fact"
+              ],
+              "rows": [
+                [
+                  "Pangong Tso",
+                  "Long (about 134 km) brackish lake, Ladakh into Tibet (China)"
+                ],
+                [
+                  "Tso Moriri",
+                  "Ramsar site since 2002; black-necked crane breeding ground"
+                ],
+                [
+                  "Tso Kar",
+                  "Ramsar site since 2020 (Ladakh's second)"
+                ],
+                [
+                  "Siachen Glacier",
+                  "In the Karakoram; secured in Operation Meghdoot (1984)"
+                ],
+                [
+                  "Drang-Drung Glacier",
+                  "Near Pensi La in Zanskar"
+                ],
+                [
+                  "Nun–Kun massif",
+                  "Nun 7,135 m; towers over the Suru valley"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "Valleys",
+            "body": "Nubra — north of Leh across Khardung La; Diskit, Hunder sand dunes and double-humped (Bactrian) camels. Zanskar — remote valley with Padum as its main town. Suru — in Kargil district, below Nun–Kun. Changthang — the high eastern plateau of nomads (Changpa), lakes Tso Moriri and Tso Kar, and Hanle.",
+            "example": "Bactrian camels → Nubra (Hunder).",
+            "diagram": {
+              "type": "grid",
+              "title": "Valleys of Ladakh",
+              "headers": [
+                "Valley",
+                "Known for"
+              ],
+              "rows": [
+                [
+                  "Nubra",
+                  "North of Leh across Khardung La; Diskit, Hunder dunes, Bactrian camels"
+                ],
+                [
+                  "Zanskar",
+                  "Remote valley; Padum is the main town"
+                ],
+                [
+                  "Suru",
+                  "Kargil district, below Nun–Kun"
+                ],
+                [
+                  "Changthang",
+                  "High eastern plateau; Changpa nomads, Tso Moriri, Tso Kar, Hanle"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "Wildlife and protected areas",
+            "body": "State animal: snow leopard. State bird: black-necked crane (both adopted in 2021). Hemis National Park — famous for snow leopards. Changthang Cold Desert Wildlife Sanctuary — kiang (Tibetan wild ass), black-necked cranes. Hanle — India's first Dark Sky Reserve (notified in 2022), home of the Indian Astronomical Observatory at about 4,500 m.",
+            "example": "Snow leopard = Hemis National Park.",
+            "diagram": {
+              "type": "grid",
+              "title": "Wildlife and protected areas",
+              "headers": [
+                "Name",
+                "Key fact"
+              ],
+              "rows": [
+                [
+                  "Snow leopard",
+                  "State animal (adopted 2021)"
+                ],
+                [
+                  "Black-necked crane",
+                  "State bird (adopted 2021)"
+                ],
+                [
+                  "Hemis National Park",
+                  "Famous for snow leopards"
+                ],
+                [
+                  "Changthang Cold Desert WLS",
+                  "Kiang (Tibetan wild ass), black-necked cranes"
+                ],
+                [
+                  "Hanle",
+                  "India's first Dark Sky Reserve (2022); observatory at about 4,500 m"
+                ]
+              ]
+            }
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Pass = road it sits on",
+            "trick": "Tie each pass to its road: Zoji La & Fotu La → Srinagar–Leh; Khardung La → Leh–Nubra; Chang La → Leh–Pangong; Tanglang La → Leh–Manali; Pensi La → Suru–Zanskar.",
+            "example": "'Highest point on the Srinagar–Leh highway' → Fotu La (not Zoji La)."
+          },
+          {
+            "title": "Ramsar 'M before K'",
+            "trick": "Tso Moriri came first (2002), Tso Kar second (2020). 'M' for 'Moriri' = 'More old'.",
+            "example": "'Ladakh wetland made a Ramsar site in 2020' → Tso Kar."
+          },
+          {
+            "title": "North-to-south ladder",
+            "trick": "Say 'K-L-I-Z-H': Karakoram, Ladakh range, Indus, Zanskar range, Himalaya.",
+            "example": "The range just south of the Indus → Zanskar range."
+          },
+          {
+            "title": "Valley signature",
+            "trick": "One famous thing per valley: Nubra = camels & Diskit; Zanskar = Padum & Chadar; Suru = Nun–Kun; Changthang = nomads, pashmina goats, Hanle.",
+            "example": "'Nun–Kun peaks overlook which valley?' → Suru."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Pass connects what?",
+            "how_to_spot": "'Which pass connects…' or 'which pass lies on the … road'.",
+            "approach": "Use the pass-road table. Remember Fotu La is the highest point on the Srinagar–Leh highway."
+          },
+          {
+            "name": "Rivers and confluences",
+            "how_to_spot": "'Which river joins the Indus at…', 'source of the … river'.",
+            "approach": "Indus–Zanskar at Nimmu; Siachen → Nubra; Suru & Dras in Kargil."
+          },
+          {
+            "name": "Lakes, parks and wildlife",
+            "how_to_spot": "Ramsar site, state animal/bird, national park, dark sky reserve.",
+            "approach": "Ramsar: Tso Moriri 2002, Tso Kar 2020. State animal snow leopard, bird black-necked crane. Hanle = first Dark Sky Reserve."
+          }
+        ],
+        "common_mistakes": [
+          "Saying Zoji La is the highest point on the Srinagar–Leh highway — it is Fotu La.",
+          "Calling Pangong Tso a freshwater lake fully inside India — it is brackish and stretches into Tibet (China).",
+          "Mixing the Ramsar years: Tso Moriri 2002, Tso Kar 2020.",
+          "Choosing the hangul (Kashmir stag) as Ladakh's state animal — that belongs to J&K; Ladakh's is the snow leopard.",
+          "Thinking Khardung La leads to Zanskar — it leads to the Nubra valley."
+        ],
+        "speed_tips": [
+          "Draw a 10-second sketch on rough paper: Indus line, Leh dot, Nubra above, Zanskar below, Kargil to the west. Most questions can be read off it.",
+          "Look for a giveaway word: 'cold desert', 'Ramsar', 'confluence', 'state animal' — each has one fixed answer."
+        ],
+        "remember": [
+          "Largest UT by area; 2011 population about 2.74 lakh.",
+          "Ranges north to south: Karakoram, Ladakh, (Indus), Zanskar, Great Himalaya.",
+          "Indus enters India near Demchok; Zanskar joins it near Nimmu.",
+          "Fotu La — highest point on Srinagar–Leh highway; Khardung La — Leh to Nubra.",
+          "Pangong Tso — about 134 km, brackish, shared with Tibet (China).",
+          "Ramsar: Tso Moriri (2002), Tso Kar (2020).",
+          "Siachen Glacier feeds the Nubra river.",
+          "State animal snow leopard; state bird black-necked crane.",
+          "Hanle — India's first Dark Sky Reserve (2022).",
+          "Dras — 'Gateway to Ladakh'."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Which pass lies on the road from Leh to the Nubra valley?",
+          "steps": [
+            "Nubra is north of Leh, across the Ladakh range.",
+            "The road from Leh to Nubra crosses Khardung La."
+          ],
+          "answer": "Khardung La",
+          "options": [
+            "Zoji La",
+            "Chang La",
+            "Khardung La",
+            "Fotu La"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Passes of Ladakh ('La' = pass)",
+            "headers": [
+              "Pass",
+              "Where it is"
+            ],
+            "rows": [
+              [
+                "Zoji La",
+                "Srinagar–Leh route, between Kashmir and Dras"
+              ],
+              [
+                "Fotu La",
+                "Highest point on the Srinagar–Leh highway"
+              ],
+              [
+                "Khardung La",
+                "Road from Leh to the Nubra valley"
+              ],
+              [
+                "Pensi La",
+                "Links the Suru valley with the Zanskar valley"
+              ],
+              [
+                "Chang La",
+                "Road from Leh towards Pangong Tso"
+              ],
+              [
+                "Tanglang La",
+                "Leh–Manali road"
+              ]
+            ]
+          }
+        },
+        {
+          "prompt": "Which Ladakh wetland was declared a Ramsar site in 2020?",
+          "steps": [
+            "Ladakh's Ramsar sites: Tso Moriri (2002) and Tso Kar (2020).",
+            "2020 → Tso Kar."
+          ],
+          "answer": "Tso Kar",
+          "options": [
+            "Tso Kar",
+            "Tso Moriri",
+            "Pangong Tso",
+            "Chandra Taal"
+          ],
+          "correct": "A",
+          "shortcut": "M before K: Moriri 2002, Kar 2020.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Lakes and glaciers",
+            "headers": [
+              "Name",
+              "Key fact"
+            ],
+            "rows": [
+              [
+                "Pangong Tso",
+                "Long (about 134 km) brackish lake, Ladakh into Tibet (China)"
+              ],
+              [
+                "Tso Moriri",
+                "Ramsar site since 2002; black-necked crane breeding ground"
+              ],
+              [
+                "Tso Kar",
+                "Ramsar site since 2020 (Ladakh's second)"
+              ],
+              [
+                "Siachen Glacier",
+                "In the Karakoram; secured in Operation Meghdoot (1984)"
+              ],
+              [
+                "Drang-Drung Glacier",
+                "Near Pensi La in Zanskar"
+              ],
+              [
+                "Nun–Kun massif",
+                "Nun 7,135 m; towers over the Suru valley"
+              ]
+            ]
+          }
+        },
+        {
+          "prompt": "Which town of Kargil district is called the 'Gateway to Ladakh'?",
+          "steps": [
+            "Coming from Kashmir, you cross Zoji La and the first town you reach is Dras.",
+            "So Dras is called the 'Gateway to Ladakh'."
+          ],
+          "answer": "Dras (Drass)",
+          "options": [
+            "Leh",
+            "Dras (Drass)",
+            "Kargil",
+            "Padum"
+          ],
+          "correct": "B",
+          "difficulty": "easy"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-ladakh-geography-01",
+          "prompt": "Because it gets very little rain and has extremely cold winters, Ladakh is described as a:",
+          "options": [
+            "Tropical rainforest",
+            "Cold desert",
+            "Hot desert",
+            "Mangrove delta"
+          ],
+          "answer": "B",
+          "explanation": "Ladakh lies in the rain shadow of the Great Himalaya, so it gets very little rain; its high altitude makes it very cold. That makes it a cold desert.",
+          "steps": [
+            "Little rain → desert.",
+            "Very cold → cold desert."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-geography-02",
+          "prompt": "Khardung La pass connects Leh with which valley?",
+          "options": [
+            "Zanskar Valley",
+            "Suru Valley",
+            "Kashmir Valley",
+            "Nubra Valley"
+          ],
+          "answer": "D",
+          "explanation": "Khardung La lies on the road from Leh to the Nubra valley (and onward towards Siachen).",
+          "steps": [
+            "Nubra is north of Leh.",
+            "The road to it crosses Khardung La."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-geography-03",
+          "prompt": "Which river enters India in Ladakh near Demchok?",
+          "options": [
+            "Ganga",
+            "Brahmaputra",
+            "Indus",
+            "Sutlej"
+          ],
+          "answer": "C",
+          "explanation": "The Indus rises in Tibet and enters India in eastern Ladakh near Demchok, then flows north-west past Leh.",
+          "steps": [
+            "The Indus is the main river of Ladakh.",
+            "It enters near Demchok in the south-east."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-geography-04",
+          "prompt": "Double-humped (Bactrian) camels can be seen in which part of Ladakh?",
+          "options": [
+            "Nubra Valley",
+            "Dras",
+            "Padum",
+            "Kargil town"
+          ],
+          "answer": "A",
+          "explanation": "The Hunder sand dunes in the Nubra valley are famous for double-humped Bactrian camels.",
+          "steps": [
+            "Camels need sand dunes.",
+            "Ladakh's dunes are at Hunder in Nubra."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-geography-05",
+          "prompt": "Which animal is the state animal of Ladakh?",
+          "options": [
+            "Hangul",
+            "Red panda",
+            "One-horned rhinoceros",
+            "Snow leopard"
+          ],
+          "answer": "D",
+          "explanation": "In 2021 Ladakh adopted the snow leopard as its state animal and the black-necked crane as its state bird. The hangul is linked to Jammu and Kashmir.",
+          "steps": [
+            "Ladakh's state animal: snow leopard.",
+            "Ladakh's state bird: black-necked crane."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-geography-06",
+          "prompt": "The Zanskar river joins the Indus near which place?",
+          "options": [
+            "Padum",
+            "Nimmu",
+            "Kargil",
+            "Diskit"
+          ],
+          "answer": "B",
+          "explanation": "The Zanskar meets the Indus near Nimmu, west of Leh. The meeting point is called the Sangam.",
+          "steps": [
+            "Padum is up the Zanskar valley, not at the confluence.",
+            "The confluence (Sangam) is near Nimmu."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Rivers of Ladakh",
+            "headers": [
+              "River",
+              "Key fact"
+            ],
+            "rows": [
+              [
+                "Indus",
+                "Enters India near Demchok; flows north-west past Leh"
+              ],
+              [
+                "Zanskar",
+                "Joins the Indus near Nimmu (the 'Sangam'); frozen in winter = Chadar trek"
+              ],
+              [
+                "Suru",
+                "Flows in Kargil district"
+              ],
+              [
+                "Dras",
+                "Flows in Kargil district"
+              ],
+              [
+                "Shyok",
+                "Flows in the north"
+              ],
+              [
+                "Nubra",
+                "Flows in the north; source is the Siachen Glacier"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lsb-ladakh-geography-07",
+          "prompt": "Tso Moriri was declared a Ramsar site in 2002. Which other Ladakh wetland was declared a Ramsar site in 2020?",
+          "options": [
+            "Tso Kar",
+            "Pangong Tso",
+            "Wular Lake",
+            "Chandra Taal"
+          ],
+          "answer": "A",
+          "explanation": "Tso Kar Wetland Complex became a Ramsar site in November 2020 — Ladakh's second, after Tso Moriri (2002). Wular is in Kashmir and Chandra Taal is in Himachal Pradesh.",
+          "steps": [
+            "Wular (J&K) and Chandra Taal (Himachal) are not in Ladakh.",
+            "Ladakh's 2020 Ramsar site is Tso Kar."
+          ],
+          "difficulty": "medium",
+          "shortcut": "M before K: Moriri 2002, Kar 2020."
+        },
+        {
+          "id": "lsb-ladakh-geography-08",
+          "prompt": "Which pass is the highest point on the Srinagar–Leh highway?",
+          "options": [
+            "Zoji La",
+            "Khardung La",
+            "Fotu La",
+            "Chang La"
+          ],
+          "answer": "C",
+          "explanation": "Fotu La (about 4,108 m) is the highest point on the Srinagar–Leh highway; Zoji La is lower but famous for snow closures. Khardung La and Chang La are on other roads.",
+          "steps": [
+            "Khardung La → Nubra road; Chang La → Pangong road.",
+            "Of Zoji La and Fotu La, Fotu La is higher."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Passes of Ladakh ('La' = pass)",
+            "headers": [
+              "Pass",
+              "Where it is"
+            ],
+            "rows": [
+              [
+                "Zoji La",
+                "Srinagar–Leh route, between Kashmir and Dras"
+              ],
+              [
+                "Fotu La",
+                "Highest point on the Srinagar–Leh highway"
+              ],
+              [
+                "Khardung La",
+                "Road from Leh to the Nubra valley"
+              ],
+              [
+                "Pensi La",
+                "Links the Suru valley with the Zanskar valley"
+              ],
+              [
+                "Chang La",
+                "Road from Leh towards Pangong Tso"
+              ],
+              [
+                "Tanglang La",
+                "Leh–Manali road"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lsb-ladakh-geography-09",
+          "prompt": "Pensi La pass links which two valleys?",
+          "options": [
+            "Leh and Nubra Valley",
+            "Leh and Manali",
+            "Suru Valley and Zanskar Valley",
+            "Srinagar and Dras"
+          ],
+          "answer": "C",
+          "explanation": "Pensi La connects the Suru valley (Kargil) with the Zanskar valley. The Drang-Drung glacier lies near it.",
+          "steps": [
+            "Pensi La is on the Kargil–Zanskar road.",
+            "So it links Suru and Zanskar."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ladakh-geography-10",
+          "prompt": "The Siachen Glacier is the source of which river?",
+          "options": [
+            "Nubra",
+            "Zanskar",
+            "Suru",
+            "Dras"
+          ],
+          "answer": "A",
+          "explanation": "Meltwater from the Siachen Glacier forms the Nubra river, which flows into the Shyok.",
+          "steps": [
+            "Siachen is at the head of the Nubra valley.",
+            "So it feeds the Nubra river."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ladakh-geography-11",
+          "prompt": "Which statement about Pangong Tso is correct?",
+          "options": [
+            "It is a freshwater lake lying entirely inside Ladakh",
+            "It is a long, high-altitude brackish lake that stretches from Ladakh into Tibet (China)",
+            "It is the source of the Indus river",
+            "It was India's first Ramsar site"
+          ],
+          "answer": "B",
+          "explanation": "Pangong Tso is about 134 km long, brackish (salty) in its Ladakh part and stretches into Tibet (China). It is not the source of the Indus and it is not India's first Ramsar site.",
+          "steps": [
+            "Pangong is brackish, not fully fresh.",
+            "It is shared with Tibet (China).",
+            "So the first statement is correct."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ladakh-geography-12",
+          "prompt": "India's first Dark Sky Reserve, notified in 2022, is located at:",
+          "options": [
+            "Hemis",
+            "Diskit",
+            "Padum",
+            "Hanle"
+          ],
+          "answer": "D",
+          "explanation": "Hanle in the Changthang area became India's first Dark Sky Reserve in 2022. It is home to the Indian Astronomical Observatory at about 4,500 m.",
+          "steps": [
+            "Dark Sky Reserve = protect the night sky for telescopes.",
+            "The observatory is at Hanle."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ladakh-geography-13",
+          "prompt": "The Nun–Kun mountain massif, whose highest peak Nun is about 7,135 m, overlooks which valley of Kargil district?",
+          "options": [
+            "Suru Valley",
+            "Nubra Valley",
+            "Changthang plateau",
+            "Markha Valley"
+          ],
+          "answer": "A",
+          "explanation": "The Nun–Kun massif rises above the Suru valley in Kargil district, near Pensi La.",
+          "steps": [
+            "Nubra and Changthang are in the Leh side, far from Kargil.",
+            "Nun–Kun stands over the Suru valley."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ladakh-geography-14",
+          "prompt": "The Drang-Drung glacier, one of the largest glaciers of Zanskar, lies near which pass?",
+          "options": [
+            "Khardung La",
+            "Zoji La",
+            "Pensi La",
+            "Chang La"
+          ],
+          "answer": "C",
+          "explanation": "The Drang-Drung glacier lies near Pensi La on the Kargil–Zanskar road. Its meltwater feeds a stream that helps form the Zanskar river.",
+          "steps": [
+            "Drang-Drung is a Zanskar glacier.",
+            "The pass into Zanskar from Suru is Pensi La."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ladakh-geography-15",
+          "prompt": "Arrange these from north to south:\n1. Zanskar range\n2. Karakoram range\n3. Great Himalaya\n4. Ladakh range",
+          "options": [
+            "4, 2, 1, 3",
+            "2, 4, 1, 3",
+            "2, 1, 4, 3",
+            "3, 1, 4, 2"
+          ],
+          "answer": "B",
+          "explanation": "North to south: Karakoram (2) → Ladakh range (4) → [Indus valley] → Zanskar range (1) → Great Himalaya (3).",
+          "steps": [
+            "Karakoram is the far north (Siachen, Nubra side).",
+            "Ladakh range is north of the Indus; Zanskar range is south of it.",
+            "Great Himalaya is the southern wall."
+          ],
+          "difficulty": "hard",
+          "shortcut": "K-L-I-Z-H: Karakoram, Ladakh, Indus, Zanskar, Himalaya.",
+          "diagram": {
+            "type": "grid",
+            "title": "Ranges from north to south",
+            "headers": [
+              "#",
+              "From north to south"
+            ],
+            "rows": [
+              [
+                "1",
+                "Karakoram (north)"
+              ],
+              [
+                "2",
+                "Ladakh range"
+              ],
+              [
+                "3",
+                "Indus valley (between the ranges)"
+              ],
+              [
+                "4",
+                "Zanskar range"
+              ],
+              [
+                "5",
+                "Great Himalaya (south): blocks the monsoon"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lsb-ladakh-culture",
+      "title": "Ladakh: Culture & Heritage",
+      "tagline": "People, languages, monasteries, festivals, crafts, food and GI tags of Ladakh.",
+      "position": 3,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "This topic is about the living culture of Ladakh — its people, languages, monasteries (gompas), festivals, dances, crafts, food and GI-tagged products. Paper-I usually has about 2 questions from it.",
+          "Ladakh has Buddhist and Muslim communities living side by side. Leh district is mostly Buddhist, with monasteries like Hemis, Thiksey and Diskit. Kargil district is mostly Muslim. Smaller groups include the Changpa nomads of Changthang and the Brokpa of the Dha-Hanu area (the 'Aryan Valley').",
+          "Festivals follow the Tibetan lunar calendar, so their English dates move every year. Learn what each festival honours and where it is held, not a fixed date.",
+          "Crafts and products from Ladakh have received GI (Geographical Indication) tags. The first was the Raktsey Karpo apricot (December 2022)."
+        ],
+        "real_life": "Think of a Ladakhi year at home: Losar (New Year) in winter with family, Galdan Namchot with butter lamps on the roof, a summer trip to watch the masked Cham dances at the Hemis festival, and the June Sindhu Darshan on the Indus bank. Each festival is like a page in the family calendar — remember what happens on that page.",
+        "key_concepts": [
+          {
+            "title": "People and languages",
+            "body": "Main groups: Ladakhi Buddhists (Leh side), Purigpa/Balti Muslims (Kargil side), Changpa nomads (Changthang), and Brokpa (Dha-Hanu, speaking Brokskat). The Ladakh Official Languages Regulation, 2025 (June 2025) made English, Hindi, Urdu, Bhoti and Purgi the official languages of the UT; it also provides for promoting Shina, Brokskat, Balti and Ladakhi.",
+            "example": "Purgi is spoken mainly in Kargil; Bhoti is the classical Buddhist written language."
+          },
+          {
+            "title": "Monasteries (gompas)",
+            "body": "Hemis — founded in the 17th century by Stagtsang Raspa at the invitation of King Sengge Namgyal; home of the Hemis festival. Thiksey — said to resemble the Potala Palace of Lhasa. Diskit — the main monastery of Nubra, with a giant Maitreya Buddha statue. Alchi — famous for its very old wall paintings (murals). Lamayuru — one of the oldest monasteries, in a 'moonland' landscape. Phugtal — remote monastery in the Lungnak valley of Zanskar, reached only on foot.",
+            "example": "Potala look-alike → Thiksey."
+          },
+          {
+            "title": "Festivals",
+            "body": "Hemis festival (Hemis Tsechu) — birth anniversary of Guru Padmasambhava, on the 10th day of the 5th Tibetan month (June/July), with masked Cham dances. Losar — Ladakhi New Year, from the 1st day of the 11th Tibetan month (around December); tradition says King Jamyang Namgyal moved it two months earlier. Galdan Namchot — honours Je Tsongkhapa (founder of the Gelug school) with butter lamps. Sindhu Darshan — celebrates the Indus (Sindhu) on its bank near Leh (Shey), around Guru Purnima in June. Bono-na — harvest festival of the Brokpa.",
+            "example": "Padmasambhava → Hemis; Tsongkhapa → Galdan Namchot; Indus → Sindhu Darshan."
+          },
+          {
+            "title": "Dance, dress and food",
+            "body": "Cham — sacred masked dance by monks. Jabro — folk dance of the Changthang nomads. Women's traditional headdress: perak, studded with turquoise. Robe: goncha. Popular food: thukpa (noodle soup), skyu (pasta-and-vegetable stew), butter tea and khambir bread.",
+            "example": "Turquoise headdress → perak."
+          },
+          {
+            "title": "Pashmina and GI tags",
+            "body": "Pashmina wool comes from the Changthangi (Changra) goat reared by the Changpa nomads of Changthang. GI tags: Raktsey Karpo apricot (Ladakh's first, December 2022), Pashmina, Ladakhi wood carving and sea buckthorn (the fourth). In June 2026 eight more products got GI tags, including Likir pottery, Chilling metal work, Thigma (tie-dye), Pabu (shoes) and Ladakh painting.",
+            "example": "Raktsey Karpo = a white-seeded apricot of Ladakh."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Festival → person",
+            "trick": "Hemis = Padmasambhava (Guru Rinpoche). Galdan Namchot = Tsongkhapa (lamps). Losar = New Year. Sindhu Darshan = river Indus.",
+            "example": "'Festival with butter lamps honouring Tsongkhapa' → Galdan Namchot."
+          },
+          {
+            "title": "Monastery → one tag",
+            "trick": "Thiksey = Potala look-alike; Diskit = Maitreya statue, Nubra; Alchi = murals; Phugtal = Zanskar cliff; Hemis = biggest festival.",
+            "example": "'Monastery in Zanskar reached only on foot' → Phugtal."
+          },
+          {
+            "title": "Goat vs antelope",
+            "trick": "Pashmina = Changthangi goat (legal, famous). Shahtoosh = Tibetan antelope (chiru) — banned. Do not mix them.",
+            "example": "'Pashmina comes from?' → Changthangi goat."
+          },
+          {
+            "title": "GI first",
+            "trick": "First GI of Ladakh = a fruit: Raktsey Karpo apricot (Dec 2022). Then Pashmina, wood carving, sea buckthorn.",
+            "example": "'Ladakh's first GI tag' → Raktsey Karpo apricot."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Festival matching",
+            "how_to_spot": "A festival name with 'honours', 'celebrated at' or 'marks'.",
+            "approach": "Use the festival → person/place list. Ignore dates in English months; they move each year."
+          },
+          {
+            "name": "Monastery / place matching",
+            "how_to_spot": "'Which monastery…', 'correctly matched pair'.",
+            "approach": "Recall one tag per monastery and its valley; check each pair quickly."
+          },
+          {
+            "name": "Crafts, products and GI",
+            "how_to_spot": "Pashmina, apricot, GI tag, crafts.",
+            "approach": "Raktsey Karpo = first GI; Pashmina = Changthangi goat; watch for J&K products (Kani shawl, papier-mâché) used as traps."
+          },
+          {
+            "name": "Languages and people",
+            "how_to_spot": "Official languages, Brokpa, Changpa, Purgi.",
+            "approach": "Official (2025): English, Hindi, Urdu, Bhoti, Purgi. Brokpa = Dha-Hanu. Changpa = Changthang nomads."
+          }
+        ],
+        "common_mistakes": [
+          "Saying the Hemis festival honours Gautama Buddha's birthday — it marks the birth anniversary of Guru Padmasambhava.",
+          "Thinking Losar is in March–April in Ladakh — Ladakhi Losar starts in the 11th Tibetan month (around December).",
+          "Choosing shahtoosh's animal (Tibetan antelope) as the source of pashmina — pashmina comes from the Changthangi goat.",
+          "Picking Kashmir products (Kani shawl, papier-mâché) for Ladakh GI questions.",
+          "Assuming Balti is an official language of Ladakh — the 2025 list is English, Hindi, Urdu, Bhoti and Purgi."
+        ],
+        "speed_tips": [
+          "Culture questions are pure recall — answer in under 15 seconds or move on.",
+          "If two options are both Ladakhi, ask 'which one fits the keyword?' (lamps → Tsongkhapa, masks → Cham, Indus → Sindhu Darshan)."
+        ],
+        "remember": [
+          "Hemis festival — Guru Padmasambhava; 10th day of 5th Tibetan month; Cham dances.",
+          "Losar — Ladakhi New Year, 11th Tibetan month.",
+          "Galdan Namchot — Tsongkhapa, butter lamps.",
+          "Sindhu Darshan — Indus bank near Leh, June.",
+          "Thiksey — like the Potala; Diskit — Maitreya, Nubra; Alchi — murals; Phugtal — Zanskar.",
+          "Pashmina — Changthangi goat, Changpa nomads.",
+          "First GI — Raktsey Karpo apricot (Dec 2022).",
+          "Official languages (2025) — English, Hindi, Urdu, Bhoti, Purgi.",
+          "Brokpa — Dha-Hanu ('Aryan Valley'), Brokskat language."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Which festival of Ladakh honours Je Tsongkhapa and is celebrated by lighting butter lamps?",
+          "steps": [
+            "Keyword: Tsongkhapa + lamps.",
+            "Tsongkhapa founded the Gelug school; his day is Galdan Namchot."
+          ],
+          "answer": "Galdan Namchot",
+          "options": [
+            "Losar",
+            "Hemis Tsechu",
+            "Sindhu Darshan",
+            "Galdan Namchot"
+          ],
+          "correct": "D",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Pashmina wool comes from which animal, reared by which community?",
+          "steps": [
+            "Pashmina is the soft under-fleece of a goat that lives on the cold Changthang plateau.",
+            "This is the Changthangi goat, reared by the Changpa nomads."
+          ],
+          "answer": "Changthangi goat, reared by the Changpa nomads",
+          "options": [
+            "Angora goat, reared by the Bakarwal nomads",
+            "Yak, reared by the Brokpa community",
+            "Changthangi goat, reared by the Changpa nomads",
+            "Changthangi goat, reared by the Gujjar community"
+          ],
+          "correct": "C",
+          "shortcut": "Chang-thang → Chang-thangi goat → Chang-pa people.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Which of these is NOT an official language of Ladakh under the 2025 regulation: Bhoti, Purgi, Urdu, Balti?",
+          "steps": [
+            "Official list (2025): English, Hindi, Urdu, Bhoti, Purgi.",
+            "Balti is not on it (it is among the languages to be promoted)."
+          ],
+          "answer": "Balti",
+          "options": [
+            "Bhoti",
+            "Purgi",
+            "Urdu",
+            "Balti"
+          ],
+          "correct": "D",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-ladakh-culture-01",
+          "prompt": "The Hemis festival marks the birth anniversary of:",
+          "options": [
+            "Je Tsongkhapa",
+            "King Sengge Namgyal",
+            "Guru Padmasambhava",
+            "Milarepa"
+          ],
+          "answer": "C",
+          "explanation": "The Hemis festival (Hemis Tsechu) marks the birth anniversary of Guru Padmasambhava. It falls on the 10th day of the 5th Tibetan month and features masked Cham dances.",
+          "steps": [
+            "Hemis festival → Padmasambhava.",
+            "Tsongkhapa is honoured at Galdan Namchot."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-culture-02",
+          "prompt": "Losar, celebrated in Ladakh, is the:",
+          "options": [
+            "Ladakhi New Year",
+            "Harvest festival of the Brokpa",
+            "Festival of the Indus river",
+            "Festival of butter lamps for Tsongkhapa"
+          ],
+          "answer": "A",
+          "explanation": "Losar is the Ladakhi (Tibetan Buddhist) New Year. In Ladakh it begins on the first day of the 11th Tibetan month.",
+          "steps": [
+            "Lo = year, sar = new.",
+            "So Losar = New Year."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-culture-03",
+          "prompt": "Pashmina wool is obtained from the:",
+          "options": [
+            "Yak",
+            "Bactrian camel",
+            "Tibetan antelope (chiru)",
+            "Changthangi goat"
+          ],
+          "answer": "D",
+          "explanation": "Pashmina comes from the fine under-fleece of the Changthangi (Changra) goat, reared by the Changpa nomads of Changthang. Shahtoosh, which is banned, came from the Tibetan antelope.",
+          "steps": [
+            "Pashmina = goat.",
+            "The goat of the Changthang plateau is the Changthangi goat."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-culture-04",
+          "prompt": "The Sindhu Darshan festival is celebrated on the banks of which river?",
+          "options": [
+            "Zanskar",
+            "Indus",
+            "Shyok",
+            "Suru"
+          ],
+          "answer": "B",
+          "explanation": "Sindhu Darshan celebrates the Sindhu (Indus) river and is held on its bank near Leh (Shey), around Guru Purnima in June.",
+          "steps": [
+            "Sindhu = Indus.",
+            "So it is held on the Indus bank."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-culture-05",
+          "prompt": "Which monastery of Ladakh is often said to resemble the Potala Palace of Lhasa?",
+          "options": [
+            "Thiksey",
+            "Phugtal",
+            "Alchi",
+            "Lamayuru"
+          ],
+          "answer": "A",
+          "explanation": "Thiksey monastery, on a hilltop near Leh, is often called a 'mini Potala' because it looks like the Potala Palace of Lhasa.",
+          "steps": [
+            "Thiksey rises up a hill in layers like the Potala.",
+            "So Thiksey is the answer."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-culture-06",
+          "prompt": "Which product received Ladakh's first-ever GI (Geographical Indication) tag, in December 2022?",
+          "options": [
+            "Sea buckthorn",
+            "Ladakhi wood carving",
+            "Raktsey Karpo apricot",
+            "Likir pottery"
+          ],
+          "answer": "C",
+          "explanation": "The Raktsey Karpo apricot was Ladakh's first GI product (December 2022). Pashmina and wood carving followed, sea buckthorn was the fourth, and Likir pottery got its tag in June 2026.",
+          "steps": [
+            "First GI = a fruit.",
+            "That fruit is the Raktsey Karpo apricot."
+          ],
+          "difficulty": "medium",
+          "shortcut": "First GI = fruit = apricot."
+        },
+        {
+          "id": "lsb-ladakh-culture-07",
+          "prompt": "The sacred masked dance performed by monks at monastery festivals in Ladakh is called:",
+          "options": [
+            "Bihu",
+            "Cham",
+            "Garba",
+            "Jabro"
+          ],
+          "answer": "B",
+          "explanation": "Cham is the masked dance performed by monks at monastery festivals such as the Hemis festival. Jabro is a folk dance of the Changthang nomads, not a masked monastic dance.",
+          "steps": [
+            "Masks + monks → Cham.",
+            "Bihu (Assam) and Garba (Gujarat) are from other states."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ladakh-culture-08",
+          "prompt": "The Brokpa community, who speak the Brokskat language, live mainly in which area of Ladakh?",
+          "options": [
+            "Zanskar",
+            "Nubra",
+            "Changthang",
+            "Dha-Hanu ('Aryan Valley')"
+          ],
+          "answer": "D",
+          "explanation": "The Brokpa live in the Dha-Hanu area along the Indus, often called the 'Aryan Valley'. They speak Brokskat and celebrate the Bono-na harvest festival.",
+          "steps": [
+            "Brokpa → Dha-Hanu.",
+            "Changthang is home to the Changpa nomads, not the Brokpa."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ladakh-culture-09",
+          "prompt": "Galdan Namchot, celebrated with butter lamps on houses and monasteries, honours:",
+          "options": [
+            "Guru Padmasambhava",
+            "King Sengge Namgyal",
+            "Rinchen Zangpo",
+            "Je Tsongkhapa"
+          ],
+          "answer": "D",
+          "explanation": "Galdan Namchot honours Je Tsongkhapa, founder of the Gelug school of Tibetan Buddhism. People light butter lamps on homes and monasteries.",
+          "steps": [
+            "Lamps festival → Tsongkhapa.",
+            "Padmasambhava is honoured at the Hemis festival."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ladakh-culture-10",
+          "prompt": "A giant statue of Maitreya Buddha stands beside which monastery in the Nubra valley?",
+          "options": [
+            "Hemis",
+            "Diskit",
+            "Thiksey",
+            "Alchi"
+          ],
+          "answer": "B",
+          "explanation": "Diskit monastery, the main monastery of the Nubra valley, has a giant (about 32 m) Maitreya Buddha statue looking over the valley.",
+          "steps": [
+            "Nubra's main monastery is Diskit.",
+            "Hemis, Thiksey and Alchi are in the Leh area, not Nubra."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ladakh-culture-11",
+          "prompt": "Alchi monastery in Ladakh is best known for its:",
+          "options": [
+            "Giant Maitreya statue",
+            "Location on a cliff in Zanskar",
+            "Very old wall paintings (murals)",
+            "Hosting the Sindhu Darshan festival"
+          ],
+          "answer": "C",
+          "explanation": "Alchi is famous for its exceptionally well-preserved old murals. The giant Maitreya statue is at Diskit, and the cliff monastery in Zanskar is Phugtal.",
+          "steps": [
+            "Diskit = Maitreya; Phugtal = Zanskar cliff.",
+            "Alchi = murals."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ladakh-culture-12",
+          "prompt": "According to Ladakhi tradition, which king moved Losar about two months earlier so it could be celebrated before a military campaign?",
+          "options": [
+            "Jamyang Namgyal",
+            "Sengge Namgyal",
+            "Delek Namgyal",
+            "Lhachen Palgyigon"
+          ],
+          "answer": "A",
+          "explanation": "Tradition says King Jamyang Namgyal (17th century) moved Losar two months earlier before a campaign against Baltistan. That is why Ladakhi Losar falls in the 11th Tibetan month.",
+          "steps": [
+            "Losar story → King Jamyang Namgyal.",
+            "Sengge Namgyal is linked with Leh Palace and Hemis."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ladakh-culture-13",
+          "prompt": "Jabro, a lively folk dance of Ladakh, is associated mainly with:",
+          "options": [
+            "The Brokpa of Dha-Hanu",
+            "The nomads of Changthang",
+            "The monks of Hemis",
+            "The people of Dras"
+          ],
+          "answer": "B",
+          "explanation": "Jabro is the traditional dance of the Changthang nomads, often performed at Losar; men and women dance in two lines to the dramyen (lute).",
+          "steps": [
+            "Jabro → Changthang nomads.",
+            "The monks' masked dance is Cham, not Jabro."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ladakh-culture-14",
+          "prompt": "Which pair of monastery and area is correctly matched?",
+          "options": [
+            "Diskit – Kargil town",
+            "Hemis – Nubra",
+            "Alchi – Changthang",
+            "Phugtal – Zanskar"
+          ],
+          "answer": "D",
+          "explanation": "Phugtal is in the Lungnak valley of Zanskar. Diskit is in Nubra, Hemis is south-east of Leh, and Alchi is on the Indus west of Leh.",
+          "steps": [
+            "Check each pair: Diskit is in Nubra, not Kargil.",
+            "Hemis is near Leh, not Nubra; Alchi is on the Indus, not Changthang.",
+            "Phugtal – Zanskar is correct."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ladakh-culture-15",
+          "prompt": "In June 2026, eight Ladakhi products received GI tags. Which of these was one of them?",
+          "options": [
+            "Kani shawl",
+            "Kashmir papier-mâché",
+            "Ladakh Likir pottery",
+            "Basohli painting"
+          ],
+          "answer": "C",
+          "explanation": "The June 2026 Ladakh GI list includes Likir pottery, Chilling metal work, Thigma, Pabu, Nambu, Challi textiles, Pashmina textile and Ladakh painting. Kani shawl, papier-mâché and Basohli painting are Jammu & Kashmir products.",
+          "steps": [
+            "Kani shawl, papier-mâché and Basohli painting belong to J&K.",
+            "Likir pottery is from Likir village in Ladakh."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-ladakh-administration",
+      "title": "Ladakh: Administration & Economy",
+      "tagline": "How the Union Territory is run — the 2019 Act, LG, hill councils, eight districts — and what drives its economy.",
+      "position": 4,
+      "estimated_minutes": 25,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "This topic explains how Ladakh is governed today and what its economy depends on. Paper-I usually asks about 2 questions from it.",
+          "Ladakh became a Union Territory on 31 October 2019 under the Jammu and Kashmir Reorganisation Act, 2019. It is a UT without a legislature: the President runs it through a Lieutenant Governor (LG), appointed under Article 239 of the Constitution. Ladakh shares a common High Court with Jammu and Kashmir and sends one member to the Lok Sabha.",
+          "Local self-rule comes through the Ladakh Autonomous Hill Development Councils (LAHDC): Leh (came into being in 1995) and Kargil (2003).",
+          "Districts: Ladakh had two districts — Leh and Kargil — from 1979. The Ministry of Home Affairs approved five new districts in August 2024, and they were notified on 27 April 2026. Sankoo, also carved out of Kargil, was notified as the eighth district on 16 October 2026. Ladakh now has eight districts.",
+          "Economy: tourism, farming (barley, wheat, apricots), pashmina, handicrafts and the armed forces are the main sources of income. Ladakh also has big plans for clean energy — solar power and small hydro projects on the Indus and its tributaries."
+        ],
+        "real_life": "Think of a school: the Principal (Lieutenant Governor) is appointed from above to run the whole school (the UT). Each big wing has its own elected student council (LAHDC Leh, LAHDC Kargil) that looks after local matters like roads and schools in that wing. In 2026 the school added six new classrooms (districts), so now there are eight.",
+        "key_concepts": [
+          {
+            "title": "UT without legislature",
+            "body": "The Jammu and Kashmir Reorganisation Act, 2019 created two UTs from the old state on 31 October 2019: Jammu and Kashmir (with a legislature) and Ladakh (without a legislature). Ladakh is run by the President through a Lieutenant Governor appointed under Article 239.",
+            "example": "Like Chandigarh or Lakshadweep: a UT with no elected assembly.",
+            "diagram": {
+              "type": "order",
+              "title": "Who runs Ladakh",
+              "items": [
+                "President of India",
+                "Lieutenant Governor (appointed under Article 239)",
+                "UT of Ladakh (no legislature)"
+              ],
+              "axis": "Top → down"
+            }
+          },
+          {
+            "title": "Courts and Parliament",
+            "body": "Ladakh shares a common High Court with Jammu and Kashmir (the High Court of Jammu & Kashmir and Ladakh). Ladakh has one Lok Sabha seat.",
+            "example": "One UT, one Lok Sabha seat: Ladakh.",
+            "diagram": {
+              "type": "grid",
+              "title": "Ladakh at a glance",
+              "headers": [
+                "Item",
+                "Ladakh"
+              ],
+              "rows": [
+                [
+                  "High Court",
+                  "Common with J&K (High Court of J&K and Ladakh)"
+                ],
+                [
+                  "Lok Sabha seats",
+                  "1"
+                ],
+                [
+                  "Legislature",
+                  "None"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "Hill councils (LAHDC)",
+            "body": "LAHDC Leh was set up under the LAHDC Act, 1995 and came into being with elections in August 1995. LAHDC Kargil came into being in July 2003. When set up, each council had 30 councillors — 26 elected and 4 nominated — headed by a Chief Executive Councillor.",
+            "example": "Leh 1995, Kargil 2003.",
+            "diagram": {
+              "type": "grid",
+              "title": "The two hill councils",
+              "headers": [
+                "",
+                "LAHDC Leh",
+                "LAHDC Kargil"
+              ],
+              "rows": [
+                [
+                  "Came into being",
+                  "August 1995",
+                  "July 2003"
+                ],
+                [
+                  "Councillors (when set up)",
+                  "30 = 26 elected + 4 nominated",
+                  "30 = 26 elected + 4 nominated"
+                ],
+                [
+                  "Headed by",
+                  "Chief Executive Councillor",
+                  "Chief Executive Councillor"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "Eight districts (2026)",
+            "body": "The MHA approved five new districts in August 2024; the notification was approved on 27 April 2026. From Leh: Nubra (HQ Diskit), Sham (HQ Khaltse), Changthang (HQ Nyoma). From Kargil: Zanskar (HQ Padum), Drass (HQ Drass-Ranbirpura). Sankoo (from Kargil) followed on 16 October 2026. Together with Leh and Kargil, that makes eight.",
+            "example": "Leh gave 3 (Nubra, Sham, Changthang); Kargil gave 2 (Zanskar, Drass).",
+            "diagram": {
+              "type": "grid",
+              "title": "Ladakh's eight districts",
+              "note": "Leh gave 3 (Nubra, Sham, Changthang); Kargil gave 3 (Zanskar, Drass, then Sankoo).",
+              "headers": [
+                "District",
+                "Carved out of",
+                "HQ",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Leh",
+                  "Ladakh district",
+                  "Leh",
+                  "1979"
+                ],
+                [
+                  "Kargil",
+                  "Ladakh district",
+                  "Kargil",
+                  "1979"
+                ],
+                [
+                  "Nubra",
+                  "Leh",
+                  "Diskit",
+                  "April 2026"
+                ],
+                [
+                  "Sham",
+                  "Leh",
+                  "Khaltse",
+                  "April 2026"
+                ],
+                [
+                  "Changthang",
+                  "Leh",
+                  "Nyoma",
+                  "April 2026"
+                ],
+                [
+                  "Zanskar",
+                  "Kargil",
+                  "Padum",
+                  "April 2026"
+                ],
+                [
+                  "Drass",
+                  "Kargil",
+                  "Drass-Ranbirpura",
+                  "April 2026"
+                ],
+                [
+                  "Sankoo",
+                  "Kargil",
+                  "—",
+                  "16 October 2026"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "Official languages",
+            "body": "The Ladakh Official Languages Regulation, 2025 (June 2025) made English, Hindi, Urdu, Bhoti and Purgi the official languages of the UT.",
+            "example": "5 official languages: E-H-U-B-P.",
+            "diagram": {
+              "type": "grid",
+              "title": "Official languages of Ladakh (Regulation, 2025)",
+              "note": "Memory hook: E-H-U-B-P",
+              "headers": [
+                "#",
+                "Language"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "English"
+                ],
+                [
+                  "2",
+                  "Hindi"
+                ],
+                [
+                  "3",
+                  "Urdu"
+                ],
+                [
+                  "4",
+                  "Bhoti"
+                ],
+                [
+                  "5",
+                  "Purgi"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "Economy and energy",
+            "body": "Tourism, agriculture (barley, wheat, apricots, sea buckthorn), pashmina and handicrafts are key. Hydro: Nimoo Bazgo (45 MW) on the Indus and Chutak (44 MW) on the Suru, both by NHPC. Solar/renewables: in October 2023 the Union Cabinet approved a transmission line (Green Energy Corridor Phase-II) for a 13 GW renewable energy project, with 12 GWh of battery storage, planned at Pang in Ladakh.",
+            "example": "Nimoo Bazgo → Indus; Chutak → Suru; Pang → 13 GW renewables.",
+            "diagram": {
+              "type": "grid",
+              "title": "Energy projects",
+              "headers": [
+                "Project",
+                "Where / what"
+              ],
+              "rows": [
+                [
+                  "Nimoo Bazgo",
+                  "45 MW hydro on the Indus (NHPC)"
+                ],
+                [
+                  "Chutak",
+                  "44 MW hydro on the Suru (NHPC)"
+                ],
+                [
+                  "Pang",
+                  "13 GW renewable project + 12 GWh storage (approved October 2023)"
+                ]
+              ]
+            }
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "3 + 2 = 5 new districts",
+            "trick": "Leh's three: 'N-S-C' — Nubra, Sham, Changthang. Kargil's two: 'Z-D' — Zanskar, Drass. 2 old + 5 new = 7.",
+            "example": "'Which new district came from Kargil?' → Zanskar or Drass."
+          },
+          {
+            "title": "District HQ pairs",
+            "trick": "Nubra–Diskit, Sham–Khaltse, Changthang–Nyoma, Zanskar–Padum, Drass–Drass-Ranbirpura. Make a sentence: 'Diskit Kids Never Play Dull'.",
+            "example": "HQ of Changthang district → Nyoma."
+          },
+          {
+            "title": "River–project pairs",
+            "trick": "N with I: Nimoo Bazgo on the Indus. C with S: Chutak on the Suru.",
+            "example": "'Chutak hydro project is on?' → Suru."
+          },
+          {
+            "title": "Article 239 = UT administrator",
+            "trick": "Article 239 is the general article for administering every UT through an administrator (LG). 370 was about J&K's special status; 356 is President's Rule.",
+            "example": "'LG of Ladakh is appointed under?' → Article 239."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Constitutional / legal status",
+            "how_to_spot": "Act, date of UT, LG, legislature, Article, High Court.",
+            "approach": "J&K Reorganisation Act 2019 → UT on 31 Oct 2019 → no legislature → LG under Article 239 → common High Court with J&K."
+          },
+          {
+            "name": "Districts and headquarters",
+            "how_to_spot": "Number of districts, new district names, HQs, parent district.",
+            "approach": "Use the 3 + 2 rule and the HQ sentence. Remember: approved Aug 2024, notified Apr 2026."
+          },
+          {
+            "name": "Economy and projects",
+            "how_to_spot": "Hydro project, river, solar/renewable project, crops.",
+            "approach": "Nimoo Bazgo–Indus, Chutak–Suru, 13 GW–Pang. Apricots and sea buckthorn are signature crops."
+          }
+        ],
+        "common_mistakes": [
+          "Saying Ladakh has a Legislative Assembly like Delhi or J&K — it is a UT without a legislature.",
+          "Using an old count of districts: Ladakh had 2 districts until April 2026; it now has 7.",
+          "Putting Nubra or Changthang under Kargil — they were carved out of Leh district.",
+          "Writing 'Governor' or 'Chief Minister' — Ladakh is headed by a Lieutenant Governor.",
+          "Mixing the hydro projects: Chutak is on the Suru, Nimoo Bazgo on the Indus."
+        ],
+        "speed_tips": [
+          "Read the date in the question carefully: before April 2026 Ladakh had 2 districts; after, 7.",
+          "Status questions are fixed facts — answer in under 10 seconds and save time for Quant."
+        ],
+        "remember": [
+          "UT from 31 October 2019 — J&K Reorganisation Act, 2019; no legislature.",
+          "Headed by a Lieutenant Governor appointed under Article 239.",
+          "Common High Court with J&K; one Lok Sabha seat.",
+          "LAHDC Leh 1995; LAHDC Kargil 2003.",
+          "Eight districts since October 2026: Leh, Kargil + Nubra, Sham, Changthang, Zanskar, Drass (April 2026) + Sankoo (October 2026).",
+          "HQs: Nubra–Diskit, Sham–Khaltse, Changthang–Nyoma, Zanskar–Padum, Drass–Drass-Ranbirpura.",
+          "Official languages (2025): English, Hindi, Urdu, Bhoti, Purgi.",
+          "Nimoo Bazgo (Indus), Chutak (Suru); 13 GW renewable project at Pang.",
+          "Largest UT of India by area."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "How many districts does Ladakh have after Sankoo was notified in October 2026, and which of the new ones came from Kargil?",
+          "steps": [
+            "Old districts: Leh and Kargil = 2. April 2026: 5 new. October 2026: Sankoo. Total = 8.",
+            "From Leh: Nubra, Sham, Changthang. From Kargil: Zanskar, Drass and Sankoo."
+          ],
+          "answer": "Eight districts; Zanskar, Drass and Sankoo were carved out of Kargil",
+          "options": [
+            "Eight districts; Zanskar, Drass and Sankoo were carved out of Kargil",
+            "Seven districts; Zanskar and Drass were carved out of Kargil",
+            "Eight districts; Nubra, Sham and Changthang were carved out of Kargil",
+            "Seven districts; Zanskar, Drass and Sankoo were carved out of Kargil"
+          ],
+          "correct": "A",
+          "shortcut": "Leh gave three, Kargil gave three (two in April, Sankoo in October).",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Ladakh's eight districts",
+            "note": "Leh gave 3 (Nubra, Sham, Changthang); Kargil gave 3 (Zanskar, Drass, then Sankoo).",
+            "headers": [
+              "District",
+              "Carved out of",
+              "HQ",
+              "When"
+            ],
+            "rows": [
+              [
+                "Leh",
+                "Ladakh district",
+                "Leh",
+                "1979"
+              ],
+              [
+                "Kargil",
+                "Ladakh district",
+                "Kargil",
+                "1979"
+              ],
+              [
+                "Nubra",
+                "Leh",
+                "Diskit",
+                "April 2026"
+              ],
+              [
+                "Sham",
+                "Leh",
+                "Khaltse",
+                "April 2026"
+              ],
+              [
+                "Changthang",
+                "Leh",
+                "Nyoma",
+                "April 2026"
+              ],
+              [
+                "Zanskar",
+                "Kargil",
+                "Padum",
+                "April 2026"
+              ],
+              [
+                "Drass",
+                "Kargil",
+                "Drass-Ranbirpura",
+                "April 2026"
+              ],
+              [
+                "Sankoo",
+                "Kargil",
+                "—",
+                "16 October 2026"
+              ]
+            ]
+          }
+        },
+        {
+          "prompt": "Under which Act did Ladakh become a Union Territory, and does it have a legislature?",
+          "steps": [
+            "The Jammu and Kashmir Reorganisation Act, 2019 split the state into two UTs on 31 October 2019.",
+            "Section 3 of the Act formed the UT of Ladakh without a legislature."
+          ],
+          "answer": "J&K Reorganisation Act, 2019; Ladakh is a UT without a legislature",
+          "options": [
+            "J&K Reorganisation Act, 2019; Ladakh is a UT with a legislature",
+            "LAHDC Act, 1995; Ladakh is a UT without a legislature",
+            "J&K Reorganisation Act, 2019; Ladakh is a UT without a legislature",
+            "Constitution (101st Amendment) Act, 2016; Ladakh is a UT with a legislature"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Two UTs from one state (31 October 2019)",
+            "note": "Created by the Jammu and Kashmir Reorganisation Act, 2019",
+            "headers": [
+              "Union Territory",
+              "Legislature?"
+            ],
+            "rows": [
+              [
+                "Jammu and Kashmir",
+                "Yes"
+              ],
+              [
+                "Ladakh",
+                "No (run through a Lieutenant Governor)"
+              ]
+            ]
+          }
+        },
+        {
+          "prompt": "Match the hydro projects with their rivers: Nimoo Bazgo, Chutak.",
+          "steps": [
+            "Nimoo Bazgo is near Alchi on the Indus.",
+            "Chutak is in Kargil district on the Suru river."
+          ],
+          "answer": "Nimoo Bazgo – Indus; Chutak – Suru",
+          "options": [
+            "Nimoo Bazgo – Suru; Chutak – Indus",
+            "Nimoo Bazgo – Indus; Chutak – Suru",
+            "Nimoo Bazgo – Shyok; Chutak – Suru",
+            "Nimoo Bazgo – Indus; Chutak – Zanskar"
+          ],
+          "correct": "B",
+          "shortcut": "N with I, C with S.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Hydro projects and rivers",
+            "headers": [
+              "Project",
+              "River",
+              "Size"
+            ],
+            "rows": [
+              [
+                "Nimoo Bazgo",
+                "Indus",
+                "45 MW (NHPC)"
+              ],
+              [
+                "Chutak",
+                "Suru",
+                "44 MW (NHPC)"
+              ]
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-ladakh-administration-01",
+          "prompt": "Ladakh became a Union Territory under which law?",
+          "options": [
+            "The States Reorganisation Act, 1956",
+            "The Government of India Act, 1935",
+            "The LAHDC Act, 1995",
+            "The Jammu and Kashmir Reorganisation Act, 2019"
+          ],
+          "answer": "D",
+          "explanation": "The Jammu and Kashmir Reorganisation Act, 2019 created the Union Territory of Ladakh (and the UT of Jammu and Kashmir) with effect from 31 October 2019.",
+          "steps": [
+            "UT status came in 2019.",
+            "The law of 2019 was the J&K Reorganisation Act."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-administration-02",
+          "prompt": "The administration of the Union Territory of Ladakh is headed by a:",
+          "options": [
+            "Chief Minister",
+            "Lieutenant Governor",
+            "Governor",
+            "Chief Justice"
+          ],
+          "answer": "B",
+          "explanation": "Ladakh is a UT without a legislature, so it has no Chief Minister. The President administers it through a Lieutenant Governor.",
+          "steps": [
+            "No legislature → no Chief Minister.",
+            "UTs are run through an administrator — in Ladakh, the Lieutenant Governor."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "order",
+            "title": "Who runs Ladakh",
+            "items": [
+              "President of India",
+              "Lieutenant Governor (appointed under Article 239)",
+              "UT of Ladakh (no legislature)"
+            ],
+            "axis": "Top → down"
+          }
+        },
+        {
+          "id": "lsb-ladakh-administration-03",
+          "prompt": "Which of the following is true of the Union Territory of Ladakh?",
+          "options": [
+            "It is a Union Territory without a legislature",
+            "It is a Union Territory with an elected Legislative Assembly",
+            "It is a full state of India",
+            "It is still a part of the state of Jammu and Kashmir"
+          ],
+          "answer": "A",
+          "explanation": "Section 3 of the J&K Reorganisation Act, 2019 formed Ladakh as a Union Territory without a legislature.",
+          "steps": [
+            "J&K UT got a legislature; Ladakh UT did not.",
+            "So Ladakh is a UT without a legislature."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-administration-04",
+          "prompt": "How many Lok Sabha seats does Ladakh have?",
+          "options": [
+            "2",
+            "3",
+            "1",
+            "4"
+          ],
+          "answer": "C",
+          "explanation": "Ladakh has a single Lok Sabha constituency, named Ladakh.",
+          "steps": [
+            "The whole UT forms one constituency.",
+            "So the answer is 1."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-administration-05",
+          "prompt": "Which is the largest Union Territory of India by area?",
+          "options": [
+            "Jammu and Kashmir",
+            "Ladakh",
+            "Andaman and Nicobar Islands",
+            "Delhi"
+          ],
+          "answer": "B",
+          "explanation": "Ladakh, at about 59,000 sq km, is India's largest Union Territory by area, though it is among the least populated.",
+          "steps": [
+            "Ladakh ≈ 59,000 sq km.",
+            "Jammu and Kashmir UT (administered area) and the Andaman Islands are smaller."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ladakh-administration-06",
+          "prompt": "The Ladakh Autonomous Hill Development Council (LAHDC), Kargil, came into existence in:",
+          "options": [
+            "1995",
+            "2019",
+            "1979",
+            "2003"
+          ],
+          "answer": "D",
+          "explanation": "LAHDC Kargil came into existence in July 2003. LAHDC Leh was earlier, in 1995.",
+          "steps": [
+            "Leh first (1995), Kargil later (2003)."
+          ],
+          "difficulty": "medium",
+          "shortcut": "Leh Leads: Leh 1995, Kargil 2003."
+        },
+        {
+          "id": "lsb-ladakh-administration-07",
+          "prompt": "After Sankoo was notified as a district in October 2026, how many districts does Ladakh have?",
+          "options": [
+            "2",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": "C",
+          "explanation": "Ladakh had two districts (Leh and Kargil). Five new ones — Nubra, Sham, Changthang, Zanskar and Drass — were notified in April 2026, and Sankoo on 16 October 2026, making eight.",
+          "steps": [
+            "Old: 2. April 2026: +5. October 2026: +1 (Sankoo).",
+            "2 + 5 + 1 = 8."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ladakh-administration-08",
+          "prompt": "Which of the following districts created in April 2026 was carved out of Kargil district?",
+          "options": [
+            "Zanskar",
+            "Nubra",
+            "Sham",
+            "Changthang"
+          ],
+          "answer": "A",
+          "explanation": "Zanskar and Drass (April 2026) and later Sankoo (October 2026) were carved out of Kargil. Nubra, Sham and Changthang were carved out of Leh.",
+          "steps": [
+            "Leh's three: Nubra, Sham, Changthang.",
+            "Kargil's: Zanskar, Drass (and Sankoo later) → Zanskar."
+          ],
+          "difficulty": "medium",
+          "shortcut": "Leh gave N-S-C; Kargil gave Z-D, then Sankoo.",
+          "diagram": {
+            "type": "grid",
+            "title": "Ladakh's eight districts",
+            "note": "Leh gave 3 (Nubra, Sham, Changthang); Kargil gave 3 (Zanskar, Drass, then Sankoo).",
+            "headers": [
+              "District",
+              "Carved out of",
+              "HQ",
+              "When"
+            ],
+            "rows": [
+              [
+                "Leh",
+                "Ladakh district",
+                "Leh",
+                "1979"
+              ],
+              [
+                "Kargil",
+                "Ladakh district",
+                "Kargil",
+                "1979"
+              ],
+              [
+                "Nubra",
+                "Leh",
+                "Diskit",
+                "April 2026"
+              ],
+              [
+                "Sham",
+                "Leh",
+                "Khaltse",
+                "April 2026"
+              ],
+              [
+                "Changthang",
+                "Leh",
+                "Nyoma",
+                "April 2026"
+              ],
+              [
+                "Zanskar",
+                "Kargil",
+                "Padum",
+                "April 2026"
+              ],
+              [
+                "Drass",
+                "Kargil",
+                "Drass-Ranbirpura",
+                "April 2026"
+              ],
+              [
+                "Sankoo",
+                "Kargil",
+                "—",
+                "16 October 2026"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lsb-ladakh-administration-09",
+          "prompt": "What is the headquarters of the new Nubra district?",
+          "options": [
+            "Diskit",
+            "Nyoma",
+            "Khaltse",
+            "Padum"
+          ],
+          "answer": "A",
+          "explanation": "Nubra district's headquarters is Diskit. Nyoma is the HQ of Changthang, Khaltse of Sham and Padum of Zanskar.",
+          "steps": [
+            "Diskit is the main town of the Nubra valley.",
+            "So Nubra's HQ is Diskit."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ladakh-administration-10",
+          "prompt": "The Union Territory of Ladakh shares a common High Court with:",
+          "options": [
+            "Himachal Pradesh",
+            "Punjab and Haryana",
+            "Jammu and Kashmir",
+            "Delhi"
+          ],
+          "answer": "C",
+          "explanation": "Under the J&K Reorganisation Act, 2019, the High Court of Jammu and Kashmir became the common High Court for both UTs — Jammu and Kashmir, and Ladakh.",
+          "steps": [
+            "Both UTs came from the old J&K state.",
+            "They kept one common High Court."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ladakh-administration-11",
+          "prompt": "Which pair of hydroelectric project and river is correctly matched?",
+          "options": [
+            "Chutak – Indus",
+            "Nimoo Bazgo – Suru",
+            "Chutak – Shyok",
+            "Nimoo Bazgo – Indus"
+          ],
+          "answer": "D",
+          "explanation": "The 45 MW Nimoo Bazgo project is on the Indus near Alchi; the 44 MW Chutak project is on the Suru river in Kargil district.",
+          "steps": [
+            "Nimoo Bazgo → Indus.",
+            "Chutak → Suru, so any other river with Chutak is wrong."
+          ],
+          "difficulty": "hard",
+          "shortcut": "N with I, C with S.",
+          "diagram": {
+            "type": "grid",
+            "title": "Hydro projects and rivers",
+            "headers": [
+              "Project",
+              "River",
+              "Size"
+            ],
+            "rows": [
+              [
+                "Nimoo Bazgo",
+                "Indus",
+                "45 MW (NHPC)"
+              ],
+              [
+                "Chutak",
+                "Suru",
+                "44 MW (NHPC)"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lsb-ladakh-administration-12",
+          "prompt": "In October 2023 the Union Cabinet approved a transmission line (Green Energy Corridor Phase-II) for a 13 GW renewable energy project in Ladakh. Where is this project planned?",
+          "options": [
+            "Hanle",
+            "Pang",
+            "Dras",
+            "Padum"
+          ],
+          "answer": "B",
+          "explanation": "The Ministry of New and Renewable Energy planned 13 GW of renewable capacity with 12 GWh of battery storage at Pang in Ladakh; the Cabinet approved its transmission line on 18 October 2023.",
+          "steps": [
+            "13 GW + battery storage → Pang.",
+            "Hanle is known for the observatory and Dark Sky Reserve, not this project."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ladakh-administration-13",
+          "prompt": "Which pair of new district and headquarters is NOT correct?",
+          "options": [
+            "Sham – Khaltse",
+            "Zanskar – Padum",
+            "Changthang – Diskit",
+            "Nubra – Diskit"
+          ],
+          "answer": "C",
+          "explanation": "Changthang's headquarters is Nyoma, not Diskit. Diskit is the HQ of Nubra. Sham – Khaltse and Zanskar – Padum are correct.",
+          "steps": [
+            "Correct pairs: Nubra–Diskit, Sham–Khaltse, Changthang–Nyoma, Zanskar–Padum, Drass–Drass-Ranbirpura.",
+            "So 'Changthang – Diskit' is wrong."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Ladakh's eight districts",
+            "note": "Leh gave 3 (Nubra, Sham, Changthang); Kargil gave 3 (Zanskar, Drass, then Sankoo).",
+            "headers": [
+              "District",
+              "Carved out of",
+              "HQ",
+              "When"
+            ],
+            "rows": [
+              [
+                "Leh",
+                "Ladakh district",
+                "Leh",
+                "1979"
+              ],
+              [
+                "Kargil",
+                "Ladakh district",
+                "Kargil",
+                "1979"
+              ],
+              [
+                "Nubra",
+                "Leh",
+                "Diskit",
+                "April 2026"
+              ],
+              [
+                "Sham",
+                "Leh",
+                "Khaltse",
+                "April 2026"
+              ],
+              [
+                "Changthang",
+                "Leh",
+                "Nyoma",
+                "April 2026"
+              ],
+              [
+                "Zanskar",
+                "Kargil",
+                "Padum",
+                "April 2026"
+              ],
+              [
+                "Drass",
+                "Kargil",
+                "Drass-Ranbirpura",
+                "April 2026"
+              ],
+              [
+                "Sankoo",
+                "Kargil",
+                "—",
+                "16 October 2026"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lsb-ladakh-administration-14",
+          "prompt": "The Lieutenant Governor of Ladakh is appointed by the President under which Article of the Constitution?",
+          "options": [
+            "Article 239",
+            "Article 370",
+            "Article 356",
+            "Article 324"
+          ],
+          "answer": "A",
+          "explanation": "Article 239 provides that every Union Territory is administered by the President through an administrator. The J&K Reorganisation Act defines the Lieutenant Governor as that administrator.",
+          "steps": [
+            "Article 239 = administration of UTs.",
+            "370 = old J&K special status; 356 = President's Rule; 324 = Election Commission."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "order",
+            "title": "Who runs Ladakh",
+            "items": [
+              "President of India",
+              "Lieutenant Governor (appointed under Article 239)",
+              "UT of Ladakh (no legislature)"
+            ],
+            "axis": "Top → down"
+          }
+        },
+        {
+          "id": "lsb-ladakh-administration-15",
+          "prompt": "Under the Ladakh Official Languages Regulation, 2025, which of the following is NOT an official language of Ladakh?",
+          "options": [
+            "Bhoti",
+            "Purgi",
+            "Urdu",
+            "Balti"
+          ],
+          "answer": "D",
+          "explanation": "The official languages are English, Hindi, Urdu, Bhoti and Purgi. Balti is not in the list, though the regulation provides for promoting it along with Shina, Brokskat and Ladakhi.",
+          "steps": [
+            "Official list: English, Hindi, Urdu, Bhoti, Purgi.",
+            "Balti is missing from it."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Official languages of Ladakh (Regulation, 2025)",
+            "note": "Memory hook: E-H-U-B-P",
+            "headers": [
+              "#",
+              "Language"
+            ],
+            "rows": [
+              [
+                "1",
+                "English"
+              ],
+              [
+                "2",
+                "Hindi"
+              ],
+              [
+                "3",
+                "Urdu"
+              ],
+              [
+                "4",
+                "Bhoti"
+              ],
+              [
+                "5",
+                "Purgi"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

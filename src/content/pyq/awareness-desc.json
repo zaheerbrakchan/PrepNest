@@ -1,0 +1,1798 @@
+{
+  "pyqs": {
+    "banking-basics": [
+      {
+        "id": "pyq-banking-basics-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025",
+        "prompt": "A Kisan Credit Card (KCC) can NOT be issued by which of the following?",
+        "options": [
+          "Payments banks",
+          "Cooperative banks",
+          "Small finance banks",
+          "Public sector banks",
+          "Regional Rural Banks"
+        ],
+        "answer": "A",
+        "explanation": "A KCC is a loan (credit) product. Payments banks are not allowed to give any loans, so they cannot issue a KCC.",
+        "steps": [
+          "A KCC gives farmers short-term credit for crops and allied work.",
+          "Only lenders can issue it: commercial banks, RRBs, cooperative banks and small finance banks.",
+          "Payments banks can take deposits and make payments, but they cannot lend.",
+          "So payments banks cannot issue a KCC."
+        ],
+        "shortcut": "Payments bank = no loans, so no credit card and no KCC.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-banking-basics-02",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025",
+        "prompt": "Has the RBI prescribed a particular colour of ink that must be used for writing cheques?",
+        "options": [
+          "Yes, green ink only, for government cheques",
+          "Yes, only black ink is allowed",
+          "Yes, only blue ink is allowed",
+          "No, the RBI has not prescribed any particular ink colour",
+          "Yes, blue or black ink only"
+        ],
+        "answer": "D",
+        "explanation": "There is no RBI rule on the colour of ink for writing cheques. Messages claiming such a rule were officially called fake.",
+        "steps": [
+          "Fake messages claimed that cheques written in some ink colours would be rejected.",
+          "The RBI has made no such rule.",
+          "What matters is that the cheque is clear, correctly filled and has no alterations."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-banking-basics-03",
+        "exam": "IBPS RRB PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Mains 2024",
+        "prompt": "As per RBI norms, a savings or current account is treated as 'inoperative' when there has been no customer-induced transaction in it for more than:",
+        "options": [
+          "1 year",
+          "2 years",
+          "5 years",
+          "10 years",
+          "6 months"
+        ],
+        "answer": "B",
+        "explanation": "An account with no customer-made transaction for over 2 years is classified as inoperative (dormant).",
+        "steps": [
+          "Customer-induced transactions are deposits, withdrawals or transfers made by the customer.",
+          "Interest credited by the bank does not count.",
+          "If none happen for over 2 years, the account becomes inoperative.",
+          "If the money stays unclaimed for 10 years, it goes to the DEA Fund."
+        ],
+        "shortcut": "2 years → inoperative; 10 years → DEA Fund.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-banking-basics-04",
+        "exam": "IBPS RRB PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Mains 2024",
+        "prompt": "The UDGAM portal launched by the RBI helps people to:",
+        "options": [
+          "File complaints against banks",
+          "Open a zero-balance account",
+          "Check their credit score",
+          "Apply for a home loan online",
+          "Search for their unclaimed deposits across many banks at one place"
+        ],
+        "answer": "E",
+        "explanation": "UDGAM is a centralised RBI web portal where the public can search for unclaimed deposits lying in several banks in one go.",
+        "steps": [
+          "Many old accounts are forgotten after the holder moves or dies.",
+          "After 10 years such money is moved to the RBI's DEA Fund, but it still belongs to the depositor.",
+          "UDGAM (launched in August 2023) lets a person search many banks together.",
+          "The person can then claim the money from the bank."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-banking-basics-05",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2022; the reported item was about White Label ATMs",
+        "prompt": "ATMs that are set up, owned and operated by non-bank companies are called:",
+        "options": [
+          "Micro ATMs",
+          "Brown Label ATMs",
+          "White Label ATMs",
+          "Green Label ATMs",
+          "Onsite ATMs"
+        ],
+        "answer": "C",
+        "explanation": "White Label ATMs belong to non-bank entities authorised by the RBI under the Payment and Settlement Systems Act, 2007.",
+        "steps": [
+          "Brown Label ATM: the hardware is owned by a service provider, but a bank's brand is on it.",
+          "White Label ATM: a non-bank company owns and runs it under its own brand.",
+          "Such companies need RBI authorisation under the PSS Act, 2007."
+        ],
+        "shortcut": "White = non-bank's own brand; Brown = bank's brand on someone else's machine.",
+        "difficulty": "easy"
+      }
+    ],
+    "rbi-monetary-policy": [
+      {
+        "id": "pyq-rbi-monetary-policy-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025",
+        "prompt": "Through which facility does the RBI absorb surplus liquidity from banks overnight WITHOUT giving any collateral in return?",
+        "options": [
+          "Bank Rate",
+          "Standing Deposit Facility (SDF)",
+          "Repo rate window",
+          "Cash Reserve Ratio",
+          "Marginal Standing Facility (MSF)"
+        ],
+        "answer": "B",
+        "explanation": "Under the SDF, banks park extra money with the RBI and the RBI does not have to give government securities as collateral. The SDF rate is the floor of the policy corridor.",
+        "steps": [
+          "MSF and repo give money to banks, so they inject liquidity.",
+          "Reverse repo absorbs money but the RBI must give securities as collateral.",
+          "SDF (from April 2022) absorbs money without collateral.",
+          "So the answer is SDF."
+        ],
+        "shortcut": "Corridor: SDF (floor) < Repo < MSF (ceiling).",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-rbi-monetary-policy-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024",
+        "prompt": "Under the Banking Regulation Act, 1949, what is the maximum Statutory Liquidity Ratio (SLR) that the RBI can prescribe?",
+        "options": [
+          "20% of NDTL",
+          "25% of NDTL",
+          "30% of NDTL",
+          "40% of NDTL",
+          "50% of NDTL"
+        ],
+        "answer": "D",
+        "explanation": "Section 24 of the Banking Regulation Act lets the RBI set SLR up to 40% of a bank's net demand and time liabilities.",
+        "steps": [
+          "SLR is the share of deposits a bank must keep in liquid assets such as cash, gold and government securities.",
+          "Section 24 of the BR Act gives the RBI this power.",
+          "The upper limit is 40% of NDTL; there is no legal floor now."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-rbi-monetary-policy-03",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2023",
+        "prompt": "In August 2023 the RBI asked banks to keep an incremental CRR (I-CRR) on the increase in their deposits (NDTL) between 19 May and 28 July 2023. What was the rate of this I-CRR?",
+        "options": [
+          "10%",
+          "15%",
+          "4%",
+          "4.5%",
+          "5%"
+        ],
+        "answer": "A",
+        "explanation": "The RBI imposed a temporary I-CRR of 10% on the increase in NDTL in that period to soak up extra money (partly from the return of ₹2000 notes). It was later released in stages of 25%, 25% and 50%.",
+        "steps": [
+          "Banks got a lot of new deposits after ₹2000 notes were withdrawn.",
+          "To absorb this surplus money, the RBI set I-CRR at 10% on the increase in NDTL.",
+          "It was a temporary step and was returned to banks in three stages."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-rbi-monetary-policy-04",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025; the reported item asked about WMA limits; this version asks the concept",
+        "prompt": "Ways and Means Advances (WMA) given by the RBI are meant to:",
+        "options": [
+          "Refinance agricultural loans of RRBs",
+          "Lend to foreign central banks",
+          "Provide capital to public sector banks",
+          "Give long-term loans to private companies",
+          "Help the Centre and the States meet temporary mismatches between their receipts and payments"
+        ],
+        "answer": "E",
+        "explanation": "WMA is a short-term advance from the RBI to governments to cover temporary gaps between money coming in and money going out. If the limit is crossed, it becomes an overdraft.",
+        "steps": [
+          "Governments sometimes have to pay before taxes come in.",
+          "The RBI, as banker to the government, gives Ways and Means Advances to fill this short gap.",
+          "WMA beyond the agreed limit is treated as an overdraft."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-rbi-monetary-policy-05",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025; also asked in IBPS PO Mains 2025 as 'PRAVAAH is related to?'",
+        "prompt": "PRAVAAH is an RBI portal for applying for licences and approvals online. What does the letter 'V' in PRAVAAH stand for?",
+        "options": [
+          "Vision",
+          "Verification",
+          "Validation",
+          "Value",
+          "Vigilance"
+        ],
+        "answer": "C",
+        "explanation": "PRAVAAH stands for Platform for Regulatory Application, VAlidation And AutHorisation.",
+        "steps": [
+          "PRAVAAH = Platform for Regulatory Application, VAlidation And AutHorisation.",
+          "It is an RBI portal launched in 2024.",
+          "So 'V' stands for Validation."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "banking-terms": [
+      {
+        "id": "pyq-banking-terms-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024",
+        "prompt": "Under the RBI's Basel III rules, what is the minimum Common Equity Tier 1 (CET1) ratio a bank must keep, including the Capital Conservation Buffer?",
+        "options": [
+          "11.5%",
+          "5.5%",
+          "7%",
+          "8%",
+          "9%"
+        ],
+        "answer": "D",
+        "explanation": "The minimum CET1 is 5.5% and the Capital Conservation Buffer (CCB) is 2.5%, which must also be in CET1. Together that makes 8%.",
+        "steps": [
+          "Minimum CET1 under RBI's Basel III norms = 5.5% of risk-weighted assets.",
+          "Capital Conservation Buffer = 2.5%, held in CET1.",
+          "5.5% + 2.5% = 8%.",
+          "(Total CRAR is 9% + 2.5% CCB = 11.5%.)"
+        ],
+        "shortcut": "CET1 5.5 + CCB 2.5 = 8; CRAR 9 + CCB 2.5 = 11.5.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-banking-terms-02",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2022; the reported item was about the penalty for missing priority sector targets",
+        "prompt": "What happens when a commercial bank fails to meet its priority sector lending (PSL) target?",
+        "options": [
+          "It must deposit the shortfall in the RIDF and other funds with NABARD and other agencies",
+          "It must pay the shortfall as tax",
+          "It must stop all other lending",
+          "It must raise its CRR",
+          "Its banking licence is cancelled"
+        ],
+        "answer": "A",
+        "explanation": "The shortfall in PSL is placed in the Rural Infrastructure Development Fund (RIDF) with NABARD and in similar funds with NHB, SIDBI and MUDRA, usually at low interest.",
+        "steps": [
+          "Banks must lend a set share of their credit to priority sectors.",
+          "If they fall short, the RBI allots the shortfall amount to RIDF and other funds.",
+          "The bank earns low interest on this money, which acts as a penalty."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-banking-terms-03",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025",
+        "prompt": "Priority sector lending targets do NOT apply to which of the following?",
+        "options": [
+          "Regional Rural Banks",
+          "Urban cooperative banks",
+          "Payments banks",
+          "Foreign banks",
+          "Small finance banks"
+        ],
+        "answer": "C",
+        "explanation": "Payments banks cannot give loans, so priority sector lending targets do not apply to them.",
+        "steps": [
+          "PSL targets apply to lending banks: commercial banks (including foreign banks), RRBs, SFBs and UCBs.",
+          "Payments banks only accept deposits and offer payment services.",
+          "With no lending, there can be no PSL target."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-banking-terms-04",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2022; the reported item was about a Russian bank's Vostro account with an Indian bank",
+        "prompt": "A Vostro account is:",
+        "options": [
+          "An account a domestic bank keeps for a foreign bank, in the domestic currency",
+          "A joint account of two Indian banks",
+          "An account held by the RBI with the IMF",
+          "A fixed deposit of an NRI",
+          "An account an Indian bank holds abroad in foreign currency"
+        ],
+        "answer": "A",
+        "explanation": "Vostro means 'your account with us'. It is the account a foreign bank keeps with a domestic bank, in the domestic currency (for India, in rupees).",
+        "steps": [
+          "Nostro = 'our account with you': an Indian bank's account abroad in foreign currency.",
+          "Vostro = 'your account with us': a foreign bank's account in India in rupees.",
+          "Special Rupee Vostro Accounts allow trade to be settled in rupees."
+        ],
+        "shortcut": "Nostro = ours (abroad); Vostro = yours (here).",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-banking-terms-05",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025",
+        "prompt": "The Central KYC Records Registry (CKYCR), which stores customers' KYC records for all financial institutions, is managed by:",
+        "options": [
+          "NABARD",
+          "NPCI",
+          "SEBI",
+          "CERSAI",
+          "UIDAI"
+        ],
+        "answer": "D",
+        "explanation": "CKYCR is run by CERSAI (Central Registry of Securitisation Asset Reconstruction and Security Interest of India). A customer gets a 14-digit KYC identifier that any regulated entity can use.",
+        "steps": [
+          "C-KYC lets a customer do KYC once and use it with many banks and institutions.",
+          "The records are kept in a central registry.",
+          "This registry is managed by CERSAI.",
+          "The customer receives a 14-digit CKYC number."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "financial-institutions": [
+      {
+        "id": "pyq-financial-institutions-01",
+        "exam": "IBPS RRB PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Mains 2024",
+        "prompt": "Under the RBI's 2024 guidelines, which type of bank can voluntarily apply to transition into a universal bank, if it meets the conditions?",
+        "options": [
+          "Payments banks",
+          "Small finance banks",
+          "Local area banks",
+          "Regional Rural Banks",
+          "Urban cooperative banks"
+        ],
+        "answer": "B",
+        "explanation": "The RBI allowed eligible small finance banks (scheduled, listed, with a 5-year track record, net worth of at least ₹1,000 crore and low NPAs) to apply to become universal banks.",
+        "steps": [
+          "Small finance banks serve small borrowers but have some limits.",
+          "In 2024 the RBI set conditions for them to become full (universal) banks.",
+          "Key conditions: scheduled status, listed shares, 5 years' good record, net worth ₹1,000 crore or more, profits and low NPAs."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-financial-institutions-02",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2023",
+        "prompt": "Public sector general insurance companies such as National Insurance, Oriental Insurance and United India Insurance are owned by:",
+        "options": [
+          "State Bank of India",
+          "IRDAI",
+          "The Reserve Bank of India",
+          "LIC of India",
+          "The Government of India"
+        ],
+        "answer": "E",
+        "explanation": "These are public sector general insurers owned by the Government of India. IRDAI is only their regulator, not their owner.",
+        "steps": [
+          "Public sector general insurers: New India Assurance, National, Oriental and United India.",
+          "Their owner is the Government of India.",
+          "IRDAI regulates insurance companies but does not own them."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-financial-institutions-03",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025; DICGC was asked about; also SBI PO Mains 2023 on deposit insurance cover",
+        "prompt": "The Deposit Insurance and Credit Guarantee Corporation (DICGC), which insures bank deposits up to ₹5 lakh per depositor per bank, is a wholly owned subsidiary of:",
+        "options": [
+          "State Bank of India",
+          "The Ministry of Finance",
+          "The Reserve Bank of India",
+          "LIC of India",
+          "NABARD"
+        ],
+        "answer": "C",
+        "explanation": "DICGC was set up under the DICGC Act, 1961 and is fully owned by the RBI. It covers deposits up to ₹5 lakh (principal and interest) per depositor in each bank.",
+        "steps": [
+          "DICGC protects small depositors if a bank fails.",
+          "It is a 100% subsidiary of the RBI.",
+          "Cover: up to ₹5 lakh per depositor per bank, principal plus interest."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-financial-institutions-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025",
+        "prompt": "Which of the following deposits is NOT insured by the DICGC?",
+        "options": [
+          "Recurring deposits of a salaried person",
+          "Deposits of the Central and State Governments",
+          "Current account of a small trader",
+          "Savings deposits of an individual",
+          "Fixed deposits of a senior citizen"
+        ],
+        "answer": "B",
+        "explanation": "DICGC does not insure deposits of Central or State Governments, foreign governments and inter-bank deposits. Ordinary people's savings, fixed, recurring and current deposits are insured.",
+        "steps": [
+          "DICGC covers savings, fixed, current and recurring deposits of the public.",
+          "It excludes deposits of the Central/State Governments, foreign governments and other banks.",
+          "So government deposits are not insured."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-financial-institutions-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024; TReDS also came up in IBPS RRB PO Mains 2024",
+        "prompt": "TReDS (Trade Receivables Discounting System) is an electronic platform that mainly helps:",
+        "options": [
+          "Investors to trade government bonds",
+          "Exporters to buy foreign currency",
+          "Farmers to sell crops online",
+          "MSMEs to get their bills (receivables) from large buyers financed quickly",
+          "Banks to sell bad loans"
+        ],
+        "answer": "D",
+        "explanation": "On TReDS, invoices that MSMEs raise on large buyers are discounted by financiers, so the MSME gets its money fast instead of waiting months. It is authorised by the RBI under the PSS Act.",
+        "steps": [
+          "MSMEs often wait a long time to be paid by big companies.",
+          "On TReDS, the MSME uploads the invoice and the buyer accepts it.",
+          "Banks and NBFCs bid to finance it, and the MSME gets paid early."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-financial-institutions-06",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2023; the reported item was about an IPPB–SIDBI tie-up; this version asks the static fact",
+        "prompt": "India Post Payments Bank (IPPB), launched in 2018, is owned 100% by the Government of India through:",
+        "options": [
+          "The Department of Posts",
+          "The Reserve Bank of India",
+          "NABARD",
+          "State Bank of India",
+          "The Department of Financial Services"
+        ],
+        "answer": "A",
+        "explanation": "IPPB is a payments bank fully owned by the Government of India under the Department of Posts. It uses post offices and postmen to give banking services at the doorstep.",
+        "steps": [
+          "IPPB was launched in September 2018.",
+          "It is a payments bank under the Department of Posts, Ministry of Communications.",
+          "It reaches villages through the postal network."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "digital-payments": [
+      {
+        "id": "pyq-digital-payments-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025",
+        "prompt": "The Aadhaar Enabled Payment System (AePS) is operated by:",
+        "options": [
+          "SEBI",
+          "Ministry of Electronics and IT",
+          "UIDAI",
+          "RBI",
+          "NPCI"
+        ],
+        "answer": "E",
+        "explanation": "AePS is run by the National Payments Corporation of India (NPCI). It lets a person withdraw cash or check balance using Aadhaar number and fingerprint, usually through a business correspondent.",
+        "steps": [
+          "AePS uses Aadhaar plus biometric verification.",
+          "UIDAI only verifies the identity; it does not run the payment system.",
+          "The payment system is run by NPCI."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-digital-payments-02",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025; IBPS PO Mains 2025 similarly asked about the minimum balance in an e-rupee wallet",
+        "prompt": "Which statement about the RBI's retail digital rupee (e₹-R) is correct?",
+        "options": [
+          "It earns interest like a savings account",
+          "It needs a minimum balance of ₹1,000 in the wallet",
+          "It does not earn any interest",
+          "It is issued by commercial banks on their own",
+          "It is a cryptocurrency"
+        ],
+        "answer": "C",
+        "explanation": "The e₹ is a digital form of cash issued by the RBI. Like a currency note, it does not earn interest and needs no minimum balance.",
+        "steps": [
+          "e₹ is Central Bank Digital Currency: legal tender issued by the RBI.",
+          "Banks only distribute it through wallets.",
+          "Like cash in your pocket, it pays no interest."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-digital-payments-03",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2022",
+        "prompt": "The RBI launched the first pilot of the wholesale digital rupee (e₹-W) on 1 November 2022. What was it used for?",
+        "options": [
+          "Paying electricity bills",
+          "Sending remittances to Nepal",
+          "Paying salaries of government staff",
+          "Settling secondary-market transactions in government securities",
+          "Retail shopping payments"
+        ],
+        "answer": "D",
+        "explanation": "The wholesale CBDC pilot began on 1 November 2022 with nine banks, for settling secondary-market deals in government securities. The retail pilot followed on 1 December 2022.",
+        "steps": [
+          "Wholesale CBDC is for transactions between financial institutions.",
+          "Its first use case was settling government securities trades.",
+          "Retail e₹ for the public came a month later, on 1 December 2022."
+        ],
+        "shortcut": "Wholesale: 1 Nov 2022; Retail: 1 Dec 2022.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-digital-payments-04",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2023",
+        "prompt": "The RBI's Digital Payments Index (DPI) measures how far digital payments have spread in India. What is its base period?",
+        "options": [
+          "March 2018",
+          "March 2020",
+          "March 2021",
+          "March 2015",
+          "March 2016"
+        ],
+        "answer": "A",
+        "explanation": "The DPI uses March 2018 as the base, with the index set at 100. It has five parameters and is published twice a year.",
+        "steps": [
+          "Base period: March 2018 = 100.",
+          "Parameters: payment enablers, demand-side and supply-side infrastructure, payment performance, and consumer centricity.",
+          "A higher index means more digital payments."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-digital-payments-05",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2023; the reported item was statement-based on card tokenisation",
+        "prompt": "Under the RBI's card tokenisation rules, which statement is correct?",
+        "options": [
+          "Tokenisation applies only to ATM withdrawals",
+          "Merchants can store full card numbers for faster checkout",
+          "The actual card details are replaced by a unique code called a token",
+          "Tokenisation is compulsory and a fee is charged to the customer",
+          "One token can be used on any device and any merchant"
+        ],
+        "answer": "C",
+        "explanation": "Tokenisation replaces the real card number with a unique token. Merchants cannot store the actual card data, the customer pays no fee, and a token is unique to the card, the merchant (token requestor) and the device.",
+        "steps": [
+          "The real 16-digit card number is not shared with the merchant.",
+          "A token is created with the customer's consent.",
+          "It is free and works only for that card + merchant + device combination."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-digital-payments-06",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025",
+        "prompt": "The Unified Lending Interface (ULI), a platform to make small loans faster using digital data, was developed by:",
+        "options": [
+          "Reserve Bank Innovation Hub, a subsidiary of the RBI",
+          "SIDBI",
+          "NITI Aayog",
+          "SEBI",
+          "NPCI"
+        ],
+        "answer": "A",
+        "explanation": "ULI was developed by the Reserve Bank Innovation Hub (RBIH), which is wholly owned by the RBI. It brings together data such as land records so lenders can give loans quickly.",
+        "steps": [
+          "ULI connects lenders with many data sources (land records, account data and others) with the borrower's consent.",
+          "It speeds up loans, especially for farmers and MSMEs.",
+          "It is built by the Reserve Bank Innovation Hub, an RBI subsidiary."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-digital-payments-07",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024; also asked in SBI PO Mains 2025",
+        "prompt": "Under the RBI's Indo-Nepal Remittance Facility, how much money can a person send to Nepal in one transaction?",
+        "options": [
+          "Up to ₹2 lakh",
+          "Up to ₹10,000",
+          "Up to ₹25,000",
+          "Up to ₹50,000",
+          "Up to ₹1 lakh"
+        ],
+        "answer": "D",
+        "explanation": "The Indo-Nepal Remittance Facility (2008) allows up to ₹50,000 per remittance, with a maximum of 12 remittances in a year.",
+        "steps": [
+          "The facility uses NEFT to send money from India to Nepal.",
+          "Limit: ₹50,000 per transaction.",
+          "A person can make at most 12 such remittances a year."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "financial-inclusion-schemes": [
+      {
+        "id": "pyq-financial-inclusion-schemes-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025",
+        "prompt": "Under the Pradhan Mantri MUDRA Yojana, loans in the 'Shishu' category are given up to:",
+        "options": [
+          "₹10,000",
+          "₹50,000",
+          "₹1 lakh",
+          "₹5 lakh",
+          "₹10 lakh"
+        ],
+        "answer": "B",
+        "explanation": "Shishu loans go up to ₹50,000. Kishore covers above ₹50,000 to ₹5 lakh, and Tarun covers above ₹5 lakh to ₹10 lakh (Tarun Plus goes beyond, up to ₹20 lakh).",
+        "steps": [
+          "MUDRA (2015) gives collateral-free loans to small businesses.",
+          "Shishu: up to ₹50,000.",
+          "Kishore: ₹50,000 to ₹5 lakh.",
+          "Tarun: ₹5 lakh to ₹10 lakh."
+        ],
+        "shortcut": "Shishu → Kishore → Tarun: child → teen → youth, as the loan grows.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-financial-inclusion-schemes-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025; the reported item asked about small account limits",
+        "prompt": "A 'small account' can be opened with simplified KYC. Which limit applies to it?",
+        "options": [
+          "Credits up to ₹10 lakh a year",
+          "Withdrawals up to ₹1 lakh a month",
+          "No limits at all",
+          "It can be held only for 1 month",
+          "Balance can never exceed ₹50,000"
+        ],
+        "answer": "E",
+        "explanation": "In a small account, the balance cannot exceed ₹50,000 at any time, total credits cannot exceed ₹1 lakh in a year, and withdrawals cannot exceed ₹10,000 in a month.",
+        "steps": [
+          "Small accounts help people without full documents to start banking.",
+          "Balance at any time: up to ₹50,000.",
+          "Total credits in a year: up to ₹1 lakh.",
+          "Withdrawals in a month: up to ₹10,000."
+        ],
+        "shortcut": "Small account: 50k balance, 1 lakh a year in, 10k a month out.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-financial-inclusion-schemes-03",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2023; the reported item asked about Direct Benefit Transfer",
+        "prompt": "Direct Benefit Transfer (DBT), under which subsidies and benefits are sent straight into beneficiaries' bank accounts, was launched on:",
+        "options": [
+          "1 April 2016",
+          "8 November 2016",
+          "1 January 2013",
+          "15 August 2014",
+          "28 August 2014"
+        ],
+        "answer": "C",
+        "explanation": "DBT was launched on 1 January 2013 to cut leakages and middlemen by paying benefits directly into bank accounts.",
+        "steps": [
+          "DBT started on 1 January 2013.",
+          "It pays subsidies and scholarships directly into bank accounts.",
+          "Later, Jan Dhan accounts, Aadhaar and mobile numbers (the JAM trinity) made it much stronger."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-financial-inclusion-schemes-04",
+        "exam": "SBI PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2023; the reported item was about the extension of the fund",
+        "prompt": "The RBI's Payments Infrastructure Development Fund (PIDF) is meant to:",
+        "options": [
+          "Recapitalise public sector banks",
+          "Help deploy payment acceptance devices such as PoS machines and QR codes in smaller towns and the North-East",
+          "Fund new RRBs",
+          "Give loans to fintech start-ups",
+          "Insure digital payment frauds"
+        ],
+        "answer": "B",
+        "explanation": "PIDF (2021) subsidises the setting up of payment acceptance points like PoS terminals and QR codes in tier-3 to tier-6 centres, the North-Eastern states, and J&K and Ladakh.",
+        "steps": [
+          "Small towns have few card machines and QR codes.",
+          "PIDF shares the cost of installing them.",
+          "Focus areas: tier-3 to tier-6 centres, the North-East, J&K and Ladakh."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-financial-inclusion-schemes-05",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025; the reported item asked which part of the Gold Monetisation Scheme was discontinued",
+        "prompt": "From 26 March 2025, the Government discontinued two parts of the Gold Monetisation Scheme. Which part did banks remain free to continue?",
+        "options": [
+          "Gold coin sale",
+          "Medium Term Government Deposit",
+          "Long Term Government Deposit",
+          "Short Term Bank Deposit",
+          "Sovereign Gold Bond"
+        ],
+        "answer": "D",
+        "explanation": "The Medium and Long Term Government Deposit parts were stopped. The Short Term Bank Deposit (1–3 years) can continue at each bank's choice.",
+        "steps": [
+          "The Gold Monetisation Scheme (2015) had three deposit types: short, medium and long term.",
+          "Medium Term (5–7 years) and Long Term (12–15 years) deposits were stopped from 26 March 2025.",
+          "Short Term Bank Deposits (1–3 years) can continue if the bank wishes."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-financial-inclusion-schemes-06",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025; the reported item was on PM SVANidhi",
+        "prompt": "PM SVANidhi, which gives collateral-free working capital loans to street vendors, is run by which ministry?",
+        "options": [
+          "Ministry of Housing and Urban Affairs",
+          "Ministry of Rural Development",
+          "Ministry of Labour and Employment",
+          "Ministry of Finance",
+          "Ministry of MSME"
+        ],
+        "answer": "A",
+        "explanation": "PM SVANidhi (launched June 2020) is a scheme of the Ministry of Housing and Urban Affairs for urban street vendors.",
+        "steps": [
+          "Street vendors work mostly in towns and cities.",
+          "So the scheme is run by the Ministry of Housing and Urban Affairs.",
+          "It gives small, collateral-free loans and rewards digital payments."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-financial-inclusion-schemes-07",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025",
+        "prompt": "The 'BHAVISHYA' portal of the Government of India is related to:",
+        "options": [
+          "Skill training for youth",
+          "Housing for the poor",
+          "Student scholarships",
+          "Crop insurance",
+          "Pension processing for retiring central government employees"
+        ],
+        "answer": "E",
+        "explanation": "BHAVISHYA is a portal of the Department of Pension and Pensioners' Welfare. It tracks the pension papers of retiring central government employees so that pension starts on time.",
+        "steps": [
+          "BHAVISHYA is about pensions.",
+          "It lets the retiring employee track each step of pension sanction online.",
+          "It is run by the Department of Pension and Pensioners' Welfare."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "indian-economy": [
+      {
+        "id": "pyq-indian-economy-01",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2023",
+        "prompt": "Which body recommends how the taxes collected by the Centre are shared between the Centre and the States?",
+        "options": [
+          "NITI Aayog",
+          "GST Council",
+          "Finance Commission",
+          "Reserve Bank of India",
+          "Comptroller and Auditor General"
+        ],
+        "answer": "C",
+        "explanation": "The Finance Commission, set up under Article 280 of the Constitution every five years, recommends how central taxes are divided between the Centre and the States.",
+        "steps": [
+          "Article 280 provides for a Finance Commission.",
+          "The President sets it up every five years.",
+          "It recommends the States' share in central taxes and how it is divided among States."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-indian-economy-02",
+        "exam": "IBPS RRB PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Mains 2024",
+        "prompt": "The Minimum Support Price (MSP) for crops is announced by the Government on the recommendation of:",
+        "options": [
+          "Ministry of Food Processing",
+          "NABARD",
+          "Food Corporation of India",
+          "Commission for Agricultural Costs and Prices (CACP)",
+          "NITI Aayog"
+        ],
+        "answer": "D",
+        "explanation": "The CACP studies farming costs and recommends MSPs. The Cabinet Committee on Economic Affairs then approves them.",
+        "steps": [
+          "CACP is an attached office of the Ministry of Agriculture.",
+          "It recommends MSP for major crops.",
+          "The Government (CCEA) takes the final decision."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-indian-economy-03",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025",
+        "prompt": "Since 2018–19, the Government has fixed the MSP of notified crops at a level of at least how many times the cost of production (A2+FL)?",
+        "options": [
+          "1.5 times",
+          "2 times",
+          "2.5 times",
+          "3 times",
+          "1.25 times"
+        ],
+        "answer": "A",
+        "explanation": "MSP is fixed at least 1.5 times the all-India weighted average cost of production (A2+FL), which gives farmers at least a 50% return over cost.",
+        "steps": [
+          "A2+FL = paid-out costs plus the value of family labour.",
+          "MSP is at least 1.5 times this cost.",
+          "This means a return of at least 50% over cost."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-indian-economy-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024",
+        "prompt": "The PM Gati Shakti National Master Plan for infrastructure is driven by how many 'engines'?",
+        "options": [
+          "Five",
+          "Six",
+          "Seven",
+          "Eight",
+          "Ten"
+        ],
+        "answer": "C",
+        "explanation": "PM Gati Shakti (2021) is driven by seven engines: roads, railways, ports, waterways, airports, mass transport and logistics infrastructure.",
+        "steps": [
+          "Gati Shakti joins up infrastructure planning across ministries on one digital platform.",
+          "Its seven engines: roads, railways, ports, waterways, airports, mass transport, logistics infrastructure."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-indian-economy-05",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2023; the reported item was on the VGF scheme for battery energy storage (BESS)",
+        "prompt": "Viability Gap Funding (VGF) by the Government is best described as:",
+        "options": [
+          "A grant to make socially useful projects financially viable when they cannot earn enough on their own",
+          "Funding to cover a State's budget deficit",
+          "A tax refund for exporters",
+          "A guarantee for bank deposits",
+          "A loan to farmers at zero interest"
+        ],
+        "answer": "A",
+        "explanation": "VGF is a capital grant for projects (often infrastructure under PPP, or battery energy storage) that are useful for the economy but would not attract investors because their returns are too low.",
+        "steps": [
+          "Some projects are needed but do not earn enough to attract private money.",
+          "The gap between cost and expected earnings is the 'viability gap'.",
+          "The Government fills part of this gap with a grant, called VGF."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-indian-economy-06",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2022",
+        "prompt": "In 2022, which public sector company became India's 12th 'Maharatna' CPSE?",
+        "options": [
+          "Oil India Limited",
+          "Bharat Electronics Limited",
+          "Power Finance Corporation",
+          "REC Limited",
+          "Hindustan Aeronautics Limited"
+        ],
+        "answer": "D",
+        "explanation": "REC Limited (formerly Rural Electrification Corporation) was given Maharatna status in September 2022, becoming the 12th Maharatna.",
+        "steps": [
+          "Maharatna is the highest status for central public sector enterprises.",
+          "It gives more freedom to make investment decisions.",
+          "REC Ltd became the 12th Maharatna in 2022."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-indian-economy-07",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025",
+        "prompt": "The PM JI-VAN Yojana supports second-generation (2G) ethanol projects. What does the letter 'N' in JI-VAN stand for?",
+        "options": [
+          "Nirman",
+          "Nivaran",
+          "Niyojan",
+          "Nidhi",
+          "Nigam"
+        ],
+        "answer": "B",
+        "explanation": "JI-VAN stands for Jaiv Indhan – Vatavaran Anukool fasal awashesh Nivaran, meaning biofuel and environment-friendly disposal of crop residue.",
+        "steps": [
+          "JI-VAN = Jaiv Indhan – Vatavaran Anukool fasal awashesh Nivaran.",
+          "It funds 2G ethanol plants that use crop waste.",
+          "So 'N' stands for Nivaran (disposal/remedy)."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "financial-markets": [
+      {
+        "id": "pyq-financial-markets-01",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2023; the reported item was on types of issues in the primary market",
+        "prompt": "Which of the following is NOT a way of issuing securities in the primary market?",
+        "options": [
+          "Public issue (IPO/FPO)",
+          "Rights issue",
+          "Bonus issue",
+          "Preferential allotment",
+          "Block deal on the stock exchange"
+        ],
+        "answer": "E",
+        "explanation": "Public, rights, bonus and preferential issues are made by the company itself in the primary market. A block deal is the buying and selling of existing shares between investors, which happens in the secondary market.",
+        "steps": [
+          "Primary market = the company issues new securities.",
+          "Public issue, rights issue, bonus issue and preferential allotment are all primary-market issues.",
+          "A block deal transfers existing shares between investors on the exchange, so it is secondary market."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-financial-markets-02",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2022",
+        "prompt": "The Social Stock Exchange (SSE) in India is:",
+        "options": [
+          "A platform only for large listed companies",
+          "A separate exchange run by NITI Aayog",
+          "A separate segment of existing stock exchanges, regulated by SEBI, for social enterprises to raise funds",
+          "A platform for trading carbon credits",
+          "An RBI platform for government bonds"
+        ],
+        "answer": "C",
+        "explanation": "The SSE is a separate segment within recognised stock exchanges (such as NSE and BSE), under a SEBI framework. Non-profit and for-profit social enterprises can raise money, for example through Zero Coupon Zero Principal instruments.",
+        "steps": [
+          "SEBI created the framework in 2022.",
+          "It is a segment of existing exchanges, not a new exchange.",
+          "Social enterprises raise funds for social goals; NPOs can issue Zero Coupon Zero Principal instruments."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-financial-markets-03",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025",
+        "prompt": "Sovereign Gold Bonds are linked to the price of gold of which purity?",
+        "options": [
+          "995",
+          "999",
+          "916",
+          "750",
+          "990"
+        ],
+        "answer": "B",
+        "explanation": "SGBs are priced on gold of 999 purity (24 carat), using prices published by the India Bullion and Jewellers Association.",
+        "steps": [
+          "SGBs are government securities in grams of gold.",
+          "The price is based on 999 purity gold."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-financial-markets-04",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2022; the reported item was on the subscription limit of Sovereign Gold Bonds",
+        "prompt": "Under the Sovereign Gold Bond scheme, what is the maximum amount of gold an individual can buy in one financial year?",
+        "options": [
+          "20 kg",
+          "500 grams",
+          "1 kg",
+          "4 kg",
+          "10 kg"
+        ],
+        "answer": "D",
+        "explanation": "An individual or HUF can buy up to 4 kg of SGBs a financial year; trusts can buy up to 20 kg. The minimum is 1 gram.",
+        "steps": [
+          "Minimum investment: 1 gram.",
+          "Maximum for an individual or HUF: 4 kg per financial year.",
+          "Maximum for trusts and similar bodies: 20 kg."
+        ],
+        "shortcut": "SGB: 1 g min; 4 kg individual; 20 kg trust; 8-year tenure, exit after 5.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-financial-markets-05",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025",
+        "prompt": "NDS-OM, the electronic platform for trading government securities in the secondary market, is owned by:",
+        "options": [
+          "The Reserve Bank of India",
+          "CCIL",
+          "NPCI",
+          "SEBI",
+          "NSE"
+        ],
+        "answer": "A",
+        "explanation": "NDS-OM (Negotiated Dealing System – Order Matching) is owned by the RBI. Trades are settled through the Clearing Corporation of India (CCIL).",
+        "steps": [
+          "NDS-OM is an anonymous order-matching screen for government securities.",
+          "It is owned by the RBI.",
+          "CCIL only clears and settles the trades."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-financial-markets-06",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025; the reported item was on the limits of Certificates of Deposit",
+        "prompt": "What is the minimum amount for which a Certificate of Deposit (CD) can be issued?",
+        "options": [
+          "₹10 lakh",
+          "₹25 lakh",
+          "₹1 crore",
+          "₹1 lakh",
+          "₹5 lakh"
+        ],
+        "answer": "E",
+        "explanation": "A CD is issued for at least ₹5 lakh and in multiples of ₹5 lakh. Banks can issue CDs for 7 days to 1 year; financial institutions for 1 to 3 years.",
+        "steps": [
+          "A CD is a money-market instrument issued at a discount.",
+          "Minimum size: ₹5 lakh, and in multiples of ₹5 lakh.",
+          "Banks: 7 days to 1 year; all-India financial institutions: 1 to 3 years."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-financial-markets-07",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025",
+        "prompt": "A Qualified Institutional Placement (QIP) is a way for:",
+        "options": [
+          "Mutual funds to invest abroad",
+          "Unlisted companies to raise money from the public",
+          "Listed companies to raise capital by issuing shares or convertible securities only to Qualified Institutional Buyers",
+          "Banks to borrow from the RBI",
+          "Retail investors to buy government bonds"
+        ],
+        "answer": "C",
+        "explanation": "Through a QIP, a listed company raises money quickly by selling shares or convertibles only to Qualified Institutional Buyers such as mutual funds, banks and insurance companies.",
+        "steps": [
+          "Only listed companies can use QIP.",
+          "The buyers are only Qualified Institutional Buyers (QIBs).",
+          "It is faster and cheaper than a public issue."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-financial-markets-08",
+        "exam": "SBI PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2023",
+        "prompt": "What is the tenure of the Government's Floating Rate Savings Bonds, 2020 (Taxable)?",
+        "options": [
+          "15 years",
+          "3 years",
+          "5 years",
+          "7 years",
+          "10 years"
+        ],
+        "answer": "D",
+        "explanation": "These RBI-issued bonds have a 7-year tenure. Their interest resets every six months and is linked to the National Savings Certificate rate plus 0.35%.",
+        "steps": [
+          "FRSB 2020 (Taxable) are sold through banks on behalf of the Government.",
+          "Tenure: 7 years.",
+          "Interest = NSC rate + 0.35%, reset every six months."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "international-organisations": [
+      {
+        "id": "pyq-international-organisations-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025",
+        "prompt": "Where are the headquarters of UN Women?",
+        "options": [
+          "New York",
+          "Paris",
+          "Nairobi",
+          "Geneva",
+          "Vienna"
+        ],
+        "answer": "A",
+        "explanation": "UN Women, set up in 2010 for gender equality and women's empowerment, has its headquarters in New York.",
+        "steps": [
+          "UN Women was created in 2010.",
+          "Its headquarters is in New York, USA."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-international-organisations-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025; the reported item asked about a member of the Eurasian Economic Union",
+        "prompt": "Which of the following countries is a member of the Eurasian Economic Union (EAEU)?",
+        "options": [
+          "Azerbaijan",
+          "Uzbekistan",
+          "Kazakhstan",
+          "Turkmenistan",
+          "Georgia"
+        ],
+        "answer": "C",
+        "explanation": "The EAEU has five members: Russia, Belarus, Kazakhstan, Kyrgyzstan and Armenia. Uzbekistan is only an observer.",
+        "steps": [
+          "EAEU members: Russia, Belarus, Kazakhstan, Kyrgyzstan, Armenia.",
+          "Of the options, only Kazakhstan is a member."
+        ],
+        "shortcut": "Remember 'R-B-K-K-A': Russia, Belarus, Kazakhstan, Kyrgyzstan, Armenia.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-international-organisations-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024",
+        "prompt": "Project Nexus, which the RBI joined in 2024 to link the fast payment systems of different countries, was conceived by:",
+        "options": [
+          "BIS Innovation Hub",
+          "SWIFT",
+          "Asian Development Bank",
+          "IMF",
+          "World Bank"
+        ],
+        "answer": "A",
+        "explanation": "Project Nexus was conceived by the Bank for International Settlements (BIS) Innovation Hub. It aims to connect domestic instant payment systems (like UPI) for quick cross-border payments.",
+        "steps": [
+          "Each country has its own instant payment system, such as UPI in India.",
+          "Nexus connects them through one platform instead of many separate links.",
+          "The idea came from the BIS Innovation Hub; India joined with Malaysia, the Philippines, Singapore and Thailand."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-international-organisations-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024; the reported item was on an IFC–Axis Bank blue-finance deal; this version asks the static fact",
+        "prompt": "The International Finance Corporation (IFC), which invests in private sector projects in developing countries, is part of:",
+        "options": [
+          "The New Development Bank",
+          "The Bank for International Settlements",
+          "The IMF",
+          "The World Bank Group",
+          "The Asian Development Bank"
+        ],
+        "answer": "D",
+        "explanation": "IFC (1956) is a member of the World Bank Group and focuses on the private sector. Its headquarters is in Washington, D.C.",
+        "steps": [
+          "World Bank Group: IBRD, IDA, IFC, MIGA and ICSID.",
+          "IFC lends to and invests in private companies.",
+          "So IFC is part of the World Bank Group."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-international-organisations-05",
+        "exam": "IBPS RRB PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Mains 2024",
+        "prompt": "The RAMP (Raising and Accelerating MSME Performance) programme of the Ministry of MSME is supported by:",
+        "options": [
+          "Asian Development Bank",
+          "World Bank",
+          "New Development Bank",
+          "IMF",
+          "JICA"
+        ],
+        "answer": "B",
+        "explanation": "RAMP is a World Bank-assisted programme, started in 2022, to improve MSMEs' access to markets, credit and technology.",
+        "steps": [
+          "RAMP is a central sector scheme of the Ministry of MSME.",
+          "It is supported by the World Bank."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-international-organisations-06",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025; the reported item was about an appointment at the New Development Bank; this version asks the static fact",
+        "prompt": "The New Development Bank (NDB), set up by the BRICS countries, has its headquarters in:",
+        "options": [
+          "Johannesburg",
+          "Brasília",
+          "New Delhi",
+          "Moscow",
+          "Shanghai"
+        ],
+        "answer": "E",
+        "explanation": "The NDB was set up by Brazil, Russia, India, China and South Africa and began work in 2015. Its headquarters is in Shanghai, China.",
+        "steps": [
+          "NDB is the BRICS bank for infrastructure and sustainable development.",
+          "Its headquarters is in Shanghai; its first president was India's K.V. Kamath."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "banking-laws": [
+      {
+        "id": "pyq-banking-laws-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024; also reported in IBPS RRB PO Mains 2024",
+        "prompt": "Under the RBI Integrated Ombudsman Scheme, 2021, besides compensation of up to ₹20 lakh for loss, how much can the Ombudsman award for loss of time, expenses and mental harassment?",
+        "options": [
+          "Up to ₹10,000",
+          "Up to ₹50,000",
+          "Up to ₹1 lakh",
+          "Up to ₹5 lakh",
+          "No such compensation"
+        ],
+        "answer": "C",
+        "explanation": "The Ombudsman can award up to ₹20 lakh for the actual (consequential) loss and, in addition, up to ₹1 lakh for the complainant's time, expenses, harassment and mental anguish.",
+        "steps": [
+          "RB-IOS 2021 combined the earlier three ombudsman schemes into one.",
+          "Consequential loss: up to ₹20 lakh.",
+          "Time, expenses, harassment and mental anguish: up to ₹1 lakh more."
+        ],
+        "shortcut": "Ombudsman: 20 lakh for loss + 1 lakh for harassment.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-banking-laws-02",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2022; the reported item was a statement on an ombudsman for Credit Information Companies",
+        "prompt": "From September 2022, complaints against Credit Information Companies (CICs) such as CIBIL are handled under:",
+        "options": [
+          "The Consumer Protection Act only",
+          "The RBI Integrated Ombudsman Scheme, 2021",
+          "The Banking Codes and Standards Board",
+          "A separate CIC tribunal",
+          "SEBI's SCORES system"
+        ],
+        "answer": "B",
+        "explanation": "The RBI brought Credit Information Companies under the RBI Integrated Ombudsman Scheme, 2021 from 1 September 2022.",
+        "steps": [
+          "CICs are regulated by the RBI under the Credit Information Companies (Regulation) Act, 2005.",
+          "From September 2022 they were added to the RB-IOS.",
+          "Customers can now complain about wrong credit reports to the RBI Ombudsman."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-banking-laws-03",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025; the DEA Fund also came up in SBI PO Mains 2025",
+        "prompt": "Deposits that remain unclaimed for 10 years or more are transferred by banks to the Depositor Education and Awareness (DEA) Fund. This fund is maintained by:",
+        "options": [
+          "NABARD",
+          "The Ministry of Finance",
+          "DICGC",
+          "The Reserve Bank of India",
+          "SEBI"
+        ],
+        "answer": "D",
+        "explanation": "Under Section 26A of the Banking Regulation Act, banks move deposits unclaimed for 10 years to the DEA Fund maintained by the RBI. The depositor can still claim the money later from the bank.",
+        "steps": [
+          "Section 26A of the BR Act created the DEA Fund (scheme of 2014).",
+          "Unclaimed for 10 years → money goes to the DEA Fund.",
+          "The fund is with the RBI and is used for depositor awareness; the depositor can still claim it."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-banking-laws-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024; LRS was asked again in IBPS PO Mains 2025",
+        "prompt": "Under the Liberalised Remittance Scheme (LRS), a resident individual can send abroad up to how much in a financial year?",
+        "options": [
+          "USD 2,50,000",
+          "USD 5,00,000",
+          "USD 10,00,000",
+          "USD 25,000",
+          "USD 1,00,000"
+        ],
+        "answer": "A",
+        "explanation": "Under LRS, issued under FEMA, 1999, a resident individual can remit up to USD 2,50,000 per financial year for permitted current and capital account purposes.",
+        "steps": [
+          "LRS was started in 2004 with a USD 25,000 limit.",
+          "It has been USD 2,50,000 per financial year since 2015.",
+          "It covers education, travel, gifts, investment abroad and similar purposes."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-banking-laws-05",
+        "exam": "SBI PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2023",
+        "prompt": "Under the Prevention of Money Laundering rules (as amended in 2023), a person is treated as a 'beneficial owner' of a company if they own more than what share of it?",
+        "options": [
+          "15%",
+          "25%",
+          "51%",
+          "5%",
+          "10%"
+        ],
+        "answer": "E",
+        "explanation": "The 2023 amendment lowered the threshold for companies from 25% to 10%, so a person with more than 10% ownership or profits is a beneficial owner.",
+        "steps": [
+          "Banks must identify the real person behind a company (the beneficial owner) for KYC.",
+          "In 2023 the limit for companies was cut from 25% to 10%.",
+          "So more than 10% ownership makes someone a beneficial owner."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-banking-laws-06",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2023; the reported item was on Corporate Social Responsibility",
+        "prompt": "Under Section 135 of the Companies Act, 2013, a company covered by CSR rules must spend at least what share of its average net profit of the last three years on CSR?",
+        "options": [
+          "0.5%",
+          "1%",
+          "2%",
+          "5%",
+          "10%"
+        ],
+        "answer": "C",
+        "explanation": "Companies with net worth of ₹500 crore or more, turnover of ₹1,000 crore or more, or net profit of ₹5 crore or more must spend at least 2% of their average net profit of the previous three years on CSR.",
+        "steps": [
+          "CSR is in Section 135 of the Companies Act, 2013.",
+          "It applies to companies above set size limits.",
+          "They must spend at least 2% of the average net profit of the last three years."
+        ],
+        "difficulty": "easy"
+      }
+    ]
+  },
+  "tasks": {
+    "essay-writing": [
+      {
+        "id": "pyq-task-essay-writing-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Essay topic reported in several memory-based analyses of the IBPS PO Mains 2025 descriptive paper (essay + comprehension, 25 marks, 30 minutes)",
+        "kind": "essay",
+        "prompt": "Write an essay in about 250 words on 'Biodiversity: Why It Matters and Why We Are Losing It'.",
+        "word_limit": 250,
+        "minutes": 18,
+        "marks": 15,
+        "model_answer": "Biodiversity means the variety of life on Earth: plants, animals, insects and tiny organisms, and the forests, rivers and seas where they live. India is one of the richest countries in biodiversity, with the Himalayas, the Western Ghats and the Sundarbans.\n\nBiodiversity matters because our lives depend on it. Bees and birds pollinate our crops. Forests give us clean air, water and medicine. Wetlands control floods, and soil organisms keep land fertile. Millions of people, especially tribal and rural families, earn their living directly from nature.\n\nSadly, biodiversity is falling fast. The main cause is habitat loss, as forests and grasslands are cleared for farms, roads and cities. Pollution of air, water and soil kills many species. Overfishing and illegal hunting reduce animal numbers. Invasive plants and animals push out native ones. Climate change is now adding to the pressure by changing rainfall and temperatures faster than species can adapt.\n\nWe can still act. Protected areas and wildlife corridors must be expanded and well managed. Farmers can be encouraged to use fewer chemicals and grow mixed crops. Local communities should share in the benefits of conservation, as they are its best guards. Laws against poaching and pollution must be enforced strictly. Each of us can help by planting native trees, saving water and reducing plastic.\n\nIn conclusion, biodiversity is not a luxury but the base of our food, health and economy. Protecting it is protecting ourselves.",
+        "points": [
+          "Definition of biodiversity with an Indian example",
+          "Why it matters: pollination, clean air and water, medicines, livelihoods",
+          "Causes of loss: habitat destruction, pollution, overexploitation, invasive species",
+          "Climate change as a growing threat",
+          "Solutions: protected areas, sustainable farming, community role, strict laws",
+          "Individual action and a balanced conclusion"
+        ]
+      },
+      {
+        "id": "pyq-task-essay-writing-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Essay topic reported in memory-based analyses of the IBPS PO Mains 2025 descriptive paper (one of the essay choices)",
+        "kind": "essay",
+        "prompt": "Write an essay in about 250 words on 'Government Must Protect People's Right to Know'.",
+        "word_limit": 250,
+        "minutes": 18,
+        "marks": 15,
+        "model_answer": "In a democracy, people are the real owners of power. To use that power wisely, they must know what the government is doing with their money and in their name. This is why the right to know is so important.\n\nIn India, the Right to Information Act, 2005 gave every citizen the power to ask public offices for information. Ordinary people have used it to check ration records, road works, pensions and scholarships. Many cases of corruption and delay came to light because a citizen simply asked a question.\n\nThe right to know brings several benefits. Firstly, it makes officials accountable, because they know their decisions can be checked. Secondly, it reduces corruption and waste. Thirdly, it helps people make better choices, whether as voters, consumers or patients. Finally, it builds trust between citizens and the state.\n\nHowever, there are challenges. Many offices delay replies or give incomplete answers. Information commissions have long pending cases. People in villages often do not know how to file an application. Some people who sought information have even faced threats.\n\nThe government must therefore strengthen this right. It should put most information online on its own, without waiting to be asked. Information commissions need enough staff to decide cases quickly. Those who expose wrongdoing must be protected. At the same time, a fair balance with privacy and national security is needed.\n\nIn conclusion, an informed citizen is the strongest pillar of democracy. Protecting the right to know protects democracy itself.",
+        "points": [
+          "Introduction: citizens as owners of power; need for information",
+          "RTI Act, 2005 and how ordinary people have used it",
+          "Benefits: accountability, less corruption, better decisions, trust",
+          "Challenges: delays, pending cases, low awareness, threats to applicants",
+          "Way forward: proactive disclosure, stronger commissions, protection, balance with privacy/security",
+          "Conclusion linking the right to know with democracy"
+        ]
+      },
+      {
+        "id": "pyq-task-essay-writing-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Essay topic reported in memory-based analyses of the IBPS PO Mains 2024 descriptive paper (essay + letter, 25 marks, 30 minutes)",
+        "kind": "essay",
+        "prompt": "Write an essay in about 250 words on 'Doctor Consultation Online'.",
+        "word_limit": 250,
+        "minutes": 18,
+        "marks": 15,
+        "model_answer": "A few years ago, seeing a doctor meant travelling, waiting in long queues and losing a day's wages. Today, a patient can speak to a doctor on a mobile phone within minutes. Online doctor consultation, or telemedicine, is changing healthcare in India.\n\nIts biggest benefit is access. India has too few doctors in villages, and specialists are mostly in cities. With online consultation, a patient in a remote area can reach a specialist without a long journey. It is very helpful for the elderly, the disabled and people who need regular follow-ups for diseases like diabetes.\n\nIt also saves money and time. Patients save on travel and lost work, and hospitals can handle more people. Digital prescriptions and health records make it easier to track treatment. During the pandemic, online consultations kept many patients safe at home.\n\nHowever, there are limits. A doctor cannot touch, examine or test a patient online, so some diseases may be missed. Poor internet and low digital skills keep many people out. There are also worries about the privacy of health data and about fake or unqualified doctors on some apps.\n\nThese problems can be solved. Online consultation should be used for first advice and follow-ups, with clear rules on when a patient must visit in person. Strong data protection, verified doctors and help at local health centres can build trust.\n\nIn conclusion, online consultation cannot replace the hospital, but it can bring the doctor much closer to every Indian.",
+        "points": [
+          "Introduction: shift from queues to mobile consultations",
+          "Access for rural, elderly and chronic patients",
+          "Savings in time and money; digital records; pandemic role",
+          "Limits: no physical examination, connectivity and digital literacy gaps",
+          "Risks: data privacy, unverified doctors",
+          "Solutions and a balanced conclusion (complements, not replaces, hospitals)"
+        ]
+      },
+      {
+        "id": "pyq-task-essay-writing-04",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Essay topic reported in memory-based analyses of the IBPS PO Mains 2023 descriptive paper (shift 1; essay + letter, 25 marks, 30 minutes)",
+        "kind": "essay",
+        "prompt": "Write an essay in about 250 words on 'Gender Equality'.",
+        "word_limit": 250,
+        "minutes": 18,
+        "marks": 15,
+        "model_answer": "Gender equality means that women and men have the same rights, opportunities and respect in every part of life: at home, in school, at work and in public life. It is not a favour to women; it is a basic human right and a condition for national progress.\n\nIndia has made real progress. More girls now go to school and college than ever before. Women lead banks, fly fighter planes, win Olympic medals and run successful businesses. Schemes like Beti Bachao Beti Padhao, Jan Dhan accounts and self-help groups have given many women education, savings and confidence.\n\nYet serious gaps remain. Fewer women work outside the home, and those who do often earn less than men for the same work. Women do most of the unpaid housework and care work. Safety concerns limit their movement, and they are still few in Parliament and in company boardrooms. Old beliefs, such as preferring sons to daughters, are slow to change.\n\nGender equality benefits everyone. When women earn, families spend more on children's health and education. Studies show that countries with more women in the workforce grow faster.\n\nTo move forward, we need equal pay and safe workplaces, more crèches and flexible work, and strict action against violence. Families and schools must teach boys and girls the same values of respect and responsibility.\n\nIn conclusion, a nation cannot fly with one wing. True progress will come only when both women and men can rise together.",
+        "points": [
+          "Meaning of gender equality as a right, not a favour",
+          "Progress in India: education, achievements, schemes",
+          "Gaps: low work participation, pay gap, unpaid care work, safety, representation",
+          "Benefits for families and the economy",
+          "Way forward: equal pay, safe workplaces, childcare, law enforcement, value education",
+          "Strong concluding line"
+        ]
+      },
+      {
+        "id": "pyq-task-essay-writing-05",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Essay topic reported in memory-based analyses of the IBPS PO Mains 2022 descriptive paper (essay + letter, 25 marks, 30 minutes)",
+        "kind": "essay",
+        "prompt": "Write an essay in about 250 words on 'Impact of Video Games on Youngsters'.",
+        "word_limit": 250,
+        "minutes": 18,
+        "marks": 15,
+        "model_answer": "Video games are now a big part of young people's lives. With cheap smartphones and data, a child can play exciting games anytime. Like most technology, games have both good and bad effects, and the result depends on how they are used.\n\nOn the positive side, many games improve quick thinking, problem-solving and hand-eye coordination. Strategy and puzzle games teach planning. Team games build cooperation, even among players in different cities. Educational games make subjects like maths and science more interesting. Gaming has also created careers in game design, animation and e-sports.\n\nHowever, too much gaming causes harm. The biggest danger is addiction. Children who play for hours neglect studies, sleep and outdoor play. This leads to poor marks, weak eyesight, obesity and back problems. Some games show violence, which may make young minds aggressive or less sensitive. Online games can expose children to strangers, cheating and in-game spending, and some even push them into gambling-like habits.\n\nThe answer is balance, not a ban. Parents should fix daily screen-time limits and check that games suit the child's age. Schools can teach digital well-being and encourage sports and hobbies. Game companies must provide parental controls and avoid designs that make players addicted. The government should strictly regulate gambling-type games.\n\nIn conclusion, video games are like sweets: a little is enjoyable, but too much is harmful. With guidance and self-control, youngsters can enjoy games while keeping their studies, health and relationships safe.",
+        "points": [
+          "Introduction: spread of gaming among youngsters",
+          "Positives: cognitive skills, teamwork, educational games, careers",
+          "Negatives: addiction, health problems, violence, online risks and spending",
+          "Role of parents and schools",
+          "Role of companies and government regulation",
+          "Balanced conclusion: moderation, not a ban"
+        ]
+      },
+      {
+        "id": "pyq-task-essay-writing-06",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Letter topic reported in a memory-based analysis of the IBPS PO Mains 2024 descriptive paper (afternoon slot); the letter details are our own",
+        "kind": "letter",
+        "prompt": "Write a letter in about 150 words to the Station House Officer of your local police station, complaining about loud noise caused by your neighbours late at night and requesting action.",
+        "word_limit": 150,
+        "minutes": 12,
+        "marks": 10,
+        "model_answer": "To\nThe Station House Officer,\nCity Police Station,\nWard No. 4, Srinagar\n\nDate: 10 March 2024\n\nSubject: Complaint about loud noise late at night\n\nSir,\n\nI am a resident of House No. 21, Green Avenue, and I wish to bring a serious problem to your notice. For the past three weeks, the residents of House No. 24 have been playing loud music and holding parties almost every night until 2 a.m.\n\nThis noise is causing great trouble to the neighbourhood. Students preparing for their board examinations cannot study, elderly and sick people cannot sleep, and small children are disturbed. We requested the family politely, but the problem continues.\n\nI therefore request you to take suitable action under the noise rules and to order regular night patrolling in our area.\n\nThanking you,\n\nYours faithfully,\nArif Ahmed\nHouse No. 21, Green Avenue",
+        "points": [
+          "Correct formal format: address, date, subject, salutation, closing",
+          "Clear statement of the problem with time and place",
+          "Effects on students, elderly, children",
+          "Mentions earlier polite request",
+          "Specific request for action/patrolling",
+          "Polite, concise tone within word limit"
+        ]
+      }
+    ],
+    "banking-themes": [
+      {
+        "id": "pyq-task-banking-themes-01",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Essay topic reported in memory-based analyses of the IBPS PO Mains 2023 descriptive paper (shift 1; essay + letter, 25 marks, 30 minutes)",
+        "kind": "essay",
+        "prompt": "Write an essay in about 250 words on 'Digital Banking'.",
+        "word_limit": 250,
+        "minutes": 18,
+        "marks": 15,
+        "model_answer": "Digital banking means using banking services through mobile apps, internet banking, UPI, ATMs and other electronic channels instead of visiting a branch. In just a few years, it has changed how India saves, spends and borrows.\n\nThe first benefit is convenience. Customers can check balances, transfer money, pay bills, open fixed deposits and even apply for loans at any time of the day. UPI has made paying a vegetable seller as easy as paying a big shop.\n\nSecondly, digital banking supports financial inclusion. Jan Dhan accounts, Aadhaar and mobile phones together have brought crores of poor families into the banking system. Government benefits now reach their accounts directly, without middlemen.\n\nThirdly, it helps banks too. Digital transactions cost much less than branch transactions. Banks can serve more customers with fewer branches and use data to offer suitable loans quickly, especially to small businesses.\n\nHowever, there are challenges. Cyber frauds such as phishing calls and fake links are rising. Many elderly and rural people lack digital skills, and internet connections are weak in some areas. Some customers still prefer personal contact with bank staff.\n\nTo meet these challenges, banks must invest in strong cyber security and send instant alerts. Apps should be simple and available in local languages. Business correspondents and awareness camps can teach people safe digital habits.\n\nIn conclusion, digital banking is the future of banking in India. If it is made safe, simple and available to all, it can take banking to every corner of the country.",
+        "points": [
+          "Definition and channels of digital banking",
+          "Convenience for customers; UPI example",
+          "Financial inclusion: JAM, direct benefit transfer",
+          "Benefits to banks: lower cost, data-based lending",
+          "Challenges: cyber fraud, digital literacy, connectivity",
+          "Solutions and conclusion"
+        ]
+      },
+      {
+        "id": "pyq-task-banking-themes-02",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Essay topic reported in memory-based analyses of the IBPS PO Mains 2022 descriptive paper (essay + letter, 25 marks, 30 minutes)",
+        "kind": "essay",
+        "prompt": "Write an essay in about 250 words on 'Role of Education in the Economy'.",
+        "word_limit": 250,
+        "minutes": 18,
+        "marks": 15,
+        "model_answer": "Education is often called the best investment a nation can make. Roads and factories matter, but it is educated and skilled people who run them, improve them and invent new ones. Education is therefore at the heart of economic growth.\n\nAt the individual level, education raises income. An educated person can find better jobs, learn new skills and adapt when technology changes. A graduate with digital skills can work for clients across the world.\n\nAt the national level, an educated workforce raises productivity. India's success in information technology and services was built on its engineers and graduates. Education also encourages entrepreneurship, as educated youth are more likely to start businesses and create jobs.\n\nEducation has wider benefits too. Educated mothers look after their children's health and schooling better. Educated farmers adopt better seeds and methods. Educated citizens understand banking, insurance and their rights, which supports financial inclusion and good governance.\n\nHowever, India faces problems. Many schools lack good teachers and facilities, and learning levels are low. There is a mismatch between degrees and the skills employers need, which leads to educated unemployment. Girls and poor children still drop out in large numbers.\n\nThe way forward is to improve the quality of school teaching, link higher education with industry, expand vocational and digital training and keep children, especially girls, in school.\n\nIn conclusion, education is not an expense but an investment. A nation that educates its people builds a strong and lasting economy.",
+        "points": [
+          "Introduction: education as investment in human capital",
+          "Individual benefits: employability, income, adaptability",
+          "National benefits: productivity, IT success, entrepreneurship",
+          "Social spill-overs: health, farming, financial literacy",
+          "Problems: quality, skill mismatch, dropouts",
+          "Way forward and conclusion"
+        ]
+      },
+      {
+        "id": "pyq-task-banking-themes-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Essay topic reported in memory-based analyses of the IBPS PO Mains 2024 descriptive paper (essay + letter, 25 marks, 30 minutes)",
+        "kind": "essay",
+        "prompt": "Write an essay in about 250 words on 'Gig Workers'.",
+        "word_limit": 250,
+        "minutes": 18,
+        "marks": 15,
+        "model_answer": "A delivery rider bringing food, a driver on a ride app and a designer working for clients online are all gig workers. They do short-term tasks, usually through digital platforms, instead of holding a permanent job. The gig economy is growing fast in India and is changing the meaning of work.\n\nGig work has clear advantages. It offers flexible hours, so students, homemakers and people with other jobs can earn extra income. It provides quick entry into work for young people with few formal qualifications. For companies, it lowers costs and lets them grow or shrink quickly with demand.\n\nHowever, gig workers face serious problems. Their income is uncertain and depends on the number of tasks and customer ratings. Most have no paid leave, health insurance, pension or job security. They bear costs like fuel and vehicle repair themselves. Long hours on the road also bring accidents and stress. During the pandemic, many lost their income overnight.\n\nSome steps have been taken. The Code on Social Security, 2020 recognises gig and platform workers, and they can register on the e-Shram portal. Some states have passed laws for their welfare.\n\nMore is needed. Platforms should share a small part of their earnings for workers' insurance and pensions, and pay rules should be fair and transparent. Banks can design simple loans and savings products for workers with irregular income.\n\nIn conclusion, gig work is the future of many jobs. With fair rules and social security, it can be both flexible and dignified.",
+        "points": [
+          "Who gig workers are, with examples",
+          "Advantages: flexibility, easy entry, lower costs for firms",
+          "Problems: uncertain income, no social security, costs and risks",
+          "Steps taken: Code on Social Security 2020, e-Shram, state laws",
+          "Way forward: platform contribution, transparent pay, financial products",
+          "Balanced conclusion"
+        ]
+      },
+      {
+        "id": "pyq-task-banking-themes-04",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Letter topic reported in a memory-based analysis of the IBPS PO Mains 2023 descriptive paper (shift 1) as a letter about changing an ATM; the details are our own",
+        "kind": "letter",
+        "prompt": "The ATM near your locality breaks down often and is very old. Write a letter in about 150 words to the Branch Manager of the bank requesting that the ATM be replaced.",
+        "word_limit": 150,
+        "minutes": 12,
+        "marks": 10,
+        "model_answer": "To\nThe Branch Manager,\nABC Bank, Main Branch,\nAnantnag\n\nDate: 6 November 2023\n\nSubject: Request to replace the faulty ATM at Lal Chowk\n\nSir/Madam,\n\nI am a savings account holder in your branch and live near Lal Chowk. I wish to draw your attention to the bank's ATM located there.\n\nThe machine is very old and often shows 'out of service'. Many times it does not dispense cash but the amount is debited, and customers have to visit the branch to get it reversed. Senior citizens and shopkeepers of the area face great difficulty, especially on holidays.\n\nI therefore request you to replace this ATM with a new machine and arrange regular cash loading and maintenance. A cash deposit facility would also be very helpful.\n\nI hope you will take early action.\n\nYours faithfully,\nMeenakshi Sharma\nAccount No. XXXX4521",
+        "points": [
+          "Formal format addressed to the Branch Manager",
+          "Identifies self as customer and the ATM location",
+          "Specific problems: frequent breakdown, failed transactions with debit",
+          "Who is affected",
+          "Clear request: replacement, maintenance, cash loading",
+          "Polite close within word limit"
+        ]
+      }
+    ],
+    "comprehension-writing": [
+      {
+        "id": "pyq-task-comprehension-writing-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Comprehension theme (artificial intelligence: India compared with other nations) reported in a memory-based analysis of the IBPS PO Mains 2025 descriptive paper; the passage and questions are our own",
+        "kind": "comprehension",
+        "prompt": "Read the passage carefully and answer in your own words (about 150 words in all).\n(a) Give a suitable title to the passage.\n(b) How do the approaches of the United States, China and the European Union differ?\n(c) What are India's main strengths in this field?\n(d) Write a summary of the passage in about 60 words.",
+        "passage": "Artificial intelligence, the ability of computers to learn from data and make decisions, is often described as the electricity of this century. Every major economy now has a national plan for it, but their paths are very different.\n\nThe United States leads in research and in large private companies. Its universities attract the best minds from around the world, and its technology firms spend huge sums on powerful computers and new models. China follows a state-led path. Its government sets targets, funds research and uses the technology widely in cities, factories and public services. The European Union has chosen to focus first on rules, passing laws that classify uses of the technology by risk and protect citizens' rights.\n\nIndia's position is different again. It does not spend as much as the United States or China, and it has fewer advanced chips and data centres. However, it has strengths that others lack. It has one of the largest pools of young software engineers in the world. Its digital public infrastructure, such as Aadhaar and UPI, has already shown how technology can reach hundreds of millions of ordinary people at low cost. India is now trying to use the same approach, building shared computing facilities and datasets in Indian languages so that start-ups and researchers can build useful tools.\n\nThe opportunity is large. The technology can help farmers predict weather and pests, doctors read scans in remote areas, and banks detect fraud. The risks are also real: loss of some routine jobs, misuse of personal data and fake videos. India's challenge is to grow fast while keeping the technology safe, fair and useful for the common citizen.",
+        "word_limit": 150,
+        "minutes": 12,
+        "marks": 10,
+        "model_answer": "(a) Title: India's Own Path in Artificial Intelligence\n\n(b) The United States depends on strong universities and rich private companies. China follows a plan led by its government, which funds and spreads the technology widely. The European Union gives first place to laws that control risky uses and protect citizens.\n\n(c) India has a huge number of young software engineers and proven low-cost public digital systems like Aadhaar and UPI that already serve millions.\n\n(d) Summary: Major countries follow different routes in artificial intelligence: the USA through private firms, China through state planning and Europe through regulation. India spends less but has a large talent pool and strong digital public systems. It can use the technology in farming, health and banking, but must manage job loss, privacy and misuse.",
+        "points": [
+          "Title reflects India's position among nations",
+          "Three approaches contrasted correctly: private-led (US), state-led (China), rules-first (EU)",
+          "India's strengths: talent pool and digital public infrastructure",
+          "Summary covers comparison, India's strengths, uses and risks",
+          "Summary near 60 words, own words, no personal opinion"
+        ]
+      },
+      {
+        "id": "pyq-task-comprehension-writing-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Comprehension theme (Germany and France compared on growth and relations) reported in a memory-based analysis of the IBPS PO Mains 2025 descriptive paper; the passage and questions are our own",
+        "kind": "comprehension",
+        "prompt": "Read the passage carefully and answer in your own words (about 150 words in all).\n(a) Give a suitable title to the passage.\n(b) How is Germany's economy different from that of France?\n(c) What recent difficulties have the two countries faced?\n(d) Write a summary of the passage in about 60 words.",
+        "passage": "Germany and France are the two largest economies of the European Union, and the Union's progress has often depended on how well they work together. Yet their economies are built in quite different ways.\n\nGermany is known as an export power. Its strength lies in manufacturing: cars, machinery, chemicals and engineering goods sold across the world. Much of this success comes from thousands of medium-sized family firms, called the Mittelstand, which specialise in high-quality products. Germany also has a strong system of vocational training that prepares young people for skilled factory jobs. Its government has traditionally been careful with spending and borrowing.\n\nFrance has a larger role for the state. The government spends a big share of national income on public services, pensions and welfare, and it owns stakes in many large companies. France is strong in services, tourism, luxury goods, aviation and nuclear power, which supplies most of its electricity. Its workers enjoy strong job protection, though this has sometimes been blamed for higher unemployment.\n\nIn recent years both countries have faced difficulties. Germany's dependence on exports and on cheap imported energy hurt it when energy prices rose sharply and global demand slowed. France has struggled with high public debt and protests against reforms such as raising the pension age.\n\nThe relationship between the two is a story of former enemies turned partners. After fighting each other in three wars, they signed a friendship treaty in 1963 and later led the creation of the euro. Their disagreements on spending and energy continue, but both know that a strong Europe needs them to stand together.",
+        "word_limit": 150,
+        "minutes": 12,
+        "marks": 10,
+        "model_answer": "(a) Title: Germany and France — Different Economies, Common Future\n\n(b) Germany depends mainly on manufacturing and exports, led by specialised medium-sized firms and supported by vocational training and careful government spending. France gives the state a bigger role, spends heavily on welfare and is stronger in services, tourism, luxury goods, aviation and nuclear energy.\n\n(c) Germany suffered from costly energy and weaker world demand for its exports. France has faced heavy public debt and public protests against reforms like a higher pension age.\n\n(d) Summary: Germany and France lead the European Union but follow different models: Germany relies on exports and manufacturing, while France has a larger state and strong services. Both face problems, from energy costs to public debt. Once enemies, they became partners after 1963 and helped create the euro, and they still need each other for a strong Europe.",
+        "points": [
+          "Title covers both comparison and relationship",
+          "Germany: export-led manufacturing, Mittelstand, training, fiscal caution",
+          "France: bigger state, welfare spending, services/tourism/luxury/nuclear",
+          "Recent difficulties of each country stated separately",
+          "Summary covers models, problems and partnership; about 60 words in own words"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,5304 @@
+{
+  "subject": {
+    "slug": "lsb-reasoning",
+    "name": "General Intelligence & Reasoning",
+    "description": "Analogies, series, coding, relations, directions and everyday logic — the SSC-style reasoning of Paper-I.",
+    "icon": "02",
+    "color": "lavender",
+    "position": 21,
+    "track": "ladakh"
+  },
+  "topics": [
+    {
+      "slug": "lsb-blood-relations",
+      "title": "Blood Relations",
+      "tagline": "Draw a tiny family tree and every relation becomes clear.",
+      "position": 7,
+      "estimated_minutes": 25,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Blood relation questions tell you how people in a family are connected — 'A is the father of B, B is the sister of C' — and ask how two of them are related. You do not need to memorise anything special. You need to draw.",
+          "Draw a small family tree. Keep each generation on its own level: grandparents on top, parents in the middle, children below. Join a husband and wife with a horizontal line and a parent to a child with a vertical line. Mark males with + and females with −.",
+          "The Ladakh SSB Paper-I usually gives about 2 questions from this topic. Expect three kinds: 'pointing to a photo' sentences, simple chains (A is the brother of B…), and coded relations where symbols like +, −, × stand for father, wife, brother and so on."
+        ],
+        "real_life": "At a family wedding in Leh, someone says, \"She is my mother's brother's daughter.\" You think: mother's brother = maternal uncle (mama), his daughter = my cousin. That is exactly what these questions train — only with letters instead of names.",
+        "key_concepts": [
+          {
+            "title": "Generations",
+            "body": "Grandparents are 2 levels up; parents, uncles and aunts are 1 level up; you, your siblings, cousins and spouse are on your level; children, nephews and nieces are 1 level down; grandchildren are 2 levels down.",
+            "example": "Father's brother is 1 level up → uncle."
+          },
+          {
+            "title": "In-law relations",
+            "body": "Your spouse's parents are your father-in-law and mother-in-law. Your spouse's brother or your sister's husband is your brother-in-law. Your child's husband or wife is your son-in-law or daughter-in-law.",
+            "example": "Your husband's sister is your sister-in-law."
+          },
+          {
+            "title": "'Only son' / 'only daughter'",
+            "body": "When a man says 'my mother's only son', he means himself. When a woman says 'my mother's only daughter', she means herself. Look for this trap in pointing questions.",
+            "example": "'Her father is my mother's only son' (said by a man) → her father is the speaker → she is his daughter."
+          },
+          {
+            "title": "Gender is not always given",
+            "body": "'B is the child of A' does not tell you B's gender. A gender word (brother, wife, father) tells you the gender of the person it describes only. If the answer depends on a gender that is not given, the answer is 'Cannot be determined'."
+          },
+          {
+            "title": "Coded relations",
+            "body": "Symbols like +, −, ×, ÷ (or @, #, $) stand for relations. Decode one symbol at a time from left to right and draw the tree as you go.",
+            "example": "If A + B means 'A is the father of B' and B × C means 'B is the brother of C', then A + B × C → A is C's father."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Work from the speaker outwards",
+            "trick": "In a long phrase, start with the word next to 'my' and replace pairs of words with one relation word.",
+            "example": "'My father's mother's only son' → 'my grandmother's only son' → 'my father'."
+          },
+          {
+            "title": "Use + and − for gender",
+            "trick": "Write + next to every male and − next to every female as soon as the question tells you. Leave a ? if gender is not known.",
+            "example": "A is the brother of B → A(+), B(?)."
+          },
+          {
+            "title": "Test each option in 'which expression' questions",
+            "trick": "For 'Which expression shows that M is the maternal uncle of R?', decode each option quickly and check two things: the generation gap and the gender.",
+            "example": "M − N + R (M brother of N, N mother of R) → M is the mother's brother → maternal uncle."
+          },
+          {
+            "title": "Husband's/wife's family = in-law",
+            "trick": "Any relative reached through a husband or wife gets 'in-law', except the spouse's children.",
+            "example": "Wife's brother = brother-in-law; wife's father = father-in-law."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Pointing / introducing a person",
+            "how_to_spot": "'Pointing to a man, Dolma said…' or 'Introducing a woman, Rahul said…'",
+            "approach": "Break the sentence from the speaker's side and replace each part with one relation word. Watch for 'only son / only daughter' pointing back at the speaker."
+          },
+          {
+            "name": "Simple chain",
+            "how_to_spot": "3–4 short sentences: 'A is the son of B. C is the sister of B…'",
+            "approach": "Draw one person at a time. Put couples side by side and children below. Then read the asked relation."
+          },
+          {
+            "name": "Coded relations",
+            "how_to_spot": "Symbols (+, −, ×, ÷, @, #, $) defined as relations.",
+            "approach": "Decode left to right, drawing as you go. For 'which expression means…', test each option."
+          },
+          {
+            "name": "Small family puzzle",
+            "how_to_spot": "'A family has six members… two married couples… three generations.'",
+            "approach": "Place the couples first to fix the generations, then attach the children, then use gender clues. Answer every question from the same tree."
+          }
+        ],
+        "common_mistakes": [
+          "Guessing gender from a letter or a name — use only what the question states.",
+          "Mixing up the levels, e.g. calling a father-in-law a brother-in-law.",
+          "Missing that 'my mother's only son' (said by a man) is the speaker himself.",
+          "Assuming a grandfather is paternal when the question does not say so.",
+          "Solving long chains in the head instead of drawing."
+        ],
+        "speed_tips": [
+          "Sketch every question, even easy ones — a five-second drawing prevents silly mistakes.",
+          "In coded questions, write the meaning above each symbol before you start drawing.",
+          "If two options differ only in gender (brother/sister), check whether that gender is actually given."
+        ],
+        "remember": [
+          "Father's or mother's brother = uncle; their children = cousins.",
+          "Brother's or sister's son = nephew; daughter = niece.",
+          "Spouse's father = father-in-law; daughter's husband = son-in-law.",
+          "Brother's wife or husband's sister = sister-in-law.",
+          "Mother's brother = maternal uncle; father's brother = paternal uncle.",
+          "Never assume gender — 'Cannot be determined' is sometimes the right answer."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Pointing to a photograph, Padma (a girl) said, \"She is the only daughter of my father's mother.\" How is the lady in the photograph related to Padma?",
+          "steps": [
+            "Start from the speaker: 'my father's mother' = Padma's grandmother.",
+            "The only daughter of that grandmother = the father's sister.",
+            "Father's sister = aunt (bua)."
+          ],
+          "answer": "Aunt (father's sister)",
+          "options": [
+            "Grandmother",
+            "Mother",
+            "Aunt (father's sister)",
+            "Sister"
+          ],
+          "correct": "C",
+          "shortcut": "Break the sentence into small pieces and replace each piece with one word.",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "family",
+            "note": "The lady is Padma's father's sister.",
+            "people": [
+              {
+                "id": "GM",
+                "label": "Grandmother",
+                "gender": "f"
+              },
+              {
+                "id": "F",
+                "label": "Father",
+                "gender": "m"
+              },
+              {
+                "id": "Padma",
+                "label": "Padma",
+                "gender": "f"
+              },
+              {
+                "id": "L",
+                "label": "Lady",
+                "gender": "f"
+              }
+            ],
+            "couples": [],
+            "children": [
+              {
+                "parents": [
+                  "GM"
+                ],
+                "child": "F"
+              },
+              {
+                "parents": [
+                  "F"
+                ],
+                "child": "Padma"
+              },
+              {
+                "parents": [
+                  "GM"
+                ],
+                "child": "L"
+              }
+            ],
+            "highlight": [
+              "L",
+              "Padma"
+            ]
+          }
+        },
+        {
+          "prompt": "X is the father of Y. Y is the sister of Z. Z is the husband of W. How is X related to W?",
+          "steps": [
+            "X is Y's father, and Y's brother Z is also X's child (Z is a husband, so Z is male).",
+            "Z is W's husband.",
+            "The husband's father is the father-in-law → X is W's father-in-law."
+          ],
+          "answer": "Father-in-law",
+          "options": [
+            "Father-in-law",
+            "Father",
+            "Brother-in-law",
+            "Grandfather"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "family",
+            "note": "X is the father of W's husband.",
+            "people": [
+              {
+                "id": "X",
+                "label": "X",
+                "gender": "m"
+              },
+              {
+                "id": "Y",
+                "label": "Y",
+                "gender": "f"
+              },
+              {
+                "id": "Z",
+                "label": "Z",
+                "gender": "m"
+              },
+              {
+                "id": "W",
+                "label": "W",
+                "gender": "f"
+              }
+            ],
+            "couples": [
+              [
+                "Z",
+                "W"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "X"
+                ],
+                "child": "Y"
+              },
+              {
+                "parents": [
+                  "X"
+                ],
+                "child": "Z"
+              }
+            ],
+            "highlight": [
+              "X",
+              "W"
+            ]
+          }
+        },
+        {
+          "prompt": "If 'A + B' means A is the brother of B, 'A − B' means A is the wife of B and 'A × B' means A is the father of B, what does 'A − B + C × D' tell us about A and D?",
+          "steps": [
+            "A − B → A is B's wife.",
+            "B + C → B is C's brother.",
+            "C × D → C is D's father.",
+            "B is the brother of D's father → B is D's uncle, and A (B's wife) is D's aunt."
+          ],
+          "answer": "A is D's aunt",
+          "options": [
+            "A is D's mother",
+            "A is D's sister",
+            "A is D's grandmother",
+            "A is D's aunt"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "family",
+            "note": "A is married to D's uncle → aunt.",
+            "people": [
+              {
+                "id": "A",
+                "label": "A",
+                "gender": "f"
+              },
+              {
+                "id": "B",
+                "label": "B",
+                "gender": "m"
+              },
+              {
+                "id": "C",
+                "label": "C",
+                "gender": "m"
+              },
+              {
+                "id": "_p0",
+                "label": "Parent"
+              },
+              {
+                "id": "D",
+                "label": "D"
+              }
+            ],
+            "couples": [
+              [
+                "B",
+                "A"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "_p0"
+                ],
+                "child": "B"
+              },
+              {
+                "parents": [
+                  "_p0"
+                ],
+                "child": "C"
+              },
+              {
+                "parents": [
+                  "C"
+                ],
+                "child": "D"
+              }
+            ],
+            "highlight": [
+              "A",
+              "D"
+            ]
+          }
+        },
+        {
+          "prompt": "K is the mother of L. L is the brother of M. How is M related to K?",
+          "steps": [
+            "L and M are both children of K.",
+            "M's gender is never given.",
+            "So M is K's son or daughter — the exact relation cannot be determined. (But we can say K is M's mother.)"
+          ],
+          "answer": "Cannot be determined (son or daughter)",
+          "options": [
+            "Son",
+            "Cannot be determined (son or daughter)",
+            "Daughter",
+            "Mother"
+          ],
+          "correct": "B",
+          "shortcut": "Gender words in the question belong to the FIRST person of each sentence only.",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "family",
+            "note": "M's gender is unknown.",
+            "people": [
+              {
+                "id": "K",
+                "label": "K",
+                "gender": "f"
+              },
+              {
+                "id": "L",
+                "label": "L",
+                "gender": "m"
+              },
+              {
+                "id": "M",
+                "label": "M"
+              }
+            ],
+            "couples": [],
+            "children": [
+              {
+                "parents": [
+                  "K"
+                ],
+                "child": "L"
+              },
+              {
+                "parents": [
+                  "K"
+                ],
+                "child": "M"
+              }
+            ],
+            "highlight": [
+              "M",
+              "K"
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-blood-relations-01",
+          "prompt": "Pointing to a man, Dolma said, \"He is the son of my paternal grandfather's only son.\" How is the man related to Dolma?",
+          "options": [
+            "Brother",
+            "Cousin",
+            "Uncle",
+            "Nephew"
+          ],
+          "answer": "A",
+          "explanation": "Dolma's paternal grandfather's only son is Dolma's father. The son of Dolma's father is Dolma's brother.",
+          "steps": [
+            "Paternal grandfather's only son = Dolma's father.",
+            "Son of Dolma's father = Dolma's brother."
+          ],
+          "difficulty": "easy",
+          "shortcut": "Replace each phrase from the end nearest the speaker: 'my paternal grandfather's only son' → 'my father'.",
+          "diagram": {
+            "type": "family",
+            "note": "The man is Dolma's brother.",
+            "people": [
+              {
+                "id": "GF",
+                "label": "Grandfather",
+                "gender": "m"
+              },
+              {
+                "id": "F",
+                "label": "Father",
+                "gender": "m"
+              },
+              {
+                "id": "Dolma",
+                "label": "Dolma",
+                "gender": "f"
+              },
+              {
+                "id": "M",
+                "label": "Man",
+                "gender": "m"
+              }
+            ],
+            "couples": [],
+            "children": [
+              {
+                "parents": [
+                  "GF"
+                ],
+                "child": "F"
+              },
+              {
+                "parents": [
+                  "F"
+                ],
+                "child": "Dolma"
+              },
+              {
+                "parents": [
+                  "F"
+                ],
+                "child": "M"
+              }
+            ],
+            "highlight": [
+              "M",
+              "Dolma"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-02",
+          "prompt": "P is the mother of Q. Q is the sister of R. R is the father of S. How is P related to S?",
+          "options": [
+            "Mother",
+            "Grandmother",
+            "Aunt",
+            "Sister"
+          ],
+          "answer": "B",
+          "explanation": "Q and R are P's children. R is S's father, so P is the mother of S's father — S's grandmother.",
+          "steps": [
+            "Q is P's child, and Q's brother R is also P's child.",
+            "R is the father of S, so P is one generation above R and two above S.",
+            "P is female (mother) → grandmother."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "family",
+            "note": "P is S's grandmother.",
+            "people": [
+              {
+                "id": "P",
+                "label": "P",
+                "gender": "f"
+              },
+              {
+                "id": "Q",
+                "label": "Q",
+                "gender": "f"
+              },
+              {
+                "id": "R",
+                "label": "R",
+                "gender": "m"
+              },
+              {
+                "id": "S",
+                "label": "S"
+              }
+            ],
+            "couples": [],
+            "children": [
+              {
+                "parents": [
+                  "P"
+                ],
+                "child": "Q"
+              },
+              {
+                "parents": [
+                  "P"
+                ],
+                "child": "R"
+              },
+              {
+                "parents": [
+                  "R"
+                ],
+                "child": "S"
+              }
+            ],
+            "highlight": [
+              "P",
+              "S"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-03",
+          "prompt": "Introducing a woman, Rahul said, \"She is the wife of my mother's only son.\" How is the woman related to Rahul?",
+          "options": [
+            "Sister",
+            "Sister-in-law",
+            "Wife",
+            "Mother"
+          ],
+          "answer": "C",
+          "explanation": "Rahul is his mother's son. If she has only one son, that son is Rahul himself. So the woman is Rahul's wife.",
+          "steps": [
+            "'My mother's only son' — Rahul is a son of his mother, so the only son is Rahul.",
+            "Wife of Rahul = Rahul's wife."
+          ],
+          "difficulty": "easy",
+          "shortcut": "When a man says 'my mother's only son' or 'my father's only son', it is usually the speaker himself.",
+          "diagram": {
+            "type": "family",
+            "note": "The only son is Rahul himself.",
+            "people": [
+              {
+                "id": "Mo",
+                "label": "Mother",
+                "gender": "f"
+              },
+              {
+                "id": "Rahul",
+                "label": "Rahul",
+                "gender": "m"
+              },
+              {
+                "id": "W",
+                "label": "Woman",
+                "gender": "f"
+              }
+            ],
+            "couples": [
+              [
+                "Rahul",
+                "W"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "Mo"
+                ],
+                "child": "Rahul"
+              }
+            ],
+            "highlight": [
+              "W",
+              "Rahul"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-04",
+          "prompt": "Pointing to a girl, Stanzin (a man) said, \"Her father is the only son of my mother.\" How is the girl related to Stanzin?",
+          "options": [
+            "Sister",
+            "Niece",
+            "Granddaughter",
+            "Daughter"
+          ],
+          "answer": "D",
+          "explanation": "Stanzin is a son of his mother, so 'the only son of my mother' is Stanzin himself. The girl's father is Stanzin, so she is his daughter.",
+          "steps": [
+            "Only son of Stanzin's mother = Stanzin.",
+            "The girl's father is Stanzin → she is his daughter."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "family",
+            "note": "The girl's father is Stanzin.",
+            "people": [
+              {
+                "id": "Mo",
+                "label": "Mother",
+                "gender": "f"
+              },
+              {
+                "id": "Stanzin",
+                "label": "Stanzin",
+                "gender": "m"
+              },
+              {
+                "id": "G",
+                "label": "Girl",
+                "gender": "f"
+              }
+            ],
+            "couples": [],
+            "children": [
+              {
+                "parents": [
+                  "Mo"
+                ],
+                "child": "Stanzin"
+              },
+              {
+                "parents": [
+                  "Stanzin"
+                ],
+                "child": "G"
+              }
+            ],
+            "highlight": [
+              "G",
+              "Stanzin"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-05",
+          "prompt": "If 'A + B' means A is the father of B, 'A − B' means A is the wife of B, and 'A × B' means A is the brother of B, then in 'P − Q + R', how is P related to R?",
+          "options": [
+            "Mother",
+            "Sister",
+            "Aunt",
+            "Grandmother"
+          ],
+          "answer": "A",
+          "explanation": "P − Q: P is the wife of Q. Q + R: Q is the father of R. So P is the mother of R.",
+          "steps": [
+            "P − Q → P is Q's wife.",
+            "Q + R → Q is R's father.",
+            "The father's wife is the mother → P is R's mother."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "family",
+            "note": "P is R's mother.",
+            "people": [
+              {
+                "id": "P",
+                "label": "P",
+                "gender": "f"
+              },
+              {
+                "id": "Q",
+                "label": "Q",
+                "gender": "m"
+              },
+              {
+                "id": "R",
+                "label": "R"
+              }
+            ],
+            "couples": [
+              [
+                "Q",
+                "P"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "Q",
+                  "P"
+                ],
+                "child": "R"
+              }
+            ],
+            "highlight": [
+              "P",
+              "R"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-06",
+          "prompt": "Pointing to a lady, Nawang said, \"She is the daughter of the only son of my father's mother.\" How is the lady related to Nawang?",
+          "options": [
+            "Cousin",
+            "Sister",
+            "Aunt",
+            "Niece"
+          ],
+          "answer": "B",
+          "explanation": "Nawang's father's mother is his grandmother. Her only son is Nawang's father. The father's daughter is Nawang's sister.",
+          "steps": [
+            "Father's mother = paternal grandmother.",
+            "Her only son = Nawang's father.",
+            "Daughter of Nawang's father = Nawang's sister."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "family",
+            "note": "The lady is Nawang's sister.",
+            "people": [
+              {
+                "id": "GM",
+                "label": "Grandmother",
+                "gender": "f"
+              },
+              {
+                "id": "F",
+                "label": "Father",
+                "gender": "m"
+              },
+              {
+                "id": "Nawang",
+                "label": "Nawang",
+                "gender": "m"
+              },
+              {
+                "id": "L",
+                "label": "Lady",
+                "gender": "f"
+              }
+            ],
+            "couples": [],
+            "children": [
+              {
+                "parents": [
+                  "GM"
+                ],
+                "child": "F"
+              },
+              {
+                "parents": [
+                  "F"
+                ],
+                "child": "Nawang"
+              },
+              {
+                "parents": [
+                  "F"
+                ],
+                "child": "L"
+              }
+            ],
+            "highlight": [
+              "L",
+              "Nawang"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-07",
+          "prompt": "A is the son of B. C is the sister of B. D is the husband of C. How is D related to A?",
+          "options": [
+            "Father",
+            "Brother-in-law",
+            "Uncle",
+            "Cousin"
+          ],
+          "answer": "C",
+          "explanation": "C is the sister of A's parent B, so C is A's aunt. D is C's husband, so D is A's uncle.",
+          "steps": [
+            "B is A's parent.",
+            "C is B's sister → C is A's aunt.",
+            "D is the aunt's husband → D is A's uncle."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "family",
+            "note": "D is married to A's aunt → uncle.",
+            "people": [
+              {
+                "id": "A",
+                "label": "A",
+                "gender": "m"
+              },
+              {
+                "id": "B",
+                "label": "B"
+              },
+              {
+                "id": "C",
+                "label": "C",
+                "gender": "f"
+              },
+              {
+                "id": "_p0",
+                "label": "Parent"
+              },
+              {
+                "id": "D",
+                "label": "D",
+                "gender": "m"
+              }
+            ],
+            "couples": [
+              [
+                "D",
+                "C"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "B"
+                ],
+                "child": "A"
+              },
+              {
+                "parents": [
+                  "_p0"
+                ],
+                "child": "B"
+              },
+              {
+                "parents": [
+                  "_p0"
+                ],
+                "child": "C"
+              }
+            ],
+            "highlight": [
+              "D",
+              "A"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-08",
+          "prompt": "'P # Q' means P is the brother of Q, 'P @ Q' means P is the mother of Q, 'P $ Q' means P is the husband of Q and 'P % Q' means P is the daughter of Q. If 'A @ B # C $ D', how is A related to D?",
+          "options": [
+            "Mother",
+            "Sister-in-law",
+            "Grandmother",
+            "Mother-in-law"
+          ],
+          "answer": "D",
+          "explanation": "A is the mother of B, and B is the brother of C, so A is also C's mother. C is the husband of D, so A is the mother of D's husband — D's mother-in-law.",
+          "steps": [
+            "A @ B → A is B's mother.",
+            "B # C → B is C's brother, so A is C's mother too.",
+            "C $ D → C is D's husband.",
+            "The husband's mother is the mother-in-law."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "family",
+            "note": "A is the mother of D's husband.",
+            "people": [
+              {
+                "id": "A",
+                "label": "A",
+                "gender": "f"
+              },
+              {
+                "id": "B",
+                "label": "B",
+                "gender": "m"
+              },
+              {
+                "id": "C",
+                "label": "C",
+                "gender": "m"
+              },
+              {
+                "id": "D",
+                "label": "D",
+                "gender": "f"
+              }
+            ],
+            "couples": [
+              [
+                "C",
+                "D"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "A"
+                ],
+                "child": "B"
+              },
+              {
+                "parents": [
+                  "A"
+                ],
+                "child": "C"
+              }
+            ],
+            "highlight": [
+              "A",
+              "D"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-09",
+          "prompt": "M is the sister of N. N is the husband of O. O is the mother of P. How is M related to P?",
+          "options": [
+            "Aunt",
+            "Mother",
+            "Sister",
+            "Grandmother"
+          ],
+          "answer": "A",
+          "explanation": "O is P's mother and N is O's husband, so N is P's father. M is the sister of P's father, so M is P's aunt.",
+          "steps": [
+            "O is P's mother; her husband N is P's father.",
+            "M is N's sister → M is the sister of P's father.",
+            "Father's sister = aunt."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "family",
+            "note": "M is the sister of P's father.",
+            "people": [
+              {
+                "id": "M",
+                "label": "M",
+                "gender": "f"
+              },
+              {
+                "id": "N",
+                "label": "N",
+                "gender": "m"
+              },
+              {
+                "id": "_p0",
+                "label": "Parent"
+              },
+              {
+                "id": "O",
+                "label": "O",
+                "gender": "f"
+              },
+              {
+                "id": "P",
+                "label": "P"
+              }
+            ],
+            "couples": [
+              [
+                "N",
+                "O"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "_p0"
+                ],
+                "child": "M"
+              },
+              {
+                "parents": [
+                  "_p0"
+                ],
+                "child": "N"
+              },
+              {
+                "parents": [
+                  "O",
+                  "N"
+                ],
+                "child": "P"
+              }
+            ],
+            "highlight": [
+              "M",
+              "P"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-10",
+          "prompt": "A is the brother of B. B is the brother of C. How is C related to A?",
+          "options": [
+            "Brother",
+            "Sister",
+            "Cousin",
+            "Cannot be determined"
+          ],
+          "answer": "D",
+          "explanation": "A, B and C are children of the same parents, so C is A's brother or sister. C's gender is never given, so the exact relation cannot be determined.",
+          "steps": [
+            "A, B and C are siblings.",
+            "We know A and B are male, but nothing tells us whether C is male or female.",
+            "So C could be A's brother or A's sister → cannot be determined."
+          ],
+          "difficulty": "medium",
+          "shortcut": "Before choosing 'brother' or 'sister', check that the person's gender is actually stated.",
+          "diagram": {
+            "type": "family",
+            "note": "C's gender is unknown.",
+            "people": [
+              {
+                "id": "A",
+                "label": "A",
+                "gender": "m"
+              },
+              {
+                "id": "B",
+                "label": "B",
+                "gender": "m"
+              },
+              {
+                "id": "_p0",
+                "label": "Parent"
+              },
+              {
+                "id": "C",
+                "label": "C"
+              }
+            ],
+            "couples": [],
+            "children": [
+              {
+                "parents": [
+                  "_p0"
+                ],
+                "child": "A"
+              },
+              {
+                "parents": [
+                  "_p0"
+                ],
+                "child": "B"
+              },
+              {
+                "parents": [
+                  "_p0"
+                ],
+                "child": "C"
+              }
+            ],
+            "highlight": [
+              "C",
+              "A"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-11",
+          "prompt": "Pointing to a man, a woman said, \"His mother is the only daughter of my mother.\" How is the man related to the woman?",
+          "options": [
+            "Brother",
+            "Son",
+            "Nephew",
+            "Grandson"
+          ],
+          "answer": "B",
+          "explanation": "The woman is a daughter of her own mother. If her mother has only one daughter, that daughter is the woman herself. So the man's mother is the woman — he is her son.",
+          "steps": [
+            "'Only daughter of my mother' = the woman herself.",
+            "The man's mother is the woman.",
+            "So the man is the woman's son."
+          ],
+          "difficulty": "hard",
+          "shortcut": "'Only daughter of my mother' said by a woman = herself.",
+          "diagram": {
+            "type": "family",
+            "note": "The woman is the man's mother.",
+            "people": [
+              {
+                "id": "WM",
+                "label": "Her mother",
+                "gender": "f"
+              },
+              {
+                "id": "Wo",
+                "label": "Woman",
+                "gender": "f"
+              },
+              {
+                "id": "Man",
+                "label": "Man",
+                "gender": "m"
+              }
+            ],
+            "couples": [],
+            "children": [
+              {
+                "parents": [
+                  "WM"
+                ],
+                "child": "Wo"
+              },
+              {
+                "parents": [
+                  "Wo"
+                ],
+                "child": "Man"
+              }
+            ],
+            "highlight": [
+              "Man",
+              "Wo"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-12",
+          "prompt": "If 'A + B' means A is the mother of B, 'A − B' means A is the brother of B, 'A × B' means A is the father of B and 'A ÷ B' means A is the sister of B, which of the following means that M is the maternal uncle of R?",
+          "options": [
+            "M − N + R",
+            "M × N − R",
+            "M − N × R",
+            "M ÷ N + R"
+          ],
+          "answer": "A",
+          "explanation": "M − N + R: M is the brother of N, and N is the mother of R. A mother's brother is the maternal uncle.",
+          "steps": [
+            "Maternal uncle = mother's brother. So we need: M brother of someone, and that someone is R's mother.",
+            "M − N + R → M is N's brother; N is R's mother ✔.",
+            "M × N − R → M is R's father ✘.  M − N × R → N is R's father, so M is the paternal uncle ✘.  M ÷ N + R → M is a sister, so she is an aunt ✘."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "family",
+            "note": "M is the brother of R's mother.",
+            "people": [
+              {
+                "id": "M",
+                "label": "M",
+                "gender": "m"
+              },
+              {
+                "id": "N",
+                "label": "N",
+                "gender": "f"
+              },
+              {
+                "id": "_p0",
+                "label": "Parent"
+              },
+              {
+                "id": "R",
+                "label": "R"
+              }
+            ],
+            "couples": [],
+            "children": [
+              {
+                "parents": [
+                  "_p0"
+                ],
+                "child": "M"
+              },
+              {
+                "parents": [
+                  "_p0"
+                ],
+                "child": "N"
+              },
+              {
+                "parents": [
+                  "N"
+                ],
+                "child": "R"
+              }
+            ],
+            "highlight": [
+              "M",
+              "R"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-13",
+          "prompt": "How is E related to D?",
+          "options": [
+            "Son",
+            "Nephew",
+            "Grandson",
+            "Son-in-law"
+          ],
+          "answer": "C",
+          "explanation": "D is the mother of B. B and A are the parents of C and E. So D is E's grandmother, and E (male) is D's grandson.",
+          "steps": [
+            "D is A's mother-in-law and B is D's son, so D is B's mother.",
+            "F is C's grandfather, so F is D's husband (the second couple).",
+            "C and E are the children of B and A (third generation).",
+            "E is male → E is D's grandson."
+          ],
+          "difficulty": "hard",
+          "passage": "A family has six members — A, B, C, D, E and F — across three generations. There are two married couples.\n• F is the grandfather of C.\n• D is the mother-in-law of A.\n• B is the son of D, and A is the wife of B.\n• C is the sister of E.\n• E is a male member.",
+          "diagram": {
+            "type": "family",
+            "note": "F–D (grandparents), B–A (parents), C and E (children).",
+            "people": [
+              {
+                "id": "F",
+                "label": "F",
+                "gender": "m"
+              },
+              {
+                "id": "D",
+                "label": "D",
+                "gender": "f"
+              },
+              {
+                "id": "B",
+                "label": "B",
+                "gender": "m"
+              },
+              {
+                "id": "A",
+                "label": "A",
+                "gender": "f"
+              },
+              {
+                "id": "C",
+                "label": "C",
+                "gender": "f"
+              },
+              {
+                "id": "E",
+                "label": "E",
+                "gender": "m"
+              }
+            ],
+            "couples": [
+              [
+                "F",
+                "D"
+              ],
+              [
+                "B",
+                "A"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "F",
+                  "D"
+                ],
+                "child": "B"
+              },
+              {
+                "parents": [
+                  "A",
+                  "B"
+                ],
+                "child": "C"
+              },
+              {
+                "parents": [
+                  "A",
+                  "B"
+                ],
+                "child": "E"
+              }
+            ],
+            "highlight": [
+              "E",
+              "D"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-14",
+          "prompt": "How is A related to F?",
+          "options": [
+            "Daughter",
+            "Sister",
+            "Wife",
+            "Daughter-in-law"
+          ],
+          "answer": "D",
+          "explanation": "F is B's father (F is D's husband) and A is B's wife, so A is F's daughter-in-law.",
+          "steps": [
+            "F and D are a couple; their son is B.",
+            "A is B's wife.",
+            "Son's wife = daughter-in-law → A is F's daughter-in-law."
+          ],
+          "difficulty": "hard",
+          "passage": "A family has six members — A, B, C, D, E and F — across three generations. There are two married couples.\n• F is the grandfather of C.\n• D is the mother-in-law of A.\n• B is the son of D, and A is the wife of B.\n• C is the sister of E.\n• E is a male member.",
+          "diagram": {
+            "type": "family",
+            "note": "F–D (grandparents), B–A (parents), C and E (children).",
+            "people": [
+              {
+                "id": "F",
+                "label": "F",
+                "gender": "m"
+              },
+              {
+                "id": "D",
+                "label": "D",
+                "gender": "f"
+              },
+              {
+                "id": "B",
+                "label": "B",
+                "gender": "m"
+              },
+              {
+                "id": "A",
+                "label": "A",
+                "gender": "f"
+              },
+              {
+                "id": "C",
+                "label": "C",
+                "gender": "f"
+              },
+              {
+                "id": "E",
+                "label": "E",
+                "gender": "m"
+              }
+            ],
+            "couples": [
+              [
+                "F",
+                "D"
+              ],
+              [
+                "B",
+                "A"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "F",
+                  "D"
+                ],
+                "child": "B"
+              },
+              {
+                "parents": [
+                  "A",
+                  "B"
+                ],
+                "child": "C"
+              },
+              {
+                "parents": [
+                  "A",
+                  "B"
+                ],
+                "child": "E"
+              }
+            ],
+            "highlight": [
+              "A",
+              "F"
+            ]
+          }
+        },
+        {
+          "id": "lsb-blood-relations-15",
+          "prompt": "'A @ B' means A is the father of B, 'A # B' means A is the wife of B, 'A $ B' means A is the sister of B and 'A & B' means A is the son of B. If 'P # Q @ R @ S $ T', how is P related to T?",
+          "options": [
+            "Mother",
+            "Grandmother",
+            "Aunt",
+            "Great-grandmother"
+          ],
+          "answer": "B",
+          "explanation": "P is Q's wife; Q is R's father, so P is R's mother. R is the father of S, and S is T's sister, so R is T's father too. P is the mother of T's father — T's grandmother.",
+          "steps": [
+            "P # Q → P is Q's wife.",
+            "Q @ R → Q is R's father, so P is R's mother.",
+            "R @ S → R is S's father. S $ T → S is T's sister, so R is T's father too.",
+            "P is the mother of T's father → grandmother."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "family",
+            "note": "P → R → T: two generations.",
+            "people": [
+              {
+                "id": "P",
+                "label": "P",
+                "gender": "f"
+              },
+              {
+                "id": "Q",
+                "label": "Q",
+                "gender": "m"
+              },
+              {
+                "id": "R",
+                "label": "R",
+                "gender": "m"
+              },
+              {
+                "id": "S",
+                "label": "S",
+                "gender": "f"
+              },
+              {
+                "id": "T",
+                "label": "T"
+              }
+            ],
+            "couples": [
+              [
+                "Q",
+                "P"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "Q",
+                  "P"
+                ],
+                "child": "R"
+              },
+              {
+                "parents": [
+                  "R"
+                ],
+                "child": "S"
+              },
+              {
+                "parents": [
+                  "R"
+                ],
+                "child": "T"
+              }
+            ],
+            "highlight": [
+              "P",
+              "T"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lsb-direction-distance",
+      "title": "Direction & Distance",
+      "tagline": "Put north at the top, draw every walk, and the answer appears.",
+      "position": 8,
+      "estimated_minutes": 20,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Direction questions describe someone walking — '5 km north, then turn right and walk 3 km' — and ask where the person finally is, how far from the start, or which way the person is facing.",
+          "Always draw. Put North at the top of your rough paper, South at the bottom, East on the right and West on the left. Draw each walk as a line. The picture gives the answer.",
+          "For the straight-line (shortest) distance you need Pythagoras: if someone ends 6 km east and 8 km north of the start, the distance is √(6² + 8²) = 10 km. The Ladakh SSB Paper-I usually gives about 2 questions from this topic, including shadow questions and turning by angles."
+        ],
+        "real_life": "When you tell a taxi driver in Leh, \"Go straight towards the market, take the second left, then right after the stupa,\" you are using direction sense. If you can picture the route in your head, these questions become easy marks.",
+        "key_concepts": [
+          {
+            "title": "The 8 directions",
+            "body": "North (up), South (down), East (right), West (left). Between them: North-East, North-West, South-East, South-West. Each neighbouring pair is 45° apart.",
+            "example": "A point up and to the right of you is North-East."
+          },
+          {
+            "title": "Left and right depend on where you face",
+            "body": "Facing North: right = East, left = West. Facing South: right = West, left = East. Facing East: right = South, left = North. Facing West: right = North, left = South.",
+            "example": "Walking south and turning left → you now walk east.",
+            "diagram": {
+              "type": "path",
+              "note": "Walking south, a left turn takes you east.",
+              "start": "Start",
+              "end": "End",
+              "steps": [
+                {
+                  "dir": "S",
+                  "dist": 3
+                },
+                {
+                  "dir": "E",
+                  "dist": 3
+                }
+              ]
+            }
+          },
+          {
+            "title": "Clockwise and anticlockwise",
+            "body": "A right turn is 90° clockwise; a left turn is 90° anticlockwise. For several turns, add the clockwise ones and subtract the anticlockwise ones to get one net turn.",
+            "example": "180° clockwise then 90° anticlockwise = 90° clockwise."
+          },
+          {
+            "title": "Shortest distance",
+            "body": "Add all east–west walks into one number and all north–south walks into another. The shortest distance is √(east–west² + north–south²).",
+            "example": "8 km east and 6 km north → √(64 + 36) = 10 km."
+          },
+          {
+            "title": "Shadows",
+            "body": "The sun rises in the east and sets in the west. So in the morning shadows fall towards the WEST, and in the evening they fall towards the EAST. At 12 noon there is almost no sideways shadow, so noon questions are not asked.",
+            "example": "Morning, shadow on your right → west is on your right → you face south."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Cancel opposite walks",
+            "trick": "North cancels south; east cancels west. Work out the two net numbers before drawing the final triangle.",
+            "example": "N 5, E 3, S 5 → north–south cancels → 3 km east."
+          },
+          {
+            "title": "Pythagorean triplets",
+            "trick": "Learn 3-4-5, 5-12-13, 6-8-10, 8-15-17, 9-12-15. Most answers use one of these.",
+            "example": "Net 9 km and 12 km → 15 km."
+          },
+          {
+            "title": "Diagonal walks",
+            "trick": "Walking k√2 m towards north-east is the same as k m east plus k m north.",
+            "example": "5√2 m NE = 5 m east + 5 m north."
+          },
+          {
+            "title": "Shadow rule",
+            "trick": "Morning → shadow west. Evening → shadow east. Then turn yourself so that side is where the question says.",
+            "example": "Evening, shadow behind you → east is behind → you face west."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Final distance and direction",
+            "how_to_spot": "A walk with several turns, then 'How far and in which direction is he from the start?'",
+            "approach": "Track net east–west and net north–south. Use Pythagoras for distance; the signs give the direction."
+          },
+          {
+            "name": "Facing direction after turns",
+            "how_to_spot": "'He turns right, then left, then 135° clockwise…' — no distances.",
+            "approach": "Convert every turn into degrees (right = +90, left = −90) and add them up into one net turn."
+          },
+          {
+            "name": "Shadow questions",
+            "how_to_spot": "'One morning / evening… his shadow fell to his left.'",
+            "approach": "Fix the shadow direction first (morning = west, evening = east), then find the facing direction."
+          },
+          {
+            "name": "Points relative to each other",
+            "how_to_spot": "'P is 8 m north of Q; R is 6 m east of Q…'",
+            "approach": "Give the first point coordinates (0, 0) and place every other point from it."
+          }
+        ],
+        "common_mistakes": [
+          "Turning left/right as if you were always facing north — the turn depends on the direction you are walking.",
+          "Adding all distances together instead of finding the straight-line distance.",
+          "Mixing up the shadow side: in the morning the shadow is opposite the sun, i.e. towards the west.",
+          "Calling a point 'North-East' when the east and north distances are not equal."
+        ],
+        "speed_tips": [
+          "Draw small; label each turn as you go so you never lose the facing direction.",
+          "For 'which direction is he facing' questions, count net right turns: 1 right = 90° clockwise, 2 rights = about-turn, 4 rights = back to start.",
+          "If the walk ends where it began, check that an option like 'at the starting point' exists."
+        ],
+        "remember": [
+          "Facing north: right = east, left = west.",
+          "Facing south: right = west, left = east.",
+          "Right turn = 90° clockwise; left turn = 90° anticlockwise.",
+          "Morning shadow → west; evening shadow → east.",
+          "Shortest distance = √(net east–west² + net north–south²)."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Neha walks 3 km north and then turns right and walks 4 km. How far is she from where she started?",
+          "steps": [
+            "Facing north, a right turn → east.",
+            "North 3 km and east 4 km make a right angle.",
+            "Distance = √(3² + 4²) = √25 = 5 km."
+          ],
+          "answer": "5 km",
+          "options": [
+            "7 km",
+            "5 km",
+            "1 km",
+            "25 km"
+          ],
+          "correct": "B",
+          "shortcut": "Remember the triplets 3-4-5, 6-8-10, 5-12-13, 8-15-17.",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "path",
+            "note": "√(3² + 4²) = 5 km.",
+            "start": "Start",
+            "end": "End",
+            "steps": [
+              {
+                "dir": "N",
+                "dist": 3
+              },
+              {
+                "dir": "E",
+                "dist": 4
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "A man walks 8 m west, turns left and walks 5 m, then turns left again and walks 8 m. Where is he from the start?",
+          "steps": [
+            "Facing west, a left turn → south (5 m).",
+            "Facing south, a left turn → east (8 m).",
+            "8 m west and 8 m east cancel → he is 5 m south of the start."
+          ],
+          "answer": "5 m South",
+          "options": [
+            "5 m North",
+            "8 m West",
+            "5 m South",
+            "13 m South"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "path",
+            "note": "He ends 5 m south of the start.",
+            "start": "Start",
+            "end": "End",
+            "steps": [
+              {
+                "dir": "W",
+                "dist": 8
+              },
+              {
+                "dir": "S",
+                "dist": 5
+              },
+              {
+                "dir": "E",
+                "dist": 8
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "One morning, Stanzin stood with his shadow falling exactly to his left. Which direction was he facing?",
+          "steps": [
+            "In the morning the sun rises in the east, so shadows fall towards the west.",
+            "West is on his left.",
+            "If west is on your left, you are facing north."
+          ],
+          "answer": "North",
+          "options": [
+            "North",
+            "South",
+            "East",
+            "West"
+          ],
+          "correct": "A",
+          "shortcut": "Facing north: left = west, right = east. Facing south: left = east, right = west.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Facing east, Kunzang turns 90° clockwise, then 135° anticlockwise. Which direction does he face now?",
+          "steps": [
+            "Net turn = 90° clockwise − 135° anticlockwise = 45° anticlockwise.",
+            "45° anticlockwise from east = north-east."
+          ],
+          "answer": "North-East",
+          "options": [
+            "South-East",
+            "North-West",
+            "North",
+            "North-East"
+          ],
+          "correct": "D",
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-direction-distance-01",
+          "prompt": "Tsering walks 5 km towards north. He turns right and walks 3 km, then turns right again and walks 5 km. How far is he from his starting point?",
+          "options": [
+            "3 km",
+            "5 km",
+            "8 km",
+            "13 km"
+          ],
+          "answer": "A",
+          "explanation": "North 5 km, then east 3 km, then south 5 km. The north and south walks cancel, so he is 3 km east of the start.",
+          "steps": [
+            "Facing north, a right turn → east (3 km).",
+            "Facing east, a right turn → south (5 km).",
+            "5 km north − 5 km south = 0, so only the 3 km east remains."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "path",
+            "note": "He ends 3 km east of the start.",
+            "start": "Start",
+            "end": "End",
+            "steps": [
+              {
+                "dir": "N",
+                "dist": 5
+              },
+              {
+                "dir": "E",
+                "dist": 3
+              },
+              {
+                "dir": "S",
+                "dist": 5
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-direction-distance-02",
+          "prompt": "Angmo is facing north. She turns right, then turns right again, and then turns left. Which direction is she facing now?",
+          "options": [
+            "North",
+            "East",
+            "West",
+            "South"
+          ],
+          "answer": "B",
+          "explanation": "North → right → East → right → South → left → East.",
+          "steps": [
+            "Right from north = east.",
+            "Right from east = south.",
+            "Left from south = east."
+          ],
+          "difficulty": "easy",
+          "shortcut": "Two rights and one left = one right in total. One right from north = east."
+        },
+        {
+          "id": "lsb-direction-distance-03",
+          "prompt": "A man walks 6 km towards east and then 8 km towards north. What is the shortest distance between his starting point and his final position?",
+          "options": [
+            "14 km",
+            "12 km",
+            "10 km",
+            "2 km"
+          ],
+          "answer": "C",
+          "explanation": "The two walks make a right angle. Shortest distance = √(6² + 8²) = √100 = 10 km.",
+          "steps": [
+            "The east walk and the north walk form the two arms of a right-angled triangle.",
+            "Distance = √(6² + 8²) = √(36 + 64) = √100 = 10 km."
+          ],
+          "difficulty": "easy",
+          "shortcut": "6-8-10 is the 3-4-5 triplet doubled.",
+          "diagram": {
+            "type": "path",
+            "note": "√(6² + 8²) = 10 km.",
+            "start": "Start",
+            "end": "End",
+            "steps": [
+              {
+                "dir": "E",
+                "dist": 6
+              },
+              {
+                "dir": "N",
+                "dist": 8
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-direction-distance-04",
+          "prompt": "One morning after sunrise, Dorje was standing facing a pole. The shadow of the pole fell exactly to his right. Which direction was he facing?",
+          "options": [
+            "North",
+            "East",
+            "West",
+            "South"
+          ],
+          "answer": "D",
+          "explanation": "In the morning the sun is in the east, so shadows fall towards the west. West is on his right, so he is facing south.",
+          "steps": [
+            "Morning sun = east → shadows point west.",
+            "West is to his right.",
+            "When west is on your right, you are facing south."
+          ],
+          "difficulty": "easy",
+          "shortcut": "Morning shadow = west, evening shadow = east. Then ask: which way must I face so that this side is on my right/left?"
+        },
+        {
+          "id": "lsb-direction-distance-05",
+          "prompt": "Rigzin walks 10 m towards south. He turns left and walks 4 m, then turns left again and walks 10 m. In which direction is he now from his starting point?",
+          "options": [
+            "East",
+            "West",
+            "North",
+            "South"
+          ],
+          "answer": "A",
+          "explanation": "South 10 m, east 4 m, north 10 m. The south and north walks cancel, leaving him 4 m east of the start.",
+          "steps": [
+            "Facing south, a left turn → east.",
+            "Facing east, a left turn → north.",
+            "10 m south and 10 m north cancel → he is 4 m east of the start."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "path",
+            "note": "He ends 4 m east of the start.",
+            "start": "Start",
+            "end": "End",
+            "steps": [
+              {
+                "dir": "S",
+                "dist": 10
+              },
+              {
+                "dir": "E",
+                "dist": 4
+              },
+              {
+                "dir": "N",
+                "dist": 10
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-direction-distance-06",
+          "prompt": "Starting from point P, a man walks 7 km towards west. He turns left and walks 4 km, turns left again and walks 11 km, and then turns left and walks 8 km. How far and in which direction is he from P?",
+          "options": [
+            "4 km, North",
+            "4√2 km, North-East",
+            "4√2 km, South-East",
+            "8 km, North-East"
+          ],
+          "answer": "B",
+          "explanation": "Net east = 11 − 7 = 4 km; net north = 8 − 4 = 4 km. Distance = √(4² + 4²) = 4√2 km, towards north-east.",
+          "steps": [
+            "West → left = south → left = east → left = north.",
+            "East–west: 11 east − 7 west = 4 km east.",
+            "North–south: 8 north − 4 south = 4 km north.",
+            "Equal east and north → North-East; distance = 4√2 km."
+          ],
+          "difficulty": "medium",
+          "shortcut": "Add up east–west and north–south separately; then use Pythagoras once.",
+          "diagram": {
+            "type": "path",
+            "note": "Net: 4 km east and 4 km north.",
+            "start": "P",
+            "end": "End",
+            "steps": [
+              {
+                "dir": "W",
+                "dist": 7
+              },
+              {
+                "dir": "S",
+                "dist": 4
+              },
+              {
+                "dir": "E",
+                "dist": 11
+              },
+              {
+                "dir": "N",
+                "dist": 8
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-direction-distance-07",
+          "prompt": "Sonam and Dawa start from the same point. Sonam walks 5 km towards north and Dawa walks 12 km towards east. How far apart are they now?",
+          "options": [
+            "17 km",
+            "7 km",
+            "13 km",
+            "15 km"
+          ],
+          "answer": "C",
+          "explanation": "Their paths are at a right angle. Distance = √(5² + 12²) = √169 = 13 km.",
+          "steps": [
+            "North and east are at 90° to each other.",
+            "Distance = √(25 + 144) = √169 = 13 km."
+          ],
+          "difficulty": "medium",
+          "shortcut": "5-12-13 is a Pythagorean triplet.",
+          "diagram": {
+            "type": "path",
+            "note": "From Sonam down to the common start, then out to Dawa — the gap between them is the slanted side.",
+            "start": "Sonam",
+            "end": "Dawa",
+            "steps": [
+              {
+                "dir": "S",
+                "dist": 5
+              },
+              {
+                "dir": "E",
+                "dist": 12
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-direction-distance-08",
+          "prompt": "One evening before sunset, Padma and Sonam were talking to each other face to face. Padma's shadow fell exactly to her left. Which direction was Sonam facing?",
+          "options": [
+            "South",
+            "East",
+            "West",
+            "North"
+          ],
+          "answer": "D",
+          "explanation": "In the evening the sun is in the west, so shadows fall to the east. East is on Padma's left, so Padma faces south. Sonam faces Padma, so Sonam faces north.",
+          "steps": [
+            "Evening sun = west → shadows point east.",
+            "East on Padma's left → Padma faces south.",
+            "Face to face → Sonam faces the opposite way: north."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-direction-distance-09",
+          "prompt": "Rahul is facing south-east. He turns 135° clockwise and then 180° anticlockwise. Which direction is he facing now?",
+          "options": [
+            "East",
+            "West",
+            "North",
+            "South-West"
+          ],
+          "answer": "A",
+          "explanation": "Net turn = 135° clockwise − 180° anticlockwise = 45° anticlockwise. 45° anticlockwise from south-east is east.",
+          "steps": [
+            "Clockwise is +, anticlockwise is −: 135 − 180 = −45, i.e. 45° anticlockwise.",
+            "Going anticlockwise from south-east by 45° gives east."
+          ],
+          "difficulty": "medium",
+          "shortcut": "Combine all turns into one net turn first, then turn once."
+        },
+        {
+          "id": "lsb-direction-distance-10",
+          "prompt": "A car travels 15 km towards north, then turns west and travels 8 km. It then turns south and travels 9 km, and finally turns east and travels 16 km. How far is the car from its starting point?",
+          "options": [
+            "14 km",
+            "10 km",
+            "12 km",
+            "8 km"
+          ],
+          "answer": "B",
+          "explanation": "Net north = 15 − 9 = 6 km; net east = 16 − 8 = 8 km. Distance = √(6² + 8²) = 10 km.",
+          "steps": [
+            "North–south: 15 − 9 = 6 km north.",
+            "East–west: 16 − 8 = 8 km east.",
+            "Distance = √(36 + 64) = 10 km."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "path",
+            "note": "Net: 8 km east, 6 km north → 10 km.",
+            "start": "Start",
+            "end": "End",
+            "steps": [
+              {
+                "dir": "N",
+                "dist": 15
+              },
+              {
+                "dir": "W",
+                "dist": 8
+              },
+              {
+                "dir": "S",
+                "dist": 9
+              },
+              {
+                "dir": "E",
+                "dist": 16
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-direction-distance-11",
+          "prompt": "Lobzang walks 10 m towards east and then turns left and walks 6 m. He then turns 45° to his right and walks 4√2 m, turns 90° to his right and walks 4√2 m, and finally turns 45° to his right and walks 6 m. How far and in which direction is he from his starting point?",
+          "options": [
+            "18 m North-East",
+            "14 m East",
+            "18 m East",
+            "6√2 m South-East"
+          ],
+          "answer": "C",
+          "explanation": "Track east and north separately. East: 10 + 4 + 4 = 18 m. North: 6 + 4 − 4 − 6 = 0. He is 18 m east of the start.",
+          "steps": [
+            "E 10 m → (10, 0). Left → N 6 m → (10, 6).",
+            "45° right of north = north-east; 4√2 m NE = 4 m east + 4 m north → (14, 10).",
+            "90° right of north-east = south-east; 4√2 m SE = 4 m east + 4 m south → (18, 6).",
+            "45° right of south-east = south; 6 m → (18, 0).",
+            "He is 18 m east of the start."
+          ],
+          "difficulty": "hard",
+          "shortcut": "A diagonal walk of k√2 m = k m along each of its two directions.",
+          "diagram": {
+            "type": "path",
+            "note": "Ends 18 m east of the start (walks of 5.66 m = 4√2 m).",
+            "start": "Start",
+            "end": "End",
+            "steps": [
+              {
+                "dir": "E",
+                "dist": 10
+              },
+              {
+                "dir": "N",
+                "dist": 6
+              },
+              {
+                "dir": "NE",
+                "dist": 5.66
+              },
+              {
+                "dir": "SE",
+                "dist": 5.66
+              },
+              {
+                "dir": "S",
+                "dist": 6
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-direction-distance-12",
+          "prompt": "A wall clock is laid flat on a table so that at 12 noon its hour hand points towards north-east. In which direction will its minute hand point at 3:30 pm?",
+          "options": [
+            "South-East",
+            "North-West",
+            "South",
+            "South-West"
+          ],
+          "answer": "D",
+          "explanation": "At 12 noon both hands point to 12, so '12' is towards north-east. At 3:30 the minute hand points to 6, which is opposite 12 — south-west.",
+          "steps": [
+            "At noon both hands are on 12 → the 12 mark faces north-east.",
+            "At 3:30 the minute hand is on 6.",
+            "6 is exactly opposite 12 → opposite of north-east = south-west."
+          ],
+          "difficulty": "hard",
+          "shortcut": "Find which direction '12' points; every other number follows by turning (each hour mark = 30°)."
+        },
+        {
+          "id": "lsb-direction-distance-13",
+          "prompt": "Point K is 12 m south of point J. Point L is 5 m west of K. Point M is 12 m north of L. Point N is 17 m east of M. How far is N from K and in which direction?",
+          "options": [
+            "12√2 m, North-East",
+            "12 m, North",
+            "17 m, North-East",
+            "12√2 m, South-West"
+          ],
+          "answer": "A",
+          "explanation": "Take J as (0, 0). K = (0, −12), L = (−5, −12), M = (−5, 0), N = (12, 0). From K, N is 12 m east and 12 m north → 12√2 m to the north-east.",
+          "steps": [
+            "K (0, −12) → L (−5, −12) → M (−5, 0) → N (12, 0).",
+            "From K to N: 12 m east and 12 m north.",
+            "Equal east and north → North-East; distance = √(12² + 12²) = 12√2 m."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "path",
+            "note": "J → K → L → M → N; N is 12 m east and 12 m north of K.",
+            "start": "J",
+            "end": "N",
+            "steps": [
+              {
+                "dir": "S",
+                "dist": 12
+              },
+              {
+                "dir": "W",
+                "dist": 5
+              },
+              {
+                "dir": "N",
+                "dist": 12
+              },
+              {
+                "dir": "E",
+                "dist": 17
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-direction-distance-14",
+          "prompt": "One morning after sunrise, Tashi and Dawa were standing back to back. Tashi's shadow fell exactly in front of him. Dawa then turned to his left. On which side of Dawa does his shadow fall now?",
+          "options": [
+            "In front of him",
+            "To his left",
+            "Behind him",
+            "To his right"
+          ],
+          "answer": "B",
+          "explanation": "Morning shadows point west. Tashi's shadow is in front of him, so Tashi faces west and Dawa (back to back) faces east. Turning left, Dawa faces north. West is then on his left, so his shadow falls to his left.",
+          "steps": [
+            "Morning sun in the east → shadows point west.",
+            "Tashi's shadow in front → Tashi faces west.",
+            "Back to back → Dawa faces east.",
+            "Left turn from east → north. West is on the left when facing north → shadow on his left."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-direction-distance-15",
+          "prompt": "Diskit leaves her house and walks 4 km north, 3 km east, 4 km north, 9 km west and then 8 km south. She then turns left and walks 6 km. Where is she now with respect to her house?",
+          "options": [
+            "6 km West",
+            "6 km East",
+            "She is back at her house",
+            "12 km West"
+          ],
+          "answer": "C",
+          "explanation": "North 4 + 4 = 8 km, south 8 km → no net north–south. East 3 km, west 9 km → 6 km west. Facing south, a left turn means east, so 6 km east brings her back to the house.",
+          "steps": [
+            "North–south: 4 + 4 − 8 = 0.",
+            "Before the last walk, east–west: 3 − 9 = −6 → she is 6 km west of the house.",
+            "She is walking south; a left turn → east.",
+            "6 km east cancels the 6 km west → she is back at her house."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "path",
+            "note": "The walk ends where it began.",
+            "start": "House",
+            "end": "House",
+            "steps": [
+              {
+                "dir": "N",
+                "dist": 4
+              },
+              {
+                "dir": "E",
+                "dist": 3
+              },
+              {
+                "dir": "N",
+                "dist": 4
+              },
+              {
+                "dir": "W",
+                "dist": 9
+              },
+              {
+                "dir": "S",
+                "dist": 8
+              },
+              {
+                "dir": "E",
+                "dist": 6
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lsb-order-ranking",
+      "title": "Order & Ranking",
+      "tagline": "Count from both ends, link the clues, and the order falls into place.",
+      "position": 9,
+      "estimated_minutes": 20,
+      "importance": "low",
+      "lesson": {
+        "what_is_it": [
+          "Order and ranking questions ask about positions — 12th from the left in a row, 15th from the top in a class — or about who is tallest, heaviest or oldest when you are given comparisons like 'A is taller than B'.",
+          "There are two kinds. Position questions use a few simple formulas (total = left + right − 1). Comparison questions need you to join the clues into one chain, like C > A > B > E.",
+          "The Ladakh SSB Paper-I usually has about 1 question from this topic. It is quick to solve once you know the formulas, so it is an easy mark to collect."
+        ],
+        "real_life": "In a queue at the ration shop you are 8th from the front and 5th from the back. Without counting heads you can say there are 8 + 5 − 1 = 12 people in the queue — because you counted yourself twice.",
+        "key_concepts": [
+          {
+            "title": "Total from both ends",
+            "body": "If a person is L-th from the left and R-th from the right, the total is L + R − 1. We subtract 1 because the person was counted in both numbers.",
+            "example": "12th from left, 18th from right → 29 people."
+          },
+          {
+            "title": "Position from the other end",
+            "body": "Position from one end = Total − position from the other end + 1.",
+            "example": "15th from the top in a class of 40 → 40 − 15 + 1 = 26th from the bottom."
+          },
+          {
+            "title": "People between two persons",
+            "body": "Change both positions to the same end. Then people between = bigger position − smaller position − 1.",
+            "example": "15th and 29th from the left → 13 people between."
+          },
+          {
+            "title": "Comparison chains",
+            "body": "Write every clue as A > B. Join clues that share a person to build one long chain from first to last.",
+            "example": "A > B, C > A, B > E → C > A > B > E."
+          },
+          {
+            "title": "'Only' clues",
+            "body": "'X is heavier than only Y' means exactly one person is lighter than X — so X is second from the bottom.",
+            "example": "W heavier than only Z among five → W is 4th, Z is 5th."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Total = L + R − 1",
+            "trick": "Add the two positions of the same person and take away 1.",
+            "example": "7th from top, 28th from bottom → 34."
+          },
+          {
+            "title": "Between (no overlap)",
+            "trick": "If L + R < Total for two different people: between = Total − (L + R).",
+            "example": "Total 40, A 15th from left, B 12th from right → 40 − 27 = 13."
+          },
+          {
+            "title": "Between (overlap)",
+            "trick": "If L + R > Total: between = L + R − Total − 2.",
+            "example": "Total 32, A 18th from left, B 20th from right → 38 − 32 − 2 = 4."
+          },
+          {
+            "title": "Swap questions",
+            "trick": "After two people swap, the new position of one = the old position of the other. Use one new count and one old count of the SAME seat.",
+            "example": "Padma was 14th from the right; Angmo moves there and is 20th from the left → total 33."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Find the total",
+            "how_to_spot": "One person's position from both ends is given.",
+            "approach": "Total = L + R − 1."
+          },
+          {
+            "name": "Position from the other end / between two people",
+            "how_to_spot": "Total is given with positions from different ends.",
+            "approach": "Convert everything to one end first, then subtract."
+          },
+          {
+            "name": "Interchange of positions",
+            "how_to_spot": "'If they interchange positions, A becomes…'",
+            "approach": "A's new position is B's old seat. Use the two counts of that one seat."
+          },
+          {
+            "name": "Comparison puzzle",
+            "how_to_spot": "'P is taller than Q but shorter than R…' then 'Who is the second tallest?'",
+            "approach": "Build one chain. If the full order is not fixed, check whether the asked place is still fixed."
+          }
+        ],
+        "common_mistakes": [
+          "Forgetting the −1 in Total = L + R − 1.",
+          "Subtracting positions that are counted from different ends.",
+          "Missing the overlap case, where the two people's counts cross each other.",
+          "Reading 'A is shorter than B' as A > B in a tallest-first chain."
+        ],
+        "speed_tips": [
+          "Draw a short line with the two ends marked; it takes five seconds and stops end-mix-ups.",
+          "In comparison puzzles, place the 'tallest/shortest/only' clues first — they fix positions immediately."
+        ],
+        "remember": [
+          "Total = L + R − 1.",
+          "Other end = Total − position + 1.",
+          "Between = difference of positions − 1 (same end).",
+          "'Heavier than only one' = second from the bottom.",
+          "Swap: new position of one = old position of the other."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "In a row, Stanzin is 10th from the left and 21st from the right. How many people are in the row?",
+          "steps": [
+            "Stanzin is counted twice — once from each end.",
+            "Total = 10 + 21 − 1 = 30."
+          ],
+          "answer": "30",
+          "options": [
+            "30",
+            "31",
+            "29",
+            "11"
+          ],
+          "correct": "A",
+          "shortcut": "Total = L + R − 1.",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "9 people",
+              "Stanzin",
+              "20 people"
+            ],
+            "axis": "Left → Right",
+            "note": "9 + 1 + 20 = 30"
+          }
+        },
+        {
+          "prompt": "In a class of 50, Kunzes is 20th from the top. What is her rank from the bottom?",
+          "steps": [
+            "Students above her = 19; students below her = 50 − 20 = 30.",
+            "Rank from the bottom = 30 + 1 = 31st (or 50 − 20 + 1)."
+          ],
+          "answer": "31st",
+          "options": [
+            "30th",
+            "20th",
+            "31st",
+            "32nd"
+          ],
+          "correct": "C",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Q is older than P. P is older than S. R is older than Q. Who is the youngest, and who is the oldest?",
+          "steps": [
+            "Write each clue with '>': Q > P, P > S, R > Q.",
+            "Join them: R > Q > P > S.",
+            "Oldest = R, youngest = S."
+          ],
+          "answer": "Oldest R, youngest S",
+          "options": [
+            "Oldest Q, youngest S",
+            "Oldest R, youngest S",
+            "Oldest R, youngest P",
+            "Oldest S, youngest R"
+          ],
+          "correct": "B",
+          "shortcut": "Join the clues that share a letter into one long chain.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "R",
+              "Q",
+              "P",
+              "S"
+            ],
+            "axis": "Oldest → Youngest"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-order-ranking-01",
+          "prompt": "In a row of students, Rigzin is 12th from the left end and 18th from the right end. How many students are there in the row?",
+          "options": [
+            "29",
+            "30",
+            "28",
+            "31"
+          ],
+          "answer": "A",
+          "explanation": "Total = left position + right position − 1 = 12 + 18 − 1 = 29. (Rigzin is counted in both, so subtract him once.)",
+          "steps": [
+            "11 students are to Rigzin's left and 17 to his right.",
+            "Total = 11 + 1 + 17 = 29."
+          ],
+          "difficulty": "easy",
+          "shortcut": "Total = L + R − 1.",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "11 students",
+              "Rigzin",
+              "17 students"
+            ],
+            "axis": "Left → Right",
+            "note": "11 + 1 + 17 = 29"
+          }
+        },
+        {
+          "id": "lsb-order-ranking-02",
+          "prompt": "In a class of 40 students, Tashi's rank is 15th from the top. What is his rank from the bottom?",
+          "options": [
+            "25th",
+            "26th",
+            "27th",
+            "24th"
+          ],
+          "answer": "B",
+          "explanation": "Rank from bottom = total − rank from top + 1 = 40 − 15 + 1 = 26th.",
+          "steps": [
+            "14 students are above Tashi.",
+            "Below him: 40 − 15 = 25 students, so he is 26th from the bottom."
+          ],
+          "difficulty": "easy",
+          "shortcut": "From the other end = Total − position + 1.",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "14 above",
+              "Tashi",
+              "25 below"
+            ],
+            "axis": "Top → Bottom",
+            "note": "25 + 1 = 26th from the bottom"
+          }
+        },
+        {
+          "id": "lsb-order-ranking-03",
+          "prompt": "Among five friends A, B, C, D and E, A is taller than B but shorter than C. D is the tallest. E is shorter than B. Who is the shortest?",
+          "options": [
+            "B",
+            "A",
+            "E",
+            "C"
+          ],
+          "answer": "C",
+          "explanation": "From the clues: C > A > B, D is the tallest and E is shorter than B. So the order is D > C > A > B > E, and E is the shortest.",
+          "steps": [
+            "C > A > B.",
+            "B > E, so C > A > B > E.",
+            "D is the tallest → D > C > A > B > E."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "D",
+              "C",
+              "A",
+              "B",
+              "E"
+            ],
+            "axis": "Tallest → Shortest",
+            "note": "E is the shortest."
+          }
+        },
+        {
+          "id": "lsb-order-ranking-04",
+          "prompt": "Dolma ranks 7th from the top and 28th from the bottom in her class. How many students are there in the class?",
+          "options": [
+            "35",
+            "36",
+            "33",
+            "34"
+          ],
+          "answer": "D",
+          "explanation": "Total = 7 + 28 − 1 = 34.",
+          "steps": [
+            "6 students are above Dolma and 27 below her.",
+            "Total = 6 + 1 + 27 = 34."
+          ],
+          "difficulty": "easy",
+          "shortcut": "Total = Top rank + Bottom rank − 1.",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "6 above",
+              "Dolma",
+              "27 below"
+            ],
+            "axis": "Top → Bottom"
+          }
+        },
+        {
+          "id": "lsb-order-ranking-05",
+          "prompt": "In a queue at the bank, Padma is 10th from the front. Sonam is 4 places behind Padma. What is Sonam's position from the front?",
+          "options": [
+            "14th",
+            "6th",
+            "13th",
+            "15th"
+          ],
+          "answer": "A",
+          "explanation": "Behind means further from the front, so add: 10 + 4 = 14th from the front.",
+          "steps": [
+            "Padma = 10th from the front.",
+            "4 places behind → 10 + 4 = 14th."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "Front",
+              "…",
+              "Padma (10th)",
+              "11th",
+              "12th",
+              "13th",
+              "Sonam (14th)"
+            ],
+            "axis": "Front → Back"
+          }
+        },
+        {
+          "id": "lsb-order-ranking-06",
+          "prompt": "In a row of 35 children, Karma is 11th from the right end. Nima is 6 places to the left of Karma. What is Nima's position from the left end?",
+          "options": [
+            "17th",
+            "19th",
+            "20th",
+            "31st"
+          ],
+          "answer": "B",
+          "explanation": "Karma from the left = 35 − 11 + 1 = 25th. Moving 6 places to the left: 25 − 6 = 19th from the left.",
+          "steps": [
+            "Convert Karma's position: 35 − 11 + 1 = 25th from the left.",
+            "Nima is 6 places to the left → 25 − 6 = 19th from the left."
+          ],
+          "difficulty": "medium",
+          "shortcut": "Always change both people to the SAME end before adding or subtracting."
+        },
+        {
+          "id": "lsb-order-ranking-07",
+          "prompt": "Five bags P, Q, R, S and T have different weights. P is heavier than Q. R is lighter than S but heavier than P. T is the lightest. Which bag is the second heaviest?",
+          "options": [
+            "P",
+            "S",
+            "R",
+            "Q"
+          ],
+          "answer": "C",
+          "explanation": "S > R > P > Q, and T is the lightest. So the order is S > R > P > Q > T. The second heaviest is R.",
+          "steps": [
+            "R is lighter than S but heavier than P → S > R > P.",
+            "P > Q → S > R > P > Q.",
+            "T is the lightest → S > R > P > Q > T."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "S",
+              "R",
+              "P",
+              "Q",
+              "T"
+            ],
+            "axis": "Heaviest → Lightest",
+            "note": "R is second heaviest."
+          }
+        },
+        {
+          "id": "lsb-order-ranking-08",
+          "prompt": "In a row of girls, Angmo is 9th from the left and Padma is 14th from the right. When they interchange their positions, Angmo becomes 20th from the left. How many girls are there in the row?",
+          "options": [
+            "34",
+            "22",
+            "32",
+            "33"
+          ],
+          "answer": "D",
+          "explanation": "After the swap, Angmo stands in Padma's old place. That place is 20th from the left and 14th from the right. Total = 20 + 14 − 1 = 33.",
+          "steps": [
+            "Angmo's new position = Padma's old position.",
+            "That position is 20th from the left (new) and 14th from the right (Padma's old rank).",
+            "Total = 20 + 14 − 1 = 33."
+          ],
+          "difficulty": "medium",
+          "shortcut": "After a swap, use the NEW position of one person with the OLD position of the other."
+        },
+        {
+          "id": "lsb-order-ranking-09",
+          "prompt": "In an examination, Sonam is 16th from the top and 25th from the bottom among the students who passed. 5 students failed and 3 were absent. How many students are there in the class?",
+          "options": [
+            "48",
+            "40",
+            "45",
+            "49"
+          ],
+          "answer": "A",
+          "explanation": "Passed students = 16 + 25 − 1 = 40. Class = 40 passed + 5 failed + 3 absent = 48.",
+          "steps": [
+            "Students who passed = 16 + 25 − 1 = 40.",
+            "Add those who failed and those absent: 40 + 5 + 3 = 48."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-order-ranking-10",
+          "prompt": "Six friends P, Q, R, S, T and U have different heights. P is taller than Q but shorter than R. S is taller than T but shorter than Q. U is the shortest. Who is the third tallest?",
+          "options": [
+            "P",
+            "Q",
+            "S",
+            "R"
+          ],
+          "answer": "B",
+          "explanation": "R > P > Q and Q > S > T, with U the shortest. Order: R > P > Q > S > T > U. The third tallest is Q.",
+          "steps": [
+            "R > P > Q.",
+            "Q > S > T → R > P > Q > S > T.",
+            "U is the shortest → R > P > Q > S > T > U.",
+            "3rd from the top = Q."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "R",
+              "P",
+              "Q",
+              "S",
+              "T",
+              "U"
+            ],
+            "axis": "Tallest → Shortest",
+            "note": "Q is third tallest."
+          }
+        },
+        {
+          "id": "lsb-order-ranking-11",
+          "prompt": "In a row of 40 students, Lobzang is 15th from the left end and Rinchen is 12th from the right end. How many students sit between Lobzang and Rinchen?",
+          "options": [
+            "14",
+            "12",
+            "13",
+            "11"
+          ],
+          "answer": "C",
+          "explanation": "Rinchen from the left = 40 − 12 + 1 = 29th. Students between 15th and 29th = 29 − 15 − 1 = 13.",
+          "steps": [
+            "Rinchen from the left = 40 − 12 + 1 = 29th.",
+            "Between positions 15 and 29: 29 − 15 − 1 = 13."
+          ],
+          "difficulty": "hard",
+          "shortcut": "When the two counts don't overlap: Between = Total − (L + R) = 40 − 27 = 13.",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "14 students",
+              "Lobzang (15th)",
+              "13 students",
+              "Rinchen (29th)",
+              "11 students"
+            ],
+            "axis": "Left → Right"
+          }
+        },
+        {
+          "id": "lsb-order-ranking-12",
+          "prompt": "In a row of 32 children, Yangchen is 18th from the left and Jigmet is 20th from the right. How many children are there between Yangchen and Jigmet?",
+          "options": [
+            "6",
+            "5",
+            "3",
+            "4"
+          ],
+          "answer": "D",
+          "explanation": "Jigmet from the left = 32 − 20 + 1 = 13th. Yangchen is 18th. The counts overlap, so Jigmet is to the LEFT of Yangchen. Between them: 18 − 13 − 1 = 4.",
+          "steps": [
+            "Jigmet from the left = 32 − 20 + 1 = 13th.",
+            "Yangchen = 18th from the left, so Jigmet is on her left side.",
+            "Between 13th and 18th: 18 − 13 − 1 = 4."
+          ],
+          "difficulty": "hard",
+          "shortcut": "If L + R > Total, the counts overlap: Between = L + R − Total − 2 = 18 + 20 − 32 − 2 = 4.",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "12 children",
+              "Jigmet (13th)",
+              "4 children",
+              "Yangchen (18th)",
+              "14 children"
+            ],
+            "axis": "Left → Right"
+          }
+        },
+        {
+          "id": "lsb-order-ranking-13",
+          "prompt": "Five boxes V, W, X, Y and Z have different weights. W is heavier than only Z. X is heavier than V. Y is not the heaviest. Which box is the heaviest?",
+          "options": [
+            "X",
+            "Y",
+            "V",
+            "W"
+          ],
+          "answer": "A",
+          "explanation": "W is heavier than only Z, so W is 4th and Z is 5th. The top three places go to V, X and Y. V cannot be heaviest (X is heavier than V) and Y is not the heaviest, so X is the heaviest.",
+          "steps": [
+            "'Heavier than only Z' → W is second lightest, Z is lightest.",
+            "V, X, Y take the top three places.",
+            "X > V rules out V at the top; Y is not at the top → X is the heaviest.",
+            "(Y and V can be 2nd and 3rd in either order — but the question does not need that.)"
+          ],
+          "difficulty": "hard",
+          "shortcut": "Answer only what is asked: the full order is not fixed here, but the heaviest is.",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "X",
+              "Y / V",
+              "V / Y",
+              "W",
+              "Z"
+            ],
+            "axis": "Heaviest → Lightest",
+            "note": "2nd and 3rd places are not fixed."
+          }
+        },
+        {
+          "id": "lsb-order-ranking-14",
+          "prompt": "In a class, Dorje is 8th from the top. Tsewang is 5 ranks below Dorje and is 22nd from the bottom. How many students are there in the class?",
+          "options": [
+            "35",
+            "34",
+            "30",
+            "29"
+          ],
+          "answer": "B",
+          "explanation": "Tsewang from the top = 8 + 5 = 13th. He is 22nd from the bottom. Total = 13 + 22 − 1 = 34.",
+          "steps": [
+            "5 ranks below 8th → 13th from the top.",
+            "Total = 13 + 22 − 1 = 34."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-order-ranking-15",
+          "prompt": "Six friends M, N, O, P, Q and R have different heights. N is taller than only two of them. O is taller than M but shorter than R. P is shorter than M, and Q is shorter than P. Who is the third tallest?",
+          "options": [
+            "O",
+            "N",
+            "M",
+            "P"
+          ],
+          "answer": "C",
+          "explanation": "N is taller than exactly two people, so N is 4th. The chain R > O > M > P > Q fills the other places: R 1st, O 2nd, M 3rd, P 5th, Q 6th. The third tallest is M.",
+          "steps": [
+            "N taller than only two → N is 4th of 6.",
+            "R > O > M > P > Q is one chain of five people.",
+            "Fill places 1, 2, 3, 5, 6 in that order: R, O, M, P, Q.",
+            "Third tallest = M."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "R",
+              "O",
+              "M",
+              "N",
+              "P",
+              "Q"
+            ],
+            "axis": "Tallest → Shortest",
+            "note": "N is fixed at 4th; the chain fills the rest."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lsb-syllogism",
+      "title": "Syllogism",
+      "tagline": "Draw the circles — a conclusion follows only if no drawing can break it.",
+      "position": 10,
+      "estimated_minutes": 25,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "A syllogism gives you two or three statements (All / Some / No) and one or two conclusions. You must decide which conclusions MUST be true if the statements are true — even if the statements sound silly in real life ('All cats are rats').",
+          "The safest method is to draw circles (Venn diagrams). A conclusion follows only if it is true in EVERY possible drawing. If you can draw even one picture where it is false, it does not follow.",
+          "The Ladakh SSB Paper-I usually has about 2 syllogism questions, in the SSC style: 2–3 statements, 2 conclusions, and four options — Only I, Only II, Both, or Neither."
+        ],
+        "real_life": "A shopkeeper says, \"All our woollen caps are made in Ladakh, and some Ladakhi products are expensive.\" Does that mean some of his caps are expensive? Not necessarily — the expensive products may be something else. Syllogism trains you to spot exactly this kind of jump.",
+        "key_concepts": [
+          {
+            "title": "All A are B",
+            "body": "Circle A sits fully inside circle B. It also gives 'Some A are B' and 'Some B are A' — but NOT 'All B are A'.",
+            "example": "All roses are flowers → some flowers are roses (true), all flowers are roses (not definite).",
+            "diagram": {
+              "type": "venn",
+              "note": "A inside B.",
+              "circles": [
+                {
+                  "label": "B",
+                  "cx": 160,
+                  "cy": 100,
+                  "r": 85
+                },
+                {
+                  "label": "A",
+                  "cx": 160,
+                  "cy": 110,
+                  "r": 45
+                }
+              ]
+            }
+          },
+          {
+            "title": "Some A are B",
+            "body": "Circles A and B overlap at least a little. It can be reversed: 'Some B are A'. It does NOT tell you whether all A are B.",
+            "diagram": {
+              "type": "venn",
+              "note": "A and B overlap.",
+              "circles": [
+                {
+                  "label": "A",
+                  "cx": 125,
+                  "cy": 100,
+                  "r": 65
+                },
+                {
+                  "label": "B",
+                  "cx": 200,
+                  "cy": 100,
+                  "r": 65
+                }
+              ]
+            }
+          },
+          {
+            "title": "No A is B",
+            "body": "Circles A and B do not touch at all. It can be reversed: 'No B is A'. It also gives 'Some A are not B' and 'Some B are not A'.",
+            "diagram": {
+              "type": "venn",
+              "note": "A and B apart.",
+              "circles": [
+                {
+                  "label": "A",
+                  "cx": 90,
+                  "cy": 100,
+                  "r": 60
+                },
+                {
+                  "label": "B",
+                  "cx": 235,
+                  "cy": 100,
+                  "r": 60
+                }
+              ]
+            }
+          },
+          {
+            "title": "Some A are not B",
+            "body": "Part of A lies outside B. It can NOT be reversed — 'Some B are not A' does not follow from it."
+          },
+          {
+            "title": "Possibility conclusions",
+            "body": "'X being Y is a possibility' follows if at least one valid drawing shows it. It fails only when a definite fact blocks it.",
+            "example": "No coins are notes; all notes are papers → 'All papers being coins is a possibility' fails, because the notes part of papers can never be coins."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "All + All = All",
+            "trick": "All A are B + All B are C → All A are C.",
+            "example": "All stones are rocks, all rocks are hills → all stones are hills."
+          },
+          {
+            "title": "Some + All = Some",
+            "trick": "Some A are B + All B are C → Some A are C.",
+            "example": "Some cats are dogs, all dogs are rats → some cats are rats."
+          },
+          {
+            "title": "All/Some + No = Some … not",
+            "trick": "Some A are B + No B is C → Some A are not C. All A are B + No B is C → No A is C.",
+            "example": "Some lamps are bulbs, no bulb is a fan → some lamps are not fans."
+          },
+          {
+            "title": "Some + Some = nothing",
+            "trick": "Two 'Some' statements in a row give no definite link between the end terms.",
+            "example": "Some books are pens, some pens are erasers → nothing definite between books and erasers."
+          },
+          {
+            "title": "Check the reverse",
+            "trick": "A conclusion that is just a statement turned around ('Some A are B' → 'Some B are A') always follows; 'All A are B' → 'All B are A' never does.",
+            "example": "Some pens are erasers → Some erasers are pens ✔."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Two statements, two conclusions",
+            "how_to_spot": "The basic SSC format with Only I / Only II / Both / Neither.",
+            "approach": "Draw the minimum diagram, then try to break each conclusion with another drawing."
+          },
+          {
+            "name": "Three statements, four terms",
+            "how_to_spot": "A chain like A–B, B–C, C–D.",
+            "approach": "Draw the chain left to right. Only directly linked circles have a fixed relation; the rest can move."
+          },
+          {
+            "name": "Possibility conclusions",
+            "how_to_spot": "Conclusions ending in 'is a possibility'.",
+            "approach": "Ask: can I draw ONE valid picture where it is true? If yes, it follows."
+          }
+        ],
+        "common_mistakes": [
+          "Using real-world knowledge instead of the statements ('but cats are not rats!').",
+          "Reversing 'All A are B' into 'All B are A'.",
+          "Saying 'No A is C' just because no link was given — missing information means 'not definite', not 'No'.",
+          "Reversing 'Some A are not B' into 'Some B are not A'."
+        ],
+        "speed_tips": [
+          "Learn the four combination rules (All+All, Some+All, All/Some+No, Some+Some) — most questions are solved in seconds.",
+          "If a conclusion talks about two terms that are never linked by a chain, it almost never follows.",
+          "Check reversals of the statements first — they are the quickest 'follows' answers."
+        ],
+        "remember": [
+          "A conclusion follows only if it is true in every possible drawing.",
+          "All A are B → Some A are B and Some B are A.",
+          "No A is B ↔ No B is A.",
+          "Some + Some → no definite conclusion.",
+          "Possibility follows unless a definite fact blocks it.",
+          "Ignore real-world facts; use only the statements."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Statements: All dogs are pets. All pets are animals.\nConclusions: I. All dogs are animals. II. All animals are dogs.",
+          "steps": [
+            "Draw dogs inside pets, and pets inside animals.",
+            "I: the dogs circle lies inside animals → true.",
+            "II: animals is the biggest circle and has room outside dogs → not definite."
+          ],
+          "answer": "Only conclusion I follows",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Neither I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "correct": "A",
+          "shortcut": "'All A are B' can NOT be reversed to 'All B are A'.",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "venn",
+            "note": "Dogs inside pets inside animals.",
+            "circles": [
+              {
+                "label": "animals",
+                "cx": 160,
+                "cy": 100,
+                "r": 95
+              },
+              {
+                "label": "pets",
+                "cx": 160,
+                "cy": 115,
+                "r": 68
+              },
+              {
+                "label": "dogs",
+                "cx": 160,
+                "cy": 135,
+                "r": 35
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "Statements: Some players are boys. No boys are students.\nConclusions: I. Some players are not students. II. No players are students.",
+          "steps": [
+            "Players overlap boys; boys and students never touch.",
+            "I: the player–boy part is outside students → some players are not students → true.",
+            "II: the other players may overlap students → not definite."
+          ],
+          "answer": "Only conclusion I follows",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Neither I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "correct": "A",
+          "shortcut": "Some + No → Some … are not.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "Players may overlap students away from boys.",
+            "circles": [
+              {
+                "label": "players",
+                "cx": 160,
+                "cy": 100,
+                "r": 60
+              },
+              {
+                "label": "boys",
+                "cx": 85,
+                "cy": 100,
+                "r": 50
+              },
+              {
+                "label": "students",
+                "cx": 245,
+                "cy": 100,
+                "r": 50,
+                "dashed": true
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "Statements: No kings are queens. Some queens are jacks.\nConclusions: I. Some jacks are not kings. II. All jacks being queens is a possibility.",
+          "steps": [
+            "The jacks that are queens can never be kings → I true.",
+            "Jacks could lie completely inside queens — nothing forbids it → II (possibility) true."
+          ],
+          "answer": "Both conclusions I and II follow",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Neither I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "diagram": {
+            "type": "venn",
+            "note": "Kings and queens apart; jacks may lie fully inside queens.",
+            "circles": [
+              {
+                "label": "kings",
+                "cx": 70,
+                "cy": 100,
+                "r": 50
+              },
+              {
+                "label": "queens",
+                "cx": 210,
+                "cy": 100,
+                "r": 80
+              },
+              {
+                "label": "jacks",
+                "cx": 230,
+                "cy": 105,
+                "r": 40,
+                "dashed": true
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-syllogism-01",
+          "prompt": "Statements:\nAll pens are books.\nAll books are bags.\nConclusions:\nI. All pens are bags.\nII. Some bags are books.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "C",
+          "explanation": "Pens sit inside books and books sit inside bags, so all pens are bags. Books are inside bags, so some bags are books.",
+          "steps": [
+            "Draw pens inside books, and books inside bags.",
+            "I: the pens circle is inside the bags circle → true.",
+            "II: the books circle is inside bags, so part of bags is books → true."
+          ],
+          "difficulty": "easy",
+          "shortcut": "All A are B + All B are C → All A are C (and Some C are A).",
+          "diagram": {
+            "type": "venn",
+            "note": "Pens inside books inside bags.",
+            "circles": [
+              {
+                "label": "bags",
+                "cx": 160,
+                "cy": 100,
+                "r": 95
+              },
+              {
+                "label": "books",
+                "cx": 160,
+                "cy": 115,
+                "r": 70
+              },
+              {
+                "label": "pens",
+                "cx": 160,
+                "cy": 135,
+                "r": 38
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-02",
+          "prompt": "Statements:\nSome cats are dogs.\nAll dogs are rats.\nConclusions:\nI. Some rats are cats.\nII. All cats are rats.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "A",
+          "explanation": "The cats that are dogs are also rats, so some rats are cats. But the other cats may lie outside rats, so 'All cats are rats' is not certain.",
+          "steps": [
+            "Dogs sit inside rats; cats overlap dogs.",
+            "I: the shared cat–dog part lies inside rats → some rats are cats → true.",
+            "II: part of the cats circle can stay outside rats → not definite."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "venn",
+            "note": "The cat–dog overlap is inside rats; the rest of cats may be outside.",
+            "circles": [
+              {
+                "label": "rats",
+                "cx": 205,
+                "cy": 100,
+                "r": 85
+              },
+              {
+                "label": "dogs",
+                "cx": 205,
+                "cy": 110,
+                "r": 45
+              },
+              {
+                "label": "cats",
+                "cx": 120,
+                "cy": 100,
+                "r": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-03",
+          "prompt": "Statements:\nNo apples are mangoes.\nAll mangoes are fruits.\nConclusions:\nI. No fruits are apples.\nII. Some fruits are mangoes.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "B",
+          "explanation": "Mangoes are inside fruits, so some fruits are mangoes. Apples only have to stay away from mangoes — they may still touch the fruits circle, so 'No fruits are apples' is not certain.",
+          "steps": [
+            "Mangoes inside fruits; apples separate from mangoes.",
+            "I: apples could overlap the part of fruits that is not mangoes → not definite.",
+            "II: mangoes are inside fruits → some fruits are mangoes → true."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "venn",
+            "note": "Dashed: apples may overlap fruits (outside mangoes).",
+            "circles": [
+              {
+                "label": "fruits",
+                "cx": 200,
+                "cy": 100,
+                "r": 90
+              },
+              {
+                "label": "mangoes",
+                "cx": 225,
+                "cy": 110,
+                "r": 40
+              },
+              {
+                "label": "apples",
+                "cx": 85,
+                "cy": 100,
+                "r": 55,
+                "dashed": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-04",
+          "prompt": "Statements:\nAll teachers are doctors.\nSome doctors are singers.\nConclusions:\nI. Some teachers are singers.\nII. All singers are doctors.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "D",
+          "explanation": "The singers may overlap only the part of doctors that is not teachers, so I is not certain. Some singers may be outside doctors, so II is not certain either.",
+          "steps": [
+            "Teachers inside doctors; singers overlap doctors somewhere.",
+            "I: singers need not touch the teachers circle → not definite.",
+            "II: singers can stick out of doctors → not definite."
+          ],
+          "difficulty": "easy",
+          "shortcut": "'Some' + 'Some' or 'All' + 'Some' in the middle link usually gives no definite conclusion between the end terms.",
+          "diagram": {
+            "type": "venn",
+            "note": "Singers overlap doctors but miss teachers — one possible case.",
+            "circles": [
+              {
+                "label": "doctors",
+                "cx": 130,
+                "cy": 100,
+                "r": 90
+              },
+              {
+                "label": "teachers",
+                "cx": 100,
+                "cy": 110,
+                "r": 40
+              },
+              {
+                "label": "singers",
+                "cx": 240,
+                "cy": 100,
+                "r": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-05",
+          "prompt": "Statements:\nSome books are pens.\nSome pens are erasers.\nConclusions:\nI. Some erasers are pens.\nII. Some pens are books.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "C",
+          "explanation": "Both conclusions are just the statements turned around: 'Some pens are erasers' = 'Some erasers are pens', and 'Some books are pens' = 'Some pens are books'.",
+          "steps": [
+            "II is the reverse of statement 1 → true.",
+            "I is the reverse of statement 2 → true."
+          ],
+          "difficulty": "easy",
+          "shortcut": "'Some A are B' can always be reversed to 'Some B are A'.",
+          "diagram": {
+            "type": "venn",
+            "note": "Books overlap pens; pens overlap erasers.",
+            "circles": [
+              {
+                "label": "books",
+                "cx": 80,
+                "cy": 100,
+                "r": 60
+              },
+              {
+                "label": "pens",
+                "cx": 160,
+                "cy": 100,
+                "r": 60
+              },
+              {
+                "label": "erasers",
+                "cx": 240,
+                "cy": 100,
+                "r": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-06",
+          "prompt": "Statements:\nAll stones are rocks.\nAll rocks are hills.\nSome hills are rivers.\nConclusions:\nI. Some rivers are stones.\nII. All stones are hills.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "B",
+          "explanation": "Stones ⊂ rocks ⊂ hills, so all stones are hills. Rivers only overlap hills somewhere — they need not touch stones.",
+          "steps": [
+            "Stones inside rocks inside hills → II true.",
+            "Rivers overlap hills, possibly away from stones → I not definite."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "Rivers may overlap hills away from stones.",
+            "circles": [
+              {
+                "label": "hills",
+                "cx": 130,
+                "cy": 100,
+                "r": 95
+              },
+              {
+                "label": "rocks",
+                "cx": 115,
+                "cy": 110,
+                "r": 62
+              },
+              {
+                "label": "stones",
+                "cx": 105,
+                "cy": 120,
+                "r": 32
+              },
+              {
+                "label": "rivers",
+                "cx": 260,
+                "cy": 100,
+                "r": 55
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-07",
+          "prompt": "Statements:\nSome lamps are bulbs.\nNo bulbs are fans.\nAll fans are wires.\nConclusions:\nI. Some lamps are not fans.\nII. Some wires are not bulbs.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "C",
+          "explanation": "The lamps that are bulbs can never be fans, so some lamps are not fans. Fans are wires but never bulbs, so those wires are not bulbs.",
+          "steps": [
+            "I: lamp–bulb overlap is outside fans → some lamps are not fans → true.",
+            "II: every fan is a wire and no fan is a bulb → the fan part of wires is not bulbs → true."
+          ],
+          "difficulty": "medium",
+          "shortcut": "'Some A are B' + 'No B is C' → 'Some A are not C' always follows.",
+          "diagram": {
+            "type": "venn",
+            "note": "Bulbs and fans never touch; fans sit inside wires.",
+            "circles": [
+              {
+                "label": "lamps",
+                "cx": 60,
+                "cy": 100,
+                "r": 50
+              },
+              {
+                "label": "bulbs",
+                "cx": 125,
+                "cy": 100,
+                "r": 45
+              },
+              {
+                "label": "wires",
+                "cx": 245,
+                "cy": 100,
+                "r": 70
+              },
+              {
+                "label": "fans",
+                "cx": 245,
+                "cy": 100,
+                "r": 35
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-08",
+          "prompt": "Statements:\nAll roses are flowers.\nNo flowers are leaves.\nSome leaves are green things.\nConclusions:\nI. Some roses are leaves.\nII. All green things are flowers.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "D",
+          "explanation": "Roses are inside flowers and flowers never touch leaves, so no rose is a leaf — I is false. Some green things are leaves, and leaves are never flowers, so not all green things are flowers — II is false.",
+          "steps": [
+            "I: roses ⊂ flowers, flowers and leaves apart → no rose is a leaf → I false.",
+            "II: the green leaves are green things that are not flowers → II false."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "Flowers and leaves are apart; green things overlap leaves.",
+            "circles": [
+              {
+                "label": "flowers",
+                "cx": 75,
+                "cy": 100,
+                "r": 65
+              },
+              {
+                "label": "roses",
+                "cx": 75,
+                "cy": 110,
+                "r": 32
+              },
+              {
+                "label": "leaves",
+                "cx": 205,
+                "cy": 100,
+                "r": 50
+              },
+              {
+                "label": "green things",
+                "cx": 265,
+                "cy": 100,
+                "r": 45
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-09",
+          "prompt": "Statements:\nSome pencils are erasers.\nAll erasers are sharpeners.\nNo sharpeners are scales.\nConclusions:\nI. Some pencils are not scales.\nII. Some scales are erasers.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "A",
+          "explanation": "The pencils that are erasers are also sharpeners, and no sharpener is a scale, so those pencils are not scales — I follows. Erasers are inside sharpeners, which never touch scales, so no scale is an eraser — II is false.",
+          "steps": [
+            "Pencil–eraser part → inside sharpeners → outside scales → I true.",
+            "Erasers ⊂ sharpeners, sharpeners and scales apart → no eraser is a scale → II false."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "Erasers inside sharpeners; scales apart.",
+            "circles": [
+              {
+                "label": "pencils",
+                "cx": 60,
+                "cy": 100,
+                "r": 50
+              },
+              {
+                "label": "sharpeners",
+                "cx": 160,
+                "cy": 100,
+                "r": 70
+              },
+              {
+                "label": "erasers",
+                "cx": 130,
+                "cy": 100,
+                "r": 38
+              },
+              {
+                "label": "scales",
+                "cx": 280,
+                "cy": 100,
+                "r": 35
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-10",
+          "prompt": "Statements:\nAll birds are animals.\nSome animals are pets.\nAll pets are cute things.\nConclusions:\nI. Some birds are pets.\nII. Some animals are cute things.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "B",
+          "explanation": "Pets overlap animals, and all pets are cute, so the animal–pet part is cute → some animals are cute. Pets need not touch the birds part of animals, so I is not certain.",
+          "steps": [
+            "II: the animal–pet overlap lies inside 'cute things' → true.",
+            "I: pets may overlap animals away from birds → not definite."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "Pets (inside cute things) overlap animals away from birds.",
+            "circles": [
+              {
+                "label": "animals",
+                "cx": 110,
+                "cy": 100,
+                "r": 95
+              },
+              {
+                "label": "birds",
+                "cx": 75,
+                "cy": 110,
+                "r": 38
+              },
+              {
+                "label": "cute things",
+                "cx": 250,
+                "cy": 100,
+                "r": 68
+              },
+              {
+                "label": "pets",
+                "cx": 230,
+                "cy": 100,
+                "r": 40
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-11",
+          "prompt": "Statements:\nAll pens are pencils.\nNo pencils are markers.\nSome markers are crayons.\nConclusions:\nI. Some pens are crayons.\nII. All crayons are markers.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "D",
+          "explanation": "Crayons overlap markers; the other crayons may or may not touch pens, so I is not certain. Some crayons may lie outside markers, so II is not certain.",
+          "steps": [
+            "Pens ⊂ pencils; pencils and markers apart; crayons overlap markers.",
+            "I: crayons can avoid pens completely → not definite.",
+            "II: part of crayons can lie outside markers → not definite."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "venn",
+            "note": "One case: crayons overlap markers only.",
+            "circles": [
+              {
+                "label": "pencils",
+                "cx": 75,
+                "cy": 100,
+                "r": 65
+              },
+              {
+                "label": "pens",
+                "cx": 75,
+                "cy": 110,
+                "r": 30
+              },
+              {
+                "label": "markers",
+                "cx": 200,
+                "cy": 100,
+                "r": 50
+              },
+              {
+                "label": "crayons",
+                "cx": 270,
+                "cy": 100,
+                "r": 45
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-12",
+          "prompt": "Statements:\nSome doors are windows.\nAll windows are walls.\nAll walls are bricks.\nConclusions:\nI. No doors are bricks.\nII. Some walls are doors.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "B",
+          "explanation": "The doors that are windows are walls (and bricks). So some walls are doors — II follows — and some doors ARE bricks, which makes I false.",
+          "steps": [
+            "Windows ⊂ walls ⊂ bricks.",
+            "Door–window overlap lies inside walls → some walls are doors → II true.",
+            "The same part is inside bricks → some doors are bricks → I false."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "venn",
+            "note": "The door–window overlap sits inside walls and bricks.",
+            "circles": [
+              {
+                "label": "bricks",
+                "cx": 190,
+                "cy": 100,
+                "r": 95
+              },
+              {
+                "label": "walls",
+                "cx": 200,
+                "cy": 105,
+                "r": 68
+              },
+              {
+                "label": "windows",
+                "cx": 210,
+                "cy": 110,
+                "r": 35
+              },
+              {
+                "label": "doors",
+                "cx": 140,
+                "cy": 100,
+                "r": 55
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-13",
+          "prompt": "Statements:\nNo coins are notes.\nAll notes are papers.\nConclusions:\nI. Some papers are not coins.\nII. All papers being coins is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "A",
+          "explanation": "Notes are papers but never coins, so those papers are not coins — I follows. Because some papers (the notes) are definitely not coins, 'all papers being coins' is impossible — II does not follow.",
+          "steps": [
+            "Notes ⊂ papers; coins and notes apart.",
+            "I: the notes part of papers is not coins → true.",
+            "II: that same part can never be coins → 'all papers are coins' is impossible → false."
+          ],
+          "difficulty": "hard",
+          "shortcut": "A 'possibility' conclusion fails only when it clashes with something definite.",
+          "diagram": {
+            "type": "venn",
+            "note": "Notes inside papers; coins may overlap papers but never notes.",
+            "circles": [
+              {
+                "label": "papers",
+                "cx": 190,
+                "cy": 100,
+                "r": 90
+              },
+              {
+                "label": "notes",
+                "cx": 220,
+                "cy": 100,
+                "r": 40
+              },
+              {
+                "label": "coins",
+                "cx": 85,
+                "cy": 100,
+                "r": 50,
+                "dashed": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-14",
+          "prompt": "Statements:\nSome plates are spoons.\nNo spoons are knives.\nAll knives are forks.\nConclusions:\nI. Some forks are not spoons.\nII. Some plates are knives.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "A",
+          "explanation": "Knives are forks and never spoons, so some forks (the knives) are not spoons — I follows. Plates are linked only to spoons, and nothing forces plates to touch knives, so II is not definite.",
+          "steps": [
+            "Knives ⊂ forks; knives and spoons apart → the knife part of forks is not spoons → I true.",
+            "Plates overlap spoons only; nothing forces plates to touch knives → II not definite."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "venn",
+            "note": "One possible case — plates and knives far apart.",
+            "circles": [
+              {
+                "label": "plates",
+                "cx": 60,
+                "cy": 100,
+                "r": 50
+              },
+              {
+                "label": "spoons",
+                "cx": 135,
+                "cy": 100,
+                "r": 45
+              },
+              {
+                "label": "forks",
+                "cx": 250,
+                "cy": 100,
+                "r": 65
+              },
+              {
+                "label": "knives",
+                "cx": 260,
+                "cy": 100,
+                "r": 32
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-syllogism-15",
+          "prompt": "Statements:\nSome hats are caps.\nNo caps are scarves.\nConclusions:\nI. Some hats are not scarves.\nII. Some hats being scarves is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "C",
+          "explanation": "The hats that are caps can never be scarves → I follows. The other hats (not caps) are free, so they could be scarves → II (a possibility) also follows.",
+          "steps": [
+            "Hat–cap overlap lies outside scarves → some hats are not scarves → I true.",
+            "Hats outside caps may overlap scarves — nothing forbids it → II true."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "venn",
+            "note": "Dashed: hats may also overlap scarves.",
+            "circles": [
+              {
+                "label": "caps",
+                "cx": 90,
+                "cy": 100,
+                "r": 55
+              },
+              {
+                "label": "hats",
+                "cx": 160,
+                "cy": 100,
+                "r": 55
+              },
+              {
+                "label": "scarves",
+                "cx": 240,
+                "cy": 100,
+                "r": 50,
+                "dashed": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lsb-venn-diagrams",
+      "title": "Venn Diagrams",
+      "tagline": "Inside, overlapping or apart — picture the groups and count the regions.",
+      "position": 11,
+      "estimated_minutes": 20,
+      "importance": "low",
+      "lesson": {
+        "what_is_it": [
+          "Venn diagram questions use circles to show groups (classes) of things. A circle inside another means 'every member of the small group belongs to the big group'. Overlapping circles mean 'some members are common'. Separate circles mean 'nothing in common'.",
+          "Two types come in SSC-style papers. (1) Pick the diagram that best shows how three groups are related — like Leh, Ladakh and India. (2) Count people in the regions of a diagram — like how many like tea but not coffee.",
+          "The Ladakh SSB Paper-I usually has about 1 question from this topic. It needs common sense and a little counting, so it is a quick mark."
+        ],
+        "real_life": "Think of your classmates: some play cricket, some sing, and a few do both. If you draw two overlapping circles, the middle part shows the friends who do both — and you can count who does only one, both, or neither.",
+        "key_concepts": [
+          {
+            "title": "Inside (subset)",
+            "body": "If every A is a B, circle A sits inside circle B.",
+            "example": "Every dog is an animal → Dogs inside Animals.",
+            "diagram": {
+              "type": "venn",
+              "note": "Dogs inside Animals.",
+              "circles": [
+                {
+                  "label": "Animals",
+                  "cx": 160,
+                  "cy": 100,
+                  "r": 85
+                },
+                {
+                  "label": "Dogs",
+                  "cx": 160,
+                  "cy": 110,
+                  "r": 45
+                }
+              ]
+            }
+          },
+          {
+            "title": "Overlapping",
+            "body": "If some A are B, and some A are not B, the circles overlap.",
+            "example": "Some doctors are women, some are not → Doctors overlaps Women.",
+            "diagram": {
+              "type": "venn",
+              "note": "Doctors overlaps Women.",
+              "circles": [
+                {
+                  "label": "Doctors",
+                  "cx": 125,
+                  "cy": 100,
+                  "r": 65
+                },
+                {
+                  "label": "Women",
+                  "cx": 200,
+                  "cy": 100,
+                  "r": 65
+                }
+              ]
+            }
+          },
+          {
+            "title": "Separate",
+            "body": "If no A is ever a B, the circles do not touch.",
+            "example": "No cat is a dog → separate circles."
+          },
+          {
+            "title": "Counting two groups",
+            "body": "n(A or B) = n(A) + n(B) − n(both). Only A = n(A) − both. Neither = Total − n(A or B).",
+            "example": "30 cricket, 25 football, 10 both → 45 like at least one."
+          },
+          {
+            "title": "Counting three groups",
+            "body": "n(A∪B∪C) = A + B + C − (AB + BC + CA) + ABC. 'Only A' = A − AB − AC + ABC.",
+            "example": "50 + 40 + 30 − 37 + 5 = 88."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Check one pair at a time",
+            "trick": "For three groups, decide inside / overlap / apart for each of the three pairs. Then match the picture.",
+            "example": "Mothers–Women: inside. Doctors–Women: overlap. Doctors–Mothers: overlap."
+          },
+          {
+            "title": "Part-of chains",
+            "trick": "Place, region or 'type of' chains (Leh → Ladakh → India) are always nested circles.",
+            "example": "Squares → Rectangles → Quadrilaterals."
+          },
+          {
+            "title": "Neither = Total − (A + B − Both)",
+            "trick": "Use this for any two-group counting question.",
+            "example": "100 − (45 + 35 − 20) = 40."
+          },
+          {
+            "title": "Minimum overlap",
+            "trick": "At least A% + B% − 100% must be in both groups.",
+            "example": "70% and 60% → at least 30% both."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Best diagram for three classes",
+            "how_to_spot": "'Which diagram best represents the relationship between X, Y and Z?'",
+            "approach": "Decide the relation for each pair (inside / overlap / apart), then pick the matching picture."
+          },
+          {
+            "name": "Counting from region numbers",
+            "how_to_spot": "Numbers given for 'only A', 'A and B only', 'all three'…",
+            "approach": "Add only the regions the question asks for (only one / at least two / none)."
+          },
+          {
+            "name": "Counting from totals",
+            "how_to_spot": "Totals for each group and for the overlaps are given.",
+            "approach": "Use the formula, or fill the diagram from the centre (all three) outwards."
+          }
+        ],
+        "common_mistakes": [
+          "Drawing squares and rectangles (or whales and mammals) as separate — check the real meaning of each word.",
+          "Forgetting to subtract the 'both' people, so they are counted twice.",
+          "Mixing up 'only A' with 'A' — the total for A includes the overlap.",
+          "In three-group counting, forgetting to add back the 'all three' region."
+        ],
+        "speed_tips": [
+          "Fill three-circle diagrams from the centre outwards: all three first, then pairs, then 'only' regions.",
+          "In 'best diagram' questions, eliminate options as soon as one pair does not match."
+        ],
+        "remember": [
+          "Every A is a B → A inside B.",
+          "Some, but not all → overlap.",
+          "Never together → separate.",
+          "n(A∪B) = A + B − both.",
+          "n(A∪B∪C) = A + B + C − (pairs) + all three.",
+          "Minimum overlap = A% + B% − 100%."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Which diagram best represents Birds, Parrots and Fish?",
+          "steps": [
+            "Every parrot is a bird → Parrots inside Birds.",
+            "No fish is a bird → Fish is a separate circle.",
+            "Answer: one circle inside another, and a third circle separate from both."
+          ],
+          "answer": "One circle inside another, and a third circle separate from both",
+          "options": [
+            "Three separate circles",
+            "Three circles, each overlapping the other two",
+            "One circle inside another, and a third circle separate from both",
+            "Three circles, one inside another"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "venn",
+            "note": "Parrots inside Birds; Fish apart.",
+            "circles": [
+              {
+                "label": "Birds",
+                "cx": 100,
+                "cy": 100,
+                "r": 85
+              },
+              {
+                "label": "Parrots",
+                "cx": 100,
+                "cy": 115,
+                "r": 40
+              },
+              {
+                "label": "Fish",
+                "cx": 250,
+                "cy": 100,
+                "r": 50
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "Which diagram best represents Students, Boys and Swimmers?",
+          "steps": [
+            "Some students are boys, some are not; some boys are not students → overlap.",
+            "Some swimmers are students, some are boys, and some are both a student and a boy.",
+            "No class is fully inside another → three circles, each overlapping the other two."
+          ],
+          "answer": "Three circles, each overlapping the other two",
+          "options": [
+            "Three separate circles",
+            "Three circles, each overlapping the other two",
+            "Two overlapping circles inside a third",
+            "One circle inside another, and a third circle separate from both"
+          ],
+          "correct": "B",
+          "shortcut": "Ask for every pair: always inside? never together? or sometimes?",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "All three overlap.",
+            "circles": [
+              {
+                "label": "Students",
+                "cx": 125,
+                "cy": 80,
+                "r": 55
+              },
+              {
+                "label": "Boys",
+                "cx": 195,
+                "cy": 80,
+                "r": 55
+              },
+              {
+                "label": "Swimmers",
+                "cx": 160,
+                "cy": 135,
+                "r": 55
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "In a group of 100, 45 read Hindi papers, 35 read English papers and 20 read both. How many read neither?",
+          "steps": [
+            "At least one = 45 + 35 − 20 = 60.",
+            "Neither = 100 − 60 = 40."
+          ],
+          "answer": "40",
+          "options": [
+            "60",
+            "20",
+            "80",
+            "40"
+          ],
+          "correct": "D",
+          "shortcut": "Neither = Total − (A + B − Both).",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "Only Hindi 25, both 20, only English 15; outside 40.",
+            "circles": [
+              {
+                "label": "Hindi",
+                "cx": 125,
+                "cy": 100,
+                "r": 70
+              },
+              {
+                "label": "English",
+                "cx": 205,
+                "cy": 100,
+                "r": 65
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-venn-diagrams-01",
+          "prompt": "Which of the following diagrams best represents the relationship between Leh, Ladakh and India?",
+          "options": [
+            "A small circle inside a medium circle, which is inside a big circle",
+            "Two separate circles, both inside a bigger circle",
+            "Three separate circles, none touching each other",
+            "One circle inside another, and a third circle separate from both"
+          ],
+          "answer": "A",
+          "explanation": "Leh is a part of Ladakh, and Ladakh is a part of India. So Leh sits inside Ladakh, and Ladakh sits inside India.",
+          "steps": [
+            "Leh ⊂ Ladakh.",
+            "Ladakh ⊂ India.",
+            "Three circles nested one inside another."
+          ],
+          "difficulty": "easy",
+          "shortcut": "'Part of a part of' → circles inside circles.",
+          "diagram": {
+            "type": "venn",
+            "note": "The correct picture.",
+            "circles": [
+              {
+                "label": "India",
+                "cx": 160,
+                "cy": 100,
+                "r": 95
+              },
+              {
+                "label": "Ladakh",
+                "cx": 160,
+                "cy": 115,
+                "r": 65
+              },
+              {
+                "label": "Leh",
+                "cx": 160,
+                "cy": 135,
+                "r": 32
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-02",
+          "prompt": "Which of the following diagrams best represents the relationship between Animals, Dogs and Cats?",
+          "options": [
+            "A small circle inside a medium circle, which is inside a big circle",
+            "Two separate circles, both inside a bigger circle",
+            "Two overlapping circles, both inside a bigger circle",
+            "Two separate circles, and a third circle overlapping both of them"
+          ],
+          "answer": "B",
+          "explanation": "Dogs and cats are both animals, but no dog is a cat. So two separate circles sit inside the big 'Animals' circle.",
+          "steps": [
+            "Dogs ⊂ Animals and Cats ⊂ Animals.",
+            "No dog is a cat → the two small circles do not touch."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "venn",
+            "note": "The correct picture.",
+            "circles": [
+              {
+                "label": "Animals",
+                "cx": 160,
+                "cy": 100,
+                "r": 95
+              },
+              {
+                "label": "Dogs",
+                "cx": 115,
+                "cy": 100,
+                "r": 38
+              },
+              {
+                "label": "Cats",
+                "cx": 205,
+                "cy": 100,
+                "r": 38
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-03",
+          "prompt": "Which of the following diagrams best represents the relationship between Tables, Clouds and Rivers?",
+          "options": [
+            "Three circles, each overlapping the other two",
+            "Two overlapping circles, and a third circle separate from both",
+            "Three separate circles, none touching each other",
+            "Two separate circles, both inside a bigger circle"
+          ],
+          "answer": "C",
+          "explanation": "A table is never a cloud or a river, and a cloud is never a river. The three classes have nothing in common.",
+          "steps": [
+            "No table is a cloud, no cloud is a river, no table is a river.",
+            "Three separate circles."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "venn",
+            "note": "The correct picture.",
+            "circles": [
+              {
+                "label": "Tables",
+                "cx": 60,
+                "cy": 100,
+                "r": 50
+              },
+              {
+                "label": "Clouds",
+                "cx": 160,
+                "cy": 100,
+                "r": 50
+              },
+              {
+                "label": "Rivers",
+                "cx": 260,
+                "cy": 100,
+                "r": 50
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-04",
+          "prompt": "In a class of 50 students, 30 like cricket, 25 like football and 10 like both. How many students like neither game?",
+          "options": [
+            "10",
+            "15",
+            "0",
+            "5"
+          ],
+          "answer": "D",
+          "explanation": "Students who like at least one game = 30 + 25 − 10 = 45. Neither = 50 − 45 = 5.",
+          "steps": [
+            "Only cricket = 30 − 10 = 20; only football = 25 − 10 = 15; both = 10.",
+            "At least one = 20 + 15 + 10 = 45.",
+            "Neither = 50 − 45 = 5."
+          ],
+          "difficulty": "easy",
+          "shortcut": "n(A or B) = n(A) + n(B) − n(both).",
+          "diagram": {
+            "type": "venn",
+            "note": "Only cricket 20, both 10, only football 15; outside 5.",
+            "circles": [
+              {
+                "label": "Cricket",
+                "cx": 125,
+                "cy": 100,
+                "r": 70
+              },
+              {
+                "label": "Football",
+                "cx": 205,
+                "cy": 100,
+                "r": 65
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-05",
+          "prompt": "In an office, 40 people like tea, 30 like coffee and 12 like both. How many people like only tea?",
+          "options": [
+            "28",
+            "40",
+            "18",
+            "52"
+          ],
+          "answer": "A",
+          "explanation": "'Only tea' means tea but not coffee: 40 − 12 = 28.",
+          "steps": [
+            "The 40 tea lovers include the 12 who like both.",
+            "Only tea = 40 − 12 = 28."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "venn",
+            "note": "Only tea = 40 − 12 = 28.",
+            "circles": [
+              {
+                "label": "Tea",
+                "cx": 125,
+                "cy": 100,
+                "r": 70
+              },
+              {
+                "label": "Coffee",
+                "cx": 205,
+                "cy": 100,
+                "r": 65
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-06",
+          "prompt": "Which of the following diagrams best represents the relationship between Doctors, Women and Mothers?",
+          "options": [
+            "Two overlapping circles, both inside a bigger circle",
+            "One circle inside another, and a third circle overlapping both of them",
+            "One circle inside another, and a third circle overlapping only the bigger one",
+            "Three circles, each overlapping the other two"
+          ],
+          "answer": "B",
+          "explanation": "Every mother is a woman, so 'Mothers' sits inside 'Women'. Some doctors are women, and some doctors are mothers, but not all — so 'Doctors' overlaps both circles and also sticks out (male doctors).",
+          "steps": [
+            "Mothers ⊂ Women.",
+            "Some doctors are mothers → Doctors overlaps Mothers.",
+            "Some women are not doctors and some doctors are not women → Doctors also overlaps Women outside Mothers."
+          ],
+          "difficulty": "medium",
+          "shortcut": "Gender-based classes (men/women, mothers/fathers) usually sit inside one another; professions overlap them.",
+          "diagram": {
+            "type": "venn",
+            "note": "The correct picture.",
+            "circles": [
+              {
+                "label": "Women",
+                "cx": 130,
+                "cy": 100,
+                "r": 85
+              },
+              {
+                "label": "Mothers",
+                "cx": 110,
+                "cy": 110,
+                "r": 40
+              },
+              {
+                "label": "Doctors",
+                "cx": 200,
+                "cy": 100,
+                "r": 70
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-07",
+          "prompt": "Which of the following diagrams best represents the relationship between Females, Sisters and Mothers?",
+          "options": [
+            "Two separate circles, both inside a bigger circle",
+            "One circle inside another, and a third circle overlapping both of them",
+            "Two overlapping circles, both inside a bigger circle",
+            "A small circle inside a medium circle, which is inside a big circle"
+          ],
+          "answer": "C",
+          "explanation": "Every sister and every mother is female. Some sisters are mothers and some are not, so the two inner circles overlap inside the 'Females' circle.",
+          "steps": [
+            "Sisters ⊂ Females and Mothers ⊂ Females.",
+            "A woman can be both a sister and a mother → the two inner circles overlap."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "The correct picture.",
+            "circles": [
+              {
+                "label": "Females",
+                "cx": 160,
+                "cy": 100,
+                "r": 95
+              },
+              {
+                "label": "Sisters",
+                "cx": 130,
+                "cy": 100,
+                "r": 45
+              },
+              {
+                "label": "Mothers",
+                "cx": 190,
+                "cy": 100,
+                "r": 45
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-08",
+          "prompt": "Which of the following diagrams best represents the relationship between Men, Women and Doctors?",
+          "options": [
+            "Three circles, each overlapping the other two",
+            "Two separate circles, both inside a bigger circle",
+            "One circle inside another, and a third circle overlapping both of them",
+            "Two separate circles, and a third circle overlapping both of them"
+          ],
+          "answer": "D",
+          "explanation": "No man is a woman, so those two circles are separate. Some men and some women are doctors, so the 'Doctors' circle overlaps both.",
+          "steps": [
+            "Men and Women → separate circles.",
+            "Doctors include some men and some women → Doctors overlaps both, and neither class is fully inside it."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "The correct picture.",
+            "circles": [
+              {
+                "label": "Men",
+                "cx": 75,
+                "cy": 100,
+                "r": 55
+              },
+              {
+                "label": "Women",
+                "cx": 245,
+                "cy": 100,
+                "r": 55
+              },
+              {
+                "label": "Doctors",
+                "cx": 160,
+                "cy": 100,
+                "r": 55
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-09",
+          "prompt": "In a survey about three newspapers A, B and C, the Venn diagram shows these numbers of readers: only A = 20, only B = 15, only C = 10, A and B only = 8, B and C only = 6, A and C only = 5, all three = 4. How many people read at least two newspapers?",
+          "options": [
+            "23",
+            "19",
+            "27",
+            "68"
+          ],
+          "answer": "A",
+          "explanation": "'At least two' = exactly two + all three = 8 + 6 + 5 + 4 = 23.",
+          "steps": [
+            "Exactly two papers: 8 + 6 + 5 = 19.",
+            "All three: 4.",
+            "At least two = 19 + 4 = 23."
+          ],
+          "difficulty": "medium",
+          "shortcut": "'At least two' = all the overlap regions added together.",
+          "diagram": {
+            "type": "venn",
+            "note": "Count only the overlap regions.",
+            "circles": [
+              {
+                "label": "A",
+                "cx": 125,
+                "cy": 80,
+                "r": 60
+              },
+              {
+                "label": "B",
+                "cx": 195,
+                "cy": 80,
+                "r": 60
+              },
+              {
+                "label": "C",
+                "cx": 160,
+                "cy": 135,
+                "r": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-10",
+          "prompt": "In a group of 60 people, 35 speak Ladakhi, 30 speak Hindi and 8 speak neither language. How many people speak both languages?",
+          "options": [
+            "5",
+            "13",
+            "17",
+            "65"
+          ],
+          "answer": "B",
+          "explanation": "People who speak at least one language = 60 − 8 = 52. Both = 35 + 30 − 52 = 13.",
+          "steps": [
+            "At least one language = 60 − 8 = 52.",
+            "35 + 30 = 65 counts the 'both' group twice.",
+            "Both = 65 − 52 = 13."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "Only Ladakhi 22, both 13, only Hindi 17; outside 8.",
+            "circles": [
+              {
+                "label": "Ladakhi",
+                "cx": 125,
+                "cy": 100,
+                "r": 70
+              },
+              {
+                "label": "Hindi",
+                "cx": 205,
+                "cy": 100,
+                "r": 65
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-11",
+          "prompt": "Which of the following diagrams best represents the relationship between Mammals, Whales and Fish?",
+          "options": [
+            "One circle inside another, and a third circle overlapping both of them",
+            "One circle inside another, and a third circle overlapping only the bigger one",
+            "One circle inside another, and a third circle separate from both",
+            "Two separate circles, both inside a bigger circle"
+          ],
+          "answer": "C",
+          "explanation": "A whale lives in water but it is a mammal, not a fish (it breathes air and feeds its young on milk). So 'Whales' sits inside 'Mammals', and 'Fish' is a separate circle.",
+          "steps": [
+            "Whales ⊂ Mammals.",
+            "No fish is a mammal → Fish is separate from Mammals (and so from Whales)."
+          ],
+          "difficulty": "hard",
+          "shortcut": "Watch for look-alike traps: whales, dolphins and bats are mammals.",
+          "diagram": {
+            "type": "venn",
+            "note": "The correct picture.",
+            "circles": [
+              {
+                "label": "Mammals",
+                "cx": 100,
+                "cy": 100,
+                "r": 85
+              },
+              {
+                "label": "Whales",
+                "cx": 100,
+                "cy": 115,
+                "r": 40
+              },
+              {
+                "label": "Fish",
+                "cx": 250,
+                "cy": 100,
+                "r": 50
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-12",
+          "prompt": "How many students study none of the three subjects?",
+          "options": [
+            "17",
+            "7",
+            "22",
+            "12"
+          ],
+          "answer": "D",
+          "explanation": "Students in at least one subject = 50 + 40 + 30 − 15 − 10 − 12 + 5 = 88. None = 100 − 88 = 12.",
+          "steps": [
+            "Add the three subjects: 50 + 40 + 30 = 120.",
+            "Subtract the pairs: 120 − (15 + 10 + 12) = 83.",
+            "Add back all three: 83 + 5 = 88.",
+            "None = 100 − 88 = 12."
+          ],
+          "difficulty": "hard",
+          "passage": "In a class of 100 students, 50 study Maths, 40 study Physics and 30 study Chemistry. 15 study both Maths and Physics, 10 study both Physics and Chemistry, 12 study both Maths and Chemistry, and 5 study all three subjects.",
+          "shortcut": "n(A∪B∪C) = A + B + C − (AB + BC + CA) + ABC.",
+          "diagram": {
+            "type": "venn",
+            "note": "Maths, Physics and Chemistry circles overlapping.",
+            "circles": [
+              {
+                "label": "Maths",
+                "cx": 125,
+                "cy": 80,
+                "r": 60
+              },
+              {
+                "label": "Physics",
+                "cx": 195,
+                "cy": 80,
+                "r": 60
+              },
+              {
+                "label": "Chemistry",
+                "cx": 160,
+                "cy": 135,
+                "r": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-13",
+          "prompt": "How many students study exactly one of the three subjects?",
+          "options": [
+            "61",
+            "56",
+            "71",
+            "66"
+          ],
+          "answer": "A",
+          "explanation": "Only Maths = 50 − 15 − 12 + 5 = 28; only Physics = 40 − 15 − 10 + 5 = 20; only Chemistry = 30 − 10 − 12 + 5 = 13. Total = 61.",
+          "steps": [
+            "Only Maths = 50 − 15 − 12 + 5 = 28 (all-three students were subtracted twice, so add 5 back).",
+            "Only Physics = 40 − 15 − 10 + 5 = 20.",
+            "Only Chemistry = 30 − 10 − 12 + 5 = 13.",
+            "Exactly one = 28 + 20 + 13 = 61."
+          ],
+          "difficulty": "hard",
+          "passage": "In a class of 100 students, 50 study Maths, 40 study Physics and 30 study Chemistry. 15 study both Maths and Physics, 10 study both Physics and Chemistry, 12 study both Maths and Chemistry, and 5 study all three subjects.",
+          "diagram": {
+            "type": "venn",
+            "note": "Maths, Physics and Chemistry circles overlapping.",
+            "circles": [
+              {
+                "label": "Maths",
+                "cx": 125,
+                "cy": 80,
+                "r": 60
+              },
+              {
+                "label": "Physics",
+                "cx": 195,
+                "cy": 80,
+                "r": 60
+              },
+              {
+                "label": "Chemistry",
+                "cx": 160,
+                "cy": 135,
+                "r": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-14",
+          "prompt": "Which of the following diagrams best represents the relationship between Squares, Rectangles and Quadrilaterals?",
+          "options": [
+            "Three separate circles, none touching each other",
+            "A small circle inside a medium circle, which is inside a big circle",
+            "Two separate circles, both inside a bigger circle",
+            "Two overlapping circles, both inside a bigger circle"
+          ],
+          "answer": "B",
+          "explanation": "A square is a rectangle with all sides equal, and every rectangle is a four-sided figure (a quadrilateral). So Squares ⊂ Rectangles ⊂ Quadrilaterals.",
+          "steps": [
+            "Every square has four right angles → it is a rectangle.",
+            "Every rectangle has four sides → it is a quadrilateral.",
+            "Three nested circles."
+          ],
+          "difficulty": "hard",
+          "shortcut": "Many students wrongly draw squares and rectangles as separate — a square IS a special rectangle.",
+          "diagram": {
+            "type": "venn",
+            "note": "The correct picture.",
+            "circles": [
+              {
+                "label": "Quadrilaterals",
+                "cx": 160,
+                "cy": 100,
+                "r": 95
+              },
+              {
+                "label": "Rectangles",
+                "cx": 160,
+                "cy": 115,
+                "r": 65
+              },
+              {
+                "label": "Squares",
+                "cx": 160,
+                "cy": 135,
+                "r": 32
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-venn-diagrams-15",
+          "prompt": "In a survey, 70% of the people like apples and 60% like oranges. At least what percentage of the people like both fruits?",
+          "options": [
+            "10%",
+            "40%",
+            "30%",
+            "60%"
+          ],
+          "answer": "C",
+          "explanation": "The two groups add up to 70% + 60% = 130%, but there are only 100% people. The extra 30% must be people counted twice — they like both. So at least 30% like both.",
+          "steps": [
+            "70% + 60% = 130%.",
+            "Everyone fits inside 100%, so at least 130 − 100 = 30% are in both circles.",
+            "(The most that could like both is 60%, when every orange-lover also likes apples.)"
+          ],
+          "difficulty": "hard",
+          "shortcut": "Minimum overlap = A% + B% − 100%.",
+          "diagram": {
+            "type": "venn",
+            "note": "The overlap must be at least 30%.",
+            "circles": [
+              {
+                "label": "Apples",
+                "cx": 135,
+                "cy": 100,
+                "r": 80
+              },
+              {
+                "label": "Oranges",
+                "cx": 205,
+                "cy": 100,
+                "r": 70
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lsb-seating-arrangement",
+      "title": "Seating Arrangement",
+      "tagline": "Fix the sure seats first, then let the 'not' clues settle the rest.",
+      "position": 12,
+      "estimated_minutes": 30,
+      "importance": "low",
+      "lesson": {
+        "what_is_it": [
+          "Seating arrangement questions describe 5–8 people sitting in a straight row or around a round table, and give clues like 'A sits second to the left of B'. You must find each person's seat and answer questions about it.",
+          "In the Ladakh SSB Paper-I these are SSC-level — small and simple, usually one straight row or one circle with everyone facing the same way. Expect about 1 question, sometimes as part of a set of 2–3 questions on one arrangement.",
+          "The whole method is: draw the seats, place the clues that fix a seat exactly, then use the remaining clues (especially the 'not' clues) to decide between the last few possibilities."
+        ],
+        "real_life": "When your family sits down for dinner and your mother says, \"Put grandfather at the head of the table, and the children on his left,\" you are already doing seating arrangement — fixing one person first and placing everyone else relative to him.",
+        "key_concepts": [
+          {
+            "title": "Row facing north",
+            "body": "When people face north (away from you), their left and right are the same as yours. Number the seats 1, 2, 3… from the left.",
+            "example": "A immediately to the right of B → A's seat number = B's + 1.",
+            "diagram": {
+              "type": "row",
+              "seats": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "facing": "north",
+              "note": "Facing north: their left = your left."
+            }
+          },
+          {
+            "title": "Row facing south",
+            "body": "When people face south (towards you), their left is your right. Work in their left/right, or simply flip the row.",
+            "example": "X at their extreme left appears on your right."
+          },
+          {
+            "title": "Circle facing the centre",
+            "body": "Left = clockwise and right = anticlockwise. 'Second to the left' means two seats clockwise.",
+            "diagram": {
+              "type": "circle",
+              "seats": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F"
+              ],
+              "facing": "center",
+              "note": "Facing the centre: B is A's immediate left (clockwise)."
+            }
+          },
+          {
+            "title": "Opposite seats",
+            "body": "In a circle of 6 or 8 people, the person opposite you is half the table away: 3 seats away for 6 people, 4 seats away for 8 people."
+          },
+          {
+            "title": "'Between' and counting people",
+            "body": "People between X and Y in a row = difference of seat numbers − 1.",
+            "example": "Seats 2 and 6 → 3 people between."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Start with fixed clues",
+            "trick": "Ends, the middle, 'opposite', or a person's exact seat number. These give certain seats.",
+            "example": "'M sits third from the left' → seat 3 at once."
+          },
+          {
+            "title": "Make cases for 'one of the ends'",
+            "trick": "If a person can be at either end, draw both cases side by side and test the other clues on both.",
+            "example": "J at the left end vs right end — the 'L not at an end' clue kills one case."
+          },
+          {
+            "title": "'Not' clues come last",
+            "trick": "Use 'does not sit next to' or 'is not at an end' only after the sure seats are filled.",
+            "example": "M not next to O → M takes the seat away from O."
+          },
+          {
+            "title": "Circle: fix one person at the top",
+            "trick": "Rotations of a circle are the same arrangement, so always put one person at the top and build from there.",
+            "example": "Put A at the top; then E opposite A at the bottom."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Single question on a small row",
+            "how_to_spot": "5 people in a row, 3–4 clues, one question.",
+            "approach": "Number the seats and place the clues in order of certainty."
+          },
+          {
+            "name": "Circle facing the centre",
+            "how_to_spot": "'around a circular table, facing the centre'.",
+            "approach": "Fix one person at the top; use clockwise = left, anticlockwise = right."
+          },
+          {
+            "name": "Set of 2–3 questions",
+            "how_to_spot": "A clue list followed by several questions.",
+            "approach": "Solve the arrangement completely once, draw it neatly, then answer all questions from the same drawing."
+          },
+          {
+            "name": "Row facing south",
+            "how_to_spot": "'all facing south'.",
+            "approach": "Work in the people's own left and right; flip only when you compare with your own view."
+          }
+        ],
+        "common_mistakes": [
+          "Using your own left and right when the people face south or face the centre.",
+          "Treating 'second to the left' as 'immediately to the left'.",
+          "Placing a 'not' clue first and getting stuck.",
+          "Stopping after one case when an 'at one of the ends' clue allows two."
+        ],
+        "speed_tips": [
+          "Draw the seats before reading the clues a second time.",
+          "In a set, spend the extra 30 seconds to complete the full arrangement — every question then takes 5 seconds.",
+          "In 'which pair sits together' questions, check each option against your final drawing instead of thinking in your head."
+        ],
+        "remember": [
+          "Facing north: their left = your left.",
+          "Facing south: their left = your right.",
+          "Circle facing the centre: left = clockwise, right = anticlockwise.",
+          "Opposite in 6 seats = 3 away; in 8 seats = 4 away.",
+          "Between = difference of seat numbers − 1.",
+          "Fixed clues first, 'not' clues last."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A, B, C, D and E sit in a row facing north. B sits at the left end. D sits in the middle. A sits immediately to the right of D. C does not sit second from the left. Who sits at the right end?",
+          "steps": [
+            "Number the seats 1–5 from the left. B = 1, D = 3, A = 4.",
+            "C and E remain for seats 2 and 5. C is not 2nd → C = 5, E = 2.",
+            "Row: B E D A C → C is at the right end."
+          ],
+          "answer": "C",
+          "options": [
+            "B",
+            "E",
+            "C",
+            "A"
+          ],
+          "correct": "C",
+          "shortcut": "Place the 'fixed' clues (ends, middle) first; then the 'not' clues settle the rest.",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "B",
+              "E",
+              "D",
+              "A",
+              "C"
+            ],
+            "facing": "north"
+          }
+        },
+        {
+          "prompt": "P, Q, R and S sit around a square table facing the centre. Q sits to the immediate left of P. R sits opposite P. Who sits to the immediate right of P?",
+          "steps": [
+            "Facing the centre, left = clockwise and right = anticlockwise.",
+            "Q is one seat clockwise from P; R is opposite P.",
+            "The last seat, one seat anticlockwise from P, is S → S is immediately right of P."
+          ],
+          "answer": "S",
+          "options": [
+            "Q",
+            "R",
+            "Cannot be determined",
+            "S"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "P",
+              "Q",
+              "R",
+              "S"
+            ],
+            "facing": "center",
+            "note": "Seats shown clockwise from the top."
+          }
+        },
+        {
+          "prompt": "X, Y and Z sit in a row facing south. X is at their extreme left and Y is in the middle. When you look at them from the front, who is on YOUR left?",
+          "steps": [
+            "They face south, towards you, so their left is your right.",
+            "X is at their left end → X is on your right.",
+            "So Z (their right end) is on your left."
+          ],
+          "answer": "Z",
+          "options": [
+            "X",
+            "Z",
+            "Y",
+            "Cannot be determined"
+          ],
+          "correct": "B",
+          "shortcut": "Facing you = mirror image: their left is your right.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "Z",
+              "Y",
+              "X"
+            ],
+            "facing": "south",
+            "note": "Drawn from your side: their left (X) appears on your right."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-seating-arrangement-01",
+          "prompt": "Five friends A, B, C, D and E sit in a row, all facing north. C sits in the middle. A sits to the immediate left of C, and B sits to the immediate right of C. E sits at the right end. Who sits at the left end?",
+          "options": [
+            "D",
+            "A",
+            "B",
+            "E"
+          ],
+          "answer": "A",
+          "explanation": "Seats 1–5 from the left: C is 3rd, A is 2nd, B is 4th, E is 5th. The only seat left is 1st, so D sits at the left end.",
+          "steps": [
+            "Middle of 5 seats = 3rd seat → C.",
+            "A immediately left of C → 2nd; B immediately right → 4th.",
+            "E at the right end → 5th.",
+            "D takes the remaining seat, the left end."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "D",
+              "A",
+              "C",
+              "B",
+              "E"
+            ],
+            "facing": "north"
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-02",
+          "prompt": "P, Q, R, S and T sit in a row facing north. Q sits at the left end. T sits second to the right of Q. S sits immediately to the right of T. P sits at one of the ends. Who sits between Q and T?",
+          "options": [
+            "P",
+            "R",
+            "S",
+            "No one"
+          ],
+          "answer": "B",
+          "explanation": "Q is 1st, T is 3rd, S is 4th. P must take the other end, the 5th seat. R gets the 2nd seat, which is between Q and T.",
+          "steps": [
+            "Q = 1st seat.",
+            "T second to the right of Q → 3rd; S → 4th.",
+            "P at an end → 5th (1st is taken).",
+            "R → 2nd seat, between Q and T."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "Q",
+              "R",
+              "T",
+              "S",
+              "P"
+            ],
+            "facing": "north"
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-03",
+          "prompt": "Angmo, Dolma, Padma, Sonam and Yangchen sit around a circular table, facing the centre. Dolma sits to the immediate left of Angmo. Padma sits second to the right of Angmo. Sonam does not sit next to Dolma. Who sits to the immediate right of Angmo?",
+          "options": [
+            "Dolma",
+            "Padma",
+            "Sonam",
+            "Yangchen"
+          ],
+          "answer": "C",
+          "explanation": "Facing the centre, left is clockwise. Going clockwise from Angmo the seats are: Dolma, (empty), Padma, (empty) — Padma is two seats anticlockwise, i.e. second to the right. The empty seat next to Dolma cannot be Sonam, so it is Yangchen, and Sonam takes the seat immediately to the right of Angmo.",
+          "steps": [
+            "Facing the centre: left = clockwise, right = anticlockwise.",
+            "Clockwise from Angmo: Dolma, ?, Padma, ?.",
+            "The seat after Dolma is next to Dolma → not Sonam → Yangchen.",
+            "The last seat, immediately right of Angmo, is Sonam."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "Angmo",
+              "Dolma",
+              "Yangchen",
+              "Padma",
+              "Sonam"
+            ],
+            "facing": "center",
+            "note": "Seats shown clockwise from the top."
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-04",
+          "prompt": "Who sits second to the left of J?",
+          "options": [
+            "L",
+            "O",
+            "M",
+            "N"
+          ],
+          "answer": "D",
+          "explanation": "Final row (left to right): O N L J M K. Second to the left of J is N.",
+          "steps": [
+            "K = 6th seat, so L (third to the left of K) = 3rd, J = 4th.",
+            "O = 1st seat.",
+            "M and N take seats 2 and 5; M is not next to O → M = 5th, N = 2nd.",
+            "Second to the left of J (4th) = 2nd seat = N."
+          ],
+          "difficulty": "easy",
+          "passage": "Six friends — J, K, L, M, N and O — sit in a row, all facing north.\n• K sits at the extreme right end.\n• L sits third to the left of K.\n• J sits immediately to the right of L.\n• O sits at the extreme left end.\n• M does not sit next to O.",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "O",
+              "N",
+              "L",
+              "J",
+              "M",
+              "K"
+            ],
+            "facing": "north",
+            "note": "Final row, left to right."
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-05",
+          "prompt": "How many people sit between O and M?",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "1"
+          ],
+          "answer": "A",
+          "explanation": "O is in seat 1 and M is in seat 5, so seats 2, 3 and 4 (N, L, J) are between them — 3 people.",
+          "steps": [
+            "Row: O N L J M K.",
+            "Between O (1st) and M (5th): N, L, J → 3."
+          ],
+          "difficulty": "easy",
+          "passage": "Six friends — J, K, L, M, N and O — sit in a row, all facing north.\n• K sits at the extreme right end.\n• L sits third to the left of K.\n• J sits immediately to the right of L.\n• O sits at the extreme left end.\n• M does not sit next to O.",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "O",
+              "N",
+              "L",
+              "J",
+              "M",
+              "K"
+            ],
+            "facing": "north",
+            "note": "Final row, left to right."
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-06",
+          "prompt": "Who sits opposite Q?",
+          "options": [
+            "T",
+            "U",
+            "R",
+            "S"
+          ],
+          "answer": "B",
+          "explanation": "Clockwise from P: P, Q, R, S, U, T. Q's opposite seat (three places away) is U.",
+          "steps": [
+            "Facing the centre: left = clockwise, right = anticlockwise.",
+            "Fix P at the top; S is opposite P.",
+            "Q immediately left of P → next seat clockwise from P.",
+            "T second to the right of Q → two seats anticlockwise from Q → the seat immediately right of P.",
+            "R immediately right of S → the seat between Q and S. U takes the last seat, between S and T.",
+            "Opposite Q = U."
+          ],
+          "difficulty": "medium",
+          "passage": "Six friends — P, Q, R, S, T and U — sit around a circular table, facing the centre.\n• P sits opposite S.\n• Q sits to the immediate left of P.\n• T sits second to the right of Q.\n• R sits to the immediate right of S.",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "P",
+              "Q",
+              "R",
+              "S",
+              "U",
+              "T"
+            ],
+            "facing": "center",
+            "note": "Seats shown clockwise from the top."
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-07",
+          "prompt": "Who sits to the immediate left of T?",
+          "options": [
+            "U",
+            "Q",
+            "P",
+            "S"
+          ],
+          "answer": "C",
+          "explanation": "Clockwise order: P, Q, R, S, U, T. Facing the centre, the immediate left of T is the next seat clockwise, which is P.",
+          "steps": [
+            "Facing the centre: left = clockwise, right = anticlockwise.",
+            "Fix P at the top; S is opposite P.",
+            "Q immediately left of P → next seat clockwise from P.",
+            "T second to the right of Q → two seats anticlockwise from Q → the seat immediately right of P.",
+            "R immediately right of S → the seat between Q and S. U takes the last seat, between S and T.",
+            "Immediate left of T = next seat clockwise = P."
+          ],
+          "difficulty": "medium",
+          "passage": "Six friends — P, Q, R, S, T and U — sit around a circular table, facing the centre.\n• P sits opposite S.\n• Q sits to the immediate left of P.\n• T sits second to the right of Q.\n• R sits to the immediate right of S.",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "P",
+              "Q",
+              "R",
+              "S",
+              "U",
+              "T"
+            ],
+            "facing": "center",
+            "note": "Seats shown clockwise from the top."
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-08",
+          "prompt": "Who sits second to the left of R?",
+          "options": [
+            "U",
+            "Q",
+            "T",
+            "P"
+          ],
+          "answer": "A",
+          "explanation": "Clockwise order: P, Q, R, S, U, T. Two seats clockwise from R: S, then U. So U is second to the left of R.",
+          "steps": [
+            "Facing the centre: left = clockwise, right = anticlockwise.",
+            "Fix P at the top; S is opposite P.",
+            "Q immediately left of P → next seat clockwise from P.",
+            "T second to the right of Q → two seats anticlockwise from Q → the seat immediately right of P.",
+            "R immediately right of S → the seat between Q and S. U takes the last seat, between S and T.",
+            "Second to the left of R = two seats clockwise = U."
+          ],
+          "difficulty": "medium",
+          "passage": "Six friends — P, Q, R, S, T and U — sit around a circular table, facing the centre.\n• P sits opposite S.\n• Q sits to the immediate left of P.\n• T sits second to the right of Q.\n• R sits to the immediate right of S.",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "P",
+              "Q",
+              "R",
+              "S",
+              "U",
+              "T"
+            ],
+            "facing": "center",
+            "note": "Seats shown clockwise from the top."
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-09",
+          "prompt": "Seven students A, B, C, D, E, F and G sit in a row facing north. B sits fourth from the left end. E sits third to the right of B. G sits immediately to the left of B. A sits at one of the ends. C sits between A and G. F does not sit next to E. Who sits second to the right of G?",
+          "options": [
+            "D",
+            "B",
+            "C",
+            "F"
+          ],
+          "answer": "D",
+          "explanation": "Row (left to right): A C G B F D E. Second to the right of G (3rd seat) is the 5th seat — F.",
+          "steps": [
+            "B = 4th seat; E third to the right = 7th; G = 3rd.",
+            "A at an end → 1st (7th is taken).",
+            "C between A and G → 2nd.",
+            "D and F take 5th and 6th; F not next to E → F = 5th, D = 6th.",
+            "Second to the right of G = 5th seat = F."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "A",
+              "C",
+              "G",
+              "B",
+              "F",
+              "D",
+              "E"
+            ],
+            "facing": "north"
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-10",
+          "prompt": "Six friends — Kunzang, Lobzang, Nima, Rinchen, Tashi and Wangmo — sit in a row, all facing south. Nima sits at one of the ends. Tashi sits third to the right of Nima. Wangmo sits immediately to the left of Tashi. Rinchen sits second to the right of Tashi. Kunzang sits immediately to the right of Nima. Who sits to the immediate left of Rinchen?",
+          "options": [
+            "Tashi",
+            "Lobzang",
+            "Wangmo",
+            "Kunzang"
+          ],
+          "answer": "B",
+          "explanation": "Counting the seats from the friends' own left (1) to their right (6): Nima 1, Kunzang 2, Wangmo 3, Tashi 4, Lobzang 5, Rinchen 6. The immediate left of Rinchen is Lobzang.",
+          "steps": [
+            "Use the friends' own left and right (they face south).",
+            "Tashi is third to the right of Nima, so Nima must be at their left end (seat 1) and Tashi in seat 4.",
+            "Wangmo = seat 3, Rinchen = seat 6, Kunzang = seat 2.",
+            "Lobzang takes seat 5, immediately to the left of Rinchen."
+          ],
+          "difficulty": "medium",
+          "shortcut": "When people face south, work in THEIR left/right first; flip only when you draw from your side.",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "Rinchen",
+              "Lobzang",
+              "Tashi",
+              "Wangmo",
+              "Kunzang",
+              "Nima"
+            ],
+            "facing": "south",
+            "note": "Drawn from your side: they face you, so their right is your left."
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-11",
+          "prompt": "Who sits opposite F?",
+          "options": [
+            "G",
+            "D",
+            "H",
+            "C"
+          ],
+          "answer": "B",
+          "explanation": "Clockwise from A: A, F, B, H, E, D, C, G. F's opposite seat (four places away) is D.",
+          "steps": [
+            "Facing the centre: left = clockwise. Fix A at the top; E is opposite.",
+            "B second to the left of A (2 seats clockwise); F immediately left of A (1 seat clockwise).",
+            "H immediately right of E (1 seat anticlockwise from E, i.e. between B and E). C is opposite B.",
+            "D and G take the two empty seats; D is not next to A → D sits between E and C, and G sits between C and A.",
+            "Opposite F = D."
+          ],
+          "difficulty": "hard",
+          "passage": "Eight people — A, B, C, D, E, F, G and H — sit around a circular table, facing the centre.\n• A sits opposite E.\n• B sits second to the left of A.\n• H sits to the immediate right of E.\n• C sits opposite B.\n• F sits to the immediate left of A.\n• D does not sit next to A.",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "A",
+              "F",
+              "B",
+              "H",
+              "E",
+              "D",
+              "C",
+              "G"
+            ],
+            "facing": "center",
+            "note": "Seats shown clockwise from the top."
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-12",
+          "prompt": "Who sits third to the right of B?",
+          "options": [
+            "G",
+            "E",
+            "C",
+            "D"
+          ],
+          "answer": "A",
+          "explanation": "Clockwise order: A, F, B, H, E, D, C, G. Going right (anticlockwise) from B: F, A, G. So G is third to the right of B.",
+          "steps": [
+            "Facing the centre: left = clockwise. Fix A at the top; E is opposite.",
+            "B second to the left of A (2 seats clockwise); F immediately left of A (1 seat clockwise).",
+            "H immediately right of E (1 seat anticlockwise from E, i.e. between B and E). C is opposite B.",
+            "D and G take the two empty seats; D is not next to A → D sits between E and C, and G sits between C and A.",
+            "Right = anticlockwise: from B → F (1), A (2), G (3)."
+          ],
+          "difficulty": "hard",
+          "passage": "Eight people — A, B, C, D, E, F, G and H — sit around a circular table, facing the centre.\n• A sits opposite E.\n• B sits second to the left of A.\n• H sits to the immediate right of E.\n• C sits opposite B.\n• F sits to the immediate left of A.\n• D does not sit next to A.",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "A",
+              "F",
+              "B",
+              "H",
+              "E",
+              "D",
+              "C",
+              "G"
+            ],
+            "facing": "center",
+            "note": "Seats shown clockwise from the top."
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-13",
+          "prompt": "Which of the following pairs sit next to each other?",
+          "options": [
+            "A and B",
+            "F and G",
+            "H and D",
+            "C and D"
+          ],
+          "answer": "D",
+          "explanation": "Clockwise order: A, F, B, H, E, D, C, G. D and C are neighbours. A and B have F between them; F and G have A between them; H and D have E between them.",
+          "steps": [
+            "Facing the centre: left = clockwise. Fix A at the top; E is opposite.",
+            "B second to the left of A (2 seats clockwise); F immediately left of A (1 seat clockwise).",
+            "H immediately right of E (1 seat anticlockwise from E, i.e. between B and E). C is opposite B.",
+            "D and G take the two empty seats; D is not next to A → D sits between E and C, and G sits between C and A.",
+            "Check each pair in the final circle: only C and D are side by side."
+          ],
+          "difficulty": "hard",
+          "passage": "Eight people — A, B, C, D, E, F, G and H — sit around a circular table, facing the centre.\n• A sits opposite E.\n• B sits second to the left of A.\n• H sits to the immediate right of E.\n• C sits opposite B.\n• F sits to the immediate left of A.\n• D does not sit next to A.",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "A",
+              "F",
+              "B",
+              "H",
+              "E",
+              "D",
+              "C",
+              "G"
+            ],
+            "facing": "center",
+            "note": "Seats shown clockwise from the top."
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-14",
+          "prompt": "Who sits at the extreme right end of the row?",
+          "options": [
+            "J",
+            "Q",
+            "P",
+            "O"
+          ],
+          "answer": "C",
+          "explanation": "Only one case survives all clues: J L M N K O Q P. P sits at the extreme right end.",
+          "steps": [
+            "M = 3rd seat; Q fourth to the right of M = 7th seat.",
+            "Case 1: J at the left end (1st) → N = 4th, K = 5th → O and P fit as 6th and 8th, L = 2nd.",
+            "Case 2: J at the right end (8th) → N = 5th, K = 6th → O = 2nd, P = 4th, L = 1st.",
+            "L is not at an end → Case 2 fails. Final row: J L M N K O Q P.",
+            "Extreme right = P."
+          ],
+          "difficulty": "hard",
+          "passage": "Eight people — J, K, L, M, N, O, P and Q — sit in a row, all facing north.\n• M sits third from the left end.\n• Q sits fourth to the right of M.\n• J sits at one of the ends.\n• Only two people sit between J and N.\n• K sits immediately to the right of N.\n• O sits second to the left of P.\n• L does not sit at an end.",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "J",
+              "L",
+              "M",
+              "N",
+              "K",
+              "O",
+              "Q",
+              "P"
+            ],
+            "facing": "north",
+            "note": "Final row, left to right."
+          }
+        },
+        {
+          "id": "lsb-seating-arrangement-15",
+          "prompt": "How many people sit between L and O?",
+          "options": [
+            "2",
+            "4",
+            "5",
+            "3"
+          ],
+          "answer": "D",
+          "explanation": "Row: J L M N K O Q P. L is 2nd and O is 6th, so M, N and K sit between them — 3 people.",
+          "steps": [
+            "M = 3rd seat; Q fourth to the right of M = 7th seat.",
+            "Case 1: J at the left end (1st) → N = 4th, K = 5th → O and P fit as 6th and 8th, L = 2nd.",
+            "Case 2: J at the right end (8th) → N = 5th, K = 6th → O = 2nd, P = 4th, L = 1st.",
+            "L is not at an end → Case 2 fails. Final row: J L M N K O Q P.",
+            "Between L (2nd) and O (6th): M, N, K → 3."
+          ],
+          "difficulty": "hard",
+          "passage": "Eight people — J, K, L, M, N, O, P and Q — sit in a row, all facing north.\n• M sits third from the left end.\n• Q sits fourth to the right of M.\n• J sits at one of the ends.\n• Only two people sit between J and N.\n• K sits immediately to the right of N.\n• O sits second to the left of P.\n• L does not sit at an end.",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "J",
+              "L",
+              "M",
+              "N",
+              "K",
+              "O",
+              "Q",
+              "P"
+            ],
+            "facing": "north",
+            "note": "Final row, left to right."
+          }
+        }
+      ]
+    }
+  ]
+}

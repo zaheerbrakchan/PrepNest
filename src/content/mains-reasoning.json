@@ -1,0 +1,2576 @@
+{
+  "subject": {
+    "slug": "reasoning-mains",
+    "name": "Reasoning (Mains)",
+    "description": "Mains-level puzzles, seating, machine input-output, critical reasoning and statement-based logic.",
+    "icon": "02",
+    "color": "lavender",
+    "position": 11,
+    "track": "mains"
+  },
+  "topics": [
+    {
+      "slug": "advanced-puzzles",
+      "title": "Advanced Puzzles",
+      "tagline": "Mains puzzles mix two or three variables — build one clean table and let every clue cut down the cases.",
+      "position": 1,
+      "estimated_minutes": 60,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "In mains, puzzles are the biggest block of reasoning — usually 3 to 4 sets of 5 questions each. They are the same family as prelims puzzles (floors, boxes, months, years) but with more people, more variables and fewer direct clues.",
+          "A mains puzzle normally has two or three things to match. Example: 'Seven persons live on four floors with two flats each, one flat is empty, and each works in a different bank.' You must find floor + flat + bank for everyone.",
+          "Common types: floor + flat puzzles, box stacks with colours or weights, month + date schedules, year/age puzzles (birth years and present ages), comparison puzzles (who is heavier/taller), and puzzles where the number of persons or boxes is not given and you must find it.",
+          "The method stays the same: make a table, start from the clue that fixes something, chain the 'linked' clues together, split into cases only when needed, and use the leftover (negative) clues to kill the wrong case."
+        ],
+        "real_life": "Think of a bank branch manager making the duty chart for a week: seven officers, seven days, each officer on a different counter — cash, loans, KYC… Rules like 'Ravi must be on duty two days after Neha' and 'the loans counter is never on Monday' are exactly puzzle clues. The manager writes a table and fills the sure boxes first.",
+        "key_concepts": [
+          {
+            "title": "Floor + flat puzzles",
+            "body": "Each floor has 2 or 3 flats (e.g. Flat P west, Flat Q east). 'Directly above' means same flat, one floor up. 'Same floor' links two people side by side. If one flat is vacant, count only persons when a question asks 'how many persons'.",
+            "example": "4 floors × 2 flats = 8 flats for 7 persons → exactly one flat is vacant."
+          },
+          {
+            "title": "Box stacks with weights or colours",
+            "body": "Positions are numbered from the bottom (1) upward unless told otherwise. Weight clues are arithmetic: 'P is twice V', 'Q + U = 48'. List the possible pairs from the given weights — usually only one or two pairs fit.",
+            "example": "Weights 12, 15, 18, 24, 30, 36 and Q + U = 48 → (12, 36) or (18, 30)."
+          },
+          {
+            "title": "Month + date schedules",
+            "body": "Slots are ordered by time: e.g. 10 April, 22 April, 10 June, 22 June. 'Before / after' and 'one meeting between' work on this time order, not on dates alone.",
+            "example": "4 months × 2 dates = 8 slots in time order."
+          },
+          {
+            "title": "Year and age puzzles",
+            "body": "Convert every birth year to a present age first (age = reference year − birth year). Then clues like 'sum of ages is 83' or 'is 22 years older' become simple pair checks. 'Leap year' = divisible by 4.",
+            "example": "Born 1985, reference year 2026 → age 41."
+          },
+          {
+            "title": "Comparison puzzles",
+            "body": "Persons are compared by height, weight, marks or salary. Write them in one line from highest to lowest. 'Heavier than only two' fixes the position exactly: third from the bottom.",
+            "example": "Q is taller than only T → Q is second shortest."
+          },
+          {
+            "title": "Uncertain number of persons",
+            "body": "When the total is not given, find a person whose position is fixed from both ends. Total = (position from one end) + (persons on the other side).",
+            "example": "N is 7th from the bottom and only three boxes are above N → total = 7 + 3 = 10 boxes."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Chain linked clues into one block",
+            "trick": "Join clues that mention the same person into one block before placing it. A block with a fixed height (spread over 4 floors, for example) often has only one place to go.",
+            "example": "D above B, F with B, G and A one floor below, C below A → block spans 4 floors → B must be on floor 3."
+          },
+          {
+            "title": "List number pairs once",
+            "trick": "For weight / age clues, write all pairs from the given list that satisfy the sum or difference. Cross out pairs as other clues arrive.",
+            "example": "Ages 58, 52, 47, 41, 36, 30, 25; difference 22 → (58, 36), (52, 30), (47, 25)."
+          },
+          {
+            "title": "Unique-property clue = instant anchor",
+            "trick": "Clues like 'the only weight that is not a multiple of 3' or 'age is a multiple of 10' usually point to exactly one value. Place it first.",
+            "example": "Weights 12, 15, 18, 20, 24, 30, 36 → only 20 is not a multiple of 3."
+          },
+          {
+            "title": "Make cases, then kill them with the last clue",
+            "trick": "If a clue gives two places, draw two small tables side by side. The negative clue at the end ('X is not…') usually removes one table.",
+            "example": "Case 1: J&K on F's flat → no Flat Q person left for Canara ✗ → Case 2 stands."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Direct position / attribute",
+            "how_to_spot": "'Who lives on…', 'What is the weight of…', 'Which city is X from?'",
+            "approach": "Read straight from the final table. These are the free marks after solving."
+          },
+          {
+            "name": "Count between / above",
+            "how_to_spot": "'How many persons live between…', 'How many boxes are above…'",
+            "approach": "Count positions strictly between. In vacant-flat puzzles do not count the empty flat as a person."
+          },
+          {
+            "name": "Arithmetic on the table",
+            "how_to_spot": "'Total weight of boxes above V', 'difference of ages'.",
+            "approach": "Pick the values from the table and add / subtract. Double-check the positions you included."
+          },
+          {
+            "name": "Odd one out / combination / true statement",
+            "how_to_spot": "'Four of the following five are alike…', 'Which combination is correct?', 'Which statement is true?'",
+            "approach": "Find the common pattern in four options (e.g. person → city of the next person). For combinations, check every part of the option, not just the first."
+          }
+        ],
+        "common_mistakes": [
+          "Mixing up 'directly above' (same flat, one floor up) with 'above' (any higher floor).",
+          "Forgetting to convert years to ages before using age clues.",
+          "Counting a vacant flat as a person in 'how many persons' questions.",
+          "Stopping after one case works without checking the other case is really impossible.",
+          "Taking position 1 as the top in a box stack — check the numbering line."
+        ],
+        "speed_tips": [
+          "Read all clues once and mark the anchor clue and the arithmetic clues before drawing anything.",
+          "Spend at most 6–7 minutes on a set; a solved set gives 5 marks at once, a half-solved set gives zero.",
+          "Draw the table in the same layout as the question (floors top to bottom, months left to right) so you can read answers fast."
+        ],
+        "remember": [
+          "Floor 1 / position 1 = bottom unless the question says otherwise.",
+          "'Directly above' = same flat, one floor up.",
+          "Convert years → ages first; leap year = divisible by 4.",
+          "Total persons = position from one end + persons on the other side.",
+          "List number pairs for sum/difference clues.",
+          "Always kill the wrong case with a clue — never guess."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Five friends — P, Q, R, S and T — have different heights. Q is taller than only T. P is taller than R but shorter than S. Who is the tallest?",
+          "steps": [
+            "'Q is taller than only T' → T is the shortest and Q is second shortest.",
+            "So P, R, S are all taller than Q. P is taller than R and shorter than S → S > P > R.",
+            "Full order: S > P > R > Q > T."
+          ],
+          "answer": "S",
+          "options": [
+            "S",
+            "P",
+            "R",
+            "Q",
+            "T"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Tallest to shortest",
+            "headers": [
+              "Rank",
+              "Person"
+            ],
+            "rows": [
+              [
+                "1",
+                "S"
+              ],
+              [
+                "2",
+                "P"
+              ],
+              [
+                "3",
+                "R"
+              ],
+              [
+                "4",
+                "Q"
+              ],
+              [
+                "5",
+                "T"
+              ]
+            ]
+          }
+        },
+        {
+          "prompt": "Some boxes are kept one above another. Box M is 4th from the bottom. Exactly two boxes are kept between M and N, and N is above M. Only three boxes are kept above N. How many boxes are there in the stack?",
+          "steps": [
+            "M is at position 4 from the bottom.",
+            "Two boxes between M and N, N above → N is at position 4 + 3 = 7.",
+            "Three boxes above N → total = 7 + 3 = 10 boxes."
+          ],
+          "answer": "10 boxes",
+          "options": [
+            "9 boxes",
+            "10 boxes",
+            "11 boxes",
+            "13 boxes",
+            "7 boxes"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "W, X, Y and Z have meetings on the 10th or the 22nd of April or June — one meeting on each of these four dates. X's meeting is on the 22nd of a month. Exactly one meeting is held between X's and W's meetings. Z's meeting is held immediately after X's meeting. When is Y's meeting?",
+          "steps": [
+            "Time order of slots: 10 April, 22 April, 10 June, 22 June.",
+            "X is on a 22nd: 22 April or 22 June. Z comes immediately after X → X cannot be the last slot → X = 22 April, Z = 10 June.",
+            "One meeting between X and W → W = 22 June. Y gets the only slot left: 10 April."
+          ],
+          "answer": "10 April",
+          "options": [
+            "22 April",
+            "10 June",
+            "10 April",
+            "22 June",
+            "Cannot be determined"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Meeting schedule",
+            "headers": [
+              "Month",
+              "10th",
+              "22nd"
+            ],
+            "rows": [
+              [
+                "April",
+                "Y",
+                "X"
+              ],
+              [
+                "June",
+                "Z",
+                "W"
+              ]
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-puzzles-01",
+          "passage": "A building has four floors — floor 1 at the bottom and floor 4 at the top. Each floor has two flats: Flat P on the west side and Flat Q on the east side. Flat P of a floor is directly above Flat P of the floor below it, and the same is true for Flat Q. Seven persons — A, B, C, D, E, F and G — live in seven of these eight flats, one in each; one flat is vacant. Each person works in a different bank among SBI, PNB, BOB, Canara Bank, IOB, UCO Bank and J&K Bank.\n• The vacant flat is a Flat Q on an even-numbered floor.\n• D lives directly above B.\n• F lives on the same floor as B.\n• G lives in Flat P, on the floor immediately below F's floor.\n• A lives on the same floor as G, and C lives directly below A.\n• E does not live in Flat Q.\n• The one who works in J&K Bank lives directly above the one who works in PNB.\n• The one who works in SBI lives on the same floor as the one who works in J&K Bank.\n• C works in BOB, and the one who works in IOB lives on floor 1.\n• The one who works in Canara Bank lives in Flat Q.",
+          "prompt": "Which flat is vacant?",
+          "options": [
+            "Flat P on floor 4",
+            "Flat Q on floor 2",
+            "Flat P on floor 3",
+            "Flat Q on floor 1",
+            "Flat Q on floor 4"
+          ],
+          "answer": "E",
+          "explanation": "Floor 4: D (UCO), vacant. Floor 3: B (J&K), F (SBI). Floor 2: G (PNB), A (Canara). Floor 1: E (IOB), C (BOB) — Flat P listed first. Floor 2 is full (G and A), so the vacant Flat Q must be on floor 4.",
+          "steps": [
+            "Chain the person clues: B and F share a floor (say floor b); G and A are on floor b−1; C is directly below A on floor b−2; D is directly above B on floor b+1.",
+            "b−2 ≥ 1 and b+1 ≤ 4 → b = 3. So floor 4: D; floor 3: B, F; floor 2: G, A; floor 1: C.",
+            "G is in Flat P → A in Flat Q of floor 2 → C in Flat Q of floor 1. E is not in Flat Q → E in Flat P of floor 1.",
+            "Floor 2 is full, so the vacant Flat Q is on floor 4. D takes Flat P of floor 4, B (directly below D) Flat P of floor 3, F Flat Q of floor 3.",
+            "Banks: C = BOB, IOB on floor 1 → E. J&K directly above PNB with SBI on J&K's floor → J&K on floor 3, PNB on floor 2.",
+            "If F were J&K, then A = PNB, B = SBI, and no Flat Q person is left for Canara. So B = J&K, G = PNB, F = SBI, A = Canara, D = UCO."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved building",
+            "headers": [
+              "Floor",
+              "Flat P (west)",
+              "Flat Q (east)"
+            ],
+            "rows": [
+              [
+                "4",
+                "D – UCO Bank",
+                "Vacant"
+              ],
+              [
+                "3",
+                "B – J&K Bank",
+                "F – SBI"
+              ],
+              [
+                "2",
+                "G – PNB",
+                "A – Canara Bank"
+              ],
+              [
+                "1",
+                "E – IOB",
+                "C – BOB"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-02",
+          "passage": "A building has four floors — floor 1 at the bottom and floor 4 at the top. Each floor has two flats: Flat P on the west side and Flat Q on the east side. Flat P of a floor is directly above Flat P of the floor below it, and the same is true for Flat Q. Seven persons — A, B, C, D, E, F and G — live in seven of these eight flats, one in each; one flat is vacant. Each person works in a different bank among SBI, PNB, BOB, Canara Bank, IOB, UCO Bank and J&K Bank.\n• The vacant flat is a Flat Q on an even-numbered floor.\n• D lives directly above B.\n• F lives on the same floor as B.\n• G lives in Flat P, on the floor immediately below F's floor.\n• A lives on the same floor as G, and C lives directly below A.\n• E does not live in Flat Q.\n• The one who works in J&K Bank lives directly above the one who works in PNB.\n• The one who works in SBI lives on the same floor as the one who works in J&K Bank.\n• C works in BOB, and the one who works in IOB lives on floor 1.\n• The one who works in Canara Bank lives in Flat Q.",
+          "prompt": "Who lives directly below D?",
+          "options": [
+            "F",
+            "G",
+            "E",
+            "B",
+            "A"
+          ],
+          "answer": "D",
+          "explanation": "Floor 4: D (UCO), vacant. Floor 3: B (J&K), F (SBI). Floor 2: G (PNB), A (Canara). Floor 1: E (IOB), C (BOB) — Flat P listed first. D is in Flat P of floor 4; directly below is Flat P of floor 3 — B.",
+          "steps": [
+            "D lives directly above B (given).",
+            "So the person directly below D is B (Flat P, floor 3)."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved building",
+            "headers": [
+              "Floor",
+              "Flat P (west)",
+              "Flat Q (east)"
+            ],
+            "rows": [
+              [
+                "4",
+                "D – UCO Bank",
+                "Vacant"
+              ],
+              [
+                "3",
+                "B – J&K Bank",
+                "F – SBI"
+              ],
+              [
+                "2",
+                "G – PNB",
+                "A – Canara Bank"
+              ],
+              [
+                "1",
+                "E – IOB",
+                "C – BOB"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-03",
+          "passage": "A building has four floors — floor 1 at the bottom and floor 4 at the top. Each floor has two flats: Flat P on the west side and Flat Q on the east side. Flat P of a floor is directly above Flat P of the floor below it, and the same is true for Flat Q. Seven persons — A, B, C, D, E, F and G — live in seven of these eight flats, one in each; one flat is vacant. Each person works in a different bank among SBI, PNB, BOB, Canara Bank, IOB, UCO Bank and J&K Bank.\n• The vacant flat is a Flat Q on an even-numbered floor.\n• D lives directly above B.\n• F lives on the same floor as B.\n• G lives in Flat P, on the floor immediately below F's floor.\n• A lives on the same floor as G, and C lives directly below A.\n• E does not live in Flat Q.\n• The one who works in J&K Bank lives directly above the one who works in PNB.\n• The one who works in SBI lives on the same floor as the one who works in J&K Bank.\n• C works in BOB, and the one who works in IOB lives on floor 1.\n• The one who works in Canara Bank lives in Flat Q.",
+          "prompt": "In which bank does the person who lives on the same floor as G work?",
+          "options": [
+            "Canara Bank",
+            "SBI",
+            "BOB",
+            "PNB",
+            "J&K Bank"
+          ],
+          "answer": "A",
+          "explanation": "Floor 4: D (UCO), vacant. Floor 3: B (J&K), F (SBI). Floor 2: G (PNB), A (Canara). Floor 1: E (IOB), C (BOB) — Flat P listed first. A lives with G on floor 2 and works in Canara Bank.",
+          "steps": [
+            "G's floor = 2, and A is the other person on floor 2.",
+            "A lives in Flat Q and is the only Flat Q person left for Canara Bank.",
+            "Answer: Canara Bank."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved building",
+            "headers": [
+              "Floor",
+              "Flat P (west)",
+              "Flat Q (east)"
+            ],
+            "rows": [
+              [
+                "4",
+                "D – UCO Bank",
+                "Vacant"
+              ],
+              [
+                "3",
+                "B – J&K Bank",
+                "F – SBI"
+              ],
+              [
+                "2",
+                "G – PNB",
+                "A – Canara Bank"
+              ],
+              [
+                "1",
+                "E – IOB",
+                "C – BOB"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-04",
+          "passage": "A building has four floors — floor 1 at the bottom and floor 4 at the top. Each floor has two flats: Flat P on the west side and Flat Q on the east side. Flat P of a floor is directly above Flat P of the floor below it, and the same is true for Flat Q. Seven persons — A, B, C, D, E, F and G — live in seven of these eight flats, one in each; one flat is vacant. Each person works in a different bank among SBI, PNB, BOB, Canara Bank, IOB, UCO Bank and J&K Bank.\n• The vacant flat is a Flat Q on an even-numbered floor.\n• D lives directly above B.\n• F lives on the same floor as B.\n• G lives in Flat P, on the floor immediately below F's floor.\n• A lives on the same floor as G, and C lives directly below A.\n• E does not live in Flat Q.\n• The one who works in J&K Bank lives directly above the one who works in PNB.\n• The one who works in SBI lives on the same floor as the one who works in J&K Bank.\n• C works in BOB, and the one who works in IOB lives on floor 1.\n• The one who works in Canara Bank lives in Flat Q.",
+          "prompt": "Which of the following combinations is correct?",
+          "options": [
+            "Flat Q, floor 3 – F – J&K Bank",
+            "Flat P, floor 2 – A – PNB",
+            "Flat P, floor 1 – E – IOB",
+            "Flat Q, floor 1 – C – Canara Bank",
+            "Flat P, floor 4 – D – SBI"
+          ],
+          "answer": "C",
+          "explanation": "Floor 4: D (UCO), vacant. Floor 3: B (J&K), F (SBI). Floor 2: G (PNB), A (Canara). Floor 1: E (IOB), C (BOB) — Flat P listed first. Only 'Flat P, floor 1 – E – IOB' matches the table.",
+          "steps": [
+            "F is in Flat Q of floor 3 but works in SBI, not J&K Bank.",
+            "Flat P of floor 2 is G, not A; C works in BOB; D works in UCO Bank.",
+            "E in Flat P of floor 1 works in IOB ✓."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved building",
+            "headers": [
+              "Floor",
+              "Flat P (west)",
+              "Flat Q (east)"
+            ],
+            "rows": [
+              [
+                "4",
+                "D – UCO Bank",
+                "Vacant"
+              ],
+              [
+                "3",
+                "B – J&K Bank",
+                "F – SBI"
+              ],
+              [
+                "2",
+                "G – PNB",
+                "A – Canara Bank"
+              ],
+              [
+                "1",
+                "E – IOB",
+                "C – BOB"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-05",
+          "passage": "A building has four floors — floor 1 at the bottom and floor 4 at the top. Each floor has two flats: Flat P on the west side and Flat Q on the east side. Flat P of a floor is directly above Flat P of the floor below it, and the same is true for Flat Q. Seven persons — A, B, C, D, E, F and G — live in seven of these eight flats, one in each; one flat is vacant. Each person works in a different bank among SBI, PNB, BOB, Canara Bank, IOB, UCO Bank and J&K Bank.\n• The vacant flat is a Flat Q on an even-numbered floor.\n• D lives directly above B.\n• F lives on the same floor as B.\n• G lives in Flat P, on the floor immediately below F's floor.\n• A lives on the same floor as G, and C lives directly below A.\n• E does not live in Flat Q.\n• The one who works in J&K Bank lives directly above the one who works in PNB.\n• The one who works in SBI lives on the same floor as the one who works in J&K Bank.\n• C works in BOB, and the one who works in IOB lives on floor 1.\n• The one who works in Canara Bank lives in Flat Q.",
+          "prompt": "How many persons live on the floors above the floor of the person who works in PNB?",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "Five",
+            "One"
+          ],
+          "answer": "B",
+          "explanation": "Floor 4: D (UCO), vacant. Floor 3: B (J&K), F (SBI). Floor 2: G (PNB), A (Canara). Floor 1: E (IOB), C (BOB) — Flat P listed first. PNB is G on floor 2. Floor 3 has B and F, floor 4 has only D (the other flat is vacant) → 3 persons.",
+          "steps": [
+            "PNB = G, floor 2.",
+            "Floor 3: B, F (2 persons). Floor 4: D + vacant flat (1 person).",
+            "Total above = 3. Do not count the vacant flat."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved building",
+            "headers": [
+              "Floor",
+              "Flat P (west)",
+              "Flat Q (east)"
+            ],
+            "rows": [
+              [
+                "4",
+                "D – UCO Bank",
+                "Vacant"
+              ],
+              [
+                "3",
+                "B – J&K Bank",
+                "F – SBI"
+              ],
+              [
+                "2",
+                "G – PNB",
+                "A – Canara Bank"
+              ],
+              [
+                "1",
+                "E – IOB",
+                "C – BOB"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-06",
+          "passage": "Seven boxes — P, Q, R, S, T, U and V — are kept one above another in a single stack. The bottom position is numbered 1 and the top position is numbered 7. Each box has a different weight among 12 kg, 15 kg, 18 kg, 20 kg, 24 kg, 30 kg and 36 kg.\n• Three boxes are kept between Q and R.\n• The box weighing 36 kg is kept immediately below R.\n• P is kept immediately below T, and V is kept immediately above Q.\n• Two boxes are kept between U and P, and U is kept below Q.\n• P weighs exactly twice as much as V.\n• S is the only box whose weight is not a multiple of 3, and it is kept below U.\n• The total weight of Q and U is 48 kg.\n• R is lighter than T.\n• The box weighing 30 kg is kept at an odd-numbered position.",
+          "prompt": "Which box is kept at the top of the stack?",
+          "options": [
+            "R",
+            "T",
+            "P",
+            "Q",
+            "U"
+          ],
+          "answer": "A",
+          "explanation": "Stack from top: 7 R (15 kg), 6 T (36 kg), 5 P (24 kg), 4 V (12 kg), 3 Q (30 kg), 2 U (18 kg), 1 S (20 kg). R is at position 7.",
+          "steps": [
+            "S is the only weight not a multiple of 3 → S = 20 kg. S is below U, and U is below Q.",
+            "U is below Q and S is below U → Q is at position 3 or higher. V is just above Q, R is four places from Q, and the 36 kg box is just below R → (Q 3, R 7) or (Q 6, R 2).",
+            "Q = 6, R = 2 fails: the T–P pair, U (three places from P) and S (below U) cannot all fit. So Q = 3, R = 7, V = 4 and the 36 kg box is at 6.",
+            "T just above P and two boxes between U and P → P = 5, T = 6, U = 2, S = 1.",
+            "T is at 6 → T = 36 kg. Q + U = 48 from 12, 15, 18, 24, 30 → 18 + 30. 30 kg at an odd position → Q (3) = 30, U (2) = 18.",
+            "Left: 12, 15, 24 for P, V, R. P = 2 × V → P = 24, V = 12, R = 15 (R lighter than T ✓)."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top to bottom)",
+            "headers": [
+              "Position",
+              "Box",
+              "Weight"
+            ],
+            "rows": [
+              [
+                "7",
+                "R",
+                "15 kg"
+              ],
+              [
+                "6",
+                "T",
+                "36 kg"
+              ],
+              [
+                "5",
+                "P",
+                "24 kg"
+              ],
+              [
+                "4",
+                "V",
+                "12 kg"
+              ],
+              [
+                "3",
+                "Q",
+                "30 kg"
+              ],
+              [
+                "2",
+                "U",
+                "18 kg"
+              ],
+              [
+                "1",
+                "S",
+                "20 kg"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-07",
+          "passage": "Seven boxes — P, Q, R, S, T, U and V — are kept one above another in a single stack. The bottom position is numbered 1 and the top position is numbered 7. Each box has a different weight among 12 kg, 15 kg, 18 kg, 20 kg, 24 kg, 30 kg and 36 kg.\n• Three boxes are kept between Q and R.\n• The box weighing 36 kg is kept immediately below R.\n• P is kept immediately below T, and V is kept immediately above Q.\n• Two boxes are kept between U and P, and U is kept below Q.\n• P weighs exactly twice as much as V.\n• S is the only box whose weight is not a multiple of 3, and it is kept below U.\n• The total weight of Q and U is 48 kg.\n• R is lighter than T.\n• The box weighing 30 kg is kept at an odd-numbered position.",
+          "prompt": "What is the weight of box Q?",
+          "options": [
+            "18 kg",
+            "24 kg",
+            "30 kg",
+            "36 kg",
+            "12 kg"
+          ],
+          "answer": "C",
+          "explanation": "Stack from top: 7 R (15 kg), 6 T (36 kg), 5 P (24 kg), 4 V (12 kg), 3 Q (30 kg), 2 U (18 kg), 1 S (20 kg). Q + U = 48 means 30 + 18; the 30 kg box is at an odd position, and Q is at 3 → Q = 30 kg.",
+          "steps": [
+            "Q is at position 3 and U at 2.",
+            "Q + U = 48 with T already 36 kg → 30 and 18.",
+            "30 kg is at an odd position → Q = 30 kg."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top to bottom)",
+            "headers": [
+              "Position",
+              "Box",
+              "Weight"
+            ],
+            "rows": [
+              [
+                "7",
+                "R",
+                "15 kg"
+              ],
+              [
+                "6",
+                "T",
+                "36 kg"
+              ],
+              [
+                "5",
+                "P",
+                "24 kg"
+              ],
+              [
+                "4",
+                "V",
+                "12 kg"
+              ],
+              [
+                "3",
+                "Q",
+                "30 kg"
+              ],
+              [
+                "2",
+                "U",
+                "18 kg"
+              ],
+              [
+                "1",
+                "S",
+                "20 kg"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-08",
+          "passage": "Seven boxes — P, Q, R, S, T, U and V — are kept one above another in a single stack. The bottom position is numbered 1 and the top position is numbered 7. Each box has a different weight among 12 kg, 15 kg, 18 kg, 20 kg, 24 kg, 30 kg and 36 kg.\n• Three boxes are kept between Q and R.\n• The box weighing 36 kg is kept immediately below R.\n• P is kept immediately below T, and V is kept immediately above Q.\n• Two boxes are kept between U and P, and U is kept below Q.\n• P weighs exactly twice as much as V.\n• S is the only box whose weight is not a multiple of 3, and it is kept below U.\n• The total weight of Q and U is 48 kg.\n• R is lighter than T.\n• The box weighing 30 kg is kept at an odd-numbered position.",
+          "prompt": "How many boxes are kept between the box weighing 24 kg and the box weighing 20 kg?",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "One",
+            "Five"
+          ],
+          "answer": "B",
+          "explanation": "Stack from top: 7 R (15 kg), 6 T (36 kg), 5 P (24 kg), 4 V (12 kg), 3 Q (30 kg), 2 U (18 kg), 1 S (20 kg). 24 kg is P at 5 and 20 kg is S at 1. Positions 2, 3, 4 lie between → three boxes.",
+          "steps": [
+            "24 kg = P (position 5).",
+            "20 kg = S (position 1).",
+            "Between: positions 2, 3, 4 → 3 boxes."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top to bottom)",
+            "headers": [
+              "Position",
+              "Box",
+              "Weight"
+            ],
+            "rows": [
+              [
+                "7",
+                "R",
+                "15 kg"
+              ],
+              [
+                "6",
+                "T",
+                "36 kg"
+              ],
+              [
+                "5",
+                "P",
+                "24 kg"
+              ],
+              [
+                "4",
+                "V",
+                "12 kg"
+              ],
+              [
+                "3",
+                "Q",
+                "30 kg"
+              ],
+              [
+                "2",
+                "U",
+                "18 kg"
+              ],
+              [
+                "1",
+                "S",
+                "20 kg"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-09",
+          "passage": "Seven boxes — P, Q, R, S, T, U and V — are kept one above another in a single stack. The bottom position is numbered 1 and the top position is numbered 7. Each box has a different weight among 12 kg, 15 kg, 18 kg, 20 kg, 24 kg, 30 kg and 36 kg.\n• Three boxes are kept between Q and R.\n• The box weighing 36 kg is kept immediately below R.\n• P is kept immediately below T, and V is kept immediately above Q.\n• Two boxes are kept between U and P, and U is kept below Q.\n• P weighs exactly twice as much as V.\n• S is the only box whose weight is not a multiple of 3, and it is kept below U.\n• The total weight of Q and U is 48 kg.\n• R is lighter than T.\n• The box weighing 30 kg is kept at an odd-numbered position.",
+          "prompt": "What is the total weight of all the boxes kept above V?",
+          "options": [
+            "66 kg",
+            "81 kg",
+            "60 kg",
+            "90 kg",
+            "75 kg"
+          ],
+          "answer": "E",
+          "explanation": "Stack from top: 7 R (15 kg), 6 T (36 kg), 5 P (24 kg), 4 V (12 kg), 3 Q (30 kg), 2 U (18 kg), 1 S (20 kg). Above V (position 4) are P 24 kg, T 36 kg and R 15 kg → 24 + 36 + 15 = 75 kg.",
+          "steps": [
+            "V is at position 4.",
+            "Above it: P (24), T (36), R (15).",
+            "Total = 75 kg."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top to bottom)",
+            "headers": [
+              "Position",
+              "Box",
+              "Weight"
+            ],
+            "rows": [
+              [
+                "7",
+                "R",
+                "15 kg"
+              ],
+              [
+                "6",
+                "T",
+                "36 kg"
+              ],
+              [
+                "5",
+                "P",
+                "24 kg"
+              ],
+              [
+                "4",
+                "V",
+                "12 kg"
+              ],
+              [
+                "3",
+                "Q",
+                "30 kg"
+              ],
+              [
+                "2",
+                "U",
+                "18 kg"
+              ],
+              [
+                "1",
+                "S",
+                "20 kg"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-10",
+          "passage": "Seven boxes — P, Q, R, S, T, U and V — are kept one above another in a single stack. The bottom position is numbered 1 and the top position is numbered 7. Each box has a different weight among 12 kg, 15 kg, 18 kg, 20 kg, 24 kg, 30 kg and 36 kg.\n• Three boxes are kept between Q and R.\n• The box weighing 36 kg is kept immediately below R.\n• P is kept immediately below T, and V is kept immediately above Q.\n• Two boxes are kept between U and P, and U is kept below Q.\n• P weighs exactly twice as much as V.\n• S is the only box whose weight is not a multiple of 3, and it is kept below U.\n• The total weight of Q and U is 48 kg.\n• R is lighter than T.\n• The box weighing 30 kg is kept at an odd-numbered position.",
+          "prompt": "Which of the following statements is true?",
+          "options": [
+            "T is the heaviest box and is kept at the top",
+            "V weighs 15 kg",
+            "Two boxes are kept between S and Q",
+            "The box kept immediately above U weighs 30 kg",
+            "R weighs more than P"
+          ],
+          "answer": "D",
+          "explanation": "Stack from top: 7 R (15 kg), 6 T (36 kg), 5 P (24 kg), 4 V (12 kg), 3 Q (30 kg), 2 U (18 kg), 1 S (20 kg). Immediately above U is Q, which weighs 30 kg — true. T is heaviest but at position 6, V is 12 kg, only one box (U) lies between S and Q, and R (15) is lighter than P (24).",
+          "steps": [
+            "Above U (2) is Q (3) = 30 kg ✓.",
+            "T is 36 kg but sits at 6, not 7.",
+            "V = 12 kg; S–Q have one box between; R 15 < P 24."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved stack (top to bottom)",
+            "headers": [
+              "Position",
+              "Box",
+              "Weight"
+            ],
+            "rows": [
+              [
+                "7",
+                "R",
+                "15 kg"
+              ],
+              [
+                "6",
+                "T",
+                "36 kg"
+              ],
+              [
+                "5",
+                "P",
+                "24 kg"
+              ],
+              [
+                "4",
+                "V",
+                "12 kg"
+              ],
+              [
+                "3",
+                "Q",
+                "30 kg"
+              ],
+              [
+                "2",
+                "U",
+                "18 kg"
+              ],
+              [
+                "1",
+                "S",
+                "20 kg"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-11",
+          "passage": "Seven persons — H, I, J, K, L, M and N — were born in seven different years: 1968, 1974, 1979, 1985, 1990, 1996 and 2001. Each of them is from a different city among Srinagar, Jammu, Leh, Anantnag, Baramulla, Kathua and Udhampur. Ages are calculated as on 2026 (age = 2026 − birth year).\n• The sum of the present ages of K and I is 83 years, and K is older than I.\n• M was born in a year ending with an odd digit.\n• Exactly two persons were born between M and I.\n• N is older than H.\n• L's present age is a multiple of 10, and L is from Anantnag.\n• The person from Srinagar is 5 years older than J.\n• The person from Leh was born in a leap year.\n• The person from Kathua is 22 years older than the person from Baramulla.\n• The person from Jammu is older than the person from Srinagar.",
+          "prompt": "Who is the oldest of all?",
+          "options": [
+            "N",
+            "H",
+            "K",
+            "M",
+            "I"
+          ],
+          "answer": "C",
+          "explanation": "Oldest to youngest: K 1968 (58, Leh), N 1974 (52, Jammu), H 1979 (47, Kathua), M 1985 (41, Srinagar), J 1990 (36, Udhampur), L 1996 (30, Anantnag), I 2001 (25, Baramulla). K was born in 1968.",
+          "steps": [
+            "Write ages first: 58, 52, 47, 41, 36, 30, 25. Only 30 is a multiple of 10 → L = 1996, Anantnag.",
+            "K + I = 83 with K older → (58, 25) or (47, 36).",
+            "If I = 36 (1990), M must be two places away: 1974 (even year ✗). So I = 25 (2001), K = 58 (1968), and M = 1985 (odd ✓).",
+            "Leap years in the list: 1968 and 1996. 1996 is L (Anantnag) → Leh = K.",
+            "Kathua − Baramulla = 22 → only (47, 25) is still free → Baramulla = I, Kathua = 47-year-old.",
+            "N, H, J share 52, 47, 36. If J = 47, Srinagar = 52 and nobody left is older for Jammu ✗. So J = 36, Srinagar = M (41). N older than H → N 52, H 47 (Kathua). Jammu older than Srinagar → N = Jammu, J = Udhampur."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table (oldest first)",
+            "headers": [
+              "Year",
+              "Age in 2026",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "1968",
+                "58",
+                "K",
+                "Leh"
+              ],
+              [
+                "1974",
+                "52",
+                "N",
+                "Jammu"
+              ],
+              [
+                "1979",
+                "47",
+                "H",
+                "Kathua"
+              ],
+              [
+                "1985",
+                "41",
+                "M",
+                "Srinagar"
+              ],
+              [
+                "1990",
+                "36",
+                "J",
+                "Udhampur"
+              ],
+              [
+                "1996",
+                "30",
+                "L",
+                "Anantnag"
+              ],
+              [
+                "2001",
+                "25",
+                "I",
+                "Baramulla"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-12",
+          "passage": "Seven persons — H, I, J, K, L, M and N — were born in seven different years: 1968, 1974, 1979, 1985, 1990, 1996 and 2001. Each of them is from a different city among Srinagar, Jammu, Leh, Anantnag, Baramulla, Kathua and Udhampur. Ages are calculated as on 2026 (age = 2026 − birth year).\n• The sum of the present ages of K and I is 83 years, and K is older than I.\n• M was born in a year ending with an odd digit.\n• Exactly two persons were born between M and I.\n• N is older than H.\n• L's present age is a multiple of 10, and L is from Anantnag.\n• The person from Srinagar is 5 years older than J.\n• The person from Leh was born in a leap year.\n• The person from Kathua is 22 years older than the person from Baramulla.\n• The person from Jammu is older than the person from Srinagar.",
+          "prompt": "Which city is H from?",
+          "options": [
+            "Jammu",
+            "Srinagar",
+            "Udhampur",
+            "Leh",
+            "Kathua"
+          ],
+          "answer": "E",
+          "explanation": "Oldest to youngest: K 1968 (58, Leh), N 1974 (52, Jammu), H 1979 (47, Kathua), M 1985 (41, Srinagar), J 1990 (36, Udhampur), L 1996 (30, Anantnag), I 2001 (25, Baramulla). H is 47 years old and is from Kathua.",
+          "steps": [
+            "Kathua − Baramulla = 22 → 47 and 25.",
+            "N is older than H → N = 52, H = 47.",
+            "So H is from Kathua."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table (oldest first)",
+            "headers": [
+              "Year",
+              "Age in 2026",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "1968",
+                "58",
+                "K",
+                "Leh"
+              ],
+              [
+                "1974",
+                "52",
+                "N",
+                "Jammu"
+              ],
+              [
+                "1979",
+                "47",
+                "H",
+                "Kathua"
+              ],
+              [
+                "1985",
+                "41",
+                "M",
+                "Srinagar"
+              ],
+              [
+                "1990",
+                "36",
+                "J",
+                "Udhampur"
+              ],
+              [
+                "1996",
+                "30",
+                "L",
+                "Anantnag"
+              ],
+              [
+                "2001",
+                "25",
+                "I",
+                "Baramulla"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-13",
+          "passage": "Seven persons — H, I, J, K, L, M and N — were born in seven different years: 1968, 1974, 1979, 1985, 1990, 1996 and 2001. Each of them is from a different city among Srinagar, Jammu, Leh, Anantnag, Baramulla, Kathua and Udhampur. Ages are calculated as on 2026 (age = 2026 − birth year).\n• The sum of the present ages of K and I is 83 years, and K is older than I.\n• M was born in a year ending with an odd digit.\n• Exactly two persons were born between M and I.\n• N is older than H.\n• L's present age is a multiple of 10, and L is from Anantnag.\n• The person from Srinagar is 5 years older than J.\n• The person from Leh was born in a leap year.\n• The person from Kathua is 22 years older than the person from Baramulla.\n• The person from Jammu is older than the person from Srinagar.",
+          "prompt": "What is the present age of N?",
+          "options": [
+            "47 years",
+            "52 years",
+            "58 years",
+            "41 years",
+            "36 years"
+          ],
+          "answer": "B",
+          "explanation": "Oldest to youngest: K 1968 (58, Leh), N 1974 (52, Jammu), H 1979 (47, Kathua), M 1985 (41, Srinagar), J 1990 (36, Udhampur), L 1996 (30, Anantnag), I 2001 (25, Baramulla). N was born in 1974 → 2026 − 1974 = 52 years.",
+          "steps": [
+            "N, H, J take 52, 47, 36; J = 36.",
+            "N is older than H → N = 52."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table (oldest first)",
+            "headers": [
+              "Year",
+              "Age in 2026",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "1968",
+                "58",
+                "K",
+                "Leh"
+              ],
+              [
+                "1974",
+                "52",
+                "N",
+                "Jammu"
+              ],
+              [
+                "1979",
+                "47",
+                "H",
+                "Kathua"
+              ],
+              [
+                "1985",
+                "41",
+                "M",
+                "Srinagar"
+              ],
+              [
+                "1990",
+                "36",
+                "J",
+                "Udhampur"
+              ],
+              [
+                "1996",
+                "30",
+                "L",
+                "Anantnag"
+              ],
+              [
+                "2001",
+                "25",
+                "I",
+                "Baramulla"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-14",
+          "passage": "Seven persons — H, I, J, K, L, M and N — were born in seven different years: 1968, 1974, 1979, 1985, 1990, 1996 and 2001. Each of them is from a different city among Srinagar, Jammu, Leh, Anantnag, Baramulla, Kathua and Udhampur. Ages are calculated as on 2026 (age = 2026 − birth year).\n• The sum of the present ages of K and I is 83 years, and K is older than I.\n• M was born in a year ending with an odd digit.\n• Exactly two persons were born between M and I.\n• N is older than H.\n• L's present age is a multiple of 10, and L is from Anantnag.\n• The person from Srinagar is 5 years older than J.\n• The person from Leh was born in a leap year.\n• The person from Kathua is 22 years older than the person from Baramulla.\n• The person from Jammu is older than the person from Srinagar.",
+          "prompt": "What is the difference between the ages of the person from Srinagar and the person from Baramulla?",
+          "options": [
+            "11 years",
+            "22 years",
+            "17 years",
+            "16 years",
+            "5 years"
+          ],
+          "answer": "D",
+          "explanation": "Oldest to youngest: K 1968 (58, Leh), N 1974 (52, Jammu), H 1979 (47, Kathua), M 1985 (41, Srinagar), J 1990 (36, Udhampur), L 1996 (30, Anantnag), I 2001 (25, Baramulla). Srinagar = M (41), Baramulla = I (25). 41 − 25 = 16 years.",
+          "steps": [
+            "Srinagar = M, age 41.",
+            "Baramulla = I, age 25.",
+            "Difference = 16 years."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table (oldest first)",
+            "headers": [
+              "Year",
+              "Age in 2026",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "1968",
+                "58",
+                "K",
+                "Leh"
+              ],
+              [
+                "1974",
+                "52",
+                "N",
+                "Jammu"
+              ],
+              [
+                "1979",
+                "47",
+                "H",
+                "Kathua"
+              ],
+              [
+                "1985",
+                "41",
+                "M",
+                "Srinagar"
+              ],
+              [
+                "1990",
+                "36",
+                "J",
+                "Udhampur"
+              ],
+              [
+                "1996",
+                "30",
+                "L",
+                "Anantnag"
+              ],
+              [
+                "2001",
+                "25",
+                "I",
+                "Baramulla"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "advanced-puzzles-15",
+          "passage": "Seven persons — H, I, J, K, L, M and N — were born in seven different years: 1968, 1974, 1979, 1985, 1990, 1996 and 2001. Each of them is from a different city among Srinagar, Jammu, Leh, Anantnag, Baramulla, Kathua and Udhampur. Ages are calculated as on 2026 (age = 2026 − birth year).\n• The sum of the present ages of K and I is 83 years, and K is older than I.\n• M was born in a year ending with an odd digit.\n• Exactly two persons were born between M and I.\n• N is older than H.\n• L's present age is a multiple of 10, and L is from Anantnag.\n• The person from Srinagar is 5 years older than J.\n• The person from Leh was born in a leap year.\n• The person from Kathua is 22 years older than the person from Baramulla.\n• The person from Jammu is older than the person from Srinagar.",
+          "prompt": "Four of the following five are alike in a certain way based on the arrangement and so form a group. Which one does NOT belong to that group?",
+          "options": [
+            "J – Leh",
+            "K – Jammu",
+            "N – Kathua",
+            "H – Srinagar",
+            "M – Udhampur"
+          ],
+          "answer": "A",
+          "explanation": "Oldest to youngest: K 1968 (58, Leh), N 1974 (52, Jammu), H 1979 (47, Kathua), M 1985 (41, Srinagar), J 1990 (36, Udhampur), L 1996 (30, Anantnag), I 2001 (25, Baramulla). Each pair is a person and the city of the person just younger than him/her: K→Jammu (N), N→Kathua (H), H→Srinagar (M), M→Udhampur (J). Just younger than J is L, from Anantnag — not Leh.",
+          "steps": [
+            "Pattern: person → city of the next younger person.",
+            "K–Jammu, N–Kathua, H–Srinagar, M–Udhampur fit.",
+            "J's next younger is L (Anantnag), so 'J – Leh' is odd."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved table (oldest first)",
+            "headers": [
+              "Year",
+              "Age in 2026",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "1968",
+                "58",
+                "K",
+                "Leh"
+              ],
+              [
+                "1974",
+                "52",
+                "N",
+                "Jammu"
+              ],
+              [
+                "1979",
+                "47",
+                "H",
+                "Kathua"
+              ],
+              [
+                "1985",
+                "41",
+                "M",
+                "Srinagar"
+              ],
+              [
+                "1990",
+                "36",
+                "J",
+                "Udhampur"
+              ],
+              [
+                "1996",
+                "30",
+                "L",
+                "Anantnag"
+              ],
+              [
+                "2001",
+                "25",
+                "I",
+                "Baramulla"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "advanced-seating",
+      "title": "Advanced Seating Arrangement",
+      "tagline": "Mixed facing, square tables and facing rows — fix left and right for each person, then seat the anchors.",
+      "position": 2,
+      "estimated_minutes": 50,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Mains seating questions are prelims seating with extra twists: in a circle some people face the centre and some face outside; at a square table corner people and side people face different ways; or two rows sit facing each other. Usually one set of 5 questions comes in the mains paper.",
+          "The whole topic depends on one skill: knowing which way is 'left' and 'right' for each person. Once you fix that for every type of seat, the clues work exactly like prelims seating.",
+          "Some sets do not even give the number of persons — you must find it from clues like 'M is 6th from the left and only four persons sit to the right of N'."
+        ],
+        "real_life": "Picture a wedding dinner: on a round table, the bride's family faces the stage outside the circle while others face the table. If someone says 'sit on my right', you first need to know which way that person is facing. Same with two rows of chairs facing each other in a bank's training hall — the trainee opposite you has his right on your left.",
+        "key_concepts": [
+          {
+            "title": "Circle — facing the centre",
+            "body": "Facing the centre: your left is clockwise and your right is anticlockwise.",
+            "example": "A faces centre at the top seat → the seat just clockwise of A is A's immediate left."
+          },
+          {
+            "title": "Circle — facing outside",
+            "body": "Facing outside, it flips: your left is anticlockwise and your right is clockwise. With mixed facing, decide each person's direction before using their left/right.",
+            "example": "D faces outside → D's immediate right is the next seat clockwise."
+          },
+          {
+            "title": "Square table — corners and sides",
+            "body": "Usually the 4 corner persons face the centre and the 4 side (middle) persons face outside, or the reverse. Treat the 8 seats as a circle going clockwise; corners and sides alternate.",
+            "example": "Corner faces centre → right = anticlockwise; side faces outside → right = clockwise."
+          },
+          {
+            "title": "Two parallel rows facing each other",
+            "body": "Draw both rows with seats numbered from your left. The row facing south (towards you) has its right on your left. The row facing north has its right on your right. Same seat numbers face each other.",
+            "example": "Row 1 faces south: a person at seat 3 has seat 2 on his right."
+          },
+          {
+            "title": "Unknown number of persons",
+            "body": "Find one person whose place is known from both ends. Total = position from one end + persons on the other side of that person.",
+            "example": "N is 9th from the left and 4 persons are to N's right → 13 persons."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Write an arrow for every person",
+            "trick": "Put ↓ (centre) or ↑ (outside) next to each name as soon as you know it. Never use 'left/right' of a person whose arrow is unknown — make two cases instead.",
+            "example": "H is immediately right of C: if C ↓, H is anticlockwise of C; if C ↑, H is clockwise. Test both."
+          },
+          {
+            "title": "'Same / opposite direction' clues halve the cases",
+            "trick": "Pair them up: 'E and H face the same direction', 'B and E face opposite directions'. Then a count clue ('exactly four face the centre') usually settles everything.",
+            "example": "A, G face centre; E = H; B ≠ E; four face centre → E, H face centre, B outside."
+          },
+          {
+            "title": "Opposite in a circle of 8",
+            "trick": "Opposite = 4 seats away = three persons between on both sides.",
+            "example": "A at seat 0 → opposite is seat 4."
+          },
+          {
+            "title": "Rows: 'faces' clue first",
+            "trick": "In facing rows, a 'X faces Y' clue gives you a seat in the other row instantly. Use it right after the anchor.",
+            "example": "A at Row 1 seat 3 and E faces A → E is Row 2 seat 3."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Position of a person",
+            "how_to_spot": "'Who sits second to the left of D?'",
+            "approach": "Check D's facing first, then move the right way round the table."
+          },
+          {
+            "name": "Counting between",
+            "how_to_spot": "'How many persons sit between B and F counted from the left of B?'",
+            "approach": "Walk from B in B's left direction and count names before reaching F."
+          },
+          {
+            "name": "Facing questions",
+            "how_to_spot": "'How many persons face outside?', 'Who faces H?'",
+            "approach": "Read the arrows / the opposite seat in the other row."
+          },
+          {
+            "name": "Odd pair / true statement",
+            "how_to_spot": "'Four of the following five pairs are alike…', 'Which statement is true?'",
+            "approach": "Find the relation in two pairs (e.g. 'second is immediate right of first'), test the rest. For true/false, verify each option with the correct facing."
+          }
+        ],
+        "common_mistakes": [
+          "Using the 'facing centre' rule for a person who faces outside.",
+          "In facing rows, reading the south-facing row's left/right from your own view.",
+          "Assuming facing alternates (in/out/in/out) when the question does not say so.",
+          "Counting the end persons themselves in 'how many persons sit between'."
+        ],
+        "speed_tips": [
+          "Draw the circle/rows once, big and neat, and mark arrows — most errors come from a cramped diagram.",
+          "Place persons first, directions second, unless a clue ties the two together.",
+          "If two cases survive after all position clues, the facing-count clue at the end usually decides."
+        ],
+        "remember": [
+          "Facing centre: left = clockwise. Facing outside: left = anticlockwise.",
+          "Square table = circle of 8 with corners and sides alternating.",
+          "Row facing south: its right = your left.",
+          "Opposite in 8 seats = 4 seats away.",
+          "Total persons = position from one end + persons beyond."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Six persons — P, Q, R, S, T and U — sit around a circular table, all facing outside. Q sits immediately to the right of P. R sits second to the left of P. Who sits opposite Q?",
+          "steps": [
+            "Facing outside: right = clockwise, left = anticlockwise.",
+            "Fix P at seat 0. Q is immediately right → seat 1 (clockwise). R is second to the left → 2 seats anticlockwise → seat 4.",
+            "In 6 seats, opposite = 3 seats away. Opposite of seat 1 is seat 4 → R."
+          ],
+          "answer": "R",
+          "options": [
+            "T",
+            "U",
+            "S",
+            "R",
+            "P"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "P",
+              "Q",
+              "·",
+              "·",
+              "R",
+              "·"
+            ],
+            "facing": "outside",
+            "note": "All face outside: right = clockwise."
+          }
+        },
+        {
+          "prompt": "Some persons sit in a row facing north. M sits 6th from the left end. N sits third to the right of M. Only four persons sit to the right of N. How many persons sit in the row?",
+          "steps": [
+            "Facing north, right = our right. M is 6th from the left.",
+            "N is third to the right of M → 6 + 3 = 9th from the left.",
+            "Four persons to the right of N → total = 9 + 4 = 13."
+          ],
+          "answer": "13",
+          "options": [
+            "12",
+            "14",
+            "10",
+            "15",
+            "13"
+          ],
+          "correct": "E",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Two rows of five persons face each other; Row 1 faces south and Row 2 faces north. K sits in Row 1 at the extreme left end of his own row (his own left). L faces K. Which seat does L have — our left end or our right end, seen from above with Row 1 at the top?",
+          "steps": [
+            "K faces south (towards us), so K's own left is our right.",
+            "K at his left end → our right end (seat 5).",
+            "L faces K → L is also at our right end, seat 5 of Row 2 (which is L's own right end, since L faces north)."
+          ],
+          "answer": "Our right end (seat 5)",
+          "options": [
+            "Our right end (seat 5)",
+            "Our left end (seat 1)",
+            "Middle of the row (seat 3)",
+            "Second from our right (seat 4)",
+            "Second from our left (seat 2)"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Row",
+              "Seat 1",
+              "Seat 2",
+              "Seat 3",
+              "Seat 4",
+              "Seat 5"
+            ],
+            "rows": [
+              [
+                "Row 1 ↓",
+                "·",
+                "·",
+                "·",
+                "·",
+                "K"
+              ],
+              [
+                "Row 2 ↑",
+                "·",
+                "·",
+                "·",
+                "·",
+                "L"
+              ]
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "advanced-seating-01",
+          "passage": "Eight persons — A, B, C, D, E, F, G and H — sit around a circular table. Some of them face the centre and the others face outside (away from the centre).\n• A faces the centre and sits opposite E.\n• C sits second to the left of A.\n• D sits immediately to the right of A.\n• F faces outside and is an immediate neighbour of A.\n• H sits immediately to the right of C.\n• E and H face the same direction.\n• B sits immediately to the right of G.\n• B and E face opposite directions.\n• Both the immediate neighbours of D face the direction opposite to D.\n• Exactly four persons face the centre.",
+          "prompt": "Who sits immediately to the right of H?",
+          "options": [
+            "E",
+            "F",
+            "C",
+            "B",
+            "D"
+          ],
+          "answer": "C",
+          "explanation": "Clockwise from A: A (centre), F (outside), C (outside), H (centre), E (centre), B (outside), G (centre), D (outside). H faces the centre, so H's right is anticlockwise — that seat is C.",
+          "steps": [
+            "Rule: facing the centre, your left is clockwise; facing outside, your left is anticlockwise.",
+            "Fix A at the top (facing centre). E is opposite. C is 2 seats clockwise (A's left), D is 1 seat anticlockwise (A's right), so F takes the seat between A and C.",
+            "H is immediately right of C. If C faced the centre, its right would be F's seat ✗ → C faces outside and H sits between C and E.",
+            "B and G take the two seats between E and D. D's neighbour A faces the centre → D faces outside → the seat next to D faces the centre.",
+            "If G sits next to E and B next to D: B faces centre, so E and H face outside → only A and B face centre ✗. So G sits next to D (facing centre) and B next to E.",
+            "Four must face the centre: A, G and then E and H (same direction) with B outside → exactly four ✓."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "circle",
+            "title": "Solved seating",
+            "seats": [
+              "A",
+              "F",
+              "C",
+              "H",
+              "E",
+              "B",
+              "G",
+              "D"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "center",
+              "outside"
+            ],
+            "note": "Clockwise from the top. Facing centre: left = clockwise. Facing outside: left = anticlockwise."
+          }
+        },
+        {
+          "id": "advanced-seating-02",
+          "passage": "Eight persons — A, B, C, D, E, F, G and H — sit around a circular table. Some of them face the centre and the others face outside (away from the centre).\n• A faces the centre and sits opposite E.\n• C sits second to the left of A.\n• D sits immediately to the right of A.\n• F faces outside and is an immediate neighbour of A.\n• H sits immediately to the right of C.\n• E and H face the same direction.\n• B sits immediately to the right of G.\n• B and E face opposite directions.\n• Both the immediate neighbours of D face the direction opposite to D.\n• Exactly four persons face the centre.",
+          "prompt": "Who sits second to the left of D?",
+          "options": [
+            "B",
+            "G",
+            "A",
+            "E",
+            "F"
+          ],
+          "answer": "A",
+          "explanation": "Clockwise from A: A (centre), F (outside), C (outside), H (centre), E (centre), B (outside), G (centre), D (outside). D faces outside, so D's left is anticlockwise: first G, then B.",
+          "steps": [
+            "D faces outside → left = anticlockwise.",
+            "Anticlockwise from D: G, then B.",
+            "Second to the left of D = B."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "circle",
+            "title": "Solved seating",
+            "seats": [
+              "A",
+              "F",
+              "C",
+              "H",
+              "E",
+              "B",
+              "G",
+              "D"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "center",
+              "outside"
+            ],
+            "note": "Clockwise from the top. Facing centre: left = clockwise. Facing outside: left = anticlockwise."
+          }
+        },
+        {
+          "id": "advanced-seating-03",
+          "passage": "Eight persons — A, B, C, D, E, F, G and H — sit around a circular table. Some of them face the centre and the others face outside (away from the centre).\n• A faces the centre and sits opposite E.\n• C sits second to the left of A.\n• D sits immediately to the right of A.\n• F faces outside and is an immediate neighbour of A.\n• H sits immediately to the right of C.\n• E and H face the same direction.\n• B sits immediately to the right of G.\n• B and E face opposite directions.\n• Both the immediate neighbours of D face the direction opposite to D.\n• Exactly four persons face the centre.",
+          "prompt": "How many persons sit between B and F when counted from the left of B?",
+          "options": [
+            "Two",
+            "Four",
+            "Five",
+            "One",
+            "Three"
+          ],
+          "answer": "E",
+          "explanation": "Clockwise from A: A (centre), F (outside), C (outside), H (centre), E (centre), B (outside), G (centre), D (outside). B faces outside, so its left is anticlockwise: E, H, C, then F → three persons between.",
+          "steps": [
+            "B faces outside → left = anticlockwise.",
+            "From B: E, H, C, F.",
+            "Persons between = 3."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "circle",
+            "title": "Solved seating",
+            "seats": [
+              "A",
+              "F",
+              "C",
+              "H",
+              "E",
+              "B",
+              "G",
+              "D"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "center",
+              "outside"
+            ],
+            "note": "Clockwise from the top. Facing centre: left = clockwise. Facing outside: left = anticlockwise."
+          }
+        },
+        {
+          "id": "advanced-seating-04",
+          "passage": "Eight persons — A, B, C, D, E, F, G and H — sit around a circular table. Some of them face the centre and the others face outside (away from the centre).\n• A faces the centre and sits opposite E.\n• C sits second to the left of A.\n• D sits immediately to the right of A.\n• F faces outside and is an immediate neighbour of A.\n• H sits immediately to the right of C.\n• E and H face the same direction.\n• B sits immediately to the right of G.\n• B and E face opposite directions.\n• Both the immediate neighbours of D face the direction opposite to D.\n• Exactly four persons face the centre.",
+          "prompt": "Who sits third to the right of E?",
+          "options": [
+            "C",
+            "G",
+            "A",
+            "F",
+            "D"
+          ],
+          "answer": "D",
+          "explanation": "Clockwise from A: A (centre), F (outside), C (outside), H (centre), E (centre), B (outside), G (centre), D (outside). E faces the centre, so its right is anticlockwise: H, C, F → F is third to the right.",
+          "steps": [
+            "E faces centre → right = anticlockwise.",
+            "From E: H (1st), C (2nd), F (3rd)."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "circle",
+            "title": "Solved seating",
+            "seats": [
+              "A",
+              "F",
+              "C",
+              "H",
+              "E",
+              "B",
+              "G",
+              "D"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "center",
+              "outside"
+            ],
+            "note": "Clockwise from the top. Facing centre: left = clockwise. Facing outside: left = anticlockwise."
+          }
+        },
+        {
+          "id": "advanced-seating-05",
+          "passage": "Eight persons — A, B, C, D, E, F, G and H — sit around a circular table. Some of them face the centre and the others face outside (away from the centre).\n• A faces the centre and sits opposite E.\n• C sits second to the left of A.\n• D sits immediately to the right of A.\n• F faces outside and is an immediate neighbour of A.\n• H sits immediately to the right of C.\n• E and H face the same direction.\n• B sits immediately to the right of G.\n• B and E face opposite directions.\n• Both the immediate neighbours of D face the direction opposite to D.\n• Exactly four persons face the centre.",
+          "prompt": "Which of the following statements is true?",
+          "options": [
+            "F and C face opposite directions",
+            "G faces the centre and sits immediately to the left of D",
+            "H sits second to the right of A",
+            "B sits immediately to the right of E",
+            "D faces the centre"
+          ],
+          "answer": "B",
+          "explanation": "Clockwise from A: A (centre), F (outside), C (outside), H (centre), E (centre), B (outside), G (centre), D (outside). G faces the centre, and D faces outside, so D's immediate left (anticlockwise) is G — true. F and C both face outside; second to the right of A is G; E's right is H; D faces outside.",
+          "steps": [
+            "G faces centre ✓; D faces outside so D's left (anticlockwise) neighbour is G ✓.",
+            "F and C both face outside → same direction ✗.",
+            "A's right (anticlockwise): D, G → second right is G, not H ✗. E's right is H, not B ✗."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "circle",
+            "title": "Solved seating",
+            "seats": [
+              "A",
+              "F",
+              "C",
+              "H",
+              "E",
+              "B",
+              "G",
+              "D"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "center",
+              "outside"
+            ],
+            "note": "Clockwise from the top. Facing centre: left = clockwise. Facing outside: left = anticlockwise."
+          }
+        },
+        {
+          "id": "advanced-seating-06",
+          "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• P sits at one of the corners.\n• U sits opposite P.\n• Q sits immediately to the left of U.\n• T sits immediately to the left of P.\n• R sits at a corner and sits immediately to the left of W.\n• S faces the centre but is not an immediate neighbour of P.\n• V faces outside and is an immediate neighbour of both S and P.",
+          "prompt": "Who sits immediately to the right of R?",
+          "options": [
+            "W",
+            "P",
+            "T",
+            "U",
+            "V"
+          ],
+          "answer": "C",
+          "explanation": "Clockwise from P: P (corner), T (side), R (corner), W (side), U (corner), Q (side), S (corner), V (side). R is at a corner facing the centre, so R's right is anticlockwise — T.",
+          "steps": [
+            "Corners face the centre (left = clockwise); side persons face outside (left = anticlockwise).",
+            "Put P at the top-left corner. U sits opposite P → bottom-right corner.",
+            "T is immediately left of P → the next seat clockwise from P (top side). Q is immediately left of U → the next seat clockwise from U (bottom side).",
+            "S is a corner (faces centre). V faces outside and touches both S and P → V is the left side seat, so S is the bottom-left corner.",
+            "R takes the last corner (top-right). R faces the centre, so W (on R's left) is the next seat clockwise → right side."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Top view of the square table",
+            "headers": [
+              "Left",
+              "Middle",
+              "Right"
+            ],
+            "rows": [
+              [
+                "P (corner, faces in)",
+                "T (side, faces out)",
+                "R (corner, faces in)"
+              ],
+              [
+                "V (side, faces out)",
+                "TABLE",
+                "W (side, faces out)"
+              ],
+              [
+                "S (corner, faces in)",
+                "Q (side, faces out)",
+                "U (corner, faces in)"
+              ]
+            ],
+            "note": "Clockwise from the top-left corner: P, T, R, W, U, Q, S, V."
+          }
+        },
+        {
+          "id": "advanced-seating-07",
+          "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• P sits at one of the corners.\n• U sits opposite P.\n• Q sits immediately to the left of U.\n• T sits immediately to the left of P.\n• R sits at a corner and sits immediately to the left of W.\n• S faces the centre but is not an immediate neighbour of P.\n• V faces outside and is an immediate neighbour of both S and P.",
+          "prompt": "Who sits second to the left of Q?",
+          "options": [
+            "U",
+            "S",
+            "R",
+            "W",
+            "V"
+          ],
+          "answer": "D",
+          "explanation": "Clockwise from P: P (corner), T (side), R (corner), W (side), U (corner), Q (side), S (corner), V (side). Q sits at a side and faces outside, so Q's left is anticlockwise: U, then W.",
+          "steps": [
+            "Q faces outside → left = anticlockwise.",
+            "From Q: U (1st), W (2nd)."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Top view of the square table",
+            "headers": [
+              "Left",
+              "Middle",
+              "Right"
+            ],
+            "rows": [
+              [
+                "P (corner, faces in)",
+                "T (side, faces out)",
+                "R (corner, faces in)"
+              ],
+              [
+                "V (side, faces out)",
+                "TABLE",
+                "W (side, faces out)"
+              ],
+              [
+                "S (corner, faces in)",
+                "Q (side, faces out)",
+                "U (corner, faces in)"
+              ]
+            ],
+            "note": "Clockwise from the top-left corner: P, T, R, W, U, Q, S, V."
+          }
+        },
+        {
+          "id": "advanced-seating-08",
+          "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• P sits at one of the corners.\n• U sits opposite P.\n• Q sits immediately to the left of U.\n• T sits immediately to the left of P.\n• R sits at a corner and sits immediately to the left of W.\n• S faces the centre but is not an immediate neighbour of P.\n• V faces outside and is an immediate neighbour of both S and P.",
+          "prompt": "Which of the following groups sits at the middle of the four sides?",
+          "options": [
+            "T, R, Q, V",
+            "P, W, U, S",
+            "T, W, S, V",
+            "R, W, Q, V",
+            "T, W, Q, V"
+          ],
+          "answer": "E",
+          "explanation": "Clockwise from P: P (corner), T (side), R (corner), W (side), U (corner), Q (side), S (corner), V (side). The side (outside-facing) seats are taken by T, W, Q and V.",
+          "steps": [
+            "Corners: P, R, U, S.",
+            "Sides: T, W, Q, V."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Top view of the square table",
+            "headers": [
+              "Left",
+              "Middle",
+              "Right"
+            ],
+            "rows": [
+              [
+                "P (corner, faces in)",
+                "T (side, faces out)",
+                "R (corner, faces in)"
+              ],
+              [
+                "V (side, faces out)",
+                "TABLE",
+                "W (side, faces out)"
+              ],
+              [
+                "S (corner, faces in)",
+                "Q (side, faces out)",
+                "U (corner, faces in)"
+              ]
+            ],
+            "note": "Clockwise from the top-left corner: P, T, R, W, U, Q, S, V."
+          }
+        },
+        {
+          "id": "advanced-seating-09",
+          "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• P sits at one of the corners.\n• U sits opposite P.\n• Q sits immediately to the left of U.\n• T sits immediately to the left of P.\n• R sits at a corner and sits immediately to the left of W.\n• S faces the centre but is not an immediate neighbour of P.\n• V faces outside and is an immediate neighbour of both S and P.",
+          "prompt": "How many persons sit between S and T when counted from the right of S?",
+          "options": [
+            "Two",
+            "Four",
+            "Three",
+            "Five",
+            "One"
+          ],
+          "answer": "B",
+          "explanation": "Clockwise from P: P (corner), T (side), R (corner), W (side), U (corner), Q (side), S (corner), V (side). S faces the centre, so S's right is anticlockwise: Q, U, W, R, then T → four persons between.",
+          "steps": [
+            "S is a corner → right = anticlockwise.",
+            "From S: Q, U, W, R, T.",
+            "Between S and T: 4 persons."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Top view of the square table",
+            "headers": [
+              "Left",
+              "Middle",
+              "Right"
+            ],
+            "rows": [
+              [
+                "P (corner, faces in)",
+                "T (side, faces out)",
+                "R (corner, faces in)"
+              ],
+              [
+                "V (side, faces out)",
+                "TABLE",
+                "W (side, faces out)"
+              ],
+              [
+                "S (corner, faces in)",
+                "Q (side, faces out)",
+                "U (corner, faces in)"
+              ]
+            ],
+            "note": "Clockwise from the top-left corner: P, T, R, W, U, Q, S, V."
+          }
+        },
+        {
+          "id": "advanced-seating-10",
+          "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• P sits at one of the corners.\n• U sits opposite P.\n• Q sits immediately to the left of U.\n• T sits immediately to the left of P.\n• R sits at a corner and sits immediately to the left of W.\n• S faces the centre but is not an immediate neighbour of P.\n• V faces outside and is an immediate neighbour of both S and P.",
+          "prompt": "Four of the following five pairs are alike in a certain way based on the seating and so form a group. Which pair does NOT belong to that group?",
+          "options": [
+            "S – V",
+            "P – V",
+            "T – R",
+            "Q – S",
+            "R – T"
+          ],
+          "answer": "A",
+          "explanation": "Clockwise from P: P (corner), T (side), R (corner), W (side), U (corner), Q (side), S (corner), V (side). In each pair the second person sits immediately to the right of the first (corners' right is anticlockwise, sides' right is clockwise). S's right is Q, not V.",
+          "steps": [
+            "P (corner) → right = V ✓; T (side) → right = R ✓.",
+            "Q (side) → right = S ✓; R (corner) → right = T ✓.",
+            "S (corner) → right = Q, so 'S – V' is the odd pair."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Top view of the square table",
+            "headers": [
+              "Left",
+              "Middle",
+              "Right"
+            ],
+            "rows": [
+              [
+                "P (corner, faces in)",
+                "T (side, faces out)",
+                "R (corner, faces in)"
+              ],
+              [
+                "V (side, faces out)",
+                "TABLE",
+                "W (side, faces out)"
+              ],
+              [
+                "S (corner, faces in)",
+                "Q (side, faces out)",
+                "U (corner, faces in)"
+              ]
+            ],
+            "note": "Clockwise from the top-left corner: P, T, R, W, U, Q, S, V."
+          }
+        },
+        {
+          "id": "advanced-seating-11",
+          "passage": "Ten persons — A, B, C, D, E, F, G, H, I and J — sit in two parallel rows of five persons each. All persons in Row 1 face south and all persons in Row 2 face north, so each person in one row faces exactly one person in the other row.\n• A sits in the middle of Row 1.\n• J sits second to the left of A, and I faces J.\n• H sits immediately to the right of A.\n• E faces A, and G sits immediately to the left of E.\n• Only one person sits between G and B, and both of them sit in the same row.\n• F faces B.\n• C and D face each other, and C sits in Row 2.",
+          "prompt": "Who faces H?",
+          "options": [
+            "E",
+            "C",
+            "B",
+            "G",
+            "I"
+          ],
+          "answer": "D",
+          "explanation": "Row 1 (facing south), seats 1–5 from our left: D, H, A, F, J. Row 2 (facing north): C, G, E, B, I. Same seat numbers face each other. H is at Row 1 seat 2, facing G at Row 2 seat 2.",
+          "steps": [
+            "Draw both rows with seats 1–5 from our left. Row 1 faces south (down), so a Row 1 person's right is our left. Row 2 faces north, so its right is our right.",
+            "A is at Row 1 seat 3. H immediately right of A → seat 2. J second to the left of A → seat 5. I faces J → Row 2 seat 5.",
+            "E faces A → Row 2 seat 3. G immediately left of E (Row 2 left = our left) → Row 2 seat 2.",
+            "G and B in the same row with one person between → B at Row 2 seat 4. F faces B → Row 1 seat 4.",
+            "Seat 1 of both rows is left for C and D, who face each other. C is in Row 2 → C Row 2 seat 1, D Row 1 seat 1."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved rows (seats numbered from our left, seen from above)",
+            "headers": [
+              "Row",
+              "Seat 1",
+              "Seat 2",
+              "Seat 3",
+              "Seat 4",
+              "Seat 5"
+            ],
+            "rows": [
+              [
+                "Row 1 (faces south ↓)",
+                "D",
+                "H",
+                "A",
+                "F",
+                "J"
+              ],
+              [
+                "Row 2 (faces north ↑)",
+                "C",
+                "G",
+                "E",
+                "B",
+                "I"
+              ]
+            ],
+            "note": "Row 1 person's right = our left. Row 2 person's right = our right."
+          }
+        },
+        {
+          "id": "advanced-seating-12",
+          "passage": "Ten persons — A, B, C, D, E, F, G, H, I and J — sit in two parallel rows of five persons each. All persons in Row 1 face south and all persons in Row 2 face north, so each person in one row faces exactly one person in the other row.\n• A sits in the middle of Row 1.\n• J sits second to the left of A, and I faces J.\n• H sits immediately to the right of A.\n• E faces A, and G sits immediately to the left of E.\n• Only one person sits between G and B, and both of them sit in the same row.\n• F faces B.\n• C and D face each other, and C sits in Row 2.",
+          "prompt": "Who sits second to the left of B?",
+          "options": [
+            "E",
+            "G",
+            "I",
+            "C",
+            "F"
+          ],
+          "answer": "B",
+          "explanation": "Row 1 (facing south), seats 1–5 from our left: D, H, A, F, J. Row 2 (facing north): C, G, E, B, I. Same seat numbers face each other. B faces north, so B's left is our left: E (seat 3), then G (seat 2).",
+          "steps": [
+            "B is at Row 2 seat 4, facing north.",
+            "B's left = our left: seat 3 (E), seat 2 (G).",
+            "Second to the left of B = G."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved rows (seats numbered from our left, seen from above)",
+            "headers": [
+              "Row",
+              "Seat 1",
+              "Seat 2",
+              "Seat 3",
+              "Seat 4",
+              "Seat 5"
+            ],
+            "rows": [
+              [
+                "Row 1 (faces south ↓)",
+                "D",
+                "H",
+                "A",
+                "F",
+                "J"
+              ],
+              [
+                "Row 2 (faces north ↑)",
+                "C",
+                "G",
+                "E",
+                "B",
+                "I"
+              ]
+            ],
+            "note": "Row 1 person's right = our left. Row 2 person's right = our right."
+          }
+        },
+        {
+          "id": "advanced-seating-13",
+          "passage": "Ten persons — A, B, C, D, E, F, G, H, I and J — sit in two parallel rows of five persons each. All persons in Row 1 face south and all persons in Row 2 face north, so each person in one row faces exactly one person in the other row.\n• A sits in the middle of Row 1.\n• J sits second to the left of A, and I faces J.\n• H sits immediately to the right of A.\n• E faces A, and G sits immediately to the left of E.\n• Only one person sits between G and B, and both of them sit in the same row.\n• F faces B.\n• C and D face each other, and C sits in Row 2.",
+          "prompt": "Who sit at the two ends of Row 1?",
+          "options": [
+            "D and F",
+            "H and J",
+            "D and J",
+            "C and I",
+            "A and J"
+          ],
+          "answer": "C",
+          "explanation": "Row 1 (facing south), seats 1–5 from our left: D, H, A, F, J. Row 2 (facing north): C, G, E, B, I. Same seat numbers face each other. Row 1 seat 1 is D and seat 5 is J.",
+          "steps": [
+            "J is second to the left of A (seat 5).",
+            "D faces C at seat 1.",
+            "Ends of Row 1: D and J."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved rows (seats numbered from our left, seen from above)",
+            "headers": [
+              "Row",
+              "Seat 1",
+              "Seat 2",
+              "Seat 3",
+              "Seat 4",
+              "Seat 5"
+            ],
+            "rows": [
+              [
+                "Row 1 (faces south ↓)",
+                "D",
+                "H",
+                "A",
+                "F",
+                "J"
+              ],
+              [
+                "Row 2 (faces north ↑)",
+                "C",
+                "G",
+                "E",
+                "B",
+                "I"
+              ]
+            ],
+            "note": "Row 1 person's right = our left. Row 2 person's right = our right."
+          }
+        },
+        {
+          "id": "advanced-seating-14",
+          "passage": "Ten persons — A, B, C, D, E, F, G, H, I and J — sit in two parallel rows of five persons each. All persons in Row 1 face south and all persons in Row 2 face north, so each person in one row faces exactly one person in the other row.\n• A sits in the middle of Row 1.\n• J sits second to the left of A, and I faces J.\n• H sits immediately to the right of A.\n• E faces A, and G sits immediately to the left of E.\n• Only one person sits between G and B, and both of them sit in the same row.\n• F faces B.\n• C and D face each other, and C sits in Row 2.",
+          "prompt": "Who faces the person who sits immediately to the left of H?",
+          "options": [
+            "G",
+            "B",
+            "C",
+            "A",
+            "E"
+          ],
+          "answer": "E",
+          "explanation": "Row 1 (facing south), seats 1–5 from our left: D, H, A, F, J. Row 2 (facing north): C, G, E, B, I. Same seat numbers face each other. H faces south, so H's left is our right: seat 3 = A. A faces E.",
+          "steps": [
+            "H faces south → H's left = our right.",
+            "Immediately left of H = A (seat 3).",
+            "A faces E."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved rows (seats numbered from our left, seen from above)",
+            "headers": [
+              "Row",
+              "Seat 1",
+              "Seat 2",
+              "Seat 3",
+              "Seat 4",
+              "Seat 5"
+            ],
+            "rows": [
+              [
+                "Row 1 (faces south ↓)",
+                "D",
+                "H",
+                "A",
+                "F",
+                "J"
+              ],
+              [
+                "Row 2 (faces north ↑)",
+                "C",
+                "G",
+                "E",
+                "B",
+                "I"
+              ]
+            ],
+            "note": "Row 1 person's right = our left. Row 2 person's right = our right."
+          }
+        },
+        {
+          "id": "advanced-seating-15",
+          "passage": "Ten persons — A, B, C, D, E, F, G, H, I and J — sit in two parallel rows of five persons each. All persons in Row 1 face south and all persons in Row 2 face north, so each person in one row faces exactly one person in the other row.\n• A sits in the middle of Row 1.\n• J sits second to the left of A, and I faces J.\n• H sits immediately to the right of A.\n• E faces A, and G sits immediately to the left of E.\n• Only one person sits between G and B, and both of them sit in the same row.\n• F faces B.\n• C and D face each other, and C sits in Row 2.",
+          "prompt": "Which of the following statements is true?",
+          "options": [
+            "F sits immediately to the left of A",
+            "I sits immediately to the right of E",
+            "C faces H",
+            "B sits at an extreme end of Row 2",
+            "J sits immediately to the right of F"
+          ],
+          "answer": "A",
+          "explanation": "Row 1 (facing south), seats 1–5 from our left: D, H, A, F, J. Row 2 (facing north): C, G, E, B, I. Same seat numbers face each other. A faces south, so A's left is our right — seat 4, which is F. True. E's immediate right is B (not I), C faces D, B is at seat 4 (not an end), and F's right (our left) is A, not J.",
+          "steps": [
+            "A faces south → A's left = our right → seat 4 = F ✓.",
+            "E faces north → right = our right → B, not I ✗.",
+            "C faces D; B is at seat 4; F's right is A ✗."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Solved rows (seats numbered from our left, seen from above)",
+            "headers": [
+              "Row",
+              "Seat 1",
+              "Seat 2",
+              "Seat 3",
+              "Seat 4",
+              "Seat 5"
+            ],
+            "rows": [
+              [
+                "Row 1 (faces south ↓)",
+                "D",
+                "H",
+                "A",
+                "F",
+                "J"
+              ],
+              [
+                "Row 2 (faces north ↑)",
+                "C",
+                "G",
+                "E",
+                "B",
+                "I"
+              ]
+            ],
+            "note": "Row 1 person's right = our left. Row 2 person's right = our right."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "input-output",
+      "title": "Machine Input-Output",
+      "tagline": "Find the one rule the machine follows from the example, then run it on the new input step by step.",
+      "position": 3,
+      "estimated_minutes": 40,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "In an input-output question, a 'machine' takes a line of words and/or numbers and rearranges it in steps. You are shown one example — the input and every step — and then given a new input. You must apply the same rule to the new input and answer 5 questions about its steps.",
+          "In mains this topic usually gives one full set of 5 questions. It looks long, but once the rule is clear, each question takes under a minute because you only need to write the steps once.",
+          "Common rules: words arranged in dictionary order (or reverse) from one end; numbers arranged smallest-to-largest; a word and a number placed in each step from opposite ends; words by number of letters. Harder versions also change numbers (add 1, swap digits) while moving them."
+        ],
+        "real_life": "Think of a bank clerk arranging a pile of cheques: in each round she pulls out the smallest amount and puts it at the left of the desk, and the largest at the right. Everything else stays in the pile in the same order. After a few rounds the desk is fully sorted — that is exactly a machine input-output.",
+        "key_concepts": [
+          {
+            "title": "Find the rule from Step I",
+            "body": "Compare the input and Step I. Which element moved, and where? Then check Step II to confirm (the next element in the same order should move to the next place).",
+            "example": "Input: castle bridge market yield… Step I: yield castle… → 'yield' (last in dictionary) moved to the left end."
+          },
+          {
+            "title": "Others keep their order",
+            "body": "When an element moves, all the unmoved elements keep their old relative order. Never re-sort the rest yourself.",
+            "example": "37 82 14 65 → moving 14 to the left gives 14 37 82 65, not 14 37 65 82."
+          },
+          {
+            "title": "One or two elements per step",
+            "body": "Some machines fix one element per step, others fix two (one at each end). Number of steps ≈ total elements ÷ elements fixed per step; the last element may fall into place by itself.",
+            "example": "8 numbers, 2 fixed per step → 4 steps."
+          },
+          {
+            "title": "Mixed words and numbers",
+            "body": "Often words follow one rule and numbers another (e.g. largest number to the left, first word in dictionary to the right). Track the two groups separately.",
+            "example": "rain 52 desk 19 … → Step I: 74 at the left, apex at the right end."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Write the final step first",
+            "trick": "If you know the rule, you can write the last step directly (it is just the sorted order). Questions about the last step become instant.",
+            "example": "Numbers largest-first on the left, words with 'apex' at the right end → 74 61 52 36 19 tone rain mild desk apex."
+          },
+          {
+            "title": "Count the 'fixed block'",
+            "trick": "In Step N, the first N (or N at each end) elements are already arranged. To identify which step a line is, count how many elements are in their final place.",
+            "example": "14 23 37 _ _ 65 82 91 → three at each end → Step III."
+          },
+          {
+            "title": "Number the positions",
+            "trick": "For 'fifth from the left' or 'third to the right of X', write small numbers under the step line on rough paper.",
+            "example": "74 61 rain 52 19 … → 5th from left = 19."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Element at a position",
+            "how_to_spot": "'Which element is fifth from the left in Step II?'",
+            "approach": "Write that step and count carefully."
+          },
+          {
+            "name": "Which step is this?",
+            "how_to_spot": "A full line is given and you must name its step.",
+            "approach": "Count the elements already in their final place at each end."
+          },
+          {
+            "name": "Number of steps / last step",
+            "how_to_spot": "'How many steps are needed?', 'Which is the last step?'",
+            "approach": "Use elements ÷ per step, and remember an element already in place may end the process early."
+          },
+          {
+            "name": "Arithmetic on a step",
+            "how_to_spot": "'Sum of the 3rd from left and 2nd from right in Step II'",
+            "approach": "Write the step, pick the two numbers, add/subtract."
+          }
+        ],
+        "common_mistakes": [
+          "Re-sorting the unmoved elements instead of keeping their input order.",
+          "Mixing up 'left end' placement with 'after the already arranged words'.",
+          "Forgetting that dictionary order compares letter by letter (bridge < castle < market).",
+          "Counting one extra step when the last element is already in place."
+        ],
+        "speed_tips": [
+          "Spend the first minute only on finding and confirming the rule from the example.",
+          "Write every step of the new input once, one below the other; then answer all 5 questions from that sheet."
+        ],
+        "remember": [
+          "Rule from Step I, confirm with Step II.",
+          "Unmoved elements keep their order.",
+          "Step N = N elements fixed at each active end.",
+          "The last element often falls into place by itself."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Machine rule: in each step the smallest remaining number moves to the left, just after the numbers already arranged. Input: 45 12 78 33 60. What is Step II?",
+          "steps": [
+            "Step I: 12 moves to the left end → 12 45 78 33 60.",
+            "Step II: next smallest is 33 → it moves just after 12 → 12 33 45 78 60."
+          ],
+          "answer": "12 33 45 78 60",
+          "options": [
+            "12 45 33 78 60",
+            "12 33 45 78 60",
+            "12 33 45 60 78",
+            "12 33 78 45 60",
+            "33 12 45 78 60"
+          ],
+          "correct": "B",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Machine rule: in each step the word that comes first in dictionary order moves to the left (after words already arranged). Input: pen kite apple nest drum. How many steps are needed?",
+          "steps": [
+            "Step I: apple → apple pen kite nest drum.",
+            "Step II: drum → apple drum pen kite nest. Step III: kite → apple drum kite pen nest.",
+            "Step IV: nest → apple drum kite nest pen. 'pen' is now in place → 4 steps."
+          ],
+          "answer": "4 steps",
+          "options": [
+            "5 steps",
+            "3 steps",
+            "4 steps",
+            "6 steps",
+            "2 steps"
+          ],
+          "correct": "C",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Machine rule: in each step the largest remaining number goes to the left and the smallest remaining number goes to the right end (before numbers already placed there). Input: 25 81 46 13 67 39. What is Step I, and which step is the last?",
+          "steps": [
+            "Step I: 81 to the left end, 13 to the right end → 81 25 46 67 39 13.",
+            "Step II: 67 to the left (after 81), 25 to the right (before 13) → 81 67 46 39 25 13.",
+            "Everything is now in order → Step II is the last step."
+          ],
+          "answer": "Step I: 81 25 46 67 39 13; last step = Step II",
+          "options": [
+            "Step I: 81 25 46 67 39 13; last step = Step III",
+            "Step I: 13 25 46 67 39 81; last step = Step II",
+            "Step I: 81 25 46 39 67 13; last step = Step II",
+            "Step I: 81 25 46 67 39 13; last step = Step II",
+            "Step I: 81 67 46 39 25 13; last step = Step I"
+          ],
+          "correct": "D",
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "input-output-01",
+          "passage": "A word arrangement machine, when given an input line of words, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: castle bridge market yield number ocean\nStep I: yield castle bridge market number ocean\nStep II: yield ocean castle bridge market number\nStep III: yield ocean number castle bridge market\nStep IV: yield ocean number market castle bridge\nStep IV is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: anchor river wealth frozen summit jolly harbour",
+          "prompt": "How many steps are needed to complete the arrangement of the given input?",
+          "options": [
+            "Six",
+            "Five",
+            "Seven",
+            "Four",
+            "Eight"
+          ],
+          "answer": "A",
+          "explanation": "Rule: in each step, the word that comes LAST in dictionary order (among the words not yet arranged) moves to the left side, just after the words already arranged. Other words keep their order. Order of words: wealth, summit, river, jolly, harbour, frozen, anchor. Moving them one by one needs 6 steps (the last word, anchor, falls into place by itself).",
+          "steps": [
+            "Rule: in each step, the word that comes LAST in dictionary order (among the words not yet arranged) moves to the left side, just after the words already arranged. Other words keep their order.",
+            "Input: anchor river wealth frozen summit jolly harbour",
+            "Step I: wealth anchor river frozen summit jolly harbour",
+            "Step II: wealth summit anchor river frozen jolly harbour",
+            "Step III: wealth summit river anchor frozen jolly harbour",
+            "Step IV: wealth summit river jolly anchor frozen harbour",
+            "Step V: wealth summit river jolly harbour anchor frozen",
+            "Step VI: wealth summit river jolly harbour frozen anchor"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "input-output-02",
+          "passage": "A word arrangement machine, when given an input line of words, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: castle bridge market yield number ocean\nStep I: yield castle bridge market number ocean\nStep II: yield ocean castle bridge market number\nStep III: yield ocean number castle bridge market\nStep IV: yield ocean number market castle bridge\nStep IV is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: anchor river wealth frozen summit jolly harbour",
+          "prompt": "Which word is third from the left end in Step II?",
+          "options": [
+            "summit",
+            "river",
+            "frozen",
+            "anchor",
+            "wealth"
+          ],
+          "answer": "D",
+          "explanation": "Rule: in each step, the word that comes LAST in dictionary order (among the words not yet arranged) moves to the left side, just after the words already arranged. Other words keep their order. Step II: wealth summit anchor river frozen jolly harbour. Third from the left is 'anchor'.",
+          "steps": [
+            "Step I: wealth anchor river frozen summit jolly harbour",
+            "Step II: wealth summit anchor river frozen jolly harbour",
+            "Third from left = anchor."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "input-output-03",
+          "passage": "A word arrangement machine, when given an input line of words, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: castle bridge market yield number ocean\nStep I: yield castle bridge market number ocean\nStep II: yield ocean castle bridge market number\nStep III: yield ocean number castle bridge market\nStep IV: yield ocean number market castle bridge\nStep IV is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: anchor river wealth frozen summit jolly harbour",
+          "prompt": "Which step is the following arrangement?\nwealth summit river jolly anchor frozen harbour",
+          "options": [
+            "Step III",
+            "Step V",
+            "Step IV",
+            "Step II",
+            "Step VI"
+          ],
+          "answer": "C",
+          "explanation": "Rule: in each step, the word that comes LAST in dictionary order (among the words not yet arranged) moves to the left side, just after the words already arranged. Other words keep their order. Four words (wealth, summit, river, jolly) are arranged at the left and the rest keep their input order → Step IV.",
+          "steps": [
+            "Rule: in each step, the word that comes LAST in dictionary order (among the words not yet arranged) moves to the left side, just after the words already arranged. Other words keep their order.",
+            "Step III: wealth summit river anchor frozen jolly harbour",
+            "Step IV: wealth summit river jolly anchor frozen harbour ✓"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "input-output-04",
+          "passage": "A word arrangement machine, when given an input line of words, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: castle bridge market yield number ocean\nStep I: yield castle bridge market number ocean\nStep II: yield ocean castle bridge market number\nStep III: yield ocean number castle bridge market\nStep IV: yield ocean number market castle bridge\nStep IV is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: anchor river wealth frozen summit jolly harbour",
+          "prompt": "In Step V, which word is immediately to the left of 'anchor'?",
+          "options": [
+            "frozen",
+            "jolly",
+            "river",
+            "summit",
+            "harbour"
+          ],
+          "answer": "E",
+          "explanation": "Rule: in each step, the word that comes LAST in dictionary order (among the words not yet arranged) moves to the left side, just after the words already arranged. Other words keep their order. Step V: wealth summit river jolly harbour anchor frozen. The word just left of 'anchor' is 'harbour'.",
+          "steps": [
+            "Step IV: wealth summit river jolly anchor frozen harbour",
+            "Step V (harbour moves): wealth summit river jolly harbour anchor frozen",
+            "Left of anchor = harbour."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "input-output-05",
+          "passage": "A word arrangement machine, when given an input line of words, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: castle bridge market yield number ocean\nStep I: yield castle bridge market number ocean\nStep II: yield ocean castle bridge market number\nStep III: yield ocean number castle bridge market\nStep IV: yield ocean number market castle bridge\nStep IV is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: anchor river wealth frozen summit jolly harbour",
+          "prompt": "In Step III, how many words are there between 'river' and 'harbour'?",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "One",
+            "Five"
+          ],
+          "answer": "B",
+          "explanation": "Rule: in each step, the word that comes LAST in dictionary order (among the words not yet arranged) moves to the left side, just after the words already arranged. Other words keep their order. Step III: wealth summit river anchor frozen jolly harbour. Between 'river' and 'harbour' are anchor, frozen, jolly → three words.",
+          "steps": [
+            "Step III: wealth summit river anchor frozen jolly harbour",
+            "Words between river and harbour: anchor, frozen, jolly = 3."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "input-output-06",
+          "passage": "A number arrangement machine, when given an input line of numbers, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: 48 15 92 33 71 26 59 84\nStep I: 15 48 33 71 26 59 84 92\nStep II: 15 26 48 33 71 59 84 92\nStep III: 15 26 33 48 59 71 84 92\nStep III is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: 37 82 14 65 91 23 56 40",
+          "prompt": "Which step is the last step for the given input?",
+          "options": [
+            "Step III",
+            "Step V",
+            "Step IV",
+            "Step VI",
+            "Step II"
+          ],
+          "answer": "C",
+          "explanation": "Rule: in each step the smallest remaining number goes to the left (after the numbers already placed there) and the largest remaining number goes to the right (before the numbers already placed there). Others keep their order. Two numbers are fixed in each step, so 8 numbers need 4 steps. Step IV: 14 23 37 40 56 65 82 91.",
+          "steps": [
+            "Rule: in each step the smallest remaining number goes to the left (after the numbers already placed there) and the largest remaining number goes to the right (before the numbers already placed there). Others keep their order.",
+            "Input: 37 82 14 65 91 23 56 40",
+            "Step I: 14 37 82 65 23 56 40 91",
+            "Step II: 14 23 37 65 56 40 82 91",
+            "Step III: 14 23 37 56 40 65 82 91",
+            "Step IV: 14 23 37 40 56 65 82 91"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "input-output-07",
+          "passage": "A number arrangement machine, when given an input line of numbers, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: 48 15 92 33 71 26 59 84\nStep I: 15 48 33 71 26 59 84 92\nStep II: 15 26 48 33 71 59 84 92\nStep III: 15 26 33 48 59 71 84 92\nStep III is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: 37 82 14 65 91 23 56 40",
+          "prompt": "In Step II, what is the sum of the third number from the left and the second number from the right?",
+          "options": [
+            "105",
+            "119",
+            "121",
+            "102",
+            "137"
+          ],
+          "answer": "B",
+          "explanation": "Rule: in each step the smallest remaining number goes to the left (after the numbers already placed there) and the largest remaining number goes to the right (before the numbers already placed there). Others keep their order. Step II: 14 23 37 65 56 40 82 91. Third from left = 37, second from right = 82 → 37 + 82 = 119.",
+          "steps": [
+            "Step I: 14 37 82 65 23 56 40 91",
+            "Step II: 14 23 37 65 56 40 82 91",
+            "37 + 82 = 119."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "input-output-08",
+          "passage": "A number arrangement machine, when given an input line of numbers, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: 48 15 92 33 71 26 59 84\nStep I: 15 48 33 71 26 59 84 92\nStep II: 15 26 48 33 71 59 84 92\nStep III: 15 26 33 48 59 71 84 92\nStep III is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: 37 82 14 65 91 23 56 40",
+          "prompt": "Which number is fourth from the right end in Step III?",
+          "options": [
+            "40",
+            "65",
+            "56",
+            "37",
+            "82"
+          ],
+          "answer": "A",
+          "explanation": "Rule: in each step the smallest remaining number goes to the left (after the numbers already placed there) and the largest remaining number goes to the right (before the numbers already placed there). Others keep their order. Step III: 14 23 37 56 40 65 82 91. From the right: 91, 82, 65, 40 → 40.",
+          "steps": [
+            "Step III: 14 23 37 56 40 65 82 91",
+            "Counting from the right: 91, 82, 65, 40."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "input-output-09",
+          "passage": "A number arrangement machine, when given an input line of numbers, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: 48 15 92 33 71 26 59 84\nStep I: 15 48 33 71 26 59 84 92\nStep II: 15 26 48 33 71 59 84 92\nStep III: 15 26 33 48 59 71 84 92\nStep III is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: 37 82 14 65 91 23 56 40",
+          "prompt": "Which step is the following arrangement?\n14 23 37 56 40 65 82 91",
+          "options": [
+            "Step II",
+            "Step IV",
+            "Step I",
+            "Step III",
+            "There is no such step"
+          ],
+          "answer": "D",
+          "explanation": "Rule: in each step the smallest remaining number goes to the left (after the numbers already placed there) and the largest remaining number goes to the right (before the numbers already placed there). Others keep their order. Three smallest (14, 23, 37) are at the left and three largest (65, 82, 91) at the right, with 56 and 40 still in input order → Step III.",
+          "steps": [
+            "Step II: 14 23 37 65 56 40 82 91",
+            "Step III: 14 23 37 56 40 65 82 91 ✓"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "input-output-10",
+          "passage": "A number arrangement machine, when given an input line of numbers, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: 48 15 92 33 71 26 59 84\nStep I: 15 48 33 71 26 59 84 92\nStep II: 15 26 48 33 71 59 84 92\nStep III: 15 26 33 48 59 71 84 92\nStep III is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: 37 82 14 65 91 23 56 40",
+          "prompt": "In Step I, what is the difference between the second number from the left and the second number from the right?",
+          "options": [
+            "5",
+            "9",
+            "17",
+            "45",
+            "3"
+          ],
+          "answer": "E",
+          "explanation": "Rule: in each step the smallest remaining number goes to the left (after the numbers already placed there) and the largest remaining number goes to the right (before the numbers already placed there). Others keep their order. Step I: 14 37 82 65 23 56 40 91. Second from left = 37, second from right = 40 → 40 − 37 = 3.",
+          "steps": [
+            "Step I: 14 37 82 65 23 56 40 91",
+            "37 and 40 → difference 3."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "input-output-11",
+          "passage": "A machine, when given an input line of words and numbers, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: gate 41 plum 17 bowl 63 kite 28\nStep I: 63 gate 41 plum 17 kite 28 bowl\nStep II: 63 41 plum 17 kite 28 gate bowl\nStep III: 63 41 28 plum 17 kite gate bowl\nStep IV: 63 41 28 17 plum kite gate bowl\nStep IV is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: rain 52 desk 19 mild 74 apex 36 tone 61",
+          "prompt": "Which element is at the right end in Step I?",
+          "options": [
+            "tone",
+            "61",
+            "rain",
+            "apex",
+            "desk"
+          ],
+          "answer": "D",
+          "explanation": "Rule: in each step the largest remaining number goes to the left (after the numbers already placed) and the word that comes first in dictionary order goes to the right end (before the words already placed). Others keep their order. In Step I, 74 goes left and 'apex' (first in dictionary) goes to the right end. Step I: 74 rain 52 desk 19 mild 36 tone 61 apex.",
+          "steps": [
+            "Rule: in each step the largest remaining number goes to the left (after the numbers already placed) and the word that comes first in dictionary order goes to the right end (before the words already placed). Others keep their order.",
+            "Input: rain 52 desk 19 mild 74 apex 36 tone 61",
+            "Step I: 74 rain 52 desk 19 mild 36 tone 61 apex",
+            "Step II: 74 61 rain 52 19 mild 36 tone desk apex",
+            "Step III: 74 61 52 rain 19 36 tone mild desk apex",
+            "Step IV: 74 61 52 36 19 tone rain mild desk apex"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "input-output-12",
+          "passage": "A machine, when given an input line of words and numbers, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: gate 41 plum 17 bowl 63 kite 28\nStep I: 63 gate 41 plum 17 kite 28 bowl\nStep II: 63 41 plum 17 kite 28 gate bowl\nStep III: 63 41 28 plum 17 kite gate bowl\nStep IV: 63 41 28 17 plum kite gate bowl\nStep IV is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: rain 52 desk 19 mild 74 apex 36 tone 61",
+          "prompt": "Which element is fifth from the left end in Step II?",
+          "options": [
+            "52",
+            "mild",
+            "19",
+            "rain",
+            "36"
+          ],
+          "answer": "C",
+          "explanation": "Rule: in each step the largest remaining number goes to the left (after the numbers already placed) and the word that comes first in dictionary order goes to the right end (before the words already placed). Others keep their order. Step II: 74 61 rain 52 19 mild 36 tone desk apex. Fifth from the left is 19.",
+          "steps": [
+            "Step I: 74 rain 52 desk 19 mild 36 tone 61 apex",
+            "Step II: 74 61 rain 52 19 mild 36 tone desk apex",
+            "Fifth from left = 19."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "input-output-13",
+          "passage": "A machine, when given an input line of words and numbers, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: gate 41 plum 17 bowl 63 kite 28\nStep I: 63 gate 41 plum 17 kite 28 bowl\nStep II: 63 41 plum 17 kite 28 gate bowl\nStep III: 63 41 28 plum 17 kite gate bowl\nStep IV: 63 41 28 17 plum kite gate bowl\nStep IV is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: rain 52 desk 19 mild 74 apex 36 tone 61",
+          "prompt": "In Step III, how many elements are there between 'rain' and 'desk'?",
+          "options": [
+            "Three",
+            "Five",
+            "Two",
+            "Six",
+            "Four"
+          ],
+          "answer": "E",
+          "explanation": "Rule: in each step the largest remaining number goes to the left (after the numbers already placed) and the word that comes first in dictionary order goes to the right end (before the words already placed). Others keep their order. Step III: 74 61 52 rain 19 36 tone mild desk apex. Between 'rain' and 'desk': 19, 36, tone, mild → four elements.",
+          "steps": [
+            "Step III: 74 61 52 rain 19 36 tone mild desk apex",
+            "Between rain and desk: 19, 36, tone, mild = 4."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "input-output-14",
+          "passage": "A machine, when given an input line of words and numbers, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: gate 41 plum 17 bowl 63 kite 28\nStep I: 63 gate 41 plum 17 kite 28 bowl\nStep II: 63 41 plum 17 kite 28 gate bowl\nStep III: 63 41 28 plum 17 kite gate bowl\nStep IV: 63 41 28 17 plum kite gate bowl\nStep IV is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: rain 52 desk 19 mild 74 apex 36 tone 61",
+          "prompt": "Which of the following is the last step of the arrangement?",
+          "options": [
+            "74 61 52 36 19 tone rain mild desk apex",
+            "74 61 52 36 19 tone rain desk mild apex",
+            "74 61 52 36 19 apex desk mild rain tone",
+            "19 36 52 61 74 tone rain mild desk apex",
+            "74 61 52 19 36 tone rain mild desk apex"
+          ],
+          "answer": "A",
+          "explanation": "Rule: in each step the largest remaining number goes to the left (after the numbers already placed) and the word that comes first in dictionary order goes to the right end (before the words already placed). Others keep their order. Numbers end up largest to smallest from the left; words end up so that 'apex' is at the right end, then desk, mild, rain, tone moving leftwards. Last step (Step IV): 74 61 52 36 19 tone rain mild desk apex.",
+          "steps": [
+            "Step III: 74 61 52 rain 19 36 tone mild desk apex",
+            "Step IV: 74 61 52 36 19 tone rain mild desk apex",
+            "After Step IV only 19 and tone remain and both are already in place."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "input-output-15",
+          "passage": "A machine, when given an input line of words and numbers, rearranges them step by step following a particular rule. Here is an illustration of input and rearrangement.\nInput: gate 41 plum 17 bowl 63 kite 28\nStep I: 63 gate 41 plum 17 kite 28 bowl\nStep II: 63 41 plum 17 kite 28 gate bowl\nStep III: 63 41 28 plum 17 kite gate bowl\nStep IV: 63 41 28 17 plum kite gate bowl\nStep IV is the last step for this input.\nAs per the rules followed in the above steps, find out the appropriate steps for the following input.\nInput: rain 52 desk 19 mild 74 apex 36 tone 61",
+          "prompt": "In Step IV, which element is third to the right of 52?",
+          "options": [
+            "19",
+            "tone",
+            "rain",
+            "36",
+            "mild"
+          ],
+          "answer": "B",
+          "explanation": "Rule: in each step the largest remaining number goes to the left (after the numbers already placed) and the word that comes first in dictionary order goes to the right end (before the words already placed). Others keep their order. Step IV: 74 61 52 36 19 tone rain mild desk apex. To the right of 52: 36, 19, tone → tone is third.",
+          "steps": [
+            "Step IV: 74 61 52 36 19 tone rain mild desk apex",
+            "Right of 52: 36 (1st), 19 (2nd), tone (3rd)."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

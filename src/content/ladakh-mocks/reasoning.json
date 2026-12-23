@@ -1,0 +1,5011 @@
+{
+  "section": "reasoning",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "lm1-gi-02",
+          "topic": "lsb-analogy",
+          "prompt": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster.\nBDFH : YWUS :: CEGI : ?",
+          "options": [
+            "XWTR",
+            "XVTR",
+            "WVTR",
+            "XVSR"
+          ],
+          "answer": "B",
+          "explanation": "Each letter of BDFH is replaced by its opposite letter (A↔Z, B↔Y …): B→Y, D→W, F→U, H→S. So C→X, E→V, G→T, I→R, giving XVTR.",
+          "steps": [
+            "Check B→Y: B is 2nd from the start, Y is 2nd from the end. They are opposite letters.",
+            "Check the rest: D→W, F→U, H→S. Every pair adds up to 27 (2+25, 4+23 …).",
+            "Apply to CEGI: C(3)→X(24), E(5)→V(22), G(7)→T(20), I(9)→R(18).",
+            "Answer: XVTR."
+          ],
+          "shortcut": "Opposite letter = 27 − position.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-gi-03",
+          "topic": "lsb-analogy",
+          "prompt": "Select the number that is related to the third number in the same way as the second number is related to the first number.\n7 : 345 :: 9 : ?",
+          "options": [
+            "729",
+            "733",
+            "731",
+            "810"
+          ],
+          "answer": "C",
+          "explanation": "7³ = 343 and 343 + 2 = 345. So 9³ + 2 = 729 + 2 = 731.",
+          "steps": [
+            "345 is close to 343, which is 7 × 7 × 7 = 7³.",
+            "So the rule is: cube the number and add 2.",
+            "9³ = 729, and 729 + 2 = 731."
+          ],
+          "shortcut": "Learn cubes up to 15 — numbers just above a cube are a hint.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-gi-04",
+          "topic": "lsb-classification",
+          "prompt": "Select the odd one out.\nMercury, Venus, Moon, Mars",
+          "options": [
+            "Mercury",
+            "Venus",
+            "Moon",
+            "Mars"
+          ],
+          "answer": "C",
+          "explanation": "Mercury, Venus and Mars are planets that go around the Sun. The Moon is a satellite that goes around the Earth.",
+          "steps": [
+            "Look for the common group: Mercury, Venus and Mars are planets.",
+            "The Moon is not a planet; it is Earth's natural satellite.",
+            "So the Moon is the odd one."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-gi-05",
+          "topic": "lsb-classification",
+          "prompt": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd one.\nACE, GIK, MOQ, SUX",
+          "options": [
+            "ACE",
+            "SUX",
+            "GIK",
+            "MOQ"
+          ],
+          "answer": "B",
+          "explanation": "In ACE, GIK and MOQ each letter moves 2 steps ahead (+2, +2). In SUX the gaps are +2 and +3, so it is the odd one.",
+          "steps": [
+            "ACE: A(1) → C(3) → E(5): gaps +2, +2.",
+            "GIK: 7 → 9 → 11: +2, +2. MOQ: 13 → 15 → 17: +2, +2.",
+            "SUX: 19 → 21 → 24: +2, +3. This breaks the pattern."
+          ],
+          "shortcut": "Write the position numbers and check the gaps.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-gi-07",
+          "topic": "lsb-series",
+          "prompt": "Select the number that will come next in the series.\n3, 7, 15, 31, 63, ?",
+          "options": [
+            "126",
+            "125",
+            "95",
+            "127"
+          ],
+          "answer": "D",
+          "explanation": "Each term is (previous × 2) + 1: 3×2+1 = 7, 7×2+1 = 15 … 63×2+1 = 127.",
+          "steps": [
+            "The gaps are 4, 8, 16, 32 — they double each time.",
+            "So the next gap is 64, and 63 + 64 = 127.",
+            "Same thing as the rule ×2 + 1."
+          ],
+          "shortcut": "Gaps doubling → the next gap is double the last one.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-gi-08",
+          "topic": "lsb-series",
+          "prompt": "Select the letter-cluster that will come next in the series.\nBZ, DX, FV, HT, ?",
+          "options": [
+            "JR",
+            "JS",
+            "IR",
+            "KR"
+          ],
+          "answer": "A",
+          "explanation": "First letters go up by 2: B, D, F, H, J. Second letters go down by 2: Z, X, V, T, R. So the next term is JR.",
+          "steps": [
+            "First letters: B(2), D(4), F(6), H(8) → next is J(10).",
+            "Second letters: Z(26), X(24), V(22), T(20) → next is R(18).",
+            "Answer: JR."
+          ],
+          "shortcut": "Split a two-letter series into two separate series.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-gi-10",
+          "topic": "lsb-coding-decoding",
+          "prompt": "In a certain code language, MANGO is written as NBOHP. How will APPLE be written in that language?",
+          "options": [
+            "BQQME",
+            "BQQMF",
+            "ZOOKD",
+            "BPQMF"
+          ],
+          "answer": "B",
+          "explanation": "Each letter of MANGO moves one step forward: M→N, A→B, N→O, G→H, O→P. So APPLE becomes BQQMF.",
+          "steps": [
+            "Compare: M→N (+1), A→B (+1), N→O (+1), G→H (+1), O→P (+1).",
+            "Apply +1 to APPLE: A→B, P→Q, P→Q, L→M, E→F.",
+            "Answer: BQQMF."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-gi-11",
+          "topic": "lsb-coding-decoding",
+          "prompt": "In a certain code language, RIVER is written as SKYIW. How will LAKE be written in that language?",
+          "options": [
+            "MCNH",
+            "MBLF",
+            "MCNI",
+            "NCNI"
+          ],
+          "answer": "C",
+          "explanation": "The letters of RIVER move forward by 1, 2, 3, 4 and 5 places in order. So LAKE becomes L+1 = M, A+2 = C, K+3 = N, E+4 = I → MCNI.",
+          "steps": [
+            "R→S is +1, I→K is +2, V→Y is +3, E→I is +4, R→W is +5.",
+            "Use the same steps on LAKE: L+1 = M, A+2 = C, K+3 = N, E+4 = I.",
+            "Answer: MCNI."
+          ],
+          "shortcut": "When the change is not the same for every letter, check +1, +2, +3 …",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-gi-12",
+          "topic": "lsb-coding-decoding",
+          "prompt": "In a certain code language, 'sky is blue' is written as 'ka ta re', 'blue and green' is written as 're mo pi' and 'green sky above' is written as 'pi ka zu'. What is the code for 'is'?",
+          "options": [
+            "ka",
+            "ta",
+            "re",
+            "zu"
+          ],
+          "answer": "B",
+          "explanation": "'sky' is common to sentences 1 and 3 → ka. 'blue' is common to 1 and 2 → re. So in sentence 1 the remaining word 'is' must be 'ta'.",
+          "steps": [
+            "Sentences 1 and 3 share 'sky' and the code 'ka' → sky = ka.",
+            "Sentences 1 and 2 share 'blue' and the code 're' → blue = re.",
+            "Sentence 1 is 'sky is blue' = 'ka ta re'. Removing ka and re leaves is = ta."
+          ],
+          "shortcut": "Match common words with common codes, then remove them.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-gi-13",
+          "topic": "lsb-blood-relations",
+          "prompt": "Pointing to a girl, Tsering (a man) said, \"Her mother is the only daughter of my mother.\" How is the girl related to Tsering?",
+          "options": [
+            "Niece",
+            "Sister",
+            "Daughter",
+            "Cousin"
+          ],
+          "answer": "A",
+          "explanation": "The only daughter of Tsering's mother is Tsering's sister. The girl is his sister's daughter, so she is his niece.",
+          "steps": [
+            "'Only daughter of my mother' = Tsering's sister (Tsering is a man).",
+            "The girl's mother is Tsering's sister.",
+            "A sister's daughter is a niece."
+          ],
+          "shortcut": "Start from the speaker and replace each phrase one by one.",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "family",
+            "note": "The girl is the daughter of Tsering's sister.",
+            "people": [
+              {
+                "id": "M",
+                "label": "Tsering's mother",
+                "gender": "f"
+              },
+              {
+                "id": "T",
+                "label": "Tsering",
+                "gender": "m"
+              },
+              {
+                "id": "S",
+                "label": "Sister",
+                "gender": "f"
+              },
+              {
+                "id": "G",
+                "label": "Girl",
+                "gender": "f"
+              }
+            ],
+            "children": [
+              {
+                "parents": [
+                  "M"
+                ],
+                "child": "T"
+              },
+              {
+                "parents": [
+                  "M"
+                ],
+                "child": "S"
+              },
+              {
+                "parents": [
+                  "S"
+                ],
+                "child": "G"
+              }
+            ],
+            "highlight": [
+              "T",
+              "G"
+            ]
+          }
+        },
+        {
+          "id": "lm1-gi-14",
+          "topic": "lsb-blood-relations",
+          "prompt": "A + B means A is the mother of B; A − B means A is the brother of B; A × B means A is the father of B; A ÷ B means A is the sister of B. Which of the following expressions shows that P is the maternal uncle of Q?",
+          "options": [
+            "P − R × Q",
+            "P × R − Q",
+            "P ÷ R + Q",
+            "P − R + Q"
+          ],
+          "answer": "D",
+          "explanation": "P − R + Q means P is the brother of R and R is the mother of Q. The brother of one's mother is the maternal uncle.",
+          "steps": [
+            "P − R + Q: P is R's brother; R is Q's mother → P is Q's mother's brother = maternal uncle. ✓",
+            "P − R × Q: R is Q's father → P is the paternal uncle. ✗",
+            "P × R − Q: P is the father of R and Q. ✗ P ÷ R + Q: P is a sister → maternal aunt. ✗"
+          ],
+          "shortcut": "Maternal uncle = mother's brother, so you need '−' (brother) followed by '+' (mother).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-gi-15",
+          "topic": "lsb-direction-distance",
+          "prompt": "Dorje walks 12 km towards the South, turns to his left and walks 5 km. How far is he now from his starting point?",
+          "options": [
+            "13 km",
+            "17 km",
+            "12 km",
+            "7 km"
+          ],
+          "answer": "A",
+          "explanation": "Facing South, a left turn means East. The two walks form a right angle, so the distance = √(12² + 5²) = √169 = 13 km.",
+          "steps": [
+            "Walking South and turning left, he faces East.",
+            "12 km South and 5 km East make a right-angled triangle.",
+            "Distance = √(144 + 25) = √169 = 13 km."
+          ],
+          "shortcut": "5-12-13 is a Pythagorean triple.",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "path",
+            "note": "He ends 13 km from the start.",
+            "start": "Start",
+            "end": "Dorje",
+            "steps": [
+              {
+                "dir": "S",
+                "dist": 12
+              },
+              {
+                "dir": "E",
+                "dist": 5
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm1-gi-16",
+          "topic": "lsb-direction-distance",
+          "prompt": "A man walks 4 km towards the East, turns left and walks 3 km, turns left again and walks 8 km, and then turns left and walks 3 km. How far and in which direction is he now from his starting point?",
+          "options": [
+            "4 km East",
+            "12 km West",
+            "3 km North",
+            "4 km West"
+          ],
+          "answer": "D",
+          "explanation": "East 4, North 3, West 8, South 3. The North and South walks cancel. East 4 and West 8 leave him 4 km to the West.",
+          "steps": [
+            "Facing East, a left turn faces North; another left faces West; another left faces South.",
+            "Up–down: 3 km North and 3 km South cancel out.",
+            "Left–right: 4 km East − 8 km West = 4 km West of the start."
+          ],
+          "shortcut": "Add all East–West moves and all North–South moves separately.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "path",
+            "note": "He ends 4 km West of the start.",
+            "start": "Start",
+            "end": "End",
+            "steps": [
+              {
+                "dir": "E",
+                "dist": 4
+              },
+              {
+                "dir": "N",
+                "dist": 3
+              },
+              {
+                "dir": "W",
+                "dist": 8
+              },
+              {
+                "dir": "S",
+                "dist": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm1-gi-17",
+          "topic": "lsb-syllogism",
+          "prompt": "Read the given statements and conclusions carefully. Assuming the statements to be true, decide which of the conclusions logically follow(s).\nStatements:\nAll roses are flowers.\nSome flowers are red.\nConclusions:\nI. Some flowers are roses.\nII. Some roses are red.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "A",
+          "explanation": "All roses are flowers, so some flowers are surely roses (I follows). The red things touch the flowers circle, but they may lie outside the roses part, so II is not certain.",
+          "steps": [
+            "Draw roses inside flowers. Draw red overlapping flowers.",
+            "I: 'All roses are flowers' reversed gives 'Some flowers are roses' → follows.",
+            "II: red may overlap only the non-rose part of flowers → not certain.",
+            "Only I follows."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "Red may touch flowers without touching roses.",
+            "circles": [
+              {
+                "label": "flowers",
+                "cx": 130,
+                "cy": 100,
+                "r": 80
+              },
+              {
+                "label": "roses",
+                "cx": 105,
+                "cy": 105,
+                "r": 38
+              },
+              {
+                "label": "red",
+                "cx": 240,
+                "cy": 100,
+                "r": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm1-gi-18",
+          "topic": "lsb-syllogism",
+          "prompt": "Read the given statements and conclusions carefully. Assuming the statements to be true, decide which of the conclusions logically follow(s).\nStatements:\nNo pen is a pencil.\nAll pencils are erasers.\nConclusions:\nI. Some erasers are not pens.\nII. No eraser is a pen.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "A",
+          "explanation": "All pencils are erasers and no pencil is a pen, so the erasers that are pencils are surely not pens (I follows). Other erasers may still be pens, so II is not certain.",
+          "steps": [
+            "Draw pencils inside erasers. Pens must stay away from the pencils.",
+            "I: the pencil part of erasers is never a pen → 'Some erasers are not pens' follows.",
+            "II: pens may still overlap the part of erasers outside pencils → not certain.",
+            "Only I follows."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "Pens can touch erasers, but never the pencils inside.",
+            "circles": [
+              {
+                "label": "erasers",
+                "cx": 140,
+                "cy": 100,
+                "r": 80
+              },
+              {
+                "label": "pencils",
+                "cx": 110,
+                "cy": 105,
+                "r": 38
+              },
+              {
+                "label": "pens",
+                "cx": 240,
+                "cy": 100,
+                "r": 55,
+                "dashed": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm1-gi-19",
+          "topic": "lsb-math-operations",
+          "prompt": "If '+' means '×', '−' means '+', '×' means '÷' and '÷' means '−', then what is the value of:\n8 + 3 − 12 × 4 ÷ 5",
+          "options": [
+            "20",
+            "26",
+            "22",
+            "17"
+          ],
+          "answer": "C",
+          "explanation": "After replacing the signs: 8 × 3 + 12 ÷ 4 − 5 = 24 + 3 − 5 = 22.",
+          "steps": [
+            "Replace the signs: 8 × 3 + 12 ÷ 4 − 5.",
+            "Do ÷ and × first (BODMAS): 8 × 3 = 24 and 12 ÷ 4 = 3.",
+            "Then 24 + 3 − 5 = 22."
+          ],
+          "shortcut": "Rewrite the whole expression first, then apply BODMAS.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-gi-20",
+          "topic": "lsb-math-operations",
+          "prompt": "Which two signs should be interchanged to make the following equation correct?\n15 + 5 × 3 − 12 ÷ 4 = 3",
+          "options": [
+            "+ and ×",
+            "+ and −",
+            "− and ÷",
+            "× and ÷"
+          ],
+          "answer": "B",
+          "explanation": "Interchanging + and − gives 15 − 5 × 3 + 12 ÷ 4 = 15 − 15 + 3 = 3, which is correct.",
+          "steps": [
+            "Try + and −: 15 − 5 × 3 + 12 ÷ 4 = 15 − 15 + 3 = 3 ✓.",
+            "Try + and ×: 15 × 5 + 3 − 12 ÷ 4 = 75 + 3 − 3 = 75 ✗.",
+            "Try − and ÷: 15 + 5 × 3 ÷ 12 − 4 = 12.25 ✗. Try × and ÷: 15 + 5 ÷ 3 − 12 × 4 is negative ✗."
+          ],
+          "shortcut": "The answer is small (3), so look for a swap that brings a minus in front of a big product.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-gi-21",
+          "topic": "lsb-calendar-clock",
+          "prompt": "Mahatma Gandhi was born on 2 October 1869. On which day of the week was he born?",
+          "options": [
+            "Friday",
+            "Sunday",
+            "Thursday",
+            "Saturday"
+          ],
+          "answer": "D",
+          "explanation": "Using odd days: 1600 years → 0, 200 years → 3, 68 years (17 leap + 51 ordinary) → 85 → 1, and 1 Jan to 2 Oct 1869 (275 days) → 2. Total = 0 + 3 + 1 + 2 = 6 → Saturday.",
+          "steps": [
+            "Count completed years: 1868 = 1600 + 200 + 68.",
+            "1600 years give 0 odd days; 200 years give 3 odd days.",
+            "68 years have 17 leap years: 17 × 2 + 51 × 1 = 85 odd days → 85 ÷ 7 leaves 1.",
+            "Days in 1869 up to 2 October: 31+28+31+30+31+30+31+31+30+2 = 275 → 275 ÷ 7 leaves 2.",
+            "Total odd days = 0 + 3 + 1 + 2 = 6 → Saturday (0 = Sunday, 6 = Saturday)."
+          ],
+          "shortcut": "Odd days: 100 yrs → 5, 200 → 3, 300 → 1, 400 → 0.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-gi-22",
+          "topic": "lsb-calendar-clock",
+          "prompt": "What is the angle between the hour hand and the minute hand of a clock at 4:20?",
+          "options": [
+            "20°",
+            "10°",
+            "5°",
+            "15°"
+          ],
+          "answer": "B",
+          "explanation": "Angle = |30 × H − 5.5 × M| = |30 × 4 − 5.5 × 20| = |120 − 110| = 10°.",
+          "steps": [
+            "Use the formula: angle = |30H − 5.5M|.",
+            "30 × 4 = 120 and 5.5 × 20 = 110.",
+            "|120 − 110| = 10°."
+          ],
+          "shortcut": "Angle = |30H − 11M/2|.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-gi-23",
+          "topic": "lsb-order-ranking",
+          "prompt": "In a row of students, Padma is 14th from the left end and 22nd from the right end. How many students are there in the row?",
+          "options": [
+            "36",
+            "34",
+            "35",
+            "37"
+          ],
+          "answer": "C",
+          "explanation": "Total = left rank + right rank − 1 = 14 + 22 − 1 = 35.",
+          "steps": [
+            "Padma is counted in both ranks, so add them and subtract 1.",
+            "14 + 22 − 1 = 35."
+          ],
+          "shortcut": "Total = L + R − 1.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-gi-24",
+          "topic": "lsb-venn-diagrams",
+          "prompt": "In a group of 60 people, 35 like tea, 30 like coffee and 12 like both. How many people like neither tea nor coffee?",
+          "options": [
+            "7",
+            "5",
+            "12",
+            "19"
+          ],
+          "answer": "A",
+          "explanation": "People who like at least one = 35 + 30 − 12 = 53. So 60 − 53 = 7 like neither.",
+          "steps": [
+            "Tea or coffee = n(T) + n(C) − n(both) = 35 + 30 − 12 = 53.",
+            "Neither = 60 − 53 = 7."
+          ],
+          "shortcut": "Neither = Total − (A + B − Both).",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "Only tea 23, both 12, only coffee 18, outside 7.",
+            "circles": [
+              {
+                "label": "Tea (35)",
+                "cx": 120,
+                "cy": 100,
+                "r": 70
+              },
+              {
+                "label": "Coffee (30)",
+                "cx": 200,
+                "cy": 100,
+                "r": 65
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm1-gi-25",
+          "topic": "lsb-seating-arrangement",
+          "prompt": "Six friends A, B, C, D, E and F sit in a row facing North.\n• C sits at one of the ends.\n• B sits third to the right of C.\n• E is an immediate neighbour of both B and D.\n• A does not sit next to B.\n• F sits somewhere to the right of A.\nWho sits exactly between A and B?",
+          "options": [
+            "E",
+            "F",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "The order from left to right is C, A, F, B, E, D. F sits between A and B.",
+          "steps": [
+            "B is third to the right of C, so C must be at the left end (position 1) and B at position 4.",
+            "E sits next to both B and D: either E = 5, D = 6, or E = 3, D = 2.",
+            "If E = 3, D = 2, then A and F take 5 and 6; A cannot be at 5 (next to B), and A at 6 leaves F on A's left ✗.",
+            "So E = 5, D = 6. A and F take 2 and 3; A cannot sit at 3 (next to B), so A = 2, F = 3.",
+            "Order: C A F B E D → F is between A and B."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "C",
+              "A",
+              "F",
+              "B",
+              "E",
+              "D"
+            ],
+            "facing": "north"
+          }
+        },
+        {
+          "id": "lm1-gi-26",
+          "topic": "lsb-non-verbal-reasoning",
+          "prompt": "A mirror is held along the dashed line on the right side of the figure showing a key, a black square and an arrow. Which answer figure shows its mirror image?",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "D",
+          "explanation": "A mirror on the right swaps left and right but keeps top and bottom. So the ring of the key moves to the right side (the key still lies at the top), the black square moves from the bottom-left to the bottom-right, and the arrow, which pointed up and to the right, now points up and to the left. Only figure (D) shows all three. Figure (A) is the water image (upside down), figure (B) is the figure unchanged, and figure (C) is the figure turned through half a turn.",
+          "steps": [
+            "Mirror on the right: left ↔ right; top and bottom stay where they are.",
+            "The key must stay at the TOP, with its ring now on the RIGHT and its teeth pointing down.",
+            "The black square goes from bottom-left to bottom-right; the arrow now points up-left.",
+            "Only figure (D) matches. (A) = water image, (B) = unchanged, (C) = turned 180°."
+          ],
+          "shortcut": "Pick one corner object (the black square). In a mirror image it changes side but stays at the same height.",
+          "difficulty": "easy",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 30,
+                    "r": 12
+                  },
+                  {
+                    "k": "line",
+                    "x1": 40,
+                    "y1": 30,
+                    "x2": 82,
+                    "y2": 30
+                  },
+                  {
+                    "k": "line",
+                    "x1": 70,
+                    "y1": 30,
+                    "x2": 70,
+                    "y2": 42
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 30,
+                    "x2": 80,
+                    "y2": 40
+                  },
+                  {
+                    "k": "rect",
+                    "x": 18,
+                    "y": 64,
+                    "w": 16,
+                    "h": 16,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 80,
+                    "x2": 82,
+                    "y2": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 97,
+                    "y1": 4,
+                    "x2": 97,
+                    "y2": 96,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 30,
+                    "r": 12
+                  },
+                  {
+                    "k": "line",
+                    "x1": 40,
+                    "y1": 30,
+                    "x2": 82,
+                    "y2": 30
+                  },
+                  {
+                    "k": "line",
+                    "x1": 70,
+                    "y1": 30,
+                    "x2": 70,
+                    "y2": 42
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 30,
+                    "x2": 80,
+                    "y2": 40
+                  },
+                  {
+                    "k": "rect",
+                    "x": 18,
+                    "y": 64,
+                    "w": 16,
+                    "h": 16,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 80,
+                    "x2": 82,
+                    "y2": 60
+                  }
+                ],
+                "flip": "v",
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 30,
+                    "r": 12
+                  },
+                  {
+                    "k": "line",
+                    "x1": 40,
+                    "y1": 30,
+                    "x2": 82,
+                    "y2": 30
+                  },
+                  {
+                    "k": "line",
+                    "x1": 70,
+                    "y1": 30,
+                    "x2": 70,
+                    "y2": 42
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 30,
+                    "x2": 80,
+                    "y2": 40
+                  },
+                  {
+                    "k": "rect",
+                    "x": 18,
+                    "y": 64,
+                    "w": 16,
+                    "h": 16,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 80,
+                    "x2": 82,
+                    "y2": 60
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "circle",
+                    "cx": 72,
+                    "cy": 70,
+                    "r": 12
+                  },
+                  {
+                    "k": "line",
+                    "x1": 60,
+                    "y1": 70,
+                    "x2": 18,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 70,
+                    "x2": 30,
+                    "y2": 58
+                  },
+                  {
+                    "k": "line",
+                    "x1": 20,
+                    "y1": 70,
+                    "x2": 20,
+                    "y2": 60
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        82,
+                        36
+                      ],
+                      [
+                        66,
+                        36
+                      ],
+                      [
+                        66,
+                        20
+                      ],
+                      [
+                        82,
+                        20
+                      ]
+                    ],
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 20,
+                    "x2": 18,
+                    "y2": 40
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 30,
+                    "r": 12
+                  },
+                  {
+                    "k": "line",
+                    "x1": 40,
+                    "y1": 30,
+                    "x2": 82,
+                    "y2": 30
+                  },
+                  {
+                    "k": "line",
+                    "x1": 70,
+                    "y1": 30,
+                    "x2": 70,
+                    "y2": 42
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 30,
+                    "x2": 80,
+                    "y2": 40
+                  },
+                  {
+                    "k": "rect",
+                    "x": 18,
+                    "y": 64,
+                    "w": 16,
+                    "h": 16,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 80,
+                    "x2": 82,
+                    "y2": 60
+                  }
+                ],
+                "flip": "h",
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Left and right swap; the key stays at the top.",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 30,
+                    "r": 12
+                  },
+                  {
+                    "k": "line",
+                    "x1": 40,
+                    "y1": 30,
+                    "x2": 82,
+                    "y2": 30
+                  },
+                  {
+                    "k": "line",
+                    "x1": 70,
+                    "y1": 30,
+                    "x2": 70,
+                    "y2": 42
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 30,
+                    "x2": 80,
+                    "y2": 40
+                  },
+                  {
+                    "k": "rect",
+                    "x": 18,
+                    "y": 64,
+                    "w": 16,
+                    "h": 16,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 80,
+                    "x2": 82,
+                    "y2": 60
+                  },
+                  {
+                    "k": "line",
+                    "x1": 97,
+                    "y1": 4,
+                    "x2": 97,
+                    "y2": 96,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "label": "Mirror image",
+                "items": [
+                  {
+                    "k": "circle",
+                    "cx": 28,
+                    "cy": 30,
+                    "r": 12
+                  },
+                  {
+                    "k": "line",
+                    "x1": 40,
+                    "y1": 30,
+                    "x2": 82,
+                    "y2": 30
+                  },
+                  {
+                    "k": "line",
+                    "x1": 70,
+                    "y1": 30,
+                    "x2": 70,
+                    "y2": 42
+                  },
+                  {
+                    "k": "line",
+                    "x1": 80,
+                    "y1": 30,
+                    "x2": 80,
+                    "y2": 40
+                  },
+                  {
+                    "k": "rect",
+                    "x": 18,
+                    "y": 64,
+                    "w": 16,
+                    "h": 16,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 80,
+                    "x2": 82,
+                    "y2": 60
+                  }
+                ],
+                "flip": "h"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm1-gi-27",
+          "topic": "lsb-non-verbal-reasoning",
+          "prompt": "A square sheet is folded along the dashed middle line so that its right half lies on its left half. Two holes are then punched through the folded sheet as shown. How will the sheet look when it is unfolded?",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "D",
+          "explanation": "Each punched hole goes through both layers, so 2 holes become 4. When the sheet is opened, every hole gets a partner on the other side of the fold line, at the same height and the same distance from the fold. The hole near the left edge (top) gets a partner near the right edge (top); the hole close to the fold (bottom) gets a partner close to the fold on the right. That is figure (D). Figure (A) shows only the 2 punched holes, figure (B) swaps the distances from the fold, and figure (C) reflects the holes top-to-bottom instead of left-to-right.",
+          "steps": [
+            "Count: 2 holes × 2 (one fold) = 4 holes. Figure (A) is out.",
+            "The fold line is vertical, so each partner hole is on the RIGHT, at the same height.",
+            "Distance from the fold stays the same: the top hole is far from the fold, so its partner is near the right edge; the bottom hole is near the fold, so its partner is near the middle.",
+            "Figure (D) matches. (B) gets the distances wrong and (C) reflects up-down."
+          ],
+          "shortcut": "A fold acts like a mirror: same height, same distance from the fold, on the other side.",
+          "difficulty": "medium",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Fold",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 80,
+                    "y1": 50,
+                    "x2": 25,
+                    "y2": 50
+                  }
+                ]
+              },
+              {
+                "label": "Punch",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 10
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 10,
+                    "x2": 10,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 90,
+                    "x2": 50,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 25,
+                    "cy": 30,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 38,
+                    "cy": 70,
+                    "r": 4
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 25,
+                    "cy": 30,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 38,
+                    "cy": 70,
+                    "r": 4
+                  }
+                ],
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 25,
+                    "cy": 30,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 38,
+                    "cy": 70,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 62,
+                    "cy": 30,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 75,
+                    "cy": 70,
+                    "r": 4
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 25,
+                    "cy": 30,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 38,
+                    "cy": 70,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 25,
+                    "cy": 70,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 38,
+                    "cy": 30,
+                    "r": 4
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 25,
+                    "cy": 30,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 38,
+                    "cy": 70,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 62,
+                    "cy": 70,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 75,
+                    "cy": 30,
+                    "r": 4
+                  }
+                ],
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Each hole is copied across the fold line at the same distance.",
+            "panels": [
+              {
+                "label": "Punch",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 10
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 10,
+                    "x2": 10,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 90,
+                    "x2": 50,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 25,
+                    "cy": 30,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 38,
+                    "cy": 70,
+                    "r": 4
+                  }
+                ]
+              },
+              {
+                "label": "Opened",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90,
+                    "dashed": true
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 25,
+                    "cy": 30,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 38,
+                    "cy": 70,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 62,
+                    "cy": 70,
+                    "r": 4
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 75,
+                    "cy": 30,
+                    "r": 4
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm1-gi-28",
+          "topic": "lsb-non-verbal-reasoning",
+          "prompt": "The given figure is a rectangle made of two equal squares placed side by side, and each square has both of its diagonals drawn. How many triangles are there in the figure?",
+          "options": [
+            "8",
+            "16",
+            "18",
+            "20"
+          ],
+          "answer": "C",
+          "explanation": "Each square with both diagonals has 8 triangles: 4 small ones meeting at its centre and 4 halves of the square (each diagonal cuts it into 2). Two squares give 8 + 8 = 16. Now look across both squares: the two inner diagonals that meet at the bottom of the middle line, together with the top side of the rectangle, make one big triangle; the two inner diagonals that meet at the top of the middle line, together with the bottom side, make another. Total = 16 + 2 = 18.",
+          "steps": [
+            "Left square: 4 small + 4 halves = 8.",
+            "Right square: 4 small + 4 halves = 8.",
+            "Triangles that use both squares: one with the whole top side as its base, one with the whole bottom side as its base = 2.",
+            "Total = 8 + 8 + 2 = 18."
+          ],
+          "shortcut": "Count each square (8 each), then look for big triangles that stretch across the whole figure.",
+          "difficulty": "hard",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 30,
+                    "w": 80,
+                    "h": 40
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 30,
+                    "x2": 50,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 30,
+                    "x2": 50,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 30,
+                    "x2": 10,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 30,
+                    "x2": 90,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 30,
+                    "x2": 50,
+                    "y2": 70
+                  }
+                ]
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "8 small + 8 halves + 2 across = 18 (one of each kind shaded).",
+            "panels": [
+              {
+                "label": "Small (8)",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 30,
+                    "w": 80,
+                    "h": 40
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 30,
+                    "x2": 50,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 30,
+                    "x2": 50,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 30,
+                    "x2": 10,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 30,
+                    "x2": 90,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 30,
+                    "x2": 50,
+                    "y2": 70
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        30
+                      ],
+                      [
+                        50,
+                        30
+                      ],
+                      [
+                        30,
+                        50
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              },
+              {
+                "label": "Halves (8)",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 30,
+                    "w": 80,
+                    "h": 40
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 30,
+                    "x2": 50,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 30,
+                    "x2": 50,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 30,
+                    "x2": 10,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 30,
+                    "x2": 90,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 30,
+                    "x2": 50,
+                    "y2": 70
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        30
+                      ],
+                      [
+                        50,
+                        30
+                      ],
+                      [
+                        10,
+                        70
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              },
+              {
+                "label": "Across (2)",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 30,
+                    "w": 80,
+                    "h": 40
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 30,
+                    "x2": 50,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 30,
+                    "x2": 50,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 30,
+                    "x2": 10,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 30,
+                    "x2": 90,
+                    "y2": 70
+                  },
+                  {
+                    "k": "line",
+                    "x1": 90,
+                    "y1": 30,
+                    "x2": 50,
+                    "y2": 70
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        30
+                      ],
+                      [
+                        90,
+                        30
+                      ],
+                      [
+                        50,
+                        70
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "lm2-gi-01",
+          "topic": "lsb-analogy",
+          "prompt": "Select the option that is related to the third word in the same way as the second word is related to the first word.\nOrnithology : Birds :: Entomology : ?",
+          "options": [
+            "Fossils",
+            "Fishes",
+            "Rocks",
+            "Insects"
+          ],
+          "answer": "D",
+          "explanation": "Ornithology is the study of birds. Entomology is the study of insects.",
+          "steps": [
+            "The first pair is 'branch of science : what it studies'.",
+            "Ornithology studies birds, so entomology must be matched with what it studies.",
+            "Entomology is the study of insects. (Fossils → palaeontology, fishes → ichthyology, rocks → petrology.)"
+          ],
+          "shortcut": "'-logy' words: link the subject to the thing studied.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-gi-02",
+          "topic": "lsb-analogy",
+          "prompt": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster.\nACE : FHJ :: KMO : ?",
+          "options": [
+            "PQT",
+            "PRT",
+            "ORT",
+            "PRS"
+          ],
+          "answer": "B",
+          "explanation": "Each letter of ACE moves 5 places forward: A→F, C→H, E→J. So K→P, M→R, O→T gives PRT.",
+          "steps": [
+            "A(1) → F(6) is +5; C(3) → H(8) is +5; E(5) → J(10) is +5.",
+            "Apply +5 to KMO: K(11) → P(16), M(13) → R(18), O(15) → T(20).",
+            "Answer: PRT."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-gi-05",
+          "topic": "lsb-classification",
+          "prompt": "Select the odd number.\n37, 41, 49, 53",
+          "options": [
+            "37",
+            "41",
+            "53",
+            "49"
+          ],
+          "answer": "D",
+          "explanation": "37, 41 and 53 are prime numbers. 49 = 7 × 7 is not a prime number.",
+          "steps": [
+            "Check each number for factors.",
+            "37, 41 and 53 have no factors other than 1 and themselves.",
+            "49 = 7 × 7, so it is the odd one."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-gi-06",
+          "topic": "lsb-classification",
+          "prompt": "Three of the following four letter-pairs are alike in a certain way and one is different. Select the odd one.\nCX, EV, GT, JP",
+          "options": [
+            "CX",
+            "JP",
+            "EV",
+            "GT"
+          ],
+          "answer": "B",
+          "explanation": "In CX, EV and GT the two letters are opposites (their positions add up to 27). J(10) + P(16) = 26, so JP is the odd one.",
+          "steps": [
+            "CX: 3 + 24 = 27. EV: 5 + 22 = 27. GT: 7 + 20 = 27.",
+            "JP: 10 + 16 = 26. The opposite of J is Q, not P.",
+            "So JP is different."
+          ],
+          "shortcut": "Opposite pairs: A–Z, B–Y, C–X, D–W, E–V … (sum 27).",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-gi-07",
+          "topic": "lsb-series",
+          "prompt": "Select the number that will come next in the series.\n2, 5, 10, 17, 26, ?",
+          "options": [
+            "35",
+            "37",
+            "36",
+            "39"
+          ],
+          "answer": "B",
+          "explanation": "The terms are n² + 1: 1²+1 = 2, 2²+1 = 5, 3²+1 = 10, 4²+1 = 17, 5²+1 = 26, so next is 6²+1 = 37.",
+          "steps": [
+            "The gaps are 3, 5, 7, 9 (odd numbers).",
+            "Next gap is 11, so 26 + 11 = 37.",
+            "Check with the rule n² + 1: 6² + 1 = 37."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-gi-09",
+          "topic": "lsb-series",
+          "prompt": "Select the number that will come next in the series.\n3, 4, 10, 33, 136, ?",
+          "options": [
+            "680",
+            "681",
+            "690",
+            "685"
+          ],
+          "answer": "D",
+          "explanation": "The rule is ×1 + 1, ×2 + 2, ×3 + 3, ×4 + 4, so next is ×5 + 5: 136 × 5 + 5 = 685.",
+          "steps": [
+            "3 × 1 + 1 = 4; 4 × 2 + 2 = 10.",
+            "10 × 3 + 3 = 33; 33 × 4 + 4 = 136.",
+            "Next: 136 × 5 + 5 = 680 + 5 = 685."
+          ],
+          "shortcut": "Fast-growing terms usually hide a growing multiplier.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-gi-10",
+          "topic": "lsb-coding-decoding",
+          "prompt": "In a certain code, CAT is written as 24 because C + A + T = 3 + 1 + 20. Using the same rule, how will DOG be written?",
+          "options": [
+            "24",
+            "27",
+            "26",
+            "28"
+          ],
+          "answer": "C",
+          "explanation": "Add the alphabet positions: D = 4, O = 15, G = 7. 4 + 15 + 7 = 26.",
+          "steps": [
+            "Write the positions: D = 4, O = 15, G = 7.",
+            "Add them: 4 + 15 + 7 = 26."
+          ],
+          "shortcut": "Remember EJOTY: E5, J10, O15, T20, Y25.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-gi-11",
+          "topic": "lsb-coding-decoding",
+          "prompt": "In a certain code language, SCHOOL is written as HXSLLO. How will MARKET be written in that language?",
+          "options": [
+            "NZIPVG",
+            "NZIQVG",
+            "NYIPVG",
+            "LZIPVG"
+          ],
+          "answer": "A",
+          "explanation": "Each letter is replaced by its opposite letter: S↔H, C↔X, H↔S, O↔L, L↔O. So MARKET → M↔N, A↔Z, R↔I, K↔P, E↔V, T↔G = NZIPVG.",
+          "steps": [
+            "Check S → H: S is 19, H is 8, and 19 + 8 = 27. So they are opposite letters.",
+            "C(3) → X(24), O(15) → L(12): also opposites.",
+            "MARKET: M(13)→N(14), A(1)→Z(26), R(18)→I(9), K(11)→P(16), E(5)→V(22), T(20)→G(7).",
+            "Answer: NZIPVG."
+          ],
+          "shortcut": "Opposite letter = 27 − position.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-gi-12",
+          "topic": "lsb-coding-decoding",
+          "prompt": "In a certain code language, FRIEND is written as HUMJTK. How will CANDLE be written in that language?",
+          "options": [
+            "EDRJRL",
+            "EDRIRL",
+            "DCQHQK",
+            "EDRIRK"
+          ],
+          "answer": "B",
+          "explanation": "The letters of FRIEND move forward by 2, 3, 4, 5, 6 and 7 places. Doing the same to CANDLE: C+2 = E, A+3 = D, N+4 = R, D+5 = I, L+6 = R, E+7 = L → EDRIRL.",
+          "steps": [
+            "F→H (+2), R→U (+3), I→M (+4), E→J (+5), N→T (+6), D→K (+7).",
+            "CANDLE: C+2 = E, A+3 = D, N+4 = R, D+5 = I, L+6 = R, E+7 = L.",
+            "Answer: EDRIRL."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-gi-13",
+          "topic": "lsb-blood-relations",
+          "prompt": "A is the brother of B. B is the daughter of C. D is the husband of C. How is A related to D?",
+          "options": [
+            "Brother",
+            "Nephew",
+            "Father",
+            "Son"
+          ],
+          "answer": "D",
+          "explanation": "B is the daughter of C and D (C's husband). A is B's brother, so A is also a child of D. A is male, so A is D's son.",
+          "steps": [
+            "B is the daughter of C, and D is C's husband, so C and D are B's parents.",
+            "A is B's brother, so A has the same parents.",
+            "A is male → A is the son of D."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "family",
+            "note": "A and B are children of C and D.",
+            "people": [
+              {
+                "id": "D",
+                "label": "D",
+                "gender": "m"
+              },
+              {
+                "id": "C",
+                "label": "C",
+                "gender": "f"
+              },
+              {
+                "id": "A",
+                "label": "A",
+                "gender": "m"
+              },
+              {
+                "id": "B",
+                "label": "B",
+                "gender": "f"
+              }
+            ],
+            "couples": [
+              [
+                "D",
+                "C"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "D",
+                  "C"
+                ],
+                "child": "A"
+              },
+              {
+                "parents": [
+                  "D",
+                  "C"
+                ],
+                "child": "B"
+              }
+            ],
+            "highlight": [
+              "A",
+              "D"
+            ]
+          }
+        },
+        {
+          "id": "lm2-gi-14",
+          "topic": "lsb-blood-relations",
+          "prompt": "P is the father of Q. Q is the sister of R. R is married to S. S is the mother of T. How is P related to T?",
+          "options": [
+            "Father",
+            "Uncle",
+            "Grandfather",
+            "Father-in-law"
+          ],
+          "answer": "C",
+          "explanation": "Q and R are children of P. S is a mother, so R is S's husband and T's father. P is the father of T's father, so P is T's grandfather.",
+          "steps": [
+            "Q is P's daughter, and R is Q's sibling, so R is also P's child.",
+            "S is a woman (a mother) married to R, so R is a man — T's father.",
+            "P is the father of T's father → P is T's (paternal) grandfather."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "family",
+            "note": "P → R → T: P is T's grandfather.",
+            "people": [
+              {
+                "id": "P",
+                "label": "P",
+                "gender": "m"
+              },
+              {
+                "id": "Q",
+                "label": "Q",
+                "gender": "f"
+              },
+              {
+                "id": "R",
+                "label": "R",
+                "gender": "m"
+              },
+              {
+                "id": "S",
+                "label": "S",
+                "gender": "f"
+              },
+              {
+                "id": "T",
+                "label": "T"
+              }
+            ],
+            "couples": [
+              [
+                "R",
+                "S"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "P"
+                ],
+                "child": "Q"
+              },
+              {
+                "parents": [
+                  "P"
+                ],
+                "child": "R"
+              },
+              {
+                "parents": [
+                  "R",
+                  "S"
+                ],
+                "child": "T"
+              }
+            ],
+            "highlight": [
+              "P",
+              "T"
+            ]
+          }
+        },
+        {
+          "id": "lm2-gi-15",
+          "topic": "lsb-direction-distance",
+          "prompt": "Rinchen is facing North. He turns 90° clockwise, then 180° anticlockwise, and then 45° clockwise. Which direction is he facing now?",
+          "options": [
+            "South-West",
+            "North-East",
+            "North-West",
+            "West"
+          ],
+          "answer": "C",
+          "explanation": "North → 90° clockwise → East → 180° anticlockwise → West → 45° clockwise → North-West.",
+          "steps": [
+            "Start: North. 90° clockwise → East.",
+            "180° anticlockwise from East → West.",
+            "45° clockwise from West moves halfway towards North → North-West."
+          ],
+          "shortcut": "Net turn = +90 − 180 + 45 = −45°, i.e. 45° anticlockwise from North = North-West.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-gi-16",
+          "topic": "lsb-direction-distance",
+          "prompt": "Point A is 5 m North of point B. Point C is 8 m East of point B. Point D is 1 m South of point C. How far and in which direction is point D from point A?",
+          "options": [
+            "10 m, North-West",
+            "14 m, South-East",
+            "8 m, East",
+            "10 m, South-East"
+          ],
+          "answer": "D",
+          "explanation": "Take B as (0, 0). Then A = (0, 5), C = (8, 0) and D = (8, −1). From A to D: 8 m East and 6 m South, so the distance is √(64 + 36) = 10 m towards the South-East.",
+          "steps": [
+            "Place B at (0, 0): A = (0, 5), C = (8, 0), D = (8, −1).",
+            "From A to D: across = 8 − 0 = 8 m East; down = 5 − (−1) = 6 m South.",
+            "Distance = √(8² + 6²) = √100 = 10 m. D is East and South of A → South-East."
+          ],
+          "shortcut": "6-8-10 is a Pythagorean triple.",
+          "difficulty": "hard",
+          "diagram": {
+            "type": "path",
+            "note": "From A, D is 6 m South and 8 m East.",
+            "start": "A",
+            "end": "D",
+            "steps": [
+              {
+                "dir": "S",
+                "dist": 6
+              },
+              {
+                "dir": "E",
+                "dist": 8
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm2-gi-17",
+          "topic": "lsb-syllogism",
+          "prompt": "Read the given statements and conclusions carefully. Assuming the statements to be true, decide which of the conclusions logically follow(s).\nStatements:\nSome books are pens.\nAll pens are bags.\nConclusions:\nI. Some books are bags.\nII. All bags are pens.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "A",
+          "explanation": "The books that are pens are also bags, so some books are bags (I follows). 'All pens are bags' does not mean all bags are pens, so II does not follow.",
+          "steps": [
+            "Draw pens inside bags, and books overlapping pens.",
+            "I: the overlap of books and pens lies inside bags → some books are bags. ✓",
+            "II: bags is the bigger circle; not every bag has to be a pen. ✗"
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "venn",
+            "note": "Books overlap pens, which sit inside bags.",
+            "circles": [
+              {
+                "label": "bags",
+                "cx": 190,
+                "cy": 100,
+                "r": 85
+              },
+              {
+                "label": "pens",
+                "cx": 165,
+                "cy": 105,
+                "r": 42
+              },
+              {
+                "label": "books",
+                "cx": 95,
+                "cy": 100,
+                "r": 55
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm2-gi-18",
+          "topic": "lsb-syllogism",
+          "prompt": "Read the given statements and conclusions carefully. Assuming the statements to be true, decide which of the conclusions logically follow(s).\nStatements:\nAll cups are plates.\nNo plate is a spoon.\nSome spoons are bowls.\nConclusions:\nI. No cup is a spoon.\nII. Some bowls are not plates.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "C",
+          "explanation": "Cups lie inside plates, and plates never touch spoons, so no cup is a spoon (I). The bowls that are spoons cannot be plates, so some bowls are not plates (II).",
+          "steps": [
+            "Cups are inside plates. Spoons are completely outside plates.",
+            "I: cups cannot reach spoons → 'No cup is a spoon' ✓.",
+            "II: some bowls are spoons, and spoons are never plates → those bowls are not plates ✓.",
+            "Both follow."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "venn",
+            "note": "Spoons sit outside plates; bowls overlap spoons.",
+            "circles": [
+              {
+                "label": "plates",
+                "cx": 90,
+                "cy": 100,
+                "r": 70
+              },
+              {
+                "label": "cups",
+                "cx": 80,
+                "cy": 105,
+                "r": 32
+              },
+              {
+                "label": "spoons",
+                "cx": 215,
+                "cy": 100,
+                "r": 45
+              },
+              {
+                "label": "bowls",
+                "cx": 270,
+                "cy": 100,
+                "r": 40
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm2-gi-19",
+          "topic": "lsb-math-operations",
+          "prompt": "If A means '+', B means '−', C means '×' and D means '÷', then what is the value of:\n20 C 3 B 36 D 4 A 7",
+          "options": [
+            "64",
+            "58",
+            "56",
+            "50"
+          ],
+          "answer": "B",
+          "explanation": "The expression becomes 20 × 3 − 36 ÷ 4 + 7 = 60 − 9 + 7 = 58.",
+          "steps": [
+            "Replace the letters: 20 × 3 − 36 ÷ 4 + 7.",
+            "× and ÷ first: 20 × 3 = 60 and 36 ÷ 4 = 9.",
+            "Then 60 − 9 + 7 = 58."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-gi-20",
+          "topic": "lsb-math-operations",
+          "prompt": "If 4 ★ 3 = 25 and 5 ★ 12 = 169, then what is the value of 6 ★ 8?",
+          "options": [
+            "100",
+            "48",
+            "196",
+            "14"
+          ],
+          "answer": "A",
+          "explanation": "a ★ b = a² + b². 4² + 3² = 16 + 9 = 25 and 5² + 12² = 25 + 144 = 169. So 6 ★ 8 = 36 + 64 = 100.",
+          "steps": [
+            "Test 4 ★ 3: 4 + 3 = 7, 4 × 3 = 12 — neither is 25. But 4² + 3² = 25 ✓.",
+            "Confirm with 5 ★ 12: 25 + 144 = 169 ✓.",
+            "6 ★ 8 = 36 + 64 = 100."
+          ],
+          "shortcut": "25 and 169 are squares — try sums of squares.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-gi-21",
+          "topic": "lsb-calendar-clock",
+          "prompt": "If the 5th day of a month is a Tuesday, what day of the week is the 28th day of the same month?",
+          "options": [
+            "Thursday",
+            "Wednesday",
+            "Friday",
+            "Monday"
+          ],
+          "answer": "A",
+          "explanation": "From the 5th to the 28th is 23 days. 23 = 3 weeks + 2 days, so the 28th is 2 days after Tuesday = Thursday.",
+          "steps": [
+            "Gap = 28 − 5 = 23 days.",
+            "23 ÷ 7 = 3 weeks, remainder 2 (odd days).",
+            "Tuesday + 2 days = Thursday."
+          ],
+          "shortcut": "Same weekday repeats every 7 days: 5, 12, 19, 26 are Tuesdays, so 28 is Thursday.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-gi-22",
+          "topic": "lsb-calendar-clock",
+          "prompt": "At what time between 3 o'clock and 4 o'clock will the hour hand and the minute hand of a clock be together?",
+          "options": [
+            "15 minutes past 3",
+            "17 5/11 minutes past 3",
+            "16 4/11 minutes past 3",
+            "16 minutes past 3"
+          ],
+          "answer": "C",
+          "explanation": "At 3:00 the minute hand is 15 minute-spaces behind. It gains 55 minute-spaces in 60 minutes, so it takes 15 × 60/55 = 180/11 = 16 4/11 minutes to catch up.",
+          "steps": [
+            "At 3:00 the hands are 15 minute-spaces apart.",
+            "The minute hand gains 55 minute-spaces every 60 minutes.",
+            "Time to gain 15 spaces = 15 × 60 / 55 = 180/11 = 16 4/11 minutes.",
+            "So the hands meet at 16 4/11 minutes past 3."
+          ],
+          "shortcut": "Hands together between H and H+1: (60/11) × H minutes past H.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-gi-23",
+          "topic": "lsb-order-ranking",
+          "prompt": "Among five friends P, Q, R, S and T, P is taller than Q but shorter than R. S is shorter than Q. T is taller than R. Who is in the middle when they stand in order of height?",
+          "options": [
+            "Q",
+            "R",
+            "T",
+            "P"
+          ],
+          "answer": "D",
+          "explanation": "The order from tallest to shortest is T > R > P > Q > S. P is third, which is the middle.",
+          "steps": [
+            "P is taller than Q but shorter than R: R > P > Q.",
+            "S is shorter than Q: R > P > Q > S.",
+            "T is taller than R: T > R > P > Q > S.",
+            "The middle (3rd) person is P."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "order",
+            "note": "P is in the middle.",
+            "items": [
+              "T",
+              "R",
+              "P",
+              "Q",
+              "S"
+            ],
+            "axis": "Tallest → Shortest"
+          }
+        },
+        {
+          "id": "lm2-gi-24",
+          "topic": "lsb-venn-diagrams",
+          "prompt": "In a class of 100 students, 45 study Hindi, 40 study English and 30 study Urdu. 12 study both Hindi and English, 10 study both English and Urdu, 8 study both Hindi and Urdu, and 4 study all three. How many students study none of the three languages?",
+          "options": [
+            "15",
+            "11",
+            "7",
+            "19"
+          ],
+          "answer": "B",
+          "explanation": "At least one language = 45 + 40 + 30 − 12 − 10 − 8 + 4 = 89. None = 100 − 89 = 11.",
+          "steps": [
+            "Use n(H ∪ E ∪ U) = H + E + U − (H∩E) − (E∩U) − (H∩U) + (all three).",
+            "= 45 + 40 + 30 − 12 − 10 − 8 + 4 = 89.",
+            "None = 100 − 89 = 11."
+          ],
+          "shortcut": "Add singles, subtract pairs, add back the triple.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "89 students are inside the circles; 11 are outside.",
+            "circles": [
+              {
+                "label": "Hindi",
+                "cx": 120,
+                "cy": 80,
+                "r": 65
+              },
+              {
+                "label": "English",
+                "cx": 200,
+                "cy": 80,
+                "r": 65
+              },
+              {
+                "label": "Urdu",
+                "cx": 160,
+                "cy": 140,
+                "r": 55
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm2-gi-25",
+          "topic": "lsb-seating-arrangement",
+          "prompt": "Six friends P, Q, R, S, T and U sit around a circular table facing the centre.\n• Q sits exactly opposite P.\n• S sits to the immediate right of P.\n• R is an immediate neighbour of P.\n• T is not an immediate neighbour of S.\nWho sits to the immediate left of Q?",
+          "options": [
+            "T",
+            "U",
+            "S",
+            "R"
+          ],
+          "answer": "B",
+          "explanation": "Going clockwise from P: P, R, T, Q, U, S. When people face the centre, the immediate left is the next seat clockwise, so U is to the immediate left of Q.",
+          "steps": [
+            "Fix P. Facing the centre, left = clockwise and right = anticlockwise.",
+            "S is P's immediate right (one seat anticlockwise). Q is opposite P (3 seats away).",
+            "R is P's other neighbour, so R sits immediately clockwise of P.",
+            "T and U take the last two seats. T cannot sit next to S, so T sits next to R and U sits next to S.",
+            "Clockwise: P, R, T, Q, U, S. Q's immediate left (clockwise) is U."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "P",
+              "R",
+              "T",
+              "Q",
+              "U",
+              "S"
+            ],
+            "facing": "center"
+          }
+        },
+        {
+          "id": "lm2-gi-26",
+          "topic": "lsb-non-verbal-reasoning",
+          "prompt": "The given figure (a house with a door and the sun) stands on the edge of a still pond, shown by the dashed line. Which answer figure is its reflection in the water?",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "C",
+          "explanation": "A water image turns the figure upside down but keeps left and right. So the roof points down, the sun moves from the top-right to the bottom-right, and the black door stays on the left side of the house, now at the top of the walls. That is figure (C). Figure (A) is the mirror image (left and right swapped), figure (B) is the figure unchanged, and figure (D) is the figure turned half a turn — it puts the sun on the left.",
+          "steps": [
+            "Water image: top ↔ bottom; left and right stay.",
+            "The sun is at the top-RIGHT, so in the water image it must be at the bottom-RIGHT.",
+            "The door is on the LEFT side of the house and must stay on the left.",
+            "Only figure (C). (A) = mirror image, (B) = unchanged, (D) = turned 180°."
+          ],
+          "shortcut": "In a water image, anything on the right stays on the right. Check the sun first.",
+          "difficulty": "easy",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 50,
+                    "w": 44,
+                    "h": 36
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        14,
+                        50
+                      ],
+                      [
+                        42,
+                        22
+                      ],
+                      [
+                        70,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "rect",
+                    "x": 26,
+                    "y": 66,
+                    "w": 12,
+                    "h": 20,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 82,
+                    "cy": 20,
+                    "r": 9
+                  },
+                  {
+                    "k": "line",
+                    "x1": 76,
+                    "y1": 88,
+                    "x2": 92,
+                    "y2": 88
+                  },
+                  {
+                    "k": "line",
+                    "x1": 4,
+                    "y1": 97,
+                    "x2": 96,
+                    "y2": 97,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 50,
+                    "w": 44,
+                    "h": 36
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        14,
+                        50
+                      ],
+                      [
+                        42,
+                        22
+                      ],
+                      [
+                        70,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "rect",
+                    "x": 26,
+                    "y": 66,
+                    "w": 12,
+                    "h": 20,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 82,
+                    "cy": 20,
+                    "r": 9
+                  },
+                  {
+                    "k": "line",
+                    "x1": 76,
+                    "y1": 88,
+                    "x2": 92,
+                    "y2": 88
+                  }
+                ],
+                "flip": "h",
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 50,
+                    "w": 44,
+                    "h": 36
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        14,
+                        50
+                      ],
+                      [
+                        42,
+                        22
+                      ],
+                      [
+                        70,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "rect",
+                    "x": 26,
+                    "y": 66,
+                    "w": 12,
+                    "h": 20,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 82,
+                    "cy": 20,
+                    "r": 9
+                  },
+                  {
+                    "k": "line",
+                    "x1": 76,
+                    "y1": 88,
+                    "x2": 92,
+                    "y2": 88
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 50,
+                    "w": 44,
+                    "h": 36
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        14,
+                        50
+                      ],
+                      [
+                        42,
+                        22
+                      ],
+                      [
+                        70,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "rect",
+                    "x": 26,
+                    "y": 66,
+                    "w": 12,
+                    "h": 20,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 82,
+                    "cy": 20,
+                    "r": 9
+                  },
+                  {
+                    "k": "line",
+                    "x1": 76,
+                    "y1": 88,
+                    "x2": 92,
+                    "y2": 88
+                  }
+                ],
+                "flip": "v",
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        80,
+                        50
+                      ],
+                      [
+                        36,
+                        50
+                      ],
+                      [
+                        36,
+                        14
+                      ],
+                      [
+                        80,
+                        14
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        86,
+                        50
+                      ],
+                      [
+                        58,
+                        78
+                      ],
+                      [
+                        30,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        74,
+                        34
+                      ],
+                      [
+                        62,
+                        34
+                      ],
+                      [
+                        62,
+                        14
+                      ],
+                      [
+                        74,
+                        14
+                      ]
+                    ],
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 18,
+                    "cy": 80,
+                    "r": 9
+                  },
+                  {
+                    "k": "line",
+                    "x1": 24,
+                    "y1": 12,
+                    "x2": 8,
+                    "y2": 12
+                  }
+                ],
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Top and bottom swap; the sun stays on the right.",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 50,
+                    "w": 44,
+                    "h": 36
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        14,
+                        50
+                      ],
+                      [
+                        42,
+                        22
+                      ],
+                      [
+                        70,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "rect",
+                    "x": 26,
+                    "y": 66,
+                    "w": 12,
+                    "h": 20,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 82,
+                    "cy": 20,
+                    "r": 9
+                  },
+                  {
+                    "k": "line",
+                    "x1": 76,
+                    "y1": 88,
+                    "x2": 92,
+                    "y2": 88
+                  },
+                  {
+                    "k": "line",
+                    "x1": 4,
+                    "y1": 97,
+                    "x2": 96,
+                    "y2": 97,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "label": "Water image",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 20,
+                    "y": 50,
+                    "w": 44,
+                    "h": 36
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        14,
+                        50
+                      ],
+                      [
+                        42,
+                        22
+                      ],
+                      [
+                        70,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "rect",
+                    "x": 26,
+                    "y": 66,
+                    "w": 12,
+                    "h": 20,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 82,
+                    "cy": 20,
+                    "r": 9
+                  },
+                  {
+                    "k": "line",
+                    "x1": 76,
+                    "y1": 88,
+                    "x2": 92,
+                    "y2": 88
+                  }
+                ],
+                "flip": "v"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm2-gi-27",
+          "topic": "lsb-non-verbal-reasoning",
+          "prompt": "In the box, three figures of a series are drawn in order: top-left, top-right, then bottom-left. A shaded corner and some black dots change from figure to figure. Which answer figure comes in place of the '?'",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "A",
+          "explanation": "Two things change. The shaded triangle moves one corner anticlockwise each time: top-left → bottom-left → bottom-right, so next it goes to the top-right. The number of black dots grows by one: 1, 2, 3, so next there are 4. Only figure (A) has the triangle at the top-right and 4 dots. Figure (B) still has 3 dots, figure (C) moves the triangle back to the bottom-left, and figure (D) has 5 dots.",
+          "steps": [
+            "Shaded triangle: top-left → bottom-left → bottom-right = one corner anticlockwise each step → next: top-right.",
+            "Dots: 1 → 2 → 3 → next: 4.",
+            "Figure (A) has both. (B) and (D) have the wrong number of dots; (C) has the triangle in the wrong corner."
+          ],
+          "shortcut": "Solve one change at a time: first the corner, then count the dots.",
+          "difficulty": "medium",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Series",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 0,
+                    "x2": 50,
+                    "y2": 100
+                  },
+                  {
+                    "k": "line",
+                    "x1": 0,
+                    "y1": 50,
+                    "x2": 100,
+                    "y2": 50
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        5,
+                        5
+                      ],
+                      [
+                        45,
+                        5
+                      ],
+                      [
+                        45,
+                        45
+                      ],
+                      [
+                        5,
+                        45
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        5,
+                        5
+                      ],
+                      [
+                        17,
+                        5
+                      ],
+                      [
+                        5,
+                        17
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 25,
+                    "cy": 25,
+                    "r": 2.5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        55,
+                        5
+                      ],
+                      [
+                        95,
+                        5
+                      ],
+                      [
+                        95,
+                        45
+                      ],
+                      [
+                        55,
+                        45
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        55,
+                        45
+                      ],
+                      [
+                        55,
+                        33
+                      ],
+                      [
+                        67,
+                        45
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 70,
+                    "cy": 25,
+                    "r": 2.5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 80,
+                    "cy": 25,
+                    "r": 2.5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        5,
+                        55
+                      ],
+                      [
+                        45,
+                        55
+                      ],
+                      [
+                        45,
+                        95
+                      ],
+                      [
+                        5,
+                        95
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        45,
+                        95
+                      ],
+                      [
+                        33,
+                        95
+                      ],
+                      [
+                        45,
+                        83
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 19,
+                    "cy": 79,
+                    "r": 2.5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 31,
+                    "cy": 79,
+                    "r": 2.5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 25,
+                    "cy": 69,
+                    "r": 2.5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "text",
+                    "x": 75,
+                    "y": 75,
+                    "t": "?",
+                    "size": 22
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        90,
+                        10
+                      ],
+                      [
+                        90,
+                        34
+                      ],
+                      [
+                        66,
+                        10
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 40,
+                    "cy": 40,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 60,
+                    "cy": 40,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 40,
+                    "cy": 60,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 60,
+                    "cy": 60,
+                    "r": 5,
+                    "fill": "solid"
+                  }
+                ],
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        90,
+                        10
+                      ],
+                      [
+                        90,
+                        34
+                      ],
+                      [
+                        66,
+                        10
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 38,
+                    "cy": 58,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 62,
+                    "cy": 58,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 50,
+                    "cy": 38,
+                    "r": 5,
+                    "fill": "solid"
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        10,
+                        66
+                      ],
+                      [
+                        34,
+                        90
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 40,
+                    "cy": 40,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 60,
+                    "cy": 40,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 40,
+                    "cy": 60,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 60,
+                    "cy": 60,
+                    "r": 5,
+                    "fill": "solid"
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        90,
+                        10
+                      ],
+                      [
+                        90,
+                        34
+                      ],
+                      [
+                        66,
+                        10
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 38,
+                    "cy": 38,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 62,
+                    "cy": 38,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 50,
+                    "cy": 50,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 38,
+                    "cy": 62,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 62,
+                    "cy": 62,
+                    "r": 5,
+                    "fill": "solid"
+                  }
+                ],
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Triangle moves one corner anticlockwise; one dot is added each time.",
+            "panels": [
+              {
+                "label": "1",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        10
+                      ],
+                      [
+                        34,
+                        10
+                      ],
+                      [
+                        10,
+                        34
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 50,
+                    "cy": 50,
+                    "r": 5,
+                    "fill": "solid"
+                  }
+                ]
+              },
+              {
+                "label": "2",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        10,
+                        66
+                      ],
+                      [
+                        34,
+                        90
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 40,
+                    "cy": 50,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 60,
+                    "cy": 50,
+                    "r": 5,
+                    "fill": "solid"
+                  }
+                ]
+              },
+              {
+                "label": "3",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        90,
+                        90
+                      ],
+                      [
+                        66,
+                        90
+                      ],
+                      [
+                        90,
+                        66
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 38,
+                    "cy": 58,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 62,
+                    "cy": 58,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 50,
+                    "cy": 38,
+                    "r": 5,
+                    "fill": "solid"
+                  }
+                ]
+              },
+              {
+                "label": "4",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        90,
+                        10
+                      ],
+                      [
+                        90,
+                        34
+                      ],
+                      [
+                        66,
+                        10
+                      ]
+                    ],
+                    "fill": "shade"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 40,
+                    "cy": 40,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 60,
+                    "cy": 40,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 40,
+                    "cy": 60,
+                    "r": 5,
+                    "fill": "solid"
+                  },
+                  {
+                    "k": "circle",
+                    "cx": 60,
+                    "cy": 60,
+                    "r": 5,
+                    "fill": "solid"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm2-gi-28",
+          "topic": "lsb-non-verbal-reasoning",
+          "prompt": "The figure shows a square with its two middle lines, a tilted square joining the midpoints of its sides, and a smaller square joining the midpoints of the tilted square. How many squares are there in the figure?",
+          "options": [
+            "11",
+            "9",
+            "10",
+            "7"
+          ],
+          "answer": "A",
+          "explanation": "Count by size. Biggest: the outer square (1). The middle lines cut it into 4 quarter squares (4). The tilted square joining the midpoints (1). The smallest upright square inside it (1), which the middle lines cut into 4 tiny squares (4). The middle lines cut the tilted square only into triangles, so they add no more squares. Total = 1 + 4 + 1 + 1 + 4 = 11.",
+          "steps": [
+            "Outer square: 1. Its four quarters (made by the middle lines): 4.",
+            "The tilted square (corners at the midpoints of the sides): 1.",
+            "The inner upright square: 1. The middle lines divide it into 4 tiny squares: 4.",
+            "Total = 1 + 4 + 1 + 1 + 4 = 11."
+          ],
+          "shortcut": "List squares by size from the biggest down, and do not forget the tilted one — it is the most often missed.",
+          "difficulty": "hard",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        90,
+                        50
+                      ],
+                      [
+                        50,
+                        90
+                      ],
+                      [
+                        10,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "rect",
+                    "x": 30,
+                    "y": 30,
+                    "w": 40,
+                    "h": 40
+                  }
+                ]
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "1 + 4 + 1 + 1 + 4 = 11 squares (one of each kind shaded).",
+            "panels": [
+              {
+                "label": "Outer + 4 quarters",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        90,
+                        50
+                      ],
+                      [
+                        50,
+                        90
+                      ],
+                      [
+                        10,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "rect",
+                    "x": 30,
+                    "y": 30,
+                    "w": 40,
+                    "h": 40
+                  },
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 40,
+                    "h": 40,
+                    "fill": "shade"
+                  }
+                ]
+              },
+              {
+                "label": "Tilted (1)",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        90,
+                        50
+                      ],
+                      [
+                        50,
+                        90
+                      ],
+                      [
+                        10,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "rect",
+                    "x": 30,
+                    "y": 30,
+                    "w": 40,
+                    "h": 40
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        90,
+                        50
+                      ],
+                      [
+                        50,
+                        90
+                      ],
+                      [
+                        10,
+                        50
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              },
+              {
+                "label": "Inner + 4 tiny",
+                "items": [
+                  {
+                    "k": "rect",
+                    "x": 10,
+                    "y": 10,
+                    "w": 80,
+                    "h": 80
+                  },
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 10,
+                    "x2": 50,
+                    "y2": 90
+                  },
+                  {
+                    "k": "line",
+                    "x1": 10,
+                    "y1": 50,
+                    "x2": 90,
+                    "y2": 50
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        90,
+                        50
+                      ],
+                      [
+                        50,
+                        90
+                      ],
+                      [
+                        10,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "rect",
+                    "x": 30,
+                    "y": 30,
+                    "w": 40,
+                    "h": 40
+                  },
+                  {
+                    "k": "rect",
+                    "x": 30,
+                    "y": 30,
+                    "w": 20,
+                    "h": 20,
+                    "fill": "shade"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "mock": 3,
+      "questions": [
+        {
+          "id": "lm3-gi-02",
+          "topic": "lsb-analogy",
+          "prompt": "Select the number that is related to the third number in the same way as the second number is related to the first number.\n25 : 36 :: 49 : ?",
+          "options": [
+            "81",
+            "56",
+            "60",
+            "64"
+          ],
+          "answer": "D",
+          "explanation": "25 = 5² and 36 = 6² (the square of the next number). 49 = 7², so the answer is 8² = 64.",
+          "steps": [
+            "25 = 5², 36 = 6²: the square of n is followed by the square of n + 1.",
+            "49 = 7², so the answer is 8² = 64."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-gi-03",
+          "topic": "lsb-analogy",
+          "prompt": "Select the option that is related to the third term in the same way as the second term is related to the first term.\nBCD : 24 :: FGH : ?",
+          "options": [
+            "210",
+            "504",
+            "21",
+            "336"
+          ],
+          "answer": "D",
+          "explanation": "Multiply the alphabet positions: B × C × D = 2 × 3 × 4 = 24. So F × G × H = 6 × 7 × 8 = 336.",
+          "steps": [
+            "Positions: B = 2, C = 3, D = 4. Their sum is 9, but their product is 24 ✓.",
+            "F = 6, G = 7, H = 8.",
+            "6 × 7 × 8 = 336."
+          ],
+          "shortcut": "If the sum does not match, try the product.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-gi-04",
+          "topic": "lsb-classification",
+          "prompt": "Select the odd one out.\nCopper, Iron, Brass, Aluminium",
+          "options": [
+            "Brass",
+            "Copper",
+            "Iron",
+            "Aluminium"
+          ],
+          "answer": "A",
+          "explanation": "Copper, iron and aluminium are pure metals (elements). Brass is an alloy made of copper and zinc.",
+          "steps": [
+            "Copper, iron and aluminium are elements found in the periodic table.",
+            "Brass is a mixture (alloy) of copper and zinc.",
+            "So brass is the odd one."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-gi-06",
+          "topic": "lsb-classification",
+          "prompt": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd one.\nEFG, IJK, OPQ, RST",
+          "options": [
+            "EFG",
+            "RST",
+            "IJK",
+            "OPQ"
+          ],
+          "answer": "B",
+          "explanation": "All four are three letters in a row, but EFG, IJK and OPQ start with a vowel (E, I, O). RST starts with a consonant.",
+          "steps": [
+            "Each cluster is three consecutive letters, so that is not the difference.",
+            "Look at the first letters: E, I, O are vowels; R is a consonant.",
+            "RST is the odd one."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-gi-07",
+          "topic": "lsb-series",
+          "prompt": "Select the number that will come next in the series.\n1, 8, 27, 64, 125, ?",
+          "options": [
+            "196",
+            "216",
+            "225",
+            "343"
+          ],
+          "answer": "B",
+          "explanation": "The terms are cubes: 1³, 2³, 3³, 4³, 5³. The next term is 6³ = 216.",
+          "steps": [
+            "1 = 1³, 8 = 2³, 27 = 3³, 64 = 4³, 125 = 5³.",
+            "Next is 6³ = 216."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-gi-08",
+          "topic": "lsb-series",
+          "prompt": "Select the letter that will come next in the series.\nZ, W, S, N, ?",
+          "options": [
+            "H",
+            "I",
+            "G",
+            "J"
+          ],
+          "answer": "A",
+          "explanation": "The letters move back by 3, 4, 5 and then 6 places: Z(26) → W(23) → S(19) → N(14) → H(8).",
+          "steps": [
+            "Z = 26, W = 23, S = 19, N = 14.",
+            "The gaps are −3, −4, −5, so the next gap is −6.",
+            "14 − 6 = 8 → H."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-gi-10",
+          "topic": "lsb-coding-decoding",
+          "prompt": "In a certain code, ROSE is written as 6821, CHAIR is written as 73456 and PREACH is written as 961473. How is SEARCH written in that code?",
+          "options": [
+            "214763",
+            "241673",
+            "214673",
+            "214637"
+          ],
+          "answer": "C",
+          "explanation": "From the three words: S = 2, E = 1, A = 4, R = 6, C = 7, H = 3. So SEARCH = 2 1 4 6 7 3 = 214673.",
+          "steps": [
+            "ROSE = 6821 gives R = 6, O = 8, S = 2, E = 1.",
+            "CHAIR = 73456 gives C = 7, H = 3, A = 4, I = 5, R = 6 (R = 6 matches).",
+            "PREACH = 961473 confirms P = 9 and the rest.",
+            "SEARCH = S2 E1 A4 R6 C7 H3 = 214673."
+          ],
+          "shortcut": "Each letter has one fixed digit — build a small table.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-gi-11",
+          "topic": "lsb-coding-decoding",
+          "prompt": "In a certain code language, NORTH is written as HTRON. How will SOUTH be written in that language?",
+          "options": [
+            "HTOUS",
+            "STUOH",
+            "HUTOS",
+            "HTUOS"
+          ],
+          "answer": "D",
+          "explanation": "NORTH is written in reverse order: H-T-R-O-N. So SOUTH in reverse is H-T-U-O-S = HTUOS.",
+          "steps": [
+            "NORTH backwards is HTRON, which is the code.",
+            "Write SOUTH backwards: H, T, U, O, S.",
+            "Answer: HTUOS."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-gi-12",
+          "topic": "lsb-coding-decoding",
+          "prompt": "In a certain code, BE is written as 47 and CAT is written as 57. How is DOG written in that code?",
+          "options": [
+            "26",
+            "55",
+            "52",
+            "59"
+          ],
+          "answer": "B",
+          "explanation": "Each letter is given its position counted from Z (reverse order: A = 26, B = 25 … Z = 1) and the values are added. DOG = 23 + 12 + 20 = 55.",
+          "steps": [
+            "Normal positions give B + E = 2 + 5 = 7, not 47. Try reverse positions (27 − n).",
+            "B = 25, E = 22 → 47 ✓. C = 24, A = 26, T = 7 → 57 ✓.",
+            "D = 23, O = 12, G = 20 → 23 + 12 + 20 = 55."
+          ],
+          "shortcut": "Reverse position = 27 − normal position.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-gi-13",
+          "topic": "lsb-blood-relations",
+          "prompt": "A @ B means A is the father of B; A # B means A is the wife of B; A $ B means A is the brother of B. If P @ Q $ R # S, how is P related to S?",
+          "options": [
+            "Father-in-law",
+            "Father",
+            "Brother-in-law",
+            "Uncle"
+          ],
+          "answer": "A",
+          "explanation": "P is the father of Q; Q is the brother of R, so R is also P's child; R is the wife of S. So P is the father of S's wife — P is S's father-in-law.",
+          "steps": [
+            "P @ Q: P is Q's father.",
+            "Q $ R: Q is R's brother, so R is also P's child.",
+            "R # S: R is S's wife, so R is P's daughter and S is her husband.",
+            "The father of one's wife is the father-in-law."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "family",
+            "note": "P is the father of S's wife R.",
+            "people": [
+              {
+                "id": "P",
+                "label": "P",
+                "gender": "m"
+              },
+              {
+                "id": "Q",
+                "label": "Q",
+                "gender": "m"
+              },
+              {
+                "id": "R",
+                "label": "R",
+                "gender": "f"
+              },
+              {
+                "id": "S",
+                "label": "S",
+                "gender": "m"
+              }
+            ],
+            "couples": [
+              [
+                "S",
+                "R"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "P"
+                ],
+                "child": "Q"
+              },
+              {
+                "parents": [
+                  "P"
+                ],
+                "child": "R"
+              }
+            ],
+            "highlight": [
+              "P",
+              "S"
+            ]
+          }
+        },
+        {
+          "id": "lm3-gi-14",
+          "topic": "lsb-blood-relations",
+          "prompt": "Introducing a boy, Padma (a woman) said, \"He is the son of my mother's only daughter-in-law.\" How is the boy related to Padma?",
+          "options": [
+            "Son",
+            "Brother",
+            "Nephew",
+            "Cousin"
+          ],
+          "answer": "C",
+          "explanation": "Padma's mother's daughter-in-law is the wife of Padma's brother (Padma herself is a daughter, not a daughter-in-law). Her son is Padma's brother's son — Padma's nephew.",
+          "steps": [
+            "A mother's daughter-in-law is the wife of her son.",
+            "So the lady is the wife of Padma's brother.",
+            "The boy is the son of Padma's brother → Padma's nephew."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "family",
+            "note": "The boy is the son of Padma's brother.",
+            "people": [
+              {
+                "id": "M",
+                "label": "Padma's mother",
+                "gender": "f"
+              },
+              {
+                "id": "Pa",
+                "label": "Padma",
+                "gender": "f"
+              },
+              {
+                "id": "B",
+                "label": "Brother",
+                "gender": "m"
+              },
+              {
+                "id": "W",
+                "label": "Brother's wife",
+                "gender": "f"
+              },
+              {
+                "id": "Boy",
+                "label": "Boy",
+                "gender": "m"
+              }
+            ],
+            "couples": [
+              [
+                "B",
+                "W"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "M"
+                ],
+                "child": "Pa"
+              },
+              {
+                "parents": [
+                  "M"
+                ],
+                "child": "B"
+              },
+              {
+                "parents": [
+                  "B",
+                  "W"
+                ],
+                "child": "Boy"
+              }
+            ],
+            "highlight": [
+              "Pa",
+              "Boy"
+            ]
+          }
+        },
+        {
+          "id": "lm3-gi-15",
+          "topic": "lsb-direction-distance",
+          "prompt": "Stanzin walks 7 km towards the East, then 9 km towards the North, then 3 km towards the West and finally 6 km towards the South. How far is he now from his starting point?",
+          "options": [
+            "7 km",
+            "4 km",
+            "25 km",
+            "5 km"
+          ],
+          "answer": "D",
+          "explanation": "East–West: 7 − 3 = 4 km East. North–South: 9 − 6 = 3 km North. Distance = √(4² + 3²) = 5 km.",
+          "steps": [
+            "Net East = 7 − 3 = 4 km.",
+            "Net North = 9 − 6 = 3 km.",
+            "Distance = √(16 + 9) = √25 = 5 km."
+          ],
+          "shortcut": "3-4-5 triangle.",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "path",
+            "note": "He ends 4 km East and 3 km North of the start.",
+            "start": "Start",
+            "end": "End",
+            "steps": [
+              {
+                "dir": "E",
+                "dist": 7
+              },
+              {
+                "dir": "N",
+                "dist": 9
+              },
+              {
+                "dir": "W",
+                "dist": 3
+              },
+              {
+                "dir": "S",
+                "dist": 6
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm3-gi-16",
+          "topic": "lsb-direction-distance",
+          "prompt": "One morning after sunrise, Angmo was standing facing a pole. The shadow of the pole fell exactly to her right. Which direction was she facing?",
+          "options": [
+            "North",
+            "South",
+            "East",
+            "West"
+          ],
+          "answer": "B",
+          "explanation": "In the morning the Sun is in the East, so shadows fall towards the West. The shadow is on her right, so her right hand points West. A person whose right is West is facing South.",
+          "steps": [
+            "Morning Sun is in the East → shadows point West.",
+            "The shadow is to her right, so her right side is West.",
+            "If your right is West, you are facing South."
+          ],
+          "shortcut": "Facing North: right = East. Facing South: right = West.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-gi-17",
+          "topic": "lsb-syllogism",
+          "prompt": "Read the given statements and conclusions carefully. Assuming the statements to be true, decide which of the conclusions logically follow(s).\nStatements:\nSome chairs are tables.\nSome tables are doors.\nConclusions:\nI. Some chairs are doors.\nII. No chair is a door.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "C",
+          "explanation": "Chairs and doors are linked only through tables, so neither conclusion is certain on its own. But I and II are opposites about the same two groups — one of them must be true. So either I or II follows.",
+          "steps": [
+            "Chairs overlap tables; doors overlap tables. Chairs and doors may or may not meet.",
+            "I ('Some chairs are doors') is not certain. II ('No chair is a door') is not certain.",
+            "I and II talk about the same pair (chairs, doors) and are exact opposites (Some vs No).",
+            "So exactly one of them must be true → Either I or II follows."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "Chairs and doors may or may not overlap.",
+            "circles": [
+              {
+                "label": "chairs",
+                "cx": 80,
+                "cy": 100,
+                "r": 55
+              },
+              {
+                "label": "tables",
+                "cx": 160,
+                "cy": 100,
+                "r": 55
+              },
+              {
+                "label": "doors",
+                "cx": 240,
+                "cy": 100,
+                "r": 55
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm3-gi-18",
+          "topic": "lsb-syllogism",
+          "prompt": "Read the given statements and conclusions carefully. Assuming the statements to be true, decide which of the conclusions logically follow(s).\nStatements:\nAll doctors are graduates.\nSome graduates are teachers.\nNo teacher is a farmer.\nConclusions:\nI. Some graduates are not farmers.\nII. Some doctors are teachers.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Both conclusions I and II follow",
+            "Neither conclusion I nor II follows"
+          ],
+          "answer": "A",
+          "explanation": "The graduates who are teachers can never be farmers, so some graduates are not farmers (I follows). Teachers overlap graduates, but they may miss the doctors part, so II is not certain.",
+          "steps": [
+            "Draw doctors inside graduates; teachers overlap graduates; farmers stay away from teachers.",
+            "I: graduates who are teachers are not farmers → 'Some graduates are not farmers' ✓.",
+            "II: teachers may overlap only the part of graduates outside doctors → not certain ✗.",
+            "Only I follows."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "venn",
+            "note": "Teachers touch graduates but may miss doctors.",
+            "circles": [
+              {
+                "label": "graduates",
+                "cx": 110,
+                "cy": 100,
+                "r": 80
+              },
+              {
+                "label": "doctors",
+                "cx": 85,
+                "cy": 100,
+                "r": 35
+              },
+              {
+                "label": "teachers",
+                "cx": 205,
+                "cy": 100,
+                "r": 45
+              },
+              {
+                "label": "farmers",
+                "cx": 285,
+                "cy": 100,
+                "r": 30
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm3-gi-19",
+          "topic": "lsb-math-operations",
+          "prompt": "If '×' stands for '−', '÷' stands for '+', '+' stands for '÷' and '−' stands for '×', then what is the value of:\n54 + 6 ÷ 4 − 3 × 10",
+          "options": [
+            "11",
+            "13",
+            "9",
+            "21"
+          ],
+          "answer": "A",
+          "explanation": "Replacing the signs gives 54 ÷ 6 + 4 × 3 − 10 = 9 + 12 − 10 = 11.",
+          "steps": [
+            "Replace each sign: + → ÷, ÷ → +, − → ×, × → −.",
+            "54 ÷ 6 + 4 × 3 − 10.",
+            "9 + 12 − 10 = 11."
+          ],
+          "shortcut": "Rewrite carefully sign by sign before solving.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-gi-20",
+          "topic": "lsb-math-operations",
+          "prompt": "If 7 $ 3 = 40 and 9 $ 5 = 56, then what is the value of 11 $ 6?",
+          "options": [
+            "77",
+            "66",
+            "85",
+            "95"
+          ],
+          "answer": "C",
+          "explanation": "a $ b = (a + b) × (a − b) = a² − b². 7 $ 3 = 10 × 4 = 40; 9 $ 5 = 14 × 4 = 56. So 11 $ 6 = 17 × 5 = 85.",
+          "steps": [
+            "Test 7 $ 3: 7 × 3 = 21 ✗; 7² − 3² = 49 − 9 = 40 ✓.",
+            "Confirm 9 $ 5: 81 − 25 = 56 ✓.",
+            "11 $ 6 = 121 − 36 = 85."
+          ],
+          "shortcut": "a² − b² = (a + b)(a − b): 17 × 5 = 85.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-gi-21",
+          "topic": "lsb-calendar-clock",
+          "prompt": "1 January 2026 was a Thursday. What day of the week will 1 January 2027 be?",
+          "options": [
+            "Thursday",
+            "Saturday",
+            "Wednesday",
+            "Friday"
+          ],
+          "answer": "D",
+          "explanation": "2026 is not a leap year, so it has 365 days = 52 weeks + 1 odd day. 1 January 2027 is one day after Thursday = Friday.",
+          "steps": [
+            "2026 is not divisible by 4, so it is an ordinary year of 365 days.",
+            "365 = 52 × 7 + 1 → 1 odd day.",
+            "Thursday + 1 = Friday."
+          ],
+          "shortcut": "Ordinary year → +1 day; leap year → +2 days.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-gi-22",
+          "topic": "lsb-calendar-clock",
+          "prompt": "A clock shows the time as 4:40. What time will its mirror image (mirror placed vertically) show?",
+          "options": [
+            "8:20",
+            "7:40",
+            "7:20",
+            "6:20"
+          ],
+          "answer": "C",
+          "explanation": "For a mirror image, subtract the time from 11:60. 11:60 − 4:40 = 7:20.",
+          "steps": [
+            "Write 12:00 as 11:60.",
+            "11:60 − 4:40 = 7:20.",
+            "The mirror shows 7:20."
+          ],
+          "shortcut": "Mirror time = 11:60 − given time.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-gi-23",
+          "topic": "lsb-order-ranking",
+          "prompt": "In a row of 40 children facing North, Dolma is 15th from the left end. Tashi is 6 places to the right of Dolma. What is Tashi's position from the right end?",
+          "options": [
+            "20th",
+            "19th",
+            "21st",
+            "25th"
+          ],
+          "answer": "A",
+          "explanation": "Tashi is 15 + 6 = 21st from the left. Position from the right = 40 − 21 + 1 = 20th.",
+          "steps": [
+            "Tashi from the left = 15 + 6 = 21st.",
+            "From the right = Total − left position + 1 = 40 − 21 + 1 = 20th."
+          ],
+          "shortcut": "Right rank = Total − Left rank + 1.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-gi-24",
+          "topic": "lsb-venn-diagrams",
+          "prompt": "Which option best describes the Venn diagram for the classes: Ladakh, India, Asia?",
+          "options": [
+            "Three separate circles",
+            "Three circles, one inside another (Ladakh inside India inside Asia)",
+            "Two separate circles inside a third circle",
+            "Two overlapping circles and one separate circle"
+          ],
+          "answer": "B",
+          "explanation": "Ladakh is a part of India, and India is a part of Asia. So the Ladakh circle lies inside the India circle, which lies inside the Asia circle.",
+          "steps": [
+            "Ladakh is completely inside India.",
+            "India is completely inside Asia.",
+            "So the circles are nested: one inside another."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "venn",
+            "note": "Ladakh ⊂ India ⊂ Asia.",
+            "circles": [
+              {
+                "label": "Asia",
+                "cx": 160,
+                "cy": 100,
+                "r": 95
+              },
+              {
+                "label": "India",
+                "cx": 160,
+                "cy": 115,
+                "r": 62
+              },
+              {
+                "label": "Ladakh",
+                "cx": 160,
+                "cy": 135,
+                "r": 30
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm3-gi-25",
+          "topic": "lsb-seating-arrangement",
+          "prompt": "Seven people J, K, L, M, N, O and P sit in a row facing North.\n• N sits exactly in the middle of the row.\n• Only two people sit between N and M, and M sits to the right of N.\n• J and K are both immediate neighbours of N, and J sits to the left of K.\n• L sits at one of the ends.\n• O does not sit next to L.\nWho sits third to the left of O?",
+          "options": [
+            "P",
+            "N",
+            "L",
+            "J"
+          ],
+          "answer": "D",
+          "explanation": "The order from left to right is L, P, J, N, K, O, M. O is 6th, so third to its left is the 3rd seat — J.",
+          "steps": [
+            "N is in the middle → seat 4. M is three seats to its right → seat 7.",
+            "J and K sit next to N with J on the left → J = 3, K = 5.",
+            "L is at an end; seat 7 is taken, so L = 1.",
+            "O and P take seats 2 and 6. O cannot sit next to L, so O = 6 and P = 2.",
+            "Order: L P J N K O M. Third to the left of O (seat 6) is seat 3 = J."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "L",
+              "P",
+              "J",
+              "N",
+              "K",
+              "O",
+              "M"
+            ],
+            "facing": "north"
+          }
+        },
+        {
+          "id": "lm3-gi-26",
+          "topic": "lsb-non-verbal-reasoning",
+          "prompt": "In the given figure, the midpoints of the three sides of a triangle are joined to form a smaller upside-down triangle inside it. How many triangles does the figure contain in all?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "answer": "B",
+          "explanation": "Joining the midpoints cuts the big triangle into 4 small triangles: 3 pointing up at the corners and 1 pointing down in the middle. Add the big outer triangle itself. Total = 4 + 1 = 5. No two small triangles together make another triangle (two of them side by side make a four-sided shape).",
+          "steps": [
+            "Small triangles: 3 at the corners + 1 upside-down in the middle = 4.",
+            "The whole big triangle: 1.",
+            "Total = 4 + 1 = 5."
+          ],
+          "shortcut": "Midpoints joined once → always 5 triangles (4 small + 1 big).",
+          "difficulty": "easy",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        90,
+                        90
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        30,
+                        50
+                      ],
+                      [
+                        70,
+                        50
+                      ],
+                      [
+                        50,
+                        90
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "4 small + 1 big = 5 triangles.",
+            "panels": [
+              {
+                "label": "Small (4)",
+                "items": [
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        90,
+                        90
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        30,
+                        50
+                      ],
+                      [
+                        70,
+                        50
+                      ],
+                      [
+                        50,
+                        90
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        30,
+                        50
+                      ],
+                      [
+                        70,
+                        50
+                      ],
+                      [
+                        50,
+                        90
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              },
+              {
+                "label": "Big (1)",
+                "items": [
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        90,
+                        90
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        30,
+                        50
+                      ],
+                      [
+                        70,
+                        50
+                      ],
+                      [
+                        50,
+                        90
+                      ]
+                    ]
+                  },
+                  {
+                    "k": "poly",
+                    "points": [
+                      [
+                        50,
+                        10
+                      ],
+                      [
+                        10,
+                        90
+                      ],
+                      [
+                        90,
+                        90
+                      ]
+                    ],
+                    "fill": "shade"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm3-gi-27",
+          "topic": "lsb-non-verbal-reasoning",
+          "prompt": "The group 'F7NG' is held in front of a mirror placed on its right. Which answer figure shows how 'F7NG' appears in the mirror?",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "C",
+          "explanation": "A mirror on the right does two things at once: it reverses the order of the characters (the G now comes first, on the left) and it draws every character backwards. Only figure (C) has both. Figure (A) draws each character backwards but keeps the old order, figure (B) reverses the order but leaves the characters the right way round, and figure (D) is the water image (upside down).",
+          "steps": [
+            "Mirror image = order reversed + every character flipped left to right.",
+            "So a backwards G must be on the LEFT and a backwards F on the RIGHT.",
+            "Figure (C). (A) = characters flipped only, (B) = order reversed only, (D) = water image."
+          ],
+          "shortcut": "Check only the two end characters: the backwards G on the left and the backwards F on the right.",
+          "difficulty": "medium",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "F7NG",
+                    "size": 26
+                  },
+                  {
+                    "k": "line",
+                    "x1": 97,
+                    "y1": 4,
+                    "x2": 97,
+                    "y2": 96,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "GN7F",
+                    "size": 26
+                  }
+                ],
+                "flip": "h",
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "GN7F",
+                    "size": 26
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "F7NG",
+                    "size": 26
+                  }
+                ],
+                "flip": "h",
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "F7NG",
+                    "size": 26
+                  }
+                ],
+                "flip": "v",
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Order reversed and each character flipped.",
+            "panels": [
+              {
+                "label": "Figure",
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "F7NG",
+                    "size": 26
+                  },
+                  {
+                    "k": "line",
+                    "x1": 97,
+                    "y1": 4,
+                    "x2": 97,
+                    "y2": 96,
+                    "dashed": true
+                  }
+                ]
+              },
+              {
+                "label": "Mirror image",
+                "items": [
+                  {
+                    "k": "text",
+                    "x": 50,
+                    "y": 50,
+                    "t": "F7NG",
+                    "size": 26
+                  }
+                ],
+                "flip": "h"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm3-gi-28",
+          "topic": "lsb-non-verbal-reasoning",
+          "prompt": "A box shows the first three figures of a series in order (top-left, top-right, bottom-left): an arrow and some short upright marks. Find the rule and pick the answer figure that should replace the '?'.",
+          "options": [
+            "Figure (A)",
+            "Figure (B)",
+            "Figure (C)",
+            "Figure (D)"
+          ],
+          "answer": "D",
+          "explanation": "The arrow turns 135° clockwise each step (three-eighths of a full turn): up → down-right (south-east) → left (west). One more 135° clockwise turn from west gives up-right (north-east). The short marks at the bottom grow by one each step: 1, 2, 3, so next there are 4. Only figure (D) has the arrow pointing up-right with 4 marks. Figure (A) has the right arrow but only 3 marks, figure (B) turns the arrow only 45° (to north-west), and figure (C) points the arrow straight down.",
+          "steps": [
+            "Arrow: up (0°) → south-east (135°) → west (270°). Each step adds 135° clockwise.",
+            "Next: 270° + 135° = 405° = 360° + 45° → north-east (up-right).",
+            "Marks: 1 → 2 → 3 → next: 4.",
+            "Figure (D). (A) has 3 marks; (B) and (C) have the arrow pointing the wrong way."
+          ],
+          "shortcut": "When the turn is large, add the angles and subtract 360°: 270 + 135 − 360 = 45° = north-east.",
+          "difficulty": "hard",
+          "figure": {
+            "type": "figures",
+            "panels": [
+              {
+                "label": "Series",
+                "items": [
+                  {
+                    "k": "line",
+                    "x1": 50,
+                    "y1": 0,
+                    "x2": 50,
+                    "y2": 100
+                  },
+                  {
+                    "k": "line",
+                    "x1": 0,
+                    "y1": 50,
+                    "x2": 100,
+                    "y2": 50
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 25,
+                    "y1": 36,
+                    "x2": 25,
+                    "y2": 14
+                  },
+                  {
+                    "k": "line",
+                    "x1": 7,
+                    "y1": 40,
+                    "x2": 7,
+                    "y2": 46
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 67.22,
+                    "y1": 17.22,
+                    "x2": 82.78,
+                    "y2": 32.78
+                  },
+                  {
+                    "k": "line",
+                    "x1": 57,
+                    "y1": 40,
+                    "x2": 57,
+                    "y2": 46
+                  },
+                  {
+                    "k": "line",
+                    "x1": 61,
+                    "y1": 40,
+                    "x2": 61,
+                    "y2": 46
+                  },
+                  {
+                    "k": "arrow",
+                    "x1": 36,
+                    "y1": 75,
+                    "x2": 14,
+                    "y2": 75
+                  },
+                  {
+                    "k": "line",
+                    "x1": 7,
+                    "y1": 90,
+                    "x2": 7,
+                    "y2": 96
+                  },
+                  {
+                    "k": "line",
+                    "x1": 11,
+                    "y1": 90,
+                    "x2": 11,
+                    "y2": 96
+                  },
+                  {
+                    "k": "line",
+                    "x1": 15,
+                    "y1": 90,
+                    "x2": 15,
+                    "y2": 96
+                  },
+                  {
+                    "k": "text",
+                    "x": 75,
+                    "y": 75,
+                    "t": "?",
+                    "size": 22
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 34.44,
+                    "y1": 65.56,
+                    "x2": 65.56,
+                    "y2": 34.44
+                  },
+                  {
+                    "k": "line",
+                    "x1": 14,
+                    "y1": 80,
+                    "x2": 14,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 22,
+                    "y1": 80,
+                    "x2": 22,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 80,
+                    "x2": 30,
+                    "y2": 92
+                  }
+                ],
+                "label": "(A)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 65.56,
+                    "y1": 65.56,
+                    "x2": 34.44,
+                    "y2": 34.44
+                  },
+                  {
+                    "k": "line",
+                    "x1": 14,
+                    "y1": 80,
+                    "x2": 14,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 22,
+                    "y1": 80,
+                    "x2": 22,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 80,
+                    "x2": 30,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 38,
+                    "y1": 80,
+                    "x2": 38,
+                    "y2": 92
+                  }
+                ],
+                "label": "(B)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 28,
+                    "x2": 50,
+                    "y2": 72
+                  },
+                  {
+                    "k": "line",
+                    "x1": 14,
+                    "y1": 80,
+                    "x2": 14,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 22,
+                    "y1": 80,
+                    "x2": 22,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 80,
+                    "x2": 30,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 38,
+                    "y1": 80,
+                    "x2": 38,
+                    "y2": 92
+                  }
+                ],
+                "label": "(C)"
+              },
+              {
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 34.44,
+                    "y1": 65.56,
+                    "x2": 65.56,
+                    "y2": 34.44
+                  },
+                  {
+                    "k": "line",
+                    "x1": 14,
+                    "y1": 80,
+                    "x2": 14,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 22,
+                    "y1": 80,
+                    "x2": 22,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 80,
+                    "x2": 30,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 38,
+                    "y1": 80,
+                    "x2": 38,
+                    "y2": 92
+                  }
+                ],
+                "label": "(D)"
+              }
+            ]
+          },
+          "diagram": {
+            "type": "figures",
+            "note": "Arrow +135° clockwise each step; one mark added each step.",
+            "panels": [
+              {
+                "label": "1",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 50,
+                    "y1": 72,
+                    "x2": 50,
+                    "y2": 28
+                  },
+                  {
+                    "k": "line",
+                    "x1": 14,
+                    "y1": 80,
+                    "x2": 14,
+                    "y2": 92
+                  }
+                ]
+              },
+              {
+                "label": "2",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 34.44,
+                    "y1": 34.44,
+                    "x2": 65.56,
+                    "y2": 65.56
+                  },
+                  {
+                    "k": "line",
+                    "x1": 14,
+                    "y1": 80,
+                    "x2": 14,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 22,
+                    "y1": 80,
+                    "x2": 22,
+                    "y2": 92
+                  }
+                ]
+              },
+              {
+                "label": "3",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 72,
+                    "y1": 50,
+                    "x2": 28,
+                    "y2": 50
+                  },
+                  {
+                    "k": "line",
+                    "x1": 14,
+                    "y1": 80,
+                    "x2": 14,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 22,
+                    "y1": 80,
+                    "x2": 22,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 80,
+                    "x2": 30,
+                    "y2": 92
+                  }
+                ]
+              },
+              {
+                "label": "4",
+                "items": [
+                  {
+                    "k": "arrow",
+                    "x1": 34.44,
+                    "y1": 65.56,
+                    "x2": 65.56,
+                    "y2": 34.44
+                  },
+                  {
+                    "k": "line",
+                    "x1": 14,
+                    "y1": 80,
+                    "x2": 14,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 22,
+                    "y1": 80,
+                    "x2": 22,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 30,
+                    "y1": 80,
+                    "x2": 30,
+                    "y2": 92
+                  },
+                  {
+                    "k": "line",
+                    "x1": 38,
+                    "y1": 80,
+                    "x2": 38,
+                    "y2": 92
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

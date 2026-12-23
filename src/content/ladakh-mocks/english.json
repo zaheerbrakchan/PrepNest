@@ -1,0 +1,1531 @@
+{
+  "section": "english",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "lm1-en-01",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "According to the passage, what is the main problem faced by farmers in the region?",
+          "passage": "In the high, cold desert of the trans-Himalaya, farmers face a strange problem: water arrives at the wrong time. Most villages depend on streams fed by melting glaciers and snow. In early spring, when barley and wheat must be sown, these streams are still thin, because the sun is not yet strong enough to melt the ice higher up. By early summer the flow swells, but by then the best time for sowing has already passed. As glaciers shrink in a warming climate, even this late supply has become less dependable.\n\nSome communities have responded with an idea that sounds almost too simple to work. During winter, water from a stream is carried downhill through buried pipes. Because the source lies much higher than the outlet, the water is pushed up through a vertical pipe at the outlet and sprays into the freezing night air. It freezes layer by layer into a tall cone of ice, sometimes higher than a two-storey building. The cone shape matters: it exposes far less surface to the sun than a flat sheet of ice of the same volume, so it melts slowly. When spring arrives, the ice cone releases water steadily, just when the fields need it most.\n\nThese structures are cheap, use no electricity and can be built and maintained by villagers themselves. Yet they are not a cure for every difficulty. A warm winter can leave a cone stunted, and a badly chosen site may receive too much afternoon sun. Their builders also warn that such local storage can never replace the vast natural reservoirs that glaciers represent.\n\nWhat the ice cones offer, then, is not a substitute for glaciers but a bridge across a dangerous gap in the calendar. Their real value may lie as much in the confidence they give communities as in the water they hold: proof that people living in harsh places are not merely victims of a changing climate but can shape their own response to it.",
+          "options": [
+            "There is no water in the region at any time of the year.",
+            "The streams carry too much water in early spring and flood the fields.",
+            "Water is scarce in early spring, when it is needed for sowing, and plentiful only later.",
+            "Farmers do not know how to grow barley and wheat."
+          ],
+          "answer": "C",
+          "explanation": "The first paragraph says water 'arrives at the wrong time': streams are thin in early spring when crops must be sown, and the flow swells only in early summer, after the best sowing time has passed.",
+          "steps": [
+            "Read the first paragraph — it states the problem.",
+            "Key line: 'water arrives at the wrong time'.",
+            "Spring = thin streams (sowing time); early summer = more water (too late).",
+            "'No water at any time' is too extreme; 'too much water in spring' is the opposite of what is said."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-en-02",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "Why, according to the passage, is the ice built in the shape of a cone?",
+          "passage": "In the high, cold desert of the trans-Himalaya, farmers face a strange problem: water arrives at the wrong time. Most villages depend on streams fed by melting glaciers and snow. In early spring, when barley and wheat must be sown, these streams are still thin, because the sun is not yet strong enough to melt the ice higher up. By early summer the flow swells, but by then the best time for sowing has already passed. As glaciers shrink in a warming climate, even this late supply has become less dependable.\n\nSome communities have responded with an idea that sounds almost too simple to work. During winter, water from a stream is carried downhill through buried pipes. Because the source lies much higher than the outlet, the water is pushed up through a vertical pipe at the outlet and sprays into the freezing night air. It freezes layer by layer into a tall cone of ice, sometimes higher than a two-storey building. The cone shape matters: it exposes far less surface to the sun than a flat sheet of ice of the same volume, so it melts slowly. When spring arrives, the ice cone releases water steadily, just when the fields need it most.\n\nThese structures are cheap, use no electricity and can be built and maintained by villagers themselves. Yet they are not a cure for every difficulty. A warm winter can leave a cone stunted, and a badly chosen site may receive too much afternoon sun. Their builders also warn that such local storage can never replace the vast natural reservoirs that glaciers represent.\n\nWhat the ice cones offer, then, is not a substitute for glaciers but a bridge across a dangerous gap in the calendar. Their real value may lie as much in the confidence they give communities as in the water they hold: proof that people living in harsh places are not merely victims of a changing climate but can shape their own response to it.",
+          "options": [
+            "A cone exposes less surface to the sun than a flat sheet, so it melts slowly.",
+            "A cone is easier to build than a flat sheet of ice.",
+            "A cone can be seen from a long distance by travellers.",
+            "A cone collects more snow from the sky during winter."
+          ],
+          "answer": "A",
+          "explanation": "The passage says: 'it exposes far less surface to the sun than a flat sheet of ice of the same volume, so it melts slowly.' Slow melting gives water steadily in spring.",
+          "steps": [
+            "Find the line 'The cone shape matters'.",
+            "The reason follows: less surface to the sun → slow melting.",
+            "The other reasons (easy to build, visible, collects snow) are not given."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-en-03",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "Which of the following is NOT mentioned in the passage as a limitation of the ice cones?",
+          "passage": "In the high, cold desert of the trans-Himalaya, farmers face a strange problem: water arrives at the wrong time. Most villages depend on streams fed by melting glaciers and snow. In early spring, when barley and wheat must be sown, these streams are still thin, because the sun is not yet strong enough to melt the ice higher up. By early summer the flow swells, but by then the best time for sowing has already passed. As glaciers shrink in a warming climate, even this late supply has become less dependable.\n\nSome communities have responded with an idea that sounds almost too simple to work. During winter, water from a stream is carried downhill through buried pipes. Because the source lies much higher than the outlet, the water is pushed up through a vertical pipe at the outlet and sprays into the freezing night air. It freezes layer by layer into a tall cone of ice, sometimes higher than a two-storey building. The cone shape matters: it exposes far less surface to the sun than a flat sheet of ice of the same volume, so it melts slowly. When spring arrives, the ice cone releases water steadily, just when the fields need it most.\n\nThese structures are cheap, use no electricity and can be built and maintained by villagers themselves. Yet they are not a cure for every difficulty. A warm winter can leave a cone stunted, and a badly chosen site may receive too much afternoon sun. Their builders also warn that such local storage can never replace the vast natural reservoirs that glaciers represent.\n\nWhat the ice cones offer, then, is not a substitute for glaciers but a bridge across a dangerous gap in the calendar. Their real value may lie as much in the confidence they give communities as in the water they hold: proof that people living in harsh places are not merely victims of a changing climate but can shape their own response to it.",
+          "options": [
+            "A warm winter can leave a cone smaller than expected.",
+            "A badly chosen site may get too much afternoon sun.",
+            "They can never replace the natural storage of glaciers.",
+            "They need costly electric pumps to lift the water."
+          ],
+          "answer": "D",
+          "explanation": "The passage says the structures 'use no electricity' — the water rises because the source is higher than the outlet. So 'costly electric pumps' is not a limitation mentioned; it is actually contradicted.",
+          "steps": [
+            "Go to paragraph 3, where the limits are listed.",
+            "Warm winter ✓, too much afternoon sun ✓, cannot replace glaciers ✓.",
+            "Electric pumps — the passage says 'use no electricity' → this is the answer."
+          ],
+          "shortcut": "In NOT-mentioned questions, tick off each option in the passage; the one left over is the answer.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-en-04",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "What does the author mean by calling the ice cones 'a bridge across a dangerous gap in the calendar'?",
+          "passage": "In the high, cold desert of the trans-Himalaya, farmers face a strange problem: water arrives at the wrong time. Most villages depend on streams fed by melting glaciers and snow. In early spring, when barley and wheat must be sown, these streams are still thin, because the sun is not yet strong enough to melt the ice higher up. By early summer the flow swells, but by then the best time for sowing has already passed. As glaciers shrink in a warming climate, even this late supply has become less dependable.\n\nSome communities have responded with an idea that sounds almost too simple to work. During winter, water from a stream is carried downhill through buried pipes. Because the source lies much higher than the outlet, the water is pushed up through a vertical pipe at the outlet and sprays into the freezing night air. It freezes layer by layer into a tall cone of ice, sometimes higher than a two-storey building. The cone shape matters: it exposes far less surface to the sun than a flat sheet of ice of the same volume, so it melts slowly. When spring arrives, the ice cone releases water steadily, just when the fields need it most.\n\nThese structures are cheap, use no electricity and can be built and maintained by villagers themselves. Yet they are not a cure for every difficulty. A warm winter can leave a cone stunted, and a badly chosen site may receive too much afternoon sun. Their builders also warn that such local storage can never replace the vast natural reservoirs that glaciers represent.\n\nWhat the ice cones offer, then, is not a substitute for glaciers but a bridge across a dangerous gap in the calendar. Their real value may lie as much in the confidence they give communities as in the water they hold: proof that people living in harsh places are not merely victims of a changing climate but can shape their own response to it.",
+          "options": [
+            "They are used as footbridges to cross frozen streams in winter.",
+            "They supply water during the weeks between sowing time and the later arrival of glacier melt.",
+            "They allow farmers to grow crops throughout the winter months.",
+            "They help villagers keep track of the dates of festivals."
+          ],
+          "answer": "B",
+          "explanation": "The 'gap in the calendar' is the period in early spring when fields need water but the glacier melt has not yet arrived. The ice cones release water during exactly this period, so they 'bridge' the gap. They are not real bridges.",
+          "steps": [
+            "'Bridge' here is a metaphor — something that carries you across a gap.",
+            "The gap is in time ('calendar'): early spring sowing vs. early-summer melt.",
+            "The cones release water 'just when the fields need it most' → they cover that gap.",
+            "Footbridges and festivals take the words literally; winter crops are never mentioned."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-en-05",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "Which word is closest in meaning to 'stunted' as used in the passage ('A warm winter can leave a cone stunted')?",
+          "passage": "In the high, cold desert of the trans-Himalaya, farmers face a strange problem: water arrives at the wrong time. Most villages depend on streams fed by melting glaciers and snow. In early spring, when barley and wheat must be sown, these streams are still thin, because the sun is not yet strong enough to melt the ice higher up. By early summer the flow swells, but by then the best time for sowing has already passed. As glaciers shrink in a warming climate, even this late supply has become less dependable.\n\nSome communities have responded with an idea that sounds almost too simple to work. During winter, water from a stream is carried downhill through buried pipes. Because the source lies much higher than the outlet, the water is pushed up through a vertical pipe at the outlet and sprays into the freezing night air. It freezes layer by layer into a tall cone of ice, sometimes higher than a two-storey building. The cone shape matters: it exposes far less surface to the sun than a flat sheet of ice of the same volume, so it melts slowly. When spring arrives, the ice cone releases water steadily, just when the fields need it most.\n\nThese structures are cheap, use no electricity and can be built and maintained by villagers themselves. Yet they are not a cure for every difficulty. A warm winter can leave a cone stunted, and a badly chosen site may receive too much afternoon sun. Their builders also warn that such local storage can never replace the vast natural reservoirs that glaciers represent.\n\nWhat the ice cones offer, then, is not a substitute for glaciers but a bridge across a dangerous gap in the calendar. Their real value may lie as much in the confidence they give communities as in the water they hold: proof that people living in harsh places are not merely victims of a changing climate but can shape their own response to it.",
+          "options": [
+            "Taller than usual",
+            "Smaller than normal in growth",
+            "Melted completely",
+            "Frozen very hard"
+          ],
+          "answer": "B",
+          "explanation": "A warm winter means less freezing, so the cone cannot grow to its full size. 'Stunted' means prevented from growing properly — smaller than normal.",
+          "steps": [
+            "Think about what a warm winter does: less water freezes.",
+            "So the cone grows less than it should.",
+            "Stunted = held back in growth → smaller than normal.",
+            "'Taller' is the opposite; 'melted completely' goes too far."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-en-06",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word fits blank (1)?",
+          "passage": "A public library is one of the few places where a person can spend hours without being expected to (1) a single rupee. A student preparing for an examination, a retired teacher reading the newspaper and a child turning the pages of a picture book all sit under the same roof. In many small towns, however, libraries have been (2) for years: the shelves hold outdated books and the reading rooms are poorly lit. Reviving them need not be expensive. A few new books chosen with the help of readers, a regular cleaning schedule and longer opening hours can (3) a dull room into a lively centre of learning. Libraries can also (4) reading clubs and career-guidance talks, which draw young people who might otherwise never step inside. A town that looks after its library is, in the (5) run, investing in the minds of its citizens.",
+          "options": [
+            "spend",
+            "save",
+            "lend",
+            "count"
+          ],
+          "answer": "A",
+          "explanation": "The sentence praises a library as a place where you can stay for hours without paying. 'Without being expected to spend a single rupee' gives that meaning.",
+          "steps": [
+            "The idea: a library is free to sit in.",
+            "Being expected to pay = being expected to spend money.",
+            "Save, lend and count do not give the meaning 'pay'."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-en-07",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word fits blank (2)?",
+          "passage": "A public library is one of the few places where a person can spend hours without being expected to (1) a single rupee. A student preparing for an examination, a retired teacher reading the newspaper and a child turning the pages of a picture book all sit under the same roof. In many small towns, however, libraries have been (2) for years: the shelves hold outdated books and the reading rooms are poorly lit. Reviving them need not be expensive. A few new books chosen with the help of readers, a regular cleaning schedule and longer opening hours can (3) a dull room into a lively centre of learning. Libraries can also (4) reading clubs and career-guidance talks, which draw young people who might otherwise never step inside. A town that looks after its library is, in the (5) run, investing in the minds of its citizens.",
+          "options": [
+            "celebrated",
+            "crowded",
+            "expanded",
+            "neglected"
+          ],
+          "answer": "D",
+          "explanation": "After the colon the passage gives the evidence: outdated books and poorly lit rooms. That describes a library that has not been looked after — neglected.",
+          "steps": [
+            "Read what follows the colon: outdated books, poor lighting.",
+            "These are signs of no care.",
+            "Neglected = not cared for ✓. Celebrated, crowded and expanded are positive and do not match."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-en-08",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word fits blank (3)?",
+          "passage": "A public library is one of the few places where a person can spend hours without being expected to (1) a single rupee. A student preparing for an examination, a retired teacher reading the newspaper and a child turning the pages of a picture book all sit under the same roof. In many small towns, however, libraries have been (2) for years: the shelves hold outdated books and the reading rooms are poorly lit. Reviving them need not be expensive. A few new books chosen with the help of readers, a regular cleaning schedule and longer opening hours can (3) a dull room into a lively centre of learning. Libraries can also (4) reading clubs and career-guidance talks, which draw young people who might otherwise never step inside. A town that looks after its library is, in the (5) run, investing in the minds of its citizens.",
+          "options": [
+            "prevent",
+            "separate",
+            "transform",
+            "reduce"
+          ],
+          "answer": "C",
+          "explanation": "'Transform X into Y' means change X completely into Y. New books, cleaning and longer hours change a dull room into a lively centre.",
+          "steps": [
+            "Look at the pattern: ___ a dull room INTO a lively centre.",
+            "We need a verb of change that takes 'into'.",
+            "Transform … into ✓. Prevent, separate and reduce do not give a change from dull to lively."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-en-09",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word fits blank (4)?",
+          "passage": "A public library is one of the few places where a person can spend hours without being expected to (1) a single rupee. A student preparing for an examination, a retired teacher reading the newspaper and a child turning the pages of a picture book all sit under the same roof. In many small towns, however, libraries have been (2) for years: the shelves hold outdated books and the reading rooms are poorly lit. Reviving them need not be expensive. A few new books chosen with the help of readers, a regular cleaning schedule and longer opening hours can (3) a dull room into a lively centre of learning. Libraries can also (4) reading clubs and career-guidance talks, which draw young people who might otherwise never step inside. A town that looks after its library is, in the (5) run, investing in the minds of its citizens.",
+          "options": [
+            "cancel",
+            "host",
+            "forbid",
+            "ignore"
+          ],
+          "answer": "B",
+          "explanation": "The clubs and talks 'draw young people' into the library, so the library must organise them. To host an event = to organise it in your place.",
+          "steps": [
+            "The events attract young people → the library runs them.",
+            "Host = hold or organise an event ✓.",
+            "Cancel, forbid and ignore would mean the events do not happen."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-en-10",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word fits blank (5)?",
+          "passage": "A public library is one of the few places where a person can spend hours without being expected to (1) a single rupee. A student preparing for an examination, a retired teacher reading the newspaper and a child turning the pages of a picture book all sit under the same roof. In many small towns, however, libraries have been (2) for years: the shelves hold outdated books and the reading rooms are poorly lit. Reviving them need not be expensive. A few new books chosen with the help of readers, a regular cleaning schedule and longer opening hours can (3) a dull room into a lively centre of learning. Libraries can also (4) reading clubs and career-guidance talks, which draw young people who might otherwise never step inside. A town that looks after its library is, in the (5) run, investing in the minds of its citizens.",
+          "options": [
+            "short",
+            "final",
+            "early",
+            "long"
+          ],
+          "answer": "D",
+          "explanation": "'In the long run' is a fixed phrase meaning 'over a long period / in the end'. Caring for a library pays off over many years.",
+          "steps": [
+            "'in the ___ run' is a fixed expression.",
+            "Investing in minds gives results slowly, over time.",
+            "In the long run = eventually, over time ✓. 'In the short run' means the opposite."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-en-11",
+          "topic": "lsb-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Neither the principal nor the teachers / (B) was present / (C) at the annual function.",
+          "options": [
+            "(A) Neither the principal nor the teachers",
+            "(B) was present",
+            "(C) at the annual function.",
+            "(D) No error"
+          ],
+          "answer": "B",
+          "explanation": "With 'neither … nor', the verb agrees with the subject nearer to it. The nearer subject is 'the teachers' (plural), so the verb should be 'were present'.",
+          "steps": [
+            "Spot the pair 'neither … nor'.",
+            "Rule: the verb follows the nearer subject.",
+            "Nearer subject = 'the teachers' (plural) → 'were', not 'was'.",
+            "Error in (B)."
+          ],
+          "shortcut": "either/or, neither/nor, not only/but also → verb agrees with the nearer subject.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-en-12",
+          "topic": "lsb-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) He has been living / (B) in Leh / (C) since five years.",
+          "options": [
+            "(A) He has been living",
+            "(B) in Leh",
+            "(C) since five years.",
+            "(D) No error"
+          ],
+          "answer": "C",
+          "explanation": "'Since' is used with a point of time (since 2020, since Monday). For a length of time we use 'for': 'for five years'.",
+          "steps": [
+            "'five years' is a period (length) of time.",
+            "Period of time → 'for'; point of time → 'since'.",
+            "'since five years' → 'for five years' → error in (C)."
+          ],
+          "shortcut": "for + period (for two hours); since + point (since 8 o'clock).",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-en-13",
+          "topic": "lsb-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The teacher asked me / (B) where did I live / (C) and what my father did.",
+          "options": [
+            "(A) The teacher asked me",
+            "(B) where did I live",
+            "(C) and what my father did.",
+            "(D) No error"
+          ],
+          "answer": "B",
+          "explanation": "In reported (indirect) questions the word order is that of a normal statement: subject + verb, with no 'did'. It should be 'where I lived', just as the sentence correctly says 'what my father did'.",
+          "steps": [
+            "'asked me where …' is a reported question.",
+            "Reported questions do not use question order or the helper 'did'.",
+            "Correct: 'where I lived'.",
+            "(C) 'what my father did' already follows this rule → correct.",
+            "Error in (B)."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-en-14",
+          "topic": "lsb-fill-blanks",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nThe doctor advised him to ______ from eating oily food.",
+          "options": [
+            "avoid",
+            "prevent",
+            "refrain",
+            "stop"
+          ],
+          "answer": "C",
+          "explanation": "'Refrain from + -ing' means to stop yourself from doing something. 'Avoid', 'prevent' and 'stop' are not followed by 'from' in this pattern ('avoid eating', 'stop eating', 'prevent someone from').",
+          "steps": [
+            "The blank is followed by 'from eating'.",
+            "Refrain from doing ✓.",
+            "avoid eating / stop eating (no 'from'); prevent needs an object: prevent him from eating."
+          ],
+          "shortcut": "refrain FROM, abstain FROM, desist FROM — these verbs always take 'from'.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-en-15",
+          "topic": "lsb-fill-blanks",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nDespite repeated warnings about thin ice, the trekkers were ______ enough to cross the frozen river at night.",
+          "options": [
+            "foolhardy",
+            "prudent",
+            "cautious",
+            "timid"
+          ],
+          "answer": "A",
+          "explanation": "They ignored warnings and took a big risk. Foolhardy = recklessly bold, taking foolish risks. Prudent and cautious mean careful; timid means easily frightened — all the opposite of what they did.",
+          "steps": [
+            "'Despite repeated warnings' → they did something risky.",
+            "We need a word for 'recklessly brave'.",
+            "Foolhardy ✓; prudent/cautious = careful; timid = fearful."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-en-16",
+          "topic": "lsb-synonyms-antonyms",
+          "prompt": "Choose the word that is most similar in meaning (SYNONYM) to the given word.\n\nABUNDANT",
+          "options": [
+            "scarce",
+            "tiny",
+            "rare",
+            "plentiful"
+          ],
+          "answer": "D",
+          "explanation": "Abundant means existing in large quantities — plentiful. Scarce and rare are its opposites.",
+          "steps": [
+            "Abundant = more than enough.",
+            "Plentiful ✓.",
+            "Scarce and rare mean 'not enough' (antonyms); tiny is about size."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-en-17",
+          "topic": "lsb-synonyms-antonyms",
+          "prompt": "Choose the word that is most nearly OPPOSITE in meaning (ANTONYM) to the given word.\n\nEPHEMERAL",
+          "options": [
+            "everlasting",
+            "brief",
+            "fleeting",
+            "transient"
+          ],
+          "answer": "A",
+          "explanation": "Ephemeral means lasting for a very short time. Brief, fleeting and transient are its synonyms. The opposite is everlasting.",
+          "steps": [
+            "Ephemeral = short-lived.",
+            "Brief, fleeting, transient all mean short-lived → synonyms, not antonyms.",
+            "Opposite = lasting for ever → everlasting."
+          ],
+          "shortcut": "If three options mean the same thing, they are probably synonyms of the given word — the odd one out is the antonym.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-en-18",
+          "topic": "lsb-idioms-phrases",
+          "prompt": "Choose the correct meaning of the idiom.\n\nTo burn the midnight oil",
+          "options": [
+            "To waste fuel",
+            "To start a fire at night",
+            "To work or study late into the night",
+            "To go to bed early"
+          ],
+          "answer": "C",
+          "explanation": "In old times people studied late by the light of oil lamps. 'To burn the midnight oil' means to work or study late into the night.",
+          "steps": [
+            "Picture it: an oil lamp burning at midnight.",
+            "Someone is awake and working.",
+            "Meaning: to work or study late at night."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-en-19",
+          "topic": "lsb-idioms-phrases",
+          "prompt": "Choose the correct meaning of the idiom.\n\nTo take something with a pinch of salt",
+          "options": [
+            "To add flavour to a story",
+            "To accept something with great joy",
+            "To forget something quickly",
+            "To not believe something completely"
+          ],
+          "answer": "D",
+          "explanation": "To take something with a pinch of salt means to be doubtful about it and not accept it as fully true.",
+          "steps": [
+            "The idiom is used for news or claims that may be exaggerated.",
+            "Meaning: to accept with doubt, not fully believe.",
+            "Example: Take his promises with a pinch of salt."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-en-20",
+          "topic": "lsb-one-word-substitution",
+          "prompt": "Choose the one word that can replace the given group of words.\n\nA person who does not believe in the existence of God",
+          "options": [
+            "atheist",
+            "theist",
+            "agnostic",
+            "heretic"
+          ],
+          "answer": "A",
+          "explanation": "An atheist does not believe that God exists. A theist believes in God; an agnostic says it cannot be known whether God exists; a heretic holds views against the accepted teaching of a religion.",
+          "steps": [
+            "'a-' = without; 'theos' = God → atheist.",
+            "Theist = believer.",
+            "Agnostic = unsure / says we cannot know.",
+            "Heretic = goes against official religious teaching."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-en-23",
+          "topic": "lsb-voice-narration",
+          "prompt": "Choose the correct indirect (reported) form of the sentence.\n\nHe said to me, \"Are you coming to the meeting tomorrow?\"",
+          "options": [
+            "He asked me that was I coming to the meeting tomorrow.",
+            "He said to me if I am coming to the meeting tomorrow.",
+            "He asked me if I was coming to the meeting the next day.",
+            "He asked me whether you were coming to the meeting the next day."
+          ],
+          "answer": "C",
+          "explanation": "A yes/no question is reported with 'asked + if/whether', in statement order, with no 'that'. Tense shifts back (are coming → was coming), 'you' becomes 'I' (the listener), and 'tomorrow' becomes 'the next day'.",
+          "steps": [
+            "'said to' + question → 'asked'.",
+            "Yes/no question → join with 'if' or 'whether' (never 'that').",
+            "Statement order and backshift: 'are you coming' → 'I was coming'.",
+            "tomorrow → the next day.",
+            "The last option keeps 'you' — wrong pronoun."
+          ],
+          "shortcut": "Indirect yes/no question = asked + if/whether + subject + verb (past).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm1-en-24",
+          "topic": "lsb-sentence-improvement",
+          "prompt": "Choose the best replacement for the part in brackets. If no change is needed, choose 'No improvement'.\n\n[If I was] the captain, I would change the batting order.",
+          "options": [
+            "If I were",
+            "If I am",
+            "If I had been",
+            "No improvement"
+          ],
+          "answer": "A",
+          "explanation": "For an imaginary present situation (I am not the captain), English uses 'were' for all subjects: 'If I were the captain, I would …'.",
+          "steps": [
+            "The speaker is not the captain → unreal/imaginary condition.",
+            "Unreal present: If + subject + were …, would + base verb.",
+            "'If I had been' would need 'would have changed'.",
+            "Answer: If I were."
+          ],
+          "shortcut": "If I were you / If I were rich — always 'were' in imaginary conditions.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-en-26",
+          "topic": "lsb-sentence-rearrangement",
+          "prompt": "Arrange the parts P, Q, R and S in the correct order to form a meaningful sentence.\nThe tourists\nP: the famous monastery\nQ: were amazed\nR: they saw\nS: when",
+          "options": [
+            "QRSP",
+            "SQRP",
+            "RPSQ",
+            "QSRP"
+          ],
+          "answer": "D",
+          "explanation": "The tourists were amazed when they saw the famous monastery. The subject is followed by its verb Q; S 'when' starts the time clause, R 'they saw' is its subject and verb, and P is what they saw.",
+          "steps": [
+            "Subject 'The tourists' + verb Q 'were amazed'.",
+            "S 'when' must come before the clause it joins: S 'when' + R 'they saw'.",
+            "P 'the famous monastery' is the object of 'saw', so it comes last. Order: QSRP."
+          ],
+          "shortcut": "A joining word (when, because, although) comes just before its own subject and verb.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm1-en-27",
+          "topic": "lsb-sentence-rearrangement",
+          "prompt": "Arrange the sentences P, Q, R and S in the correct order to form a meaningful paragraph.\nP: Within minutes, the freezing air turned it into thin sheets of ice.\nQ: Last winter, a water pipe burst outside our house in Leh.\nR: After the pipe was replaced, my father wrapped it in old blankets to stop it freezing again.\nS: Water sprayed all over the path.",
+          "options": [
+            "QSRP",
+            "QSPR",
+            "QPSR",
+            "SPQR"
+          ],
+          "answer": "B",
+          "explanation": "Q (the pipe bursts) → S (water sprays out) → P ('it' = the water, which freezes) → R (the pipe is replaced and wrapped). This is the order in which things happened.",
+          "steps": [
+            "Q opens: it tells when and where and introduces 'a water pipe'.",
+            "S follows: the burst pipe sprays water.",
+            "P's 'it' is the water of S, so S → P.",
+            "R, the repair, closes the story. Order: QSPR."
+          ],
+          "shortcut": "Find the pronoun links first: P's 'it' needs the water of S.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm1-en-28",
+          "topic": "lsb-spelling",
+          "prompt": "Select the word that is spelt correctly.",
+          "options": [
+            "Accomodation",
+            "Acommodation",
+            "Accommodaton",
+            "Accommodation"
+          ],
+          "answer": "D",
+          "explanation": "Accommodation has a double c and a double m: ac-com-mo-da-tion.",
+          "steps": [
+            "The options differ in the c's, the m's and the ending.",
+            "The correct spelling is a-c-c-o-m-m-o-d-a-t-i-o-n: double c, double m, ending -tion.",
+            "Only 'Accommodation' fits."
+          ],
+          "shortcut": "Memory hook: accommodation is big enough for two c's and two m's.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "lm2-en-01",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "Which of the following best expresses the main idea of the passage?",
+          "passage": "When a child walks into a classroom for the first time, she brings with her a language she has spoken since birth. In that language she can describe her home, argue with her brothers and sisters and ask endless questions. Yet in many schools the very first lessons are given in a language she barely understands. The child is then asked to learn two things at once: a new language and the subject being taught through it. Not surprisingly, many children fall behind, and some quietly decide that school is not meant for them.\n\nStudies from many countries suggest a better path. Children who learn to read and write first in their home language usually become confident readers sooner. Once a child understands that marks on a page stand for sounds and words, that skill carries over readily to a second or third language. Far from slowing down the learning of English or any other widely used language, a strong base in the mother tongue often speeds it up.\n\nThe difficulty lies in putting this idea into practice. A single district may have children who speak several different languages at home. Textbooks may not exist in smaller languages, and teachers trained in one language may be posted to areas where another is spoken. Parents, too, sometimes resist, fearing that time spent on the home language is time stolen from the language of jobs and opportunity.\n\nNone of these obstacles is insurmountable. Teachers can be recruited from the communities they serve, local writers can help prepare simple reading material, and parents can be shown that early mother-tongue learning is a ladder to other languages, not a wall around the child. The goal is not to choose between the home language and a wider one, but to let the first open the door to the second.",
+          "options": [
+            "Children should be taught only in their mother tongue and never learn English.",
+            "Learning first in the home language gives children a strong base that also helps them learn other languages.",
+            "Parents are the main reason why children fail in school.",
+            "Every district should use a single common language in all its schools."
+          ],
+          "answer": "B",
+          "explanation": "The passage argues that early learning in the mother tongue helps children read sooner and actually speeds up learning a second language. The last line sums it up: let the first language 'open the door to the second'.",
+          "steps": [
+            "Main idea usually sits in the first and last paragraphs.",
+            "Last line: not a choice between languages; the first opens the door to the second.",
+            "'Never learn English' is the opposite — the author wants both.",
+            "Parents and a single district language are side points or not supported."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-en-02",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "According to the passage, why do many children fall behind in school?",
+          "passage": "When a child walks into a classroom for the first time, she brings with her a language she has spoken since birth. In that language she can describe her home, argue with her brothers and sisters and ask endless questions. Yet in many schools the very first lessons are given in a language she barely understands. The child is then asked to learn two things at once: a new language and the subject being taught through it. Not surprisingly, many children fall behind, and some quietly decide that school is not meant for them.\n\nStudies from many countries suggest a better path. Children who learn to read and write first in their home language usually become confident readers sooner. Once a child understands that marks on a page stand for sounds and words, that skill carries over readily to a second or third language. Far from slowing down the learning of English or any other widely used language, a strong base in the mother tongue often speeds it up.\n\nThe difficulty lies in putting this idea into practice. A single district may have children who speak several different languages at home. Textbooks may not exist in smaller languages, and teachers trained in one language may be posted to areas where another is spoken. Parents, too, sometimes resist, fearing that time spent on the home language is time stolen from the language of jobs and opportunity.\n\nNone of these obstacles is insurmountable. Teachers can be recruited from the communities they serve, local writers can help prepare simple reading material, and parents can be shown that early mother-tongue learning is a ladder to other languages, not a wall around the child. The goal is not to choose between the home language and a wider one, but to let the first open the door to the second.",
+          "options": [
+            "They do not have enough textbooks at home.",
+            "Their teachers are not trained properly.",
+            "Their parents do not send them to school regularly.",
+            "They have to learn a new language and the subject taught in it at the same time."
+          ],
+          "answer": "D",
+          "explanation": "The first paragraph says the child 'is asked to learn two things at once: a new language and the subject being taught through it'. The next line says that, not surprisingly, many children fall behind.",
+          "steps": [
+            "Find 'fall behind' in paragraph 1.",
+            "The sentence just before gives the cause: two things at once.",
+            "The other options are not given as the reason."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-en-03",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "Which of the following is NOT mentioned in the passage as an obstacle to mother-tongue education?",
+          "passage": "When a child walks into a classroom for the first time, she brings with her a language she has spoken since birth. In that language she can describe her home, argue with her brothers and sisters and ask endless questions. Yet in many schools the very first lessons are given in a language she barely understands. The child is then asked to learn two things at once: a new language and the subject being taught through it. Not surprisingly, many children fall behind, and some quietly decide that school is not meant for them.\n\nStudies from many countries suggest a better path. Children who learn to read and write first in their home language usually become confident readers sooner. Once a child understands that marks on a page stand for sounds and words, that skill carries over readily to a second or third language. Far from slowing down the learning of English or any other widely used language, a strong base in the mother tongue often speeds it up.\n\nThe difficulty lies in putting this idea into practice. A single district may have children who speak several different languages at home. Textbooks may not exist in smaller languages, and teachers trained in one language may be posted to areas where another is spoken. Parents, too, sometimes resist, fearing that time spent on the home language is time stolen from the language of jobs and opportunity.\n\nNone of these obstacles is insurmountable. Teachers can be recruited from the communities they serve, local writers can help prepare simple reading material, and parents can be shown that early mother-tongue learning is a ladder to other languages, not a wall around the child. The goal is not to choose between the home language and a wider one, but to let the first open the door to the second.",
+          "options": [
+            "Children dislike speaking their home language in school.",
+            "One district may have children speaking several languages.",
+            "Textbooks may not exist in smaller languages.",
+            "Some parents fear it takes time away from the language of jobs."
+          ],
+          "answer": "A",
+          "explanation": "Paragraph 3 lists the obstacles: many languages in one district, no textbooks in smaller languages, teachers posted to areas with another language, and parents' fears. Children disliking their home language is never mentioned — the passage says the opposite, that the child uses it comfortably.",
+          "steps": [
+            "Go to paragraph 3 and tick each obstacle.",
+            "Several languages ✓, no textbooks ✓, parents' fear ✓.",
+            "Children disliking their language — not in the passage → answer."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-en-04",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "What does the author mean by saying that mother-tongue learning is 'a ladder to other languages, not a wall around the child'?",
+          "passage": "When a child walks into a classroom for the first time, she brings with her a language she has spoken since birth. In that language she can describe her home, argue with her brothers and sisters and ask endless questions. Yet in many schools the very first lessons are given in a language she barely understands. The child is then asked to learn two things at once: a new language and the subject being taught through it. Not surprisingly, many children fall behind, and some quietly decide that school is not meant for them.\n\nStudies from many countries suggest a better path. Children who learn to read and write first in their home language usually become confident readers sooner. Once a child understands that marks on a page stand for sounds and words, that skill carries over readily to a second or third language. Far from slowing down the learning of English or any other widely used language, a strong base in the mother tongue often speeds it up.\n\nThe difficulty lies in putting this idea into practice. A single district may have children who speak several different languages at home. Textbooks may not exist in smaller languages, and teachers trained in one language may be posted to areas where another is spoken. Parents, too, sometimes resist, fearing that time spent on the home language is time stolen from the language of jobs and opportunity.\n\nNone of these obstacles is insurmountable. Teachers can be recruited from the communities they serve, local writers can help prepare simple reading material, and parents can be shown that early mother-tongue learning is a ladder to other languages, not a wall around the child. The goal is not to choose between the home language and a wider one, but to let the first open the door to the second.",
+          "options": [
+            "Children should be kept away from other languages until they finish school.",
+            "Learning other languages is as difficult as climbing a ladder.",
+            "Early learning in the home language helps a child move up to other languages instead of shutting the child in.",
+            "Schools should build separate classrooms for each language."
+          ],
+          "answer": "C",
+          "explanation": "A ladder helps you climb higher; a wall keeps you in. The author means mother-tongue learning lifts the child towards other languages and does not trap the child in one language — this answers the parents' fear.",
+          "steps": [
+            "Both images are metaphors.",
+            "Ladder = a way up; wall = something that closes you in.",
+            "So mother-tongue learning helps reach other languages, not limits the child.",
+            "The other options take the words literally or reverse the meaning."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-en-05",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "Which word or phrase is closest in meaning to 'insurmountable' as used in the passage ('None of these obstacles is insurmountable')?",
+          "passage": "When a child walks into a classroom for the first time, she brings with her a language she has spoken since birth. In that language she can describe her home, argue with her brothers and sisters and ask endless questions. Yet in many schools the very first lessons are given in a language she barely understands. The child is then asked to learn two things at once: a new language and the subject being taught through it. Not surprisingly, many children fall behind, and some quietly decide that school is not meant for them.\n\nStudies from many countries suggest a better path. Children who learn to read and write first in their home language usually become confident readers sooner. Once a child understands that marks on a page stand for sounds and words, that skill carries over readily to a second or third language. Far from slowing down the learning of English or any other widely used language, a strong base in the mother tongue often speeds it up.\n\nThe difficulty lies in putting this idea into practice. A single district may have children who speak several different languages at home. Textbooks may not exist in smaller languages, and teachers trained in one language may be posted to areas where another is spoken. Parents, too, sometimes resist, fearing that time spent on the home language is time stolen from the language of jobs and opportunity.\n\nNone of these obstacles is insurmountable. Teachers can be recruited from the communities they serve, local writers can help prepare simple reading material, and parents can be shown that early mother-tongue learning is a ladder to other languages, not a wall around the child. The goal is not to choose between the home language and a wider one, but to let the first open the door to the second.",
+          "options": [
+            "very expensive",
+            "easy to ignore",
+            "slow to appear",
+            "impossible to overcome"
+          ],
+          "answer": "D",
+          "explanation": "Surmount = overcome; in- = not; -able = can be. Insurmountable = cannot be overcome. The author then lists ways to overcome each obstacle, which confirms that they are NOT insurmountable.",
+          "steps": [
+            "Break it up: in + surmount + able.",
+            "Surmount = get over / overcome.",
+            "Insurmountable = impossible to overcome.",
+            "The solutions that follow support this meaning."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-en-06",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word fits blank (1)?",
+          "passage": "Driving on mountain roads demands far more (1) than driving on the plains. A sharp bend can hide an oncoming truck, and a patch of black ice may look no different from dry road. Experienced drivers therefore (2) their speed well before a curve rather than braking hard in the middle of it. They also sound the horn at blind turns, so that vehicles coming from the other side are (3) of their approach. In winter, chains on the tyres can make the difference between a safe journey and a serious accident. Above all, a tired driver is a (4) driver; a short rest at a roadside dhaba is far wiser than pushing on through the night. Most mountain accidents, experts agree, are caused not by the road itself but (5) human carelessness.",
+          "options": [
+            "attention",
+            "haste",
+            "noise",
+            "decoration"
+          ],
+          "answer": "A",
+          "explanation": "The passage describes hidden bends and black ice — dangers that need care. Mountain driving demands more attention.",
+          "steps": [
+            "Next sentence: hidden trucks, black ice → danger.",
+            "Danger needs care and focus.",
+            "Attention ✓; haste (hurry) is the opposite of what is advised."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-en-07",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word fits blank (2)?",
+          "passage": "Driving on mountain roads demands far more (1) than driving on the plains. A sharp bend can hide an oncoming truck, and a patch of black ice may look no different from dry road. Experienced drivers therefore (2) their speed well before a curve rather than braking hard in the middle of it. They also sound the horn at blind turns, so that vehicles coming from the other side are (3) of their approach. In winter, chains on the tyres can make the difference between a safe journey and a serious accident. Above all, a tired driver is a (4) driver; a short rest at a roadside dhaba is far wiser than pushing on through the night. Most mountain accidents, experts agree, are caused not by the road itself but (5) human carelessness.",
+          "options": [
+            "increase",
+            "double",
+            "reduce",
+            "ignore"
+          ],
+          "answer": "C",
+          "explanation": "Drivers slow down before a curve instead of braking hard in it. So they reduce their speed.",
+          "steps": [
+            "'rather than braking hard in the middle of it' → they slow down earlier.",
+            "Slow down = reduce speed ✓.",
+            "Increase and double are opposites; ignore makes no sense."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-en-08",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word fits blank (3)?",
+          "passage": "Driving on mountain roads demands far more (1) than driving on the plains. A sharp bend can hide an oncoming truck, and a patch of black ice may look no different from dry road. Experienced drivers therefore (2) their speed well before a curve rather than braking hard in the middle of it. They also sound the horn at blind turns, so that vehicles coming from the other side are (3) of their approach. In winter, chains on the tyres can make the difference between a safe journey and a serious accident. Above all, a tired driver is a (4) driver; a short rest at a roadside dhaba is far wiser than pushing on through the night. Most mountain accidents, experts agree, are caused not by the road itself but (5) human carelessness.",
+          "options": [
+            "afraid",
+            "aware",
+            "proud",
+            "ignorant"
+          ],
+          "answer": "B",
+          "explanation": "The horn is sounded so that drivers on the other side know a vehicle is coming. 'Aware of' means knowing about something.",
+          "steps": [
+            "Purpose of sounding the horn: to let others know.",
+            "be aware of = know about ✓.",
+            "Ignorant of = not knowing (opposite); afraid and proud do not express the purpose."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-en-09",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word fits blank (4)?",
+          "passage": "Driving on mountain roads demands far more (1) than driving on the plains. A sharp bend can hide an oncoming truck, and a patch of black ice may look no different from dry road. Experienced drivers therefore (2) their speed well before a curve rather than braking hard in the middle of it. They also sound the horn at blind turns, so that vehicles coming from the other side are (3) of their approach. In winter, chains on the tyres can make the difference between a safe journey and a serious accident. Above all, a tired driver is a (4) driver; a short rest at a roadside dhaba is far wiser than pushing on through the night. Most mountain accidents, experts agree, are caused not by the road itself but (5) human carelessness.",
+          "options": [
+            "careful",
+            "skilled",
+            "patient",
+            "dangerous"
+          ],
+          "answer": "D",
+          "explanation": "The sentence advises resting instead of driving through the night. That advice makes sense only if a tired driver is a dangerous driver.",
+          "steps": [
+            "The semicolon is followed by advice: rest rather than push on.",
+            "So tiredness must be a risk.",
+            "Dangerous ✓; careful, skilled and patient are positive and would not need the advice."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-en-10",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word fits blank (5)?",
+          "passage": "Driving on mountain roads demands far more (1) than driving on the plains. A sharp bend can hide an oncoming truck, and a patch of black ice may look no different from dry road. Experienced drivers therefore (2) their speed well before a curve rather than braking hard in the middle of it. They also sound the horn at blind turns, so that vehicles coming from the other side are (3) of their approach. In winter, chains on the tyres can make the difference between a safe journey and a serious accident. Above all, a tired driver is a (4) driver; a short rest at a roadside dhaba is far wiser than pushing on through the night. Most mountain accidents, experts agree, are caused not by the road itself but (5) human carelessness.",
+          "options": [
+            "by",
+            "with",
+            "from",
+            "for"
+          ],
+          "answer": "A",
+          "explanation": "The structure is 'not by X but by Y'. Both halves must be parallel: caused not by the road itself but by human carelessness.",
+          "steps": [
+            "Find the pair: 'not by the road … but ___ human carelessness'.",
+            "'not … but' joins two parallel parts.",
+            "First part uses 'caused by' → second must also use 'by'.",
+            "'caused with/from/for' is not correct English here."
+          ],
+          "shortcut": "not only/not … but → keep both halves in the same form (parallelism).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-en-11",
+          "topic": "lsb-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Each of the students / (B) have submitted / (C) the project on time.",
+          "options": [
+            "(A) Each of the students",
+            "(B) have submitted",
+            "(C) the project on time.",
+            "(D) No error"
+          ],
+          "answer": "B",
+          "explanation": "'Each of + plural noun' takes a singular verb because 'each' is the subject. It should be 'has submitted'.",
+          "steps": [
+            "Subject = 'Each' (of the students).",
+            "'Each' is singular.",
+            "'have submitted' → 'has submitted' → error in (B)."
+          ],
+          "shortcut": "Each / every / either / neither + of + plural noun → singular verb.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-en-12",
+          "topic": "lsb-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) My uncle gave me / (B) some useful advice / (C) and many valuable informations.",
+          "options": [
+            "(A) My uncle gave me",
+            "(B) some useful advice",
+            "(C) and many valuable informations.",
+            "(D) No error"
+          ],
+          "answer": "C",
+          "explanation": "'Information' is an uncountable noun: it has no plural and cannot take 'many'. Correct: 'much valuable information' or 'a lot of valuable information'.",
+          "steps": [
+            "Check each noun: 'advice' and 'information' are uncountable.",
+            "(B) 'some useful advice' — correct.",
+            "(C) 'many … informations' — uncountable nouns have no -s and do not take 'many'.",
+            "Error in (C)."
+          ],
+          "shortcut": "No plural: information, advice, furniture, luggage, equipment, news (singular).",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-en-13",
+          "topic": "lsb-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) All of us are looking forward / (B) to meet our old teacher / (C) at the reunion next week.",
+          "options": [
+            "(A) All of us are looking forward",
+            "(B) to meet our old teacher",
+            "(C) at the reunion next week.",
+            "(D) No error"
+          ],
+          "answer": "B",
+          "explanation": "In 'look forward to', 'to' is a preposition, not part of an infinitive. A preposition is followed by a noun or an -ing form: 'looking forward to meeting'.",
+          "steps": [
+            "Phrase: look forward to.",
+            "Here 'to' is a preposition.",
+            "Preposition + verb-ing → 'to meeting'.",
+            "Error in (B)."
+          ],
+          "shortcut": "look forward to / be used to / object to / with a view to → + -ing.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-en-14",
+          "topic": "lsb-fill-blanks",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nShe is good ______ mathematics but weak in English.",
+          "options": [
+            "at",
+            "of",
+            "on",
+            "from"
+          ],
+          "answer": "A",
+          "explanation": "The standard phrase for skill in a subject or activity is 'good at': good at mathematics, good at painting.",
+          "steps": [
+            "Skill/ability → 'good at'.",
+            "'Weak in' is used for the second part, but 'good' takes 'at'; 'good of', 'good on' and 'good from' are not used for skill in a subject.",
+            "Answer: at."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-en-15",
+          "topic": "lsb-fill-blanks",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nThe witness's account was so ______ that the judge could not decide what had actually happened.",
+          "options": [
+            "lucid",
+            "precise",
+            "equivocal",
+            "candid"
+          ],
+          "answer": "C",
+          "explanation": "The judge could not decide what happened, so the account was unclear and open to more than one meaning. Equivocal = ambiguous, unclear. Lucid and precise mean clear; candid means honest — all would have helped the judge.",
+          "steps": [
+            "Result: the judge could not decide → account was unclear.",
+            "Equivocal = ambiguous ✓.",
+            "Lucid/precise = clear; candid = frank — opposite effect."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-en-16",
+          "topic": "lsb-synonyms-antonyms",
+          "prompt": "Choose the word that is most similar in meaning (SYNONYM) to the given word.\n\nDILIGENT",
+          "options": [
+            "lazy",
+            "careless",
+            "clever",
+            "hardworking"
+          ],
+          "answer": "D",
+          "explanation": "Diligent means showing steady care and effort in one's work — hardworking. Lazy and careless are opposites; clever is about intelligence, not effort.",
+          "steps": [
+            "Diligent = careful and hardworking.",
+            "Hardworking ✓.",
+            "Lazy/careless are antonyms; clever ≠ effort."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-en-17",
+          "topic": "lsb-synonyms-antonyms",
+          "prompt": "Choose the word that is most nearly OPPOSITE in meaning (ANTONYM) to the given word.\n\nFRUGAL",
+          "options": [
+            "thrifty",
+            "extravagant",
+            "economical",
+            "careful"
+          ],
+          "answer": "B",
+          "explanation": "Frugal means careful with money, spending little. Thrifty and economical are synonyms. The opposite is extravagant — spending too much.",
+          "steps": [
+            "Frugal = spends little.",
+            "Thrifty and economical mean the same → not the answer.",
+            "Opposite = spends a lot wastefully → extravagant."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-en-18",
+          "topic": "lsb-idioms-phrases",
+          "prompt": "Choose the correct meaning of the idiom.\n\nA blessing in disguise",
+          "options": [
+            "A prayer said in secret",
+            "A gift that is wrapped well",
+            "Something that seems bad at first but turns out to be good",
+            "A person who hides his true feelings"
+          ],
+          "answer": "C",
+          "explanation": "A blessing in disguise is something that looks like a misfortune at first but later proves to be helpful. Example: Missing the bus was a blessing in disguise — I met an old friend at the stop.",
+          "steps": [
+            "Disguise = something hidden behind a false look.",
+            "A blessing (good thing) hiding behind a bad look.",
+            "Meaning: seems bad, turns out good."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-en-19",
+          "topic": "lsb-idioms-phrases",
+          "prompt": "Choose the correct meaning of the idiom.\n\nTo turn a deaf ear",
+          "options": [
+            "To refuse to listen or pay attention",
+            "To lose one's hearing",
+            "To listen very carefully",
+            "To speak very loudly"
+          ],
+          "answer": "A",
+          "explanation": "To turn a deaf ear (to something) means to deliberately ignore it. Example: The officer turned a deaf ear to the villagers' complaints.",
+          "steps": [
+            "A 'deaf ear' cannot hear.",
+            "Turning it towards someone = choosing not to hear them.",
+            "Meaning: to refuse to listen; ignore."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-en-21",
+          "topic": "lsb-one-word-substitution",
+          "prompt": "Choose the one word that can replace the given group of words.\n\nA person who cannot be corrected or reformed",
+          "options": [
+            "invincible",
+            "incorrigible",
+            "infallible",
+            "indelible"
+          ],
+          "answer": "B",
+          "explanation": "Incorrigible = cannot be corrected (in + corrig(ere) = correct + ible). Invincible = cannot be defeated; infallible = never makes mistakes; indelible = cannot be removed or erased.",
+          "steps": [
+            "Look for the root 'corrig-' = correct.",
+            "In-corrig-ible = cannot be corrected ✓.",
+            "invincible (defeat), infallible (error), indelible (erase) — all 'cannot', but about different things."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-en-22",
+          "topic": "lsb-voice-narration",
+          "prompt": "Choose the correct passive form of the sentence.\n\nShut the door.",
+          "options": [
+            "The door is shut.",
+            "The door was shut by you.",
+            "Let the door be shut.",
+            "Let the door shut."
+          ],
+          "answer": "C",
+          "explanation": "An order (imperative) becomes passive with 'Let + object + be + past participle': 'Let the door be shut.'",
+          "steps": [
+            "'Shut the door' is an order (imperative).",
+            "Imperative passive pattern: Let + object + be + V3.",
+            "Let + the door + be + shut ✓.",
+            "'Let the door shut' misses 'be'."
+          ],
+          "shortcut": "Order → Let … be + V3. Request → You are requested to …",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-en-24",
+          "topic": "lsb-sentence-improvement",
+          "prompt": "Choose the best replacement for the part in brackets. If no change is needed, choose 'No improvement'.\n\nThe police [has arrested] the thief who stole the bikes.",
+          "options": [
+            "have arrested",
+            "has been arrested",
+            "is arresting",
+            "No improvement"
+          ],
+          "answer": "A",
+          "explanation": "'Police' is always plural in English (like 'people' and 'cattle'), so it takes a plural verb: 'The police have arrested …'.",
+          "steps": [
+            "Subject = 'The police'.",
+            "'Police' is a plural noun → plural verb.",
+            "'has arrested' → 'have arrested'.",
+            "'has been arrested' would make the police the ones arrested."
+          ],
+          "shortcut": "Always plural: police, people, cattle, poultry, clergy.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm2-en-26",
+          "topic": "lsb-sentence-rearrangement",
+          "prompt": "Arrange the parts P, Q, R and S in the correct order to form a meaningful sentence.\nAlthough\nP: did not give up\nQ: the path was steep\nR: and covered with snow\nS: the young climber",
+          "options": [
+            "QSRP",
+            "RQSP",
+            "QRSP",
+            "QPRS"
+          ],
+          "answer": "C",
+          "explanation": "Although the path was steep and covered with snow, the young climber did not give up. 'Although' introduces the difficulty (Q + R); then comes the main clause, subject S and verb P.",
+          "steps": [
+            "'Although' + its clause: Q 'the path was steep' + R 'and covered with snow'.",
+            "Main clause: subject S 'the young climber' + P 'did not give up'.",
+            "Order: QRSP."
+          ],
+          "shortcut": "'and' (R) joins two descriptions of the same thing, so it sits right after the first one (Q).",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm2-en-27",
+          "topic": "lsb-sentence-rearrangement",
+          "prompt": "The first sentence (S1) and the last sentence (S6) of a paragraph are given. Arrange the middle sentences P, Q, R and S in the correct order.\nS1: Yaks are well suited to life in the high mountains of Ladakh.\nP: Together, the hair and the wool keep them warm even when the temperature falls far below zero.\nQ: Their long, shaggy hair hangs almost to the ground.\nR: Besides, their large lungs help them breathe the thin air of high places.\nS: Underneath it lies a layer of soft, thick wool.\nS6: That is why herders in Changthang depend on yaks for milk, wool and transport.",
+          "options": [
+            "QPSR",
+            "SQPR",
+            "QSRP",
+            "QSPR"
+          ],
+          "answer": "D",
+          "explanation": "Q (the long hair) → S ('Underneath it' = under the hair, a layer of wool) → P ('the hair and the wool' together keep them warm) → R ('Besides' adds a second advantage, the lungs) → S6 (so herders depend on them).",
+          "steps": [
+            "S's 'it' must be the hair of Q, so Q → S.",
+            "P speaks of 'the hair and the wool', so both Q and S must come before P.",
+            "R 'Besides…' adds a new advantage, so it comes after the warmth point is finished.",
+            "Order: QSPR, which leads into S6."
+          ],
+          "shortcut": "Words like 'it', 'together' and 'besides' always point back — place the sentence they point to first.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm2-en-28",
+          "topic": "lsb-spelling",
+          "prompt": "Select the word that is spelt incorrectly.",
+          "options": [
+            "Achieve",
+            "Receive",
+            "Ceiling",
+            "Beleive"
+          ],
+          "answer": "D",
+          "explanation": "The correct spelling is believe (i before e). Achieve is also i before e, while receive and ceiling have e before i because they come after c. So 'Beleive' is the misspelt word.",
+          "steps": [
+            "Rule: i before e, except after c.",
+            "Achieve, believe → ie. Receive, ceiling → after c, so ei.",
+            "'Beleive' breaks the rule; it should be 'believe'."
+          ],
+          "shortcut": "i before e, except after c: bel-IE-ve, rec-EI-ve.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "mock": 3,
+      "questions": [
+        {
+          "id": "lm3-en-01",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "Which of the following is the most suitable title for the passage?",
+          "passage": "Every summer, the narrow lanes of many mountain towns fill with visitors. Hotels are booked weeks in advance, taxi drivers work from dawn to dusk, and families who once depended only on farming now earn a steady income from guest houses and cafés. For regions with a short working season and few industries, tourism can seem like a gift that asks for nothing in return.\n\nThe gift, however, comes with a hidden bill. A visitor in a hotel may use several times more water than a local household, often in places where water is already scarce. Plastic bottles and food wrappers pile up along trekking routes, far from any system that could carry them away. Old houses built of mud and stone, which kept families warm through bitter winters, are pulled down to make room for concrete buildings that look modern but need far more fuel to heat. Slowly, the very features that drew visitors in the first place — clean air, quiet valleys and a distinctive way of life — begin to fade.\n\nNone of this means that visitors should be turned away. The answer lies in managing tourism rather than merely welcoming it. Some towns now encourage travellers to refill water bottles at public stations instead of buying new ones. Others promote homestays, where guests live with local families, eat local food and leave much of their spending within the village. A modest fee charged at entry points can pay for waste collection on popular routes.\n\nResponsible tourism also depends on the traveller. A visitor who carries back their own litter, respects local customs and stays long enough to understand a place gives far more than one who rushes from one photograph to the next. In the end, a destination is not a product to be consumed but a home that others have agreed, for a while, to share.",
+          "options": [
+            "The History of Mountain Farming",
+            "Why Tourists Should Be Turned Away",
+            "How to Build a Concrete Hotel",
+            "Tourism in the Mountains: Managing a Mixed Blessing"
+          ],
+          "answer": "D",
+          "explanation": "The passage shows that tourism brings income (a blessing) but also harm (a hidden bill), and suggests ways to manage it. The last title covers all of this.",
+          "steps": [
+            "A title must cover the whole passage.",
+            "Para 1: benefits; Para 2: costs; Para 3–4: managing it.",
+            "'Turned away' is rejected by the author ('None of this means that visitors should be turned away').",
+            "Farming and concrete hotels are small details."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-en-02",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "What does the phrase 'a hidden bill' refer to in the passage?",
+          "passage": "Every summer, the narrow lanes of many mountain towns fill with visitors. Hotels are booked weeks in advance, taxi drivers work from dawn to dusk, and families who once depended only on farming now earn a steady income from guest houses and cafés. For regions with a short working season and few industries, tourism can seem like a gift that asks for nothing in return.\n\nThe gift, however, comes with a hidden bill. A visitor in a hotel may use several times more water than a local household, often in places where water is already scarce. Plastic bottles and food wrappers pile up along trekking routes, far from any system that could carry them away. Old houses built of mud and stone, which kept families warm through bitter winters, are pulled down to make room for concrete buildings that look modern but need far more fuel to heat. Slowly, the very features that drew visitors in the first place — clean air, quiet valleys and a distinctive way of life — begin to fade.\n\nNone of this means that visitors should be turned away. The answer lies in managing tourism rather than merely welcoming it. Some towns now encourage travellers to refill water bottles at public stations instead of buying new ones. Others promote homestays, where guests live with local families, eat local food and leave much of their spending within the village. A modest fee charged at entry points can pay for waste collection on popular routes.\n\nResponsible tourism also depends on the traveller. A visitor who carries back their own litter, respects local customs and stays long enough to understand a place gives far more than one who rushes from one photograph to the next. In the end, a destination is not a product to be consumed but a home that others have agreed, for a while, to share.",
+          "options": [
+            "The harm to water, cleanliness, buildings and local life that tourism brings",
+            "The extra charges that hotels add to tourists' bills",
+            "The entry fee charged on trekking routes",
+            "The money tourists spend secretly in the villages"
+          ],
+          "answer": "A",
+          "explanation": "Right after 'the gift … comes with a hidden bill', the passage lists the costs: heavy water use, litter, loss of old houses and fading local character. These unseen costs are the 'hidden bill'. It is a metaphor, not a real bill.",
+          "steps": [
+            "Read the sentences after the phrase.",
+            "They list costs: water, plastic, concrete, fading way of life.",
+            "So 'hidden bill' = the unseen costs of tourism.",
+            "Hotel charges and entry fees take the word 'bill' literally."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-en-03",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "According to the passage, why is replacing old mud-and-stone houses with concrete buildings a problem?",
+          "passage": "Every summer, the narrow lanes of many mountain towns fill with visitors. Hotels are booked weeks in advance, taxi drivers work from dawn to dusk, and families who once depended only on farming now earn a steady income from guest houses and cafés. For regions with a short working season and few industries, tourism can seem like a gift that asks for nothing in return.\n\nThe gift, however, comes with a hidden bill. A visitor in a hotel may use several times more water than a local household, often in places where water is already scarce. Plastic bottles and food wrappers pile up along trekking routes, far from any system that could carry them away. Old houses built of mud and stone, which kept families warm through bitter winters, are pulled down to make room for concrete buildings that look modern but need far more fuel to heat. Slowly, the very features that drew visitors in the first place — clean air, quiet valleys and a distinctive way of life — begin to fade.\n\nNone of this means that visitors should be turned away. The answer lies in managing tourism rather than merely welcoming it. Some towns now encourage travellers to refill water bottles at public stations instead of buying new ones. Others promote homestays, where guests live with local families, eat local food and leave much of their spending within the village. A modest fee charged at entry points can pay for waste collection on popular routes.\n\nResponsible tourism also depends on the traveller. A visitor who carries back their own litter, respects local customs and stays long enough to understand a place gives far more than one who rushes from one photograph to the next. In the end, a destination is not a product to be consumed but a home that others have agreed, for a while, to share.",
+          "options": [
+            "Concrete buildings cannot be used as guest houses.",
+            "Concrete buildings are more costly to build than mud houses.",
+            "Concrete buildings need far more fuel to heat in winter.",
+            "Concrete buildings are not allowed by local law."
+          ],
+          "answer": "C",
+          "explanation": "The passage says the old houses 'kept families warm through bitter winters', while the concrete buildings 'look modern but need far more fuel to heat'.",
+          "steps": [
+            "Find 'mud and stone' in paragraph 2.",
+            "Contrast: old houses kept people warm; concrete needs more fuel.",
+            "Cost of building, guest houses and law are not mentioned."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-en-04",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "With which of the following statements would the author most likely agree?",
+          "passage": "Every summer, the narrow lanes of many mountain towns fill with visitors. Hotels are booked weeks in advance, taxi drivers work from dawn to dusk, and families who once depended only on farming now earn a steady income from guest houses and cafés. For regions with a short working season and few industries, tourism can seem like a gift that asks for nothing in return.\n\nThe gift, however, comes with a hidden bill. A visitor in a hotel may use several times more water than a local household, often in places where water is already scarce. Plastic bottles and food wrappers pile up along trekking routes, far from any system that could carry them away. Old houses built of mud and stone, which kept families warm through bitter winters, are pulled down to make room for concrete buildings that look modern but need far more fuel to heat. Slowly, the very features that drew visitors in the first place — clean air, quiet valleys and a distinctive way of life — begin to fade.\n\nNone of this means that visitors should be turned away. The answer lies in managing tourism rather than merely welcoming it. Some towns now encourage travellers to refill water bottles at public stations instead of buying new ones. Others promote homestays, where guests live with local families, eat local food and leave much of their spending within the village. A modest fee charged at entry points can pay for waste collection on popular routes.\n\nResponsible tourism also depends on the traveller. A visitor who carries back their own litter, respects local customs and stays long enough to understand a place gives far more than one who rushes from one photograph to the next. In the end, a destination is not a product to be consumed but a home that others have agreed, for a while, to share.",
+          "options": [
+            "Mountain towns would be better off without any tourists.",
+            "Tourism should be managed so that it does not destroy the very things that attract visitors.",
+            "Homestays are harmful because guests spend too little money.",
+            "The responsibility for protecting mountain towns lies only with the government."
+          ],
+          "answer": "B",
+          "explanation": "The author says visitors should not be turned away, but tourism must be managed, because the features that drew visitors 'begin to fade'. So the author would agree that tourism must be managed to protect what attracts visitors.",
+          "steps": [
+            "Author's view (para 3): manage tourism, don't stop it.",
+            "Para 2 warns that the attractions themselves are fading.",
+            "'Without any tourists' is rejected by the author.",
+            "Homestays keep spending in the village — praised, not criticised.",
+            "Para 4 says travellers also share the responsibility, so 'only the government' is wrong."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-en-05",
+          "topic": "lsb-reading-comprehension",
+          "prompt": "Which word is closest in meaning to 'distinctive' as used in the passage ('a distinctive way of life')?",
+          "passage": "Every summer, the narrow lanes of many mountain towns fill with visitors. Hotels are booked weeks in advance, taxi drivers work from dawn to dusk, and families who once depended only on farming now earn a steady income from guest houses and cafés. For regions with a short working season and few industries, tourism can seem like a gift that asks for nothing in return.\n\nThe gift, however, comes with a hidden bill. A visitor in a hotel may use several times more water than a local household, often in places where water is already scarce. Plastic bottles and food wrappers pile up along trekking routes, far from any system that could carry them away. Old houses built of mud and stone, which kept families warm through bitter winters, are pulled down to make room for concrete buildings that look modern but need far more fuel to heat. Slowly, the very features that drew visitors in the first place — clean air, quiet valleys and a distinctive way of life — begin to fade.\n\nNone of this means that visitors should be turned away. The answer lies in managing tourism rather than merely welcoming it. Some towns now encourage travellers to refill water bottles at public stations instead of buying new ones. Others promote homestays, where guests live with local families, eat local food and leave much of their spending within the village. A modest fee charged at entry points can pay for waste collection on popular routes.\n\nResponsible tourism also depends on the traveller. A visitor who carries back their own litter, respects local customs and stays long enough to understand a place gives far more than one who rushes from one photograph to the next. In the end, a destination is not a product to be consumed but a home that others have agreed, for a while, to share.",
+          "options": [
+            "unique",
+            "ordinary",
+            "ancient",
+            "unpleasant"
+          ],
+          "answer": "A",
+          "explanation": "Distinctive means having a special quality that makes something different from others — unique, characteristic. It is listed with clean air and quiet valleys as an attraction, so it is a positive, special quality.",
+          "steps": [
+            "The way of life is listed among the things that 'drew visitors'.",
+            "So it is special and different.",
+            "Distinctive = unique ✓; ordinary is the opposite."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-en-06",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word fits blank (1)?",
+          "passage": "Sleep is often treated as a luxury that busy people can (1) to cut short. Students stay up late before examinations, and office workers answer messages well past midnight. Yet scientists have found that sleep is (2) a waste of time. During deep sleep, the brain sorts the events of the day and stores important information, which is why a rested student often remembers more than one who has studied all night. A lack of sleep, (3), weakens concentration, slows reaction time and makes people more (4) to illness. Doctors advise adults to sleep for seven to eight hours and to keep screens away from the bed. A regular bedtime, they say, is one of the simplest (5) a person can make in their own health.",
+          "options": [
+            "refuse",
+            "afford",
+            "fail",
+            "hesitate"
+          ],
+          "answer": "B",
+          "explanation": "People who treat sleep as a luxury think they can give it up without harm. 'Can afford to' means can do something without suffering for it — the attitude the passage goes on to challenge.",
+          "steps": [
+            "Sleep treated as a 'luxury' = something you can do without.",
+            "So busy people think they 'can afford to' cut it short.",
+            "'refuse/fail/hesitate to cut short' does not match the idea of a luxury that can be given up."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-en-07",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word or phrase fits blank (2)?",
+          "passage": "Sleep is often treated as a luxury that busy people can (1) to cut short. Students stay up late before examinations, and office workers answer messages well past midnight. Yet scientists have found that sleep is (2) a waste of time. During deep sleep, the brain sorts the events of the day and stores important information, which is why a rested student often remembers more than one who has studied all night. A lack of sleep, (3), weakens concentration, slows reaction time and makes people more (4) to illness. Doctors advise adults to sleep for seven to eight hours and to keep screens away from the bed. A regular bedtime, they say, is one of the simplest (5) a person can make in their own health.",
+          "options": [
+            "nothing but",
+            "mostly",
+            "simply",
+            "far from"
+          ],
+          "answer": "D",
+          "explanation": "'Yet' signals a contrast with the earlier view, and the next sentence lists the benefits of sleep. So sleep is not a waste of time at all — 'far from a waste of time'.",
+          "steps": [
+            "'Yet' → the writer disagrees with the common view.",
+            "Next sentence shows sleep is useful.",
+            "So: sleep is NOT a waste → 'far from' ✓.",
+            "'nothing but', 'mostly' and 'simply' would say sleep IS a waste."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-en-08",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word or phrase fits blank (3)?",
+          "passage": "Sleep is often treated as a luxury that busy people can (1) to cut short. Students stay up late before examinations, and office workers answer messages well past midnight. Yet scientists have found that sleep is (2) a waste of time. During deep sleep, the brain sorts the events of the day and stores important information, which is why a rested student often remembers more than one who has studied all night. A lack of sleep, (3), weakens concentration, slows reaction time and makes people more (4) to illness. Doctors advise adults to sleep for seven to eight hours and to keep screens away from the bed. A regular bedtime, they say, is one of the simplest (5) a person can make in their own health.",
+          "options": [
+            "for example",
+            "therefore",
+            "on the other hand",
+            "similarly"
+          ],
+          "answer": "C",
+          "explanation": "The previous sentence describes what sleep does for the brain (good effects). This sentence describes what a lack of sleep does (bad effects). Two contrasting sides → 'on the other hand'.",
+          "steps": [
+            "Before: benefits of sleep.",
+            "After: harms of no sleep → a contrast.",
+            "Contrast linker → 'on the other hand' ✓.",
+            "'for example' needs an example of the previous idea; 'therefore' needs a result; 'similarly' needs a similar idea."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-en-09",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word fits blank (4)?",
+          "passage": "Sleep is often treated as a luxury that busy people can (1) to cut short. Students stay up late before examinations, and office workers answer messages well past midnight. Yet scientists have found that sleep is (2) a waste of time. During deep sleep, the brain sorts the events of the day and stores important information, which is why a rested student often remembers more than one who has studied all night. A lack of sleep, (3), weakens concentration, slows reaction time and makes people more (4) to illness. Doctors advise adults to sleep for seven to eight hours and to keep screens away from the bed. A regular bedtime, they say, is one of the simplest (5) a person can make in their own health.",
+          "options": [
+            "prone",
+            "immune",
+            "resistant",
+            "indifferent"
+          ],
+          "answer": "A",
+          "explanation": "The sentence lists harms of poor sleep, so people become more likely to fall ill. 'Prone to' means likely to suffer from.",
+          "steps": [
+            "The list is of bad effects.",
+            "More ___ to illness → more likely to get ill.",
+            "Prone ✓; immune and resistant mean protected (opposite); indifferent = not caring."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-en-10",
+          "topic": "lsb-cloze-test",
+          "prompt": "Which word fits blank (5)?",
+          "passage": "Sleep is often treated as a luxury that busy people can (1) to cut short. Students stay up late before examinations, and office workers answer messages well past midnight. Yet scientists have found that sleep is (2) a waste of time. During deep sleep, the brain sorts the events of the day and stores important information, which is why a rested student often remembers more than one who has studied all night. A lack of sleep, (3), weakens concentration, slows reaction time and makes people more (4) to illness. Doctors advise adults to sleep for seven to eight hours and to keep screens away from the bed. A regular bedtime, they say, is one of the simplest (5) a person can make in their own health.",
+          "options": [
+            "mistakes",
+            "complaints",
+            "excuses",
+            "investments"
+          ],
+          "answer": "D",
+          "explanation": "A regular bedtime is presented as good advice. You 'make an investment in' something to benefit it later — an investment in your health.",
+          "steps": [
+            "The doctors are recommending a regular bedtime → positive.",
+            "Pattern: make an investment in your health ✓.",
+            "Mistakes, complaints and excuses are negative."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-en-11",
+          "topic": "lsb-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The news from the hospital / (B) are very encouraging / (C) for the family.",
+          "options": [
+            "(A) The news from the hospital",
+            "(B) are very encouraging",
+            "(C) for the family.",
+            "(D) No error"
+          ],
+          "answer": "B",
+          "explanation": "'News' looks plural because it ends in -s, but it is an uncountable noun and takes a singular verb: 'The news … is very encouraging.'",
+          "steps": [
+            "Subject = 'The news'.",
+            "'News' is uncountable → singular verb.",
+            "'are' → 'is' → error in (B)."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-en-12",
+          "topic": "lsb-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Every morning / (B) my grandfather prefers tea / (C) than coffee.",
+          "options": [
+            "(A) Every morning",
+            "(B) my grandfather prefers tea",
+            "(C) than coffee.",
+            "(D) No error"
+          ],
+          "answer": "C",
+          "explanation": "'Prefer' is followed by 'to', not 'than': 'prefers tea to coffee'.",
+          "steps": [
+            "Spot the verb 'prefer'.",
+            "Pattern: prefer X to Y.",
+            "'than coffee' → 'to coffee' → error in (C)."
+          ],
+          "shortcut": "prefer … TO; senior/junior/superior … TO.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-en-13",
+          "topic": "lsb-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The number of tourists / (B) visiting the valley / (C) has risen sharply this year.",
+          "options": [
+            "(A) The number of tourists",
+            "(B) visiting the valley",
+            "(C) has risen sharply this year.",
+            "(D) No error"
+          ],
+          "answer": "D",
+          "explanation": "'The number of + plural noun' takes a singular verb, because the subject is 'the number'. So 'has risen' is correct. (Compare: 'A number of tourists have come' — plural.) There is no error.",
+          "steps": [
+            "Subject = 'The number' (of tourists).",
+            "'The number of' → singular verb → 'has' ✓.",
+            "(B) 'visiting the valley' correctly describes the tourists.",
+            "All parts are correct → No error."
+          ],
+          "shortcut": "THE number of → singular; A number of → plural.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-en-14",
+          "topic": "lsb-fill-blanks",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nNeither Rahul ______ his brother was at home when the guests arrived.",
+          "options": [
+            "nor",
+            "or",
+            "and",
+            "but"
+          ],
+          "answer": "A",
+          "explanation": "'Neither' is always paired with 'nor': neither … nor.",
+          "steps": [
+            "Spot 'Neither' at the start.",
+            "Its partner is always 'nor'.",
+            "Answer: nor."
+          ],
+          "shortcut": "either … or; neither … nor; both … and; not only … but also.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-en-15",
+          "topic": "lsb-fill-blanks",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nThe speaker's arguments were so ______ that even the critics in the audience were convinced.",
+          "options": [
+            "feeble",
+            "cogent",
+            "irrelevant",
+            "absurd"
+          ],
+          "answer": "B",
+          "explanation": "Even the critics were convinced, so the arguments must have been strong and logical. Cogent = clear, logical and convincing. Feeble, irrelevant and absurd would not convince anyone.",
+          "steps": [
+            "Result: even critics were convinced → arguments very strong.",
+            "Cogent = convincing ✓.",
+            "Feeble = weak; irrelevant = off the point; absurd = silly."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-en-16",
+          "topic": "lsb-synonyms-antonyms",
+          "prompt": "Choose the word that is most similar in meaning (SYNONYM) to the given word.\n\nCANDID",
+          "options": [
+            "secretive",
+            "polite",
+            "frank",
+            "cunning"
+          ],
+          "answer": "C",
+          "explanation": "Candid means truthful and straightforward — frank. Secretive and cunning are nearly opposite; polite is about good manners, not honesty.",
+          "steps": [
+            "Candid = honest and open.",
+            "Frank ✓.",
+            "Secretive/cunning = hiding things; polite ≠ honest."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-en-17",
+          "topic": "lsb-synonyms-antonyms",
+          "prompt": "Choose the word that is most nearly OPPOSITE in meaning (ANTONYM) to the given word.\n\nAFFLUENT",
+          "options": [
+            "wealthy",
+            "prosperous",
+            "opulent",
+            "indigent"
+          ],
+          "answer": "D",
+          "explanation": "Affluent means rich. Wealthy, prosperous and opulent all mean rich too. Indigent means very poor — the opposite.",
+          "steps": [
+            "Affluent = rich.",
+            "Wealthy, prosperous, opulent = rich → synonyms.",
+            "Indigent = very poor → antonym."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-en-18",
+          "topic": "lsb-idioms-phrases",
+          "prompt": "Choose the correct meaning of the idiom.\n\nTo beat around the bush",
+          "options": [
+            "To work in a garden",
+            "To avoid talking about the main point",
+            "To search for something carefully",
+            "To punish someone severely"
+          ],
+          "answer": "B",
+          "explanation": "To beat around the bush means to avoid the main topic and not speak directly. Example: Stop beating around the bush and tell me what happened.",
+          "steps": [
+            "The idiom describes speech, not gardening.",
+            "Going around something instead of into it = not getting to the point.",
+            "Meaning: avoid the main point."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-en-19",
+          "topic": "lsb-idioms-phrases",
+          "prompt": "Choose the correct meaning of the idiom.\n\nTo bell the cat",
+          "options": [
+            "To make a loud noise",
+            "To look after a pet carefully",
+            "To take on a risky task for the good of others",
+            "To announce good news"
+          ],
+          "answer": "C",
+          "explanation": "From the fable in which mice decide to hang a bell on the cat's neck, but none dares to do it. To bell the cat means to take on a dangerous task for the common good.",
+          "steps": [
+            "Recall the fable: mice want a bell on the cat to warn them.",
+            "The plan is good, but doing it is dangerous.",
+            "Meaning: to undertake a risky task for everyone's benefit."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-en-20",
+          "topic": "lsb-one-word-substitution",
+          "prompt": "Choose the one word that can replace the given group of words.\n\nAn abnormal fear of heights",
+          "options": [
+            "acrophobia",
+            "claustrophobia",
+            "hydrophobia",
+            "xenophobia"
+          ],
+          "answer": "A",
+          "explanation": "Acro- = height/top, so acrophobia is fear of heights. Claustrophobia = fear of closed spaces; hydrophobia = fear of water; xenophobia = fear or dislike of foreigners.",
+          "steps": [
+            "Match the prefix: acro- = high point (as in acrobat).",
+            "Claustro- = closed; hydro- = water; xeno- = foreign.",
+            "Answer: acrophobia."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-en-23",
+          "topic": "lsb-voice-narration",
+          "prompt": "Choose the correct indirect (reported) form of the sentence.\n\nShe said to me, \"Please help me carry these bags.\"",
+          "options": [
+            "She said to me please help her carry these bags.",
+            "She requested me to help her carry those bags.",
+            "She ordered me that I help her carry those bags.",
+            "She requested me to help me carry these bags."
+          ],
+          "answer": "B",
+          "explanation": "A polite request with 'please' becomes 'requested + object + to + verb'. 'Me' (the speaker) becomes 'her', and 'these' becomes 'those'.",
+          "steps": [
+            "'Please' → reporting verb 'requested'; drop 'please'.",
+            "Request → requested + me + to + verb.",
+            "Pronoun: 'help me' (the speaker) → 'help her'.",
+            "these → those.",
+            "'ordered' does not suit a polite request."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-en-25",
+          "topic": "lsb-sentence-improvement",
+          "prompt": "Choose the best replacement for the part in brackets. If no change is needed, choose 'No improvement'.\n\nHardly had he reached home [than] it started raining.",
+          "options": [
+            "then",
+            "when",
+            "that",
+            "No improvement"
+          ],
+          "answer": "B",
+          "explanation": "'Hardly' and 'scarcely' are followed by 'when' (or 'before'), not 'than'. 'Than' goes with 'no sooner'. Correct: 'Hardly had he reached home when it started raining.'",
+          "steps": [
+            "Spot the pattern word: 'Hardly had …'.",
+            "Hardly / Scarcely … when.",
+            "No sooner … than.",
+            "Replace 'than' with 'when'."
+          ],
+          "shortcut": "No sooner → than; Hardly/Scarcely/Barely → when.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lm3-en-26",
+          "topic": "lsb-sentence-rearrangement",
+          "prompt": "Arrange the parts P, Q, R and S in the correct order to form a meaningful sentence.\nThe children\nP: a big snowman\nQ: built\nR: with a carrot\nS: for its nose",
+          "options": [
+            "QPRS",
+            "PQRS",
+            "QSRP",
+            "RSQP"
+          ],
+          "answer": "A",
+          "explanation": "The children built a big snowman with a carrot for its nose. Subject + verb Q + object P; R tells what the snowman had and S tells what the carrot was for.",
+          "steps": [
+            "Subject 'The children' + verb Q 'built'.",
+            "What did they build? P 'a big snowman'.",
+            "R 'with a carrot' + S 'for its nose' describe the snowman. Order: QPRS."
+          ],
+          "shortcut": "Subject → verb → object, then the describing phrases.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lm3-en-27",
+          "topic": "lsb-sentence-rearrangement",
+          "prompt": "Arrange the sentences P, Q, R and S in the correct order to form a meaningful paragraph.\nP: Then the thread is woven into a soft, warm shawl.\nQ: First, the fine wool is combed from Changthangi goats.\nR: Next, the wool is cleaned and spun by hand into thread.\nS: Pashmina is one of Ladakh's best-known products.",
+          "options": [
+            "QSRP",
+            "SRQP",
+            "SQPR",
+            "SQRP"
+          ],
+          "answer": "D",
+          "explanation": "S introduces the topic (Pashmina); then the steps follow in order: Q 'First' (combing), R 'Next' (cleaning and spinning), P 'Then' (weaving into a shawl).",
+          "steps": [
+            "S names the topic, so it opens the paragraph.",
+            "The order words decide the rest: First (Q) → Next (R) → Then (P).",
+            "Order: SQRP."
+          ],
+          "shortcut": "Sequence words — first, next, then — give the order straight away.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lm3-en-28",
+          "topic": "lsb-spelling",
+          "prompt": "Choose the correct spelling of the word.",
+          "options": [
+            "Rythm",
+            "Rhythem",
+            "Rhythm",
+            "Rhytm"
+          ],
+          "answer": "C",
+          "explanation": "Rhythm is spelt r-h-y-t-h-m: an h after the r, an h after the t, and no vowel before the m.",
+          "steps": [
+            "Check the two h's: rH-ytH-m.",
+            "There is no e before the final m.",
+            "Only 'Rhythm' is correct."
+          ],
+          "shortcut": "Memory hook: Rhythm Helps Your Two Hips Move.",
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ]
+}

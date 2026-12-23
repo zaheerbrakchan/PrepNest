@@ -1,0 +1,83 @@
+{
+  "section": "descriptive",
+  "mocks": [
+    {
+      "mock": 1,
+      "tasks": [
+        {
+          "id": "mains-m1-desc-1",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250 words on 'Technology as a Tool for Transparent Governance'.",
+          "word_limit": 250,
+          "minutes": 20,
+          "marks": 15,
+          "model_answer": "Not long ago, getting a certificate or a pension meant visiting an office many times and sometimes paying a bribe. Today, many such services can be applied for and tracked online. Technology is slowly changing the way citizens deal with the government, making the system more open and honest.\n\nFirstly, technology reduces the need for middlemen. When subsidies, scholarships and pensions are sent directly to beneficiaries' bank accounts, there is little scope for leakage.\n\nSecondly, online services make the process visible. A citizen can see the status of an application, know the time limit for each step and file a complaint without visiting an office. Online tenders make government buying more open.\n\nMoreover, digital records create accountability. When every file and payment leaves a trail, officials know that their decisions can be checked later. Public dashboards that show the progress of schemes allow citizens and the media to ask questions.\n\nHowever, technology is not a magic wand. Many citizens, especially in rural and hilly areas, lack internet access or digital skills. Poor portals and data leaks can create new problems. And technology cannot fully replace honest officials and strong institutions.\n\nThe way forward is to make services simple, available in local languages and supported by help centres for those who need assistance. Data must be protected, and grievances must be settled on time.\n\nIn conclusion, technology can open windows in the corridors of power. Combined with ethical public servants, it can build a government that is truly by and for the people.",
+          "points": [
+            "Introduction: shift from offline, bribe-prone services to online services",
+            "Direct transfers remove middlemen and fake beneficiaries",
+            "Online tracking, time limits, e-procurement increase transparency",
+            "Digital trail creates accountability; public dashboards",
+            "Limits: digital divide, portal failures, data security, need for honest officials",
+            "Way forward: simple local-language services, help centres, data protection, grievance redressal"
+          ]
+        },
+        {
+          "id": "mains-m1-desc-2",
+          "kind": "comprehension",
+          "passage": "For a long time, the word 'start-up' brought to mind young engineers in big cities building mobile apps with money from foreign investors. That picture is changing. A growing number of new businesses are now being started in small towns and district headquarters, often by people who returned home after studying or working elsewhere.\n\nThese entrepreneurs usually solve problems they see around them. One young woman began a business that collects surplus fruit from local orchards and turns it into jams and dried snacks, so that farmers do not have to throw away unsold produce. A pair of brothers created a service that connects village artisans with buyers in other states through social media. Others run cold-storage units, organic-farming advisory services or tutoring centres that teach online.\n\nSmall-town start-ups enjoy some clear advantages. Rent and wages are lower than in big cities, and founders understand local customers and suppliers closely. Cheap mobile data and digital payments allow them to reach buyers far away without a physical shop. Most importantly, they create jobs close to home, so young people do not have to migrate to find work.\n\nStill, the road is not smooth. Founders find it hard to raise money because banks ask for collateral and investors prefer big-city ventures. Skilled staff are scarce, internet and power supply can be unreliable, and there are few mentors who can guide first-time business owners.\n\nPolicy support can help these ventures grow. Collateral-free loans backed by credit guarantees, local incubation centres in colleges, and training in accounts and digital marketing can make a big difference. If small towns become places where ideas are born, the benefits of growth will spread far more evenly across the country.",
+          "prompt": "Read the passage carefully and answer in your own words (about 150 words in all).\n(a) Suggest a suitable title for the passage.\n(b) What advantages do start-ups in small towns enjoy?\n(c) What difficulties do their founders face?\n(d) Write a summary of the passage in about 50 words.",
+          "word_limit": 150,
+          "minutes": 10,
+          "marks": 10,
+          "model_answer": "(a) Title: Start-ups Move to Small Towns\n\n(b) Their costs for rent and salaries are lower than in cities, and founders know local buyers and suppliers well. Cheap internet and digital payments let them sell far away without a shop, and they provide jobs locally, which reduces migration.\n\n(c) Founders struggle to get funds because banks want collateral and investors favour big cities. They also face a shortage of skilled workers, unreliable internet and electricity, and a lack of experienced mentors.\n\n(d) Summary: New businesses are increasingly being launched in small towns by locals solving nearby problems. Low costs, local knowledge and digital tools help them, and they create jobs at home. However, funding, skilled staff, infrastructure and guidance are lacking. Collateral-free credit, incubation centres and training can help them spread growth more evenly.",
+          "points": [
+            "Title reflecting start-ups in small towns",
+            "Advantages: low costs, local knowledge, digital reach, local jobs/less migration",
+            "Difficulties: funding/collateral, skilled staff, infrastructure, mentors",
+            "Summary covers trend, strengths, problems and policy support",
+            "Own words; summary about 50 words"
+          ]
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "tasks": [
+        {
+          "id": "mains-m2-desc-1",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250 words on 'Financial Literacy for Young Earners'.",
+          "word_limit": 250,
+          "minutes": 20,
+          "marks": 15,
+          "model_answer": "A young person who gets a first salary often feels rich for a few days and broke by the end of the month. Online shopping and instant loan apps make spending easy and saving hard. This is why financial literacy — the basic knowledge of how to earn, save, borrow, invest and protect money — is vital for young earners.\n\nFirstly, financial literacy builds the habit of budgeting. A simple rule such as setting aside a fixed part of income for savings before spending helps young people live within their means and build an emergency fund.\n\nSecondly, it helps them borrow wisely. Credit cards and loans are useful, but high interest and late fees can create a debt trap. A financially aware person reads the terms, compares rates and borrows only what they can repay. Timely repayment also builds a good credit score, which helps in getting a home or vehicle loan later.\n\nThirdly, it encourages early investing. Money saved in a recurring deposit, a provident fund or a regulated investment scheme from a young age grows steadily over time.\n\nMoreover, financial literacy protects young people from fraud. They learn to avoid get-rich-quick schemes, never share OTPs and buy health insurance.\n\nTo spread this knowledge, money skills should be taught in schools and colleges, employers can run short workshops, and banks can offer simple guidance in local languages.\n\nIn conclusion, earning money is a skill, but managing it is an even greater one. Financially literate youth will build secure families and a stronger economy.",
+          "points": [
+            "Definition of financial literacy and why young earners need it",
+            "Budgeting and saving first; emergency fund",
+            "Wise borrowing: interest, fees, debt trap, credit score",
+            "Early investing in safe, regulated options",
+            "Fraud protection and insurance",
+            "Way forward: schools/colleges, employers, banks; conclusion"
+          ]
+        },
+        {
+          "id": "mains-m2-desc-2",
+          "kind": "comprehension",
+          "passage": "Many cities grew up around lakes. These water bodies once supplied drinking water, supported fishing and farming, controlled floods and gave people a place to relax. Over the years, however, a large number of urban lakes have shrunk, turned green with weeds or disappeared altogether.\n\nThe main cause is unplanned growth. As cities expand, land near lakes becomes valuable, and the edges are slowly filled up for houses, roads and markets. Untreated sewage from homes and waste from small industries flow into the water. Plastic and garbage are dumped along the banks. The extra nutrients from sewage feed thick weeds that cover the surface, block sunlight and kill fish. The channels that once carried rainwater into the lake are blocked by construction, so the lake gets less fresh water each year.\n\nThe loss of lakes hurts cities in ways that are not always obvious. Lakes act like sponges during heavy rain; when they are filled in, the water has nowhere to go and floods streets and homes. They recharge groundwater, so their disappearance makes wells and borewells run dry. Families who depend on fishing, vegetable cultivation on floating gardens or boat tourism lose their income.\n\nSaving a lake requires action on many fronts. Sewage must be treated before it reaches the water, and encroachments must be removed. Weeds can be cleared by machines and turned into compost. The old inflow channels need to be opened again. Above all, the people living nearby must feel that the lake belongs to them. In some places, residents' groups now clean the banks, plant trees and report illegal dumping.\n\nA healthy lake is not a luxury for a city. It is part of its life-support system.",
+          "prompt": "Read the passage carefully and answer in your own words (about 150 words in all).\n(a) Give a suitable title to the passage.\n(b) How does unplanned growth harm urban lakes?\n(c) Why is the loss of lakes harmful for cities? Give any two reasons.\n(d) What does the writer mean by calling a lake 'part of its life-support system'? Answer in 2–3 sentences.",
+          "word_limit": 150,
+          "minutes": 10,
+          "marks": 10,
+          "model_answer": "(a) Title: Saving Our City Lakes\n\n(b) As cities spread, the edges of lakes are filled in for buildings and roads. Untreated sewage, industrial waste and garbage pollute the water and encourage weeds that kill fish, while construction blocks the channels that bring rainwater into the lake.\n\n(c) Firstly, lakes soak up heavy rain, so when they vanish, streets and houses get flooded. Secondly, they refill underground water; without them, wells and borewells dry up. Many people who earn from fishing, floating gardens or boating also lose their livelihood.\n\n(d) The writer means that a lake is essential for a city's survival, not just a place of beauty. It provides water, prevents floods and supports livelihoods, so destroying it weakens the city's ability to sustain its people.",
+          "points": [
+            "Title about urban lakes and their protection",
+            "Harm from encroachment, sewage/waste, weeds, blocked inflow channels",
+            "Two reasons: flood control lost, groundwater recharge lost (or livelihoods)",
+            "Explanation of 'life-support system': essential services, not luxury",
+            "Own words; concise answers"
+          ]
+        }
+      ]
+    }
+  ]
+}

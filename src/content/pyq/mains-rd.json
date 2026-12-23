@@ -1,0 +1,3808 @@
+{
+  "pyqs": {
+    "advanced-puzzles": [
+      {
+        "id": "pyq-advanced-puzzles-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1); one clue adjusted: it was reported as 'ship B is not at port S or port U', which leaves no valid arrangement, so 'port U' was dropped",
+        "passage": "Five persons – M, N, O, P and Q – each own one ship among A, B, C, D and E (one ship each). Each ship is docked at a different port among R, S, T, U and V.\n• N owns neither ship B nor ship E.\n• Ship B is not docked at port S.\n• Q's ship is docked at neither port S nor port R.\n• O's ship is not docked at port S, port U or port V.\n• None of M, O and P owns ship E.\n• Neither ship D nor ship E is docked at port U.\n• P owns neither ship C nor ship B.\n• P's ship is not docked at port R, S, U or V.\n• M's ship is not docked at port S.\n• The ship docked at port S is neither ship D nor ship A.\n• The ship docked at port T is not ship D.\n• The ship docked at port R is not ship A, B or C.",
+        "prompt": "Which ship is docked at port T?",
+        "options": [
+          "Ship A",
+          "Ship B",
+          "Ship C",
+          "Ship D",
+          "Ship E"
+        ],
+        "answer": "A",
+        "explanation": "P must be at port T, and the only ship P can own there is A.",
+        "steps": [
+          "P's ship is not at R, S, U or V → P is at port T.",
+          "Port T does not have ship D, and P owns neither B, C nor E → P owns ship A at port T."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved table",
+          "headers": [
+            "Person",
+            "Ship",
+            "Port"
+          ],
+          "rows": [
+            [
+              "M",
+              "B",
+              "U"
+            ],
+            [
+              "N",
+              "C",
+              "S"
+            ],
+            [
+              "O",
+              "D",
+              "R"
+            ],
+            [
+              "P",
+              "A",
+              "T"
+            ],
+            [
+              "Q",
+              "E",
+              "V"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-advanced-puzzles-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1); one clue adjusted: it was reported as 'ship B is not at port S or port U', which leaves no valid arrangement, so 'port U' was dropped",
+        "passage": "Five persons – M, N, O, P and Q – each own one ship among A, B, C, D and E (one ship each). Each ship is docked at a different port among R, S, T, U and V.\n• N owns neither ship B nor ship E.\n• Ship B is not docked at port S.\n• Q's ship is docked at neither port S nor port R.\n• O's ship is not docked at port S, port U or port V.\n• None of M, O and P owns ship E.\n• Neither ship D nor ship E is docked at port U.\n• P owns neither ship C nor ship B.\n• P's ship is not docked at port R, S, U or V.\n• M's ship is not docked at port S.\n• The ship docked at port S is neither ship D nor ship A.\n• The ship docked at port T is not ship D.\n• The ship docked at port R is not ship A, B or C.",
+        "prompt": "Which of the following combinations is correct?",
+        "options": [
+          "P – Ship A – Port U",
+          "M – Ship B – Port S",
+          "O – Ship D – Port V",
+          "N – Ship C – Port S",
+          "None of these"
+        ],
+        "answer": "D",
+        "explanation": "N is the only person who can be at port S, and the ship there must be C.",
+        "steps": [
+          "P's ship is not at R, S, U or V → P is at port T.",
+          "Port T does not have ship D, and P owns neither B, C nor E → P owns ship A at port T.",
+          "Port S: P, Q, O and M are all ruled out → N is at port S.",
+          "The ship at S is not D, A or B, and N does not own E → N owns ship C."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved table",
+          "headers": [
+            "Person",
+            "Ship",
+            "Port"
+          ],
+          "rows": [
+            [
+              "M",
+              "B",
+              "U"
+            ],
+            [
+              "N",
+              "C",
+              "S"
+            ],
+            [
+              "O",
+              "D",
+              "R"
+            ],
+            [
+              "P",
+              "A",
+              "T"
+            ],
+            [
+              "Q",
+              "E",
+              "V"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-advanced-puzzles-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1); one clue adjusted: it was reported as 'ship B is not at port S or port U', which leaves no valid arrangement, so 'port U' was dropped",
+        "passage": "Five persons – M, N, O, P and Q – each own one ship among A, B, C, D and E (one ship each). Each ship is docked at a different port among R, S, T, U and V.\n• N owns neither ship B nor ship E.\n• Ship B is not docked at port S.\n• Q's ship is docked at neither port S nor port R.\n• O's ship is not docked at port S, port U or port V.\n• None of M, O and P owns ship E.\n• Neither ship D nor ship E is docked at port U.\n• P owns neither ship C nor ship B.\n• P's ship is not docked at port R, S, U or V.\n• M's ship is not docked at port S.\n• The ship docked at port S is neither ship D nor ship A.\n• The ship docked at port T is not ship D.\n• The ship docked at port R is not ship A, B or C.",
+        "prompt": "Which of the following statements is/are false?\nI. O's ship is docked at port R.\nII. N owns ship C.\nIII. Ship A is docked at port S.",
+        "options": [
+          "Only II",
+          "Only III",
+          "Both II and III",
+          "Both I and II",
+          "Only I"
+        ],
+        "answer": "B",
+        "explanation": "O is at R and N owns C, so I and II are true. Ship A is at port T, not S, so only III is false.",
+        "steps": [
+          "P's ship is not at R, S, U or V → P is at port T.",
+          "Port T does not have ship D, and P owns neither B, C nor E → P owns ship A at port T.",
+          "Port S: P, Q, O and M are all ruled out → N is at port S.",
+          "The ship at S is not D, A or B, and N does not own E → N owns ship C.",
+          "O is not at S, U, V, and T is taken → O is at port R. So M and Q share ports U and V.",
+          "Ship E: M, O, P and N cannot own it → Q owns E. E is not at U → Q is at V and M is at U.",
+          "Ships B and D are left for M and O. D is not at port U → M owns B, O owns D."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved table",
+          "headers": [
+            "Person",
+            "Ship",
+            "Port"
+          ],
+          "rows": [
+            [
+              "M",
+              "B",
+              "U"
+            ],
+            [
+              "N",
+              "C",
+              "S"
+            ],
+            [
+              "O",
+              "D",
+              "R"
+            ],
+            [
+              "P",
+              "A",
+              "T"
+            ],
+            [
+              "Q",
+              "E",
+              "V"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-advanced-puzzles-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1); one clue adjusted: it was reported as 'ship B is not at port S or port U', which leaves no valid arrangement, so 'port U' was dropped",
+        "passage": "Five persons – M, N, O, P and Q – each own one ship among A, B, C, D and E (one ship each). Each ship is docked at a different port among R, S, T, U and V.\n• N owns neither ship B nor ship E.\n• Ship B is not docked at port S.\n• Q's ship is docked at neither port S nor port R.\n• O's ship is not docked at port S, port U or port V.\n• None of M, O and P owns ship E.\n• Neither ship D nor ship E is docked at port U.\n• P owns neither ship C nor ship B.\n• P's ship is not docked at port R, S, U or V.\n• M's ship is not docked at port S.\n• The ship docked at port S is neither ship D nor ship A.\n• The ship docked at port T is not ship D.\n• The ship docked at port R is not ship A, B or C.",
+        "prompt": "Whose ship is docked at port U?",
+        "options": [
+          "Q",
+          "M",
+          "N",
+          "O",
+          "P"
+        ],
+        "answer": "B",
+        "explanation": "Q owns ship E, which cannot be at U, so Q is at V and M is at U.",
+        "steps": [
+          "P's ship is not at R, S, U or V → P is at port T.",
+          "Port T does not have ship D, and P owns neither B, C nor E → P owns ship A at port T.",
+          "Port S: P, Q, O and M are all ruled out → N is at port S.",
+          "The ship at S is not D, A or B, and N does not own E → N owns ship C.",
+          "O is not at S, U, V, and T is taken → O is at port R. So M and Q share ports U and V.",
+          "Ship E: M, O, P and N cannot own it → Q owns E. E is not at U → Q is at V and M is at U.",
+          "Ships B and D are left for M and O. D is not at port U → M owns B, O owns D."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved table",
+          "headers": [
+            "Person",
+            "Ship",
+            "Port"
+          ],
+          "rows": [
+            [
+              "M",
+              "B",
+              "U"
+            ],
+            [
+              "N",
+              "C",
+              "S"
+            ],
+            [
+              "O",
+              "D",
+              "R"
+            ],
+            [
+              "P",
+              "A",
+              "T"
+            ],
+            [
+              "Q",
+              "E",
+              "V"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-advanced-puzzles-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1); one clue adjusted: it was reported as 'ship B is not at port S or port U', which leaves no valid arrangement, so 'port U' was dropped",
+        "passage": "Five persons – M, N, O, P and Q – each own one ship among A, B, C, D and E (one ship each). Each ship is docked at a different port among R, S, T, U and V.\n• N owns neither ship B nor ship E.\n• Ship B is not docked at port S.\n• Q's ship is docked at neither port S nor port R.\n• O's ship is not docked at port S, port U or port V.\n• None of M, O and P owns ship E.\n• Neither ship D nor ship E is docked at port U.\n• P owns neither ship C nor ship B.\n• P's ship is not docked at port R, S, U or V.\n• M's ship is not docked at port S.\n• The ship docked at port S is neither ship D nor ship A.\n• The ship docked at port T is not ship D.\n• The ship docked at port R is not ship A, B or C.",
+        "prompt": "At which port is ship A docked?",
+        "options": [
+          "Port S",
+          "Port V",
+          "Port R",
+          "Port U",
+          "Port T"
+        ],
+        "answer": "E",
+        "explanation": "P is fixed at port T and owns ship A.",
+        "steps": [
+          "P's ship is not at R, S, U or V → P is at port T.",
+          "Port T does not have ship D, and P owns neither B, C nor E → P owns ship A at port T."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved table",
+          "headers": [
+            "Person",
+            "Ship",
+            "Port"
+          ],
+          "rows": [
+            [
+              "M",
+              "B",
+              "U"
+            ],
+            [
+              "N",
+              "C",
+              "S"
+            ],
+            [
+              "O",
+              "D",
+              "R"
+            ],
+            [
+              "P",
+              "A",
+              "T"
+            ],
+            [
+              "Q",
+              "E",
+              "V"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-advanced-puzzles-06",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025); the last clue was reported as 'E is three posts senior to the one from Maharashtra and doesn't like Football' — it is read as 'E does not like Football', the only reading that gives one arrangement",
+        "passage": "Six persons – A, B, C, D, E and F – hold six different posts in a company. From most senior to most junior the posts are: Manager, Assistant Manager (AM), Senior Executive (SE), Junior Executive (JE), Team Leader (TL) and HR Specialist. Each person is from a different state (Maharashtra, Tamil Nadu, Gujarat, Uttar Pradesh, Haryana, Rajasthan) and likes a different sport (Cricket, Football, Tennis, Badminton, Basketball, Hockey).\n• F is three posts junior to the person from Rajasthan, and F is immediately senior to the person who likes Tennis.\n• Exactly one post lies between the persons who like Tennis and Cricket.\n• The person who likes Cricket and the person from Uttar Pradesh hold adjacent posts.\n• Exactly two posts lie between the person from Uttar Pradesh and the person who likes Hockey.\n• D is immediately junior to the person who likes Hockey, and D is senior to A.\n• The person from Tamil Nadu is three posts senior to A.\n• C is junior to the Assistant Manager.\n• Exactly two posts lie between C and the person from Gujarat.\n• B is junior to the person from Gujarat and immediately senior to the person who likes Basketball.\n• E is three posts senior to the person from Maharashtra. E does not like Football.",
+        "prompt": "Who is the Senior Executive?",
+        "options": [
+          "E",
+          "B",
+          "A",
+          "D",
+          "F"
+        ],
+        "answer": "D",
+        "explanation": "D is immediately junior to the Hockey lover (2nd), so D holds the 3rd post, Senior Executive.",
+        "steps": [
+          "Number the posts 1 (Manager) to 6 (HR). F is 3 below Rajasthan and Tennis is just below F → F is 4th or 5th.",
+          "F = 4th: Tennis 5th, Rajasthan 1st, Cricket 3rd, UP 4th, Hockey 1st, D 2nd. Then E must be 1st (Maharashtra 4th) but 4th is UP → this case fails.",
+          "F = 5th: Rajasthan 2nd, Tennis 6th, Cricket 4th, UP 5th, Hockey 2nd, D 3rd.",
+          "A is below D and Tamil Nadu is 3 above A → A is 6th, Tamil Nadu 3rd (A = 4th fails the C–Gujarat clue).",
+          "E is 3 above Maharashtra → E 1st, Maharashtra 4th. C (below AM) is 4th, so B is 2nd and Basketball is 3rd.",
+          "Gujarat is 3 away from C (4th) → Gujarat 1st, and B (2nd) is junior to it ✔. Haryana is left for A.",
+          "Football and Badminton remain for E and F; E does not like Football → E Badminton, F Football."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved table (most senior first)",
+          "headers": [
+            "Post",
+            "Person",
+            "State",
+            "Sport"
+          ],
+          "rows": [
+            [
+              "Manager",
+              "E",
+              "Gujarat",
+              "Badminton"
+            ],
+            [
+              "AM",
+              "B",
+              "Rajasthan",
+              "Hockey"
+            ],
+            [
+              "SE",
+              "D",
+              "Tamil Nadu",
+              "Basketball"
+            ],
+            [
+              "JE",
+              "C",
+              "Maharashtra",
+              "Cricket"
+            ],
+            [
+              "TL",
+              "F",
+              "Uttar Pradesh",
+              "Football"
+            ],
+            [
+              "HR Specialist",
+              "A",
+              "Haryana",
+              "Tennis"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-advanced-puzzles-07",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025); the last clue was reported as 'E is three posts senior to the one from Maharashtra and doesn't like Football' — it is read as 'E does not like Football', the only reading that gives one arrangement",
+        "passage": "Six persons – A, B, C, D, E and F – hold six different posts in a company. From most senior to most junior the posts are: Manager, Assistant Manager (AM), Senior Executive (SE), Junior Executive (JE), Team Leader (TL) and HR Specialist. Each person is from a different state (Maharashtra, Tamil Nadu, Gujarat, Uttar Pradesh, Haryana, Rajasthan) and likes a different sport (Cricket, Football, Tennis, Badminton, Basketball, Hockey).\n• F is three posts junior to the person from Rajasthan, and F is immediately senior to the person who likes Tennis.\n• Exactly one post lies between the persons who like Tennis and Cricket.\n• The person who likes Cricket and the person from Uttar Pradesh hold adjacent posts.\n• Exactly two posts lie between the person from Uttar Pradesh and the person who likes Hockey.\n• D is immediately junior to the person who likes Hockey, and D is senior to A.\n• The person from Tamil Nadu is three posts senior to A.\n• C is junior to the Assistant Manager.\n• Exactly two posts lie between C and the person from Gujarat.\n• B is junior to the person from Gujarat and immediately senior to the person who likes Basketball.\n• E is three posts senior to the person from Maharashtra. E does not like Football.",
+        "prompt": "The person who likes Tennis is from which state?",
+        "options": [
+          "Maharashtra",
+          "Haryana",
+          "Rajasthan",
+          "Uttar Pradesh",
+          "Gujarat"
+        ],
+        "answer": "B",
+        "explanation": "Tennis is the HR Specialist, A, and A is the one from Haryana.",
+        "steps": [
+          "Number the posts 1 (Manager) to 6 (HR). F is 3 below Rajasthan and Tennis is just below F → F is 4th or 5th.",
+          "F = 4th: Tennis 5th, Rajasthan 1st, Cricket 3rd, UP 4th, Hockey 1st, D 2nd. Then E must be 1st (Maharashtra 4th) but 4th is UP → this case fails.",
+          "F = 5th: Rajasthan 2nd, Tennis 6th, Cricket 4th, UP 5th, Hockey 2nd, D 3rd.",
+          "A is below D and Tamil Nadu is 3 above A → A is 6th, Tamil Nadu 3rd (A = 4th fails the C–Gujarat clue).",
+          "E is 3 above Maharashtra → E 1st, Maharashtra 4th. C (below AM) is 4th, so B is 2nd and Basketball is 3rd.",
+          "Gujarat is 3 away from C (4th) → Gujarat 1st, and B (2nd) is junior to it ✔. Haryana is left for A.",
+          "Football and Badminton remain for E and F; E does not like Football → E Badminton, F Football."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved table (most senior first)",
+          "headers": [
+            "Post",
+            "Person",
+            "State",
+            "Sport"
+          ],
+          "rows": [
+            [
+              "Manager",
+              "E",
+              "Gujarat",
+              "Badminton"
+            ],
+            [
+              "AM",
+              "B",
+              "Rajasthan",
+              "Hockey"
+            ],
+            [
+              "SE",
+              "D",
+              "Tamil Nadu",
+              "Basketball"
+            ],
+            [
+              "JE",
+              "C",
+              "Maharashtra",
+              "Cricket"
+            ],
+            [
+              "TL",
+              "F",
+              "Uttar Pradesh",
+              "Football"
+            ],
+            [
+              "HR Specialist",
+              "A",
+              "Haryana",
+              "Tennis"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-advanced-puzzles-08",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025); the last clue was reported as 'E is three posts senior to the one from Maharashtra and doesn't like Football' — it is read as 'E does not like Football', the only reading that gives one arrangement",
+        "passage": "Six persons – A, B, C, D, E and F – hold six different posts in a company. From most senior to most junior the posts are: Manager, Assistant Manager (AM), Senior Executive (SE), Junior Executive (JE), Team Leader (TL) and HR Specialist. Each person is from a different state (Maharashtra, Tamil Nadu, Gujarat, Uttar Pradesh, Haryana, Rajasthan) and likes a different sport (Cricket, Football, Tennis, Badminton, Basketball, Hockey).\n• F is three posts junior to the person from Rajasthan, and F is immediately senior to the person who likes Tennis.\n• Exactly one post lies between the persons who like Tennis and Cricket.\n• The person who likes Cricket and the person from Uttar Pradesh hold adjacent posts.\n• Exactly two posts lie between the person from Uttar Pradesh and the person who likes Hockey.\n• D is immediately junior to the person who likes Hockey, and D is senior to A.\n• The person from Tamil Nadu is three posts senior to A.\n• C is junior to the Assistant Manager.\n• Exactly two posts lie between C and the person from Gujarat.\n• B is junior to the person from Gujarat and immediately senior to the person who likes Basketball.\n• E is three posts senior to the person from Maharashtra. E does not like Football.",
+        "prompt": "Who likes Football, and which post does that person hold?",
+        "options": [
+          "The person from Rajasthan, TL",
+          "The person from Maharashtra, JE",
+          "The person from Uttar Pradesh, TL",
+          "The person from Tamil Nadu, SE",
+          "A, HR Specialist"
+        ],
+        "answer": "C",
+        "explanation": "F likes Football; F is the Team Leader and is from Uttar Pradesh.",
+        "steps": [
+          "Number the posts 1 (Manager) to 6 (HR). F is 3 below Rajasthan and Tennis is just below F → F is 4th or 5th.",
+          "F = 4th: Tennis 5th, Rajasthan 1st, Cricket 3rd, UP 4th, Hockey 1st, D 2nd. Then E must be 1st (Maharashtra 4th) but 4th is UP → this case fails.",
+          "F = 5th: Rajasthan 2nd, Tennis 6th, Cricket 4th, UP 5th, Hockey 2nd, D 3rd.",
+          "A is below D and Tamil Nadu is 3 above A → A is 6th, Tamil Nadu 3rd (A = 4th fails the C–Gujarat clue).",
+          "E is 3 above Maharashtra → E 1st, Maharashtra 4th. C (below AM) is 4th, so B is 2nd and Basketball is 3rd.",
+          "Gujarat is 3 away from C (4th) → Gujarat 1st, and B (2nd) is junior to it ✔. Haryana is left for A.",
+          "Football and Badminton remain for E and F; E does not like Football → E Badminton, F Football."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved table (most senior first)",
+          "headers": [
+            "Post",
+            "Person",
+            "State",
+            "Sport"
+          ],
+          "rows": [
+            [
+              "Manager",
+              "E",
+              "Gujarat",
+              "Badminton"
+            ],
+            [
+              "AM",
+              "B",
+              "Rajasthan",
+              "Hockey"
+            ],
+            [
+              "SE",
+              "D",
+              "Tamil Nadu",
+              "Basketball"
+            ],
+            [
+              "JE",
+              "C",
+              "Maharashtra",
+              "Cricket"
+            ],
+            [
+              "TL",
+              "F",
+              "Uttar Pradesh",
+              "Football"
+            ],
+            [
+              "HR Specialist",
+              "A",
+              "Haryana",
+              "Tennis"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-advanced-puzzles-09",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025); the last clue was reported as 'E is three posts senior to the one from Maharashtra and doesn't like Football' — it is read as 'E does not like Football', the only reading that gives one arrangement",
+        "passage": "Six persons – A, B, C, D, E and F – hold six different posts in a company. From most senior to most junior the posts are: Manager, Assistant Manager (AM), Senior Executive (SE), Junior Executive (JE), Team Leader (TL) and HR Specialist. Each person is from a different state (Maharashtra, Tamil Nadu, Gujarat, Uttar Pradesh, Haryana, Rajasthan) and likes a different sport (Cricket, Football, Tennis, Badminton, Basketball, Hockey).\n• F is three posts junior to the person from Rajasthan, and F is immediately senior to the person who likes Tennis.\n• Exactly one post lies between the persons who like Tennis and Cricket.\n• The person who likes Cricket and the person from Uttar Pradesh hold adjacent posts.\n• Exactly two posts lie between the person from Uttar Pradesh and the person who likes Hockey.\n• D is immediately junior to the person who likes Hockey, and D is senior to A.\n• The person from Tamil Nadu is three posts senior to A.\n• C is junior to the Assistant Manager.\n• Exactly two posts lie between C and the person from Gujarat.\n• B is junior to the person from Gujarat and immediately senior to the person who likes Basketball.\n• E is three posts senior to the person from Maharashtra. E does not like Football.",
+        "prompt": "Which of the following combinations is correct?",
+        "options": [
+          "A – Senior Executive – Football",
+          "E – Manager – Hockey",
+          "B – Assistant Manager – Hockey",
+          "D – Junior Executive – Badminton",
+          "F – Junior Executive – Cricket"
+        ],
+        "answer": "C",
+        "explanation": "B is the Assistant Manager and likes Hockey. Every other option has at least one wrong part.",
+        "steps": [
+          "Number the posts 1 (Manager) to 6 (HR). F is 3 below Rajasthan and Tennis is just below F → F is 4th or 5th.",
+          "F = 4th: Tennis 5th, Rajasthan 1st, Cricket 3rd, UP 4th, Hockey 1st, D 2nd. Then E must be 1st (Maharashtra 4th) but 4th is UP → this case fails.",
+          "F = 5th: Rajasthan 2nd, Tennis 6th, Cricket 4th, UP 5th, Hockey 2nd, D 3rd.",
+          "A is below D and Tamil Nadu is 3 above A → A is 6th, Tamil Nadu 3rd (A = 4th fails the C–Gujarat clue).",
+          "E is 3 above Maharashtra → E 1st, Maharashtra 4th. C (below AM) is 4th, so B is 2nd and Basketball is 3rd.",
+          "Gujarat is 3 away from C (4th) → Gujarat 1st, and B (2nd) is junior to it ✔. Haryana is left for A.",
+          "Football and Badminton remain for E and F; E does not like Football → E Badminton, F Football."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved table (most senior first)",
+          "headers": [
+            "Post",
+            "Person",
+            "State",
+            "Sport"
+          ],
+          "rows": [
+            [
+              "Manager",
+              "E",
+              "Gujarat",
+              "Badminton"
+            ],
+            [
+              "AM",
+              "B",
+              "Rajasthan",
+              "Hockey"
+            ],
+            [
+              "SE",
+              "D",
+              "Tamil Nadu",
+              "Basketball"
+            ],
+            [
+              "JE",
+              "C",
+              "Maharashtra",
+              "Cricket"
+            ],
+            [
+              "TL",
+              "F",
+              "Uttar Pradesh",
+              "Football"
+            ],
+            [
+              "HR Specialist",
+              "A",
+              "Haryana",
+              "Tennis"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-advanced-puzzles-10",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025); the last clue was reported as 'E is three posts senior to the one from Maharashtra and doesn't like Football' — it is read as 'E does not like Football', the only reading that gives one arrangement",
+        "passage": "Six persons – A, B, C, D, E and F – hold six different posts in a company. From most senior to most junior the posts are: Manager, Assistant Manager (AM), Senior Executive (SE), Junior Executive (JE), Team Leader (TL) and HR Specialist. Each person is from a different state (Maharashtra, Tamil Nadu, Gujarat, Uttar Pradesh, Haryana, Rajasthan) and likes a different sport (Cricket, Football, Tennis, Badminton, Basketball, Hockey).\n• F is three posts junior to the person from Rajasthan, and F is immediately senior to the person who likes Tennis.\n• Exactly one post lies between the persons who like Tennis and Cricket.\n• The person who likes Cricket and the person from Uttar Pradesh hold adjacent posts.\n• Exactly two posts lie between the person from Uttar Pradesh and the person who likes Hockey.\n• D is immediately junior to the person who likes Hockey, and D is senior to A.\n• The person from Tamil Nadu is three posts senior to A.\n• C is junior to the Assistant Manager.\n• Exactly two posts lie between C and the person from Gujarat.\n• B is junior to the person from Gujarat and immediately senior to the person who likes Basketball.\n• E is three posts senior to the person from Maharashtra. E does not like Football.",
+        "prompt": "How many posts lie between the person who likes Badminton and the person from Maharashtra?",
+        "options": [
+          "One",
+          "Three",
+          "None",
+          "Four",
+          "Two"
+        ],
+        "answer": "E",
+        "explanation": "Badminton is E (post 1) and Maharashtra is C (post 4), so posts 2 and 3 lie between them.",
+        "steps": [
+          "Number the posts 1 (Manager) to 6 (HR). F is 3 below Rajasthan and Tennis is just below F → F is 4th or 5th.",
+          "F = 4th: Tennis 5th, Rajasthan 1st, Cricket 3rd, UP 4th, Hockey 1st, D 2nd. Then E must be 1st (Maharashtra 4th) but 4th is UP → this case fails.",
+          "F = 5th: Rajasthan 2nd, Tennis 6th, Cricket 4th, UP 5th, Hockey 2nd, D 3rd.",
+          "A is below D and Tamil Nadu is 3 above A → A is 6th, Tamil Nadu 3rd (A = 4th fails the C–Gujarat clue).",
+          "E is 3 above Maharashtra → E 1st, Maharashtra 4th. C (below AM) is 4th, so B is 2nd and Basketball is 3rd.",
+          "Gujarat is 3 away from C (4th) → Gujarat 1st, and B (2nd) is junior to it ✔. Haryana is left for A.",
+          "Football and Badminton remain for E and F; E does not like Football → E Badminton, F Football."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved table (most senior first)",
+          "headers": [
+            "Post",
+            "Person",
+            "State",
+            "Sport"
+          ],
+          "rows": [
+            [
+              "Manager",
+              "E",
+              "Gujarat",
+              "Badminton"
+            ],
+            [
+              "AM",
+              "B",
+              "Rajasthan",
+              "Hockey"
+            ],
+            [
+              "SE",
+              "D",
+              "Tamil Nadu",
+              "Basketball"
+            ],
+            [
+              "JE",
+              "C",
+              "Maharashtra",
+              "Cricket"
+            ],
+            [
+              "TL",
+              "F",
+              "Uttar Pradesh",
+              "Football"
+            ],
+            [
+              "HR Specialist",
+              "A",
+              "Haryana",
+              "Tennis"
+            ]
+          ]
+        }
+      }
+    ],
+    "advanced-seating": [
+      {
+        "id": "pyq-advanced-seating-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "Sixteen persons – A, C, E, H, J, K, L, M, N, O, P, R, S, T, X and Y – sit in three rows that run from west to east. Row 1 is north of row 2, and row 2 is north of row 3. Row 1 and row 3 have four seats each; row 2 has eight seats.\nEveryone in row 1 faces south and everyone in row 3 faces north. In row 2, the four persons at the west end face north (towards row 1) and the four at the east end face south (towards row 3). So every person sits exactly opposite one other person, seat by seat from west to east.\nLeft and right are taken from each person's own facing direction. Clues about 'between', 'left/right' and 'places away' compare persons in the same row.\n• The person opposite A sits third to the left of Y. Y does not face south.\n• Exactly two persons sit between Y and M.\n• The person opposite M sits two places away from O. O does not face north.\n• The number of persons between A and O equals the number between R and T.\n• T does not face north and does not sit in row 2.\n• R does not sit at either end of a row.\n• The person opposite R sits fourth to the right of L.\n• Exactly three persons sit between L and K.\n• The number of persons to the left of K equals the number of persons to the right of E.\n• S and N are immediate neighbours, and neither of them faces south. S is not an immediate neighbour of E or of A.\n• J sits opposite X, and X does not sit in row 2.\n• The number of persons between J and K is two less than the number of persons to the right of P. P does not face south.\n• Y does not sit opposite C. H does not face north.",
+        "prompt": "How many persons sit between L and the person who sits opposite X?",
+        "options": [
+          "Five",
+          "Three",
+          "Six",
+          "Four",
+          "Two"
+        ],
+        "answer": "D",
+        "explanation": "J sits opposite X. In row 2, J is at the west end and L is sixth from the west, so K, S, N and A — four persons — sit between them.",
+        "steps": [
+          "Three persons sit between L and K, so they are five seats apart — only row 2 (8 seats) allows that.",
+          "T faces south and is not in row 2 → T is in row 1. X is not in row 2 and sits opposite J → J is in row 2.",
+          "The person opposite R is fourth to the right of L, and R is not at an end. Testing the seats for L and K, the only workable choice is L at seat 6 of row 2 (facing south) and K at seat 2, with R in row 1 at seat 2, directly opposite K.",
+          "Y faces north and the person opposite A is third to Y's left → Y is at the east end of row 3, M at the west end of row 3 (two persons between Y and M ✔), and A at seat 5 of row 2, opposite M.",
+          "O is two places away from A (the person opposite M) and does not face north → O at seat 7 of row 2; H (does not face north) takes seat 8.",
+          "S and N face north and are neighbours → seats 3 and 4 of row 2 (S not next to A → S at seat 3). J takes seat 1, so X is at the west end of row 1.",
+          "Between J and K = 0 → 2 persons to the right of P; P faces north → P is in row 3 at seat 2. E takes seat 3 of row 3 (one person to K's left = one person to E's right ✔).",
+          "One person sits between A and O, so one sits between R and T → T at the east end of row 1, and C takes seat 3 of row 1 (C is not opposite Y ✔).",
+          "Checking every clue gives exactly one arrangement (shown in the table)."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved rows (west → east)",
+          "headers": [
+            "Row",
+            "Facing",
+            "Persons, west → east"
+          ],
+          "rows": [
+            [
+              "Row 1",
+              "South",
+              "X  R  C  T"
+            ],
+            [
+              "Row 2 (west half)",
+              "North",
+              "J  K  S  N"
+            ],
+            [
+              "Row 2 (east half)",
+              "South",
+              "A  L  O  H"
+            ],
+            [
+              "Row 3",
+              "North",
+              "M  P  E  Y"
+            ]
+          ],
+          "note": "Row 1 is opposite the west half of row 2 (X–J, R–K, C–S, T–N). Row 3 is opposite the east half (M–A, P–L, E–O, Y–H)."
+        }
+      },
+      {
+        "id": "pyq-advanced-seating-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "Sixteen persons – A, C, E, H, J, K, L, M, N, O, P, R, S, T, X and Y – sit in three rows that run from west to east. Row 1 is north of row 2, and row 2 is north of row 3. Row 1 and row 3 have four seats each; row 2 has eight seats.\nEveryone in row 1 faces south and everyone in row 3 faces north. In row 2, the four persons at the west end face north (towards row 1) and the four at the east end face south (towards row 3). So every person sits exactly opposite one other person, seat by seat from west to east.\nLeft and right are taken from each person's own facing direction. Clues about 'between', 'left/right' and 'places away' compare persons in the same row.\n• The person opposite A sits third to the left of Y. Y does not face south.\n• Exactly two persons sit between Y and M.\n• The person opposite M sits two places away from O. O does not face north.\n• The number of persons between A and O equals the number between R and T.\n• T does not face north and does not sit in row 2.\n• R does not sit at either end of a row.\n• The person opposite R sits fourth to the right of L.\n• Exactly three persons sit between L and K.\n• The number of persons to the left of K equals the number of persons to the right of E.\n• S and N are immediate neighbours, and neither of them faces south. S is not an immediate neighbour of E or of A.\n• J sits opposite X, and X does not sit in row 2.\n• The number of persons between J and K is two less than the number of persons to the right of P. P does not face south.\n• Y does not sit opposite C. H does not face north.",
+        "prompt": "The person sitting immediately to the left of Y sits opposite the person who sits ______ of K.",
+        "options": [
+          "third to the right",
+          "fifth to the left",
+          "fifth to the right",
+          "fourth to the right",
+          "sixth to the left"
+        ],
+        "answer": "C",
+        "explanation": "Y faces north, so E (to Y's west) is on Y's left. E sits opposite O. K faces north, and O is five seats to K's east, i.e. fifth to K's right.",
+        "steps": [
+          "Three persons sit between L and K, so they are five seats apart — only row 2 (8 seats) allows that.",
+          "T faces south and is not in row 2 → T is in row 1. X is not in row 2 and sits opposite J → J is in row 2.",
+          "The person opposite R is fourth to the right of L, and R is not at an end. Testing the seats for L and K, the only workable choice is L at seat 6 of row 2 (facing south) and K at seat 2, with R in row 1 at seat 2, directly opposite K.",
+          "Y faces north and the person opposite A is third to Y's left → Y is at the east end of row 3, M at the west end of row 3 (two persons between Y and M ✔), and A at seat 5 of row 2, opposite M.",
+          "O is two places away from A (the person opposite M) and does not face north → O at seat 7 of row 2; H (does not face north) takes seat 8.",
+          "S and N face north and are neighbours → seats 3 and 4 of row 2 (S not next to A → S at seat 3). J takes seat 1, so X is at the west end of row 1.",
+          "Between J and K = 0 → 2 persons to the right of P; P faces north → P is in row 3 at seat 2. E takes seat 3 of row 3 (one person to K's left = one person to E's right ✔).",
+          "One person sits between A and O, so one sits between R and T → T at the east end of row 1, and C takes seat 3 of row 1 (C is not opposite Y ✔).",
+          "Checking every clue gives exactly one arrangement (shown in the table)."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved rows (west → east)",
+          "headers": [
+            "Row",
+            "Facing",
+            "Persons, west → east"
+          ],
+          "rows": [
+            [
+              "Row 1",
+              "South",
+              "X  R  C  T"
+            ],
+            [
+              "Row 2 (west half)",
+              "North",
+              "J  K  S  N"
+            ],
+            [
+              "Row 2 (east half)",
+              "South",
+              "A  L  O  H"
+            ],
+            [
+              "Row 3",
+              "North",
+              "M  P  E  Y"
+            ]
+          ],
+          "note": "Row 1 is opposite the west half of row 2 (X–J, R–K, C–S, T–N). Row 3 is opposite the east half (M–A, P–L, E–O, Y–H)."
+        }
+      },
+      {
+        "id": "pyq-advanced-seating-03",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "Sixteen persons – A, C, E, H, J, K, L, M, N, O, P, R, S, T, X and Y – sit in three rows that run from west to east. Row 1 is north of row 2, and row 2 is north of row 3. Row 1 and row 3 have four seats each; row 2 has eight seats.\nEveryone in row 1 faces south and everyone in row 3 faces north. In row 2, the four persons at the west end face north (towards row 1) and the four at the east end face south (towards row 3). So every person sits exactly opposite one other person, seat by seat from west to east.\nLeft and right are taken from each person's own facing direction. Clues about 'between', 'left/right' and 'places away' compare persons in the same row.\n• The person opposite A sits third to the left of Y. Y does not face south.\n• Exactly two persons sit between Y and M.\n• The person opposite M sits two places away from O. O does not face north.\n• The number of persons between A and O equals the number between R and T.\n• T does not face north and does not sit in row 2.\n• R does not sit at either end of a row.\n• The person opposite R sits fourth to the right of L.\n• Exactly three persons sit between L and K.\n• The number of persons to the left of K equals the number of persons to the right of E.\n• S and N are immediate neighbours, and neither of them faces south. S is not an immediate neighbour of E or of A.\n• J sits opposite X, and X does not sit in row 2.\n• The number of persons between J and K is two less than the number of persons to the right of P. P does not face south.\n• Y does not sit opposite C. H does not face north.",
+        "prompt": "Which of the following statements is true?",
+        "options": [
+          "A and N are not immediate neighbours.",
+          "H is the only immediate neighbour of O.",
+          "The number of persons to the right of S is three less than the number of persons between M and Y.",
+          "O sits opposite E.",
+          "Y sits in row 2."
+        ],
+        "answer": "D",
+        "explanation": "O is in the east half of row 2, directly opposite E in row 3. A and N are neighbours, O has two neighbours (L and H), 5 persons are to S's right while only 2 sit between M and Y, and Y is in row 3.",
+        "steps": [
+          "Three persons sit between L and K, so they are five seats apart — only row 2 (8 seats) allows that.",
+          "T faces south and is not in row 2 → T is in row 1. X is not in row 2 and sits opposite J → J is in row 2.",
+          "The person opposite R is fourth to the right of L, and R is not at an end. Testing the seats for L and K, the only workable choice is L at seat 6 of row 2 (facing south) and K at seat 2, with R in row 1 at seat 2, directly opposite K.",
+          "Y faces north and the person opposite A is third to Y's left → Y is at the east end of row 3, M at the west end of row 3 (two persons between Y and M ✔), and A at seat 5 of row 2, opposite M.",
+          "O is two places away from A (the person opposite M) and does not face north → O at seat 7 of row 2; H (does not face north) takes seat 8.",
+          "S and N face north and are neighbours → seats 3 and 4 of row 2 (S not next to A → S at seat 3). J takes seat 1, so X is at the west end of row 1.",
+          "Between J and K = 0 → 2 persons to the right of P; P faces north → P is in row 3 at seat 2. E takes seat 3 of row 3 (one person to K's left = one person to E's right ✔).",
+          "One person sits between A and O, so one sits between R and T → T at the east end of row 1, and C takes seat 3 of row 1 (C is not opposite Y ✔).",
+          "Checking every clue gives exactly one arrangement (shown in the table)."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved rows (west → east)",
+          "headers": [
+            "Row",
+            "Facing",
+            "Persons, west → east"
+          ],
+          "rows": [
+            [
+              "Row 1",
+              "South",
+              "X  R  C  T"
+            ],
+            [
+              "Row 2 (west half)",
+              "North",
+              "J  K  S  N"
+            ],
+            [
+              "Row 2 (east half)",
+              "South",
+              "A  L  O  H"
+            ],
+            [
+              "Row 3",
+              "North",
+              "M  P  E  Y"
+            ]
+          ],
+          "note": "Row 1 is opposite the west half of row 2 (X–J, R–K, C–S, T–N). Row 3 is opposite the east half (M–A, P–L, E–O, Y–H)."
+        }
+      },
+      {
+        "id": "pyq-advanced-seating-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "Sixteen persons – A, C, E, H, J, K, L, M, N, O, P, R, S, T, X and Y – sit in three rows that run from west to east. Row 1 is north of row 2, and row 2 is north of row 3. Row 1 and row 3 have four seats each; row 2 has eight seats.\nEveryone in row 1 faces south and everyone in row 3 faces north. In row 2, the four persons at the west end face north (towards row 1) and the four at the east end face south (towards row 3). So every person sits exactly opposite one other person, seat by seat from west to east.\nLeft and right are taken from each person's own facing direction. Clues about 'between', 'left/right' and 'places away' compare persons in the same row.\n• The person opposite A sits third to the left of Y. Y does not face south.\n• Exactly two persons sit between Y and M.\n• The person opposite M sits two places away from O. O does not face north.\n• The number of persons between A and O equals the number between R and T.\n• T does not face north and does not sit in row 2.\n• R does not sit at either end of a row.\n• The person opposite R sits fourth to the right of L.\n• Exactly three persons sit between L and K.\n• The number of persons to the left of K equals the number of persons to the right of E.\n• S and N are immediate neighbours, and neither of them faces south. S is not an immediate neighbour of E or of A.\n• J sits opposite X, and X does not sit in row 2.\n• The number of persons between J and K is two less than the number of persons to the right of P. P does not face south.\n• Y does not sit opposite C. H does not face north.",
+        "prompt": "Who sits opposite the person who sits fourth to the right of H?",
+        "options": [
+          "C",
+          "X",
+          "T",
+          "R",
+          "M"
+        ],
+        "answer": "C",
+        "explanation": "H faces south, so H's right is towards the west. Fourth to H's right is N, and N sits opposite T.",
+        "steps": [
+          "Three persons sit between L and K, so they are five seats apart — only row 2 (8 seats) allows that.",
+          "T faces south and is not in row 2 → T is in row 1. X is not in row 2 and sits opposite J → J is in row 2.",
+          "The person opposite R is fourth to the right of L, and R is not at an end. Testing the seats for L and K, the only workable choice is L at seat 6 of row 2 (facing south) and K at seat 2, with R in row 1 at seat 2, directly opposite K.",
+          "Y faces north and the person opposite A is third to Y's left → Y is at the east end of row 3, M at the west end of row 3 (two persons between Y and M ✔), and A at seat 5 of row 2, opposite M.",
+          "O is two places away from A (the person opposite M) and does not face north → O at seat 7 of row 2; H (does not face north) takes seat 8.",
+          "S and N face north and are neighbours → seats 3 and 4 of row 2 (S not next to A → S at seat 3). J takes seat 1, so X is at the west end of row 1.",
+          "Between J and K = 0 → 2 persons to the right of P; P faces north → P is in row 3 at seat 2. E takes seat 3 of row 3 (one person to K's left = one person to E's right ✔).",
+          "One person sits between A and O, so one sits between R and T → T at the east end of row 1, and C takes seat 3 of row 1 (C is not opposite Y ✔).",
+          "Checking every clue gives exactly one arrangement (shown in the table)."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved rows (west → east)",
+          "headers": [
+            "Row",
+            "Facing",
+            "Persons, west → east"
+          ],
+          "rows": [
+            [
+              "Row 1",
+              "South",
+              "X  R  C  T"
+            ],
+            [
+              "Row 2 (west half)",
+              "North",
+              "J  K  S  N"
+            ],
+            [
+              "Row 2 (east half)",
+              "South",
+              "A  L  O  H"
+            ],
+            [
+              "Row 3",
+              "North",
+              "M  P  E  Y"
+            ]
+          ],
+          "note": "Row 1 is opposite the west half of row 2 (X–J, R–K, C–S, T–N). Row 3 is opposite the east half (M–A, P–L, E–O, Y–H)."
+        }
+      },
+      {
+        "id": "pyq-advanced-seating-05",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "Sixteen persons – A, C, E, H, J, K, L, M, N, O, P, R, S, T, X and Y – sit in three rows that run from west to east. Row 1 is north of row 2, and row 2 is north of row 3. Row 1 and row 3 have four seats each; row 2 has eight seats.\nEveryone in row 1 faces south and everyone in row 3 faces north. In row 2, the four persons at the west end face north (towards row 1) and the four at the east end face south (towards row 3). So every person sits exactly opposite one other person, seat by seat from west to east.\nLeft and right are taken from each person's own facing direction. Clues about 'between', 'left/right' and 'places away' compare persons in the same row.\n• The person opposite A sits third to the left of Y. Y does not face south.\n• Exactly two persons sit between Y and M.\n• The person opposite M sits two places away from O. O does not face north.\n• The number of persons between A and O equals the number between R and T.\n• T does not face north and does not sit in row 2.\n• R does not sit at either end of a row.\n• The person opposite R sits fourth to the right of L.\n• Exactly three persons sit between L and K.\n• The number of persons to the left of K equals the number of persons to the right of E.\n• S and N are immediate neighbours, and neither of them faces south. S is not an immediate neighbour of E or of A.\n• J sits opposite X, and X does not sit in row 2.\n• The number of persons between J and K is two less than the number of persons to the right of P. P does not face south.\n• Y does not sit opposite C. H does not face north.",
+        "prompt": "C is related to S, and in the same way L is related to P. Following the same pattern, who is related to A?",
+        "options": [
+          "Y",
+          "E",
+          "S",
+          "K",
+          "M"
+        ],
+        "answer": "E",
+        "explanation": "C sits opposite S and L sits opposite P, so the pattern is 'sits opposite'. A sits opposite M.",
+        "steps": [
+          "Three persons sit between L and K, so they are five seats apart — only row 2 (8 seats) allows that.",
+          "T faces south and is not in row 2 → T is in row 1. X is not in row 2 and sits opposite J → J is in row 2.",
+          "The person opposite R is fourth to the right of L, and R is not at an end. Testing the seats for L and K, the only workable choice is L at seat 6 of row 2 (facing south) and K at seat 2, with R in row 1 at seat 2, directly opposite K.",
+          "Y faces north and the person opposite A is third to Y's left → Y is at the east end of row 3, M at the west end of row 3 (two persons between Y and M ✔), and A at seat 5 of row 2, opposite M.",
+          "O is two places away from A (the person opposite M) and does not face north → O at seat 7 of row 2; H (does not face north) takes seat 8.",
+          "S and N face north and are neighbours → seats 3 and 4 of row 2 (S not next to A → S at seat 3). J takes seat 1, so X is at the west end of row 1.",
+          "Between J and K = 0 → 2 persons to the right of P; P faces north → P is in row 3 at seat 2. E takes seat 3 of row 3 (one person to K's left = one person to E's right ✔).",
+          "One person sits between A and O, so one sits between R and T → T at the east end of row 1, and C takes seat 3 of row 1 (C is not opposite Y ✔).",
+          "Checking every clue gives exactly one arrangement (shown in the table)."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "title": "Solved rows (west → east)",
+          "headers": [
+            "Row",
+            "Facing",
+            "Persons, west → east"
+          ],
+          "rows": [
+            [
+              "Row 1",
+              "South",
+              "X  R  C  T"
+            ],
+            [
+              "Row 2 (west half)",
+              "North",
+              "J  K  S  N"
+            ],
+            [
+              "Row 2 (east half)",
+              "South",
+              "A  L  O  H"
+            ],
+            [
+              "Row 3",
+              "North",
+              "M  P  E  Y"
+            ]
+          ],
+          "note": "Row 1 is opposite the west half of row 2 (X–J, R–K, C–S, T–N). Row 3 is opposite the east half (M–A, P–L, E–O, Y–H)."
+        }
+      }
+    ],
+    "input-output": [
+      {
+        "id": "pyq-input-output-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1); one example number changed (38 → 39) because the reported example also fitted a second rule; the given input and answers are as reported",
+        "passage": "A word and number arrangement machine rearranges an input line step by step. Example:\nInput: triangle 45 39 galaxy 93 puzzle 27 velocity rhythm 84\nStep I: 88 triangle 45 39 puzzle 27 velocity rhythm 84 aaglxy\nStep II: 87 88 triangle 45 39 27 velocity rhythm aaglxy eulpzz\nStep III: 40 87 88 triangle 39 27 velocity aaglxy eulpzz hhmrty\nStep IV: 34 40 87 88 27 velocity aaglxy eulpzz hhmrty aeiglnrt\nStep V: 22 34 40 87 88 aaglxy eulpzz hhmrty aeiglnrt eiocltvy\nStep V is the last step. Use the same rules for this input:\nInput: shadow 74 19 magnet 52 forest 68 bridge whistle 31",
+        "prompt": "In Step V, which element is fifth to the right of the second smallest number?",
+        "options": [
+          "eibdgr",
+          "31",
+          "eofrst",
+          "aegmnt",
+          "None of these"
+        ],
+        "answer": "C",
+        "explanation": "Step V is '14 26 55 71 77 eibdgr eofrst aegmnt aodhsw eihlstw'. The second smallest number is 26; five places to its right is eofrst.",
+        "steps": [
+          "Rule for words: take them in dictionary order (bridge, forest, magnet, shadow, whistle). Write the vowels in alphabetical order, then the consonants in alphabetical order, and put the result at the right end.",
+          "Rule for numbers: take them from largest to smallest (74, 68, 52, 31, 19). Odd number → subtract 5; even number → add 3. Put the result at the left end.",
+          "Step V: 14 26 55 71 77 eibdgr eofrst aegmnt aodhsw eihlstw"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-input-output-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1); one example number changed (38 → 39) because the reported example also fitted a second rule; the given input and answers are as reported",
+        "passage": "A word and number arrangement machine rearranges an input line step by step. Example:\nInput: triangle 45 39 galaxy 93 puzzle 27 velocity rhythm 84\nStep I: 88 triangle 45 39 puzzle 27 velocity rhythm 84 aaglxy\nStep II: 87 88 triangle 45 39 27 velocity rhythm aaglxy eulpzz\nStep III: 40 87 88 triangle 39 27 velocity aaglxy eulpzz hhmrty\nStep IV: 34 40 87 88 27 velocity aaglxy eulpzz hhmrty aeiglnrt\nStep V: 22 34 40 87 88 aaglxy eulpzz hhmrty aeiglnrt eiocltvy\nStep V is the last step. Use the same rules for this input:\nInput: shadow 74 19 magnet 52 forest 68 bridge whistle 31",
+        "prompt": "What is the sum of all the odd numbers in Step II?",
+        "options": [
+          "110",
+          "147",
+          "128",
+          "117",
+          "198"
+        ],
+        "answer": "E",
+        "explanation": "Step II has 71, 77, 19, 52 and 31. The odd ones add up to 71 + 77 + 19 + 31 = 198.",
+        "steps": [
+          "Rule for numbers: take them from largest to smallest (74, 68, 52, 31, 19). Odd number → subtract 5; even number → add 3. Put the result at the left end.",
+          "Step I: 77 shadow 19 magnet 52 forest 68 whistle 31 eibdgr",
+          "Step II: 71 77 shadow 19 magnet 52 whistle 31 eibdgr eofrst",
+          "Odd numbers: 71 + 77 + 19 + 31 = 198"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-input-output-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1); one example number changed (38 → 39) because the reported example also fitted a second rule; the given input and answers are as reported",
+        "passage": "A word and number arrangement machine rearranges an input line step by step. Example:\nInput: triangle 45 39 galaxy 93 puzzle 27 velocity rhythm 84\nStep I: 88 triangle 45 39 puzzle 27 velocity rhythm 84 aaglxy\nStep II: 87 88 triangle 45 39 27 velocity rhythm aaglxy eulpzz\nStep III: 40 87 88 triangle 39 27 velocity aaglxy eulpzz hhmrty\nStep IV: 34 40 87 88 27 velocity aaglxy eulpzz hhmrty aeiglnrt\nStep V: 22 34 40 87 88 aaglxy eulpzz hhmrty aeiglnrt eiocltvy\nStep V is the last step. Use the same rules for this input:\nInput: shadow 74 19 magnet 52 forest 68 bridge whistle 31",
+        "prompt": "In Step IV, what is the position of 'eibdgr' with respect to '77'?",
+        "options": [
+          "Third to the right",
+          "Fifth to the right",
+          "Fourth to the left",
+          "Second to the right",
+          "None of these"
+        ],
+        "answer": "A",
+        "explanation": "Step IV is '26 55 71 77 19 whistle eibdgr …'. After 77 come 19, whistle and then eibdgr, so it is third to the right.",
+        "steps": [
+          "Rule for words: take them in dictionary order (bridge, forest, magnet, shadow, whistle). Write the vowels in alphabetical order, then the consonants in alphabetical order, and put the result at the right end.",
+          "Rule for numbers: take them from largest to smallest (74, 68, 52, 31, 19). Odd number → subtract 5; even number → add 3. Put the result at the left end.",
+          "Step IV: 26 55 71 77 19 whistle eibdgr eofrst aegmnt aodhsw"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-input-output-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1); one example number changed (38 → 39) because the reported example also fitted a second rule; the given input and answers are as reported",
+        "passage": "A word and number arrangement machine rearranges an input line step by step. Example:\nInput: triangle 45 39 galaxy 93 puzzle 27 velocity rhythm 84\nStep I: 88 triangle 45 39 puzzle 27 velocity rhythm 84 aaglxy\nStep II: 87 88 triangle 45 39 27 velocity rhythm aaglxy eulpzz\nStep III: 40 87 88 triangle 39 27 velocity aaglxy eulpzz hhmrty\nStep IV: 34 40 87 88 27 velocity aaglxy eulpzz hhmrty aeiglnrt\nStep V: 22 34 40 87 88 aaglxy eulpzz hhmrty aeiglnrt eiocltvy\nStep V is the last step. Use the same rules for this input:\nInput: shadow 74 19 magnet 52 forest 68 bridge whistle 31",
+        "prompt": "What is the square of the second highest number in Step III?",
+        "options": [
+          "3844",
+          "3025",
+          "2809",
+          "5041",
+          "None of these"
+        ],
+        "answer": "D",
+        "explanation": "Step III has 55, 71, 77, 19 and 31. The second highest is 71, and 71² = 5041.",
+        "steps": [
+          "Rule for numbers: take them from largest to smallest (74, 68, 52, 31, 19). Odd number → subtract 5; even number → add 3. Put the result at the left end.",
+          "Step III: 55 71 77 shadow 19 whistle 31 eibdgr eofrst aegmnt",
+          "71 × 71 = 5041"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-input-output-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1); one example number changed (38 → 39) because the reported example also fitted a second rule; the given input and answers are as reported",
+        "passage": "A word and number arrangement machine rearranges an input line step by step. Example:\nInput: triangle 45 39 galaxy 93 puzzle 27 velocity rhythm 84\nStep I: 88 triangle 45 39 puzzle 27 velocity rhythm 84 aaglxy\nStep II: 87 88 triangle 45 39 27 velocity rhythm aaglxy eulpzz\nStep III: 40 87 88 triangle 39 27 velocity aaglxy eulpzz hhmrty\nStep IV: 34 40 87 88 27 velocity aaglxy eulpzz hhmrty aeiglnrt\nStep V: 22 34 40 87 88 aaglxy eulpzz hhmrty aeiglnrt eiocltvy\nStep V is the last step. Use the same rules for this input:\nInput: shadow 74 19 magnet 52 forest 68 bridge whistle 31",
+        "prompt": "Which element is sixth from the right end in Step II?",
+        "options": [
+          "whistle",
+          "19",
+          "magnet",
+          "77",
+          "52"
+        ],
+        "answer": "C",
+        "explanation": "Step II is '71 77 shadow 19 magnet 52 whistle 31 eibdgr eofrst'. Counting from the right: eofrst, eibdgr, 31, whistle, 52, magnet.",
+        "steps": [
+          "Rule for words: take them in dictionary order (bridge, forest, magnet, shadow, whistle). Write the vowels in alphabetical order, then the consonants in alphabetical order, and put the result at the right end.",
+          "Rule for numbers: take them from largest to smallest (74, 68, 52, 31, 19). Odd number → subtract 5; even number → add 3. Put the result at the left end.",
+          "Step II: 71 77 shadow 19 magnet 52 whistle 31 eibdgr eofrst"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "critical-reasoning": [
+      {
+        "id": "pyq-critical-reasoning-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "prompt": "A company ran a six-month mentorship programme in which senior employees guided junior employees. A performance review afterwards showed that the mentees' skills had improved a lot, and 80% of them did better in their projects. The mentors also said they felt more satisfied and had a stronger sense of achievement.\nAssumptions:\nI. The mentees improved because of the guidance they received.\nII. Senior employees always have time to mentor junior employees well.\nIII. Mentorship programmes help both mentees and mentors grow.\nIV. The mentees would have improved even without the programme.\nWhich assumption(s) can be drawn from the statement?",
+        "options": [
+          "Only I and II",
+          "Only II and IV",
+          "Only III",
+          "Only I and III",
+          "Only IV"
+        ],
+        "answer": "D",
+        "explanation": "The statement links the mentees' gains to the programme (I) and reports benefits for both sides (III). 'Always have time' (II) is too strong, and IV goes against the statement.",
+        "steps": [
+          "I: the improvement is presented as a result of the mentoring → implicit.",
+          "II: 'always' is an extreme word; nothing says this → not implicit.",
+          "III: mentees improved and mentors felt more satisfied → both grew → implicit.",
+          "IV: contradicts the point of the statement → not implicit."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-critical-reasoning-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "prompt": "A retail chain with falling sales started a loyalty programme that rewards repeat purchases. Within a year, customer retention rose by 30% and sales to returning customers rose by 15%. The managers believe the programme played a big part, though some people think other factors, such as better product quality or seasonal trends, may also have helped.\nWhich of the following conclusions is the most accurate?",
+        "options": [
+          "The loyalty programme contributed to the higher sales and customer retention.",
+          "Loyalty programmes are always effective in boosting sales.",
+          "Market factors and better product quality were the main reasons for the rise in sales.",
+          "The loyalty programme had no effect on retention or sales.",
+          "The loyalty programme was the only reason for the rise in sales and retention."
+        ],
+        "answer": "A",
+        "explanation": "The gains came right after the programme and the managers credit it, so it contributed. 'Always' and 'only' go too far, and the doubters only say other factors may also have helped.",
+        "steps": [
+          "Retention and repeat sales rose after the programme started → the programme helped.",
+          "B ('always') and E ('only') are extreme.",
+          "C and D ignore the stated link between the programme and the rise."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-critical-reasoning-03",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "prompt": "An electronics store ran a heavily advertised sale with 30% off smartphones. Many customers came, but some complained that stock was limited and they could not buy the model they wanted. The management then extended the sale by one more week.\nWhat is the most likely reason for extending the sale?",
+        "options": [
+          "The store wanted to clear old stock before new models arrived.",
+          "The store realised that many customers had missed the offer because of limited stock.",
+          "The store planned to launch better models after the sale.",
+          "The store needed more time to change the prices of discounted items.",
+          "The store felt the sale was not earning enough revenue."
+        ],
+        "answer": "B",
+        "explanation": "The only problem described is customers missing out because stock ran short, and extending the sale directly answers that complaint.",
+        "steps": [
+          "Problem in the statement: limited stock, unhappy customers.",
+          "Action: more time for the sale → lets those customers buy.",
+          "Other options bring in facts the statement never mentions."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-critical-reasoning-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "prompt": "A software company's HR team planned a 3-day trip to the mountains and said the company would pay 70% of the cost if at least 40 employees joined. Only 25 registered in the first week, so HR extended the deadline and sent a reminder email to all departments.\nWhat is the most likely assumption behind HR's decision?",
+        "options": [
+          "Employees did not know about the first deadline.",
+          "A longer deadline and a reminder will lead more employees to join the trip.",
+          "The company wants equal participation from every department.",
+          "Employees prefer to spend weekends at home.",
+          "HR had already booked the venue and needed more people to justify the cost."
+        ],
+        "answer": "B",
+        "explanation": "HR extended the deadline and sent reminders only because it expected these steps to bring the number up to 40.",
+        "steps": [
+          "Gap: 25 registered, 40 needed.",
+          "Action: more time + reminder → HR must believe this will raise sign-ups.",
+          "A, C, D and E add facts that are not in the statement."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-critical-reasoning-05",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "prompt": "Several flower shops in a city's main market now stay open until late evening. At the same time, many people are visiting temples and holding family functions.\nWhich of the following best explains this situation?",
+        "options": [
+          "The flower shops are making losses and are trying to recover by working extra hours.",
+          "The shopkeepers simply want more profit by staying open longer.",
+          "The government has announced a new policy to promote the flower trade.",
+          "More temple visits and family functions have increased the demand for flowers.",
+          "Suppliers have cut flower prices, which encourages late-night sales."
+        ],
+        "answer": "D",
+        "explanation": "Temple visits and functions both need flowers, so higher demand explains why shops stay open longer. It is the only option that links both facts.",
+        "steps": [
+          "Fact 1: shops open longer. Fact 2: more temple visits and functions.",
+          "D connects them: more demand → longer hours.",
+          "A, B, C and E ignore fact 2 or add new facts."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-critical-reasoning-06",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025 (13 September 2025)",
+        "prompt": "A school canteen used to sell cream biscuits that were very popular with students. Parents complained that children were skipping their proper lunch and buying only biscuits, and the school doctor linked a rise in toothaches and stomach problems to eating too many of them. The school then stopped selling cream biscuits.\nWhat is the most likely reason for stopping the sale?",
+        "options": [
+          "Cream biscuits were too costly for students' pocket money.",
+          "Students were skipping healthy meals and having health problems from eating too many biscuits.",
+          "Teachers wanted to add new items to the canteen menu.",
+          "Parents wanted only home-made food in the canteen.",
+          "The principal personally disliked cream biscuits."
+        ],
+        "answer": "B",
+        "explanation": "Both complaints in the passage — skipped lunches and health problems — point to students' health, which matches B.",
+        "steps": [
+          "Clue 1: children skipped lunch for biscuits.",
+          "Clue 2: the doctor linked toothaches and stomach problems to the biscuits.",
+          "So the reason is health → B."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-critical-reasoning-07",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "prompt": "In June 2024, there was controversy over the NEET-UG exam because of alleged paper leaks and irregular results. The testing agency first denied the claims but later set up a committee to investigate. The Supreme Court ordered a re-test for some candidates, stressing the need for transparency.\nWhich of the following can be inferred?\nI. The integrity of the exam was questioned because of the alleged irregularities.\nII. The testing agency admitted that there were errors in the exam process.\nIII. The Supreme Court ordered the whole exam to be cancelled.",
+        "options": [
+          "Only I",
+          "Only II",
+          "Both II and III",
+          "Both I and II",
+          "All I, II and III"
+        ],
+        "answer": "A",
+        "explanation": "The controversy itself shows the exam's integrity was questioned. Setting up an inquiry is not an admission of errors, and the court ordered a re-test only for some candidates, not a full cancellation.",
+        "steps": [
+          "I: alleged leaks + controversy → integrity questioned → follows.",
+          "II: forming a committee to investigate ≠ admitting errors → does not follow.",
+          "III: re-test for some candidates only → does not follow."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "statement-based": [
+      {
+        "id": "pyq-statement-based-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "prompt": "Statement: In December 2024, the government announced steps to reach a GDP growth target of 6.5%–7% for the year, after growth in the July–September quarter was slower than expected because of weak manufacturing and consumption. It plans to raise infrastructure spending and give more incentives to electric-vehicle makers.\nConclusions:\nI. The government is taking active, planned steps to deal with the slowdown.\nII. Higher infrastructure spending is expected to help GDP growth.\nIII. The slowdown in July–September was caused only by global factors.\nWhich conclusion(s) follow?",
+        "options": [
+          "Only I",
+          "Only II",
+          "Only III",
+          "Only I and II",
+          "Only II and III"
+        ],
+        "answer": "D",
+        "explanation": "The government is responding with specific measures (I), and it is raising infrastructure spending precisely to lift growth (II). The statement blames weak manufacturing and consumption, not only global factors, so III does not follow.",
+        "steps": [
+          "I: new measures after a slowdown → active response → follows.",
+          "II: infra spending is listed as a way to stimulate growth → follows.",
+          "III: 'solely global' contradicts the stated domestic reasons → does not follow."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-statement-based-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "prompt": "Statement: In October 2024, India and China agreed to ease border tensions and resume patrolling in disputed areas along the Line of Actual Control. Even so, there is little trust between the two sides, and small clashes still happen in some border areas.\nCourses of action:\nI. India should increase diplomatic talks with China to build trust and make sure the agreement is carried out.\nII. India should strengthen its military presence along the border to deter any aggression.\nIII. India should ask international organisations to monitor and enforce the agreement.\nWhich course(s) of action should be followed?",
+        "options": [
+          "Only I",
+          "Only II",
+          "Only III",
+          "Both I and II",
+          "Both I and III"
+        ],
+        "answer": "D",
+        "explanation": "Low trust calls for more dialogue (I), and continuing clashes call for readiness on the ground (II). Bringing in outside bodies (III) does not address the problem directly and is not a practical step for a bilateral border agreement.",
+        "steps": [
+          "Problem 1: lack of trust → diplomacy (I).",
+          "Problem 2: clashes still happen → military readiness (II).",
+          "III: third-party enforcement is not a practical or direct remedy here."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-statement-based-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "prompt": "Decide the relationship between the two statements.\nI. The Election Commission reported a record turnout of 64.2 crore voters in the 2024 Lok Sabha elections.\nII. Before the 2024 general elections, the Election Commission ran large voter-awareness campaigns across the country.",
+        "options": [
+          "Statement I is the cause and statement II is its effect.",
+          "Statement II is the cause and statement I is its effect.",
+          "Both statements are independent causes.",
+          "Both statements are effects of a common cause.",
+          "None of these"
+        ],
+        "answer": "B",
+        "explanation": "The awareness campaigns came first and are meant to get more people to vote, so the record turnout is their effect.",
+        "steps": [
+          "Order in time: campaigns (II) happened before the vote (I).",
+          "Purpose of campaigns: raise turnout → II causes I."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-statement-based-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "prompt": "Statement: In big cities people spend long hours commuting because of heavy traffic, while in small towns travel time is usually short and people get more time with their families. To deal with long commutes, many offices in big cities have started flexible working hours and work-from-home options.\nCourses of action:\nI. Employees in small towns should also get flexible work options, even though they do not face long commutes.\nII. Work-from-home options can reduce traffic congestion and save employees' travel time.\nIII. Flexible working hours can help city employees keep a better work-life balance.\nWhich course(s) of action is/are most appropriate?",
+        "options": [
+          "Only I and II",
+          "Only II",
+          "Only I",
+          "Only I and III",
+          "Only II and III"
+        ],
+        "answer": "E",
+        "explanation": "The problem is long commutes in big cities. II and III tackle that problem directly; I targets people who do not have the problem.",
+        "steps": [
+          "Problem: long commuting hours in metros.",
+          "II: less travel and less traffic → solves it.",
+          "III: flexibility → better work-life balance for metro staff → helps.",
+          "I: small towns do not face this problem → not needed."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-statement-based-05",
+        "exam": "IBPS RRB PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Mains 2024",
+        "prompt": "Statement: 'The recent clashes on the India–China border have raised tensions, but the government believes diplomatic talks will bring a long-term solution, and defence readiness is only a precaution to protect national security if things escalate.' — a government spokesperson.\nAssumptions:\nI. The government believes diplomacy is more effective than military action for settling the dispute.\nII. The government fears that the situation might still escalate despite the talks.\nWhich assumption(s) is/are implicit?",
+        "options": [
+          "Only I is implicit",
+          "Only II is implicit",
+          "Either I or II is implicit",
+          "Neither I nor II is implicit",
+          "Both I and II are implicit"
+        ],
+        "answer": "E",
+        "explanation": "Relying on talks for a long-term solution assumes diplomacy works better (I). Keeping defence ready 'in case of escalation' assumes escalation is still possible (II).",
+        "steps": [
+          "'Diplomatic talks will bring a long-term solution' → I is assumed.",
+          "'Readiness … in case of any escalation' → the government sees a risk of escalation → II is assumed."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-statement-based-06",
+        "exam": "IBPS RRB PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Mains 2024",
+        "prompt": "Statement: The government has introduced a new immigration system to make the process easier for skilled workers. It aims to attract talent from around the world through quicker visa approvals and a simpler application process for workers in high-demand fields. It also lets workers' families settle in the country more easily.\nConclusions:\nI. The new system will help the country attract more skilled workers from abroad.\nII. The new system makes only workers in high-demand fields eligible to apply for visas.\nWhich conclusion(s) follow?",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither I nor II follows",
+          "None of these"
+        ],
+        "answer": "A",
+        "explanation": "The whole purpose of the system is to draw in skilled talent, so I follows. The statement says high-demand fields get a simpler process, not that other workers cannot apply, so II does not follow.",
+        "steps": [
+          "I: faster visas + family provisions aim to attract talent → follows.",
+          "II: 'only' is not supported — the statement talks about easier processing, not eligibility → does not follow."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "advanced-logic": [
+      {
+        "id": "pyq-advanced-logic-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "prompt": "Conclusions:\nI. All numbers can never be digits (it is impossible that every number is a digit).\nII. Some digits being letters is a possibility.\nWhich set of statements makes both conclusions follow?",
+        "options": [
+          "Statements: All series are numbers. Some series are digits. Only a few letters are numbers.",
+          "Statements: Only a few series are digits. All series are numbers. Some letters are numbers.",
+          "Statements: No digit is a series. No series is a number. All numbers are letters.",
+          "Statements: Only digits are letters. Some digits are numbers. Only a few series are numbers.",
+          "Statements: No digit is a letter. Only a few letters are numbers. Only a few numbers are series."
+        ],
+        "answer": "B",
+        "explanation": "In B, some series are not digits, and every series is a number, so some numbers are not digits — all numbers can never be digits. Nothing links digits and letters, so 'some digits are letters' stays possible.",
+        "steps": [
+          "'Only a few series are digits' = some series are digits AND some series are not digits.",
+          "All series are numbers → the series that are not digits are numbers that are not digits → conclusion I follows.",
+          "Digits and letters are never linked negatively → II (possibility) follows.",
+          "A, C, D: no number is forced to be a non-digit → I fails. E: 'No digit is a letter' kills II."
+        ],
+        "shortcut": "For 'can never be all', look for an 'only a few' that pushes part of a set outside the other set.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-advanced-logic-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "Each question below has a question and three statements, I, II and III. Decide whether the data in the statements are sufficient to answer the question.",
+        "prompt": "Six persons – P, Q, R, S, T and U – attend a function on different days from Monday to Saturday, one person each day. Who attends on Thursday?\nI. P attends three days after U, and U is not the first to attend. Exactly one person attends between T and R. T attends three days after Q.\nII. Exactly two persons attend between S and R, and R attends the day right after P. Exactly three persons attend between P and Q. S attends before T.\nIII. U attends two days before T, and T attends the day right after P. Exactly one person attends between Q and S.",
+        "options": [
+          "Statements I and II together are needed, while statement III alone is not sufficient.",
+          "Statement III alone is sufficient, while statements I and II are each not sufficient.",
+          "All three statements together are not sufficient.",
+          "Any two of the statements together are needed.",
+          "Statement II alone is sufficient, while statements I and III are each not sufficient."
+        ],
+        "answer": "E",
+        "explanation": "Statement II alone gives one order — Q, U, S, T, P, R from Monday to Saturday — so T attends on Thursday. I alone and III alone each allow more than one order.",
+        "steps": [
+          "II: R is the day after P, and P and Q are 4 days apart (three persons between them).",
+          "If P were on Monday or Tuesday, Q would be on Friday or Saturday and S (3 days from R) would clash with Q. So Q is on Monday, P on Friday and R on Saturday.",
+          "S is 3 days from R → Wednesday. S attends before T → T on Thursday, U on Tuesday.",
+          "I alone gives 3 possible orders and III alone gives 4, with different persons on Thursday → neither is sufficient alone."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-advanced-logic-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "Each question below has a question and three statements, I, II and III. Decide whether the data in the statements are sufficient to answer the question.",
+        "prompt": "Six persons – A, B, C, D, E and F – sit around an equilateral-triangle table. Three sit at the corners facing the centre, and three sit at the middle of the sides facing outside. Who sits immediately to the right of D?\nI. Two persons sit between B and A, and A sits immediately to the left of E. F and D each sit immediately to the left of the other.\nII. One person sits between E and D. A does not sit at a corner.\nIII. C sits immediately to the left of B and second to the left of A. D and E are not immediate neighbours.",
+        "options": [
+          "Statements I and II together are needed, while statement III alone is not sufficient.",
+          "Statement III alone is sufficient, while statements I and II are each not sufficient.",
+          "All three statements together are not sufficient.",
+          "Any two of the statements together are needed.",
+          "Statement II alone is sufficient, while statements I and III are each not sufficient."
+        ],
+        "answer": "A",
+        "explanation": "I and II together give one arrangement, in which A sits immediately to the right of D. III alone, and I or II alone, leave more than one answer.",
+        "steps": [
+          "'F and D each sit immediately to the left of the other' → they are neighbours facing opposite ways (one at a corner, one at a side).",
+          "I alone: two cases, giving B or A as D's right-hand neighbour → not sufficient.",
+          "Add II (A at a side, one person between E and D) → only one case remains: A is immediately right of D.",
+          "III alone still allows several seatings → not sufficient. So I and II together are needed."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-advanced-logic-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "Each question below has two statements, I and II. Decide whether the data in the statements are sufficient to answer the question.",
+        "prompt": "Six persons – A, B, C, D, E and F – sit in a row facing north. What is the position of E with respect to C?\nI. D sits second to the right of C. A sits to the left of D. F sits at the extreme right end.\nII. E is an immediate neighbour of D. B sits to the left of E. A is not an immediate neighbour of B and does not sit at either end.",
+        "options": [
+          "The data in both statements I and II together are sufficient to answer the question.",
+          "The data in statement I alone are sufficient to answer the question.",
+          "The data in statement II alone are sufficient to answer the question.",
+          "The data in both statements I and II together are not sufficient to answer the question.",
+          "The data in either statement I alone or statement II alone are sufficient to answer the question."
+        ],
+        "answer": "A",
+        "explanation": "Neither statement alone fixes E. Together they give the row B, C, A, D, E, F (left to right), so E sits third to the right of C.",
+        "steps": [
+          "I alone: F is at the right end and D is two places right of C, but A, B and E can still move → E could be on either side of C → not sufficient.",
+          "II alone: many rows are possible → not sufficient.",
+          "Together: E must be next to D, B left of E, and A neither at an end nor next to B → only B, C, A, D, E, F fits.",
+          "C is 2nd from the left and E is 5th → E is third to the right of C."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-advanced-logic-05",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025 (13 September 2025)",
+        "passage": "Each question below has two statements, I and II. Decide whether the data in the statements are sufficient to answer the question.",
+        "prompt": "Six persons – P, Q, R, S, T and U – sit in a row facing north. Who sits immediately to the right of U?\nI. P sits third to the left of T. R sits to the right of P. U sits to the left of T. Exactly two persons sit between S and R.\nII. Exactly one person sits between Q and P. S sits to the left of Q. U sits second to the left of Q. T is not an immediate neighbour of P or of Q.",
+        "options": [
+          "The data in both statements I and II together are sufficient to answer the question.",
+          "The data in statement I alone are sufficient to answer the question.",
+          "The data in statement II alone are sufficient to answer the question.",
+          "The data in both statements I and II together are not sufficient to answer the question.",
+          "The data in either statement I alone or statement II alone are sufficient to answer the question."
+        ],
+        "answer": "C",
+        "explanation": "Statement II alone gives the single row T, U, S, Q, R, P (left to right), so S sits immediately to the right of U. Statement I alone allows many rows.",
+        "steps": [
+          "II: U sits two places left of Q, and P is two places from Q.",
+          "T is not next to P or Q, and S is left of Q. Testing the few cases leaves only T, U, S, Q, R, P.",
+          "So S is immediately right of U → II alone is sufficient.",
+          "I alone: P _ _ T with R right of P, U left of T and S three seats from R still gives many rows → not sufficient."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-advanced-logic-06",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025 (13 September 2025)",
+        "passage": "Each question below has two statements, I and II. Decide whether the data in the statements are sufficient to answer the question.",
+        "prompt": "Six boxes – A, B, C, D, E and F – are kept one above another in a single stack. Which box is second from the top?\nI. C is above E. A is three places below E. D is adjacent to E but below F.\nII. F is above D. A is below B. E is above A. More than two boxes are between B and F.",
+        "options": [
+          "The data in both statements I and II together are sufficient to answer the question.",
+          "The data in statement I alone are sufficient to answer the question.",
+          "The data in statement II alone are sufficient to answer the question.",
+          "The data in both statements I and II together are not sufficient to answer the question.",
+          "The data in either statement I alone or statement II alone are sufficient to answer the question."
+        ],
+        "answer": "A",
+        "explanation": "Together the statements give the stack F, C, E, D, B, A from the top, so C is second from the top. Each statement alone leaves two or more stacks.",
+        "steps": [
+          "I alone: A is three below E, and D is next to E and below F → from the top either F, C, E, D, B, A or C, F, E, D, B, A → two answers.",
+          "II alone: many stacks are possible.",
+          "Together: more than two boxes lie between B and F → F must be at the top, giving F, C, E, D, B, A.",
+          "C is second from the top."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "table-di": [
+      {
+        "id": "pyq-table-di-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "The table shows the profit (in ₹) earned by four companies in 2020 and 2021, and the difference between the two years' profits. X is an integer.",
+        "prompt": "The 2020 profit of company T equals 20% of P's 2020 profit plus 30% of Q's 2020 profit. From 2020 to 2021, T's profit rose by the same percentage as P's profit. What is T's profit in 2021?",
+        "options": [
+          "₹1,020",
+          "₹1,120",
+          "₹1,420",
+          "₹1,560",
+          "₹1,440"
+        ],
+        "answer": "B",
+        "explanation": "T's 2020 profit is 0.2 × 1200 + 0.3 × 2000 = ₹840. P's profit grew from 1200 to 1600 (one-third more), so T's 2021 profit is 840 × 4/3 = ₹1,120.",
+        "steps": [
+          "Find X: Q gives 5X = 1500 ± 500 → X = 400 or 200; P gives 3X = 1600 ± 400 → X = 400 (or 666.67). Common integer value: X = 400. Check: R = 600 − 350 = 250 ✔, S = 87.5% of 400 = 350 ✔.",
+          "P 2020 = 3 × 400 = 1200; Q 2020 = 5 × 400 = 2000.",
+          "T 2020 = 240 + 600 = 840.",
+          "P grew 1200 → 1600 = 33⅓% → T 2021 = 840 × 4/3 = 1120."
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "grid",
+          "title": "Profit of four companies (₹)",
+          "headers": [
+            "Company",
+            "Profit in 2020",
+            "Profit in 2021",
+            "Difference"
+          ],
+          "rows": [
+            [
+              "P",
+              "3X",
+              "1600",
+              "400"
+            ],
+            [
+              "Q",
+              "5X",
+              "1500",
+              "500"
+            ],
+            [
+              "R",
+              "150% of X",
+              "350",
+              "250"
+            ],
+            [
+              "S",
+              "900",
+              "550",
+              "87.5% of X"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-table-di-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "The table shows the profit (in ₹) earned by four companies in 2020 and 2021, and the difference between the two years' profits. X is an integer.",
+        "prompt": "In 2020, company R's cost price was ₹2,400 and its item was marked 50% above cost price. What discount percentage did R give?",
+        "options": [
+          "6.67%",
+          "12.5%",
+          "16.67%",
+          "8.33%",
+          "10%"
+        ],
+        "answer": "C",
+        "explanation": "R's 2020 profit is 1.5 × 400 = ₹600, so SP = ₹3,000. MP = ₹3,600, so the discount is 600/3600 = 16.67%.",
+        "steps": [
+          "Find X: Q gives 5X = 1500 ± 500 → X = 400 or 200; P gives 3X = 1600 ± 400 → X = 400 (or 666.67). Common integer value: X = 400. Check: R = 600 − 350 = 250 ✔, S = 87.5% of 400 = 350 ✔.",
+          "R 2020 profit = 600 → SP = 2400 + 600 = 3000.",
+          "MP = 1.5 × 2400 = 3600.",
+          "Discount = 600 → 600/3600 × 100 = 16.67%."
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "grid",
+          "title": "Profit of four companies (₹)",
+          "headers": [
+            "Company",
+            "Profit in 2020",
+            "Profit in 2021",
+            "Difference"
+          ],
+          "rows": [
+            [
+              "P",
+              "3X",
+              "1600",
+              "400"
+            ],
+            [
+              "Q",
+              "5X",
+              "1500",
+              "500"
+            ],
+            [
+              "R",
+              "150% of X",
+              "350",
+              "250"
+            ],
+            [
+              "S",
+              "900",
+              "550",
+              "87.5% of X"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-table-di-03",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "The table shows the profit (in ₹) earned by four companies in 2020 and 2021, and the difference between the two years' profits. X is an integer.",
+        "prompt": "In 2021, company S's cost price was ₹A. The item was marked 50% above cost price, and the discount given equalled 10% of the cost price. What was the marked price?",
+        "options": [
+          "₹2,262.5",
+          "₹1,062.5",
+          "₹2,062.5",
+          "₹2,026.5",
+          "₹2,562.5"
+        ],
+        "answer": "C",
+        "explanation": "SP = 1.5A − 0.1A = 1.4A, so the profit is 0.4A = ₹550. A = ₹1,375 and MP = 1.5 × 1375 = ₹2,062.5.",
+        "steps": [
+          "S 2021 profit = 550 (from the table).",
+          "MP = 1.5A, discount = 0.1A → SP = 1.4A → profit = 0.4A.",
+          "0.4A = 550 → A = 1375.",
+          "MP = 1.5 × 1375 = 2062.5."
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "grid",
+          "title": "Profit of four companies (₹)",
+          "headers": [
+            "Company",
+            "Profit in 2020",
+            "Profit in 2021",
+            "Difference"
+          ],
+          "rows": [
+            [
+              "P",
+              "3X",
+              "1600",
+              "400"
+            ],
+            [
+              "Q",
+              "5X",
+              "1500",
+              "500"
+            ],
+            [
+              "R",
+              "150% of X",
+              "350",
+              "250"
+            ],
+            [
+              "S",
+              "900",
+              "550",
+              "87.5% of X"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-table-di-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "The table shows the profit (in ₹) earned by four companies in 2020 and 2021, and the difference between the two years' profits. X is an integer.",
+        "prompt": "In 2020, the cost price of P's item equalled P's profit, and the cost price of S's item equalled S's profit. P gave a 25% discount on its marked price and S gave 20%. What is the ratio of P's marked price to S's marked price?",
+        "options": [
+          "64 : 45",
+          "61 : 26",
+          "60 : 49",
+          "63 : 35",
+          "45 : 64"
+        ],
+        "answer": "A",
+        "explanation": "P: CP = 1200, SP = 2400, MP = 2400/0.75 = 3200. S: CP = 900, SP = 1800, MP = 1800/0.8 = 2250. 3200 : 2250 = 64 : 45.",
+        "steps": [
+          "Find X: Q gives 5X = 1500 ± 500 → X = 400 or 200; P gives 3X = 1600 ± 400 → X = 400 (or 666.67). Common integer value: X = 400. Check: R = 600 − 350 = 250 ✔, S = 87.5% of 400 = 350 ✔.",
+          "P: CP = profit = 1200 → SP = 2400 → MP = 2400 ÷ 0.75 = 3200.",
+          "S: CP = profit = 900 → SP = 1800 → MP = 1800 ÷ 0.8 = 2250.",
+          "3200 : 2250 = 64 : 45."
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "grid",
+          "title": "Profit of four companies (₹)",
+          "headers": [
+            "Company",
+            "Profit in 2020",
+            "Profit in 2021",
+            "Difference"
+          ],
+          "rows": [
+            [
+              "P",
+              "3X",
+              "1600",
+              "400"
+            ],
+            [
+              "Q",
+              "5X",
+              "1500",
+              "500"
+            ],
+            [
+              "R",
+              "150% of X",
+              "350",
+              "250"
+            ],
+            [
+              "S",
+              "900",
+              "550",
+              "87.5% of X"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-table-di-05",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "The table shows the profit (in ₹) earned by four companies in 2020 and 2021, and the difference between the two years' profits. X is an integer.",
+        "prompt": "In 2021, P's item cost ₹T and was marked up W% above cost. It was sold at 140% of the cost price, and the discount equalled 50% of the markup amount. Find W.",
+        "options": [
+          "55",
+          "70",
+          "65",
+          "50",
+          "80"
+        ],
+        "answer": "E",
+        "explanation": "SP = cost + markup − half the markup = T + markup/2. Since SP = 1.4T, markup/2 = 0.4T, so markup = 0.8T, i.e. W = 80.",
+        "steps": [
+          "Markup = (W/100)T; discount = half of it.",
+          "SP = T + markup − markup/2 = T + markup/2.",
+          "T + markup/2 = 1.4T → markup = 0.8T → W = 80."
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "grid",
+          "title": "Profit of four companies (₹)",
+          "headers": [
+            "Company",
+            "Profit in 2020",
+            "Profit in 2021",
+            "Difference"
+          ],
+          "rows": [
+            [
+              "P",
+              "3X",
+              "1600",
+              "400"
+            ],
+            [
+              "Q",
+              "5X",
+              "1500",
+              "500"
+            ],
+            [
+              "R",
+              "150% of X",
+              "350",
+              "250"
+            ],
+            [
+              "S",
+              "900",
+              "550",
+              "87.5% of X"
+            ]
+          ]
+        }
+      }
+    ],
+    "bar-line-di": [
+      {
+        "id": "pyq-bar-line-di-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "Four bags A, B, C and D contain only red, green and blue balls. The bar graph shows the total number of balls in each bag. A line graph (given here as values) shows: probability of picking a red ball from bag A = 0.5; a green ball from bag B = 0.4; a red ball from bag C = 0.2; a green ball from bag D = 0.6. Extra information in a question applies to that question only.",
+        "prompt": "In bag C, there are more than 8 blue balls, more blue balls than green balls, and the number of green balls is a prime number. Which statement(s) is/are correct?\nI. The number of red and blue balls in bag D together can equal the number of blue balls in bag C.\nII. The probability of picking a blue ball from bag C is less than 0.75.\nIII. The probability of a green ball from bag B plus the probability of a blue ball from bag C is always more than 1.",
+        "options": [
+          "Both II and III",
+          "Only I",
+          "All I, II and III",
+          "Only II",
+          "Both I and II"
+        ],
+        "answer": "E",
+        "explanation": "Bag C has 20 green + blue balls, so (green, blue) can be (2, 18), (3, 17), (5, 15) or (7, 13). D has 18 red + blue, which can equal 18 (I ✔). The highest blue probability is 18/25 = 0.72 (II ✔). With 13 blue, 0.4 + 0.52 = 0.92 < 1, so III is not always true.",
+        "steps": [
+          "From the graphs: red in A = 0.5 × 20 = 10; green in B = 0.4 × 35 = 14; red in C = 0.2 × 25 = 5; green in D = 0.6 × 45 = 27.",
+          "Bag C: green + blue = 25 − 5 = 20; green prime, blue > 8 and blue > green → (2,18), (3,17), (5,15), (7,13).",
+          "I: D red + blue = 45 − 27 = 18 = blue in C when green is 2 → can be equal ✔.",
+          "II: largest P(blue) = 18/25 = 0.72 < 0.75 ✔.",
+          "III: smallest sum = 0.4 + 13/25 = 0.92 → not always > 1 ✘."
+        ],
+        "difficulty": "hard",
+        "figure": {
+          "type": "bar",
+          "title": "Total balls in each bag",
+          "categories": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "series": [
+            {
+              "name": "Total balls",
+              "values": [
+                20,
+                35,
+                25,
+                45
+              ]
+            }
+          ],
+          "unit": "balls"
+        }
+      },
+      {
+        "id": "pyq-bar-line-di-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "Four bags A, B, C and D contain only red, green and blue balls. The bar graph shows the total number of balls in each bag. A line graph (given here as values) shows: probability of picking a red ball from bag A = 0.5; a green ball from bag B = 0.4; a red ball from bag C = 0.2; a green ball from bag D = 0.6. Extra information in a question applies to that question only.",
+        "prompt": "Bag E has 25 balls, and the probability of picking a blue ball from E is 0.2. The number of red balls in bag D is three times the number of blue balls in bag E. Which statement(s) is/are correct?\nI. The difference between the blue balls in E and the red balls in D is 9.\nII. The probability of picking a blue ball from bag D is less than 1/15.\nIII. The probability of picking two red balls from bag D is 7/66.",
+        "options": [
+          "Only I",
+          "Both I and II",
+          "Both II and III",
+          "Only III",
+          "None of these"
+        ],
+        "answer": "D",
+        "explanation": "Blue in E = 5, so red in D = 15 and blue in D = 45 − 27 − 15 = 3. I: 15 − 5 = 10, not 9. II: 3/45 = 1/15, not less. III: ¹⁵C₂/⁴⁵C₂ = 105/990 = 7/66 ✔.",
+        "steps": [
+          "From the graphs: red in A = 0.5 × 20 = 10; green in B = 0.4 × 35 = 14; red in C = 0.2 × 25 = 5; green in D = 0.6 × 45 = 27.",
+          "Blue in E = 0.2 × 25 = 5 → red in D = 15 → blue in D = 3.",
+          "I: 10 ≠ 9 ✘. II: 3/45 = 1/15, not less ✘.",
+          "III: (15 × 14/2) ÷ (45 × 44/2) = 105/990 = 7/66 ✔."
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "bar",
+          "title": "Total balls in each bag",
+          "categories": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "series": [
+            {
+              "name": "Total balls",
+              "values": [
+                20,
+                35,
+                25,
+                45
+              ]
+            }
+          ],
+          "unit": "balls"
+        }
+      },
+      {
+        "id": "pyq-bar-line-di-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "Four bags A, B, C and D contain only red, green and blue balls. The bar graph shows the total number of balls in each bag. A line graph (given here as values) shows: probability of picking a red ball from bag A = 0.5; a green ball from bag B = 0.4; a red ball from bag C = 0.2; a green ball from bag D = 0.6. Extra information in a question applies to that question only.",
+        "prompt": "The number of green balls in bag C is one-third of the number in bag D. If two balls are picked at random from bag C, what is the probability that both are blue?",
+        "options": [
+          "11/60",
+          "13/60",
+          "7/60",
+          "19/60",
+          "23/60"
+        ],
+        "answer": "A",
+        "explanation": "Green in C = 27/3 = 9, so blue in C = 25 − 5 − 9 = 11. P(both blue) = ¹¹C₂/²⁵C₂ = 55/300 = 11/60.",
+        "steps": [
+          "From the graphs: red in A = 0.5 × 20 = 10; green in B = 0.4 × 35 = 14; red in C = 0.2 × 25 = 5; green in D = 0.6 × 45 = 27.",
+          "Green in C = 9 → blue in C = 11.",
+          "¹¹C₂ = 55; ²⁵C₂ = 300 → 55/300 = 11/60."
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "bar",
+          "title": "Total balls in each bag",
+          "categories": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "series": [
+            {
+              "name": "Total balls",
+              "values": [
+                20,
+                35,
+                25,
+                45
+              ]
+            }
+          ],
+          "unit": "balls"
+        }
+      },
+      {
+        "id": "pyq-bar-line-di-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "Four bags A, B, C and D contain only red, green and blue balls. The bar graph shows the total number of balls in each bag. A line graph (given here as values) shows: probability of picking a red ball from bag A = 0.5; a green ball from bag B = 0.4; a red ball from bag C = 0.2; a green ball from bag D = 0.6. Extra information in a question applies to that question only.",
+        "prompt": "The average number of red balls in bags D and C is 8. Which statement(s) is/are correct?\nI. Bag D has more blue balls than bag A has red balls.\nII. Bag D has fewer red balls than bag A.\nIII. Bag B has twice as many green balls as bag D has red balls.",
+        "options": [
+          "Only I",
+          "Both I and II",
+          "None of them",
+          "Only III",
+          "All I, II and III"
+        ],
+        "answer": "C",
+        "explanation": "Red in D = 16 − 5 = 11, so blue in D = 45 − 27 − 11 = 7. I: 7 > 10 is false. II: 11 < 10 is false. III: 14 = 22 is false.",
+        "steps": [
+          "From the graphs: red in A = 0.5 × 20 = 10; green in B = 0.4 × 35 = 14; red in C = 0.2 × 25 = 5; green in D = 0.6 × 45 = 27.",
+          "Red in D + red in C = 16 → red in D = 11 → blue in D = 7.",
+          "I ✘ (7 < 10), II ✘ (11 > 10), III ✘ (14 ≠ 22)."
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "bar",
+          "title": "Total balls in each bag",
+          "categories": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "series": [
+            {
+              "name": "Total balls",
+              "values": [
+                20,
+                35,
+                25,
+                45
+              ]
+            }
+          ],
+          "unit": "balls"
+        }
+      },
+      {
+        "id": "pyq-bar-line-di-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "Four bags A, B, C and D contain only red, green and blue balls. The bar graph shows the total number of balls in each bag. A line graph (given here as values) shows: probability of picking a red ball from bag A = 0.5; a green ball from bag B = 0.4; a red ball from bag C = 0.2; a green ball from bag D = 0.6. Extra information in a question applies to that question only.",
+        "prompt": "Blue balls in bag A are 5 fewer than the difference between the green balls in bags B and D. The average number of green balls in the four bags is 12. If P is the difference between the blue balls in bag C and the green balls in bag A, which is correct?",
+        "options": [
+          "P is a multiple of 11",
+          "P is a prime number",
+          "Both (b) and (d)",
+          "65 is exactly divisible by P",
+          "Both (a) and (b)"
+        ],
+        "answer": "C",
+        "explanation": "Blue in A = (27 − 14) − 5 = 8, so green in A = 2. Total green = 48 → green in C = 48 − 2 − 14 − 27 = 5 and blue in C = 15. P = 15 − 2 = 13, which is prime and divides 65.",
+        "steps": [
+          "From the graphs: red in A = 0.5 × 20 = 10; green in B = 0.4 × 35 = 14; red in C = 0.2 × 25 = 5; green in D = 0.6 × 45 = 27.",
+          "Blue in A = 13 − 5 = 8 → green in A = 20 − 10 − 8 = 2.",
+          "Green in C = 48 − 43 = 5 → blue in C = 25 − 5 − 5 = 15.",
+          "P = 13 → prime ✔, 65 ÷ 13 = 5 ✔ → both (b) and (d)."
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "bar",
+          "title": "Total balls in each bag",
+          "categories": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "series": [
+            {
+              "name": "Total balls",
+              "values": [
+                20,
+                35,
+                25,
+                45
+              ]
+            }
+          ],
+          "unit": "balls"
+        }
+      },
+      {
+        "id": "pyq-bar-line-di-06",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "The bar graph shows the discount (%) given on the marked price of four items P, Q, R and S in 2022 and in 2024. The marked price and the cost price of an item may differ between the two years.",
+        "prompt": "In 2022, the marked price of item S was ₹836 more than the profit earned on it, and the profit was 25%. What was the marked price of S in 2022?",
+        "options": [
+          "₹1,000",
+          "₹800",
+          "₹450",
+          "₹550",
+          "₹1,200"
+        ],
+        "answer": "A",
+        "explanation": "Let MP = M. SP = 0.82M and CP = 0.82M/1.25 = 0.656M, so profit = 0.164M. M − 0.164M = 0.836M = 836, so M = ₹1,000.",
+        "steps": [
+          "S's 2022 discount = 18% → SP = 0.82M.",
+          "Profit 25% → CP = 0.82M ÷ 1.25 = 0.656M → profit = 0.164M.",
+          "M − 0.164M = 836 → 0.836M = 836 → M = 1000."
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "bar",
+          "title": "Discount on marked price (%)",
+          "categories": [
+            "P",
+            "Q",
+            "R",
+            "S"
+          ],
+          "series": [
+            {
+              "name": "2022",
+              "values": [
+                12,
+                10,
+                15,
+                18
+              ]
+            },
+            {
+              "name": "2024",
+              "values": [
+                15,
+                25,
+                20,
+                25
+              ]
+            }
+          ],
+          "unit": "%"
+        }
+      },
+      {
+        "id": "pyq-bar-line-di-07",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1); the reported options did not contain the correct ratio (22 : 45), so one option was replaced",
+        "passage": "The bar graph shows the discount (%) given on the marked price of four items P, Q, R and S in 2022 and in 2024. The marked price and the cost price of an item may differ between the two years.",
+        "prompt": "In 2022, the marked price of Q was twice the marked price of P. What was the ratio of the selling prices of P and Q in 2022?",
+        "options": [
+          "43 : 90",
+          "41 : 90",
+          "22 : 45",
+          "42 : 89",
+          "41 : 91"
+        ],
+        "answer": "C",
+        "explanation": "Let P's MP be m. P's SP = 0.88m. Q's MP = 2m and its SP = 0.9 × 2m = 1.8m. 0.88 : 1.8 = 22 : 45.",
+        "steps": [
+          "2022 discounts: P 12%, Q 10%.",
+          "SP of P = 0.88m; SP of Q = 0.90 × 2m = 1.8m.",
+          "0.88 : 1.8 = 88 : 180 = 22 : 45."
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "bar",
+          "title": "Discount on marked price (%)",
+          "categories": [
+            "P",
+            "Q",
+            "R",
+            "S"
+          ],
+          "series": [
+            {
+              "name": "2022",
+              "values": [
+                12,
+                10,
+                15,
+                18
+              ]
+            },
+            {
+              "name": "2024",
+              "values": [
+                15,
+                25,
+                20,
+                25
+              ]
+            }
+          ],
+          "unit": "%"
+        }
+      },
+      {
+        "id": "pyq-bar-line-di-08",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "The bar graph shows the discount (%) given on the marked price of four items P, Q, R and S in 2022 and in 2024. The marked price and the cost price of an item may differ between the two years.",
+        "prompt": "In 2024, the selling prices of R and S were in the ratio 2 : 5, and the profits on R and S were 20% and 25%. The cost price of R is what percent of the cost price of S in 2024?",
+        "options": [
+          "43.33%",
+          "49.25%",
+          "42.83%",
+          "44.5%",
+          "41.67%"
+        ],
+        "answer": "E",
+        "explanation": "CP of R = 2/1.2 = 5/3 and CP of S = 5/1.25 = 4 (in the same units). (5/3)/4 × 100 = 41.67%.",
+        "steps": [
+          "Take SPs as 2 and 5.",
+          "CP(R) = 2 ÷ 1.2 = 1.667; CP(S) = 5 ÷ 1.25 = 4.",
+          "1.667 ÷ 4 × 100 = 41.67%."
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "bar",
+          "title": "Discount on marked price (%)",
+          "categories": [
+            "P",
+            "Q",
+            "R",
+            "S"
+          ],
+          "series": [
+            {
+              "name": "2022",
+              "values": [
+                12,
+                10,
+                15,
+                18
+              ]
+            },
+            {
+              "name": "2024",
+              "values": [
+                15,
+                25,
+                20,
+                25
+              ]
+            }
+          ],
+          "unit": "%"
+        }
+      },
+      {
+        "id": "pyq-bar-line-di-09",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "The bar graph shows the discount (%) given on the marked price of four items P, Q, R and S in 2022 and in 2024. The marked price and the cost price of an item may differ between the two years.",
+        "prompt": "In 2024, the marked prices of Q and R were in the ratio 3 : 4. R was sold at a 60% profit, and the difference between its cost price and selling price was ₹960. If Q's marked price was the same in 2022 and 2024, what was Q's selling price in 2022?",
+        "options": [
+          "₹2,160",
+          "₹2,240",
+          "₹2,040",
+          "₹2,350",
+          "₹2,550"
+        ],
+        "answer": "A",
+        "explanation": "R: profit 960 = 60% of CP, so CP = 1,600 and SP = 2,560. With a 20% discount, R's MP = 3,200, so Q's MP = 2,400. In 2022 Q had a 10% discount: 0.9 × 2400 = ₹2,160.",
+        "steps": [
+          "R 2024: 0.6 × CP = 960 → CP = 1600 → SP = 2560.",
+          "R's 2024 discount 20% → MP = 2560 ÷ 0.8 = 3200.",
+          "Q's MP = 3/4 × 3200 = 2400.",
+          "Q 2022 SP = 2400 × 0.9 = 2160."
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "bar",
+          "title": "Discount on marked price (%)",
+          "categories": [
+            "P",
+            "Q",
+            "R",
+            "S"
+          ],
+          "series": [
+            {
+              "name": "2022",
+              "values": [
+                12,
+                10,
+                15,
+                18
+              ]
+            },
+            {
+              "name": "2024",
+              "values": [
+                15,
+                25,
+                20,
+                25
+              ]
+            }
+          ],
+          "unit": "%"
+        }
+      },
+      {
+        "id": "pyq-bar-line-di-10",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1); the reported question named an item 'A' that is not in the graph, so it is read as item P",
+        "passage": "The bar graph shows the discount (%) given on the marked price of four items P, Q, R and S in 2022 and in 2024. The marked price and the cost price of an item may differ between the two years.",
+        "prompt": "The cost price of P was the same in 2022 and 2024. What is the ratio of P's selling price in 2022 to its selling price in 2024?",
+        "options": [
+          "88 : 85",
+          "85 : 88",
+          "17 : 22",
+          "1 : 1",
+          "Cannot be determined"
+        ],
+        "answer": "E",
+        "explanation": "Selling price depends on the marked price, which may change between years. Knowing only that the cost price stayed the same does not fix either selling price.",
+        "steps": [
+          "SP = MP × (1 − discount).",
+          "The marked prices of P in 2022 and 2024 are not given and may differ.",
+          "Equal cost prices tell us nothing about profit or MP → cannot be determined."
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "bar",
+          "title": "Discount on marked price (%)",
+          "categories": [
+            "P",
+            "Q",
+            "R",
+            "S"
+          ],
+          "series": [
+            {
+              "name": "2022",
+              "values": [
+                12,
+                10,
+                15,
+                18
+              ]
+            },
+            {
+              "name": "2024",
+              "values": [
+                15,
+                25,
+                20,
+                25
+              ]
+            }
+          ],
+          "unit": "%"
+        }
+      }
+    ],
+    "pie-di": [
+      {
+        "id": "pyq-pie-di-01",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025 (13 September 2025)",
+        "passage": "A donut chart shows how the total number of tyres (bus + truck) made by a company in April, May and June is shared, as central angles: April = (5x)°, May = (4.5x + 27)°, June = (10x − 18)°; the three angles add up to 360°.\nA line graph shows the percentage of tyres sold (out of those made):\nBus tyres sold — April 60%, May 75%, June 45%.\nTruck tyres sold — April 80%, May 50%, June 60%.",
+        "prompt": "In May, bus and truck tyres were made in the ratio (x − 4) : √121, and 21 bus tyres were left unsold in May. Which statement(s) is/are correct?\nI. More than 225 tyres were made in June.\nII. Fewer than 68 truck tyres were made in May.\nIII. The number of unsold truck tyres in May is a multiple of 11.",
+        "options": [
+          "Only II",
+          "Both I and II",
+          "Both I and III",
+          "Both II and III",
+          "Only I"
+        ],
+        "answer": "D",
+        "explanation": "Bus : truck in May = 14 : 11. 25% of bus tyres were unsold, so 84 bus and 66 truck tyres were made (150 in May), giving 500 tyres in all and 225 in June. I is false (exactly 225), II is true (66), III is true (33 unsold trucks).",
+        "steps": [
+          "5x + 4.5x + 27 + 10x − 18 = 360 → 19.5x = 351 → x = 18. Angles: April 90°, May 108°, June 162°.",
+          "Ratio = 14 : 11. Bus unsold = 25% → bus made = 21 ÷ 0.25 = 84 → trucks = 66.",
+          "May total = 150 = 108° → all three months = 500 → June = 500 × 162/360 = 225.",
+          "I: 225 is not more than 225 ✘. II: 66 < 68 ✔. III: unsold trucks = 50% of 66 = 33 ✔."
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "pie",
+          "title": "Tyres made: central angle by month",
+          "slices": [
+            {
+              "label": "April (5x)°",
+              "value": 90
+            },
+            {
+              "label": "May (4.5x + 27)°",
+              "value": 108
+            },
+            {
+              "label": "June (10x − 18)°",
+              "value": 162
+            }
+          ],
+          "unit": "°",
+          "note": "Angles shown after solving 5x + 4.5x + 27 + 10x − 18 = 360 → x = 18."
+        }
+      },
+      {
+        "id": "pyq-pie-di-02",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025 (13 September 2025)",
+        "passage": "A donut chart shows how the total number of tyres (bus + truck) made by a company in April, May and June is shared, as central angles: April = (5x)°, May = (4.5x + 27)°, June = (10x − 18)°; the three angles add up to 360°.\nA line graph shows the percentage of tyres sold (out of those made):\nBus tyres sold — April 60%, May 75%, June 45%.\nTruck tyres sold — April 80%, May 50%, June 60%.",
+        "prompt": "In April, (4x + 3) truck tyres were made, and bus tyres made were 33⅓% fewer than truck tyres.\nQuantity I: Total tyres made in June.\nQuantity II: Total tyres (bus + truck) sold in April.",
+        "options": [
+          "Quantity I > Quantity II",
+          "Quantity I < Quantity II",
+          "Quantity I ≥ Quantity II",
+          "Quantity I ≤ Quantity II",
+          "Quantity I = Quantity II or relation cannot be established"
+        ],
+        "answer": "A",
+        "explanation": "April: 75 truck and 50 bus tyres = 125 = 90°, so the three months total 500 and June has 225. Sold in April = 60% of 50 + 80% of 75 = 90. 225 > 90.",
+        "steps": [
+          "5x + 4.5x + 27 + 10x − 18 = 360 → 19.5x = 351 → x = 18. Angles: April 90°, May 108°, June 162°.",
+          "Trucks = 4 × 18 + 3 = 75; buses = 75 × 2/3 = 50 → April = 125 (90°) → total = 500.",
+          "Quantity I = 500 × 162/360 = 225.",
+          "Quantity II = 0.6 × 50 + 0.8 × 75 = 30 + 60 = 90 → I > II."
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "pie",
+          "title": "Tyres made: central angle by month",
+          "slices": [
+            {
+              "label": "April (5x)°",
+              "value": 90
+            },
+            {
+              "label": "May (4.5x + 27)°",
+              "value": 108
+            },
+            {
+              "label": "June (10x − 18)°",
+              "value": 162
+            }
+          ],
+          "unit": "°",
+          "note": "Angles shown after solving 5x + 4.5x + 27 + 10x − 18 = 360 → x = 18."
+        }
+      },
+      {
+        "id": "pyq-pie-di-03",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025 (13 September 2025); the reported key said 'neither', but with the line-graph percentages both statements together do fix the answer, so the answer was corrected",
+        "passage": "A donut chart shows how the total number of tyres (bus + truck) made by a company in April, May and June is shared, as central angles: April = (5x)°, May = (4.5x + 27)°, June = (10x − 18)°; the three angles add up to 360°.\nA line graph shows the percentage of tyres sold (out of those made):\nBus tyres sold — April 60%, May 75%, June 45%.\nTruck tyres sold — April 80%, May 50%, June 60%.",
+        "prompt": "Which statement(s) is/are sufficient to find the number of unsold truck tyres in May?\nI. The company made 20x tyres in July, which is 20% fewer than it made in June.\nII. The company sold 192 tyres (bus + truck) in May.",
+        "options": [
+          "I alone is sufficient",
+          "I and II together are sufficient",
+          "Neither I nor II, even together",
+          "Either I alone or II alone is sufficient",
+          "II alone is sufficient"
+        ],
+        "answer": "B",
+        "explanation": "I gives July = 360, so June = 450 and May = 300 tyres. With II, 0.75b + 0.5(300 − b) = 192 gives b = 168 bus and 132 truck tyres, so 66 truck tyres were unsold. Neither statement alone is enough.",
+        "steps": [
+          "5x + 4.5x + 27 + 10x − 18 = 360 → 19.5x = 351 → x = 18. Angles: April 90°, May 108°, June 162°.",
+          "I alone: July = 360 → June = 450 → May = 450 × 108/162 = 300, but the bus/truck split is unknown.",
+          "II alone: no total for May.",
+          "Together: 0.75b + 0.5(300 − b) = 192 → 0.25b = 42 → b = 168, trucks = 132.",
+          "Unsold trucks = 50% of 132 = 66 → both together are sufficient."
+        ],
+        "difficulty": "hard",
+        "figure": {
+          "type": "pie",
+          "title": "Tyres made: central angle by month",
+          "slices": [
+            {
+              "label": "April (5x)°",
+              "value": 90
+            },
+            {
+              "label": "May (4.5x + 27)°",
+              "value": 108
+            },
+            {
+              "label": "June (10x − 18)°",
+              "value": 162
+            }
+          ],
+          "unit": "°",
+          "note": "Angles shown after solving 5x + 4.5x + 27 + 10x − 18 = 360 → x = 18."
+        }
+      },
+      {
+        "id": "pyq-pie-di-04",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025 (13 September 2025)",
+        "passage": "A donut chart shows how the total number of tyres (bus + truck) made by a company in April, May and June is shared, as central angles: April = (5x)°, May = (4.5x + 27)°, June = (10x − 18)°; the three angles add up to 360°.\nA line graph shows the percentage of tyres sold (out of those made):\nBus tyres sold — April 60%, May 75%, June 45%.\nTruck tyres sold — April 80%, May 50%, June 60%.",
+        "prompt": "In April, 90 bus tyres were sold and 2.5x truck tyres were left unsold. What is the difference between the total tyres made in June and the bus tyres left unsold in May?",
+        "options": [
+          "84",
+          "204",
+          "Cannot be determined",
+          "180",
+          "None of these"
+        ],
+        "answer": "C",
+        "explanation": "We can find April's total (150 bus + 225 truck = 375) and so the total for each month, but nothing tells us how May's tyres split between bus and truck, so May's unsold bus tyres cannot be found.",
+        "steps": [
+          "5x + 4.5x + 27 + 10x − 18 = 360 → 19.5x = 351 → x = 18. Angles: April 90°, May 108°, June 162°.",
+          "April: bus made = 90 ÷ 0.6 = 150; unsold trucks = 45 = 20% → trucks made = 225 → April = 375.",
+          "This fixes June's and May's totals, but not May's bus/truck split.",
+          "Unsold bus tyres in May are unknown → cannot be determined."
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "pie",
+          "title": "Tyres made: central angle by month",
+          "slices": [
+            {
+              "label": "April (5x)°",
+              "value": 90
+            },
+            {
+              "label": "May (4.5x + 27)°",
+              "value": 108
+            },
+            {
+              "label": "June (10x − 18)°",
+              "value": 162
+            }
+          ],
+          "unit": "°",
+          "note": "Angles shown after solving 5x + 4.5x + 27 + 10x − 18 = 360 → x = 18."
+        }
+      },
+      {
+        "id": "pyq-pie-di-05",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025 (13 September 2025); option (b) was reported as '(x − 12)²', which does not fit the reported answer, and is shown as (x − 12)³",
+        "passage": "A donut chart shows how the total number of tyres (bus + truck) made by a company in April, May and June is shared, as central angles: April = (5x)°, May = (4.5x + 27)°, June = (10x − 18)°; the three angles add up to 360°.\nA line graph shows the percentage of tyres sold (out of those made):\nBus tyres sold — April 60%, May 75%, June 45%.\nTruck tyres sold — April 80%, May 50%, June 60%.",
+        "prompt": "Tyres made in June exceed tyres made in April by (x + 2)². Bus tyres sold in May are 120 more than truck tyres sold in May. How many tyres (bus + truck) were left unsold in May?",
+        "options": [
+          "(x/2)²",
+          "(x − 12)³",
+          "3888/x",
+          "Both (a) and (c)",
+          "Both (b) and (c)"
+        ],
+        "answer": "E",
+        "explanation": "June − April = 72° = 400 tyres, so the total is 2,000 and May has 600. If May has b bus tyres, 0.75b − 0.5(600 − b) = 120 gives b = 336, so unsold = 84 + 132 = 216 = 6³ = 3888/18.",
+        "steps": [
+          "5x + 4.5x + 27 + 10x − 18 = 360 → 19.5x = 351 → x = 18. Angles: April 90°, May 108°, June 162°.",
+          "(18 + 2)² = 400 = 162° − 90° = 72° → total = 400 × 360/72 = 2000 → May = 600.",
+          "0.75b − 0.5(600 − b) = 120 → 1.25b = 420 → b = 336, trucks = 264.",
+          "Unsold = 25% of 336 + 50% of 264 = 84 + 132 = 216.",
+          "(18 − 12)³ = 216 ✔ and 3888 ÷ 18 = 216 ✔; (18/2)² = 81 ✘."
+        ],
+        "difficulty": "hard",
+        "figure": {
+          "type": "pie",
+          "title": "Tyres made: central angle by month",
+          "slices": [
+            {
+              "label": "April (5x)°",
+              "value": 90
+            },
+            {
+              "label": "May (4.5x + 27)°",
+              "value": 108
+            },
+            {
+              "label": "June (10x − 18)°",
+              "value": 162
+            }
+          ],
+          "unit": "°",
+          "note": "Angles shown after solving 5x + 4.5x + 27 + 10x − 18 = 360 → x = 18."
+        }
+      },
+      {
+        "id": "pyq-pie-di-06",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "A pie chart shows how 2,000 students are shared among four skill-training institutes A, B, C and D: A has Y%, B has a central angle of 108°, C has (X + 25)% and D has a central angle of 54°.\nThe institutes also train students of other institutes: A trains only B's students; B trains both C's and D's students; C trains only A's students; D trains only C's students. Institute B trains 1,000 students.",
+        "prompt": "Institute E has (Y + 5)% more students than B, and 4X% of E's students are girls. Which statement(s) is/are correct?\nI. E has more students than D trains.\nII. E has fewer boys than A trains.\nIII. E has as many girls as C trains.",
+        "options": [
+          "Only III",
+          "Only I",
+          "Both II and III",
+          "Both I and III",
+          "Both I and II"
+        ],
+        "answer": "E",
+        "explanation": "E = 600 × 1.25 = 750, with 40% girls (300) and 450 boys. I: 750 > 700 ✔. II: 450 < 600 ✔. III: 300 ≠ 400 ✘.",
+        "steps": [
+          "B = 108/360 × 2000 = 600; D = 54/360 × 2000 = 300.",
+          "B trains C's and D's students: C + 300 = 1000 → C = 700 = 35% → X = 10.",
+          "A = 2000 − 600 − 700 − 300 = 400 = 20% → Y = 20.",
+          "Students trained: by A = 600 (B's), by B = 1000, by C = 400 (A's), by D = 700 (C's).",
+          "E = 600 × 125% = 750; girls = 40% = 300; boys = 450.",
+          "I ✔ (750 > 700), II ✔ (450 < 600), III ✘ (300 vs 400)."
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "pie",
+          "title": "Students in four institutes (%)",
+          "slices": [
+            {
+              "label": "B (108°)",
+              "value": 30
+            },
+            {
+              "label": "D (54°)",
+              "value": 15
+            },
+            {
+              "label": "A + C (Y% and (X + 25)%)",
+              "value": 55
+            }
+          ],
+          "unit": "%"
+        }
+      },
+      {
+        "id": "pyq-pie-di-07",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "A pie chart shows how 2,000 students are shared among four skill-training institutes A, B, C and D: A has Y%, B has a central angle of 108°, C has (X + 25)% and D has a central angle of 54°.\nThe institutes also train students of other institutes: A trains only B's students; B trains both C's and D's students; C trains only A's students; D trains only C's students. Institute B trains 1,000 students.",
+        "prompt": "Z is the difference between the number of students C trains and the total number of students in D. Which of the following is correct about Z?",
+        "options": [
+          "Z = X²",
+          "Z = Y²",
+          "Z = (Y − X)²",
+          "Z = Y/X",
+          "Both (a) and (c)"
+        ],
+        "answer": "E",
+        "explanation": "C trains A's 400 students and D has 300, so Z = 100. X² = 100 and (Y − X)² = 10² = 100.",
+        "steps": [
+          "B = 108/360 × 2000 = 600; D = 54/360 × 2000 = 300.",
+          "B trains C's and D's students: C + 300 = 1000 → C = 700 = 35% → X = 10.",
+          "A = 2000 − 600 − 700 − 300 = 400 = 20% → Y = 20.",
+          "Students trained: by A = 600 (B's), by B = 1000, by C = 400 (A's), by D = 700 (C's).",
+          "Z = 400 − 300 = 100.",
+          "X² = 100 ✔, (20 − 10)² = 100 ✔, Y² = 400 ✘, Y/X = 2 ✘."
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "pie",
+          "title": "Students in four institutes (%)",
+          "slices": [
+            {
+              "label": "B (108°)",
+              "value": 30
+            },
+            {
+              "label": "D (54°)",
+              "value": 15
+            },
+            {
+              "label": "A + C (Y% and (X + 25)%)",
+              "value": 55
+            }
+          ],
+          "unit": "%"
+        }
+      },
+      {
+        "id": "pyq-pie-di-08",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1); statement II was reported with a garbled symbol and is read as 'P > X² × Y'",
+        "passage": "A pie chart shows how 2,000 students are shared among four skill-training institutes A, B, C and D: A has Y%, B has a central angle of 108°, C has (X + 25)% and D has a central angle of 54°.\nThe institutes also train students of other institutes: A trains only B's students; B trains both C's and D's students; C trains only A's students; D trains only C's students. Institute B trains 1,000 students.",
+        "prompt": "Suppose A trains only C's students and B trains only D's students. P is the average number of students trained by A and B. Which statement(s) is/are incorrect?\nI. P is exactly divisible by 5².\nII. P > X² × Y\nIII. P/X = 2.5Y",
+        "options": [
+          "Only III",
+          "Only I",
+          "Only II",
+          "Both I and II",
+          "Both II and III"
+        ],
+        "answer": "C",
+        "explanation": "A trains 700 and B trains 300, so P = 500. I: 500 ÷ 25 = 20 ✔. II: 500 > 100 × 20 = 2000 is false. III: 500/10 = 50 = 2.5 × 20 ✔. Only II is incorrect.",
+        "steps": [
+          "B = 108/360 × 2000 = 600; D = 54/360 × 2000 = 300.",
+          "B trains C's and D's students: C + 300 = 1000 → C = 700 = 35% → X = 10.",
+          "A = 2000 − 600 − 700 − 300 = 400 = 20% → Y = 20.",
+          "A trains C's 700, B trains D's 300 → P = 500.",
+          "I ✔; II: X²Y = 2000 → 500 > 2000 ✘; III: 50 = 50 ✔."
+        ],
+        "difficulty": "medium",
+        "figure": {
+          "type": "pie",
+          "title": "Students in four institutes (%)",
+          "slices": [
+            {
+              "label": "B (108°)",
+              "value": 30
+            },
+            {
+              "label": "D (54°)",
+              "value": 15
+            },
+            {
+              "label": "A + C (Y% and (X + 25)%)",
+              "value": 55
+            }
+          ],
+          "unit": "%"
+        }
+      },
+      {
+        "id": "pyq-pie-di-09",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "A pie chart shows how 2,000 students are shared among four skill-training institutes A, B, C and D: A has Y%, B has a central angle of 108°, C has (X + 25)% and D has a central angle of 54°.\nThe institutes also train students of other institutes: A trains only B's students; B trains both C's and D's students; C trains only A's students; D trains only C's students. Institute B trains 1,000 students.",
+        "prompt": "Institute F has Y/5 times as many students as C trains, and A also trains all of F's students. What is the ratio of the students trained by A to those trained by B?",
+        "options": [
+          "5 : 11",
+          "11 : 5",
+          "6 : 11",
+          "4 : 11",
+          "11 : 9"
+        ],
+        "answer": "B",
+        "explanation": "C trains 400, so F has 4 × 400 = 1,600 students. A now trains 600 + 1,600 = 2,200, and B trains 1,000. 2200 : 1000 = 11 : 5.",
+        "steps": [
+          "B = 108/360 × 2000 = 600; D = 54/360 × 2000 = 300.",
+          "B trains C's and D's students: C + 300 = 1000 → C = 700 = 35% → X = 10.",
+          "A = 2000 − 600 − 700 − 300 = 400 = 20% → Y = 20.",
+          "Students trained: by A = 600 (B's), by B = 1000, by C = 400 (A's), by D = 700 (C's).",
+          "F = (20/5) × 400 = 1600.",
+          "A trains 600 + 1600 = 2200; B trains 1000 → 11 : 5."
+        ],
+        "difficulty": "easy",
+        "figure": {
+          "type": "pie",
+          "title": "Students in four institutes (%)",
+          "slices": [
+            {
+              "label": "B (108°)",
+              "value": 30
+            },
+            {
+              "label": "D (54°)",
+              "value": 15
+            },
+            {
+              "label": "A + C (Y% and (X + 25)%)",
+              "value": 55
+            }
+          ],
+          "unit": "%"
+        }
+      }
+    ],
+    "caselet-di": [
+      {
+        "id": "pyq-caselet-di-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "Three schools A, B and C have 650 girls in all. The number of boys in A and the number of girls in B are in the ratio 4 : 5. A has 20% more girls than B. School C has 420 students, and its girls are 120 fewer than the boys in B.",
+        "prompt": "If school A has 400 students in all, what is the difference between the number of boys in B and the number of boys in C?",
+        "options": [
+          "150",
+          "160",
+          "180",
+          "120",
+          "Cannot be determined"
+        ],
+        "answer": "D",
+        "explanation": "A has 4k boys and 6k girls, so 10k = 400 and k = 40. Boys in B = 770 − 440 = 330, boys in C = 440 − 230 = 210, difference 120.",
+        "steps": [
+          "Let girls in B = 5k → boys in A = 4k, girls in A = 6k.",
+          "Girls in C = 650 − 11k → boys in C = 420 − (650 − 11k) = 11k − 230.",
+          "Boys in B = girls in C + 120 = 770 − 11k.",
+          "10k = 400 → k = 40.",
+          "Boys in B = 330; boys in C = 210 → 120."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-caselet-di-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "Three schools A, B and C have 650 girls in all. The number of boys in A and the number of girls in B are in the ratio 4 : 5. A has 20% more girls than B. School C has 420 students, and its girls are 120 fewer than the boys in B.",
+        "prompt": "What is the difference between the girls in A and B together and the boys in C?",
+        "options": [
+          "310",
+          "320",
+          "230",
+          "None of these",
+          "Cannot be determined"
+        ],
+        "answer": "C",
+        "explanation": "Girls in A and B = 6k + 5k = 11k and boys in C = 11k − 230, so the difference is 230 whatever k is.",
+        "steps": [
+          "Let girls in B = 5k → boys in A = 4k, girls in A = 6k.",
+          "Girls in C = 650 − 11k → boys in C = 420 − (650 − 11k) = 11k − 230.",
+          "Boys in B = girls in C + 120 = 770 − 11k.",
+          "11k − (11k − 230) = 230."
+        ],
+        "shortcut": "The k-terms cancel — no need to find k.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-caselet-di-03",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "Three schools A, B and C have 650 girls in all. The number of boys in A and the number of girls in B are in the ratio 4 : 5. A has 20% more girls than B. School C has 420 students, and its girls are 120 fewer than the boys in B.",
+        "prompt": "What is the ratio of the boys in A to the girls in C?",
+        "options": [
+          "3 : 5",
+          "2 : 3",
+          "3 : 1",
+          "2 : 1",
+          "Cannot be determined"
+        ],
+        "answer": "E",
+        "explanation": "The ratio is 4k : (650 − 11k), which changes with k, and no fact here fixes k.",
+        "steps": [
+          "Let girls in B = 5k → boys in A = 4k, girls in A = 6k.",
+          "Girls in C = 650 − 11k → boys in C = 420 − (650 − 11k) = 11k − 230.",
+          "Boys in B = girls in C + 120 = 770 − 11k.",
+          "Boys in A : girls in C = 4k : (650 − 11k).",
+          "k = 30 gives 120 : 320, k = 40 gives 160 : 210 → depends on k → cannot be determined."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-caselet-di-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "passage": "Three schools A, B and C have 650 girls in all. The number of boys in A and the number of girls in B are in the ratio 4 : 5. A has 20% more girls than B. School C has 420 students, and its girls are 120 fewer than the boys in B.",
+        "prompt": "What is the ratio of (total students in A + girls in B) to the boys in A?",
+        "options": [
+          "6 : 5",
+          "15 : 4",
+          "12 : 5",
+          "5 : 2",
+          "Cannot be determined"
+        ],
+        "answer": "B",
+        "explanation": "Students in A = 10k and girls in B = 5k, so the sum is 15k. Boys in A = 4k. Ratio 15 : 4.",
+        "steps": [
+          "Let girls in B = 5k → boys in A = 4k, girls in A = 6k.",
+          "A = 4k + 6k = 10k; plus girls in B (5k) = 15k.",
+          "15k : 4k = 15 : 4."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-caselet-di-05",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025 (13 September 2025)",
+        "passage": "The information is about students registered for an exam in three years.\n2021: 90% of the registered students appeared.\n2022: The number registered equalled 75% of the number who appeared in 2021.\n2023: The number who did not appear equalled 20% of the number registered in 2022.",
+        "prompt": "In 2021, 162 students did not qualify, which is 170% more than the number who did not appear in 2021. If 190 students appeared in 2023, how many registered in 2023?",
+        "options": [
+          "271",
+          "280",
+          "322",
+          "303",
+          "299"
+        ],
+        "answer": "A",
+        "explanation": "Absent in 2021 = 162/2.7 = 60 = 10x, so x = 6. 2022 registered = 405 and 2023 absent = 81, so 2023 registered = 81 + 190 = 271.",
+        "steps": [
+          "Let 2021 registered = 100x → appeared 90x, absent 10x.",
+          "2022 registered = 0.75 × 90x = 67.5x.",
+          "2023 absent = 0.2 × 67.5x = 13.5x.",
+          "162 = 270% of absentees → absentees = 60 = 10x → x = 6.",
+          "2023 absent = 13.5 × 6 = 81 → registered = 81 + 190 = 271."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-caselet-di-06",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025 (13 September 2025)",
+        "passage": "The information is about students registered for an exam in three years.\n2021: 90% of the registered students appeared.\n2022: The number registered equalled 75% of the number who appeared in 2021.\n2023: The number who did not appear equalled 20% of the number registered in 2022.",
+        "prompt": "The number who did not appear in 2023 is 14 more than the number who did not appear in 2021. If 140 students appeared in 2022, find the average of the number registered in 2021 and the number who did not appear in 2022.",
+        "options": [
+          "290",
+          "320",
+          "270",
+          "315",
+          "265"
+        ],
+        "answer": "E",
+        "explanation": "13.5x − 10x = 14 gives x = 4. 2021 registered = 400; 2022 registered = 270, so 130 did not appear. Average = (400 + 130)/2 = 265.",
+        "steps": [
+          "Let 2021 registered = 100x → appeared 90x, absent 10x.",
+          "2022 registered = 0.75 × 90x = 67.5x.",
+          "2023 absent = 0.2 × 67.5x = 13.5x.",
+          "3.5x = 14 → x = 4.",
+          "2021 registered = 400; 2022 registered = 270 → absent = 270 − 140 = 130.",
+          "(400 + 130) ÷ 2 = 265."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-caselet-di-07",
+        "exam": "SBI PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Mains 2025 (13 September 2025)",
+        "passage": "The information is about students registered for an exam in three years.\n2021: 90% of the registered students appeared.\n2022: The number registered equalled 75% of the number who appeared in 2021.\n2023: The number who did not appear equalled 20% of the number registered in 2022.",
+        "prompt": "720 students appeared in 2021. The number registered in 2023 was 20% less than in 2021, and the number who appeared in 2022 was half the number who appeared in 2023. How many students did not appear in 2022?",
+        "options": [
+          "280",
+          "274",
+          "291",
+          "267",
+          "254"
+        ],
+        "answer": "B",
+        "explanation": "90x = 720 gives x = 8. 2023: registered 640, absent 108, appeared 532. 2022: appeared 266 and registered 540, so 274 did not appear.",
+        "steps": [
+          "Let 2021 registered = 100x → appeared 90x, absent 10x.",
+          "2022 registered = 0.75 × 90x = 67.5x.",
+          "2023 absent = 0.2 × 67.5x = 13.5x.",
+          "90x = 720 → x = 8 → 2021 registered = 800.",
+          "2023 registered = 640; absent = 13.5 × 8 = 108 → appeared = 532.",
+          "2022 appeared = 266; registered = 67.5 × 8 = 540 → absent = 274."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "missing-di": [
+      {
+        "id": "pyq-missing-di-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "The table shows the number of cars manufactured, sold and left unsold by four companies (manufactured = sold + unsold). Some values are given as expressions in P, X and Z, and '—' means the value is not given.\nNote: (i) Cars unsold by D are one-third of the cars sold by D. (ii) The four companies together sold 3,552 cars.",
+        "prompt": "Company E manufactured (P/25)% more cars than C. E left 5Z/9 cars unsold. How many cars did E sell?",
+        "options": [
+          "X + 800",
+          "Z + 214",
+          "P − 140",
+          "2X + 720",
+          "Z + 230"
+        ],
+        "answer": "B",
+        "explanation": "P/25 = 42, so E made 900 × 1.42 = 1,278 cars. E's unsold cars = 5 × 684/9 = 380, so E sold 898 = Z + 214.",
+        "steps": [
+          "C: unsold = 900 − 648 = 252 = 3X → X = 84. B sold = (60/7) × 84 = 720.",
+          "Total sold: Z + 720 + 648 + (2Z + 132) = 3552 → 3Z = 2052 → Z = 684.",
+          "D sold = 2 × 684 + 132 = 1500, so D unsold = 500 = P/3 + 150 → P = 1050.",
+          "E made = 900 × (1 + 42/100) = 1278; unsold = 5 × 684 ÷ 9 = 380.",
+          "E sold = 1278 − 380 = 898 = 684 + 214 = Z + 214."
+        ],
+        "difficulty": "hard",
+        "figure": {
+          "type": "grid",
+          "title": "Cars made, sold and unsold",
+          "headers": [
+            "Company",
+            "Manufactured",
+            "Sold",
+            "Unsold"
+          ],
+          "rows": [
+            [
+              "A",
+              "P",
+              "Z",
+              "—"
+            ],
+            [
+              "B",
+              "P + 150",
+              "(60/7)X",
+              "—"
+            ],
+            [
+              "C",
+              "900",
+              "648",
+              "3X"
+            ],
+            [
+              "D",
+              "—",
+              "2Z + 132",
+              "P/3 + 150"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-missing-di-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "The table shows the number of cars manufactured, sold and left unsold by four companies (manufactured = sold + unsold). Some values are given as expressions in P, X and Z, and '—' means the value is not given.\nNote: (i) Cars unsold by D are one-third of the cars sold by D. (ii) The four companies together sold 3,552 cars.",
+        "prompt": "B sold (X/4 + 39) non-defective cars, and the rest of B's sold cars were defective. D sold twice as many defective cars as B. Which statement(s) is/are true?\nI. The difference between the non-defective cars sold by B and by D is 120.\nII. D sold more defective cars than A's unsold cars.\nIII. B sold fewer defective cars than C manufactured.",
+        "options": [
+          "Only I",
+          "Only III",
+          "Both I and III",
+          "Both I and II",
+          "All I, II and III"
+        ],
+        "answer": "E",
+        "explanation": "B: non-defective 60, defective 660. D: defective 1,320, non-defective 180. I: 180 − 60 = 120 ✔. II: 1,320 > 366 ✔. III: 660 < 900 ✔.",
+        "steps": [
+          "C: unsold = 900 − 648 = 252 = 3X → X = 84. B sold = (60/7) × 84 = 720.",
+          "Total sold: Z + 720 + 648 + (2Z + 132) = 3552 → 3Z = 2052 → Z = 684.",
+          "D sold = 2 × 684 + 132 = 1500, so D unsold = 500 = P/3 + 150 → P = 1050.",
+          "A: made 1050, sold 684, unsold 366. B: made 1200, sold 720, unsold 480. D: made 2000.",
+          "B non-defective = 84/4 + 39 = 60 → defective = 720 − 60 = 660.",
+          "D defective = 1320 → D non-defective = 1500 − 1320 = 180.",
+          "I: 180 − 60 = 120 ✔; II: 1320 > 366 ✔; III: 660 < 900 ✔."
+        ],
+        "difficulty": "hard",
+        "figure": {
+          "type": "grid",
+          "title": "Cars made, sold and unsold",
+          "headers": [
+            "Company",
+            "Manufactured",
+            "Sold",
+            "Unsold"
+          ],
+          "rows": [
+            [
+              "A",
+              "P",
+              "Z",
+              "—"
+            ],
+            [
+              "B",
+              "P + 150",
+              "(60/7)X",
+              "—"
+            ],
+            [
+              "C",
+              "900",
+              "648",
+              "3X"
+            ],
+            [
+              "D",
+              "—",
+              "2Z + 132",
+              "P/3 + 150"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-missing-di-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "The table shows the number of cars manufactured, sold and left unsold by four companies (manufactured = sold + unsold). Some values are given as expressions in P, X and Z, and '—' means the value is not given.\nNote: (i) Cars unsold by D are one-third of the cars sold by D. (ii) The four companies together sold 3,552 cars.",
+        "prompt": "Company F sold (7X + Z + 12)/2 cars and left 2P cars unsold. What is the difference between the cars manufactured by F and those manufactured by A and C together?",
+        "options": [
+          "5P/3",
+          "2(P − X)",
+          "(X + Z)/3",
+          "X + 146",
+          "P − 258"
+        ],
+        "answer": "E",
+        "explanation": "F sold (588 + 684 + 12)/2 = 642 and left 2,100 unsold, so F made 2,742. A + C made 1,950. The difference is 792 = 1050 − 258 = P − 258.",
+        "steps": [
+          "C: unsold = 900 − 648 = 252 = 3X → X = 84. B sold = (60/7) × 84 = 720.",
+          "Total sold: Z + 720 + 648 + (2Z + 132) = 3552 → 3Z = 2052 → Z = 684.",
+          "D sold = 2 × 684 + 132 = 1500, so D unsold = 500 = P/3 + 150 → P = 1050.",
+          "F sold = (588 + 684 + 12) ÷ 2 = 642; F unsold = 2 × 1050 = 2100 → F made 2742.",
+          "A + C made = 1050 + 900 = 1950 → difference = 792.",
+          "Check options: P − 258 = 792 ✔ (others: 1750, 1932, 256, 230)."
+        ],
+        "difficulty": "hard",
+        "figure": {
+          "type": "grid",
+          "title": "Cars made, sold and unsold",
+          "headers": [
+            "Company",
+            "Manufactured",
+            "Sold",
+            "Unsold"
+          ],
+          "rows": [
+            [
+              "A",
+              "P",
+              "Z",
+              "—"
+            ],
+            [
+              "B",
+              "P + 150",
+              "(60/7)X",
+              "—"
+            ],
+            [
+              "C",
+              "900",
+              "648",
+              "3X"
+            ],
+            [
+              "D",
+              "—",
+              "2Z + 132",
+              "P/3 + 150"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-missing-di-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "The table shows the number of cars manufactured, sold and left unsold by four companies (manufactured = sold + unsold). Some values are given as expressions in P, X and Z, and '—' means the value is not given.\nNote: (i) Cars unsold by D are one-third of the cars sold by D. (ii) The four companies together sold 3,552 cars.",
+        "prompt": "The average number of unsold cars of A, C and B is Y, and the average number of cars manufactured by C and D is 5Q. Which statement(s) is/are true?\nI. P − Z < Q\nII. Y + X > P\nIII. Y − Q = X − 8",
+        "options": [
+          "Only III",
+          "Only II",
+          "Both I and II",
+          "Both I and III",
+          "All I, II and III"
+        ],
+        "answer": "A",
+        "explanation": "Y = (366 + 252 + 480)/3 = 366 and 5Q = (900 + 2000)/2 = 1,450, so Q = 290. I: 366 < 290 is false. II: 450 > 1,050 is false. III: 366 − 290 = 76 = 84 − 8 ✔.",
+        "steps": [
+          "C: unsold = 900 − 648 = 252 = 3X → X = 84. B sold = (60/7) × 84 = 720.",
+          "Total sold: Z + 720 + 648 + (2Z + 132) = 3552 → 3Z = 2052 → Z = 684.",
+          "D sold = 2 × 684 + 132 = 1500, so D unsold = 500 = P/3 + 150 → P = 1050.",
+          "A: made 1050, sold 684, unsold 366. B: made 1200, sold 720, unsold 480. D: made 2000.",
+          "Y = 1098 ÷ 3 = 366; 5Q = 1450 → Q = 290.",
+          "I: P − Z = 366, not less than 290 ✘. II: Y + X = 450 < 1050 ✘. III: 76 = 76 ✔."
+        ],
+        "difficulty": "hard",
+        "figure": {
+          "type": "grid",
+          "title": "Cars made, sold and unsold",
+          "headers": [
+            "Company",
+            "Manufactured",
+            "Sold",
+            "Unsold"
+          ],
+          "rows": [
+            [
+              "A",
+              "P",
+              "Z",
+              "—"
+            ],
+            [
+              "B",
+              "P + 150",
+              "(60/7)X",
+              "—"
+            ],
+            [
+              "C",
+              "900",
+              "648",
+              "3X"
+            ],
+            [
+              "D",
+              "—",
+              "2Z + 132",
+              "P/3 + 150"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pyq-missing-di-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "passage": "The table shows the number of cars manufactured, sold and left unsold by four companies (manufactured = sold + unsold). Some values are given as expressions in P, X and Z, and '—' means the value is not given.\nNote: (i) Cars unsold by D are one-third of the cars sold by D. (ii) The four companies together sold 3,552 cars.",
+        "prompt": "The total number of cars left unsold by A and B together is what percent less than the number of cars sold by D?",
+        "options": [
+          "(2X − P/25)%",
+          "(P − 1.5Z)%",
+          "((P + X)/50)%",
+          "(X/2 + 1.6)%",
+          "None of these"
+        ],
+        "answer": "D",
+        "explanation": "A + B unsold = 366 + 480 = 846, and D sold 1,500. (1500 − 846)/1500 × 100 = 43.6%, which equals 84/2 + 1.6.",
+        "steps": [
+          "C: unsold = 900 − 648 = 252 = 3X → X = 84. B sold = (60/7) × 84 = 720.",
+          "Total sold: Z + 720 + 648 + (2Z + 132) = 3552 → 3Z = 2052 → Z = 684.",
+          "D sold = 2 × 684 + 132 = 1500, so D unsold = 500 = P/3 + 150 → P = 1050.",
+          "A: made 1050, sold 684, unsold 366. B: made 1200, sold 720, unsold 480. D: made 2000.",
+          "A + B unsold = 846; D sold = 1500.",
+          "(1500 − 846) ÷ 1500 × 100 = 43.6%.",
+          "X/2 + 1.6 = 42 + 1.6 = 43.6 ✔."
+        ],
+        "difficulty": "hard",
+        "figure": {
+          "type": "grid",
+          "title": "Cars made, sold and unsold",
+          "headers": [
+            "Company",
+            "Manufactured",
+            "Sold",
+            "Unsold"
+          ],
+          "rows": [
+            [
+              "A",
+              "P",
+              "Z",
+              "—"
+            ],
+            [
+              "B",
+              "P + 150",
+              "(60/7)X",
+              "—"
+            ],
+            [
+              "C",
+              "900",
+              "648",
+              "3X"
+            ],
+            [
+              "D",
+              "—",
+              "2Z + 132",
+              "P/3 + 150"
+            ]
+          ]
+        }
+      }
+    ],
+    "quantity-comparison": [
+      {
+        "id": "pyq-quantity-comparison-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025); option (e) was reported as 'I ≥ II = III', which is also true when all three are equal, so it was changed to 'I > II = III'",
+        "prompt": "Series: (K + 1), (2^S − 2), (P² − 19), 120(K + 1), C\nK = square root of the smallest two-digit perfect square.\nP = the second smallest two-digit prime number.\nS = the largest natural number for which 2^S < 40.\nQuantity I: 4 × (third term of the series)\nQuantity II: C/3\nQuantity III: K × S³ + 100\nWhich relation is correct?",
+        "options": [
+          "Quantity I > Quantity II > Quantity III",
+          "Quantity I < Quantity II = Quantity III",
+          "Quantity I = Quantity II = Quantity III",
+          "Quantity I ≤ Quantity II < Quantity III",
+          "Quantity I > Quantity II = Quantity III"
+        ],
+        "answer": "C",
+        "explanation": "K = 4, P = 13, S = 5, so the series is 5, 30, 150, 600, C with multipliers ×6, ×5, ×4, ×3, giving C = 1800. I = 600, II = 600, III = 4 × 125 + 100 = 600.",
+        "steps": [
+          "K = √16 = 4; P = 13; 2⁵ = 32 < 40 < 64 → S = 5.",
+          "Series: 5, 30, 150, 600 → ×6, ×5, ×4, ×3 → C = 1800.",
+          "I = 4 × 150 = 600; II = 1800 ÷ 3 = 600; III = 4 × 125 + 100 = 600 → all equal."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-quantity-comparison-02",
+        "exam": "IBPS RRB PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Mains 2024",
+        "prompt": "The ratio of A's age after four years to B's present age is 5 : 6. B is 12 years younger than C, and the average present age of A, B and C is 65 years.\nQuantity I: 440\nQuantity II: 6 times the sum of the present ages of B and C",
+        "options": [
+          "Quantity I > Quantity II",
+          "Quantity I < Quantity II",
+          "Quantity I ≥ Quantity II",
+          "Quantity I ≤ Quantity II",
+          "Quantity I = Quantity II or relation cannot be established"
+        ],
+        "answer": "B",
+        "explanation": "Let A + 4 = 5k and B = 6k. Then (5k − 4) + 6k + (6k + 12) = 195 gives k = 11, so B = 66 and C = 78. Quantity II = 6 × 144 = 864, which is more than 440.",
+        "steps": [
+          "A = 5k − 4, B = 6k, C = 6k + 12.",
+          "Sum = 17k + 8 = 3 × 65 = 195 → k = 11.",
+          "B = 66, C = 78 → Quantity II = 6 × 144 = 864 > 440."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-quantity-comparison-03",
+        "exam": "IBPS RRB PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Mains 2024; reported as 'radius of the cone is 50% of the cylinder's radius', which contradicts the reported answer; read as '50% more than', which matches it",
+        "prompt": "A cone and a cylinder have the same height. The curved surface area of the cylinder is 616 cm², and its height is twice its radius. The radius of the cone is 50% more than the radius of the cylinder. (Take π = 22/7.)\nQuantity I: Total surface area of the cylinder minus its curved surface area (in cm²)\nQuantity II: Curved surface area of the cone (in cm²)",
+        "options": [
+          "Quantity I > Quantity II",
+          "Quantity I < Quantity II",
+          "Quantity I ≥ Quantity II",
+          "Quantity I ≤ Quantity II",
+          "Quantity I = Quantity II or relation cannot be established"
+        ],
+        "answer": "B",
+        "explanation": "Cylinder: 2πr × 2r = 616 gives r = 7 and h = 14, so Quantity I = 2πr² = 308. Cone: radius 10.5, height 14, slant height 17.5, so Quantity II = 22/7 × 10.5 × 17.5 = 577.5.",
+        "steps": [
+          "4πr² = 616 → r² = 49 → r = 7, h = 14.",
+          "Quantity I = 2 × 22/7 × 49 = 308.",
+          "Cone: r = 10.5, h = 14 → l = √(110.25 + 196) = 17.5.",
+          "Quantity II = 22/7 × 10.5 × 17.5 = 577.5 → I < II."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-quantity-comparison-04",
+        "exam": "IBPS RRB PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Mains 2024",
+        "prompt": "Train A runs at 180 km/h and crosses a pole in 4 seconds. Running in the same direction as train B, train A crosses a man sitting in train B in 10 seconds (train B is the slower train).\nQuantity I: Speed of train B (in m/s)\nQuantity II: Speed of train A after it is reduced by 20 m/s (in m/s)",
+        "options": [
+          "Quantity I > Quantity II",
+          "Quantity I < Quantity II",
+          "Quantity I ≥ Quantity II",
+          "Quantity I ≤ Quantity II",
+          "Quantity I = Quantity II or relation cannot be established"
+        ],
+        "answer": "E",
+        "explanation": "Train A = 50 m/s and 200 m long. Crossing the man takes 10 s, so the relative speed is 20 m/s and B = 30 m/s. Quantity II = 50 − 20 = 30 m/s. They are equal.",
+        "steps": [
+          "180 km/h = 50 m/s → length = 50 × 4 = 200 m.",
+          "Relative speed = 200 ÷ 10 = 20 m/s → B = 50 − 20 = 30 m/s.",
+          "Quantity II = 50 − 20 = 30 → I = II."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-quantity-comparison-05",
+        "exam": "IBPS Clerk",
+        "year": 2022,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS Clerk Mains 2022",
+        "prompt": "Quantity I: A boy paints the ceiling of a room 12 m long and 15 m wide in 1.5 hours. The room is 10 m high. How many hours will he take to paint only the four walls?\nQuantity II: A boy paints the four walls of a room 6 m long, 8 m wide and 7.5 m high in 23 hours 20 minutes. How many hours will he take to paint only the ceiling?",
+        "options": [
+          "Quantity I > Quantity II",
+          "Quantity I < Quantity II",
+          "Quantity I ≥ Quantity II",
+          "Quantity I ≤ Quantity II",
+          "Quantity I = Quantity II or relation cannot be established"
+        ],
+        "answer": "B",
+        "explanation": "Room 1: 180 m² in 1.5 h is 120 m² per hour; the walls are 540 m², so 4.5 hours. Room 2: 210 m² in 70/3 hours is 9 m² per hour; the ceiling is 48 m², so 5⅓ hours. 4.5 < 5.33.",
+        "steps": [
+          "I: rate = 180 ÷ 1.5 = 120 m²/h; walls = 2 × (12 + 15) × 10 = 540 → 4.5 h.",
+          "II: walls = 2 × (6 + 8) × 7.5 = 210 m² in 70/3 h → 9 m²/h; ceiling = 48 → 5.33 h.",
+          "4.5 < 5.33 → I < II."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "data-sufficiency-quant": [
+      {
+        "id": "pyq-data-sufficiency-quant-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "prompt": "Which statement(s) is/are NOT needed to find Raj's age after 6 years?\n(i) Simran is eight years younger than Raj.\n(ii) Mohit is four years older than Mahi.\n(iii) Mahi is 10 years younger than Raj.\n(iv) The present ages of Simran and Mahi are in the ratio 5 : 4.",
+        "options": [
+          "Both (i) and (ii)",
+          "Only (ii)",
+          "Only (iii)",
+          "Both (iv) and (ii)",
+          "Only (i)"
+        ],
+        "answer": "B",
+        "explanation": "Using (i), (iii) and (iv): (R − 8) : (R − 10) = 5 : 4 gives R = 18, so Raj will be 24. Mohit's age (ii) is never needed.",
+        "steps": [
+          "Simran = R − 8, Mahi = R − 10.",
+          "4(R − 8) = 5(R − 10) → R = 18.",
+          "(ii) talks about Mohit, who is not linked to Raj → not needed."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-data-sufficiency-quant-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "prompt": "A man has two articles, A and B. Which statement(s) is/are needed to find the selling price of article B?\nA. By selling six of A and four of B he receives ₹240. With ₹240 he could buy either nine of A and four of B, or three of A and eight of B.\nB. The profit percent on A and on B is the same.\nC. The profit on one B is ₹6, and the profit percent on A is 25%. The selling price and cost price of B are ₹10 and ₹8 more than those of A, respectively.",
+        "options": [
+          "Either A and B together, or B and C together, are sufficient",
+          "Either A and B together, or C alone, is sufficient",
+          "Either A and C together, or B and C together, are sufficient",
+          "A, B and C together are sufficient",
+          "Either B alone, or A and C together, are sufficient"
+        ],
+        "answer": "B",
+        "explanation": "A gives cost prices 16 and 24; with B (equal profit %) the selling prices are 20 and 30. C alone gives A's cost 16, A's SP 20 and B's SP 30. So 'A and B together' or 'C alone' works.",
+        "steps": [
+          "A: 9a + 4b = 240 and 3a + 8b = 240 → a = 16, b = 24 (cost prices); also 6x + 4y = 240 (SPs).",
+          "A + B: x/16 = y/24 → x = 2y/3 → 4y + 4y = 240 → y = 30 ✔.",
+          "C alone: (x + 10) − (a + 8) = 6 → x − a = 4 = 25% of a → a = 16, x = 20 → y = 30 ✔.",
+          "A alone and B alone are not enough."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-data-sufficiency-quant-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "prompt": "The slant height of a cone is x cm. A square has side (x + 5) cm. What is the area of the square?\nI. The ratio of the cone's diameter to its height is 3 : 2.\nII. A cylinder with the same base and height as the cone has a volume of 4,500 cm³.\nIII. The cone's total surface area is 600 cm² and its curved surface area is 375 cm².",
+        "options": [
+          "II and III together are sufficient",
+          "III alone is sufficient",
+          "All three statements together are needed",
+          "I and II together are sufficient, but III alone is not",
+          "Either I and II together, or III alone, is sufficient"
+        ],
+        "answer": "E",
+        "explanation": "I + II: radius : height = 3 : 4, so the slant is 5 parts, and the cylinder's volume fixes the size. III alone: base area = 600 − 375 = 225 gives the radius, and the curved area then gives the slant height.",
+        "steps": [
+          "I + II: r = 3k, h = 4k, l = 5k; πr²h = 36πk³ = 4500 → k is fixed → x is fixed.",
+          "III: πr² = 225 → r is fixed; πrl = 375 → l = x is fixed.",
+          "I alone gives only a ratio and II alone has two unknowns → neither is enough alone. So either I + II together or III alone works."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-data-sufficiency-quant-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "prompt": "Containers A and B hold mixtures of milk and water. In A, milk : water = 3 : 5, and B is 75% milk. A holds 500x litres and B holds 400y litres. Which statement(s) is/are sufficient/needed to find the quantity in container A (in litres)?\nI. Together, A and B contain 195 litres of milk.\nII. A contains 85 litres more water than B.",
+        "options": [
+          "Either I alone or II alone",
+          "Only I",
+          "Only II",
+          "Both I and II together",
+          "Neither I nor II"
+        ],
+        "answer": "D",
+        "explanation": "I gives 187.5x + 300y = 195 and II gives 312.5x − 100y = 85. Each is one equation in two unknowns; together they give x = 0.4, so A holds 200 litres.",
+        "steps": [
+          "Milk in A = 3/8 × 500x = 187.5x; water = 312.5x. Milk in B = 300y; water = 100y.",
+          "I: 187.5x + 300y = 195. II: 312.5x − 100y = 85.",
+          "Solve together → x = 0.4, y = 0.4 → A = 200 L. One statement alone has two unknowns."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-data-sufficiency-quant-05",
+        "exam": "IBPS RRB PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Mains 2023",
+        "prompt": "A mixture contains milk and water in the ratio 16 : 9. How much water is in the mixture at first?\nI. If the water is doubled, milk and water differ by 8 litres.\nII. If 4 litres of milk are added and 2 litres of water are removed, the milk becomes twice the water.",
+        "options": [
+          "Only statement I",
+          "Only statement II",
+          "Both statements together",
+          "Either statement I alone or statement II alone",
+          "Neither statement"
+        ],
+        "answer": "D",
+        "explanation": "Let milk = 16k and water = 9k. I: 18k − 16k = 8 gives k = 4. II: 16k + 4 = 2(9k − 2) gives k = 4. Either statement alone gives 36 litres of water.",
+        "steps": [
+          "Milk = 16k, water = 9k.",
+          "I: 18k − 16k = 2k = 8 → k = 4 → water = 36 L.",
+          "II: 16k + 4 = 18k − 4 → k = 4 → water = 36 L.",
+          "Each alone is sufficient."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "arithmetic-word-problems": [
+      {
+        "id": "pyq-arithmetic-word-problems-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "prompt": "A shopkeeper has three types of apples. Type A: 50 in stock, 40 g each. Type B: 40 in stock, 60 g each. Type C: 60 in stock, 25 g each. He puts some apples of each type into a crate. The three counts are consecutive multiples of 5, and type C has the smallest count. The apples in the crate weigh 2,050 g in total. How many type B apples are in the crate?",
+        "options": [
+          "30",
+          "40",
+          "20",
+          "50",
+          "60"
+        ],
+        "answer": "C",
+        "explanation": "Let C = c, and A and B be c + 5 and c + 10 in some order. Only c = 10, A = 15, B = 20 gives 600 + 1200 + 250 = 2,050 g.",
+        "steps": [
+          "Try C = c and {A, B} = {c + 5, c + 10}.",
+          "c = 10, A = 15, B = 20: 15 × 40 + 20 × 60 + 10 × 25 = 600 + 1200 + 250 = 2050 ✔.",
+          "No other choice gives 2050 g → B = 20."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-arithmetic-word-problems-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2025 (12 October 2025)",
+        "prompt": "A shopkeeper sells two items, A and B. Their cost prices are in the ratio 3 : 4 and their selling prices are in the ratio 58 : 69. Discounts of 20% and 10% are given on A and B. If the profit on B is 3.5%, what is the profit percentage on A?",
+        "options": [
+          "16%",
+          "12%",
+          "15%",
+          "18%",
+          "10%"
+        ],
+        "answer": "A",
+        "explanation": "Take CP of A = 300 and of B = 400. SP of B = 414, so SP of A = 414 × 58/69 = 348. Profit on A = 48/300 = 16%. The discounts are not needed.",
+        "steps": [
+          "CP(A) = 300, CP(B) = 400.",
+          "SP(B) = 400 × 1.035 = 414 → SP(A) = 414 × 58 ÷ 69 = 348.",
+          "Profit % on A = (348 − 300) ÷ 300 × 100 = 16%."
+        ],
+        "shortcut": "Discounts only matter for marked price; ignore them here.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-arithmetic-word-problems-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "prompt": "A bus covers x km at p km/h in 4 hours. A boat whose speed in still water is p km/h goes x km downstream and x km back upstream in 9 hours in total; the speed of the stream is q km/h. The boat takes 1 hour more to go 30 km upstream than to go 20 km downstream. Find x.",
+        "options": [
+          "3p + 2q",
+          "2q + 90",
+          "5q + p",
+          "1.5p + 4q + 35",
+          "4q + 2p"
+        ],
+        "answer": "D",
+        "explanation": "x = 4p. 4p/(p + q) + 4p/(p − q) = 9 gives p = 3q. Then 30/(2q) − 20/(4q) = 1 gives q = 10, p = 30, x = 120 = 1.5(30) + 4(10) + 35.",
+        "steps": [
+          "x = 4p.",
+          "4p/(p+q) + 4p/(p−q) = 9 → 8p² = 9(p² − q²) → p = 3q.",
+          "30/(p−q) − 20/(p+q) = 1 → 15/q − 5/q = 1 → q = 10, p = 30.",
+          "x = 120; check: 45 + 40 + 35 = 120 ✔."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "pyq-arithmetic-word-problems-04",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "prompt": "The average temperature on Saturday, Tuesday and Wednesday is 45 degrees. The temperatures on Tuesday and Wednesday add up to 115 degrees, and those on Tuesday and Saturday add up to 80 degrees. Find the difference between the average temperature of Saturday and Tuesday and the average temperature of Wednesday and Saturday.",
+        "options": [
+          "2.5",
+          "5.5",
+          "6.5",
+          "11.5",
+          "12.5"
+        ],
+        "answer": "A",
+        "explanation": "Sat + Tue + Wed = 135, so Saturday = 20, Tuesday = 60 and Wednesday = 55. The averages are 40 and 37.5, a difference of 2.5.",
+        "steps": [
+          "Sum = 3 × 45 = 135 → Sat = 135 − 115 = 20.",
+          "Tue = 80 − 20 = 60; Wed = 115 − 60 = 55.",
+          "(20 + 60)/2 − (55 + 20)/2 = 40 − 37.5 = 2.5."
+        ],
+        "shortcut": "The difference is just (Tue − Wed)/2 = 5/2.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "pyq-arithmetic-word-problems-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Mains 2024 (30 November 2024, shift 1)",
+        "prompt": "A mixture of X litres has milk and water, with water making up 20%. These steps are done in order:\nI. b litres of water are added, and water becomes 25% of the mixture.\nII. b litres of the mixture are taken out.\nIII. 1.5b litres of milk are added.\nWhat is the final quantity of the mixture?",
+        "options": [
+          "16.5b",
+          "18.5b",
+          "17.5b",
+          "12.5b",
+          "15.5b"
+        ],
+        "answer": "A",
+        "explanation": "From step I, (0.2X + b)/(X + b) = 0.25 gives X = 15b. The mixture goes 15b → 16b → 15b → 16.5b.",
+        "steps": [
+          "0.2X + b = 0.25(X + b) → 0.75b = 0.05X → X = 15b.",
+          "After I: 16b. After II: 15b. After III: 15b + 1.5b = 16.5b."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-arithmetic-word-problems-06",
+        "exam": "IBPS RRB PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Mains 2023",
+        "prompt": "A boat takes 78 hours in all to go 180 km downstream and 120 km upstream. It takes 22.8 hours more to go 60 km upstream than to go 72 km downstream. How far does the boat go upstream in 4 hours?",
+        "options": [
+          "8 km",
+          "20 km",
+          "30 km",
+          "15 km",
+          "10 km"
+        ],
+        "answer": "A",
+        "explanation": "With a = 1/downstream speed and b = 1/upstream speed, 180a + 120b = 78 and 60b − 72a = 22.8 give a = 0.1 and b = 0.5. Upstream speed = 2 km/h, so 8 km in 4 hours.",
+        "steps": [
+          "180a + 120b = 78; 60b − 72a = 22.8 → double it: 120b − 144a = 45.6.",
+          "Subtract: 324a = 32.4 → a = 0.1 → downstream = 10 km/h.",
+          "120b = 78 − 18 = 60 → b = 0.5 → upstream = 2 km/h → 4 h = 8 km."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "pyq-arithmetic-word-problems-07",
+        "exam": "IBPS RRB PO",
+        "year": 2023,
+        "stage": "Mains",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Mains 2023",
+        "prompt": "Container A has 240 litres of milk and water in the ratio 8 : 7. 30 litres of the mixture are taken out and replaced with water; then 60 litres are taken out and replaced with water. A is then mixed with container B, which has 260 litres of milk and water in the ratio 8 : 5. How much milk is in the final mixture?",
+        "options": [
+          "212 litres",
+          "220 litres",
+          "230 litres",
+          "244 litres",
+          "210 litres"
+        ],
+        "answer": "D",
+        "explanation": "Milk in A starts at 128 L, becomes 128 × 210/240 = 112 L, then 112 × 180/240 = 84 L. B has 160 L of milk. Total = 244 L.",
+        "steps": [
+          "Milk in A = 8/15 × 240 = 128 L.",
+          "Remove 30 of 240 → 128 × 7/8 = 112 L; remove 60 of 240 → 112 × 3/4 = 84 L.",
+          "Milk in B = 8/13 × 260 = 160 L → total 244 L."
+        ],
+        "difficulty": "medium"
+      }
+    ]
+  }
+}

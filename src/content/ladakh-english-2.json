@@ -1,0 +1,1729 @@
+{
+  "subject": {
+    "slug": "lsb-english",
+    "name": "English Language",
+    "description": "Comprehension, grammar, vocabulary, idioms and sentence skills for Paper-I.",
+    "icon": "03",
+    "color": "mint",
+    "position": 24,
+    "track": "ladakh"
+  },
+  "topics": [
+    {
+      "slug": "lsb-synonyms-antonyms",
+      "title": "Synonyms & Antonyms",
+      "tagline": "Find the word that means the same — or the exact opposite — in seconds.",
+      "position": 6,
+      "estimated_minutes": 25,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "A synonym is a word with the same (or almost the same) meaning as another word. 'Big' and 'large' are synonyms. An antonym is a word with the opposite meaning. 'Big' and 'small' are antonyms.",
+          "In the Ladakh SSB Paper-I, you get a word in capital letters (or underlined in a sentence) and four options. You must pick the word closest in meaning (synonym) or most opposite in meaning (antonym). Read the instruction carefully — the same options often contain both a synonym and an antonym as traps.",
+          "Expect about 2 questions from this topic in Paper-I. They take 10–20 seconds each if you know the word, so they are quick marks. The words come from the usual SSC CGL word list — words like abundant, candid, frugal, ephemeral and loquacious.",
+          "You cannot learn every word in one day, but you can learn 10 words a day with a sentence for each. In one month that is 300 words — enough to answer most of these questions."
+        ],
+        "real_life": "Think of a shopkeeper in Leh who says the apples are 'plentiful' this year. Another says they are 'abundant'. Both mean the same thing — lots of apples. If a third says apples are 'scarce', he means the opposite — very few apples. Synonyms are two ways of saying the same thing; antonyms are two sides of a coin.",
+        "key_concepts": [
+          {
+            "title": "Synonym = same meaning",
+            "body": "Pick the option that could replace the given word in a sentence without changing the meaning.",
+            "example": "RAPID → swift. 'A rapid river' = 'a swift river'."
+          },
+          {
+            "title": "Antonym = opposite meaning",
+            "body": "Pick the option that turns the meaning of a sentence upside down when you swap it in.",
+            "example": "EXPAND → contract. 'Metals expand on heating' vs 'Metals contract on cooling'."
+          },
+          {
+            "title": "Traps are planned",
+            "body": "In a synonym question, the examiner usually puts an antonym among the options, and the other way round. Always check which one is asked.",
+            "example": "Antonym of FRUGAL: options include 'thrifty' (a synonym — trap) and 'extravagant' (the antonym — answer)."
+          },
+          {
+            "title": "Roots and prefixes help",
+            "body": "Many hard words are built from Latin or Greek parts. 'Bene' = good, 'mal' = bad, 'loqu' = speak, 'chron' = time. Knowing parts lets you guess a new word.",
+            "example": "BENEVOLENT: bene (good) + vol (wish) = wishing good → kind."
+          },
+          {
+            "title": "Positive or negative feel",
+            "body": "Even if you do not know the exact meaning, you may sense whether a word is positive (good) or negative (bad). For a synonym, keep options with the same feel; for an antonym, keep options with the opposite feel.",
+            "example": "ACRIMONIOUS sounds harsh (negative) → its antonym should be positive, like 'cordial'."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Make a sentence",
+            "trick": "Put the given word in a short sentence, then try each option in its place.",
+            "example": "'He was candid about his mistakes.' → 'He was frank about his mistakes' fits; 'secretive' does not."
+          },
+          {
+            "title": "Cut the opposite first",
+            "trick": "In a synonym question, strike out options that mean the opposite; in an antonym question, strike out options that mean the same.",
+            "example": "Antonym of LOQUACIOUS: cut 'talkative', 'garrulous', 'verbose' (all mean the same) → 'taciturn' is left."
+          },
+          {
+            "title": "Prefix flips",
+            "trick": "Prefixes like un-, in-, im-, dis-, non- often make antonyms. But check that such an option is in the list before relying on it.",
+            "example": "Antonym of LEGIBLE → illegible; of HONEST → dishonest."
+          },
+          {
+            "title": "Word families",
+            "trick": "Learn words in groups with the same meaning. One group can answer many questions.",
+            "example": "Talkative group: loquacious, garrulous, verbose. Quiet group: taciturn, reticent, reserved."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Direct synonym / antonym",
+            "how_to_spot": "'Select the most appropriate synonym/antonym of the given word.' A single word in capitals.",
+            "approach": "1) Note whether synonym or antonym is asked. 2) Make a sentence with the word. 3) Cut the trap options. 4) Pick the best fit."
+          },
+          {
+            "name": "Word in a sentence",
+            "how_to_spot": "A full sentence is given with one word underlined or in capitals.",
+            "approach": "Use the sentence as your clue. The meaning must fit that sentence, so test each option in it."
+          }
+        ],
+        "common_mistakes": [
+          "Answering the synonym when the question asked for the antonym (or the other way round).",
+          "Choosing a word that is only related to the given word, not the same in meaning (e.g. 'clever' for 'diligent').",
+          "Confusing look-alike words: 'eminent' (famous) vs 'imminent' (about to happen).",
+          "Spending a minute on a word you do not know — guess smartly or move on."
+        ],
+        "speed_tips": [
+          "Read the instruction word (synonym/antonym) first and circle it mentally.",
+          "If you know the word, answer in under 10 seconds and move on.",
+          "Use elimination: even cutting two options gives you a 50–50 chance."
+        ],
+        "remember": [
+          "Synonym = same; antonym = opposite.",
+          "The examiner puts the opposite as a trap in the options.",
+          "Make a sentence — it is the fastest test.",
+          "Learn words in groups: talkative (loquacious, garrulous, verbose) vs quiet (taciturn, reticent).",
+          "About 2 Paper-I questions come from this topic."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Select the synonym of METICULOUS.",
+          "steps": [
+            "Sentence: 'She is meticulous; she checks every detail twice.'",
+            "Checking every detail = very careful.",
+            "'Careless' is the opposite — a trap."
+          ],
+          "answer": "Very careful",
+          "options": [
+            "Careless",
+            "Very careful",
+            "Quick",
+            "Lazy"
+          ],
+          "correct": "B",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Select the antonym of TRANSPARENT.",
+          "steps": [
+            "Transparent = see-through, like clean glass.",
+            "Clear, visible and obvious are close to 'transparent' — cut them.",
+            "Opaque = cannot be seen through, like a wall → the opposite."
+          ],
+          "answer": "Opaque",
+          "options": [
+            "Clear",
+            "Opaque",
+            "Visible",
+            "Obvious"
+          ],
+          "correct": "B",
+          "shortcut": "In antonym questions, cut the synonyms first.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Select the synonym of the word in capitals: The joy of a rainbow is EPHEMERAL.",
+          "steps": [
+            "A rainbow appears and then fades in a few minutes.",
+            "So 'ephemeral' = lasting a very short time.",
+            "'Eternal' is the opposite; 'colourful' is only related to rainbows, not the meaning of the word."
+          ],
+          "answer": "Short-lived",
+          "options": [
+            "Eternal",
+            "Short-lived",
+            "Colourful",
+            "Ancient"
+          ],
+          "correct": "B",
+          "shortcut": "Use the sentence as a clue to the meaning.",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-synonyms-antonyms-01",
+          "prompt": "Select the most appropriate SYNONYM of the given word.\nABUNDANT",
+          "options": [
+            "Plentiful",
+            "Scarce",
+            "Tiny",
+            "Empty"
+          ],
+          "answer": "A",
+          "explanation": "Abundant means existing in large quantities — plentiful. 'Scarce' and 'empty' are opposites.",
+          "steps": [
+            "Sentence: 'Ladakh gets abundant sunshine.' = a lot of sunshine.",
+            "A lot = plentiful.",
+            "Scarce means very little — the opposite, a trap."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-02",
+          "prompt": "Select the most appropriate ANTONYM of the given word.\nANCIENT",
+          "options": [
+            "Old",
+            "Antique",
+            "Modern",
+            "Aged"
+          ],
+          "answer": "C",
+          "explanation": "Ancient means very old; its opposite is modern (belonging to the present time).",
+          "steps": [
+            "Ancient = very old, like old monasteries.",
+            "Old, antique and aged all mean nearly the same — cut them.",
+            "Modern = new, of today → the opposite."
+          ],
+          "shortcut": "Three options mean the same thing; the odd one out is the antonym.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-03",
+          "prompt": "Select the most appropriate SYNONYM of the given word.\nBRAVE",
+          "options": [
+            "Timid",
+            "Courageous",
+            "Lazy",
+            "Polite"
+          ],
+          "answer": "B",
+          "explanation": "Brave means ready to face danger — courageous. 'Timid' (shy, easily frightened) is the opposite.",
+          "steps": [
+            "Sentence: 'The brave soldier guarded the border.'",
+            "Courageous fits the same sentence with the same meaning.",
+            "Timid is the opposite; lazy and polite are unrelated."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-04",
+          "prompt": "Select the most appropriate ANTONYM of the given word.\nEXPAND",
+          "options": [
+            "Enlarge",
+            "Extend",
+            "Increase",
+            "Contract"
+          ],
+          "answer": "D",
+          "explanation": "Expand means to become bigger; contract means to become smaller — the opposite.",
+          "steps": [
+            "Expand = grow larger (metals expand when heated).",
+            "Enlarge, extend, increase all mean grow — cut them.",
+            "Contract = shrink → the antonym."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-05",
+          "prompt": "Select the most appropriate SYNONYM of the given word.\nRAPID",
+          "options": [
+            "Slow",
+            "Swift",
+            "Steady",
+            "Calm"
+          ],
+          "answer": "B",
+          "explanation": "Rapid means very fast — swift.",
+          "steps": [
+            "Sentence: 'The Indus flows rapidly in summer.' = flows fast.",
+            "Swift = fast.",
+            "Slow is the opposite; steady and calm do not mean fast."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-06",
+          "prompt": "Select the most appropriate SYNONYM of the given word.\nCANDID",
+          "options": [
+            "Frank",
+            "Secretive",
+            "Cruel",
+            "Timid"
+          ],
+          "answer": "A",
+          "explanation": "Candid means honest and open in what one says — frank.",
+          "steps": [
+            "Sentence: 'He gave a candid answer about his mistakes.' = an open, honest answer.",
+            "Frank = open and honest.",
+            "Secretive is the opposite."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-07",
+          "prompt": "Select the most appropriate ANTONYM of the given word.\nFRUGAL",
+          "options": [
+            "Thrifty",
+            "Economical",
+            "Careful",
+            "Extravagant"
+          ],
+          "answer": "D",
+          "explanation": "Frugal means careful with money, spending little. Extravagant means spending too much — the opposite.",
+          "steps": [
+            "Frugal = spends little, saves money.",
+            "Thrifty and economical are synonyms — traps; careful is close too.",
+            "Extravagant = wasteful spender → the antonym."
+          ],
+          "shortcut": "Thrifty/economical/frugal are one family; extravagant/lavish/wasteful are the opposite family.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-08",
+          "prompt": "Select the most appropriate SYNONYM of the given word.\nDILIGENT",
+          "options": [
+            "Idle",
+            "Careless",
+            "Hard-working",
+            "Clever"
+          ],
+          "answer": "C",
+          "explanation": "Diligent means showing steady care and effort in work — hard-working.",
+          "steps": [
+            "Sentence: 'A diligent student revises every day.'",
+            "Revising every day = hard-working.",
+            "Clever is a trap: a clever person need not work hard. Idle and careless are opposites."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-09",
+          "prompt": "Select the most appropriate ANTONYM of the given word.\nOBSCURE",
+          "options": [
+            "Vague",
+            "Hidden",
+            "Dim",
+            "Clear"
+          ],
+          "answer": "D",
+          "explanation": "Obscure means not clear or hard to understand. Its opposite among the options is 'clear'.",
+          "steps": [
+            "Obscure = unclear, hidden from view or understanding.",
+            "Vague, hidden and dim all carry the same idea — cut them.",
+            "Clear = easy to see or understand → the antonym."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-10",
+          "prompt": "Select the most appropriate SYNONYM of the given word.\nBENEVOLENT",
+          "options": [
+            "Kind",
+            "Cruel",
+            "Selfish",
+            "Greedy"
+          ],
+          "answer": "A",
+          "explanation": "Benevolent means well-meaning and kind. 'Bene' = good, 'vol' = wish.",
+          "steps": [
+            "Break the word: bene (good) + vol (wish) = wishing good to others.",
+            "Wishing good to others = kind.",
+            "Cruel, selfish and greedy are all negative words — wrong feel."
+          ],
+          "shortcut": "Bene = good (benefit, benefactor). A positive word needs a positive synonym.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-11",
+          "prompt": "Select the most appropriate SYNONYM of the given word.\nEPHEMERAL",
+          "options": [
+            "Eternal",
+            "Permanent",
+            "Short-lived",
+            "Ancient"
+          ],
+          "answer": "C",
+          "explanation": "Ephemeral means lasting for a very short time — short-lived.",
+          "steps": [
+            "Sentence: 'Fame on social media is often ephemeral.' = it fades quickly.",
+            "Fades quickly = short-lived.",
+            "Eternal and permanent are opposites; ancient means old, not short."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-12",
+          "prompt": "Select the most appropriate ANTONYM of the given word.\nLOQUACIOUS",
+          "options": [
+            "Talkative",
+            "Taciturn",
+            "Garrulous",
+            "Verbose"
+          ],
+          "answer": "B",
+          "explanation": "Loquacious means talking a lot. Taciturn means saying very little — the opposite.",
+          "steps": [
+            "Loqu = speak (as in eloquent). Loquacious = talks a lot.",
+            "Talkative, garrulous and verbose all mean the same — cut them.",
+            "Taciturn = quiet, reserved in speech → the antonym."
+          ],
+          "shortcut": "Three options from the 'talkative' family → the fourth is the answer.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-13",
+          "prompt": "Select the most appropriate SYNONYM of the given word.\nCAJOLE",
+          "options": [
+            "Threaten",
+            "Coax",
+            "Ignore",
+            "Scold"
+          ],
+          "answer": "B",
+          "explanation": "Cajole means to persuade someone gently with flattery or sweet talk — coax.",
+          "steps": [
+            "Sentence: 'She cajoled her brother into helping her with sweet words.'",
+            "Persuading with sweet words = coax.",
+            "Threaten and scold are harsh ways — the opposite style; ignore is unrelated."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-14",
+          "prompt": "Select the most appropriate ANTONYM of the given word.\nACRIMONIOUS",
+          "options": [
+            "Bitter",
+            "Hostile",
+            "Rancorous",
+            "Cordial"
+          ],
+          "answer": "D",
+          "explanation": "Acrimonious means angry and bitter. Cordial means warm and friendly — the opposite.",
+          "steps": [
+            "Acrimonious = bitter, full of anger (an acrimonious debate).",
+            "Bitter, hostile and rancorous all have the same angry feel — cut them.",
+            "Cordial = friendly → the antonym."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-synonyms-antonyms-15",
+          "prompt": "Select the most appropriate SYNONYM of the word in capitals.\nThe officer's record was IMPECCABLE; no one could find a single fault in it.",
+          "options": [
+            "Flawless",
+            "Faulty",
+            "Ordinary",
+            "Doubtful"
+          ],
+          "answer": "A",
+          "explanation": "Impeccable means without any fault — flawless. The sentence itself says 'no one could find a single fault'.",
+          "steps": [
+            "Use the sentence clue: 'no one could find a single fault'.",
+            "Without fault = flawless.",
+            "Faulty is the opposite; ordinary and doubtful do not fit the clue."
+          ],
+          "shortcut": "Im- (not) + pecc (sin, fault) = without fault.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-idioms-phrases",
+      "title": "Idioms & Phrases",
+      "tagline": "Learn what common sayings really mean — not what the words say.",
+      "position": 7,
+      "estimated_minutes": 25,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "An idiom is a group of words whose meaning is different from the meanings of the single words. 'A piece of cake' does not mean cake at all — it means something very easy.",
+          "A phrasal verb is a verb plus a small word like up, off, after or out, which together give a new meaning. 'Call off' means cancel; 'put up with' means tolerate; 'take after' means resemble.",
+          "In the Ladakh SSB Paper-I, you get an idiom or phrasal verb (alone or inside a sentence) and must choose its meaning from four options. Sometimes you must choose the right idiom to fill a blank. Expect about 2 questions from this topic.",
+          "The same few hundred idioms repeat again and again in SSC-style papers. Learn them with a short story or picture in your mind, and you will recognise them instantly."
+        ],
+        "real_life": "If your friend in Kargil says, 'Today's test was a piece of cake', you do not look for cake — you understand the test was easy. Idioms are like local nicknames: you know what they mean only because you have heard them used.",
+        "key_concepts": [
+          {
+            "title": "The literal meaning is a trap",
+            "body": "Options often include the word-by-word meaning. The idiom almost never means that.",
+            "example": "'To burn the midnight oil' — trap: 'to light a lamp'. Real meaning: to study or work late into the night."
+          },
+          {
+            "title": "Phrasal verbs change with the small word",
+            "body": "The same verb gives different meanings with different particles. Learn them as separate words.",
+            "example": "Look after = take care of; look into = investigate; look up to = respect; take after = resemble."
+          },
+          {
+            "title": "Use the sentence",
+            "body": "When the idiom is inside a sentence, the rest of the sentence tells you the mood — good or bad, fast or slow, secret or open.",
+            "example": "'The plan leaked when Raju let the cat out of the bag.' Leaked → a secret was revealed."
+          },
+          {
+            "title": "Story idioms",
+            "body": "Some idioms come from old stories. Knowing the story makes the meaning easy.",
+            "example": "'Achilles' heel' — the Greek hero Achilles could be hurt only at his heel → a weak point."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Kill the literal option",
+            "trick": "Cross out any option that simply repeats the words of the idiom literally.",
+            "example": "'Bell the cat': cut 'to put a bell on a cat' type options first."
+          },
+          {
+            "title": "Picture it",
+            "trick": "Make a quick mental picture of the idiom and ask what that situation feels like.",
+            "example": "'Beat around the bush' — hitting the bushes around a bird instead of the bird → avoiding the main point."
+          },
+          {
+            "title": "Group by theme",
+            "trick": "Learn idioms in themes: secrets, effort, rarity, ease, failure. One theme gives many answers.",
+            "example": "Effort: burn the midnight oil, leave no stone unturned. Ease: a piece of cake, child's play."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Meaning of the idiom",
+            "how_to_spot": "'Select the most appropriate meaning of the given idiom.' The idiom is given alone or in a sentence.",
+            "approach": "Cut the literal options, use the sentence mood, then pick the standard meaning."
+          },
+          {
+            "name": "Meaning of a phrasal verb",
+            "how_to_spot": "A sentence with a verb + particle in capitals, e.g. 'The match was CALLED OFF'.",
+            "approach": "Recall the fixed meaning of that exact pair; do not guess from the verb alone."
+          },
+          {
+            "name": "Fill in the idiom",
+            "how_to_spot": "A sentence with a blank inside a well-known idiom.",
+            "approach": "Only one word completes the fixed idiom. Recall the full idiom as you have heard it."
+          }
+        ],
+        "common_mistakes": [
+          "Choosing the literal meaning of the words.",
+          "Mixing up close phrasal verbs: 'look after' (care for) and 'take after' (resemble).",
+          "Thinking 'call off' means postpone — it means cancel.",
+          "Changing a fixed idiom: it is 'turn over a new leaf', not 'a new page'."
+        ],
+        "speed_tips": [
+          "If you know the idiom, answer in 5–10 seconds.",
+          "If not, cut literal options and pick the one that matches the sentence mood.",
+          "Revise 10 idioms a day with one example sentence each."
+        ],
+        "remember": [
+          "Idiom meaning is never the word-by-word meaning.",
+          "Call off = cancel; put up with = tolerate; take after = resemble; look after = take care of.",
+          "Turn a deaf ear = ignore; let the cat out of the bag = reveal a secret.",
+          "White elephant = costly possession that is more trouble than it is worth.",
+          "About 2 Paper-I questions come from this topic."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Select the meaning of the idiom 'Once in a blue moon'.",
+          "steps": [
+            "A 'blue moon' is a rare event.",
+            "So something that happens once in a blue moon happens very rarely.",
+            "'Every night' and 'at midnight' are literal traps about the moon."
+          ],
+          "answer": "Very rarely",
+          "options": [
+            "Every night",
+            "Very rarely",
+            "Very often",
+            "At midnight"
+          ],
+          "correct": "B",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Select the meaning of the underlined phrasal verb: The match was CALLED OFF because of heavy snowfall.",
+          "steps": [
+            "'Call off' is a fixed phrasal verb.",
+            "It means to cancel — the event will not happen.",
+            "Postponed (put off to a later date) is the common trap; that is 'put off', not 'call off'."
+          ],
+          "answer": "Cancelled",
+          "options": [
+            "Postponed",
+            "Cancelled",
+            "Started",
+            "Shifted"
+          ],
+          "correct": "B",
+          "shortcut": "Call off = cancel; put off = postpone.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Select the meaning of the idiom 'To be in the doldrums'.",
+          "steps": [
+            "The doldrums are calm sea areas where sailing ships got stuck without wind.",
+            "Stuck and not moving = dull, inactive, low in spirit.",
+            "'Playing drums' is the literal trap."
+          ],
+          "answer": "In low spirits or inactive",
+          "options": [
+            "Very excited",
+            "In low spirits or inactive",
+            "Very busy",
+            "Playing drums"
+          ],
+          "correct": "B",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-idioms-phrases-01",
+          "prompt": "Select the most appropriate meaning of the given idiom.\nA piece of cake",
+          "options": [
+            "A sweet reward",
+            "Something very easy",
+            "A small share",
+            "A costly item"
+          ],
+          "answer": "B",
+          "explanation": "'A piece of cake' means something that is very easy to do.",
+          "steps": [
+            "Eating a piece of cake needs no effort.",
+            "So the idiom means a very easy task.",
+            "'Sweet reward' and 'small share' are literal traps."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-idioms-phrases-02",
+          "prompt": "Select the most appropriate meaning of the given idiom.\nOnce in a blue moon",
+          "options": [
+            "Every night",
+            "Very often",
+            "At midnight",
+            "Very rarely"
+          ],
+          "answer": "D",
+          "explanation": "'Once in a blue moon' means very rarely.",
+          "steps": [
+            "A 'blue moon' is a rare event.",
+            "Something happening once in a blue moon happens very rarely.",
+            "'Very often' is the opposite; 'every night' and 'at midnight' are literal traps."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-idioms-phrases-03",
+          "prompt": "Select the most appropriate meaning of the given idiom.\nTo break the ice",
+          "options": [
+            "To start a conversation in an awkward situation",
+            "To break a promise",
+            "To start a quarrel",
+            "To cool a hot drink"
+          ],
+          "answer": "A",
+          "explanation": "'To break the ice' means to say or do something that makes people feel relaxed and starts a conversation, especially when they meet for the first time.",
+          "steps": [
+            "Ice = coldness, stiffness between strangers.",
+            "Breaking it = ending the awkward silence by starting to talk.",
+            "'Start a quarrel' is wrong — breaking the ice is friendly."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-idioms-phrases-04",
+          "prompt": "Select the most appropriate meaning of the given idiom.\nTo burn the midnight oil",
+          "options": [
+            "To waste money",
+            "To light a lamp at a festival",
+            "To work or study late into the night",
+            "To start a fire"
+          ],
+          "answer": "C",
+          "explanation": "'To burn the midnight oil' means to work or study late at night. In old times people burnt oil lamps to study at night.",
+          "steps": [
+            "Picture a student reading by an oil lamp at midnight.",
+            "That means working or studying late.",
+            "'Light a lamp' and 'start a fire' are literal traps."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-idioms-phrases-05",
+          "prompt": "Select the most appropriate meaning of the given idiom.\nTo beat around the bush",
+          "options": [
+            "To search a forest",
+            "To punish someone",
+            "To avoid coming to the main point",
+            "To speak frankly"
+          ],
+          "answer": "C",
+          "explanation": "'To beat around the bush' means to avoid talking directly about the main point.",
+          "steps": [
+            "Hunters beat the bushes around a bird instead of going straight for it.",
+            "So it means going round and round without reaching the point.",
+            "'Speak frankly' is the opposite."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-idioms-phrases-06",
+          "prompt": "Select the most appropriate meaning of the given idiom.\nTo turn a deaf ear",
+          "options": [
+            "To listen carefully",
+            "To refuse to listen",
+            "To lose hearing",
+            "To speak softly"
+          ],
+          "answer": "B",
+          "explanation": "'To turn a deaf ear (to something)' means to ignore it or refuse to listen.",
+          "steps": [
+            "Turning a deaf ear = acting as if you cannot hear.",
+            "So you are ignoring the request or advice.",
+            "'Lose hearing' is the literal trap; 'listen carefully' is the opposite."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-idioms-phrases-07",
+          "prompt": "Select the most appropriate meaning of the given idiom.\nTo let the cat out of the bag",
+          "options": [
+            "To reveal a secret",
+            "To set an animal free",
+            "To keep a secret",
+            "To start a fight"
+          ],
+          "answer": "A",
+          "explanation": "'To let the cat out of the bag' means to reveal a secret, often by mistake.",
+          "steps": [
+            "The cat was hidden in the bag — like a secret.",
+            "Letting it out = the secret comes out.",
+            "'Set an animal free' is the literal trap; 'keep a secret' is the opposite."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-idioms-phrases-08",
+          "prompt": "Select the most appropriate meaning of the phrasal verb in capitals.\nThe annual sports meet was CALLED OFF because of heavy snowfall.",
+          "options": [
+            "Postponed",
+            "Started",
+            "Announced",
+            "Cancelled"
+          ],
+          "answer": "D",
+          "explanation": "'Call off' means to cancel an event so that it does not take place. 'Postpone' is 'put off'.",
+          "steps": [
+            "Call off = cancel.",
+            "Postponed means moved to a later date — that is 'put off', a common trap.",
+            "So the answer is 'cancelled'."
+          ],
+          "shortcut": "Call off = cancel; put off = postpone.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-idioms-phrases-09",
+          "prompt": "Select the most appropriate meaning of the given idiom.\nTo bell the cat",
+          "options": [
+            "To take on a risky task for the good of others",
+            "To make a loud noise",
+            "To catch a thief",
+            "To keep a pet"
+          ],
+          "answer": "A",
+          "explanation": "'To bell the cat' means to take on a dangerous task for the benefit of the group. It comes from the fable of the mice who wanted a bell on the cat but none dared to tie it.",
+          "steps": [
+            "Recall the fable: the mice agreed the cat should wear a bell, but who would tie it?",
+            "Tying it was risky, but it would save everyone.",
+            "So it means doing a risky job for the good of others."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-idioms-phrases-10",
+          "prompt": "Select the most appropriate meaning of the phrasal verb in capitals.\nTsering TAKES AFTER his mother; both have the same smile.",
+          "options": [
+            "Looks after",
+            "Runs after",
+            "Argues with",
+            "Resembles"
+          ],
+          "answer": "D",
+          "explanation": "'Take after' means to look or behave like an older relative — to resemble.",
+          "steps": [
+            "The sentence clue: 'both have the same smile'.",
+            "Having the same smile = resembling.",
+            "'Looks after' means takes care of — a different phrasal verb and a trap."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-idioms-phrases-11",
+          "prompt": "Select the most appropriate meaning of the given idiom.\nA white elephant",
+          "options": [
+            "A rare and lucky animal",
+            "A costly possession that is more trouble than it is worth",
+            "A very valuable gift",
+            "A calm and peaceful person"
+          ],
+          "answer": "B",
+          "explanation": "A 'white elephant' is something that costs a lot to own or maintain but gives little use or benefit.",
+          "steps": [
+            "Story: a white elephant was costly to feed and keep but could not be put to work.",
+            "So it means a costly possession that is a burden.",
+            "'Very valuable gift' is a trap — the point is that it is useless for its cost."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-idioms-phrases-12",
+          "prompt": "Fill in the blank with the word that completes the idiom.\nAfter failing twice, Dorjay decided to turn over a new ______ and study regularly.",
+          "options": [
+            "page",
+            "book",
+            "leaf",
+            "chapter"
+          ],
+          "answer": "C",
+          "explanation": "The fixed idiom is 'to turn over a new leaf', meaning to change one's behaviour for the better.",
+          "steps": [
+            "Idioms are fixed — you cannot replace their words.",
+            "The idiom is 'turn over a new leaf' = make a fresh, better start.",
+            "'Page' and 'chapter' sound sensible but are not part of the idiom."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-idioms-phrases-13",
+          "prompt": "Select the most appropriate meaning of the given idiom.\nTo hit the nail on the head",
+          "options": [
+            "To say or do exactly the right thing",
+            "To hurt oneself by mistake",
+            "To work very hard",
+            "To make a wild guess"
+          ],
+          "answer": "A",
+          "explanation": "'To hit the nail on the head' means to describe exactly what is causing a situation or problem — to be exactly right.",
+          "steps": [
+            "A carpenter who hits the nail exactly on its head does the job perfectly.",
+            "So the idiom means being exactly right.",
+            "'Wild guess' is the opposite; 'hurt oneself' is the literal trap."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-idioms-phrases-14",
+          "prompt": "Select the most appropriate meaning of the phrasal verb in capitals.\nThe teacher could not PUT UP WITH the students' rude behaviour any longer.",
+          "options": [
+            "Report",
+            "Notice",
+            "Tolerate",
+            "Correct"
+          ],
+          "answer": "C",
+          "explanation": "'Put up with' means to tolerate or bear something unpleasant.",
+          "steps": [
+            "'Could not ... any longer' shows the teacher's patience ran out.",
+            "Patience running out = could not tolerate.",
+            "So 'put up with' = tolerate."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-idioms-phrases-15",
+          "prompt": "Select the most appropriate meaning of the given idiom.\nAchilles' heel",
+          "options": [
+            "A strong defence",
+            "A painful injury",
+            "A great victory",
+            "A weak point"
+          ],
+          "answer": "D",
+          "explanation": "'Achilles' heel' means a weak point in someone or something that is otherwise strong.",
+          "steps": [
+            "Greek story: Achilles could be wounded only at his heel.",
+            "So his heel was his only weak point.",
+            "'Painful injury' is a literal trap; 'strong defence' is the opposite."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-one-word-substitution",
+      "title": "One-Word Substitution & Spelling",
+      "tagline": "Replace a long phrase with one exact word, and spot the correctly spelt word.",
+      "position": 8,
+      "estimated_minutes": 25,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "One-word substitution means replacing a group of words with a single word. 'A person who cannot read or write' = illiterate. 'A place where birds are kept' = aviary.",
+          "In the Ladakh SSB Paper-I, you get a phrase and four words; you choose the one word that means the whole phrase. SSC-style papers also ask spelling questions in this area: 'Select the correctly spelt word' or 'Select the incorrectly spelt word'.",
+          "Expect about 2 questions from this topic. Like vocabulary, these are memory questions — if you know the word you answer in seconds.",
+          "The options are usually look-alike words from the same family (aviary / apiary, omnipotent / omniscient), so the exact meaning matters. Learning word roots helps a lot."
+        ],
+        "real_life": "On a road sign you read 'No entry' instead of 'Vehicles are not allowed to go into this road'. One short word or phrase does the work of a long sentence. One-word substitutes are the 'road signs' of English.",
+        "key_concepts": [
+          {
+            "title": "Roots unlock word families",
+            "body": "Learn the root and you can guess many words: omni = all, cide = killing, phobia = fear, cracy = rule, logy = study.",
+            "example": "Omnipotent = all-powerful; omniscient = all-knowing; omnipresent = present everywhere."
+          },
+          {
+            "title": "Look-alike options",
+            "body": "Examiners put similar words together. Check every letter and the exact meaning.",
+            "example": "Aviary (birds) vs apiary (bees). Illegible (cannot be read) vs ineligible (not qualified)."
+          },
+          {
+            "title": "-cide words (killing)",
+            "body": "Patricide = killing one's father; matricide = mother; fratricide = brother; homicide = killing a human; suicide = oneself.",
+            "example": "Murder of one's own father → patricide."
+          },
+          {
+            "title": "Spelling rules that are tested",
+            "body": "'i before e except after c' (receive, ceiling); double letters (accommodate, committee, embarrass); silent letters (rhythm, mnemonic).",
+            "example": "Receive ✓, Recieve ✗. Necessary ✓ (one c, double s)."
+          },
+          {
+            "title": "Correct vs incorrect spelling questions",
+            "body": "Read the instruction: 'correctly spelt' means three options are wrong; 'incorrectly spelt' means three are right. Do not mix them up.",
+            "example": "Incorrectly spelt: Millennium, Rhythm, Liaison, Mischievious → Mischievious is wrong (correct: mischievous)."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Root-match",
+            "trick": "Find the key idea in the phrase (fear, killing, all, rule, study) and look for its root in the options.",
+            "example": "'Fear of heights' → fear = phobia; heights = acro → acrophobia."
+          },
+          {
+            "title": "Eliminate by root",
+            "trick": "If the phrase says 'all-powerful', cut omniscient (knowing) and omnipresent (everywhere) — only the 'potent' (power) one fits.",
+            "example": "Omnipotent = omni (all) + potent (powerful)."
+          },
+          {
+            "title": "Spelling: say it in syllables",
+            "trick": "Break the word into parts and check each part: con-sci-en-tious, ac-com-mo-date.",
+            "example": "Accommodate has double c AND double m."
+          },
+          {
+            "title": "Spot the odd look",
+            "trick": "In 'incorrectly spelt' questions, the wrong word often has an extra or missing letter. Compare letter by letter.",
+            "example": "Mischiev-i-ous has an extra i; the correct word is mischievous."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Phrase to one word",
+            "how_to_spot": "'Select the option that can be used as a one-word substitute for the given group of words.'",
+            "approach": "Find the key idea, match the root, and check the look-alike traps letter by letter."
+          },
+          {
+            "name": "Correctly spelt word",
+            "how_to_spot": "'Select the correctly spelt word.' Four versions of the same word, or four different words.",
+            "approach": "Break each into syllables; check double letters and ie/ei. Only one is fully right."
+          },
+          {
+            "name": "Incorrectly spelt word",
+            "how_to_spot": "'Select the incorrectly spelt word.' Three are correct.",
+            "approach": "Confirm the three you know are correct; the remaining one is the answer."
+          }
+        ],
+        "common_mistakes": [
+          "Confusing aviary (birds) with apiary (bees).",
+          "Mixing omnipotent (all-powerful), omniscient (all-knowing) and omnipresent (everywhere).",
+          "Answering the correctly spelt word when the question asked for the incorrectly spelt one.",
+          "Writing 'recieve' instead of 'receive' or 'neccessary' instead of 'necessary'."
+        ],
+        "speed_tips": [
+          "Read the full phrase — one word like 'own father' or 'all diseases' decides the answer.",
+          "Learn substitutes in root families (-cide, -phobia, -cracy, omni-).",
+          "For spelling, trust words you have seen in print many times; check the rest syllable by syllable."
+        ],
+        "remember": [
+          "Aviary = birds; apiary = bees; aquarium = fish.",
+          "Omnipotent = all-powerful; omniscient = all-knowing; omnipresent = everywhere.",
+          "Patricide = father; matricide = mother; fratricide = brother.",
+          "Panacea = a cure for all diseases; illegible = cannot be read.",
+          "Spellings: necessary, receive, accommodate, conscientious, mischievous.",
+          "About 2 Paper-I questions come from this topic."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Select the one-word substitute: A person who cannot read or write.",
+          "steps": [
+            "Key idea: cannot read or write.",
+            "Illiterate = unable to read or write.",
+            "Ignorant means lacking knowledge in general — close but not exact."
+          ],
+          "answer": "Illiterate",
+          "options": [
+            "Ignorant",
+            "Illiterate",
+            "Innocent",
+            "Intelligent"
+          ],
+          "correct": "B",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Select the correctly spelt word.",
+          "steps": [
+            "Break it: ac-com-mo-date.",
+            "It has double c and double m.",
+            "Only 'Accommodate' has both."
+          ],
+          "answer": "Accommodate",
+          "options": [
+            "Acommodate",
+            "Accomodate",
+            "Accommodate",
+            "Acomodate"
+          ],
+          "correct": "C",
+          "shortcut": "Accommodate is roomy — it has room for two c's and two m's.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Select the one-word substitute: One who knows everything.",
+          "steps": [
+            "Omni = all. Now match the second part.",
+            "Scient = knowing (as in science).",
+            "Potent = power, present = everywhere, vorous = eating → cut them."
+          ],
+          "answer": "Omniscient",
+          "options": [
+            "Omnipotent",
+            "Omnipresent",
+            "Omniscient",
+            "Omnivorous"
+          ],
+          "correct": "C",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-one-word-substitution-01",
+          "prompt": "Select the option that can be used as a one-word substitute for the given group of words.\nA person who does not eat meat",
+          "options": [
+            "Carnivore",
+            "Omnivore",
+            "Vegetarian",
+            "Cannibal"
+          ],
+          "answer": "C",
+          "explanation": "A vegetarian is a person who does not eat meat.",
+          "steps": [
+            "Key idea: does not eat meat.",
+            "Carnivore eats meat; omnivore eats both; cannibal eats human flesh.",
+            "Vegetarian = no meat."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-one-word-substitution-02",
+          "prompt": "Select the option that can be used as a one-word substitute for the given group of words.\nA list of items to be discussed at a meeting",
+          "options": [
+            "Agenda",
+            "Minutes",
+            "Memo",
+            "Notice"
+          ],
+          "answer": "A",
+          "explanation": "An agenda is the list of items to be discussed at a meeting. 'Minutes' are the written record of what was said after the meeting.",
+          "steps": [
+            "Key idea: items to be discussed (before/during the meeting).",
+            "Minutes = record written after the discussion — a trap.",
+            "Agenda = list of topics to discuss."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-one-word-substitution-03",
+          "prompt": "Select the correctly spelt word.",
+          "options": [
+            "Neccessary",
+            "Necesary",
+            "Neccesary",
+            "Necessary"
+          ],
+          "answer": "D",
+          "explanation": "The correct spelling is 'necessary' — one c, double s.",
+          "steps": [
+            "Break it: ne-ces-sa-ry.",
+            "One c, then double s.",
+            "Only 'Necessary' has one c and two s's."
+          ],
+          "shortcut": "A shirt has one collar (one c) and two sleeves (two s).",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-one-word-substitution-04",
+          "prompt": "Select the option that can be used as a one-word substitute for the given group of words.\nA person who is in charge of a library",
+          "options": [
+            "Curator",
+            "Librarian",
+            "Lecturer",
+            "Editor"
+          ],
+          "answer": "B",
+          "explanation": "A librarian is a person in charge of a library. A curator looks after a museum or gallery collection.",
+          "steps": [
+            "Key idea: in charge of a library.",
+            "Curator = museum; editor = newspaper/book; lecturer = teaching.",
+            "Librarian = library."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-one-word-substitution-05",
+          "prompt": "Select the option that can be used as a one-word substitute for the given group of words.\nGovernment by the people",
+          "options": [
+            "Autocracy",
+            "Monarchy",
+            "Bureaucracy",
+            "Democracy"
+          ],
+          "answer": "D",
+          "explanation": "Democracy is government by the people, usually through elected representatives.",
+          "steps": [
+            "Demo = people, cracy = rule.",
+            "Autocracy = rule by one person; monarchy = rule by a king or queen; bureaucracy = rule through officials.",
+            "Democracy = rule by the people."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-one-word-substitution-06",
+          "prompt": "Select the option that can be used as a one-word substitute for the given group of words.\nA place where birds are kept",
+          "options": [
+            "Apiary",
+            "Aquarium",
+            "Aviary",
+            "Kennel"
+          ],
+          "answer": "C",
+          "explanation": "An aviary is a large cage or enclosure for keeping birds.",
+          "steps": [
+            "Avi = bird (as in aviation — flying).",
+            "Apiary = bees; aquarium = fish; kennel = dogs.",
+            "Aviary = birds."
+          ],
+          "shortcut": "AVIary → AVIation → flying → birds. APIary → bees.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-one-word-substitution-07",
+          "prompt": "Select the INCORRECTLY spelt word.",
+          "options": [
+            "Accommodate",
+            "Recieve",
+            "Embarrass",
+            "Occurrence"
+          ],
+          "answer": "B",
+          "explanation": "'Recieve' is wrong; the correct spelling is 'receive' (e before i after c). The other three are correct.",
+          "steps": [
+            "Rule: i before e, except after c.",
+            "After c we write 'ei' → receive.",
+            "Accommodate, embarrass and occurrence are all spelt correctly."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-one-word-substitution-08",
+          "prompt": "Select the option that can be used as a one-word substitute for the given group of words.\nThe killing of one's own father",
+          "options": [
+            "Patricide",
+            "Matricide",
+            "Fratricide",
+            "Genocide"
+          ],
+          "answer": "A",
+          "explanation": "Patricide is the killing of one's own father. Matricide = mother, fratricide = brother, genocide = killing of a whole community or race.",
+          "steps": [
+            "Cide = killing.",
+            "Pater/patri = father (as in paternal).",
+            "Patricide = killing of one's father."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-one-word-substitution-09",
+          "prompt": "Select the option that can be used as a one-word substitute for the given group of words.\nHandwriting that cannot be read",
+          "options": [
+            "Illegible",
+            "Ineligible",
+            "Invisible",
+            "Indelible"
+          ],
+          "answer": "A",
+          "explanation": "Illegible means not clear enough to be read. Ineligible = not qualified; indelible = cannot be removed or erased.",
+          "steps": [
+            "Leg = read (legible = can be read).",
+            "Il + legible = cannot be read.",
+            "Ineligible looks similar but means 'not qualified' — a trap."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-one-word-substitution-10",
+          "prompt": "Select the option that can be used as a one-word substitute for the given group of words.\nA person who is new to an activity and has little experience",
+          "options": [
+            "Veteran",
+            "Novice",
+            "Expert",
+            "Pioneer"
+          ],
+          "answer": "B",
+          "explanation": "A novice is a beginner, a person new to an activity. A veteran and an expert have long experience; a pioneer is the first to do something.",
+          "steps": [
+            "Key idea: new, little experience.",
+            "Veteran and expert are the opposite.",
+            "Pioneer = first to start something, not a beginner learner. Novice = beginner."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-one-word-substitution-11",
+          "prompt": "Select the option that can be used as a one-word substitute for the given group of words.\nOne who is all-powerful",
+          "options": [
+            "Omniscient",
+            "Omnipresent",
+            "Omnivorous",
+            "Omnipotent"
+          ],
+          "answer": "D",
+          "explanation": "Omnipotent means all-powerful (omni = all, potent = powerful).",
+          "steps": [
+            "Omni = all, so check the second part.",
+            "Potent = powerful → omnipotent.",
+            "Omniscient = all-knowing; omnipresent = everywhere; omnivorous = eats everything."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-one-word-substitution-12",
+          "prompt": "Select the correctly spelt word.",
+          "options": [
+            "Consciencious",
+            "Concientious",
+            "Conscientious",
+            "Conscientous"
+          ],
+          "answer": "C",
+          "explanation": "The correct spelling is 'conscientious' (con-sci-en-tious).",
+          "steps": [
+            "Break it: con + sci + en + tious.",
+            "It starts like 'science' (sci) and ends in '-tious'.",
+            "Only 'Conscientious' has every part right."
+          ],
+          "shortcut": "Conscientious = con + SCIENce + tious.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-one-word-substitution-13",
+          "prompt": "Select the option that can be used as a one-word substitute for the given group of words.\nA remedy for all diseases or problems",
+          "options": [
+            "Placebo",
+            "Antidote",
+            "Vaccine",
+            "Panacea"
+          ],
+          "answer": "D",
+          "explanation": "A panacea is a remedy for all diseases or difficulties (pan = all). An antidote acts against one poison; a vaccine protects against one disease; a placebo is a dummy medicine.",
+          "steps": [
+            "Key idea: ALL diseases.",
+            "Pan = all (as in pan-India).",
+            "Antidote, vaccine and placebo each work for one specific case — not all."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-one-word-substitution-14",
+          "prompt": "Select the option that can be used as a one-word substitute for the given group of words.\nAn abnormal fear of heights",
+          "options": [
+            "Claustrophobia",
+            "Acrophobia",
+            "Hydrophobia",
+            "Agoraphobia"
+          ],
+          "answer": "B",
+          "explanation": "Acrophobia is the fear of heights (acro = top, height).",
+          "steps": [
+            "Phobia = fear; now match the first part.",
+            "Acro = height (as in acrobat, who performs high up).",
+            "Claustrophobia = closed spaces; hydrophobia = water; agoraphobia = open or crowded public places."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-one-word-substitution-15",
+          "prompt": "Select the INCORRECTLY spelt word.",
+          "options": [
+            "Mischievious",
+            "Millennium",
+            "Rhythm",
+            "Liaison"
+          ],
+          "answer": "A",
+          "explanation": "'Mischievious' is wrong; the correct spelling is 'mischievous' (no i after v). The other three are correct.",
+          "steps": [
+            "Say it in parts: mis-chie-vous — three syllables.",
+            "There is no 'i' between v and o.",
+            "Millennium (double l, double n), rhythm and liaison are spelt correctly."
+          ],
+          "shortcut": "Mischievous rhymes with 'nervous' — no extra i.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-voice-narration",
+      "title": "Active-Passive Voice & Direct-Indirect Speech",
+      "tagline": "Change the voice or the speech step by step, without changing the meaning.",
+      "position": 9,
+      "estimated_minutes": 35,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Voice tells us who is doing the action. In the active voice, the doer comes first: 'Ravi writes a letter.' In the passive voice, the thing that receives the action comes first: 'A letter is written by Ravi.' The meaning and the tense stay the same.",
+          "Narration (speech) tells us how we report someone's words. Direct speech gives the exact words in quotation marks: He said, \"I am tired.\" Indirect speech reports them without quotes: He said that he was tired.",
+          "In the Ladakh SSB Paper-I, you get a sentence in one form and choose its correct conversion from four options. Expect about 2 questions from this topic — one from voice and one from narration is common.",
+          "Both topics are rule-based. Learn the tense table and the pronoun-change rules once, and each question becomes a quick checklist."
+        ],
+        "real_life": "A news headline says 'Bridge opened by Lieutenant Governor' (passive — the bridge is the focus). Later your friend tells you, 'The reporter said that the bridge had been opened yesterday' (indirect speech). We use voice and narration every day without noticing.",
+        "key_concepts": [
+          {
+            "title": "Passive = object + be (in the same tense) + V3 + by + subject",
+            "body": "Keep the tense. Only the 'be' form changes: is/am/are (present), was/were (past), is being/was being (continuous), has been/had been (perfect), will be (future), modal + be (can be, should be).",
+            "example": "They are building a bridge → A bridge is being built by them."
+          },
+          {
+            "title": "Pronouns change in the passive",
+            "body": "I → me, we → us, he → him, she → her, they → them. Subject and verb must agree in the new sentence.",
+            "example": "She sang a song → A song was sung by her."
+          },
+          {
+            "title": "Indirect speech: backshift tense when the reporting verb is past",
+            "body": "If the reporting verb is in the past (said, asked), move the tense one step back: am/is → was, are → were, has/have → had, simple past → past perfect, will → would, can → could.",
+            "example": "He said, \"I have finished my work.\" → He said that he had finished his work."
+          },
+          {
+            "title": "Exceptions: no backshift",
+            "body": "Universal truths and habitual facts keep their present tense. If the reporting verb is present (says), the tense does not change.",
+            "example": "The teacher said, \"The earth revolves round the sun.\" → The teacher said that the earth revolves round the sun."
+          },
+          {
+            "title": "Questions, commands and exclamations",
+            "body": "Yes/no questions use 'if/whether'; wh-questions keep the wh-word; both become statements (no question order, no question mark). Commands use 'ordered/asked/told + to + verb'. Exclamations use 'exclaimed with joy/sorrow that'.",
+            "example": "She asked me, \"Where do you live?\" → She asked me where I lived."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Tense check first",
+            "trick": "In voice questions, find the tense of the original. Cut every option that has a different tense — usually two options go at once.",
+            "example": "'The police have arrested the thief' (present perfect) → answer must have 'has/have been'."
+          },
+          {
+            "title": "SON rule for pronouns",
+            "trick": "In indirect speech: First person changes like the Subject of the reporting verb, Second person like the Object, Third person No change.",
+            "example": "She said to him, \"Will you help me?\" → 'you' = him (object) → he; 'me' = her (subject) → She asked him if he would help her."
+          },
+          {
+            "title": "Question becomes statement",
+            "trick": "In reported questions, the subject comes before the verb and 'do/does/did' disappears.",
+            "example": "\"Where do you live?\" → where I lived (not 'where did I live')."
+          },
+          {
+            "title": "Imperative passive with 'Let'",
+            "trick": "Commands become 'Let + object + be + V3'. Negative commands: 'Let + object + not be + V3'.",
+            "example": "Do not touch the wire → Let the wire not be touched."
+          },
+          {
+            "title": "'Let us' in speech = suggestion",
+            "trick": "\"Let us ...\" becomes 'proposed/suggested that they should ...'.",
+            "example": "He said to his friends, \"Let us go for a walk.\" → He suggested to his friends that they should go for a walk."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Active to passive (and back)",
+            "how_to_spot": "'Select the option that expresses the given sentence in passive/active voice.'",
+            "approach": "1) Find tense. 2) Swap subject and object. 3) Use the right 'be' form + V3. 4) Fix pronouns (him/her/them). 5) Cut options with a changed tense."
+          },
+          {
+            "name": "Direct to indirect (and back)",
+            "how_to_spot": "'Select the option that expresses the given sentence in indirect/direct speech.' Quotation marks are present.",
+            "approach": "1) Change reporting verb (said to → told/asked). 2) Add connector (that/if/wh-word/to). 3) Change pronouns (SON). 4) Backshift tense unless universal truth. 5) Change time words (now → then, today → that day)."
+          },
+          {
+            "name": "Special forms",
+            "how_to_spot": "Questions with 'who/whom', commands, 'Let us', exclamations like 'Alas!' or 'Hurray!'.",
+            "approach": "Use the special pattern: 'By whom ...?' for passive of 'who'; 'asked/ordered to' for commands; 'exclaimed with sorrow/joy that' for exclamations."
+          }
+        ],
+        "common_mistakes": [
+          "Changing the tense in passive voice (present perfect 'have arrested' becoming past 'was arrested').",
+          "Using V2 instead of V3: 'was sang' instead of 'was sung'.",
+          "Keeping question order in indirect speech: 'asked where did I live' is wrong.",
+          "Backshifting universal truths: 'the earth revolved round the sun' is wrong in reported speech.",
+          "Using 'told' without an object: 'He told that ...' is wrong; say 'He told me that ...' or 'He said that ...'."
+        ],
+        "speed_tips": [
+          "Check tense and verb form (V3) first — they eliminate most options.",
+          "Then check pronouns and agreement (has/have, was/were).",
+          "For narration, look at the connector: 'that' for statements, 'if/whether' for yes/no questions, 'to' for commands."
+        ],
+        "remember": [
+          "Passive keeps the tense: only the 'be' form and V3 change.",
+          "Continuous passive = being + V3; perfect passive = been + V3.",
+          "Who → By whom; Do not ... → Let ... not be ...",
+          "Past reporting verb → backshift the tense (is → was, has → had, will → would).",
+          "Universal truths do not backshift.",
+          "SON: First person → Subject, Second → Object, Third → No change.",
+          "About 2 Paper-I questions come from this topic."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Change into passive voice: Rama killed Ravana.",
+          "steps": [
+            "Tense: simple past (killed) → passive uses was/were + V3.",
+            "Object 'Ravana' becomes the subject; 'killed' is already V3.",
+            "Add 'by Rama'."
+          ],
+          "answer": "Ravana was killed by Rama.",
+          "options": [
+            "Ravana is killed by Rama.",
+            "Ravana had been killed by Rama.",
+            "Ravana was being killed by Rama.",
+            "Ravana was killed by Rama."
+          ],
+          "correct": "D",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Change into indirect speech: He said to me, \"I will meet you tomorrow.\"",
+          "steps": [
+            "'Said to me' → 'told me'; add 'that'.",
+            "I → he (subject is 'he'); you → me (object is 'me').",
+            "Will → would; tomorrow → the next day."
+          ],
+          "answer": "He told me that he would meet me the next day.",
+          "options": [
+            "He told me that he would meet me the next day.",
+            "He told me that I will meet you tomorrow.",
+            "He said to me that he would meet me tomorrow.",
+            "He told me that he will meet me the next day."
+          ],
+          "correct": "A",
+          "shortcut": "SON rule for pronouns; backshift will → would; tomorrow → the next day.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Change into passive voice: Who taught you English?",
+          "steps": [
+            "'Who' in passive becomes 'By whom'.",
+            "Simple past question → 'were you taught' (subject 'you' takes 'were').",
+            "Keep the question form and the question mark."
+          ],
+          "answer": "By whom were you taught English?",
+          "options": [
+            "Who was taught English by you?",
+            "By whom you were taught English?",
+            "By whom was you taught English?",
+            "By whom were you taught English?"
+          ],
+          "correct": "D",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-voice-narration-01",
+          "prompt": "Select the option that expresses the given sentence in passive voice.\nRavi writes a letter.",
+          "options": [
+            "A letter was written by Ravi.",
+            "A letter has been written by Ravi.",
+            "A letter is being written by Ravi.",
+            "A letter is written by Ravi."
+          ],
+          "answer": "D",
+          "explanation": "'Writes' is simple present, so the passive uses 'is + V3': A letter is written by Ravi.",
+          "steps": [
+            "Tense: simple present (writes).",
+            "Simple present passive = is/am/are + V3 → is written.",
+            "Other options change the tense (was, has been, is being)."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-voice-narration-02",
+          "prompt": "Select the option that expresses the given sentence in passive voice.\nShe sang a song.",
+          "options": [
+            "A song is sung by her.",
+            "A song was sung by her.",
+            "A song was sang by her.",
+            "A song had been sung by her."
+          ],
+          "answer": "B",
+          "explanation": "Simple past → was + V3. The V3 of 'sing' is 'sung', and 'she' becomes 'her'.",
+          "steps": [
+            "Tense: simple past (sang) → was/were + V3.",
+            "Sing–sang–sung: V3 is 'sung', not 'sang'.",
+            "She → her: A song was sung by her."
+          ],
+          "shortcut": "Passive always uses V3 (sung), never V2 (sang).",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-voice-narration-03",
+          "prompt": "Select the option that expresses the given sentence in indirect speech.\nHe said, \"I am tired.\"",
+          "options": [
+            "He said that I am tired.",
+            "He told that he was tired.",
+            "He said that he was tired.",
+            "He said that he had been tired."
+          ],
+          "answer": "C",
+          "explanation": "Reporting verb is past, so 'am' → 'was'; 'I' → 'he' (the speaker). 'Told' needs an object, so 'He told that' is wrong.",
+          "steps": [
+            "Reporting verb 'said' is past → backshift: am → was.",
+            "I → he (first person follows the subject 'he').",
+            "'Told' must have an object (told me/him) — cut it. 'Had been' is two steps back — wrong."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-voice-narration-04",
+          "prompt": "Select the option that expresses the given sentence in passive voice.\nThey are building a bridge.",
+          "options": [
+            "A bridge is being built by them.",
+            "A bridge is built by them.",
+            "A bridge was being built by them.",
+            "A bridge has been built by them."
+          ],
+          "answer": "A",
+          "explanation": "Present continuous → is/am/are + being + V3: A bridge is being built by them.",
+          "steps": [
+            "Tense: present continuous (are building).",
+            "Passive = is + being + V3 → is being built.",
+            "They → them. Other options change the tense."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-voice-narration-05",
+          "prompt": "Select the option that expresses the given sentence in indirect speech.\nShe said to me, \"Close the door.\"",
+          "options": [
+            "She asked me to close the door.",
+            "She asked me that close the door.",
+            "She said me to close the door.",
+            "She asked me closed the door."
+          ],
+          "answer": "A",
+          "explanation": "A command is reported with 'asked/told/ordered + object + to + verb': She asked me to close the door.",
+          "steps": [
+            "It is a command (imperative).",
+            "Pattern: asked + me + to + base verb.",
+            "'Said me' is wrong (said needs 'to'); 'that close' and 'closed' break the pattern."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-voice-narration-06",
+          "prompt": "Select the option that expresses the given sentence in passive voice.\nWho wrote this book?",
+          "options": [
+            "Who was this book written?",
+            "By whom this book was written?",
+            "By whom was this book written?",
+            "By whom is this book written?"
+          ],
+          "answer": "C",
+          "explanation": "'Who' becomes 'By whom'; simple past question → 'was ... written?' with question order.",
+          "steps": [
+            "Who → By whom.",
+            "Simple past → was + V3 (written).",
+            "Keep question order: was + subject + V3. 'Is' changes the tense; 'this book was written?' loses question order."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-voice-narration-07",
+          "prompt": "Select the option that expresses the given sentence in indirect speech.\nHe said, \"I have finished my work.\"",
+          "options": [
+            "He said that he has finished his work.",
+            "He said that he finished my work.",
+            "He said that he had finished my work.",
+            "He said that he had finished his work."
+          ],
+          "answer": "D",
+          "explanation": "Past reporting verb → 'have finished' becomes 'had finished'; 'I/my' become 'he/his'.",
+          "steps": [
+            "Backshift: have finished → had finished.",
+            "I → he, my → his (follow the subject 'he').",
+            "Only one option has both 'had finished' and 'his'."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-voice-narration-08",
+          "prompt": "Select the option that expresses the given sentence in passive voice.\nDo not touch the wire.",
+          "options": [
+            "The wire is not touched.",
+            "Let the wire not be touched.",
+            "Let the wire not touched.",
+            "The wire should touched not."
+          ],
+          "answer": "B",
+          "explanation": "A negative command becomes 'Let + object + not be + V3': Let the wire not be touched.",
+          "steps": [
+            "It is a negative command.",
+            "Pattern: Let + object + not be + V3.",
+            "'Let the wire not touched' misses 'be'; the others are statements or broken grammar."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-voice-narration-09",
+          "prompt": "Select the option that expresses the given sentence in indirect speech.\nThe teacher said, \"The earth revolves round the sun.\"",
+          "options": [
+            "The teacher said that the earth revolved round the sun.",
+            "The teacher said that the earth revolves round the sun.",
+            "The teacher said that the earth had revolved round the sun.",
+            "The teacher said that the earth was revolving round the sun."
+          ],
+          "answer": "B",
+          "explanation": "A universal truth keeps its present tense even after a past reporting verb.",
+          "steps": [
+            "Is it a universal truth? Yes — the earth always revolves round the sun.",
+            "Universal truths do not backshift.",
+            "So keep 'revolves'."
+          ],
+          "shortcut": "Facts of science and nature stay in the present tense.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-voice-narration-10",
+          "prompt": "Select the option that expresses the given sentence in indirect speech.\nShe said to me, \"Where do you live?\"",
+          "options": [
+            "She asked me where did I live.",
+            "She asked me where do I live.",
+            "She asked me where I lived.",
+            "She asked me where I had lived."
+          ],
+          "answer": "C",
+          "explanation": "A wh-question becomes a statement: 'asked me where I lived' — subject before verb, 'do' removed, present → past.",
+          "steps": [
+            "'Said to me' with a question → 'asked me'.",
+            "Keep 'where'; make it a statement: I lived (no do/did).",
+            "Simple present → simple past (live → lived); 'had lived' backshifts two steps — wrong."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-voice-narration-11",
+          "prompt": "Select the option that expresses the given sentence in passive voice.\nThe police have arrested the thief.",
+          "options": [
+            "The thief has been arrested by the police.",
+            "The thief have been arrested by the police.",
+            "The thief had been arrested by the police.",
+            "The thief was arrested by the police."
+          ],
+          "answer": "A",
+          "explanation": "Present perfect → has/have + been + V3. 'The thief' is singular, so 'has been arrested'.",
+          "steps": [
+            "Tense: present perfect (have arrested) → has/have been + V3.",
+            "New subject 'the thief' is singular → has.",
+            "'Had been' and 'was' change the tense; 'have' does not agree with 'thief'."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-voice-narration-12",
+          "prompt": "Select the option that expresses the given sentence in indirect speech.\nHe said, \"Alas! I have lost my purse.\"",
+          "options": [
+            "He exclaimed with joy that he had lost his purse.",
+            "He said alas that he had lost his purse.",
+            "He exclaimed with sorrow that he has lost his purse.",
+            "He exclaimed with sorrow that he had lost his purse."
+          ],
+          "answer": "D",
+          "explanation": "'Alas!' shows sorrow → 'exclaimed with sorrow that'. Past reporting verb → 'have lost' becomes 'had lost'.",
+          "steps": [
+            "Alas = sorrow → exclaimed with sorrow (joy is for 'Hurray!').",
+            "Remove the interjection; add 'that'.",
+            "Backshift: have lost → had lost; I/my → he/his."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-voice-narration-13",
+          "prompt": "Select the option that expresses the given sentence in indirect speech.\nShe said to him, \"Will you help me?\"",
+          "options": [
+            "She asked him if he will help her.",
+            "She asked him if he would help her.",
+            "She asked him would he help her.",
+            "She told him if he would help her."
+          ],
+          "answer": "B",
+          "explanation": "A yes/no question → 'asked + if/whether'; will → would; you → he (object 'him'); me → her (subject 'she').",
+          "steps": [
+            "Yes/no question → asked him if.",
+            "SON: you (2nd person) → like the object 'him' → he; me (1st) → like the subject 'she' → her.",
+            "Backshift will → would; statement order 'he would help her'."
+          ],
+          "shortcut": "Questions are reported with 'asked', not 'told'.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-voice-narration-14",
+          "prompt": "Select the option that expresses the given sentence in passive voice.\nSomeone has stolen my bag.",
+          "options": [
+            "My bag has been stolen.",
+            "My bag has stolen by someone.",
+            "My bag had been stolen.",
+            "My bag is stolen by someone."
+          ],
+          "answer": "A",
+          "explanation": "Present perfect → has been + V3. When the doer is 'someone', 'by someone' is usually dropped: My bag has been stolen.",
+          "steps": [
+            "Tense: present perfect → has been + V3.",
+            "'Has stolen' misses 'been'; 'had been' and 'is stolen' change the tense.",
+            "Doers like someone, people, nobody are usually dropped in the passive."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-voice-narration-15",
+          "prompt": "Select the option that expresses the given sentence in indirect speech.\nHe said to his friends, \"Let us go for a walk.\"",
+          "options": [
+            "He suggested to his friends that let us go for a walk.",
+            "He told his friends that they will go for a walk.",
+            "He suggested to his friends that they should go for a walk.",
+            "He ordered his friends to go for a walk."
+          ],
+          "answer": "C",
+          "explanation": "'Let us' expresses a suggestion → 'suggested/proposed that they should ...'.",
+          "steps": [
+            "'Let us ...' is a suggestion, not a command → suggested/proposed.",
+            "Remove 'let us'; use 'that they should + verb'.",
+            "'Will go' turns it into a plain statement; 'ordered' turns it into a command — both change the meaning."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

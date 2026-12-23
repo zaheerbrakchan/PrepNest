@@ -1,0 +1,4335 @@
+{
+  "section": "reasoning",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "m1-rea-01",
+          "passage": "Seven persons — P, Q, R, S, T, U and V — live on seven different floors of a building. The lowest floor is numbered 1 and the topmost floor is numbered 7. Each of them likes a different colour among Red, Blue, Green, Pink, White, Black and Yellow.\n• P lives on an even-numbered floor. Only two persons live between P and the one who likes Green.\n• The one who likes Yellow lives immediately below P.\n• V likes Red and lives immediately below Q.\n• Only one person lives between V and the one who likes Yellow.\n• S lives immediately above U.\n• The one who likes Blue lives immediately above the one who likes Pink.\n• R lives on a floor below U.\n• T likes Green.\n• Q does not like Black, and R does not like Yellow.",
+          "prompt": "Who lives on the topmost floor?",
+          "options": [
+            "Q",
+            "S",
+            "V",
+            "T",
+            "P"
+          ],
+          "answer": "D",
+          "explanation": "Final table (floor 7 → 1): T-Green, Q-White, V-Red, P-Black, S-Yellow, U-Blue, R-Pink. T lives on floor 7.",
+          "steps": [
+            "P is on an even floor: 2, 4 or 6. Yellow is just below P.",
+            "If P = 2: Yellow = 1, V = 3, Q = 4 and Green (T) = 5. S and U then take 6 and 7, so R must be on floor 1 — but R does not like Yellow. ✗",
+            "If P = 6: Yellow = 5, V = 3, Q = 4 and Green must be on floor 3 — but floor 3 is V, who likes Red. ✗",
+            "So P = 4, Yellow = 3, and V = 5 (Red), Q = 6. (V = 1 fails: then R would land on floor 3 with Yellow.)",
+            "S just above U and R below U → U = 2, S = 3, R = 1. T = 7 and likes Green.",
+            "Blue just above Pink → U Blue, R Pink. Q is not Black → Q White, P Black."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Floor",
+              "Person",
+              "Colour"
+            ],
+            "rows": [
+              [
+                "7",
+                "T",
+                "Green"
+              ],
+              [
+                "6",
+                "Q",
+                "White"
+              ],
+              [
+                "5",
+                "V",
+                "Red"
+              ],
+              [
+                "4",
+                "P",
+                "Black"
+              ],
+              [
+                "3",
+                "S",
+                "Yellow"
+              ],
+              [
+                "2",
+                "U",
+                "Blue"
+              ],
+              [
+                "1",
+                "R",
+                "Pink"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m1-rea-02",
+          "passage": "Seven persons — P, Q, R, S, T, U and V — live on seven different floors of a building. The lowest floor is numbered 1 and the topmost floor is numbered 7. Each of them likes a different colour among Red, Blue, Green, Pink, White, Black and Yellow.\n• P lives on an even-numbered floor. Only two persons live between P and the one who likes Green.\n• The one who likes Yellow lives immediately below P.\n• V likes Red and lives immediately below Q.\n• Only one person lives between V and the one who likes Yellow.\n• S lives immediately above U.\n• The one who likes Blue lives immediately above the one who likes Pink.\n• R lives on a floor below U.\n• T likes Green.\n• Q does not like Black, and R does not like Yellow.",
+          "prompt": "Which colour does P like?",
+          "options": [
+            "White",
+            "Black",
+            "Blue",
+            "Pink",
+            "Yellow"
+          ],
+          "answer": "B",
+          "explanation": "Final table (floor 7 → 1): T-Green, Q-White, V-Red, P-Black, S-Yellow, U-Blue, R-Pink. P is on floor 4 and likes Black.",
+          "steps": [
+            "P = 4 (only even floor that fits all clues).",
+            "Q is not Black, so of the two colours left for Q and P (White, Black), Q takes White.",
+            "P likes Black."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Floor",
+              "Person",
+              "Colour"
+            ],
+            "rows": [
+              [
+                "7",
+                "T",
+                "Green"
+              ],
+              [
+                "6",
+                "Q",
+                "White"
+              ],
+              [
+                "5",
+                "V",
+                "Red"
+              ],
+              [
+                "4",
+                "P",
+                "Black"
+              ],
+              [
+                "3",
+                "S",
+                "Yellow"
+              ],
+              [
+                "2",
+                "U",
+                "Blue"
+              ],
+              [
+                "1",
+                "R",
+                "Pink"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m1-rea-03",
+          "passage": "Seven persons — P, Q, R, S, T, U and V — live on seven different floors of a building. The lowest floor is numbered 1 and the topmost floor is numbered 7. Each of them likes a different colour among Red, Blue, Green, Pink, White, Black and Yellow.\n• P lives on an even-numbered floor. Only two persons live between P and the one who likes Green.\n• The one who likes Yellow lives immediately below P.\n• V likes Red and lives immediately below Q.\n• Only one person lives between V and the one who likes Yellow.\n• S lives immediately above U.\n• The one who likes Blue lives immediately above the one who likes Pink.\n• R lives on a floor below U.\n• T likes Green.\n• Q does not like Black, and R does not like Yellow.",
+          "prompt": "How many persons live between U and the one who likes White?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "None"
+          ],
+          "answer": "C",
+          "explanation": "Final table (floor 7 → 1): T-Green, Q-White, V-Red, P-Black, S-Yellow, U-Blue, R-Pink. U is on floor 2 and Q (White) is on floor 6. Floors 3, 4, 5 lie between → three persons.",
+          "steps": [
+            "U = floor 2.",
+            "White = Q = floor 6.",
+            "Between them: floors 3, 4, 5 → 3 persons (S, P, V)."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Floor",
+              "Person",
+              "Colour"
+            ],
+            "rows": [
+              [
+                "7",
+                "T",
+                "Green"
+              ],
+              [
+                "6",
+                "Q",
+                "White"
+              ],
+              [
+                "5",
+                "V",
+                "Red"
+              ],
+              [
+                "4",
+                "P",
+                "Black"
+              ],
+              [
+                "3",
+                "S",
+                "Yellow"
+              ],
+              [
+                "2",
+                "U",
+                "Blue"
+              ],
+              [
+                "1",
+                "R",
+                "Pink"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m1-rea-04",
+          "passage": "Seven persons — P, Q, R, S, T, U and V — live on seven different floors of a building. The lowest floor is numbered 1 and the topmost floor is numbered 7. Each of them likes a different colour among Red, Blue, Green, Pink, White, Black and Yellow.\n• P lives on an even-numbered floor. Only two persons live between P and the one who likes Green.\n• The one who likes Yellow lives immediately below P.\n• V likes Red and lives immediately below Q.\n• Only one person lives between V and the one who likes Yellow.\n• S lives immediately above U.\n• The one who likes Blue lives immediately above the one who likes Pink.\n• R lives on a floor below U.\n• T likes Green.\n• Q does not like Black, and R does not like Yellow.",
+          "prompt": "Who lives immediately above the one who likes Yellow?",
+          "options": [
+            "U",
+            "V",
+            "R",
+            "Q",
+            "P"
+          ],
+          "answer": "E",
+          "explanation": "Final table (floor 7 → 1): T-Green, Q-White, V-Red, P-Black, S-Yellow, U-Blue, R-Pink. Yellow is S on floor 3. Floor 4 is P.",
+          "steps": [
+            "Yellow = S = floor 3.",
+            "Immediately above = floor 4 = P."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Floor",
+              "Person",
+              "Colour"
+            ],
+            "rows": [
+              [
+                "7",
+                "T",
+                "Green"
+              ],
+              [
+                "6",
+                "Q",
+                "White"
+              ],
+              [
+                "5",
+                "V",
+                "Red"
+              ],
+              [
+                "4",
+                "P",
+                "Black"
+              ],
+              [
+                "3",
+                "S",
+                "Yellow"
+              ],
+              [
+                "2",
+                "U",
+                "Blue"
+              ],
+              [
+                "1",
+                "R",
+                "Pink"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m1-rea-05",
+          "passage": "Seven persons — P, Q, R, S, T, U and V — live on seven different floors of a building. The lowest floor is numbered 1 and the topmost floor is numbered 7. Each of them likes a different colour among Red, Blue, Green, Pink, White, Black and Yellow.\n• P lives on an even-numbered floor. Only two persons live between P and the one who likes Green.\n• The one who likes Yellow lives immediately below P.\n• V likes Red and lives immediately below Q.\n• Only one person lives between V and the one who likes Yellow.\n• S lives immediately above U.\n• The one who likes Blue lives immediately above the one who likes Pink.\n• R lives on a floor below U.\n• T likes Green.\n• Q does not like Black, and R does not like Yellow.",
+          "prompt": "Which of the following combinations is correct?",
+          "options": [
+            "Floor 2 – U – Blue",
+            "Floor 6 – Q – Black",
+            "Floor 1 – R – Yellow",
+            "Floor 5 – T – Red",
+            "Floor 3 – S – Pink"
+          ],
+          "answer": "A",
+          "explanation": "Final table (floor 7 → 1): T-Green, Q-White, V-Red, P-Black, S-Yellow, U-Blue, R-Pink. Only 'Floor 2 – U – Blue' matches the table.",
+          "steps": [
+            "Floor 6 is Q but Q likes White, not Black.",
+            "Floor 1 is R with Pink; floor 5 is V, not T; floor 3 is S with Yellow.",
+            "Floor 2 – U – Blue is correct."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Floor",
+              "Person",
+              "Colour"
+            ],
+            "rows": [
+              [
+                "7",
+                "T",
+                "Green"
+              ],
+              [
+                "6",
+                "Q",
+                "White"
+              ],
+              [
+                "5",
+                "V",
+                "Red"
+              ],
+              [
+                "4",
+                "P",
+                "Black"
+              ],
+              [
+                "3",
+                "S",
+                "Yellow"
+              ],
+              [
+                "2",
+                "U",
+                "Blue"
+              ],
+              [
+                "1",
+                "R",
+                "Pink"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m1-rea-06",
+          "passage": "Seven persons — H, I, J, K, L, M and N — visit seven different cities — Delhi, Pune, Agra, Goa, Kochi, Leh and Surat — one person on each day of the same week, from Monday to Sunday.\n• Two persons visit between K and M, and K visits before M.\n• M visits Delhi. The one who visits Goa visits on the day immediately before M.\n• N visits Leh, on the day immediately before the one who visits Goa.\n• Three persons visit between N and L, and L visits after N.\n• J visits on a day after M, and the one who visits Kochi visits on the day immediately after J.\n• I visits on a day after J.\n• The one who visits Pune visits before the one who visits Agra, and the one who visits Surat visits after the one who visits Agra.\n• K does not visit Surat.",
+          "prompt": "Who visits Goa?",
+          "options": [
+            "N",
+            "M",
+            "K",
+            "H",
+            "J"
+          ],
+          "answer": "D",
+          "explanation": "Final order: Mon K-Pune, Tue N-Leh, Wed H-Goa, Thu M-Delhi, Fri J-Agra, Sat L-Kochi, Sun I-Surat. H visits Goa on Wednesday.",
+          "steps": [
+            "N (Leh), the Goa visitor and M come on three days in a row. K is 3 days before M, and L is 4 days after N (that is, 2 days after M).",
+            "K needs a day 3 days before M → M is Thursday or later. If M = Friday: L = Sunday, J = Saturday, and I has no day after J. ✗ So M = Thursday.",
+            "M = Thursday → Goa = Wednesday, N = Tuesday, K = Monday, L = Saturday.",
+            "J is after M but Saturday is taken → J = Friday, Kochi = Saturday (L). I after J → I = Sunday. H gets Wednesday (Goa).",
+            "Pune, Agra, Surat are left for Monday, Friday, Sunday. Pune before Agra before Surat → Mon Pune, Fri Agra, Sun Surat."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Day",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "Monday",
+                "K",
+                "Pune"
+              ],
+              [
+                "Tuesday",
+                "N",
+                "Leh"
+              ],
+              [
+                "Wednesday",
+                "H",
+                "Goa"
+              ],
+              [
+                "Thursday",
+                "M",
+                "Delhi"
+              ],
+              [
+                "Friday",
+                "J",
+                "Agra"
+              ],
+              [
+                "Saturday",
+                "L",
+                "Kochi"
+              ],
+              [
+                "Sunday",
+                "I",
+                "Surat"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m1-rea-07",
+          "passage": "Seven persons — H, I, J, K, L, M and N — visit seven different cities — Delhi, Pune, Agra, Goa, Kochi, Leh and Surat — one person on each day of the same week, from Monday to Sunday.\n• Two persons visit between K and M, and K visits before M.\n• M visits Delhi. The one who visits Goa visits on the day immediately before M.\n• N visits Leh, on the day immediately before the one who visits Goa.\n• Three persons visit between N and L, and L visits after N.\n• J visits on a day after M, and the one who visits Kochi visits on the day immediately after J.\n• I visits on a day after J.\n• The one who visits Pune visits before the one who visits Agra, and the one who visits Surat visits after the one who visits Agra.\n• K does not visit Surat.",
+          "prompt": "On which day does L visit?",
+          "options": [
+            "Saturday",
+            "Friday",
+            "Sunday",
+            "Thursday",
+            "Tuesday"
+          ],
+          "answer": "A",
+          "explanation": "Final order: Mon K-Pune, Tue N-Leh, Wed H-Goa, Thu M-Delhi, Fri J-Agra, Sat L-Kochi, Sun I-Surat. N is on Tuesday and three persons come between N and L → L is on Saturday.",
+          "steps": [
+            "N = Tuesday.",
+            "Three persons between N and L → L = Saturday."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Day",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "Monday",
+                "K",
+                "Pune"
+              ],
+              [
+                "Tuesday",
+                "N",
+                "Leh"
+              ],
+              [
+                "Wednesday",
+                "H",
+                "Goa"
+              ],
+              [
+                "Thursday",
+                "M",
+                "Delhi"
+              ],
+              [
+                "Friday",
+                "J",
+                "Agra"
+              ],
+              [
+                "Saturday",
+                "L",
+                "Kochi"
+              ],
+              [
+                "Sunday",
+                "I",
+                "Surat"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m1-rea-08",
+          "passage": "Seven persons — H, I, J, K, L, M and N — visit seven different cities — Delhi, Pune, Agra, Goa, Kochi, Leh and Surat — one person on each day of the same week, from Monday to Sunday.\n• Two persons visit between K and M, and K visits before M.\n• M visits Delhi. The one who visits Goa visits on the day immediately before M.\n• N visits Leh, on the day immediately before the one who visits Goa.\n• Three persons visit between N and L, and L visits after N.\n• J visits on a day after M, and the one who visits Kochi visits on the day immediately after J.\n• I visits on a day after J.\n• The one who visits Pune visits before the one who visits Agra, and the one who visits Surat visits after the one who visits Agra.\n• K does not visit Surat.",
+          "prompt": "Which city does J visit?",
+          "options": [
+            "Pune",
+            "Surat",
+            "Kochi",
+            "Delhi",
+            "Agra"
+          ],
+          "answer": "E",
+          "explanation": "Final order: Mon K-Pune, Tue N-Leh, Wed H-Goa, Thu M-Delhi, Fri J-Agra, Sat L-Kochi, Sun I-Surat. J visits on Friday, and the Friday city is Agra.",
+          "steps": [
+            "J = Friday.",
+            "Pune, Agra, Surat are left for Mon, Fri, Sun in that order.",
+            "Friday → Agra."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Day",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "Monday",
+                "K",
+                "Pune"
+              ],
+              [
+                "Tuesday",
+                "N",
+                "Leh"
+              ],
+              [
+                "Wednesday",
+                "H",
+                "Goa"
+              ],
+              [
+                "Thursday",
+                "M",
+                "Delhi"
+              ],
+              [
+                "Friday",
+                "J",
+                "Agra"
+              ],
+              [
+                "Saturday",
+                "L",
+                "Kochi"
+              ],
+              [
+                "Sunday",
+                "I",
+                "Surat"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m1-rea-09",
+          "passage": "Seven persons — H, I, J, K, L, M and N — visit seven different cities — Delhi, Pune, Agra, Goa, Kochi, Leh and Surat — one person on each day of the same week, from Monday to Sunday.\n• Two persons visit between K and M, and K visits before M.\n• M visits Delhi. The one who visits Goa visits on the day immediately before M.\n• N visits Leh, on the day immediately before the one who visits Goa.\n• Three persons visit between N and L, and L visits after N.\n• J visits on a day after M, and the one who visits Kochi visits on the day immediately after J.\n• I visits on a day after J.\n• The one who visits Pune visits before the one who visits Agra, and the one who visits Surat visits after the one who visits Agra.\n• K does not visit Surat.",
+          "prompt": "How many persons visit between the one who visits Pune and the one who visits Kochi?",
+          "options": [
+            "Three",
+            "Five",
+            "Four",
+            "Two",
+            "One"
+          ],
+          "answer": "C",
+          "explanation": "Final order: Mon K-Pune, Tue N-Leh, Wed H-Goa, Thu M-Delhi, Fri J-Agra, Sat L-Kochi, Sun I-Surat. Pune is Monday, Kochi is Saturday. Tuesday to Friday lie between → four persons.",
+          "steps": [
+            "Pune = Monday (K).",
+            "Kochi = Saturday (L).",
+            "Between: Tue, Wed, Thu, Fri → 4 persons."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Day",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "Monday",
+                "K",
+                "Pune"
+              ],
+              [
+                "Tuesday",
+                "N",
+                "Leh"
+              ],
+              [
+                "Wednesday",
+                "H",
+                "Goa"
+              ],
+              [
+                "Thursday",
+                "M",
+                "Delhi"
+              ],
+              [
+                "Friday",
+                "J",
+                "Agra"
+              ],
+              [
+                "Saturday",
+                "L",
+                "Kochi"
+              ],
+              [
+                "Sunday",
+                "I",
+                "Surat"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m1-rea-10",
+          "passage": "Seven persons — H, I, J, K, L, M and N — visit seven different cities — Delhi, Pune, Agra, Goa, Kochi, Leh and Surat — one person on each day of the same week, from Monday to Sunday.\n• Two persons visit between K and M, and K visits before M.\n• M visits Delhi. The one who visits Goa visits on the day immediately before M.\n• N visits Leh, on the day immediately before the one who visits Goa.\n• Three persons visit between N and L, and L visits after N.\n• J visits on a day after M, and the one who visits Kochi visits on the day immediately after J.\n• I visits on a day after J.\n• The one who visits Pune visits before the one who visits Agra, and the one who visits Surat visits after the one who visits Agra.\n• K does not visit Surat.",
+          "prompt": "Four of the following five are alike in a certain way based on the given arrangement and so form a group. Which one does NOT belong to that group?",
+          "options": [
+            "K – Leh",
+            "M – Surat",
+            "N – Goa",
+            "H – Delhi",
+            "J – Kochi"
+          ],
+          "answer": "B",
+          "explanation": "Final order: Mon K-Pune, Tue N-Leh, Wed H-Goa, Thu M-Delhi, Fri J-Agra, Sat L-Kochi, Sun I-Surat. In each pair the city is the one visited on the very next day after that person: K(Mon)–Leh(Tue), N(Tue)–Goa(Wed), H(Wed)–Delhi(Thu), J(Fri)–Kochi(Sat). For M (Thu) the next day's city is Agra, not Surat.",
+          "steps": [
+            "Pattern: person → city of the next day.",
+            "K→Leh, N→Goa, H→Delhi, J→Kochi all fit.",
+            "M is Thursday; Friday's city is Agra, so 'M – Surat' is the odd one."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Day",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "Monday",
+                "K",
+                "Pune"
+              ],
+              [
+                "Tuesday",
+                "N",
+                "Leh"
+              ],
+              [
+                "Wednesday",
+                "H",
+                "Goa"
+              ],
+              [
+                "Thursday",
+                "M",
+                "Delhi"
+              ],
+              [
+                "Friday",
+                "J",
+                "Agra"
+              ],
+              [
+                "Saturday",
+                "L",
+                "Kochi"
+              ],
+              [
+                "Sunday",
+                "I",
+                "Surat"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m1-rea-11",
+          "passage": "Eight friends — A, B, C, D, E, F, G and H — are sitting around a circular table, all facing the centre.\n• A sits second to the right of C.\n• Three persons sit between A and E (counting from either side).\n• B sits immediately to the left of E.\n• D sits second to the left of B.\n• F is an immediate neighbour of A.\n• G is not an immediate neighbour of E.",
+          "prompt": "Who sits second to the right of H?",
+          "options": [
+            "E",
+            "B",
+            "C",
+            "F",
+            "A"
+          ],
+          "answer": "D",
+          "explanation": "Clockwise order: A, F, C, H, E, B, G, D (all facing the centre). Moving right (anticlockwise) from H: C, then F. So F is second to the right of H.",
+          "steps": [
+            "Facing the centre: 'left' means clockwise, 'right' means anticlockwise.",
+            "Fix A at the top. A is second to the right of C → C is second to the left (clockwise) of A.",
+            "Three persons between A and E → E sits opposite A.",
+            "B is immediately left of E; D is second to the left of B → D sits just to the right of A.",
+            "F is A's neighbour → F takes the other seat next to A. G is not next to E → G sits between B and D, and H sits between C and E."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "A",
+              "F",
+              "C",
+              "H",
+              "E",
+              "B",
+              "G",
+              "D"
+            ],
+            "facing": "center",
+            "note": "Clockwise from the top. Facing the centre: your left is clockwise."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m1-rea-12",
+          "passage": "Eight friends — A, B, C, D, E, F, G and H — are sitting around a circular table, all facing the centre.\n• A sits second to the right of C.\n• Three persons sit between A and E (counting from either side).\n• B sits immediately to the left of E.\n• D sits second to the left of B.\n• F is an immediate neighbour of A.\n• G is not an immediate neighbour of E.",
+          "prompt": "What is the position of G with respect to C?",
+          "options": [
+            "Second to the right of C",
+            "Opposite C",
+            "Third to the left of C",
+            "Immediately to the left of C",
+            "Second to the left of C"
+          ],
+          "answer": "B",
+          "explanation": "Clockwise order: A, F, C, H, E, B, G, D (all facing the centre). Three persons sit between C and G on each side, so G sits opposite C.",
+          "steps": [
+            "C and G: going clockwise from C → H, E, B, then G.",
+            "Three persons between them on both sides → opposite."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "A",
+              "F",
+              "C",
+              "H",
+              "E",
+              "B",
+              "G",
+              "D"
+            ],
+            "facing": "center",
+            "note": "Clockwise from the top. Facing the centre: your left is clockwise."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m1-rea-13",
+          "passage": "Eight friends — A, B, C, D, E, F, G and H — are sitting around a circular table, all facing the centre.\n• A sits second to the right of C.\n• Three persons sit between A and E (counting from either side).\n• B sits immediately to the left of E.\n• D sits second to the left of B.\n• F is an immediate neighbour of A.\n• G is not an immediate neighbour of E.",
+          "prompt": "How many persons sit between D and H when counted from the right of D?",
+          "options": [
+            "Two",
+            "Four",
+            "One",
+            "Five",
+            "Three"
+          ],
+          "answer": "E",
+          "explanation": "Clockwise order: A, F, C, H, E, B, G, D (all facing the centre). From D going right (anticlockwise): G, B, E, then H → three persons in between.",
+          "steps": [
+            "Right of D = anticlockwise.",
+            "D → G → B → E → H.",
+            "Persons in between: G, B, E = 3."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "A",
+              "F",
+              "C",
+              "H",
+              "E",
+              "B",
+              "G",
+              "D"
+            ],
+            "facing": "center",
+            "note": "Clockwise from the top. Facing the centre: your left is clockwise."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m1-rea-14",
+          "passage": "Eight friends — A, B, C, D, E, F, G and H — are sitting around a circular table, all facing the centre.\n• A sits second to the right of C.\n• Three persons sit between A and E (counting from either side).\n• B sits immediately to the left of E.\n• D sits second to the left of B.\n• F is an immediate neighbour of A.\n• G is not an immediate neighbour of E.",
+          "prompt": "Four of the following five pairs are alike in a certain way based on the seating and so form a group. Which pair does NOT belong to that group?",
+          "options": [
+            "D, F",
+            "A, G",
+            "C, A",
+            "E, C",
+            "B, H"
+          ],
+          "answer": "A",
+          "explanation": "Clockwise order: A, F, C, H, E, B, G, D (all facing the centre). In each pair, the second person sits second to the right of the first: A→G, C→A, E→C, B→H. Second to the right of D is B, not F.",
+          "steps": [
+            "Check 'second to the right' (anticlockwise) for each first person.",
+            "A→G, C→A, E→C, B→H follow the pattern.",
+            "D's second right is B, so 'D, F' is the odd pair."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "A",
+              "F",
+              "C",
+              "H",
+              "E",
+              "B",
+              "G",
+              "D"
+            ],
+            "facing": "center",
+            "note": "Clockwise from the top. Facing the centre: your left is clockwise."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m1-rea-15",
+          "passage": "Eight friends — A, B, C, D, E, F, G and H — are sitting around a circular table, all facing the centre.\n• A sits second to the right of C.\n• Three persons sit between A and E (counting from either side).\n• B sits immediately to the left of E.\n• D sits second to the left of B.\n• F is an immediate neighbour of A.\n• G is not an immediate neighbour of E.",
+          "prompt": "Which of the following statements is true?",
+          "options": [
+            "F sits opposite G",
+            "D is an immediate neighbour of both G and F",
+            "H sits immediately to the right of E",
+            "C sits third to the left of E",
+            "B sits immediately to the left of G"
+          ],
+          "answer": "C",
+          "explanation": "Clockwise order: A, F, C, H, E, B, G, D (all facing the centre). The person on E's right (anticlockwise) is H, so this statement is true. The others are false: F sits opposite B (not G); D's neighbours are G and A; third to the left of E is D; the person on G's left is D.",
+          "steps": [
+            "E's right (anticlockwise) neighbour = H ✓.",
+            "F is opposite B, not G. D sits between G and A, not next to F.",
+            "Third to the left (clockwise) of E is D, not C. G's left neighbour is D, not B."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "A",
+              "F",
+              "C",
+              "H",
+              "E",
+              "B",
+              "G",
+              "D"
+            ],
+            "facing": "center",
+            "note": "Clockwise from the top. Facing the centre: your left is clockwise."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m1-rea-16",
+          "prompt": "Statements:\nAll lamps are bulbs.\nSome bulbs are wires.\nConclusions:\nI. Some wires are lamps.\nII. Some bulbs are lamps.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "B",
+          "explanation": "All lamps are bulbs, so some bulbs are surely lamps (II). The wires touch only the bulbs circle — they may not touch the lamps at all, so I is not sure.",
+          "steps": [
+            "Draw lamps inside bulbs. Wires overlap bulbs somewhere.",
+            "I: wires may overlap only the part of bulbs outside lamps → not definite.",
+            "II: 'All lamps are bulbs' reversed gives 'Some bulbs are lamps' → true.",
+            "Only II follows."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "venn",
+            "note": "Wires may touch bulbs without touching lamps.",
+            "circles": [
+              {
+                "label": "bulbs",
+                "cx": 130,
+                "cy": 100,
+                "r": 80
+              },
+              {
+                "label": "lamps",
+                "cx": 105,
+                "cy": 105,
+                "r": 38
+              },
+              {
+                "label": "wires",
+                "cx": 240,
+                "cy": 100,
+                "r": 60
+              }
+            ]
+          },
+          "topic": "syllogism"
+        },
+        {
+          "id": "m1-rea-17",
+          "prompt": "Statements:\nNo coin is a note.\nSome notes are cheques.\nConclusions:\nI. Some cheques are not coins.\nII. All coins being cheques is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "E",
+          "explanation": "The cheques that are notes can never be coins, so some cheques are not coins (I true). Coins only have to stay away from notes, so they can sit fully inside the cheques circle — II is possible.",
+          "steps": [
+            "Some notes are cheques → some cheques are notes.",
+            "Those cheques are notes, and no note is a coin → Some cheques are not coins. I true.",
+            "Coins can be placed inside the part of cheques that is outside notes → II possible.",
+            "Both follow."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "Dashed: coins can sit inside cheques (outside notes) — a possibility.",
+            "circles": [
+              {
+                "label": "notes",
+                "cx": 110,
+                "cy": 100,
+                "r": 60
+              },
+              {
+                "label": "cheques",
+                "cx": 215,
+                "cy": 100,
+                "r": 80
+              },
+              {
+                "label": "coins",
+                "cx": 245,
+                "cy": 100,
+                "r": 30,
+                "dashed": true
+              }
+            ]
+          },
+          "topic": "syllogism"
+        },
+        {
+          "id": "m1-rea-18",
+          "prompt": "Statements:\nSome rivers are lakes.\nAll lakes are ponds.\nNo pond is a sea.\nConclusions:\nI. Some rivers are seas.\nII. No river is a sea.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "C",
+          "explanation": "Only the river part inside lakes is kept away from seas. The other rivers may or may not touch seas, so neither conclusion is sure. But for the same pair (rivers, seas) 'Some are' and 'None are' cannot both be false → Either I or II follows.",
+          "steps": [
+            "Rivers–lakes–ponds: some rivers are ponds. Ponds never touch seas.",
+            "Rivers outside ponds may or may not touch seas → I and II are both not definite alone.",
+            "I ('Some') and II ('No') are about the same pair and one of them must be true → Either I or II."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "venn",
+            "note": "Rivers may or may not reach the seas circle.",
+            "circles": [
+              {
+                "label": "ponds",
+                "cx": 120,
+                "cy": 100,
+                "r": 75
+              },
+              {
+                "label": "lakes",
+                "cx": 120,
+                "cy": 100,
+                "r": 40
+              },
+              {
+                "label": "rivers",
+                "cx": 60,
+                "cy": 60,
+                "r": 40
+              },
+              {
+                "label": "seas",
+                "cx": 260,
+                "cy": 100,
+                "r": 50
+              }
+            ]
+          },
+          "topic": "syllogism"
+        },
+        {
+          "id": "m1-rea-19",
+          "prompt": "Statements:\nOnly a few tickets are passes.\nAll passes are cards.\nNo card is a token.\nConclusions:\nI. Some tickets are not tokens.\nII. All tickets are cards.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "A",
+          "explanation": "The tickets that are passes are cards, and cards are never tokens — so some tickets are not tokens (I true). The tickets that are not passes may be outside cards, so II is not sure.",
+          "steps": [
+            "Only a few tickets are passes → some tickets are passes, some are not.",
+            "Tickets that are passes → cards → never tokens. So some tickets are not tokens. I true.",
+            "Tickets outside passes may lie outside cards → II not definite.",
+            "Only I follows."
+          ],
+          "difficulty": "hard",
+          "topic": "syllogism"
+        },
+        {
+          "id": "m1-rea-20",
+          "prompt": "Statement: M > N ≥ O = P < Q\nConclusions:\nI. M > P\nII. Q > N",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "A",
+          "explanation": "M > N ≥ O = P gives M > P, so I is true. Between N and Q the signs change direction (N ≥ … P < Q), so II is not sure.",
+          "steps": [
+            "I: M > N ≥ O = P → all signs point one way → M > P. True.",
+            "II: Q > P = O ≤ N → direction changes → no relation.",
+            "Only I follows."
+          ],
+          "difficulty": "easy",
+          "topic": "inequality"
+        },
+        {
+          "id": "m1-rea-21",
+          "prompt": "Statements: R ≤ S < T; U ≥ T; V = S\nConclusions:\nI. U > V\nII. R < U",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "E",
+          "explanation": "Join the pieces: R ≤ S < T ≤ U and V = S. So U ≥ T > S = V → U > V, and R ≤ S < T ≤ U → R < U. Both true.",
+          "steps": [
+            "Combined chain: R ≤ S (= V) < T ≤ U.",
+            "I: U ≥ T > S = V → U > V. True.",
+            "II: R ≤ S < T ≤ U → R < U. True.",
+            "Both follow."
+          ],
+          "difficulty": "medium",
+          "topic": "inequality"
+        },
+        {
+          "id": "m1-rea-22",
+          "passage": "In the following questions, the symbols %, $, &, # and @ are used with these meanings:\n'P % Q' means 'P is not greater than Q'.\n'P $ Q' means 'P is neither smaller than nor equal to Q'.\n'P & Q' means 'P is not smaller than Q'.\n'P # Q' means 'P is neither greater than nor smaller than Q'.\n'P @ Q' means 'P is neither greater than nor equal to Q'.\nAssume the given statements to be true and decide which of the conclusions definitely follow.",
+          "prompt": "Statements: K $ L, L & M, M # N\nConclusions:\nI. L $ N\nII. N # L",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "C",
+          "explanation": "Decoded: K > L ≥ M = N, so L ≥ N. 'L > N' alone is not sure and 'N = L' alone is not sure, but one of the two must be true → Either I or II.",
+          "steps": [
+            "Decode first: % = '≤', $ = '>', & = '≥', # = '=', @ = '<'.",
+            "Statements become K > L ≥ M = N → L ≥ N.",
+            "I: L > N (not sure). II: N = L (not sure).",
+            "Same pair, together they make L ≥ N → Either I or II follows."
+          ],
+          "difficulty": "medium",
+          "topic": "inequality"
+        },
+        {
+          "id": "m1-rea-23",
+          "passage": "In the following questions, the symbols %, $, &, # and @ are used with these meanings:\n'P % Q' means 'P is not greater than Q'.\n'P $ Q' means 'P is neither smaller than nor equal to Q'.\n'P & Q' means 'P is not smaller than Q'.\n'P # Q' means 'P is neither greater than nor smaller than Q'.\n'P @ Q' means 'P is neither greater than nor equal to Q'.\nAssume the given statements to be true and decide which of the conclusions definitely follow.",
+          "prompt": "Statements: D @ E, E % F, G & F, H $ G\nConclusions:\nI. H % F\nII. F % D",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "D",
+          "explanation": "Decoded: D < E ≤ F ≤ G < H. So H > F (I says H ≤ F — false) and F > D (II says F ≤ D — false). Neither follows.",
+          "steps": [
+            "Decode first: % = '≤', $ = '>', & = '≥', # = '=', @ = '<'.",
+            "Chain: D < E ≤ F ≤ G < H.",
+            "I: H % F means H ≤ F, but actually H > F → false.",
+            "II: F % D means F ≤ D, but actually F > D → false.",
+            "Neither follows."
+          ],
+          "difficulty": "hard",
+          "topic": "inequality"
+        },
+        {
+          "id": "m1-rea-24",
+          "passage": "In a certain code language:\n'gold price rise now' is written as 'ka ze mo pi'\n'now price fall sure' is written as 'ra pi tu ze'\n'sure market rise open' is written as 'fi ka lo tu'\n'fall open gold' is written as 'mo fi ra'",
+          "prompt": "What is the code for 'sure'?",
+          "options": [
+            "ka",
+            "tu",
+            "ra",
+            "fi",
+            "lo"
+          ],
+          "answer": "B",
+          "explanation": "'sure' is in the 2nd and 3rd sentences. The only code common to both is 'tu'.",
+          "steps": [
+            "Sentence 2 codes: ra pi tu ze. Sentence 3 codes: fi ka lo tu.",
+            "Common code = tu.",
+            "So 'sure' = tu."
+          ],
+          "difficulty": "easy",
+          "topic": "coding-decoding"
+        },
+        {
+          "id": "m1-rea-25",
+          "passage": "In a certain code language:\n'gold price rise now' is written as 'ka ze mo pi'\n'now price fall sure' is written as 'ra pi tu ze'\n'sure market rise open' is written as 'fi ka lo tu'\n'fall open gold' is written as 'mo fi ra'",
+          "prompt": "Which word is coded as 'lo'?",
+          "options": [
+            "open",
+            "sure",
+            "rise",
+            "market",
+            "fall"
+          ],
+          "answer": "D",
+          "explanation": "Sentence 3 is 'sure market rise open' = 'fi ka lo tu'. sure = tu, rise = ka (common to sentences 1 and 3), open = fi (common to sentences 3 and 4). The code left, 'lo', is 'market'.",
+          "steps": [
+            "rise is in sentences 1 and 3 → common code ka.",
+            "open is in sentences 3 and 4 → common code fi. sure = tu.",
+            "Sentence 3 leftover: market = lo."
+          ],
+          "difficulty": "medium",
+          "topic": "coding-decoding"
+        },
+        {
+          "id": "m1-rea-26",
+          "passage": "In a certain code language:\n'gold price rise now' is written as 'ka ze mo pi'\n'now price fall sure' is written as 'ra pi tu ze'\n'sure market rise open' is written as 'fi ka lo tu'\n'fall open gold' is written as 'mo fi ra'",
+          "prompt": "What does the code 'pi' stand for?",
+          "options": [
+            "price",
+            "now",
+            "gold",
+            "fall",
+            "Either 'price' or 'now'"
+          ],
+          "answer": "E",
+          "explanation": "'price' and 'now' always appear together (sentences 1 and 2), and so do the codes 'ze' and 'pi'. We cannot tell which one is 'pi'.",
+          "steps": [
+            "Sentences 1 and 2 share the words 'price', 'now' and the codes 'ze', 'pi'.",
+            "No other sentence has either word, so we cannot split them.",
+            "'pi' = either 'price' or 'now'."
+          ],
+          "difficulty": "hard",
+          "topic": "coding-decoding"
+        },
+        {
+          "id": "m1-rea-27",
+          "prompt": "In a certain code language, 'BRANCH' is written as 'CQBMDG'. How will 'DEPOSIT' be written in that code language?",
+          "options": [
+            "EFQPTJU",
+            "CFORRJS",
+            "EDQNHTU",
+            "EDQNTHU",
+            "EDQOTHU"
+          ],
+          "answer": "D",
+          "explanation": "The letters are moved +1, −1, +1, −1 … in turn. D+1 = E, E−1 = D, P+1 = Q, O−1 = N, S+1 = T, I−1 = H, T+1 = U → EDQNTHU.",
+          "steps": [
+            "BRANCH → CQBMDG: B+1, R−1, A+1, N−1, C+1, H−1.",
+            "Apply the same to DEPOSIT: D+1 = E, E−1 = D, P+1 = Q, O−1 = N.",
+            "S+1 = T, I−1 = H, T+1 = U → EDQNTHU."
+          ],
+          "difficulty": "medium",
+          "topic": "coding-decoding"
+        },
+        {
+          "id": "m1-rea-28",
+          "prompt": "P is the father of Q. Q is the sister of R. R is married to S. T is the son of R and S. How is P related to T?",
+          "options": [
+            "Father",
+            "Uncle",
+            "Grandfather",
+            "Father-in-law",
+            "Brother"
+          ],
+          "answer": "C",
+          "explanation": "Q and R are siblings, so P is R's father too. T is R's son. Father's father (or mother's father) = grandfather.",
+          "steps": [
+            "Q is R's sister → P is father of both Q and R.",
+            "T is the son of R.",
+            "P is the father of T's parent → P is T's grandfather."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "family",
+            "note": "P is T's grandfather.",
+            "people": [
+              {
+                "id": "P",
+                "label": "P",
+                "gender": "m"
+              },
+              {
+                "id": "Q",
+                "label": "Q",
+                "gender": "f"
+              },
+              {
+                "id": "R",
+                "label": "R"
+              },
+              {
+                "id": "S",
+                "label": "S"
+              },
+              {
+                "id": "T",
+                "label": "T",
+                "gender": "m"
+              }
+            ],
+            "couples": [
+              [
+                "R",
+                "S"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "P"
+                ],
+                "child": "Q"
+              },
+              {
+                "parents": [
+                  "P"
+                ],
+                "child": "R"
+              },
+              {
+                "parents": [
+                  "R",
+                  "S"
+                ],
+                "child": "T"
+              }
+            ],
+            "highlight": [
+              "P",
+              "T"
+            ]
+          },
+          "topic": "blood-relations"
+        },
+        {
+          "id": "m1-rea-29",
+          "passage": "In a certain code:\n'P @ Q' means 'P is the father of Q'.\n'P # Q' means 'P is the sister of Q'.\n'P $ Q' means 'P is the wife of Q'.\n'P % Q' means 'P is the son of Q'.\n'P & Q' means 'P is the mother of Q'.",
+          "prompt": "If 'M @ N # O $ R % T', how is R related to M?",
+          "options": [
+            "Son",
+            "Son-in-law",
+            "Brother-in-law",
+            "Nephew",
+            "Father-in-law"
+          ],
+          "answer": "B",
+          "explanation": "M is the father of N, and N is the sister of O → M is O's father. O is the wife of R. So R is the husband of M's daughter → son-in-law.",
+          "steps": [
+            "M @ N → M is N's father.",
+            "N # O → N is O's sister, so M is O's father too.",
+            "O $ R → O (female) is R's wife.",
+            "R % T only tells R is male (son of T).",
+            "Daughter's husband = son-in-law."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "family",
+            "note": "R is M's son-in-law.",
+            "people": [
+              {
+                "id": "M",
+                "label": "M",
+                "gender": "m"
+              },
+              {
+                "id": "N",
+                "label": "N",
+                "gender": "f"
+              },
+              {
+                "id": "O",
+                "label": "O",
+                "gender": "f"
+              },
+              {
+                "id": "R",
+                "label": "R",
+                "gender": "m"
+              },
+              {
+                "id": "T",
+                "label": "T"
+              }
+            ],
+            "couples": [
+              [
+                "R",
+                "O"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "M"
+                ],
+                "child": "N"
+              },
+              {
+                "parents": [
+                  "M"
+                ],
+                "child": "O"
+              },
+              {
+                "parents": [
+                  "T"
+                ],
+                "child": "R"
+              }
+            ],
+            "highlight": [
+              "M",
+              "R"
+            ]
+          },
+          "topic": "blood-relations"
+        },
+        {
+          "id": "m1-rea-30",
+          "passage": "In a certain code:\n'P @ Q' means 'P is the father of Q'.\n'P # Q' means 'P is the sister of Q'.\n'P $ Q' means 'P is the wife of Q'.\n'P % Q' means 'P is the son of Q'.\n'P & Q' means 'P is the mother of Q'.",
+          "prompt": "Which of the following expressions shows that K is the paternal grandmother of J?",
+          "options": [
+            "K & L @ J",
+            "K & L & J",
+            "J % L % K",
+            "K $ L @ J",
+            "K # L @ J"
+          ],
+          "answer": "A",
+          "explanation": "K & L @ J means K is the mother of L and L is the father of J. Father's mother = paternal grandmother. (In 'J % L % K' K is a grandparent, but K's gender is not known.)",
+          "steps": [
+            "K & L @ J: K mother of L, L father of J → K is the father's mother ✓.",
+            "K & L & J: L is J's mother → K is the maternal grandmother.",
+            "J % L % K: K is L's parent but K may be male or female → not sure.",
+            "K $ L @ J: K is L's wife → K is J's mother. K # L @ J: K is L's sister → K is J's aunt."
+          ],
+          "difficulty": "hard",
+          "topic": "blood-relations"
+        },
+        {
+          "id": "m1-rea-31",
+          "prompt": "Ravi starts from point X and walks 12 m towards North. He turns right and walks 9 m, then turns right again and walks 4 m. Finally, he turns left and walks 6 m to reach point Y. How far and in which direction is point Y from point X?",
+          "options": [
+            "17 m, North-West",
+            "15 m, East",
+            "17 m, North-East",
+            "23 m, North-East",
+            "13 m, South-East"
+          ],
+          "answer": "C",
+          "explanation": "Net movement: East 9 + 6 = 15 m, North 12 − 4 = 8 m. Distance = √(15² + 8²) = √289 = 17 m. He is to the north and east of X → North-East.",
+          "steps": [
+            "North 12 → right means East 9 → right means South 4 → left means East 6.",
+            "East total = 9 + 6 = 15 m. North total = 12 − 4 = 8 m.",
+            "Distance = √(225 + 64) = 17 m, towards North-East."
+          ],
+          "shortcut": "8, 15, 17 is a Pythagorean triplet — remember it.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "path",
+            "start": "X",
+            "end": "Y",
+            "steps": [
+              {
+                "dir": "N",
+                "dist": 12
+              },
+              {
+                "dir": "E",
+                "dist": 9
+              },
+              {
+                "dir": "S",
+                "dist": 4
+              },
+              {
+                "dir": "E",
+                "dist": 6
+              }
+            ],
+            "note": "Y is 17 m North-East of X."
+          },
+          "topic": "direction-distance"
+        },
+        {
+          "id": "m1-rea-32",
+          "prompt": "Point A is 9 m west of point B. Point C is 5 m south of point B. Point D is 3 m east of point C. What is the shortest distance between A and D, and in which direction is D from A?",
+          "options": [
+            "12 m, South-East",
+            "13 m, North-East",
+            "17 m, South-East",
+            "13 m, South-East",
+            "13 m, South-West"
+          ],
+          "answer": "D",
+          "explanation": "Take B as the centre. A is 9 m west of B; D is 3 m east and 5 m south of B. So from A, D is 9 + 3 = 12 m east and 5 m south. Distance = √(144 + 25) = 13 m, South-East.",
+          "steps": [
+            "From A to B: 9 m East. From B to C: 5 m South. From C to D: 3 m East.",
+            "Total East = 12 m, total South = 5 m.",
+            "Distance = √(12² + 5²) = 13 m → D is South-East of A."
+          ],
+          "shortcut": "5, 12, 13 is a Pythagorean triplet.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "path",
+            "start": "A",
+            "end": "D",
+            "steps": [
+              {
+                "dir": "E",
+                "dist": 9
+              },
+              {
+                "dir": "S",
+                "dist": 5
+              },
+              {
+                "dir": "E",
+                "dist": 3
+              }
+            ],
+            "note": "A → B → C → D. D is 13 m South-East of A."
+          },
+          "topic": "direction-distance"
+        },
+        {
+          "id": "m1-rea-33",
+          "prompt": "Among six friends P, Q, R, S, T and U, each has a different height. Q is taller than only T. R is taller than P but shorter than U. S is shorter than R but taller than P. Who is the third tallest?",
+          "options": [
+            "R",
+            "S",
+            "P",
+            "U",
+            "Q"
+          ],
+          "answer": "B",
+          "explanation": "Order from tallest: U, R, S, P, Q, T. The third tallest is S.",
+          "steps": [
+            "Q is taller than only T → T is shortest, Q is 5th.",
+            "U > R > P and R > S > P → U > R > S > P.",
+            "Full order: U, R, S, P, Q, T → 3rd tallest = S."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "order",
+            "items": [
+              "U",
+              "R",
+              "S",
+              "P",
+              "Q",
+              "T"
+            ],
+            "axis": "Tallest → Shortest"
+          },
+          "topic": "order-ranking"
+        },
+        {
+          "id": "m1-rea-34",
+          "passage": "Study the following arrangement carefully and answer the question:\nK 3 @ R E 7 # 5 M & B 9 % T 2 U * 8 J $ 4 A W 6",
+          "prompt": "How many numbers in the arrangement are immediately preceded by a letter and immediately followed by a symbol?",
+          "options": [
+            "Three",
+            "One",
+            "Two",
+            "Four",
+            "Five"
+          ],
+          "answer": "A",
+          "explanation": "Look for the pattern Letter – Number – Symbol: K 3 @, E 7 #, B 9 %. That is three.",
+          "steps": [
+            "Pattern needed: Letter, Number, Symbol.",
+            "K 3 @ ✓, E 7 # ✓, B 9 % ✓.",
+            "Others like T 2 U or $ 4 A do not fit → 3."
+          ],
+          "difficulty": "medium",
+          "topic": "alphanumeric-series"
+        },
+        {
+          "id": "m1-rea-35",
+          "passage": "Study the following arrangement carefully and answer the question:\nK 3 @ R E 7 # 5 M & B 9 % T 2 U * 8 J $ 4 A W 6",
+          "prompt": "Which element is 4th to the right of the 10th element from the right end?",
+          "options": [
+            "8",
+            "$",
+            "*",
+            "4",
+            "J"
+          ],
+          "answer": "E",
+          "explanation": "There are 24 elements. 10th from the right = 15th from the left = '2'. Moving 4 to the right of it: U, *, 8, J → J.",
+          "steps": [
+            "Total elements = 24.",
+            "10th from right = (24 − 10 + 1) = 15th from left = 2.",
+            "4th to the right of 2: U, *, 8, J → J."
+          ],
+          "shortcut": "Combine first: 10th from right, then 4 to the right → (10 − 4) = 6th from the right = J.",
+          "difficulty": "easy",
+          "topic": "alphanumeric-series"
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "m2-rea-01",
+          "passage": "Eight boxes — A, B, C, D, E, F, G and H — are kept one above the other in a single stack. The bottom position is numbered 1 and the top position is numbered 8.\n• Three boxes are kept between box A and box D, and box D is kept below box A.\n• Only one box is kept between box D and box G.\n• Box E is kept immediately above box G.\n• Two boxes are kept between box E and box C.\n• Box F is kept somewhere above box C.\n• Box H is kept somewhere above box A.\n• Box B is kept somewhere below box E.",
+          "prompt": "Which box is kept at the top of the stack?",
+          "options": [
+            "C",
+            "H",
+            "A",
+            "D",
+            "F"
+          ],
+          "answer": "E",
+          "explanation": "Final stack (top → bottom): F, C, H, A, E, G, B, D. Box F is at the top.",
+          "steps": [
+            "A is 4 places above D. H must be above A, so A cannot be on top → D can only be 1, 2 or 3.",
+            "D = 2 → A = 6, G = 4, E = 5, C = 8 → nothing is left above C for F. ✗",
+            "D = 3 → A = 7, so H = 8; G = 1 (G = 5 would put E on 6 and leave no place for C), E = 2, C = 5, F = 6, and B (below E) must be 1 — taken by G. ✗",
+            "D = 1 → A = 5, G = 3, E = 4, C = 7, F = 8, H = 6, B = 2 ✓."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Position",
+              "Box"
+            ],
+            "rows": [
+              [
+                "8",
+                "F"
+              ],
+              [
+                "7",
+                "C"
+              ],
+              [
+                "6",
+                "H"
+              ],
+              [
+                "5",
+                "A"
+              ],
+              [
+                "4",
+                "E"
+              ],
+              [
+                "3",
+                "G"
+              ],
+              [
+                "2",
+                "B"
+              ],
+              [
+                "1",
+                "D"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m2-rea-02",
+          "passage": "Eight boxes — A, B, C, D, E, F, G and H — are kept one above the other in a single stack. The bottom position is numbered 1 and the top position is numbered 8.\n• Three boxes are kept between box A and box D, and box D is kept below box A.\n• Only one box is kept between box D and box G.\n• Box E is kept immediately above box G.\n• Two boxes are kept between box E and box C.\n• Box F is kept somewhere above box C.\n• Box H is kept somewhere above box A.\n• Box B is kept somewhere below box E.",
+          "prompt": "How many boxes are kept between box B and box H?",
+          "options": [
+            "Two",
+            "Four",
+            "Five",
+            "Three",
+            "One"
+          ],
+          "answer": "D",
+          "explanation": "Final stack (top → bottom): F, C, H, A, E, G, B, D. B is at 2 and H is at 6. Positions 3, 4, 5 lie between → three boxes.",
+          "steps": [
+            "B = position 2, H = position 6.",
+            "Between: G (3), E (4), A (5) → 3 boxes."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Position",
+              "Box"
+            ],
+            "rows": [
+              [
+                "8",
+                "F"
+              ],
+              [
+                "7",
+                "C"
+              ],
+              [
+                "6",
+                "H"
+              ],
+              [
+                "5",
+                "A"
+              ],
+              [
+                "4",
+                "E"
+              ],
+              [
+                "3",
+                "G"
+              ],
+              [
+                "2",
+                "B"
+              ],
+              [
+                "1",
+                "D"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m2-rea-03",
+          "passage": "Eight boxes — A, B, C, D, E, F, G and H — are kept one above the other in a single stack. The bottom position is numbered 1 and the top position is numbered 8.\n• Three boxes are kept between box A and box D, and box D is kept below box A.\n• Only one box is kept between box D and box G.\n• Box E is kept immediately above box G.\n• Two boxes are kept between box E and box C.\n• Box F is kept somewhere above box C.\n• Box H is kept somewhere above box A.\n• Box B is kept somewhere below box E.",
+          "prompt": "Which box is kept immediately below box C?",
+          "options": [
+            "A",
+            "H",
+            "F",
+            "E",
+            "G"
+          ],
+          "answer": "B",
+          "explanation": "Final stack (top → bottom): F, C, H, A, E, G, B, D. C is at position 7, so the box just below it (position 6) is H.",
+          "steps": [
+            "C = 7.",
+            "Position 6 = H."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Position",
+              "Box"
+            ],
+            "rows": [
+              [
+                "8",
+                "F"
+              ],
+              [
+                "7",
+                "C"
+              ],
+              [
+                "6",
+                "H"
+              ],
+              [
+                "5",
+                "A"
+              ],
+              [
+                "4",
+                "E"
+              ],
+              [
+                "3",
+                "G"
+              ],
+              [
+                "2",
+                "B"
+              ],
+              [
+                "1",
+                "D"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m2-rea-04",
+          "passage": "Eight boxes — A, B, C, D, E, F, G and H — are kept one above the other in a single stack. The bottom position is numbered 1 and the top position is numbered 8.\n• Three boxes are kept between box A and box D, and box D is kept below box A.\n• Only one box is kept between box D and box G.\n• Box E is kept immediately above box G.\n• Two boxes are kept between box E and box C.\n• Box F is kept somewhere above box C.\n• Box H is kept somewhere above box A.\n• Box B is kept somewhere below box E.",
+          "prompt": "Which box is kept exactly in the middle of box E and box H?",
+          "options": [
+            "A",
+            "C",
+            "G",
+            "B",
+            "D"
+          ],
+          "answer": "A",
+          "explanation": "Final stack (top → bottom): F, C, H, A, E, G, B, D. E is at 4 and H is at 6, so the middle position is 5 — box A.",
+          "steps": [
+            "E = 4, H = 6.",
+            "Middle = position 5 = A."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Position",
+              "Box"
+            ],
+            "rows": [
+              [
+                "8",
+                "F"
+              ],
+              [
+                "7",
+                "C"
+              ],
+              [
+                "6",
+                "H"
+              ],
+              [
+                "5",
+                "A"
+              ],
+              [
+                "4",
+                "E"
+              ],
+              [
+                "3",
+                "G"
+              ],
+              [
+                "2",
+                "B"
+              ],
+              [
+                "1",
+                "D"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m2-rea-05",
+          "passage": "Eight boxes — A, B, C, D, E, F, G and H — are kept one above the other in a single stack. The bottom position is numbered 1 and the top position is numbered 8.\n• Three boxes are kept between box A and box D, and box D is kept below box A.\n• Only one box is kept between box D and box G.\n• Box E is kept immediately above box G.\n• Two boxes are kept between box E and box C.\n• Box F is kept somewhere above box C.\n• Box H is kept somewhere above box A.\n• Box B is kept somewhere below box E.",
+          "prompt": "Four of the following five pairs are alike in a certain way based on the stack and so form a group. Which pair does NOT belong to that group?",
+          "options": [
+            "F, C",
+            "C, H",
+            "E, B",
+            "A, E",
+            "G, B"
+          ],
+          "answer": "C",
+          "explanation": "Final stack (top → bottom): F, C, H, A, E, G, B, D. In each pair the second box is kept immediately below the first: F–C, C–H, A–E, G–B. Below E is G, not B.",
+          "steps": [
+            "Pattern: second box is just below the first box.",
+            "F→C, C→H, A→E, G→B fit.",
+            "Just below E is G, so 'E, B' is the odd pair."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Position",
+              "Box"
+            ],
+            "rows": [
+              [
+                "8",
+                "F"
+              ],
+              [
+                "7",
+                "C"
+              ],
+              [
+                "6",
+                "H"
+              ],
+              [
+                "5",
+                "A"
+              ],
+              [
+                "4",
+                "E"
+              ],
+              [
+                "3",
+                "G"
+              ],
+              [
+                "2",
+                "B"
+              ],
+              [
+                "1",
+                "D"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m2-rea-06",
+          "passage": "Six persons — J, K, L, M, N and O — were born in six different months of the same year: January, March, April, June, August and October. Each of them likes a different sport among Hockey, Cricket, Tennis, Chess, Football and Golf.\n• J was born in a month having 30 days.\n• Only one person was born between J and K, and K was born after J.\n• Only one person was born between M and J.\n• N was born after K. M was born before O.\n• The one who likes Hockey was born in a month having 31 days, immediately after the one who likes Tennis.\n• L likes Tennis.\n• The one who likes Golf was born immediately after the one who likes Chess.\n• The one who likes Cricket was born in a month having 30 days.",
+          "prompt": "Who was born in June?",
+          "options": [
+            "L",
+            "J",
+            "O",
+            "K",
+            "N"
+          ],
+          "answer": "A",
+          "explanation": "Final table: January M-Chess, March O-Golf, April J-Cricket, June L-Tennis, August K-Hockey, October N-Football. L was born in June.",
+          "steps": [
+            "Only April and June have 30 days in this list. J is in April or June.",
+            "If J = June, K (one person after) = October, and N has no month after K. ✗ So J = April, K = August, N = October.",
+            "One person between M and J → M = January. O comes after M → O and L share March and June.",
+            "Hockey (a 31-day month) comes just after Tennis (L). L can only be in March or June → Tennis = June, Hockey = August (K). So L = June, O = March.",
+            "Cricket is in a 30-day month → April (J). Golf just after Chess → Chess = January (M), Golf = March (O). N gets Football."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Month",
+              "Person",
+              "Sport"
+            ],
+            "rows": [
+              [
+                "January",
+                "M",
+                "Chess"
+              ],
+              [
+                "March",
+                "O",
+                "Golf"
+              ],
+              [
+                "April",
+                "J",
+                "Cricket"
+              ],
+              [
+                "June",
+                "L",
+                "Tennis"
+              ],
+              [
+                "August",
+                "K",
+                "Hockey"
+              ],
+              [
+                "October",
+                "N",
+                "Football"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m2-rea-07",
+          "passage": "Six persons — J, K, L, M, N and O — were born in six different months of the same year: January, March, April, June, August and October. Each of them likes a different sport among Hockey, Cricket, Tennis, Chess, Football and Golf.\n• J was born in a month having 30 days.\n• Only one person was born between J and K, and K was born after J.\n• Only one person was born between M and J.\n• N was born after K. M was born before O.\n• The one who likes Hockey was born in a month having 31 days, immediately after the one who likes Tennis.\n• L likes Tennis.\n• The one who likes Golf was born immediately after the one who likes Chess.\n• The one who likes Cricket was born in a month having 30 days.",
+          "prompt": "Which sport does J like?",
+          "options": [
+            "Golf",
+            "Cricket",
+            "Chess",
+            "Football",
+            "Hockey"
+          ],
+          "answer": "B",
+          "explanation": "Final table: January M-Chess, March O-Golf, April J-Cricket, June L-Tennis, August K-Hockey, October N-Football. J was born in April, and Cricket must be in a 30-day month that is not June (Tennis) → J likes Cricket.",
+          "steps": [
+            "J = April.",
+            "Cricket is in a 30-day month: April or June. June is Tennis.",
+            "So Cricket = April = J."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Month",
+              "Person",
+              "Sport"
+            ],
+            "rows": [
+              [
+                "January",
+                "M",
+                "Chess"
+              ],
+              [
+                "March",
+                "O",
+                "Golf"
+              ],
+              [
+                "April",
+                "J",
+                "Cricket"
+              ],
+              [
+                "June",
+                "L",
+                "Tennis"
+              ],
+              [
+                "August",
+                "K",
+                "Hockey"
+              ],
+              [
+                "October",
+                "N",
+                "Football"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m2-rea-08",
+          "passage": "Six persons — J, K, L, M, N and O — were born in six different months of the same year: January, March, April, June, August and October. Each of them likes a different sport among Hockey, Cricket, Tennis, Chess, Football and Golf.\n• J was born in a month having 30 days.\n• Only one person was born between J and K, and K was born after J.\n• Only one person was born between M and J.\n• N was born after K. M was born before O.\n• The one who likes Hockey was born in a month having 31 days, immediately after the one who likes Tennis.\n• L likes Tennis.\n• The one who likes Golf was born immediately after the one who likes Chess.\n• The one who likes Cricket was born in a month having 30 days.",
+          "prompt": "How many persons were born between M and the one who likes Hockey?",
+          "options": [
+            "Two",
+            "Four",
+            "Three",
+            "One",
+            "None"
+          ],
+          "answer": "C",
+          "explanation": "Final table: January M-Chess, March O-Golf, April J-Cricket, June L-Tennis, August K-Hockey, October N-Football. M is in January and Hockey (K) is in August. O, J and L are born between them → three.",
+          "steps": [
+            "M = January, Hockey = K = August.",
+            "Between them: March (O), April (J), June (L) → 3 persons."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Month",
+              "Person",
+              "Sport"
+            ],
+            "rows": [
+              [
+                "January",
+                "M",
+                "Chess"
+              ],
+              [
+                "March",
+                "O",
+                "Golf"
+              ],
+              [
+                "April",
+                "J",
+                "Cricket"
+              ],
+              [
+                "June",
+                "L",
+                "Tennis"
+              ],
+              [
+                "August",
+                "K",
+                "Hockey"
+              ],
+              [
+                "October",
+                "N",
+                "Football"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m2-rea-09",
+          "passage": "Six persons — J, K, L, M, N and O — were born in six different months of the same year: January, March, April, June, August and October. Each of them likes a different sport among Hockey, Cricket, Tennis, Chess, Football and Golf.\n• J was born in a month having 30 days.\n• Only one person was born between J and K, and K was born after J.\n• Only one person was born between M and J.\n• N was born after K. M was born before O.\n• The one who likes Hockey was born in a month having 31 days, immediately after the one who likes Tennis.\n• L likes Tennis.\n• The one who likes Golf was born immediately after the one who likes Chess.\n• The one who likes Cricket was born in a month having 30 days.",
+          "prompt": "Who among the following were born in months having 30 days?",
+          "options": [
+            "O and J",
+            "L and K",
+            "M and N",
+            "J and L",
+            "J and K"
+          ],
+          "answer": "D",
+          "explanation": "Final table: January M-Chess, March O-Golf, April J-Cricket, June L-Tennis, August K-Hockey, October N-Football. The 30-day months here are April (J) and June (L).",
+          "steps": [
+            "30-day months in the list: April and June.",
+            "April = J, June = L."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Month",
+              "Person",
+              "Sport"
+            ],
+            "rows": [
+              [
+                "January",
+                "M",
+                "Chess"
+              ],
+              [
+                "March",
+                "O",
+                "Golf"
+              ],
+              [
+                "April",
+                "J",
+                "Cricket"
+              ],
+              [
+                "June",
+                "L",
+                "Tennis"
+              ],
+              [
+                "August",
+                "K",
+                "Hockey"
+              ],
+              [
+                "October",
+                "N",
+                "Football"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m2-rea-10",
+          "passage": "Six persons — J, K, L, M, N and O — were born in six different months of the same year: January, March, April, June, August and October. Each of them likes a different sport among Hockey, Cricket, Tennis, Chess, Football and Golf.\n• J was born in a month having 30 days.\n• Only one person was born between J and K, and K was born after J.\n• Only one person was born between M and J.\n• N was born after K. M was born before O.\n• The one who likes Hockey was born in a month having 31 days, immediately after the one who likes Tennis.\n• L likes Tennis.\n• The one who likes Golf was born immediately after the one who likes Chess.\n• The one who likes Cricket was born in a month having 30 days.",
+          "prompt": "Which of the following combinations is correct?",
+          "options": [
+            "March – O – Chess",
+            "August – L – Hockey",
+            "January – M – Golf",
+            "April – J – Tennis",
+            "October – N – Football"
+          ],
+          "answer": "E",
+          "explanation": "Final table: January M-Chess, March O-Golf, April J-Cricket, June L-Tennis, August K-Hockey, October N-Football. Only 'October – N – Football' matches.",
+          "steps": [
+            "March is O but O likes Golf; August is K, not L.",
+            "January M likes Chess, not Golf; April J likes Cricket, not Tennis.",
+            "October – N – Football is correct."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Month",
+              "Person",
+              "Sport"
+            ],
+            "rows": [
+              [
+                "January",
+                "M",
+                "Chess"
+              ],
+              [
+                "March",
+                "O",
+                "Golf"
+              ],
+              [
+                "April",
+                "J",
+                "Cricket"
+              ],
+              [
+                "June",
+                "L",
+                "Tennis"
+              ],
+              [
+                "August",
+                "K",
+                "Hockey"
+              ],
+              [
+                "October",
+                "N",
+                "Football"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m2-rea-11",
+          "passage": "Eight persons — R, S, T, U, V, W, X and Y — are sitting in a straight row. Some of them face north and the others face south.\n• W sits at one of the extreme ends of the row and faces north. S sits at the other extreme end and faces south.\n• W is an immediate neighbour of T, and T faces the direction opposite to W.\n• T sits second to the left of R. R faces north.\n• Y sits immediately to the left of R and faces the same direction as R.\n• V sits second to the right of Y. The immediate neighbours of V face opposite directions.\n• U sits immediately to the left of V, and U and V face the same direction.\n• X sits immediately to the left of U and faces north.",
+          "prompt": "Who sits immediately to the right of T?",
+          "options": [
+            "Y",
+            "R",
+            "S",
+            "W",
+            "X"
+          ],
+          "answer": "D",
+          "explanation": "Row: W(N) T(S) Y(N) R(N) V(S) U(S) X(N) S(S) — N = faces north, S = faces south. T faces south, so T's right is towards W's side. W sits immediately to the right of T.",
+          "steps": [
+            "R faces north. Y is just left of R (same facing) and T is second to the left of R → T, Y, R in a row.",
+            "V is second to the right of Y (Y faces north) → V sits just right of R.",
+            "If V faced north, the seat to V's left would be R — but U must be there. ✗ So V faces south, U sits on V's left (the next seat) and faces south.",
+            "X sits just to the left of U (U faces south → the next seat). So: T, Y, R, V, U, X.",
+            "W must be next to T and S at the other end → W T Y R V U X S. V's neighbours R (north) and U (south) face opposite ways ✓."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "W",
+              "T",
+              "Y",
+              "R",
+              "V",
+              "U",
+              "X",
+              "S"
+            ],
+            "facing": [
+              "north",
+              "south",
+              "north",
+              "north",
+              "south",
+              "south",
+              "north",
+              "south"
+            ],
+            "note": "For a person facing south, left and right are reversed."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m2-rea-12",
+          "passage": "Eight persons — R, S, T, U, V, W, X and Y — are sitting in a straight row. Some of them face north and the others face south.\n• W sits at one of the extreme ends of the row and faces north. S sits at the other extreme end and faces south.\n• W is an immediate neighbour of T, and T faces the direction opposite to W.\n• T sits second to the left of R. R faces north.\n• Y sits immediately to the left of R and faces the same direction as R.\n• V sits second to the right of Y. The immediate neighbours of V face opposite directions.\n• U sits immediately to the left of V, and U and V face the same direction.\n• X sits immediately to the left of U and faces north.",
+          "prompt": "How many persons in the row face north?",
+          "options": [
+            "Three",
+            "Four",
+            "Five",
+            "Two",
+            "Six"
+          ],
+          "answer": "B",
+          "explanation": "Row: W(N) T(S) Y(N) R(N) V(S) U(S) X(N) S(S) — N = faces north, S = faces south. W, Y, R and X face north → four persons.",
+          "steps": [
+            "North: W, Y, R, X.",
+            "South: T, V, U, S.",
+            "Answer: 4."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "W",
+              "T",
+              "Y",
+              "R",
+              "V",
+              "U",
+              "X",
+              "S"
+            ],
+            "facing": [
+              "north",
+              "south",
+              "north",
+              "north",
+              "south",
+              "south",
+              "north",
+              "south"
+            ],
+            "note": "For a person facing south, left and right are reversed."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m2-rea-13",
+          "passage": "Eight persons — R, S, T, U, V, W, X and Y — are sitting in a straight row. Some of them face north and the others face south.\n• W sits at one of the extreme ends of the row and faces north. S sits at the other extreme end and faces south.\n• W is an immediate neighbour of T, and T faces the direction opposite to W.\n• T sits second to the left of R. R faces north.\n• Y sits immediately to the left of R and faces the same direction as R.\n• V sits second to the right of Y. The immediate neighbours of V face opposite directions.\n• U sits immediately to the left of V, and U and V face the same direction.\n• X sits immediately to the left of U and faces north.",
+          "prompt": "Who sits third to the left of V?",
+          "options": [
+            "T",
+            "X",
+            "Y",
+            "W",
+            "S"
+          ],
+          "answer": "E",
+          "explanation": "Row: W(N) T(S) Y(N) R(N) V(S) U(S) X(N) S(S) — N = faces north, S = faces south. V faces south, so V's left is towards U, X, S. Third to the left of V is S.",
+          "steps": [
+            "V faces south → V's left is the side of U.",
+            "Count: U (1), X (2), S (3).",
+            "Answer: S."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "W",
+              "T",
+              "Y",
+              "R",
+              "V",
+              "U",
+              "X",
+              "S"
+            ],
+            "facing": [
+              "north",
+              "south",
+              "north",
+              "north",
+              "south",
+              "south",
+              "north",
+              "south"
+            ],
+            "note": "For a person facing south, left and right are reversed."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m2-rea-14",
+          "passage": "Eight persons — R, S, T, U, V, W, X and Y — are sitting in a straight row. Some of them face north and the others face south.\n• W sits at one of the extreme ends of the row and faces north. S sits at the other extreme end and faces south.\n• W is an immediate neighbour of T, and T faces the direction opposite to W.\n• T sits second to the left of R. R faces north.\n• Y sits immediately to the left of R and faces the same direction as R.\n• V sits second to the right of Y. The immediate neighbours of V face opposite directions.\n• U sits immediately to the left of V, and U and V face the same direction.\n• X sits immediately to the left of U and faces north.",
+          "prompt": "What is the position of Y with respect to U?",
+          "options": [
+            "Third to the right of U",
+            "Third to the left of U",
+            "Second to the right of U",
+            "Immediately to the right of U",
+            "Fourth to the left of U"
+          ],
+          "answer": "A",
+          "explanation": "Row: W(N) T(S) Y(N) R(N) V(S) U(S) X(N) S(S) — N = faces north, S = faces south. U faces south, so U's right is towards V, R, Y. Y is third to the right of U.",
+          "steps": [
+            "U faces south → U's right is the side of V.",
+            "Count: V (1), R (2), Y (3).",
+            "Y is third to the right of U."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "W",
+              "T",
+              "Y",
+              "R",
+              "V",
+              "U",
+              "X",
+              "S"
+            ],
+            "facing": [
+              "north",
+              "south",
+              "north",
+              "north",
+              "south",
+              "south",
+              "north",
+              "south"
+            ],
+            "note": "For a person facing south, left and right are reversed."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m2-rea-15",
+          "passage": "Eight persons — R, S, T, U, V, W, X and Y — are sitting in a straight row. Some of them face north and the others face south.\n• W sits at one of the extreme ends of the row and faces north. S sits at the other extreme end and faces south.\n• W is an immediate neighbour of T, and T faces the direction opposite to W.\n• T sits second to the left of R. R faces north.\n• Y sits immediately to the left of R and faces the same direction as R.\n• V sits second to the right of Y. The immediate neighbours of V face opposite directions.\n• U sits immediately to the left of V, and U and V face the same direction.\n• X sits immediately to the left of U and faces north.",
+          "prompt": "Who sits exactly in the middle of Y and X?",
+          "options": [
+            "R",
+            "U",
+            "V",
+            "T",
+            "S"
+          ],
+          "answer": "C",
+          "explanation": "Row: W(N) T(S) Y(N) R(N) V(S) U(S) X(N) S(S) — N = faces north, S = faces south. Between Y and X sit R, V and U. The middle one is V.",
+          "steps": [
+            "Seats from Y to X: Y, R, V, U, X.",
+            "Middle of these = V."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "W",
+              "T",
+              "Y",
+              "R",
+              "V",
+              "U",
+              "X",
+              "S"
+            ],
+            "facing": [
+              "north",
+              "south",
+              "north",
+              "north",
+              "south",
+              "south",
+              "north",
+              "south"
+            ],
+            "note": "For a person facing south, left and right are reversed."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m2-rea-16",
+          "prompt": "Statements:\nSome kites are birds.\nNo bird is a plane.\nConclusions:\nI. Some planes are kites.\nII. Some kites are not planes.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "B",
+          "explanation": "The kites that are birds can never be planes, so some kites are not planes (II). Other kites may or may not be planes, so I is not sure.",
+          "steps": [
+            "Some kites are birds + No bird is a plane → Some kites are not planes. II true.",
+            "Kites outside birds may or may not touch planes → I not definite.",
+            "Only II follows."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "venn",
+            "note": "Planes stay away from birds; they may or may not touch kites.",
+            "circles": [
+              {
+                "label": "kites",
+                "cx": 85,
+                "cy": 100,
+                "r": 60
+              },
+              {
+                "label": "birds",
+                "cx": 165,
+                "cy": 100,
+                "r": 55
+              },
+              {
+                "label": "planes",
+                "cx": 275,
+                "cy": 100,
+                "r": 40
+              }
+            ]
+          },
+          "topic": "syllogism"
+        },
+        {
+          "id": "m2-rea-17",
+          "prompt": "Statements:\nAll shirts are jeans.\nOnly a few jeans are caps.\nConclusions:\nI. All shirts being caps is a possibility.\nII. Some jeans are not caps.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "E",
+          "explanation": "'Only a few jeans are caps' means some jeans are caps and some jeans are not caps — so II is true. The shirts can sit inside the 'caps' part of jeans, so I is possible.",
+          "steps": [
+            "Only a few jeans are caps = Some jeans are caps + Some jeans are not caps → II true.",
+            "Shirts are inside jeans; they can all lie in the part that is also caps → I possible.",
+            "Both follow."
+          ],
+          "difficulty": "medium",
+          "topic": "syllogism"
+        },
+        {
+          "id": "m2-rea-18",
+          "prompt": "Statements:\nAll cups are mugs.\nSome mugs are jugs.\nConclusions:\nI. Some jugs are cups.\nII. No jug is a cup.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "C",
+          "explanation": "Jugs touch mugs, but they may or may not touch the cups inside mugs. So neither I nor II is sure. They talk about the same pair with 'Some' and 'No', so one must be true → Either I or II.",
+          "steps": [
+            "Cups inside mugs; jugs overlap mugs somewhere.",
+            "Jugs may or may not touch cups → I and II both not definite.",
+            "'Some jugs are cups' and 'No jug is a cup' cover all cases → Either I or II."
+          ],
+          "difficulty": "medium",
+          "topic": "syllogism"
+        },
+        {
+          "id": "m2-rea-19",
+          "prompt": "Statements:\nNo van is a bus.\nAll buses are cars.\nSome cars are trucks.\nConclusions:\nI. Some trucks are vans.\nII. No car is a van.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "D",
+          "explanation": "Vans only have to stay away from buses. They may overlap the part of cars outside buses, or stay fully outside. Trucks also have no fixed link with vans. Neither conclusion is sure, and they are about different pairs.",
+          "steps": [
+            "Vans avoid buses only; cars are bigger than buses.",
+            "I: trucks and vans have no direct link → not definite.",
+            "II: vans may touch the part of cars outside buses → not definite.",
+            "Different pairs, so no Either–or → Neither follows."
+          ],
+          "difficulty": "hard",
+          "topic": "syllogism"
+        },
+        {
+          "id": "m2-rea-20",
+          "prompt": "Statement: A ≥ B > C ≤ D = E\nConclusions:\nI. A > C\nII. E ≥ C",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "E",
+          "explanation": "A ≥ B > C gives A > C. E = D ≥ C gives E ≥ C. Both are true.",
+          "steps": [
+            "I: A ≥ B > C → one strict sign on the way → A > C. True.",
+            "II: E = D ≥ C → E ≥ C. True.",
+            "Both follow."
+          ],
+          "difficulty": "easy",
+          "topic": "inequality"
+        },
+        {
+          "id": "m2-rea-21",
+          "prompt": "Statements: F < G ≤ H; I > H; J ≥ G\nConclusions:\nI. I > J\nII. F < I",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "B",
+          "explanation": "I > H ≥ G ≤ J — the direction changes at G, so I and J cannot be compared. F < G ≤ H < I gives F < I.",
+          "steps": [
+            "I: I > H ≥ G and J ≥ G → both are only 'above G' → no relation. Not definite.",
+            "II: F < G ≤ H < I → F < I. True.",
+            "Only II follows."
+          ],
+          "difficulty": "medium",
+          "topic": "inequality"
+        },
+        {
+          "id": "m2-rea-22",
+          "passage": "In the following questions, the symbols %, ©, $, ★ and δ are used with these meanings:\n'A % B' means 'A is greater than B'.\n'A © B' means 'A is smaller than B'.\n'A $ B' means 'A is equal to B'.\n'A ★ B' means 'A is either greater than or equal to B'.\n'A δ B' means 'A is either smaller than or equal to B'.\nAssume the given statements to be true and decide which of the conclusions definitely follow.",
+          "prompt": "Statements: P ★ Q, Q % R, S © R\nConclusions:\nI. P % S\nII. Q $ S",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "A",
+          "explanation": "Decoded: P ≥ Q > R > S. So P > S (I true) and Q > S, which means Q = S is false.",
+          "steps": [
+            "Decode first: % = '>', © = '<', $ = '=', ★ = '≥', δ = '≤'.",
+            "Chain: P ≥ Q > R > S.",
+            "I: P % S means P > S → true.",
+            "II: Q $ S means Q = S, but Q > S → false.",
+            "Only I follows."
+          ],
+          "difficulty": "medium",
+          "topic": "inequality"
+        },
+        {
+          "id": "m2-rea-23",
+          "passage": "In the following questions, the symbols %, ©, $, ★ and δ are used with these meanings:\n'A % B' means 'A is greater than B'.\n'A © B' means 'A is smaller than B'.\n'A $ B' means 'A is equal to B'.\n'A ★ B' means 'A is either greater than or equal to B'.\n'A δ B' means 'A is either smaller than or equal to B'.\nAssume the given statements to be true and decide which of the conclusions definitely follow.",
+          "prompt": "Statements: T δ U, U $ V, W ★ V, X © T\nConclusions:\nI. W % T\nII. T $ W",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "C",
+          "explanation": "Decoded: X < T ≤ U = V ≤ W, so W ≥ T. 'W > T' alone and 'T = W' alone are not sure, but one of them must be true → Either I or II.",
+          "steps": [
+            "Decode first: % = '>', © = '<', $ = '=', ★ = '≥', δ = '≤'.",
+            "Chain: X < T ≤ U = V ≤ W → W ≥ T.",
+            "I: W > T (not sure). II: T = W (not sure).",
+            "Same pair; together they make W ≥ T → Either I or II follows."
+          ],
+          "difficulty": "hard",
+          "topic": "inequality"
+        },
+        {
+          "id": "m2-rea-24",
+          "passage": "In a certain code language:\n'FARM' is written as 'U4N'\n'CLOUD' is written as 'X5E'\n'BRIGHT' is written as 'Y6U'",
+          "prompt": "How will 'PLANT' be written in that code language?",
+          "options": [
+            "L5U",
+            "K5T",
+            "U5K",
+            "K5U",
+            "K4U"
+          ],
+          "answer": "D",
+          "explanation": "Rule: 1st character = opposite letter of the first letter (A↔Z, B↔Y …), middle = number of letters, last character = the letter just after the last letter. PLANT: opposite of P is K, 5 letters, T + 1 = U → K5U.",
+          "steps": [
+            "FARM: F ↔ U, 4 letters, M + 1 = N → U4N. Rule found.",
+            "PLANT: P ↔ K.",
+            "5 letters; last letter T → U. Code = K5U."
+          ],
+          "shortcut": "Opposite pair trick: position + opposite position = 27 (P = 16 → 11 = K).",
+          "difficulty": "easy",
+          "topic": "coding-decoding"
+        },
+        {
+          "id": "m2-rea-25",
+          "passage": "In a certain code language:\n'FARM' is written as 'U4N'\n'CLOUD' is written as 'X5E'\n'BRIGHT' is written as 'Y6U'",
+          "prompt": "Which of the following words will be written as 'V7T' in that code language?",
+          "options": [
+            "EXPRESS",
+            "EXPORT",
+            "VESSELS",
+            "ELEMENT",
+            "ENGLAND"
+          ],
+          "answer": "A",
+          "explanation": "Rule: 1st character = opposite letter of the first letter (A↔Z, B↔Y …), middle = number of letters, last character = the letter just after the last letter. 'V7T' needs a word that starts with E (V ↔ E), has 7 letters and ends with S (S + 1 = T). Only EXPRESS fits.",
+          "steps": [
+            "V is the opposite of E → word starts with E.",
+            "7 → seven letters. T → last letter is S.",
+            "EXPORT has 6 letters; ELEMENT ends in T; ENGLAND ends in D; VESSELS starts with V.",
+            "EXPRESS fits."
+          ],
+          "difficulty": "hard",
+          "topic": "coding-decoding"
+        },
+        {
+          "id": "m2-rea-26",
+          "passage": "In a certain code language:\n'FARM' is written as 'U4N'\n'CLOUD' is written as 'X5E'\n'BRIGHT' is written as 'Y6U'",
+          "prompt": "In the code for which of the following words will the first and the last characters be the same?",
+          "options": [
+            "BABY",
+            "GOLD",
+            "ARMY",
+            "CITY",
+            "ROSE"
+          ],
+          "answer": "C",
+          "explanation": "Rule: 1st character = opposite letter of the first letter (A↔Z, B↔Y …), middle = number of letters, last character = the letter just after the last letter. ARMY → Z4Z (A ↔ Z and Y + 1 = Z). Others: BABY → Y4Z, GOLD → T4E, CITY → X4Z, ROSE → I4F.",
+          "steps": [
+            "ARMY: A ↔ Z; Y + 1 = Z → Z4Z ✓.",
+            "BABY → Y4Z, CITY → X4Z (first and last differ).",
+            "GOLD → T4E, ROSE → I4F."
+          ],
+          "difficulty": "medium",
+          "topic": "coding-decoding"
+        },
+        {
+          "id": "m2-rea-27",
+          "prompt": "In a certain code language, 'SILVER' is written as 'SFWMJT'. How will 'COPPER' be written in that code language?",
+          "options": [
+            "DPQQFS",
+            "SFQQPC",
+            "REPPOC",
+            "SFQQPD",
+            "SFQPQD"
+          ],
+          "answer": "D",
+          "explanation": "The word is written in reverse order and then each letter is moved one step forward. COPPER reversed = REPPOC → +1 each → SFQQPD.",
+          "steps": [
+            "SILVER reversed = REVLIS. Each letter + 1 → SFWMJT ✓.",
+            "COPPER reversed = REPPOC.",
+            "Each letter + 1: R→S, E→F, P→Q, P→Q, O→P, C→D → SFQQPD."
+          ],
+          "difficulty": "medium",
+          "topic": "coding-decoding"
+        },
+        {
+          "id": "m2-rea-28",
+          "prompt": "Pointing to a boy, a woman named Seema said, \"His mother is the only daughter of my mother.\" How is Seema related to the boy?",
+          "options": [
+            "Sister",
+            "Aunt",
+            "Grandmother",
+            "Cousin",
+            "Mother"
+          ],
+          "answer": "E",
+          "explanation": "The only daughter of Seema's mother is Seema herself. So the boy's mother is Seema.",
+          "steps": [
+            "'Only daughter of my mother' — Seema is a daughter of her mother, so this is Seema.",
+            "The boy's mother = Seema.",
+            "Seema is the boy's mother."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "family",
+            "note": "Seema is the boy's mother.",
+            "people": [
+              {
+                "id": "SM",
+                "label": "Seema's mother",
+                "gender": "f"
+              },
+              {
+                "id": "Se",
+                "label": "Seema",
+                "gender": "f"
+              },
+              {
+                "id": "Bo",
+                "label": "Boy",
+                "gender": "m"
+              }
+            ],
+            "children": [
+              {
+                "parents": [
+                  "SM"
+                ],
+                "child": "Se"
+              },
+              {
+                "parents": [
+                  "Se"
+                ],
+                "child": "Bo"
+              }
+            ],
+            "highlight": [
+              "Se",
+              "Bo"
+            ]
+          },
+          "topic": "blood-relations"
+        },
+        {
+          "id": "m2-rea-29",
+          "passage": "In a certain code:\n'A × B' means 'A is the brother of B'.\n'A + B' means 'A is the daughter of B'.\n'A − B' means 'A is the husband of B'.\n'A ÷ B' means 'A is the mother of B'.",
+          "prompt": "If 'P + Q − R ÷ S × T', how is S related to P?",
+          "options": [
+            "Son",
+            "Brother",
+            "Nephew",
+            "Cousin",
+            "Brother-in-law"
+          ],
+          "answer": "B",
+          "explanation": "P is the daughter of Q. Q is the husband of R, so R is P's mother. R is the mother of S, and S is a brother (of T) → S is a male child of the same parents → P's brother.",
+          "steps": [
+            "P + Q → P is Q's daughter.",
+            "Q − R → Q is R's husband → R is P's mother.",
+            "R ÷ S → R is S's mother. S × T → S is male.",
+            "S and P have the same parents → S is P's brother."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "family",
+            "note": "S is P's brother.",
+            "people": [
+              {
+                "id": "Q",
+                "label": "Q",
+                "gender": "m"
+              },
+              {
+                "id": "R",
+                "label": "R",
+                "gender": "f"
+              },
+              {
+                "id": "P",
+                "label": "P",
+                "gender": "f"
+              },
+              {
+                "id": "S",
+                "label": "S",
+                "gender": "m"
+              },
+              {
+                "id": "T",
+                "label": "T"
+              }
+            ],
+            "couples": [
+              [
+                "Q",
+                "R"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "Q",
+                  "R"
+                ],
+                "child": "P"
+              },
+              {
+                "parents": [
+                  "Q",
+                  "R"
+                ],
+                "child": "S"
+              },
+              {
+                "parents": [
+                  "Q",
+                  "R"
+                ],
+                "child": "T"
+              }
+            ],
+            "highlight": [
+              "S",
+              "P"
+            ]
+          },
+          "topic": "blood-relations"
+        },
+        {
+          "id": "m2-rea-30",
+          "passage": "In a certain code:\n'A × B' means 'A is the brother of B'.\n'A + B' means 'A is the daughter of B'.\n'A − B' means 'A is the husband of B'.\n'A ÷ B' means 'A is the mother of B'.",
+          "prompt": "Which of the following expressions means that 'M is the maternal uncle of N'?",
+          "options": [
+            "M × K ÷ N",
+            "M − K ÷ N",
+            "M × K + N",
+            "N + K × M",
+            "M + K × N"
+          ],
+          "answer": "A",
+          "explanation": "M × K ÷ N: M is the brother of K and K is the mother of N. Mother's brother = maternal uncle. (In 'N + K × M', M's gender is not known.)",
+          "steps": [
+            "M × K ÷ N → M is brother of K, K is N's mother → maternal uncle ✓.",
+            "M − K ÷ N → M is husband of N's mother → father.",
+            "M × K + N → M is brother of N's daughter → N's son.",
+            "N + K × M → K is N's father; M is K's sibling but may be female. M + K × N → M is N's niece."
+          ],
+          "difficulty": "hard",
+          "topic": "blood-relations"
+        },
+        {
+          "id": "m2-rea-31",
+          "prompt": "Raju is facing North. He turns 90° clockwise, then 135° anticlockwise, and then 180° clockwise. Which direction is he facing now?",
+          "options": [
+            "North-West",
+            "South-West",
+            "North-East",
+            "South-East",
+            "East"
+          ],
+          "answer": "D",
+          "explanation": "North → 90° clockwise = East → 135° anticlockwise = North-West → 180° clockwise = South-East.",
+          "steps": [
+            "Start North. 90° clockwise → East.",
+            "135° anticlockwise from East → North-West.",
+            "180° from North-West → South-East."
+          ],
+          "shortcut": "Net turn = +90 − 135 + 180 = +135° clockwise from North → South-East.",
+          "difficulty": "easy",
+          "topic": "direction-distance"
+        },
+        {
+          "id": "m2-rea-32",
+          "prompt": "Point P is 6 m north of point Q. Point R is 9 m east of point Q. Point S is 6 m south of point R. What is the shortest distance between P and S, and in which direction is P with respect to S?",
+          "options": [
+            "15 m, North-West",
+            "15 m, South-East",
+            "12 m, North-West",
+            "21 m, North-West",
+            "13 m, North-East"
+          ],
+          "answer": "A",
+          "explanation": "Take Q as (0, 0). P = (0, 6), S = (9, −6). From S, P is 9 m west and 12 m north. Distance = √(81 + 144) = 15 m. P is North-West of S.",
+          "steps": [
+            "Q = (0, 0) → P = (0, 6), R = (9, 0), S = (9, −6).",
+            "From S to P: 9 m West and 12 m North.",
+            "Distance = √(9² + 12²) = 15 m; direction of P from S = North-West."
+          ],
+          "shortcut": "9, 12, 15 is 3 × (3, 4, 5).",
+          "difficulty": "hard",
+          "diagram": {
+            "type": "path",
+            "start": "P",
+            "end": "S",
+            "steps": [
+              {
+                "dir": "S",
+                "dist": 6
+              },
+              {
+                "dir": "E",
+                "dist": 9
+              },
+              {
+                "dir": "S",
+                "dist": 6
+              }
+            ],
+            "note": "P → Q → R → S. P is 15 m North-West of S."
+          },
+          "topic": "direction-distance"
+        },
+        {
+          "id": "m2-rea-33",
+          "prompt": "In a row of 40 students facing north, Amit is 14th from the left end and Bina is 19th from the right end. How many students sit between Amit and Bina?",
+          "options": [
+            "Six",
+            "Eight",
+            "Five",
+            "Nine",
+            "Seven"
+          ],
+          "answer": "E",
+          "explanation": "Bina from the left = 40 − 19 + 1 = 22nd. Amit is 14th. Students between = 22 − 14 − 1 = 7.",
+          "steps": [
+            "Bina from left = 40 − 19 + 1 = 22.",
+            "Amit = 14 from left.",
+            "Between = 22 − 14 − 1 = 7."
+          ],
+          "difficulty": "easy",
+          "topic": "order-ranking"
+        },
+        {
+          "id": "m2-rea-34",
+          "prompt": "Find the next term in the series: CZE, FWH, ITK, LQN, ?",
+          "options": [
+            "OMQ",
+            "ONQ",
+            "NOQ",
+            "ONP",
+            "PNQ"
+          ],
+          "answer": "B",
+          "explanation": "1st letters go +3 (C, F, I, L, O). 2nd letters go −3 (Z, W, T, Q, N). 3rd letters go +3 (E, H, K, N, Q). Next term = ONQ.",
+          "steps": [
+            "1st letters: C → F → I → L → O (+3).",
+            "2nd letters: Z → W → T → Q → N (−3).",
+            "3rd letters: E → H → K → N → Q (+3).",
+            "Answer: ONQ."
+          ],
+          "difficulty": "medium",
+          "topic": "alphanumeric-series"
+        },
+        {
+          "id": "m2-rea-35",
+          "passage": "Study the following arrangement carefully and answer the question:\nM 4 E % 7 U K 3 # A 9 R O 2 @ I T 6 $ B",
+          "prompt": "How many vowels in the arrangement are immediately followed by a number or a symbol?",
+          "options": [
+            "Two",
+            "Four",
+            "Three",
+            "One",
+            "Five"
+          ],
+          "answer": "C",
+          "explanation": "Vowels here: E, U, A, O, I. E is followed by %, A by 9, O by 2 → three. U is followed by K and I by T (letters).",
+          "steps": [
+            "Find each vowel: E, U, A, O, I.",
+            "E %, A 9, O 2 ✓. U K and I T ✗ (letters).",
+            "Answer: 3."
+          ],
+          "difficulty": "medium",
+          "topic": "alphanumeric-series"
+        }
+      ]
+    },
+    {
+      "mock": 3,
+      "questions": [
+        {
+          "id": "m3-rea-01",
+          "passage": "A building has four floors, numbered 1 (lowest) to 4 (top). Each floor has two flats — Flat A on the west side and Flat B on the east side. Flat A of each floor is exactly above Flat A of the floor below it, and Flat B is exactly above Flat B. Eight persons — P, Q, R, S, T, U, V and W — live in these eight flats, one in each. ('Immediately above' means in the same type of flat, one floor higher.)\n• P lives in Flat B on an odd-numbered floor.\n• Q lives immediately above P.\n• T lives on the same floor as Q.\n• R lives in Flat A, and V lives immediately above R.\n• U lives in Flat A on a floor below R.\n• S does not live on the same floor as R.\n• W lives on an even-numbered floor.",
+          "prompt": "Who lives in Flat B on floor 4?",
+          "options": [
+            "T",
+            "Q",
+            "P",
+            "W",
+            "V"
+          ],
+          "answer": "B",
+          "explanation": "Final: Floor 4 – T (A), Q (B); Floor 3 – V (A), P (B); Floor 2 – R (A), W (B); Floor 1 – U (A), S (B). Q lives in Flat B on floor 4.",
+          "steps": [
+            "P is in Flat B on floor 1 or 3, and Q is just above P in Flat B. T is on Q's floor in Flat A.",
+            "Case P = floor 1: Q = 2B, T = 2A. Flat A left: floors 1, 3, 4 → U = 1A, R = 3A, V = 4A. W must be on an even floor → W = 4B, so S = 3B — but S cannot be on R's floor. ✗",
+            "So P = 3B, Q = 4B, T = 4A.",
+            "Flat A left: floors 1, 2, 3. V just above R and U below R → U = 1A, R = 2A, V = 3A.",
+            "S is not on floor 2 → S = 1B, and W = 2B (even floor ✓)."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Floor",
+              "Flat A (West)",
+              "Flat B (East)"
+            ],
+            "rows": [
+              [
+                "4",
+                "T",
+                "Q"
+              ],
+              [
+                "3",
+                "V",
+                "P"
+              ],
+              [
+                "2",
+                "R",
+                "W"
+              ],
+              [
+                "1",
+                "U",
+                "S"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m3-rea-02",
+          "passage": "A building has four floors, numbered 1 (lowest) to 4 (top). Each floor has two flats — Flat A on the west side and Flat B on the east side. Flat A of each floor is exactly above Flat A of the floor below it, and Flat B is exactly above Flat B. Eight persons — P, Q, R, S, T, U, V and W — live in these eight flats, one in each. ('Immediately above' means in the same type of flat, one floor higher.)\n• P lives in Flat B on an odd-numbered floor.\n• Q lives immediately above P.\n• T lives on the same floor as Q.\n• R lives in Flat A, and V lives immediately above R.\n• U lives in Flat A on a floor below R.\n• S does not live on the same floor as R.\n• W lives on an even-numbered floor.",
+          "prompt": "Who lives immediately below T?",
+          "options": [
+            "R",
+            "P",
+            "V",
+            "U",
+            "Q"
+          ],
+          "answer": "C",
+          "explanation": "Final: Floor 4 – T (A), Q (B); Floor 3 – V (A), P (B); Floor 2 – R (A), W (B); Floor 1 – U (A), S (B). T is in Flat A on floor 4, so the flat just below is Flat A on floor 3 — V.",
+          "steps": [
+            "T = floor 4, Flat A.",
+            "Immediately below = floor 3, Flat A = V."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Floor",
+              "Flat A (West)",
+              "Flat B (East)"
+            ],
+            "rows": [
+              [
+                "4",
+                "T",
+                "Q"
+              ],
+              [
+                "3",
+                "V",
+                "P"
+              ],
+              [
+                "2",
+                "R",
+                "W"
+              ],
+              [
+                "1",
+                "U",
+                "S"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m3-rea-03",
+          "passage": "A building has four floors, numbered 1 (lowest) to 4 (top). Each floor has two flats — Flat A on the west side and Flat B on the east side. Flat A of each floor is exactly above Flat A of the floor below it, and Flat B is exactly above Flat B. Eight persons — P, Q, R, S, T, U, V and W — live in these eight flats, one in each. ('Immediately above' means in the same type of flat, one floor higher.)\n• P lives in Flat B on an odd-numbered floor.\n• Q lives immediately above P.\n• T lives on the same floor as Q.\n• R lives in Flat A, and V lives immediately above R.\n• U lives in Flat A on a floor below R.\n• S does not live on the same floor as R.\n• W lives on an even-numbered floor.",
+          "prompt": "Who lives on the same floor as W?",
+          "options": [
+            "S",
+            "P",
+            "U",
+            "R",
+            "V"
+          ],
+          "answer": "D",
+          "explanation": "Final: Floor 4 – T (A), Q (B); Floor 3 – V (A), P (B); Floor 2 – R (A), W (B); Floor 1 – U (A), S (B). W is in Flat B on floor 2; Flat A on floor 2 is R.",
+          "steps": [
+            "W = floor 2, Flat B.",
+            "Other flat on floor 2 = Flat A = R."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Floor",
+              "Flat A (West)",
+              "Flat B (East)"
+            ],
+            "rows": [
+              [
+                "4",
+                "T",
+                "Q"
+              ],
+              [
+                "3",
+                "V",
+                "P"
+              ],
+              [
+                "2",
+                "R",
+                "W"
+              ],
+              [
+                "1",
+                "U",
+                "S"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m3-rea-04",
+          "passage": "A building has four floors, numbered 1 (lowest) to 4 (top). Each floor has two flats — Flat A on the west side and Flat B on the east side. Flat A of each floor is exactly above Flat A of the floor below it, and Flat B is exactly above Flat B. Eight persons — P, Q, R, S, T, U, V and W — live in these eight flats, one in each. ('Immediately above' means in the same type of flat, one floor higher.)\n• P lives in Flat B on an odd-numbered floor.\n• Q lives immediately above P.\n• T lives on the same floor as Q.\n• R lives in Flat A, and V lives immediately above R.\n• U lives in Flat A on a floor below R.\n• S does not live on the same floor as R.\n• W lives on an even-numbered floor.",
+          "prompt": "How many persons live in Flat A above U?",
+          "options": [
+            "Three",
+            "Two",
+            "Four",
+            "One",
+            "None"
+          ],
+          "answer": "A",
+          "explanation": "Final: Floor 4 – T (A), Q (B); Floor 3 – V (A), P (B); Floor 2 – R (A), W (B); Floor 1 – U (A), S (B). U is in Flat A on floor 1. Above U in Flat A are R, V and T → three.",
+          "steps": [
+            "U = floor 1, Flat A.",
+            "Flat A above: R (2), V (3), T (4).",
+            "Answer: 3."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Floor",
+              "Flat A (West)",
+              "Flat B (East)"
+            ],
+            "rows": [
+              [
+                "4",
+                "T",
+                "Q"
+              ],
+              [
+                "3",
+                "V",
+                "P"
+              ],
+              [
+                "2",
+                "R",
+                "W"
+              ],
+              [
+                "1",
+                "U",
+                "S"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m3-rea-05",
+          "passage": "A building has four floors, numbered 1 (lowest) to 4 (top). Each floor has two flats — Flat A on the west side and Flat B on the east side. Flat A of each floor is exactly above Flat A of the floor below it, and Flat B is exactly above Flat B. Eight persons — P, Q, R, S, T, U, V and W — live in these eight flats, one in each. ('Immediately above' means in the same type of flat, one floor higher.)\n• P lives in Flat B on an odd-numbered floor.\n• Q lives immediately above P.\n• T lives on the same floor as Q.\n• R lives in Flat A, and V lives immediately above R.\n• U lives in Flat A on a floor below R.\n• S does not live on the same floor as R.\n• W lives on an even-numbered floor.",
+          "prompt": "Which of the following statements is true?",
+          "options": [
+            "R lives on floor 3",
+            "T and V live on the same floor",
+            "S lives immediately below R",
+            "Q lives in Flat A",
+            "P lives immediately above W"
+          ],
+          "answer": "E",
+          "explanation": "Final: Floor 4 – T (A), Q (B); Floor 3 – V (A), P (B); Floor 2 – R (A), W (B); Floor 1 – U (A), S (B). P (3B) is just above W (2B), so this is true. R is on floor 2, T and V are on different floors, U (not S) is just below R, and Q is in Flat B.",
+          "steps": [
+            "P = 3B, W = 2B → P is immediately above W ✓.",
+            "R is on floor 2; T (4) and V (3) are on different floors.",
+            "Below R (2A) is U (1A); Q is in Flat B."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Floor",
+              "Flat A (West)",
+              "Flat B (East)"
+            ],
+            "rows": [
+              [
+                "4",
+                "T",
+                "Q"
+              ],
+              [
+                "3",
+                "V",
+                "P"
+              ],
+              [
+                "2",
+                "R",
+                "W"
+              ],
+              [
+                "1",
+                "U",
+                "S"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m3-rea-06",
+          "passage": "Six persons — A, B, C, D, E and F — were born in six different years: 1968, 1975, 1982, 1987, 1993 and 1999. Each of them likes a different fruit among Apple, Mango, Banana, Guava, Kiwi and Orange. Ages are counted as on a date in 2025 after everyone's birthday (age = 2025 − birth year).\n• A is 43 years old.\n• Two persons were born between A and D, and D is younger than A.\n• The sum of the ages of B and D is 58 years.\n• E is younger than A. C is older than F.\n• The one who likes Guava is 14 years older than A.\n• The one who likes Kiwi is 5 years older than the one who likes Mango.\n• The one who likes Banana is the youngest.\n• The one who likes Apple is younger than the one who likes Guava but older than the one who likes Orange.",
+          "prompt": "Who is the oldest person?",
+          "options": [
+            "F",
+            "C",
+            "A",
+            "E",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Final: 1968 (57) C-Guava, 1975 (50) F-Apple, 1982 (43) A-Kiwi, 1987 (38) E-Mango, 1993 (32) B-Orange, 1999 (26) D-Banana. C, born in 1968, is the oldest.",
+          "steps": [
+            "Ages in 2025: 1968 → 57, 1975 → 50, 1982 → 43, 1987 → 38, 1993 → 32, 1999 → 26.",
+            "A is 43 → 1982. Two persons between A and D, D younger → D = 1999 (26).",
+            "B + D = 58 → B = 32 → 1993. E younger than A → E = 1987. C older than F → C = 1968, F = 1975.",
+            "Guava = 43 + 14 = 57 → C. Kiwi is 5 years older than Mango → only 43 and 38 work → A Kiwi, E Mango.",
+            "Banana = youngest → D. Apple is between Guava and Orange in age → F Apple, B Orange."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Year",
+              "Age",
+              "Person",
+              "Fruit"
+            ],
+            "rows": [
+              [
+                "1968",
+                "57",
+                "C",
+                "Guava"
+              ],
+              [
+                "1975",
+                "50",
+                "F",
+                "Apple"
+              ],
+              [
+                "1982",
+                "43",
+                "A",
+                "Kiwi"
+              ],
+              [
+                "1987",
+                "38",
+                "E",
+                "Mango"
+              ],
+              [
+                "1993",
+                "32",
+                "B",
+                "Orange"
+              ],
+              [
+                "1999",
+                "26",
+                "D",
+                "Banana"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m3-rea-07",
+          "passage": "Six persons — A, B, C, D, E and F — were born in six different years: 1968, 1975, 1982, 1987, 1993 and 1999. Each of them likes a different fruit among Apple, Mango, Banana, Guava, Kiwi and Orange. Ages are counted as on a date in 2025 after everyone's birthday (age = 2025 − birth year).\n• A is 43 years old.\n• Two persons were born between A and D, and D is younger than A.\n• The sum of the ages of B and D is 58 years.\n• E is younger than A. C is older than F.\n• The one who likes Guava is 14 years older than A.\n• The one who likes Kiwi is 5 years older than the one who likes Mango.\n• The one who likes Banana is the youngest.\n• The one who likes Apple is younger than the one who likes Guava but older than the one who likes Orange.",
+          "prompt": "Which fruit does E like?",
+          "options": [
+            "Mango",
+            "Kiwi",
+            "Apple",
+            "Orange",
+            "Banana"
+          ],
+          "answer": "A",
+          "explanation": "Final: 1968 (57) C-Guava, 1975 (50) F-Apple, 1982 (43) A-Kiwi, 1987 (38) E-Mango, 1993 (32) B-Orange, 1999 (26) D-Banana. E is 38 years old. Kiwi − Mango = 5 years works only for 43 and 38, so E likes Mango.",
+          "steps": [
+            "E = 1987 → 38 years.",
+            "Kiwi is 5 years older than Mango → 43 (A) and 38 (E).",
+            "E likes Mango."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Year",
+              "Age",
+              "Person",
+              "Fruit"
+            ],
+            "rows": [
+              [
+                "1968",
+                "57",
+                "C",
+                "Guava"
+              ],
+              [
+                "1975",
+                "50",
+                "F",
+                "Apple"
+              ],
+              [
+                "1982",
+                "43",
+                "A",
+                "Kiwi"
+              ],
+              [
+                "1987",
+                "38",
+                "E",
+                "Mango"
+              ],
+              [
+                "1993",
+                "32",
+                "B",
+                "Orange"
+              ],
+              [
+                "1999",
+                "26",
+                "D",
+                "Banana"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m3-rea-08",
+          "passage": "Six persons — A, B, C, D, E and F — were born in six different years: 1968, 1975, 1982, 1987, 1993 and 1999. Each of them likes a different fruit among Apple, Mango, Banana, Guava, Kiwi and Orange. Ages are counted as on a date in 2025 after everyone's birthday (age = 2025 − birth year).\n• A is 43 years old.\n• Two persons were born between A and D, and D is younger than A.\n• The sum of the ages of B and D is 58 years.\n• E is younger than A. C is older than F.\n• The one who likes Guava is 14 years older than A.\n• The one who likes Kiwi is 5 years older than the one who likes Mango.\n• The one who likes Banana is the youngest.\n• The one who likes Apple is younger than the one who likes Guava but older than the one who likes Orange.",
+          "prompt": "What is the age of F?",
+          "options": [
+            "43 years",
+            "57 years",
+            "50 years",
+            "38 years",
+            "45 years"
+          ],
+          "answer": "C",
+          "explanation": "Final: 1968 (57) C-Guava, 1975 (50) F-Apple, 1982 (43) A-Kiwi, 1987 (38) E-Mango, 1993 (32) B-Orange, 1999 (26) D-Banana. F was born in 1975 → 2025 − 1975 = 50 years.",
+          "steps": [
+            "C is older than F, and only 1968 and 1975 are left for them.",
+            "C = 1968, F = 1975.",
+            "F's age = 2025 − 1975 = 50."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Year",
+              "Age",
+              "Person",
+              "Fruit"
+            ],
+            "rows": [
+              [
+                "1968",
+                "57",
+                "C",
+                "Guava"
+              ],
+              [
+                "1975",
+                "50",
+                "F",
+                "Apple"
+              ],
+              [
+                "1982",
+                "43",
+                "A",
+                "Kiwi"
+              ],
+              [
+                "1987",
+                "38",
+                "E",
+                "Mango"
+              ],
+              [
+                "1993",
+                "32",
+                "B",
+                "Orange"
+              ],
+              [
+                "1999",
+                "26",
+                "D",
+                "Banana"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m3-rea-09",
+          "passage": "Six persons — A, B, C, D, E and F — were born in six different years: 1968, 1975, 1982, 1987, 1993 and 1999. Each of them likes a different fruit among Apple, Mango, Banana, Guava, Kiwi and Orange. Ages are counted as on a date in 2025 after everyone's birthday (age = 2025 − birth year).\n• A is 43 years old.\n• Two persons were born between A and D, and D is younger than A.\n• The sum of the ages of B and D is 58 years.\n• E is younger than A. C is older than F.\n• The one who likes Guava is 14 years older than A.\n• The one who likes Kiwi is 5 years older than the one who likes Mango.\n• The one who likes Banana is the youngest.\n• The one who likes Apple is younger than the one who likes Guava but older than the one who likes Orange.",
+          "prompt": "What is the difference between the ages of the one who likes Kiwi and the one who likes Orange?",
+          "options": [
+            "6 years",
+            "17 years",
+            "12 years",
+            "11 years",
+            "5 years"
+          ],
+          "answer": "D",
+          "explanation": "Final: 1968 (57) C-Guava, 1975 (50) F-Apple, 1982 (43) A-Kiwi, 1987 (38) E-Mango, 1993 (32) B-Orange, 1999 (26) D-Banana. Kiwi = A (43), Orange = B (32). Difference = 11 years.",
+          "steps": [
+            "Kiwi = A = 43 years.",
+            "Orange = B = 32 years.",
+            "43 − 32 = 11 years."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Year",
+              "Age",
+              "Person",
+              "Fruit"
+            ],
+            "rows": [
+              [
+                "1968",
+                "57",
+                "C",
+                "Guava"
+              ],
+              [
+                "1975",
+                "50",
+                "F",
+                "Apple"
+              ],
+              [
+                "1982",
+                "43",
+                "A",
+                "Kiwi"
+              ],
+              [
+                "1987",
+                "38",
+                "E",
+                "Mango"
+              ],
+              [
+                "1993",
+                "32",
+                "B",
+                "Orange"
+              ],
+              [
+                "1999",
+                "26",
+                "D",
+                "Banana"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m3-rea-10",
+          "passage": "Six persons — A, B, C, D, E and F — were born in six different years: 1968, 1975, 1982, 1987, 1993 and 1999. Each of them likes a different fruit among Apple, Mango, Banana, Guava, Kiwi and Orange. Ages are counted as on a date in 2025 after everyone's birthday (age = 2025 − birth year).\n• A is 43 years old.\n• Two persons were born between A and D, and D is younger than A.\n• The sum of the ages of B and D is 58 years.\n• E is younger than A. C is older than F.\n• The one who likes Guava is 14 years older than A.\n• The one who likes Kiwi is 5 years older than the one who likes Mango.\n• The one who likes Banana is the youngest.\n• The one who likes Apple is younger than the one who likes Guava but older than the one who likes Orange.",
+          "prompt": "How many persons are younger than the one who likes Apple?",
+          "options": [
+            "Three",
+            "Five",
+            "Two",
+            "One",
+            "Four"
+          ],
+          "answer": "E",
+          "explanation": "Final: 1968 (57) C-Guava, 1975 (50) F-Apple, 1982 (43) A-Kiwi, 1987 (38) E-Mango, 1993 (32) B-Orange, 1999 (26) D-Banana. Apple = F (1975). Younger than F: A, E, B, D → four.",
+          "steps": [
+            "Apple = F, born 1975.",
+            "Born after 1975: A, E, B, D.",
+            "Answer: 4."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Year",
+              "Age",
+              "Person",
+              "Fruit"
+            ],
+            "rows": [
+              [
+                "1968",
+                "57",
+                "C",
+                "Guava"
+              ],
+              [
+                "1975",
+                "50",
+                "F",
+                "Apple"
+              ],
+              [
+                "1982",
+                "43",
+                "A",
+                "Kiwi"
+              ],
+              [
+                "1987",
+                "38",
+                "E",
+                "Mango"
+              ],
+              [
+                "1993",
+                "32",
+                "B",
+                "Orange"
+              ],
+              [
+                "1999",
+                "26",
+                "D",
+                "Banana"
+              ]
+            ]
+          },
+          "topic": "puzzles"
+        },
+        {
+          "id": "m3-rea-11",
+          "passage": "Eight persons — J, K, L, M, N, O, Y and Z — are sitting around a circular table. Some of them face the centre and the others face away from the centre (outside).\n• J faces the centre. K sits opposite J and faces away from the centre.\n• M sits second to the left of J. Y sits between J and M.\n• O sits immediately to the left of K.\n• Z sits second to the left of O.\n• N sits immediately to the left of Z.\n• L is an immediate neighbour of J.\n• Y faces the same direction as K.\n• The immediate neighbours of L face opposite directions.\n• Exactly three persons face away from the centre.",
+          "prompt": "Who sits opposite Y?",
+          "options": [
+            "Z",
+            "K",
+            "O",
+            "N",
+            "L"
+          ],
+          "answer": "A",
+          "explanation": "Clockwise from J: J (centre), Y (outside), M (centre), O (centre), K (outside), Z (centre), N (outside), L (centre). Y and Z have three persons between them on both sides → Z is opposite Y.",
+          "steps": [
+            "Facing the centre → left is clockwise. Facing outside → left is anticlockwise.",
+            "Put J at the top. K is opposite. M is second to the left (clockwise) of J and Y sits between them.",
+            "K faces outside, so O (immediately left of K) sits on K's anticlockwise side — the seat between M and K.",
+            "Z is second to the left of O. If O faced outside, Z would land on Y's seat → O faces the centre and Z sits just after K (clockwise).",
+            "N is immediately left of Z. If Z faced outside, N would be on K's seat → Z faces the centre and N sits next clockwise. L takes the last seat, next to J.",
+            "Y faces outside (like K). L's neighbours N and J face opposite ways → N faces outside. Exactly three face outside (Y, K, N) → M and L face the centre."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "J",
+              "Y",
+              "M",
+              "O",
+              "K",
+              "Z",
+              "N",
+              "L"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "center",
+              "outside",
+              "center"
+            ],
+            "note": "Clockwise from the top. Facing the centre: left = clockwise. Facing outside: left = anticlockwise."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m3-rea-12",
+          "passage": "Eight persons — J, K, L, M, N, O, Y and Z — are sitting around a circular table. Some of them face the centre and the others face away from the centre (outside).\n• J faces the centre. K sits opposite J and faces away from the centre.\n• M sits second to the left of J. Y sits between J and M.\n• O sits immediately to the left of K.\n• Z sits second to the left of O.\n• N sits immediately to the left of Z.\n• L is an immediate neighbour of J.\n• Y faces the same direction as K.\n• The immediate neighbours of L face opposite directions.\n• Exactly three persons face away from the centre.",
+          "prompt": "Who sits second to the right of K?",
+          "options": [
+            "O",
+            "Z",
+            "N",
+            "M",
+            "L"
+          ],
+          "answer": "C",
+          "explanation": "Clockwise from J: J (centre), Y (outside), M (centre), O (centre), K (outside), Z (centre), N (outside), L (centre). K faces outside, so K's right is clockwise: Z, then N. N is second to the right of K.",
+          "steps": [
+            "K faces outside → right = clockwise.",
+            "Clockwise from K: Z (1), N (2).",
+            "Answer: N."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "J",
+              "Y",
+              "M",
+              "O",
+              "K",
+              "Z",
+              "N",
+              "L"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "center",
+              "outside",
+              "center"
+            ],
+            "note": "Clockwise from the top. Facing the centre: left = clockwise. Facing outside: left = anticlockwise."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m3-rea-13",
+          "passage": "Eight persons — J, K, L, M, N, O, Y and Z — are sitting around a circular table. Some of them face the centre and the others face away from the centre (outside).\n• J faces the centre. K sits opposite J and faces away from the centre.\n• M sits second to the left of J. Y sits between J and M.\n• O sits immediately to the left of K.\n• Z sits second to the left of O.\n• N sits immediately to the left of Z.\n• L is an immediate neighbour of J.\n• Y faces the same direction as K.\n• The immediate neighbours of L face opposite directions.\n• Exactly three persons face away from the centre.",
+          "prompt": "How many persons face the centre?",
+          "options": [
+            "Four",
+            "Five",
+            "Three",
+            "Six",
+            "Two"
+          ],
+          "answer": "B",
+          "explanation": "Clockwise from J: J (centre), Y (outside), M (centre), O (centre), K (outside), Z (centre), N (outside), L (centre). Exactly three face outside (Y, K, N), so 8 − 3 = 5 face the centre.",
+          "steps": [
+            "Outside: Y, K, N.",
+            "Centre: J, M, O, Z, L → 5."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "J",
+              "Y",
+              "M",
+              "O",
+              "K",
+              "Z",
+              "N",
+              "L"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "center",
+              "outside",
+              "center"
+            ],
+            "note": "Clockwise from the top. Facing the centre: left = clockwise. Facing outside: left = anticlockwise."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m3-rea-14",
+          "passage": "Eight persons — J, K, L, M, N, O, Y and Z — are sitting around a circular table. Some of them face the centre and the others face away from the centre (outside).\n• J faces the centre. K sits opposite J and faces away from the centre.\n• M sits second to the left of J. Y sits between J and M.\n• O sits immediately to the left of K.\n• Z sits second to the left of O.\n• N sits immediately to the left of Z.\n• L is an immediate neighbour of J.\n• Y faces the same direction as K.\n• The immediate neighbours of L face opposite directions.\n• Exactly three persons face away from the centre.",
+          "prompt": "What is the position of O with respect to Y?",
+          "options": [
+            "Second to the left of Y",
+            "Third to the right of Y",
+            "Immediately to the left of Y",
+            "Second to the right of Y",
+            "Opposite Y"
+          ],
+          "answer": "D",
+          "explanation": "Clockwise from J: J (centre), Y (outside), M (centre), O (centre), K (outside), Z (centre), N (outside), L (centre). Y faces outside, so Y's right is clockwise: M, then O. O is second to the right of Y.",
+          "steps": [
+            "Y faces outside → right = clockwise.",
+            "Clockwise from Y: M (1), O (2).",
+            "O is second to the right of Y."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "J",
+              "Y",
+              "M",
+              "O",
+              "K",
+              "Z",
+              "N",
+              "L"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "center",
+              "outside",
+              "center"
+            ],
+            "note": "Clockwise from the top. Facing the centre: left = clockwise. Facing outside: left = anticlockwise."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m3-rea-15",
+          "passage": "Eight persons — J, K, L, M, N, O, Y and Z — are sitting around a circular table. Some of them face the centre and the others face away from the centre (outside).\n• J faces the centre. K sits opposite J and faces away from the centre.\n• M sits second to the left of J. Y sits between J and M.\n• O sits immediately to the left of K.\n• Z sits second to the left of O.\n• N sits immediately to the left of Z.\n• L is an immediate neighbour of J.\n• Y faces the same direction as K.\n• The immediate neighbours of L face opposite directions.\n• Exactly three persons face away from the centre.",
+          "prompt": "Which of the following statements is true?",
+          "options": [
+            "Y sits second to the left of O",
+            "K and Z face the same direction",
+            "J sits third to the left of O",
+            "Only two persons face away from the centre",
+            "L and M both face the centre"
+          ],
+          "answer": "E",
+          "explanation": "Clockwise from J: J (centre), Y (outside), M (centre), O (centre), K (outside), Z (centre), N (outside), L (centre). L and M both face the centre — true. O faces the centre, so O's left is clockwise: K, Z, N — Y is not second and J is not third to O's left (J is third to O's right). K faces outside but Z faces the centre. Three persons face outside.",
+          "steps": [
+            "L and M face the centre ✓.",
+            "O's left (clockwise): K, Z, N → Y and J are not there.",
+            "K (outside) and Z (centre) differ; three face outside, not two."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "J",
+              "Y",
+              "M",
+              "O",
+              "K",
+              "Z",
+              "N",
+              "L"
+            ],
+            "facing": [
+              "center",
+              "outside",
+              "center",
+              "center",
+              "outside",
+              "center",
+              "outside",
+              "center"
+            ],
+            "note": "Clockwise from the top. Facing the centre: left = clockwise. Facing outside: left = anticlockwise."
+          },
+          "topic": "seating-arrangement"
+        },
+        {
+          "id": "m3-rea-16",
+          "prompt": "Statements:\nAll roads are paths.\nNo path is a lane.\nConclusions:\nI. Some lanes are roads.\nII. All paths are roads.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "D",
+          "explanation": "Roads are inside paths and paths never touch lanes, so no road is a lane — I is false. 'All roads are paths' cannot be reversed to 'All paths are roads', so II is not sure.",
+          "steps": [
+            "All roads are paths + No path is a lane → No road is a lane. So I is false.",
+            "II: 'All roads are paths' does not mean all paths are roads → not definite.",
+            "Neither follows."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "venn",
+            "note": "Roads inside paths; lanes far away.",
+            "circles": [
+              {
+                "label": "paths",
+                "cx": 110,
+                "cy": 100,
+                "r": 80
+              },
+              {
+                "label": "roads",
+                "cx": 100,
+                "cy": 105,
+                "r": 40
+              },
+              {
+                "label": "lanes",
+                "cx": 260,
+                "cy": 100,
+                "r": 45
+              }
+            ]
+          },
+          "topic": "syllogism"
+        },
+        {
+          "id": "m3-rea-17",
+          "prompt": "Statements:\nSome apples are grapes.\nAll grapes are melons.\nConclusions:\nI. All melons being apples is a possibility.\nII. Some apples are not melons.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "A",
+          "explanation": "Nothing stops the melons circle from lying fully inside apples (grapes inside melons, both inside apples), so I is possible. Apples may or may not go outside melons, so II is not sure.",
+          "steps": [
+            "Draw grapes inside melons; apples overlap grapes.",
+            "I: we can draw melons fully inside apples without breaking any statement → possible ✓.",
+            "II: in that same drawing apples outside melons may or may not exist → not definite.",
+            "Only I follows."
+          ],
+          "difficulty": "medium",
+          "topic": "syllogism"
+        },
+        {
+          "id": "m3-rea-18",
+          "prompt": "Statements:\nOnly a few pens are inks.\nNo ink is a paper.\nSome papers are files.\nConclusions:\nI. Some pens are files.\nII. No pen is a file.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "C",
+          "explanation": "Pens and files are not linked by any chain, so neither 'Some pens are files' nor 'No pen is a file' is sure. But one of the two must be true for the same pair → Either I or II.",
+          "steps": [
+            "Pens connect to inks; inks avoid papers; files connect to papers.",
+            "No definite link between pens and files → I and II both not definite.",
+            "Same pair with 'Some' and 'No' → Either I or II follows."
+          ],
+          "difficulty": "hard",
+          "topic": "syllogism"
+        },
+        {
+          "id": "m3-rea-19",
+          "prompt": "Statements:\nAll stars are planets.\nSome planets are moons.\nNo moon is a comet.\nConclusions:\nI. Some planets are not comets.\nII. All stars being comets is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "E",
+          "explanation": "The planets that are moons can never be comets, so some planets are not comets (I true). Stars are inside planets and are not tied to moons, so all stars could be comets — II is possible.",
+          "steps": [
+            "Some planets are moons + No moon is a comet → Some planets are not comets. I true.",
+            "Stars can sit in the part of planets that is outside moons, fully inside comets → II possible.",
+            "Both follow."
+          ],
+          "difficulty": "medium",
+          "topic": "syllogism"
+        },
+        {
+          "id": "m3-rea-20",
+          "prompt": "Statement: J < K = L ≤ M > N\nConclusions:\nI. N < J\nII. M > J",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "B",
+          "explanation": "J < K = L ≤ M gives M > J (II true). N and J are both only 'below M', so they cannot be compared (I not sure).",
+          "steps": [
+            "II: J < K = L ≤ M → M > J. True.",
+            "I: N < M and J < M → signs change at M → no relation.",
+            "Only II follows."
+          ],
+          "difficulty": "easy",
+          "topic": "inequality"
+        },
+        {
+          "id": "m3-rea-21",
+          "prompt": "Statements: P ≥ Q > R; S ≤ R; T = Q\nConclusions:\nI. T > S\nII. P > T",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "A",
+          "explanation": "T = Q > R ≥ S gives T > S (I true). P ≥ Q = T gives only P ≥ T, so 'P > T' is not sure.",
+          "steps": [
+            "I: T = Q > R ≥ S → T > S. True.",
+            "II: P ≥ Q = T → P ≥ T, not surely P > T.",
+            "Only I follows."
+          ],
+          "difficulty": "medium",
+          "topic": "inequality"
+        },
+        {
+          "id": "m3-rea-22",
+          "passage": "In the following questions, the symbols #, &, @, % and $ are used with these meanings:\n'A # B' means 'A is smaller than B'.\n'A & B' means 'A is not smaller than B'.\n'A @ B' means 'A is equal to B'.\n'A % B' means 'A is greater than B'.\n'A $ B' means 'A is not greater than B'.\nAssume the given statements to be true and decide which of the conclusions definitely follow.",
+          "prompt": "Statements: A % B, B @ C, D # C\nConclusions:\nI. A % D\nII. D # B",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "E",
+          "explanation": "Decoded: A > B = C > D. So A > D (I true) and D < B (II true).",
+          "steps": [
+            "Decode first: # = '<', & = '≥', @ = '=', % = '>', $ = '≤'.",
+            "Chain: A > B = C > D.",
+            "I: A % D means A > D → true.",
+            "II: D # B means D < B → true.",
+            "Both follow."
+          ],
+          "difficulty": "medium",
+          "topic": "inequality"
+        },
+        {
+          "id": "m3-rea-23",
+          "passage": "In the following questions, the symbols #, &, @, % and $ are used with these meanings:\n'A # B' means 'A is smaller than B'.\n'A & B' means 'A is not smaller than B'.\n'A @ B' means 'A is equal to B'.\n'A % B' means 'A is greater than B'.\n'A $ B' means 'A is not greater than B'.\nAssume the given statements to be true and decide which of the conclusions definitely follow.",
+          "prompt": "Statements: E $ F, F # G, H & G, I @ E\nConclusions:\nI. G $ I\nII. H # F",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": "D",
+          "explanation": "Decoded: I = E ≤ F < G ≤ H. So G > I (I says G ≤ I — false) and H > F (II says H < F — false). Neither follows.",
+          "steps": [
+            "Decode first: # = '<', & = '≥', @ = '=', % = '>', $ = '≤'.",
+            "Chain: I = E ≤ F < G ≤ H.",
+            "I: G $ I means G ≤ I, but G > I → false.",
+            "II: H # F means H < F, but H > F → false.",
+            "Neither follows."
+          ],
+          "difficulty": "hard",
+          "topic": "inequality"
+        },
+        {
+          "id": "m3-rea-24",
+          "passage": "Study the letter–code table and the conditions, then answer the question.\nLetter: B  E  K  M  P  R  A  T  I  D  U  G\nCode:   4  %  7  2  @  9  #  5  $  1  &  6\nConditions:\n(i) If the first letter is a vowel and the last letter is a consonant, their codes are interchanged.\n(ii) If both the first and the last letters are consonants, both are coded as the code of the last letter.\n(iii) If the first letter is a consonant and the last letter is a vowel, both are coded as ★.\n(Apply only the condition that fits; if none fits, code each letter as per the table.)",
+          "prompt": "What is the code for 'PRIDE'?",
+          "options": [
+            "@9$1%",
+            "★9$1%",
+            "★9$1★",
+            "%9$1@",
+            "@9$1★"
+          ],
+          "answer": "C",
+          "explanation": "P is a consonant and E is a vowel → condition (iii): first and last are both ★. Middle letters R, I, D = 9, $, 1 → ★9$1★.",
+          "steps": [
+            "First letter P = consonant, last letter E = vowel → condition (iii).",
+            "P and E both become ★.",
+            "R = 9, I = $, D = 1 → ★9$1★."
+          ],
+          "difficulty": "medium",
+          "topic": "coding-decoding"
+        },
+        {
+          "id": "m3-rea-25",
+          "passage": "Study the letter–code table and the conditions, then answer the question.\nLetter: B  E  K  M  P  R  A  T  I  D  U  G\nCode:   4  %  7  2  @  9  #  5  $  1  &  6\nConditions:\n(i) If the first letter is a vowel and the last letter is a consonant, their codes are interchanged.\n(ii) If both the first and the last letters are consonants, both are coded as the code of the last letter.\n(iii) If the first letter is a consonant and the last letter is a vowel, both are coded as ★.\n(Apply only the condition that fits; if none fits, code each letter as per the table.)",
+          "prompt": "What is the code for 'ADMIT'?",
+          "options": [
+            "#12$5",
+            "512$#",
+            "512$5",
+            "#12$#",
+            "★12$★"
+          ],
+          "answer": "B",
+          "explanation": "A is a vowel and T is a consonant → condition (i): swap their codes. Table codes: A = #, D = 1, M = 2, I = $, T = 5. After swapping first and last → 512$#.",
+          "steps": [
+            "First A = vowel, last T = consonant → condition (i).",
+            "Table: # 1 2 $ 5.",
+            "Swap first and last codes → 5 1 2 $ # = 512$#."
+          ],
+          "difficulty": "hard",
+          "topic": "coding-decoding"
+        },
+        {
+          "id": "m3-rea-26",
+          "passage": "Study the letter–code table and the conditions, then answer the question.\nLetter: B  E  K  M  P  R  A  T  I  D  U  G\nCode:   4  %  7  2  @  9  #  5  $  1  &  6\nConditions:\n(i) If the first letter is a vowel and the last letter is a consonant, their codes are interchanged.\n(ii) If both the first and the last letters are consonants, both are coded as the code of the last letter.\n(iii) If the first letter is a consonant and the last letter is a vowel, both are coded as ★.\n(Apply only the condition that fits; if none fits, code each letter as per the table.)",
+          "prompt": "What is the code for 'DREAM'?",
+          "options": [
+            "19%#2",
+            "29%#1",
+            "19%#1",
+            "29%#2",
+            "★9%#★"
+          ],
+          "answer": "D",
+          "explanation": "D and M are both consonants → condition (ii): both get the code of the last letter M (2). Middle R, E, A = 9, %, # → 29%#2.",
+          "steps": [
+            "First D and last M are consonants → condition (ii).",
+            "Both coded as M's code = 2.",
+            "R = 9, E = %, A = # → 29%#2."
+          ],
+          "difficulty": "medium",
+          "topic": "coding-decoding"
+        },
+        {
+          "id": "m3-rea-27",
+          "prompt": "In a certain code language, 'GARDEN' is written as 'BHESOF'. How will 'FLOWER' be written in that code language?",
+          "options": [
+            "LFWORE",
+            "GMPXFS",
+            "MGXPFS",
+            "KEVNQD",
+            "MGXPSF"
+          ],
+          "answer": "E",
+          "explanation": "Swap each pair of letters, then move every letter one step forward. GARDEN → AG DR NE → AGDRNE → +1 → BHESOF. FLOWER → LF WO RE → LFWORE → +1 → MGXPSF.",
+          "steps": [
+            "GARDEN: pairs GA, RD, EN → swap → AG, DR, NE.",
+            "Each letter + 1: A→B, G→H, D→E, R→S, N→O, E→F → BHESOF ✓.",
+            "FLOWER: FL, OW, ER → LF, WO, RE → +1 → MG, XP, SF → MGXPSF."
+          ],
+          "difficulty": "medium",
+          "topic": "coding-decoding"
+        },
+        {
+          "id": "m3-rea-28",
+          "prompt": "Ravi is a boy. Kamal's mother is the only daughter of Ravi's father. How is Ravi related to Kamal?",
+          "options": [
+            "Paternal uncle",
+            "Maternal uncle",
+            "Father",
+            "Grandfather",
+            "Cousin"
+          ],
+          "answer": "B",
+          "explanation": "The only daughter of Ravi's father is Ravi's sister. She is Kamal's mother. Mother's brother = maternal uncle.",
+          "steps": [
+            "Only daughter of Ravi's father = Ravi's sister.",
+            "She is Kamal's mother.",
+            "Ravi = mother's brother = maternal uncle."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "family",
+            "note": "Ravi is Kamal's maternal uncle.",
+            "people": [
+              {
+                "id": "RF",
+                "label": "Ravi's father",
+                "gender": "m"
+              },
+              {
+                "id": "Ra",
+                "label": "Ravi",
+                "gender": "m"
+              },
+              {
+                "id": "Mo",
+                "label": "Kamal's mother",
+                "gender": "f"
+              },
+              {
+                "id": "Ka",
+                "label": "Kamal"
+              }
+            ],
+            "children": [
+              {
+                "parents": [
+                  "RF"
+                ],
+                "child": "Ra"
+              },
+              {
+                "parents": [
+                  "RF"
+                ],
+                "child": "Mo"
+              },
+              {
+                "parents": [
+                  "Mo"
+                ],
+                "child": "Ka"
+              }
+            ],
+            "highlight": [
+              "Ra",
+              "Ka"
+            ]
+          },
+          "topic": "blood-relations"
+        },
+        {
+          "id": "m3-rea-29",
+          "passage": "In a certain code:\n'A © B' means 'A is the son of B'.\n'A ★ B' means 'A is the wife of B'.\n'A ▲ B' means 'A is the father of B'.\n'A ◆ B' means 'A is the sister of B'.",
+          "prompt": "If 'H ◆ J © K ★ L', how is L related to H?",
+          "options": [
+            "Uncle",
+            "Brother",
+            "Father",
+            "Grandfather",
+            "Father-in-law"
+          ],
+          "answer": "C",
+          "explanation": "H is J's sister. J is K's son. K is L's wife, so L is J's father. H, being J's sister, is also L's child → L is H's father.",
+          "steps": [
+            "H ◆ J → H is J's sister.",
+            "J © K → J is K's son. K ★ L → K is L's wife.",
+            "So K and L are J's parents → L is J's father.",
+            "H is J's sister → L is H's father."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "family",
+            "note": "L is H's father.",
+            "people": [
+              {
+                "id": "L",
+                "label": "L",
+                "gender": "m"
+              },
+              {
+                "id": "K",
+                "label": "K",
+                "gender": "f"
+              },
+              {
+                "id": "J",
+                "label": "J",
+                "gender": "m"
+              },
+              {
+                "id": "H",
+                "label": "H",
+                "gender": "f"
+              }
+            ],
+            "couples": [
+              [
+                "L",
+                "K"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "L",
+                  "K"
+                ],
+                "child": "J"
+              },
+              {
+                "parents": [
+                  "L",
+                  "K"
+                ],
+                "child": "H"
+              }
+            ],
+            "highlight": [
+              "L",
+              "H"
+            ]
+          },
+          "topic": "blood-relations"
+        },
+        {
+          "id": "m3-rea-30",
+          "passage": "In a certain code:\n'A © B' means 'A is the son of B'.\n'A ★ B' means 'A is the wife of B'.\n'A ▲ B' means 'A is the father of B'.\n'A ◆ B' means 'A is the sister of B'.",
+          "prompt": "Which of the following expressions means that 'M is the daughter-in-law of P'?",
+          "options": [
+            "M ★ N © P",
+            "M ◆ N © P",
+            "M ★ N ▲ P",
+            "P ▲ N ★ M",
+            "M © N ★ P"
+          ],
+          "answer": "A",
+          "explanation": "M ★ N © P: M is the wife of N and N is the son of P. Son's wife = daughter-in-law.",
+          "steps": [
+            "M ★ N © P → M is wife of P's son → daughter-in-law ✓.",
+            "M ◆ N © P → M is sister of P's son → P's daughter.",
+            "M ★ N ▲ P → M is the wife of P's father → P's mother.",
+            "P ▲ N ★ M → N (P's child) is M's wife → M is P's son-in-law. M © N ★ P → M is P's son."
+          ],
+          "difficulty": "hard",
+          "topic": "blood-relations"
+        },
+        {
+          "id": "m3-rea-31",
+          "prompt": "One evening, just before sunset, Rohit and Mohit were standing face to face and talking. Mohit's shadow fell exactly to Rohit's right side. Which direction was Mohit facing?",
+          "options": [
+            "North",
+            "East",
+            "West",
+            "South",
+            "North-East"
+          ],
+          "answer": "D",
+          "explanation": "In the evening the sun is in the West, so shadows fall towards the East. The shadow is on Rohit's right → Rohit's right is East → Rohit faces North. Mohit faces Rohit, so Mohit faces South.",
+          "steps": [
+            "Evening → sun in the West → shadows point East.",
+            "Rohit's right = East → Rohit faces North.",
+            "Face to face → Mohit faces South."
+          ],
+          "difficulty": "easy",
+          "topic": "direction-distance"
+        },
+        {
+          "id": "m3-rea-32",
+          "prompt": "Starting from his house, Vivek walks 7 km towards South. He turns left and walks 9 km, turns left again and walks 19 km, and then turns left and walks 4 km. How far and in which direction is he now from his house?",
+          "options": [
+            "13 km, North-West",
+            "13 km, North-East",
+            "12 km, North-East",
+            "15 km, North-East",
+            "17 km, South-East"
+          ],
+          "answer": "B",
+          "explanation": "South 7 → left (East) 9 → left (North) 19 → left (West) 4. Net East = 9 − 4 = 5 km, net North = 19 − 7 = 12 km. Distance = √(25 + 144) = 13 km, towards North-East.",
+          "steps": [
+            "Facing South, a left turn means East; facing East, left means North; facing North, left means West.",
+            "East–West: 9 − 4 = 5 km East. North–South: 19 − 7 = 12 km North.",
+            "Distance = √(5² + 12²) = 13 km → North-East."
+          ],
+          "shortcut": "5, 12, 13 is a Pythagorean triplet.",
+          "difficulty": "hard",
+          "diagram": {
+            "type": "path",
+            "start": "House",
+            "end": "Vivek",
+            "steps": [
+              {
+                "dir": "S",
+                "dist": 7
+              },
+              {
+                "dir": "E",
+                "dist": 9
+              },
+              {
+                "dir": "N",
+                "dist": 19
+              },
+              {
+                "dir": "W",
+                "dist": 4
+              }
+            ],
+            "note": "Vivek ends 13 km North-East of his house."
+          },
+          "topic": "direction-distance"
+        },
+        {
+          "id": "m3-rea-33",
+          "prompt": "In a queue, Raman is 12th from the front. Sita stands behind Raman with exactly 4 persons between them. If Sita is 18th from the back, how many persons are there in the queue?",
+          "options": [
+            "33",
+            "35",
+            "34",
+            "32",
+            "30"
+          ],
+          "answer": "C",
+          "explanation": "Sita from the front = 12 + 4 + 1 = 17th. Total = 17 + 18 − 1 = 34.",
+          "steps": [
+            "Raman = 12th from front; 4 persons between → Sita = 17th from front.",
+            "Sita = 18th from back.",
+            "Total = 17 + 18 − 1 = 34."
+          ],
+          "difficulty": "medium",
+          "topic": "order-ranking"
+        },
+        {
+          "id": "m3-rea-34",
+          "prompt": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+          "options": [
+            "40",
+            "44",
+            "36",
+            "48",
+            "42"
+          ],
+          "answer": "E",
+          "explanation": "Differences are 4, 6, 8, 10 → next difference 12 → 30 + 12 = 42. (Also 1×2, 2×3, 3×4, 4×5, 5×6, 6×7.)",
+          "steps": [
+            "Differences: 4, 6, 8, 10.",
+            "Next difference = 12.",
+            "30 + 12 = 42."
+          ],
+          "shortcut": "n × (n + 1): 6 × 7 = 42.",
+          "difficulty": "easy",
+          "topic": "alphanumeric-series"
+        },
+        {
+          "id": "m3-rea-35",
+          "passage": "Study the following arrangement carefully and answer the question:\nD 5 % R 8 A # 3 K @ 9 E T 2 $ U 7 * M 4 I",
+          "prompt": "How many numbers in the arrangement are immediately preceded by a letter?",
+          "options": [
+            "Five",
+            "Four",
+            "Six",
+            "Three",
+            "Seven"
+          ],
+          "answer": "A",
+          "explanation": "Letter followed by a number: D 5, R 8, T 2, U 7, M 4 → five.",
+          "steps": [
+            "Look at every number and the element just before it.",
+            "D 5 ✓, R 8 ✓, # 3 ✗, @ 9 ✗, T 2 ✓, U 7 ✓, M 4 ✓.",
+            "Answer: 5."
+          ],
+          "difficulty": "easy",
+          "topic": "alphanumeric-series"
+        }
+      ]
+    }
+  ]
+}

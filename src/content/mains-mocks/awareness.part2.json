@@ -1,0 +1,955 @@
+{
+  "section": "awareness",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "mains-m1-ga-26",
+          "topic": "financial-inclusion-schemes",
+          "prompt": "Which scheme offers one-year renewable life insurance that pays on the subscriber's death due to any cause?",
+          "options": [
+            "Atal Pension Yojana",
+            "Stand-Up India",
+            "PMJJBY",
+            "PMJDY",
+            "PMSBY"
+          ],
+          "answer": "C",
+          "explanation": "PMJJBY is the life cover scheme and pays for death from any cause. PMSBY pays only for accidents.",
+          "steps": [
+            "PMJJBY is the life cover scheme and pays for death from any cause.",
+            "PMSBY pays only for accidents."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-ga-27",
+          "topic": "financial-inclusion-schemes",
+          "prompt": "Under Stand-Up India, each bank branch is expected to give at least one loan each to which two groups of borrowers?",
+          "options": [
+            "An SC/ST borrower and a woman borrower",
+            "A minority borrower and an ex-serviceman",
+            "A senior citizen and a young person",
+            "A farmer and a student",
+            "A street vendor and an artisan"
+          ],
+          "answer": "A",
+          "explanation": "Stand-Up India asks every bank branch to fund at least one SC/ST and at least one woman entrepreneur. The loan is for a greenfield enterprise.",
+          "steps": [
+            "Stand-Up India asks every bank branch to fund at least one SC/ST and at least one woman entrepreneur.",
+            "The loan is for a greenfield enterprise."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-ga-28",
+          "topic": "financial-inclusion-schemes",
+          "prompt": "A loan of ₹8 lakh to a small printing unit under PM Mudra Yojana falls in which category?",
+          "options": [
+            "Shishu",
+            "Udyam",
+            "Stand-Up",
+            "Kishore",
+            "Tarun"
+          ],
+          "answer": "E",
+          "explanation": "Tarun covers ₹5 lakh to ₹10 lakh, so ₹8 lakh is Tarun. Shishu is up to ₹50,000 and Kishore is ₹50,000–₹5 lakh.",
+          "steps": [
+            "Tarun covers ₹5 lakh to ₹10 lakh, so ₹8 lakh is Tarun.",
+            "Shishu is up to ₹50,000 and Kishore is ₹50,000–₹5 lakh."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-ga-29",
+          "topic": "financial-inclusion-schemes",
+          "prompt": "The main purpose of Direct Benefit Transfer (DBT) is to:",
+          "options": [
+            "Collect income tax from salaried people",
+            "Insure bank deposits of the poor",
+            "Issue new currency notes to villages",
+            "Send subsidies and benefits straight into beneficiaries' bank accounts, reducing leakages",
+            "Lend money to large companies at low rates"
+          ],
+          "answer": "D",
+          "explanation": "DBT moves government benefits directly to the beneficiary's account. Removing middlemen cuts leakages and fake beneficiaries.",
+          "steps": [
+            "DBT moves government benefits directly to the beneficiary's account.",
+            "Removing middlemen cuts leakages and fake beneficiaries."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-ga-30",
+          "topic": "financial-inclusion-schemes",
+          "prompt": "Which of the following statements about PMJDY is NOT correct?",
+          "options": [
+            "Account holders get a RuPay debit card",
+            "A PMJDY account needs a minimum balance of ₹1,000",
+            "The account can be opened with zero balance",
+            "Accident insurance cover comes with the RuPay card",
+            "Eligible account holders can get an overdraft facility"
+          ],
+          "answer": "B",
+          "explanation": "Jan Dhan accounts are zero-balance accounts; no minimum balance is needed. The other features are all part of PMJDY.",
+          "steps": [
+            "Jan Dhan accounts are zero-balance accounts; no minimum balance is needed.",
+            "The other features are all part of PMJDY."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-ga-31",
+          "topic": "indian-economy",
+          "prompt": "Which of the following is a key difference between CPI and WPI in India?",
+          "options": [
+            "CPI is released by DPIIT, while WPI is released by NSO",
+            "WPI includes services, while CPI covers only goods",
+            "Both indices are compiled by the RBI",
+            "CPI includes services, while WPI covers only goods",
+            "WPI measures retail prices paid by households"
+          ],
+          "answer": "D",
+          "explanation": "WPI tracks wholesale prices of goods only. CPI tracks retail prices that households pay, including services.",
+          "steps": [
+            "WPI tracks wholesale prices of goods only.",
+            "CPI tracks retail prices that households pay, including services."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-ga-32",
+          "topic": "indian-economy",
+          "prompt": "Revenue deficit of the government is:",
+          "options": [
+            "Tax revenue minus non-tax revenue",
+            "Capital expenditure minus capital receipts",
+            "Total expenditure minus total receipts",
+            "Fiscal deficit minus interest payments",
+            "Revenue expenditure minus revenue receipts"
+          ],
+          "answer": "E",
+          "explanation": "Revenue deficit shows how far the day-to-day revenue spending exceeds revenue income.",
+          "steps": [
+            "Revenue deficit shows how far the day-to-day revenue spending exceeds revenue income."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-ga-33",
+          "topic": "indian-economy",
+          "prompt": "Which Constitutional Amendment Act introduced GST in India?",
+          "options": [
+            "101st Amendment Act, 2016",
+            "86th Amendment Act, 2002",
+            "73rd Amendment Act, 1992",
+            "103rd Amendment Act, 2019",
+            "42nd Amendment Act, 1976"
+          ],
+          "answer": "A",
+          "explanation": "The 101st Constitutional Amendment Act, 2016 created the legal base for GST, including Article 279A for the GST Council.",
+          "steps": [
+            "The 101st Constitutional Amendment Act, 2016 created the legal base for GST, including Article 279A for the GST Council."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-ga-34",
+          "topic": "indian-economy",
+          "prompt": "NITI Aayog is chaired by:",
+          "options": [
+            "The President of India",
+            "Its Chief Executive Officer",
+            "The Prime Minister",
+            "The Union Finance Minister",
+            "The Cabinet Secretary"
+          ],
+          "answer": "C",
+          "explanation": "The Prime Minister is the chairperson of NITI Aayog. A Vice-Chairperson handles day-to-day leadership.",
+          "steps": [
+            "The Prime Minister is the chairperson of NITI Aayog.",
+            "A Vice-Chairperson handles day-to-day leadership."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-ga-35",
+          "topic": "indian-economy",
+          "prompt": "In a year, nominal GDP is ₹240 lakh crore and real GDP is ₹200 lakh crore. What is the GDP deflator?",
+          "options": [
+            "100",
+            "120",
+            "140",
+            "20",
+            "83.3"
+          ],
+          "answer": "B",
+          "explanation": "GDP deflator = nominal ÷ real × 100 = 240 ÷ 200 × 100 = 120. Prices are 20% above the base year.",
+          "steps": [
+            "Deflator = nominal GDP ÷ real GDP × 100",
+            "= 240 ÷ 200 × 100 = 120"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-ga-36",
+          "topic": "financial-markets",
+          "prompt": "Masala bonds are:",
+          "options": [
+            "Bonds issued by spice exporters",
+            "Bonds issued only by state governments",
+            "Dollar-denominated bonds issued inside India",
+            "Bonds backed by gold",
+            "Rupee-denominated bonds issued outside India"
+          ],
+          "answer": "E",
+          "explanation": "Masala bonds are priced in rupees but sold to foreign investors abroad, so the currency risk is borne by the investor.",
+          "steps": [
+            "Masala bonds are priced in rupees but sold to foreign investors abroad, so the currency risk is borne by the investor."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-ga-37",
+          "topic": "financial-markets",
+          "prompt": "Which of the following is the industry association, and NOT the regulator, of mutual funds in India?",
+          "options": [
+            "RBI",
+            "SEBI",
+            "AMFI",
+            "NSDL",
+            "IRDAI"
+          ],
+          "answer": "C",
+          "explanation": "AMFI (Association of Mutual Funds in India) is the industry body. SEBI is the regulator of mutual funds.",
+          "steps": [
+            "AMFI (Association of Mutual Funds in India) is the industry body.",
+            "SEBI is the regulator of mutual funds."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-ga-38",
+          "topic": "financial-markets",
+          "prompt": "A repo transaction is essentially:",
+          "options": [
+            "An insurance contract on securities",
+            "An outright sale of securities with no repurchase",
+            "An unsecured loan between two banks",
+            "Borrowing against securities with an agreement to buy them back at a set price on a set date",
+            "An issue of new equity shares"
+          ],
+          "answer": "D",
+          "explanation": "In a repo, securities are sold and bought back later at a fixed price. The price difference is the interest, so it is a secured loan.",
+          "steps": [
+            "In a repo, securities are sold and bought back later at a fixed price.",
+            "The price difference is the interest, so it is a secured loan."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-ga-39",
+          "topic": "financial-markets",
+          "prompt": "The secondary market is where:",
+          "options": [
+            "Already-issued securities are traded between investors",
+            "Companies issue shares to the public for the first time",
+            "Banks accept fixed deposits",
+            "Governments collect taxes",
+            "RBI lends money to banks overnight"
+          ],
+          "answer": "A",
+          "explanation": "In the secondary market existing securities change hands on exchanges. The company itself gets no new money there.",
+          "steps": [
+            "In the secondary market existing securities change hands on exchanges.",
+            "The company itself gets no new money there."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-ga-40",
+          "topic": "financial-markets",
+          "prompt": "A bond with face value ₹1,000 pays an annual coupon of 8%. Its market price is ₹800. What is its current yield?",
+          "options": [
+            "12.5%",
+            "10%",
+            "6.4%",
+            "80%",
+            "8%"
+          ],
+          "answer": "B",
+          "explanation": "Coupon = 8% of ₹1,000 = ₹80. Current yield = 80 ÷ 800 = 10%.",
+          "steps": [
+            "Annual coupon = 8% × 1,000 = ₹80",
+            "Current yield = 80 ÷ 800 = 10%"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-ga-41",
+          "topic": "international-organisations",
+          "prompt": "The Bretton Woods Conference of 1944 led to the creation of:",
+          "options": [
+            "The BIS and the OECD",
+            "The NDB and the BRICS Contingent Reserve Arrangement",
+            "The ADB and the AIIB",
+            "The WTO and the United Nations",
+            "The IMF and the IBRD"
+          ],
+          "answer": "E",
+          "explanation": "Bretton Woods created the IMF and the IBRD (World Bank). That is why they are called the Bretton Woods twins.",
+          "steps": [
+            "Bretton Woods created the IMF and the IBRD (World Bank).",
+            "That is why they are called the Bretton Woods twins."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-ga-42",
+          "topic": "international-organisations",
+          "prompt": "The main function of the Multilateral Investment Guarantee Agency (MIGA) is to:",
+          "options": [
+            "Provide political-risk insurance and guarantees to cross-border investors",
+            "Settle trade disputes between countries",
+            "Lend to private companies directly",
+            "Supervise central banks",
+            "Give soft loans to the poorest countries"
+          ],
+          "answer": "A",
+          "explanation": "MIGA protects foreign investors against political risks like expropriation or war, encouraging investment in developing countries.",
+          "steps": [
+            "MIGA protects foreign investors against political risks like expropriation or war, encouraging investment in developing countries."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-ga-43",
+          "topic": "international-organisations",
+          "prompt": "When a country is placed on the FATF 'grey list', it means the country is:",
+          "options": [
+            "Declared a tax haven by the OECD",
+            "Facing a call for action as a high-risk jurisdiction",
+            "Under increased monitoring to fix gaps in its anti-money-laundering regime",
+            "Removed from FATF membership",
+            "Banned from trading with WTO members"
+          ],
+          "answer": "C",
+          "explanation": "The grey list is for jurisdictions under increased monitoring. The black list is for high-risk jurisdictions facing a call for action.",
+          "steps": [
+            "The grey list is for jurisdictions under increased monitoring.",
+            "The black list is for high-risk jurisdictions facing a call for action."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-ga-44",
+          "topic": "international-organisations",
+          "prompt": "The headquarters of the OECD is in:",
+          "options": [
+            "Washington, D.C.",
+            "London",
+            "Geneva",
+            "Paris",
+            "Brussels"
+          ],
+          "answer": "D",
+          "explanation": "The OECD is headquartered in Paris. FATF's secretariat is also in Paris.",
+          "steps": [
+            "The OECD is headquartered in Paris.",
+            "FATF's secretariat is also in Paris."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-ga-45",
+          "topic": "international-organisations",
+          "prompt": "Which of the following was set up by the BRICS countries?",
+          "options": [
+            "International Finance Corporation",
+            "New Development Bank",
+            "Asian Development Bank",
+            "Bank for International Settlements",
+            "Asian Infrastructure Investment Bank"
+          ],
+          "answer": "B",
+          "explanation": "The BRICS countries created the New Development Bank, headquartered in Shanghai. AIIB is China-led but not a BRICS body.",
+          "steps": [
+            "The BRICS countries created the New Development Bank, headquartered in Shanghai.",
+            "AIIB is China-led but not a BRICS body."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-ga-46",
+          "topic": "banking-laws",
+          "prompt": "Under FEMA, 1999, contraventions of the law are treated as:",
+          "options": [
+            "Civil offences attracting monetary penalties",
+            "Acts of terrorism",
+            "Criminal offences with mandatory imprisonment",
+            "Offences tried only by the Supreme Court",
+            "Offences handled by SEBI"
+          ],
+          "answer": "A",
+          "explanation": "FEMA made foreign-exchange violations civil wrongs with penalties. The older FERA treated them as criminal offences.",
+          "steps": [
+            "FEMA made foreign-exchange violations civil wrongs with penalties.",
+            "The older FERA treated them as criminal offences."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-ga-47",
+          "topic": "banking-laws",
+          "prompt": "Section 22 of the Banking Regulation Act, 1949 deals with:",
+          "options": [
+            "Definition of banking",
+            "Maintenance of SLR",
+            "RBI's sole right to issue notes",
+            "Licensing of banking companies by RBI",
+            "Moratorium on weak banks"
+          ],
+          "answer": "D",
+          "explanation": "Under BR Act Sec 22, no company can do banking without an RBI licence. RBI's note-issue right is Sec 22 of the RBI Act — a different law.",
+          "steps": [
+            "Under BR Act Sec 22, no company can do banking without an RBI licence.",
+            "RBI's note-issue right is Sec 22 of the RBI Act — a different law."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-ga-48",
+          "topic": "banking-laws",
+          "prompt": "The SARFAESI Act does NOT allow enforcement of security interest over:",
+          "options": [
+            "A commercial shop",
+            "A factory building",
+            "Agricultural land",
+            "A residential flat",
+            "Plant and machinery"
+          ],
+          "answer": "C",
+          "explanation": "SARFAESI specifically excludes agricultural land. Other secured assets can be taken over and sold.",
+          "steps": [
+            "SARFAESI specifically excludes agricultural land.",
+            "Other secured assets can be taken over and sold."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-ga-49",
+          "topic": "banking-laws",
+          "prompt": "Section 26 of the RBI Act, 1934 relates to:",
+          "options": [
+            "Monetary Policy Committee",
+            "Directions by the Central Government to RBI",
+            "Cash Reserve Ratio",
+            "Registration of NBFCs",
+            "Legal tender character of bank notes"
+          ],
+          "answer": "E",
+          "explanation": "Section 26 makes RBI notes legal tender; Section 26(2) is used to withdraw a series of notes, as in demonetisation.",
+          "steps": [
+            "Section 26 makes RBI notes legal tender; Section 26(2) is used to withdraw a series of notes, as in demonetisation."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-ga-50",
+          "topic": "banking-laws",
+          "prompt": "Under the IBC, a resolution plan must be approved by what share of the voting of the Committee of Creditors?",
+          "options": [
+            "At least 90%",
+            "At least 66%",
+            "At least 75%",
+            "100%",
+            "At least 51%"
+          ],
+          "answer": "B",
+          "explanation": "A resolution plan needs approval of at least 66% of the voting share of the Committee of Creditors.",
+          "steps": [
+            "A resolution plan needs approval of at least 66% of the voting share of the Committee of Creditors."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "mains-m2-ga-26",
+          "topic": "financial-inclusion-schemes",
+          "prompt": "Which scheme gives unorganised sector workers a guaranteed minimum monthly pension after the age of 60?",
+          "options": [
+            "Sukanya Samriddhi Yojana",
+            "PM SVANidhi",
+            "PMSBY",
+            "PMJJBY",
+            "Atal Pension Yojana"
+          ],
+          "answer": "E",
+          "explanation": "APY promises a fixed minimum pension (₹1,000–₹5,000 a month) after 60. It is meant mainly for unorganised workers.",
+          "steps": [
+            "APY promises a fixed minimum pension (₹1,000–₹5,000 a month) after 60.",
+            "It is meant mainly for unorganised workers."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-ga-27",
+          "topic": "financial-inclusion-schemes",
+          "prompt": "PM SVANidhi was launched mainly to:",
+          "options": [
+            "Rebuild houses after floods",
+            "Help traders after demonetisation in 2016",
+            "Help small firms shift to GST in 2017",
+            "Help street vendors restart their business after the COVID-19 lockdown",
+            "Support banks after the 2008 global crisis"
+          ],
+          "answer": "D",
+          "explanation": "PM SVANidhi began in June 2020. Street vendors had lost income in the lockdown and needed working capital to restart.",
+          "steps": [
+            "PM SVANidhi began in June 2020.",
+            "Street vendors had lost income in the lockdown and needed working capital to restart."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-ga-28",
+          "topic": "financial-inclusion-schemes",
+          "prompt": "Shishu, Kishore and Tarun are loan categories under which scheme?",
+          "options": [
+            "Prime Minister's Employment Generation Programme",
+            "Pradhan Mantri Jan Dhan Yojana",
+            "Pradhan Mantri Mudra Yojana",
+            "Atal Pension Yojana",
+            "Stand-Up India"
+          ],
+          "answer": "C",
+          "explanation": "These three are the Mudra loan categories, based on the stage and size of the micro business.",
+          "steps": [
+            "These three are the Mudra loan categories, based on the stage and size of the micro business."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-ga-29",
+          "topic": "financial-inclusion-schemes",
+          "prompt": "The Business Correspondent (BC) model mainly helps banks to:",
+          "options": [
+            "Provide banking services in areas that have no bank branch",
+            "Decide policy interest rates",
+            "Inspect other banks",
+            "Audit their own accounts",
+            "Raise capital from foreign investors"
+          ],
+          "answer": "A",
+          "explanation": "BC agents act for banks in villages and small towns. They let people deposit, withdraw and open accounts without a branch nearby.",
+          "steps": [
+            "BC agents act for banks in villages and small towns.",
+            "They let people deposit, withdraw and open accounts without a branch nearby."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-ga-30",
+          "topic": "financial-inclusion-schemes",
+          "prompt": "Which of the following is common to both PMSBY and PMJJBY?",
+          "options": [
+            "Both cover only accidental death",
+            "Both give one-year renewable cover with the premium auto-debited from the subscriber's bank account",
+            "Both are pension schemes",
+            "Both are administered by SEBI",
+            "Both can be joined up to the age of 70"
+          ],
+          "answer": "B",
+          "explanation": "Both schemes give one-year cover, renewed every year, with auto-debit of premium. PMJJBY is life cover (18–50) and PMSBY is accident cover (18–70).",
+          "steps": [
+            "Both schemes give one-year cover, renewed every year, with auto-debit of premium.",
+            "PMJJBY is life cover (18–50) and PMSBY is accident cover (18–70)."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-ga-31",
+          "topic": "indian-economy",
+          "prompt": "Which of the following is kept outside GST by the Constitution itself?",
+          "options": [
+            "Cement",
+            "Banking services",
+            "Alcoholic liquor for human consumption",
+            "Restaurant services",
+            "Mobile phones"
+          ],
+          "answer": "C",
+          "explanation": "The Constitution excludes alcoholic liquor for human consumption from GST. States continue to tax it.",
+          "steps": [
+            "The Constitution excludes alcoholic liquor for human consumption from GST.",
+            "States continue to tax it."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-ga-32",
+          "topic": "indian-economy",
+          "prompt": "Stagflation refers to a situation of:",
+          "options": [
+            "High inflation along with slow growth and high unemployment",
+            "Falling prices along with fast growth",
+            "A fall in the rate of inflation",
+            "A rise only in food prices",
+            "Prices doubling every few days"
+          ],
+          "answer": "A",
+          "explanation": "Stagflation = stagnation + inflation. Prices rise even though the economy is slow and jobs are scarce.",
+          "steps": [
+            "Stagflation = stagnation + inflation.",
+            "Prices rise even though the economy is slow and jobs are scarce."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-ga-33",
+          "topic": "indian-economy",
+          "prompt": "The Fiscal Responsibility and Budget Management (FRBM) Act was enacted in:",
+          "options": [
+            "2008",
+            "1991",
+            "1949",
+            "2016",
+            "2003"
+          ],
+          "answer": "E",
+          "explanation": "The FRBM Act was passed in 2003 to bring discipline to government deficits and debt.",
+          "steps": [
+            "The FRBM Act was passed in 2003 to bring discipline to government deficits and debt."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-ga-34",
+          "topic": "indian-economy",
+          "prompt": "Grants-in-aid to states under Article 275 of the Constitution are given on the recommendation of:",
+          "options": [
+            "Reserve Bank of India",
+            "NITI Aayog",
+            "GST Council",
+            "Finance Commission",
+            "Comptroller and Auditor General"
+          ],
+          "answer": "D",
+          "explanation": "The Finance Commission recommends tax sharing and grants-in-aid under Article 275. NITI Aayog does not allocate funds.",
+          "steps": [
+            "The Finance Commission recommends tax sharing and grants-in-aid under Article 275.",
+            "NITI Aayog does not allocate funds."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-ga-35",
+          "topic": "indian-economy",
+          "prompt": "If the inflation rate falls from 7% to 4% over a year, the economy is experiencing:",
+          "options": [
+            "Deflation",
+            "Disinflation",
+            "Hyperinflation",
+            "Reflation",
+            "Stagflation"
+          ],
+          "answer": "B",
+          "explanation": "Prices are still rising, only more slowly, so it is disinflation. Deflation would need prices to actually fall.",
+          "steps": [
+            "Prices are still rising, only more slowly, so it is disinflation.",
+            "Deflation would need prices to actually fall."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-ga-36",
+          "topic": "financial-markets",
+          "prompt": "Which of the following is a capital market instrument?",
+          "options": [
+            "Treasury Bill",
+            "Commercial Paper",
+            "Equity shares",
+            "Call money loan",
+            "Certificate of Deposit"
+          ],
+          "answer": "C",
+          "explanation": "Equity shares are long-term with no maturity, so they belong to the capital market. The others are money market instruments.",
+          "steps": [
+            "Equity shares are long-term with no maturity, so they belong to the capital market.",
+            "The others are money market instruments."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-ga-37",
+          "topic": "financial-markets",
+          "prompt": "The two depositories in India that hold securities in electronic (demat) form are:",
+          "options": [
+            "AMFI and IBA",
+            "NSE and BSE",
+            "CCIL and NPCI",
+            "NSDL and CDSL",
+            "SEBI and RBI"
+          ],
+          "answer": "D",
+          "explanation": "NSDL and CDSL are the depositories. NSE and BSE are stock exchanges.",
+          "steps": [
+            "NSDL and CDSL are the depositories.",
+            "NSE and BSE are stock exchanges."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-ga-38",
+          "topic": "financial-markets",
+          "prompt": "SEBI was given statutory powers by:",
+          "options": [
+            "The SEBI Act, 1992",
+            "A government resolution of 1988",
+            "The RBI Act, 1934",
+            "The Banking Regulation Act, 1949",
+            "The Companies Act, 2013"
+          ],
+          "answer": "A",
+          "explanation": "SEBI was set up in 1988 without legal powers. The SEBI Act, 1992 made it a statutory regulator.",
+          "steps": [
+            "SEBI was set up in 1988 without legal powers.",
+            "The SEBI Act, 1992 made it a statutory regulator."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-ga-39",
+          "topic": "financial-markets",
+          "prompt": "Which statement about dated government securities is correct?",
+          "options": [
+            "They are issued at a discount and mature within one year",
+            "They are issued by SEBI on behalf of companies",
+            "They cannot be traded after issue",
+            "They are issued only by private companies",
+            "They are long-term government securities carrying a coupon, issued through auctions conducted by RBI"
+          ],
+          "answer": "E",
+          "explanation": "Dated G-secs are long-term and pay a coupon. Short-term discount securities are T-bills; RBI conducts the auctions for the government.",
+          "steps": [
+            "Dated G-secs are long-term and pay a coupon.",
+            "Short-term discount securities are T-bills; RBI conducts the auctions for the government."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-ga-40",
+          "topic": "financial-markets",
+          "prompt": "A rights issue is:",
+          "options": [
+            "The first sale of shares to the general public",
+            "An offer of new shares to existing shareholders in proportion to their holdings",
+            "A sale of shares to one big investor only",
+            "A company buying back its shares",
+            "Free shares given out of reserves"
+          ],
+          "answer": "B",
+          "explanation": "A rights issue gives existing shareholders the first right to buy new shares, in proportion to what they hold. Free shares are bonus shares.",
+          "steps": [
+            "A rights issue gives existing shareholders the first right to buy new shares, in proportion to what they hold.",
+            "Free shares are bonus shares."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-ga-41",
+          "topic": "international-organisations",
+          "prompt": "Which organisation is often called the 'bank for central banks'?",
+          "options": [
+            "International Monetary Fund",
+            "New Development Bank",
+            "Asian Development Bank",
+            "World Bank",
+            "Bank for International Settlements"
+          ],
+          "answer": "E",
+          "explanation": "BIS serves central banks: it holds their deposits and helps them co-operate. RBI is a member.",
+          "steps": [
+            "BIS serves central banks: it holds their deposits and helps them co-operate.",
+            "RBI is a member."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-ga-42",
+          "topic": "international-organisations",
+          "prompt": "The highest decision-making body of the WTO is the:",
+          "options": [
+            "General Council",
+            "Trade Policy Review Body",
+            "Ministerial Conference",
+            "Dispute Settlement Body",
+            "Secretariat"
+          ],
+          "answer": "C",
+          "explanation": "The Ministerial Conference is the top body and meets at least once every two years. The General Council works between conferences.",
+          "steps": [
+            "The Ministerial Conference is the top body and meets at least once every two years.",
+            "The General Council works between conferences."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-ga-43",
+          "topic": "international-organisations",
+          "prompt": "The TRIPS Agreement under the WTO deals with:",
+          "options": [
+            "Agricultural subsidies",
+            "Customs valuation",
+            "Trade in services",
+            "Intellectual property rights",
+            "Investment measures"
+          ],
+          "answer": "D",
+          "explanation": "TRIPS = Trade-Related Aspects of Intellectual Property Rights, covering patents, copyrights, trademarks etc.",
+          "steps": [
+            "TRIPS = Trade-Related Aspects of Intellectual Property Rights, covering patents, copyrights, trademarks etc."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-ga-44",
+          "topic": "international-organisations",
+          "prompt": "Which statement about the IMF is correct?",
+          "options": [
+            "A member's quota largely decides its voting power and its access to IMF financing",
+            "The IMF issues currency notes for its members",
+            "India joined the IMF only in 1991",
+            "The IMF is headquartered in Geneva",
+            "The IMF mainly lends for specific projects like roads and dams"
+          ],
+          "answer": "A",
+          "explanation": "Quotas are the base of IMF voting and borrowing limits. Project lending is the World Bank's work, the HQ is Washington, and India is a founding member.",
+          "steps": [
+            "Quotas are the base of IMF voting and borrowing limits.",
+            "Project lending is the World Bank's work, the HQ is Washington, and India is a founding member."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-ga-45",
+          "topic": "international-organisations",
+          "prompt": "Which statement about the Asian Development Bank is correct?",
+          "options": [
+            "The ADB is headquartered in Beijing",
+            "India is a founding member of the ADB",
+            "The ADB was set up by the BRICS countries",
+            "The ADB lends only to private companies",
+            "The ADB was founded in 2016"
+          ],
+          "answer": "B",
+          "explanation": "India was among ADB's founding members in 1966. ADB is in Manila; the Beijing bank founded in 2016 is AIIB.",
+          "steps": [
+            "India was among ADB's founding members in 1966.",
+            "ADB is in Manila; the Beijing bank founded in 2016 is AIIB."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-ga-46",
+          "topic": "banking-laws",
+          "prompt": "The three stages of money laundering, in order, are:",
+          "options": [
+            "Collection, transfer, spending",
+            "Integration, layering, placement",
+            "Deposit, withdrawal, transfer",
+            "Layering, placement, integration",
+            "Placement, layering, integration"
+          ],
+          "answer": "E",
+          "explanation": "Dirty cash is first placed in the system, then hidden through many layers of transactions, then integrated as 'clean' money.",
+          "steps": [
+            "Dirty cash is first placed in the system, then hidden through many layers of transactions, then integrated as 'clean' money."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-ga-47",
+          "topic": "banking-laws",
+          "prompt": "Which agency investigates money laundering offences and attaches property under the PMLA?",
+          "options": [
+            "Enforcement Directorate",
+            "FIU-IND",
+            "SEBI",
+            "Central Board of Direct Taxes",
+            "Central Bureau of Investigation"
+          ],
+          "answer": "A",
+          "explanation": "The ED investigates PMLA cases and can attach property. FIU-IND only receives and analyses reports from banks.",
+          "steps": [
+            "The ED investigates PMLA cases and can attach property.",
+            "FIU-IND only receives and analyses reports from banks."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-ga-48",
+          "topic": "banking-laws",
+          "prompt": "Under the RBI Integrated Ombudsman Scheme, a customer can approach the Ombudsman if the regulated entity does not reply to the complaint within:",
+          "options": [
+            "60 days",
+            "15 days",
+            "7 days",
+            "30 days",
+            "90 days"
+          ],
+          "answer": "D",
+          "explanation": "The customer must complain to the entity first. If there is no reply in 30 days, or the reply is unsatisfactory, the Ombudsman can be approached.",
+          "steps": [
+            "The customer must complain to the entity first.",
+            "If there is no reply in 30 days, or the reply is unsatisfactory, the Ombudsman can be approached."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-ga-49",
+          "topic": "banking-laws",
+          "prompt": "Section 24 of the Banking Regulation Act, 1949 deals with:",
+          "options": [
+            "Licensing of banks",
+            "Definition of banking",
+            "Statutory Liquidity Ratio (SLR)",
+            "Cash Reserve Ratio (CRR)",
+            "Issue of bank notes"
+          ],
+          "answer": "C",
+          "explanation": "SLR is under Section 24 of the BR Act. CRR is under Section 42 of the RBI Act.",
+          "steps": [
+            "SLR is under Section 24 of the BR Act.",
+            "CRR is under Section 42 of the RBI Act."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-ga-50",
+          "topic": "banking-laws",
+          "prompt": "Under the IBC, which is the adjudicating authority for insolvency of individuals and partnership firms?",
+          "options": [
+            "National Company Law Tribunal",
+            "Debt Recovery Tribunal",
+            "High Court",
+            "Debt Recovery Appellate Tribunal",
+            "IBBI"
+          ],
+          "answer": "B",
+          "explanation": "Individual and partnership insolvency goes to the DRT, with appeal to the DRAT. Companies go to the NCLT.",
+          "steps": [
+            "Individual and partnership insolvency goes to the DRT, with appeal to the DRAT.",
+            "Companies go to the NCLT."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

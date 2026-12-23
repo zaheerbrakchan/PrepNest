@@ -1,0 +1,3169 @@
+{
+  "subject": {
+    "slug": "lsb-awareness",
+    "name": "General Awareness",
+    "description": "Ladakh, Indian history, geography, polity, economy, science and static GK — checked facts only.",
+    "icon": "landmark",
+    "color": "sky",
+    "position": 22,
+    "track": "ladakh"
+  },
+  "topics": [
+    {
+      "slug": "lsb-indian-history",
+      "title": "Indian History",
+      "tagline": "Ancient, medieval and modern India plus the freedom struggle — the dates and names SSC loves.",
+      "position": 5,
+      "estimated_minutes": 40,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Indian History in Ladakh SSB Paper-I is about remembering who did what, where and when — from the Harappan cities to Independence in 1947. You do not write essays; you pick one correct name, place or year out of four.",
+          "We split it into four boxes: Ancient (Harappan civilisation, Buddha, Mauryas, Guptas), Medieval (Delhi Sultanate, Vijayanagara, Mughals), Modern (the British East India Company, Governors-General, battles) and the Freedom Struggle (Congress, Gandhi's movements, revolutionaries).",
+          "Expect about 3 of the 25 General Awareness questions in the LSSSSB Paper-I from Indian History. Most are 'one-line facts' like 'Who founded the Maurya Empire?' and a few are 'arrange in order' or 'match the pair' questions.",
+          "The trick is to learn facts as small stories with a year attached, not as loose lists. A story like 'Curzon split Bengal in 1905, people protested with Swadeshi, and it was reversed in 1911' is far easier to remember than three separate facts."
+        ],
+        "real_life": "Think of your family photo album. You remember each photo by an event — a wedding, a birthday, a trip — and you roughly know which came first. History is the same: each fact is a photo, and the year tells you where it goes in the album.",
+        "key_concepts": [
+          {
+            "title": "Harappan (Indus Valley) civilisation",
+            "body": "A Bronze Age city culture with planned streets, drains and baked bricks. Key sites: Harappa and Mohenjo-daro (now in Pakistan), Lothal (Gujarat, famous for its dockyard), Kalibangan (Rajasthan, ploughed field), Dholavira (Gujarat).",
+            "example": "'Which Harappan site had a dockyard?' → Lothal."
+          },
+          {
+            "title": "Buddha and the Mauryas",
+            "body": "Gautama Buddha was born at Lumbini, got enlightenment at Bodh Gaya, gave his first sermon at Sarnath and died at Kushinagar. Chandragupta Maurya founded the Maurya Empire with Chanakya's help; his grandson Ashoka turned to Buddhism after the Kalinga war (about 261 BCE).",
+            "example": "First sermon = Sarnath ('Dharmachakra Pravartana').",
+            "diagram": {
+              "type": "timeline",
+              "title": "Life of the Buddha, in order",
+              "note": "Later, Ashoka turned to Buddhism after the Kalinga war (about 261 BCE).",
+              "events": [
+                {
+                  "when": "Birth",
+                  "label": "Lumbini"
+                },
+                {
+                  "when": "Enlightenment",
+                  "label": "Bodh Gaya"
+                },
+                {
+                  "when": "First sermon",
+                  "label": "Sarnath"
+                },
+                {
+                  "when": "Death",
+                  "label": "Kushinagar"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Medieval India",
+            "body": "The Delhi Sultanate began after 1206 (Qutb-ud-din Aibak, who started the Qutub Minar). The Vijayanagara Empire was founded in 1336 by Harihara and Bukka. Babur founded the Mughal Empire after the First Battle of Panipat in 1526 by defeating Ibrahim Lodi.",
+            "example": "Panipat I (1526) Babur vs Ibrahim Lodi; Panipat II (1556) Akbar's army vs Hemu; Panipat III (1761) Ahmad Shah Abdali vs Marathas.",
+            "diagram": {
+              "type": "timeline",
+              "title": "Medieval India",
+              "events": [
+                {
+                  "when": "1206",
+                  "label": "Delhi Sultanate begins (Qutb-ud-din Aibak)"
+                },
+                {
+                  "when": "1336",
+                  "label": "Vijayanagara Empire founded by Harihara and Bukka"
+                },
+                {
+                  "when": "1526",
+                  "label": "Panipat I: Babur defeats Ibrahim Lodi; Mughal Empire begins"
+                },
+                {
+                  "when": "1556",
+                  "label": "Panipat II: Akbar's army vs Hemu"
+                },
+                {
+                  "when": "1761",
+                  "label": "Panipat III: Ahmad Shah Abdali vs Marathas"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Company rule and Governors-General",
+            "body": "The British won Plassey (1757) and Buxar (1764). Lord Cornwallis brought the Permanent Settlement (1793), Lord William Bentinck abolished Sati (1829), Lord Dalhousie used the Doctrine of Lapse, and Lord Curzon partitioned Bengal (1905).",
+            "example": "Sati abolished → 1829 → Bentinck (with Raja Ram Mohan Roy's support).",
+            "diagram": {
+              "type": "timeline",
+              "title": "Company rule",
+              "events": [
+                {
+                  "when": "1757",
+                  "label": "Battle of Plassey"
+                },
+                {
+                  "when": "1764",
+                  "label": "Battle of Buxar"
+                },
+                {
+                  "when": "1793",
+                  "label": "Permanent Settlement (Lord Cornwallis)"
+                },
+                {
+                  "when": "1829",
+                  "label": "Sati abolished (Lord William Bentinck)"
+                },
+                {
+                  "when": "1905",
+                  "label": "Partition of Bengal (Lord Curzon)"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Freedom struggle timeline",
+            "body": "INC founded 1885 (first president W.C. Bonnerjee) → Partition of Bengal 1905 → Ghadar Party 1913 → Jallianwala Bagh 13 April 1919 → Non-Cooperation 1920 → Simon Commission 1928 → Dandi March 12 March 1930 (Civil Disobedience) → Quit India 1942 ('Do or Die') → Independence 15 August 1947.",
+            "example": "Gandhi's three big movements in order: NCM 1920, CDM 1930, QIM 1942 — a gap of about 10 years each.",
+            "diagram": {
+              "type": "timeline",
+              "title": "Freedom struggle timeline",
+              "events": [
+                {
+                  "when": "1885",
+                  "label": "INC founded (first president W.C. Bonnerjee)"
+                },
+                {
+                  "when": "1905",
+                  "label": "Partition of Bengal"
+                },
+                {
+                  "when": "1913",
+                  "label": "Ghadar Party"
+                },
+                {
+                  "when": "13 April 1919",
+                  "label": "Jallianwala Bagh"
+                },
+                {
+                  "when": "1920",
+                  "label": "Non-Cooperation Movement"
+                },
+                {
+                  "when": "1928",
+                  "label": "Simon Commission"
+                },
+                {
+                  "when": "12 March 1930",
+                  "label": "Dandi March (Civil Disobedience)"
+                },
+                {
+                  "when": "1942",
+                  "label": "Quit India ('Do or Die')"
+                },
+                {
+                  "when": "15 August 1947",
+                  "label": "Independence"
+                }
+              ]
+            }
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "The '20-30-42' ladder",
+            "trick": "Gandhi's mass movements climb by roughly ten years: Non-Cooperation 1920, Civil Disobedience 1930, Quit India 1942.",
+            "example": "Any 'arrange chronologically' option where Quit India is not last is wrong."
+          },
+          {
+            "title": "Buddha's four places: L-B-S-K",
+            "trick": "Life order = Lumbini (birth) → Bodh Gaya (enlightenment) → Sarnath (first sermon) → Kushinagar (death). Say 'Little Boys Sing Kindly'.",
+            "example": "'Where did Buddha die?' → K → Kushinagar."
+          },
+          {
+            "title": "Three Panipats, three '6s'",
+            "trick": "1526, 1556, 1761 — the first two end in 6 and are thirty years apart; the third is the Maratha one in 1761.",
+            "example": "'Third Battle of Panipat 1526' in a pair-match is wrong at once."
+          },
+          {
+            "title": "Governor-General by reform",
+            "trick": "Tie each Governor-General to one word: Cornwallis = land (1793), Bentinck = Sati (1829), Dalhousie = Lapse, Curzon = Bengal (1905).",
+            "example": "'Doctrine of Lapse' → Dalhousie."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Who / where / when one-liner",
+            "how_to_spot": "A short question asking for one person, place or year.",
+            "approach": "Recall the story the fact belongs to; remove options from the wrong period first."
+          },
+          {
+            "name": "Arrange in chronological order",
+            "how_to_spot": "Four events numbered 1–4 and options giving sequences.",
+            "approach": "Write the year next to each event, then sort. Often fixing just the first and last event leaves one option."
+          },
+          {
+            "name": "Correctly matched pair",
+            "how_to_spot": "Options like 'Battle of Buxar — 1764'.",
+            "approach": "Check each pair against your timeline; distractors usually swap years between two real events."
+          }
+        ],
+        "common_mistakes": [
+          "Mixing up Bodh Gaya (enlightenment) with Sarnath (first sermon).",
+          "Swapping the years of Plassey (1757) and Buxar (1764).",
+          "Thinking A.O. Hume was the first INC president — he was a founder; W.C. Bonnerjee presided over the first session.",
+          "Putting the Simon Commission (1928) after the Dandi March (1930).",
+          "Confusing Rana Sanga (Khanwa, 1527) with Ibrahim Lodi (Panipat, 1526)."
+        ],
+        "speed_tips": [
+          "Keep one page of 'year → event' for 1757 to 1947 and read it daily for a week.",
+          "In order questions, look for the earliest event first and strike every option that does not start with it.",
+          "Do not spend more than 30 seconds — history questions are either known or guessed after elimination."
+        ],
+        "remember": [
+          "Lothal (Gujarat) = Harappan dockyard.",
+          "Chandragupta Maurya founded the Maurya Empire.",
+          "Vijayanagara founded 1336 by Harihara and Bukka.",
+          "Plassey 1757, Buxar 1764, Panipat III 1761.",
+          "Permanent Settlement 1793 — Lord Cornwallis.",
+          "Sati abolished 1829 — Lord William Bentinck.",
+          "INC 1885, first president W.C. Bonnerjee.",
+          "Jallianwala Bagh — 13 April 1919, Amritsar.",
+          "Dandi March from Sabarmati Ashram — 12 March 1930.",
+          "Quit India 1942 — 'Do or Die'."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Who gave his first sermon at Sarnath?",
+          "steps": [
+            "Sarnath (near Varanasi) is linked with the first sermon of the Buddha after his enlightenment.",
+            "Enlightenment happened at Bodh Gaya; the first sermon followed at Sarnath."
+          ],
+          "answer": "Gautama Buddha",
+          "options": [
+            "Mahavira",
+            "Adi Shankaracharya",
+            "Gautama Buddha",
+            "Emperor Ashoka"
+          ],
+          "correct": "C",
+          "shortcut": "L-B-S-K: the S is Sarnath = sermon.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Arrange in order: 1. Quit India Movement 2. Jallianwala Bagh massacre 3. Dandi March 4. Partition of Bengal",
+          "steps": [
+            "Write years: Quit India 1942, Jallianwala 1919, Dandi 1930, Partition of Bengal 1905.",
+            "Sort: 1905 → 1919 → 1930 → 1942.",
+            "So the order is 4, 2, 3, 1."
+          ],
+          "answer": "4, 2, 3, 1",
+          "options": [
+            "4, 2, 3, 1",
+            "2, 4, 3, 1",
+            "4, 3, 2, 1",
+            "4, 2, 1, 3"
+          ],
+          "correct": "A",
+          "shortcut": "Start with the earliest (1905) — only options starting with 4 survive.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "timeline",
+            "title": "Put the events on a line",
+            "note": "Read top to bottom: 4, 2, 3, 1",
+            "events": [
+              {
+                "when": "1905",
+                "label": "(4) Partition of Bengal"
+              },
+              {
+                "when": "13 April 1919",
+                "label": "(2) Jallianwala Bagh massacre"
+              },
+              {
+                "when": "12 March 1930",
+                "label": "(3) Dandi March"
+              },
+              {
+                "when": "1942",
+                "label": "(1) Quit India Movement"
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "The First Battle of Panipat (1526) laid the foundation of which empire?",
+          "steps": [
+            "In 1526 Babur defeated Ibrahim Lodi, the last Lodi sultan of Delhi, at Panipat.",
+            "Babur then founded the Mughal Empire in India."
+          ],
+          "answer": "The Mughal Empire",
+          "options": [
+            "The Delhi Sultanate",
+            "The Maratha Empire",
+            "The Vijayanagara Empire",
+            "The Mughal Empire"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "timeline",
+            "title": "The three battles of Panipat",
+            "events": [
+              {
+                "when": "1526",
+                "label": "Panipat I: Babur defeats Ibrahim Lodi → Mughal Empire"
+              },
+              {
+                "when": "1556",
+                "label": "Panipat II: Akbar's army vs Hemu"
+              },
+              {
+                "when": "1761",
+                "label": "Panipat III: Ahmad Shah Abdali vs Marathas"
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "Which pair is correctly matched? (i) Partition of Bengal — Lord Ripon (ii) Abolition of Sati — Lord William Bentinck",
+          "steps": [
+            "Partition of Bengal (1905) was done by Lord Curzon, not Ripon. So (i) is wrong.",
+            "Sati was abolished in 1829 under Lord William Bentinck. So (ii) is right."
+          ],
+          "answer": "Only (ii) is correct",
+          "options": [
+            "Only (i) is correct",
+            "Only (ii) is correct",
+            "Both (i) and (ii) are correct",
+            "Neither (i) nor (ii) is correct"
+          ],
+          "correct": "B",
+          "shortcut": "Use the one-word tags: Curzon = Bengal, Bentinck = Sati.",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-indian-history-01",
+          "prompt": "Which Harappan site is famous for its dockyard?",
+          "options": [
+            "Lothal",
+            "Harappa",
+            "Kalibangan",
+            "Mohenjo-daro"
+          ],
+          "answer": "A",
+          "explanation": "Lothal in Gujarat had a brick dockyard, showing that Harappans traded by sea.",
+          "steps": [
+            "Dockyard → port town → Lothal in Gujarat."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-history-02",
+          "prompt": "Who founded the Maurya Empire?",
+          "options": [
+            "Ashoka",
+            "Bindusara",
+            "Bimbisara",
+            "Chandragupta Maurya"
+          ],
+          "answer": "D",
+          "explanation": "Chandragupta Maurya founded the Maurya Empire with the help of Chanakya (Kautilya). Bindusara was his son and Ashoka his grandson; Bimbisara was a Haryanka king of Magadha.",
+          "steps": [
+            "Founder = first ruler of the dynasty = Chandragupta Maurya."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-history-03",
+          "prompt": "The First Battle of Panipat (1526) was fought between Babur and:",
+          "options": [
+            "Hemu",
+            "Rana Sanga",
+            "Ibrahim Lodi",
+            "Sher Shah Suri"
+          ],
+          "answer": "C",
+          "explanation": "In 1526 Babur defeated Ibrahim Lodi at Panipat. Rana Sanga fought Babur at Khanwa (1527); Hemu fought Akbar's army in the Second Battle of Panipat (1556).",
+          "steps": [
+            "Panipat I = 1526 = Babur vs Ibrahim Lodi."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-history-04",
+          "prompt": "In which year did the Jallianwala Bagh massacre take place in Amritsar?",
+          "options": [
+            "1905",
+            "1919",
+            "1920",
+            "1942"
+          ],
+          "answer": "B",
+          "explanation": "On 13 April 1919 troops under General Dyer fired on a peaceful gathering at Jallianwala Bagh, Amritsar.",
+          "steps": [
+            "Jallianwala Bagh → 13 April 1919."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-history-05",
+          "prompt": "The slogan 'Do or Die' was given by Mahatma Gandhi during which movement?",
+          "options": [
+            "Quit India Movement",
+            "Non-Cooperation Movement",
+            "Civil Disobedience Movement",
+            "Swadeshi Movement"
+          ],
+          "answer": "A",
+          "explanation": "Gandhi gave the call 'Do or Die' when the Quit India Movement was launched in August 1942.",
+          "steps": [
+            "'Do or Die' → Quit India → 1942."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-history-06",
+          "prompt": "Where did Gautama Buddha deliver his first sermon?",
+          "options": [
+            "Bodh Gaya",
+            "Lumbini",
+            "Kushinagar",
+            "Sarnath"
+          ],
+          "answer": "D",
+          "explanation": "Buddha was born at Lumbini, attained enlightenment at Bodh Gaya, gave his first sermon at Sarnath and died at Kushinagar.",
+          "steps": [
+            "Use L-B-S-K: Lumbini, Bodh Gaya, Sarnath, Kushinagar.",
+            "First sermon is the third stage → Sarnath."
+          ],
+          "shortcut": "L-B-S-K order: S = Sermon.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-history-07",
+          "prompt": "The Vijayanagara Empire was founded in 1336 by:",
+          "options": [
+            "Krishnadeva Raya",
+            "Pulakeshin II",
+            "Harihara and Bukka",
+            "Alauddin Khilji"
+          ],
+          "answer": "C",
+          "explanation": "Harihara and Bukka (Sangama dynasty) founded Vijayanagara in 1336. Krishnadeva Raya was its most famous later ruler; Pulakeshin II was a Chalukya king.",
+          "steps": [
+            "Founders of Vijayanagara → the brothers Harihara and Bukka."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-history-08",
+          "prompt": "Who presided over the first session of the Indian National Congress in 1885?",
+          "options": [
+            "A.O. Hume",
+            "W.C. Bonnerjee",
+            "Dadabhai Naoroji",
+            "Surendranath Banerjee"
+          ],
+          "answer": "B",
+          "explanation": "The first INC session was held in Bombay in December 1885 under the presidency of W.C. Bonnerjee. A.O. Hume is regarded as the founder.",
+          "steps": [
+            "Founder = A.O. Hume; first president = W.C. Bonnerjee."
+          ],
+          "shortcut": "Founder and president are different people — a favourite trap.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-history-09",
+          "prompt": "The Partition of Bengal in 1905 was carried out by which Viceroy?",
+          "options": [
+            "Lord Curzon",
+            "Lord Ripon",
+            "Lord Dalhousie",
+            "Lord Minto"
+          ],
+          "answer": "A",
+          "explanation": "Lord Curzon partitioned Bengal in 1905. The protests gave rise to the Swadeshi Movement, and the partition was annulled in 1911.",
+          "steps": [
+            "1905 + Bengal → Curzon."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-history-10",
+          "prompt": "Sati was declared illegal in 1829 under which Governor-General?",
+          "options": [
+            "Lord Cornwallis",
+            "Lord Wellesley",
+            "Lord Canning",
+            "Lord William Bentinck"
+          ],
+          "answer": "D",
+          "explanation": "Lord William Bentinck abolished Sati through the Bengal Sati Regulation of 1829, supported by Raja Ram Mohan Roy.",
+          "steps": [
+            "Sati → 1829 → Bentinck."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-history-11",
+          "prompt": "The Permanent Settlement of land revenue (1793) was introduced by:",
+          "options": [
+            "Thomas Munro",
+            "Warren Hastings",
+            "Lord Cornwallis",
+            "Lord Dalhousie"
+          ],
+          "answer": "C",
+          "explanation": "Lord Cornwallis introduced the Permanent Settlement in Bengal in 1793, fixing revenue with zamindars. Thomas Munro is linked with the Ryotwari system.",
+          "steps": [
+            "Permanent Settlement → zamindars → Cornwallis, 1793.",
+            "Ryotwari → Munro (a distractor)."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-indian-history-12",
+          "prompt": "Arrange in chronological order:\n1. Arrival of the Simon Commission\n2. Start of the Non-Cooperation Movement\n3. Quit India Movement\n4. Dandi March",
+          "options": [
+            "1, 2, 4, 3",
+            "2, 1, 4, 3",
+            "2, 4, 1, 3",
+            "1, 4, 2, 3"
+          ],
+          "answer": "B",
+          "explanation": "Non-Cooperation 1920 → Simon Commission 1928 → Dandi March 1930 → Quit India 1942.",
+          "steps": [
+            "Write years: 1 = 1928, 2 = 1920, 3 = 1942, 4 = 1930.",
+            "Sort: 1920, 1928, 1930, 1942 → 2, 1, 4, 3."
+          ],
+          "shortcut": "The 20-30-42 ladder; Simon (1928) slips in just before Dandi.",
+          "difficulty": "hard",
+          "diagram": {
+            "type": "timeline",
+            "title": "Put the events on a line",
+            "note": "Read top to bottom: 2, 1, 4, 3",
+            "events": [
+              {
+                "when": "1920",
+                "label": "(2) Non-Cooperation Movement starts"
+              },
+              {
+                "when": "1928",
+                "label": "(1) Simon Commission arrives"
+              },
+              {
+                "when": "12 March 1930",
+                "label": "(4) Dandi March"
+              },
+              {
+                "when": "1942",
+                "label": "(3) Quit India Movement"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-indian-history-13",
+          "prompt": "Which of the following pairs is correctly matched?",
+          "options": [
+            "Battle of Buxar — 1764",
+            "Battle of Plassey — 1764",
+            "Third Battle of Panipat — 1526",
+            "Battle of Talikota — 1761"
+          ],
+          "answer": "A",
+          "explanation": "Buxar was fought in 1764. Plassey was 1757, the Third Battle of Panipat was 1761 and Talikota was 1565.",
+          "steps": [
+            "Plassey 1757, Buxar 1764, Panipat III 1761, Talikota 1565.",
+            "Only Buxar — 1764 matches."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "timeline",
+            "title": "Battles with their years",
+            "events": [
+              {
+                "when": "1526",
+                "label": "First Battle of Panipat"
+              },
+              {
+                "when": "1757",
+                "label": "Battle of Plassey"
+              },
+              {
+                "when": "1761",
+                "label": "Third Battle of Panipat"
+              },
+              {
+                "when": "1764",
+                "label": "Battle of Buxar"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-indian-history-14",
+          "prompt": "On 12 March 1930 Gandhi began the Dandi March from which place?",
+          "options": [
+            "Sevagram (Wardha)",
+            "Champaran",
+            "Kheda",
+            "Sabarmati Ashram"
+          ],
+          "answer": "D",
+          "explanation": "Gandhi walked from Sabarmati Ashram (Ahmedabad) to Dandi on the Gujarat coast, reaching on 6 April 1930, and broke the salt law.",
+          "steps": [
+            "Dandi March → start Sabarmati Ashram → end Dandi."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-indian-history-15",
+          "prompt": "The Ghadar Party, formed in 1913 by Indians in North America (headquarters: Yugantar Ashram, San Francisco), is most closely associated with:",
+          "options": [
+            "Bal Gangadhar Tilak",
+            "Subhas Chandra Bose",
+            "Lala Har Dayal",
+            "Bhagat Singh"
+          ],
+          "answer": "C",
+          "explanation": "The Ghadar Party was founded in 1913 by Indians in North America, with Sohan Singh Bhakna as president and Lala Har Dayal as a leading founder and its chief ideologue.",
+          "steps": [
+            "Ghadar (1913, North America) → Lala Har Dayal and Sohan Singh Bhakna."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-indian-geography",
+      "title": "Indian Geography",
+      "tagline": "Rivers, mountains, soils, climate, minerals and parks — India's map in simple facts.",
+      "position": 6,
+      "estimated_minutes": 40,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Indian Geography asks about the land of India: its mountains and plateaus, its rivers, its soils and climate, where minerals are found, and its famous national parks.",
+          "In the Ladakh SSB Paper-I you can expect about 3 General Awareness questions from Indian Geography. They test facts that do not change — the Narmada will always flow west, and black soil will always be good for cotton.",
+          "The best way to study is with a blank outline map of India. Mark the rivers, the Tropic of Cancer, the major peaks and a few mineral belts. A picture in your head beats any list."
+        ],
+        "real_life": "When you plan a road trip you think: which way do the roads go, where are the hills, where will it rain? Geography is the same thinking for the whole country — which way the rivers run, where the mountains stand and what grows where.",
+        "key_concepts": [
+          {
+            "title": "Rivers: east-flowing and west-flowing",
+            "body": "Most peninsular rivers (Mahanadi, Godavari, Krishna, Kaveri) flow east into the Bay of Bengal and form deltas. The Narmada and Tapi flow west into the Arabian Sea through rift valleys and form estuaries. The Ganga is the longest river of India; the Godavari is the longest peninsular river and is called 'Dakshin Ganga'.",
+            "example": "'Which river flows into the Arabian Sea?' → Narmada (or Tapi)."
+          },
+          {
+            "title": "Soils",
+            "body": "Alluvial soil (plains, most widespread), black or regur soil (Deccan, best for cotton), red soil (iron-rich), laterite soil (heavy rain and leaching; good for cashew, tea, coffee), desert soil (Rajasthan).",
+            "example": "Cotton → black soil, also called 'black cotton soil'."
+          },
+          {
+            "title": "Extremes and lines",
+            "body": "Largest state by area: Rajasthan. Southernmost point: Indira Point (Great Nicobar); southern tip of the mainland: Kanyakumari. The Tropic of Cancer (23.5°N) passes through 8 states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Indian Standard Time is based on 82°30′E, which passes near Mirzapur (Uttar Pradesh).",
+            "example": "Odisha is NOT on the Tropic of Cancer."
+          },
+          {
+            "title": "Peaks, lakes and neighbours",
+            "body": "Anamudi (Kerala) is the highest peak of the Western Ghats and of South India. Wular Lake (J&K) is the largest freshwater lake; Chilika (Odisha) is a large brackish-water lagoon. The Palk Strait separates India from Sri Lanka. India's longest land border is with Bangladesh.",
+            "example": "Loktak (Manipur) is famous for floating 'phumdis'."
+          },
+          {
+            "title": "Minerals and parks",
+            "body": "Jharia (Jharkhand) — coal; Khetri (Rajasthan) — copper; Kudremukh (Karnataka) — iron ore; Kolar (Karnataka) — gold. Jim Corbett (Uttarakhand, set up in 1936 as Hailey National Park) is India's first national park; Kaziranga (Assam) protects the one-horned rhinoceros; Gir (Gujarat) is the home of the Asiatic lion.",
+            "example": "Lion → Gir; rhino → Kaziranga; first park → Corbett."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "'N and T go West'",
+            "trick": "Only the Narmada and Tapi (big ones) flow west into the Arabian Sea; the big peninsular rest flow east.",
+            "example": "Options Godavari, Krishna, Mahanadi, Narmada → Narmada is the odd one that flows west."
+          },
+          {
+            "title": "Tropic of Cancer chain",
+            "trick": "Remember the 8 states west to east: 'Gujju Raja MP Chhattisgarh Jharkhand Bengal Tripura Mizoram'.",
+            "example": "Odisha, Bihar, Assam are not on it."
+          },
+          {
+            "title": "Animal → Park pairs",
+            "trick": "Learn parks by their star animal: rhino–Kaziranga, lion–Gir, tiger–Corbett (first park).",
+            "example": "'One-horned rhinoceros' in a question → Assam."
+          },
+          {
+            "title": "Mineral by place name",
+            "trick": "J for Jharia and J for Jharkhand coal; K for Khetri and copper's red colour; K for Kolar and gold.",
+            "example": "'Khetri – coal' is a wrong pair; Khetri is copper."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Located in which state?",
+            "how_to_spot": "A park, lake, peak or mine is named and you must give the state.",
+            "approach": "Recall the pair (park → animal → state). Eliminate states in the wrong region of India."
+          },
+          {
+            "name": "Odd one out / NOT question",
+            "how_to_spot": "Words like 'does NOT pass through' or 'which is NOT'.",
+            "approach": "Tick off the true ones from your memorised list; the one left is the answer."
+          },
+          {
+            "name": "Correctly matched pair",
+            "how_to_spot": "Options like 'Jharia — coal'.",
+            "approach": "Check each pair. Distractors swap the minerals between real places."
+          }
+        ],
+        "common_mistakes": [
+          "Calling Chilika the largest freshwater lake — it is a brackish lagoon; Wular is the freshwater answer.",
+          "Taking Kanyakumari as India's southernmost point — that is only the mainland tip; Indira Point is further south.",
+          "Saying the Godavari flows into the Arabian Sea — it flows east to the Bay of Bengal.",
+          "Mixing up Doddabetta (highest in the Nilgiris) with Anamudi (highest in the Western Ghats)."
+        ],
+        "speed_tips": [
+          "Visualise the map for 'which direction' and 'which state' questions — it is faster than recalling a list.",
+          "For NOT questions, go through options one by one and tick the true ones; do not reread the whole question each time."
+        ],
+        "remember": [
+          "Largest state by area: Rajasthan.",
+          "Narmada and Tapi flow west into the Arabian Sea.",
+          "Godavari = 'Dakshin Ganga', the longest peninsular river.",
+          "Black soil → cotton.",
+          "Tropic of Cancer → 8 states (not Odisha).",
+          "Anamudi = highest peak of South India.",
+          "Wular = largest freshwater lake (J&K).",
+          "Jim Corbett (1936) = first national park; Kaziranga = rhino; Gir = lion.",
+          "IST meridian 82°30′E → near Mirzapur.",
+          "Longest land border: Bangladesh."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Black soil is best suited for which crop?",
+          "steps": [
+            "Black (regur) soil holds moisture well and is rich in lime and magnesia.",
+            "That suits cotton, which is why it is also called black cotton soil."
+          ],
+          "answer": "Cotton",
+          "options": [
+            "Rice",
+            "Cotton",
+            "Tea",
+            "Wheat"
+          ],
+          "correct": "B",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Which of these states does the Tropic of Cancer NOT pass through: Jharkhand, Mizoram, Odisha, Tripura?",
+          "steps": [
+            "The 8 Tropic of Cancer states are Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+            "Jharkhand, Mizoram and Tripura are on the list; Odisha is not."
+          ],
+          "answer": "Odisha",
+          "options": [
+            "Jharkhand",
+            "Mizoram",
+            "Tripura",
+            "Odisha"
+          ],
+          "correct": "D",
+          "shortcut": "Recite the 8-state chain and spot the missing one.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Match: Jharia, Khetri, Kudremukh with copper, coal, iron ore.",
+          "steps": [
+            "Jharia (Jharkhand) is India's famous coalfield.",
+            "Khetri (Rajasthan) is known for copper.",
+            "Kudremukh (Karnataka) is known for iron ore."
+          ],
+          "answer": "Jharia – coal, Khetri – copper, Kudremukh – iron ore",
+          "options": [
+            "Jharia – coal, Khetri – copper, Kudremukh – iron ore",
+            "Jharia – copper, Khetri – coal, Kudremukh – iron ore",
+            "Jharia – coal, Khetri – iron ore, Kudremukh – copper",
+            "Jharia – iron ore, Khetri – copper, Kudremukh – coal"
+          ],
+          "correct": "A",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-indian-geography-01",
+          "prompt": "Which is the largest state of India by area?",
+          "options": [
+            "Madhya Pradesh",
+            "Rajasthan",
+            "Maharashtra",
+            "Uttar Pradesh"
+          ],
+          "answer": "B",
+          "explanation": "Rajasthan is India's largest state by area; Madhya Pradesh is second.",
+          "steps": [
+            "Largest by area → Rajasthan."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-geography-02",
+          "prompt": "Kaziranga National Park, famous for the one-horned rhinoceros, is in which state?",
+          "options": [
+            "Assam",
+            "West Bengal",
+            "Odisha",
+            "Kerala"
+          ],
+          "answer": "A",
+          "explanation": "Kaziranga National Park is in Assam and is a UNESCO World Heritage Site known for the one-horned rhinoceros.",
+          "steps": [
+            "Rhino → Kaziranga → Assam."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-geography-03",
+          "prompt": "The Palk Strait separates India from:",
+          "options": [
+            "Maldives",
+            "Myanmar",
+            "Bangladesh",
+            "Sri Lanka"
+          ],
+          "answer": "D",
+          "explanation": "The Palk Strait lies between Tamil Nadu and northern Sri Lanka.",
+          "steps": [
+            "Palk Strait → Tamil Nadu and Sri Lanka."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-geography-04",
+          "prompt": "Black soil is most suitable for growing:",
+          "options": [
+            "Tea",
+            "Jute",
+            "Cotton",
+            "Rubber"
+          ],
+          "answer": "C",
+          "explanation": "Black (regur) soil holds moisture and is ideal for cotton, so it is called black cotton soil.",
+          "steps": [
+            "Black soil → cotton."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-geography-05",
+          "prompt": "Which is the longest river of India?",
+          "options": [
+            "Godavari",
+            "Ganga",
+            "Yamuna",
+            "Narmada"
+          ],
+          "answer": "B",
+          "explanation": "The Ganga (about 2,525 km) is the longest river of India. The Godavari is the longest peninsular river.",
+          "steps": [
+            "Longest of India → Ganga; longest peninsular → Godavari."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-geography-06",
+          "prompt": "Which of these rivers flows westward into the Arabian Sea?",
+          "options": [
+            "Narmada",
+            "Godavari",
+            "Krishna",
+            "Mahanadi"
+          ],
+          "answer": "A",
+          "explanation": "The Narmada flows west through a rift valley into the Arabian Sea. The Godavari, Krishna and Mahanadi flow east into the Bay of Bengal.",
+          "steps": [
+            "West-flowing big rivers → Narmada and Tapi."
+          ],
+          "shortcut": "'N and T go West'.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-geography-07",
+          "prompt": "Which river is called 'Dakshin Ganga' (Ganga of the South)?",
+          "options": [
+            "Kaveri",
+            "Krishna",
+            "Tungabhadra",
+            "Godavari"
+          ],
+          "answer": "D",
+          "explanation": "The Godavari, the longest peninsular river, is called Dakshin Ganga.",
+          "steps": [
+            "Longest peninsular river → Godavari → Dakshin Ganga."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-geography-08",
+          "prompt": "The southernmost point of India is:",
+          "options": [
+            "Kanyakumari",
+            "Rameswaram",
+            "Indira Point",
+            "Port Blair"
+          ],
+          "answer": "C",
+          "explanation": "Indira Point on Great Nicobar Island is India's southernmost point. Kanyakumari is only the southern tip of the mainland.",
+          "steps": [
+            "Whole of India → Indira Point; mainland only → Kanyakumari."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-geography-09",
+          "prompt": "The Tropic of Cancer does NOT pass through which state?",
+          "options": [
+            "Jharkhand",
+            "Odisha",
+            "Tripura",
+            "Mizoram"
+          ],
+          "answer": "B",
+          "explanation": "The Tropic of Cancer passes through Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram — not Odisha.",
+          "steps": [
+            "Recite the 8 states.",
+            "Jharkhand, Tripura and Mizoram are on the list; Odisha is missing."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-geography-10",
+          "prompt": "Which is the highest peak of the Western Ghats?",
+          "options": [
+            "Anamudi",
+            "Doddabetta",
+            "Mahendragiri",
+            "Dhupgarh"
+          ],
+          "answer": "A",
+          "explanation": "Anamudi (about 2,695 m) in Kerala is the highest peak of the Western Ghats and of South India. Doddabetta is the highest in the Nilgiris; Dhupgarh is the highest in the Satpura range.",
+          "steps": [
+            "Western Ghats / South India → Anamudi."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-geography-11",
+          "prompt": "Which is the largest freshwater lake of India?",
+          "options": [
+            "Chilika Lake",
+            "Dal Lake",
+            "Loktak Lake",
+            "Wular Lake"
+          ],
+          "answer": "D",
+          "explanation": "Wular Lake in Jammu & Kashmir is India's largest freshwater lake. Chilika is a brackish-water lagoon; Loktak is the largest freshwater lake of the North-East.",
+          "steps": [
+            "Freshwater + largest → Wular.",
+            "Chilika is brackish, so it is ruled out."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-indian-geography-12",
+          "prompt": "Which of the following pairs is correctly matched?",
+          "options": [
+            "Jharia — Iron ore",
+            "Kudremukh — Coal",
+            "Khetri — Copper",
+            "Kolar — Bauxite"
+          ],
+          "answer": "C",
+          "explanation": "Khetri (Rajasthan) is known for copper. Jharia is coal, Kudremukh is iron ore and Kolar is gold.",
+          "steps": [
+            "Jharia = coal, Kudremukh = iron ore, Kolar = gold.",
+            "Only Khetri — Copper is right."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-indian-geography-13",
+          "prompt": "The standard meridian of India (82°30′E), on which Indian Standard Time is based, passes near:",
+          "options": [
+            "Nagpur",
+            "Mirzapur",
+            "Bhopal",
+            "Ujjain"
+          ],
+          "answer": "B",
+          "explanation": "The 82°30′E longitude passes near Mirzapur in Uttar Pradesh. Ujjain was the prime meridian of ancient Indian astronomy, a common distractor.",
+          "steps": [
+            "IST → 82.5°E → Mirzapur (UP)."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-indian-geography-14",
+          "prompt": "India's first national park, set up in 1936 as Hailey National Park, is now known as:",
+          "options": [
+            "Jim Corbett National Park",
+            "Gir National Park",
+            "Kanha National Park",
+            "Kaziranga National Park"
+          ],
+          "answer": "A",
+          "explanation": "Hailey National Park was set up in 1936 in today's Uttarakhand; it was later renamed Jim Corbett National Park.",
+          "steps": [
+            "First national park → 1936 → Hailey → Jim Corbett."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-indian-geography-15",
+          "prompt": "India shares its longest international land border with:",
+          "options": [
+            "China",
+            "Pakistan",
+            "Nepal",
+            "Bangladesh"
+          ],
+          "answer": "D",
+          "explanation": "India's land border with Bangladesh (about 4,096 km) is its longest, followed by China.",
+          "steps": [
+            "Longest land border → Bangladesh."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-indian-polity",
+      "title": "Indian Polity",
+      "tagline": "The Constitution made simple — parts, articles, schedules, amendments and the 2019 changes for J&K and Ladakh.",
+      "position": 7,
+      "estimated_minutes": 45,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Indian Polity is the study of the Constitution of India and how the government works under it — Parliament, the President, the courts, our rights and duties, and how the Constitution is changed (amended).",
+          "The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950. Dr B.R. Ambedkar chaired the Drafting Committee and Dr Rajendra Prasad was President of the Constituent Assembly, which first met on 9 December 1946.",
+          "For a candidate from Ladakh, one dated change matters a lot: in August 2019 Article 370 was made inoperative, and under the Jammu and Kashmir Reorganisation Act, 2019, two Union Territories came into being on 31 October 2019 — Jammu & Kashmir (with a legislature) and Ladakh (without a legislature).",
+          "Expect about 3 of the 25 General Awareness questions in the LSSSSB Paper-I from Polity. They are fixed facts: article numbers, parts, schedules and amendment years."
+        ],
+        "real_life": "A Constitution is like the rule book of a housing society: it says who is on the committee, how they are chosen, what every resident's rights and duties are, and how the rules themselves can be changed. Articles are the individual rules, Parts are chapters, and Schedules are the attached lists.",
+        "key_concepts": [
+          {
+            "title": "Parts you must know",
+            "body": "Part III — Fundamental Rights (Articles 12–35). Part IV — Directive Principles of State Policy (Articles 36–51). Part IVA — Fundamental Duties (Article 51A). Part IX — Panchayats. Part IXA — Municipalities.",
+            "example": "Right to Equality starts at Article 14; Article 17 abolishes untouchability; Article 21 protects life and personal liberty.",
+            "diagram": {
+              "type": "grid",
+              "title": "Parts you must know",
+              "headers": [
+                "Part",
+                "Covers",
+                "Articles"
+              ],
+              "rows": [
+                [
+                  "III",
+                  "Fundamental Rights",
+                  "12–35"
+                ],
+                [
+                  "IV",
+                  "Directive Principles of State Policy",
+                  "36–51"
+                ],
+                [
+                  "IVA",
+                  "Fundamental Duties",
+                  "51A"
+                ],
+                [
+                  "IX",
+                  "Panchayats",
+                  ""
+                ],
+                [
+                  "IXA",
+                  "Municipalities",
+                  ""
+                ]
+              ]
+            }
+          },
+          {
+            "title": "Key articles",
+            "body": "Article 32 — Right to Constitutional Remedies (Ambedkar called it the 'heart and soul' of the Constitution). Article 52 — President of India. Article 110 — Money Bill. Article 112 — Annual Financial Statement (Budget). Article 324 — Election Commission. Article 352 — National Emergency; 356 — President's Rule in a state; 360 — Financial Emergency. Article 368 — amendment of the Constitution.",
+            "example": "Emergencies: 352 (national), 356 (state), 360 (financial).",
+            "diagram": {
+              "type": "grid",
+              "title": "Key articles",
+              "headers": [
+                "Article",
+                "About"
+              ],
+              "rows": [
+                [
+                  "32",
+                  "Right to Constitutional Remedies ('heart and soul')"
+                ],
+                [
+                  "52",
+                  "President of India"
+                ],
+                [
+                  "110",
+                  "Money Bill"
+                ],
+                [
+                  "112",
+                  "Annual Financial Statement (Budget)"
+                ],
+                [
+                  "324",
+                  "Election Commission"
+                ],
+                [
+                  "352 / 356 / 360",
+                  "National / President's Rule / Financial Emergency"
+                ],
+                [
+                  "368",
+                  "Amendment of the Constitution"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "Schedules (12 in total)",
+            "body": "Seventh Schedule — Union, State and Concurrent Lists. Eighth Schedule — official languages (22 since the 92nd Amendment, 2003). Tenth Schedule — anti-defection (added by the 52nd Amendment, 1985). Eleventh — Panchayats' subjects. Twelfth — Municipalities' subjects.",
+            "example": "Anti-defection → Tenth Schedule.",
+            "diagram": {
+              "type": "grid",
+              "title": "Schedules to remember (12 in all)",
+              "headers": [
+                "Schedule",
+                "Subject"
+              ],
+              "rows": [
+                [
+                  "Seventh",
+                  "Union, State and Concurrent Lists"
+                ],
+                [
+                  "Eighth",
+                  "Official languages (22 since 2003)"
+                ],
+                [
+                  "Tenth",
+                  "Anti-defection (52nd Amendment, 1985)"
+                ],
+                [
+                  "Eleventh",
+                  "Panchayats' subjects"
+                ],
+                [
+                  "Twelfth",
+                  "Municipalities' subjects"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "Amendments with years",
+            "body": "42nd (1976) — 'mini-Constitution': added Fundamental Duties and the words Socialist, Secular and Integrity to the Preamble. 44th (1978) — removed the Right to Property from Fundamental Rights (now Article 300A). 61st (1988) — voting age lowered from 21 to 18. 73rd (1992) — Panchayati Raj. 74th (1992) — Municipalities. 86th (2002) — Right to Education (Article 21A) and the 11th Fundamental Duty. 101st (2016) — GST.",
+            "example": "73 = villages (Panchayats), 74 = towns (Municipalities).",
+            "diagram": {
+              "type": "grid",
+              "title": "Amendments with years",
+              "headers": [
+                "Amendment",
+                "Year",
+                "What it did"
+              ],
+              "rows": [
+                [
+                  "42nd",
+                  "1976",
+                  "Fundamental Duties; Socialist, Secular, Integrity in the Preamble"
+                ],
+                [
+                  "44th",
+                  "1978",
+                  "Right to Property removed from Fundamental Rights (now Art. 300A)"
+                ],
+                [
+                  "61st",
+                  "1988",
+                  "Voting age 21 → 18"
+                ],
+                [
+                  "73rd",
+                  "1992",
+                  "Panchayati Raj (villages)"
+                ],
+                [
+                  "74th",
+                  "1992",
+                  "Municipalities (towns)"
+                ],
+                [
+                  "86th",
+                  "2002",
+                  "Right to Education (Art. 21A); 11th Fundamental Duty"
+                ],
+                [
+                  "101st",
+                  "2016",
+                  "GST"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "The President",
+            "body": "Minimum age 35. Elected indirectly by an electoral college of the elected members of both Houses of Parliament and the elected members of the state Legislative Assemblies (including Delhi and Puducherry). Removed by impeachment under Article 61.",
+            "example": "Nominated MPs do not vote in the presidential election.",
+            "diagram": {
+              "type": "grid",
+              "title": "Who votes for the President?",
+              "note": "Minimum age 35; removed by impeachment under Article 61.",
+              "headers": [
+                "Group",
+                "Votes?"
+              ],
+              "rows": [
+                [
+                  "Elected members of Lok Sabha and Rajya Sabha",
+                  "Yes"
+                ],
+                [
+                  "Elected members of state Legislative Assemblies (incl. Delhi, Puducherry)",
+                  "Yes"
+                ],
+                [
+                  "Nominated members of Parliament",
+                  "No"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "J&K and Ladakh, 2019",
+            "body": "In August 2019 Article 370 was made inoperative by a Presidential Order and the J&K Reorganisation Act, 2019 was passed. From 31 October 2019 the former state became two Union Territories: J&K with a legislature and Ladakh without one. The Supreme Court upheld the abrogation on 11 December 2023.",
+            "example": "Ladakh became a Union Territory on 31 October 2019.",
+            "diagram": {
+              "type": "order",
+              "title": "J&K and Ladakh, 2019 → 2023",
+              "items": [
+                "August 2019: Article 370 made inoperative; Reorganisation Act passed",
+                "31 October 2019: two UTs — J&K (with legislature), Ladakh (without)",
+                "11 December 2023: Supreme Court upholds the abrogation"
+              ]
+            }
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Emergency trio 352-356-360",
+            "trick": "Count up from the biggest scope: whole nation (352), one state (356), money (360).",
+            "example": "'Financial Emergency' → 360."
+          },
+          {
+            "title": "73 villages, 74 towns",
+            "trick": "73 comes first, like villages before towns.",
+            "example": "Municipalities → 74th Amendment, Twelfth Schedule."
+          },
+          {
+            "title": "Tenth = defection",
+            "trick": "Think 'ten-ants who leave' — members who leave their party fall under the Tenth Schedule.",
+            "example": "Anti-defection law → 52nd Amendment (1985) → Tenth Schedule."
+          },
+          {
+            "title": "Three Rs of amendments",
+            "trick": "Rights to property removed (44th, 1978); Right to vote at 18 (61st, 1988); Right to education (86th, 2002).",
+            "example": "Voting age 18 → 61st."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Article / Part / Schedule number",
+            "how_to_spot": "'Which Article deals with…?' or 'Fundamental Rights are in Part…'.",
+            "approach": "Recall the anchor numbers (14, 17, 21, 32, 52, 352/356/360, 368) and eliminate the far-off options."
+          },
+          {
+            "name": "Amendment and its subject",
+            "how_to_spot": "An amendment number or year in the question or options.",
+            "approach": "Match using the amendment list; distractors are other real amendments, so know each one's subject."
+          },
+          {
+            "name": "J&K / Ladakh reorganisation",
+            "how_to_spot": "Mentions Article 370, 2019, or the Union Territory of Ladakh.",
+            "approach": "Use the dated facts: August 2019 (Article 370, Act passed), 31 October 2019 (UTs formed), Ladakh without a legislature."
+          }
+        ],
+        "common_mistakes": [
+          "Confusing 26 November 1949 (adopted) with 26 January 1950 (came into force).",
+          "Saying Fundamental Duties are in Part IV — they are in Part IVA (Article 51A).",
+          "Mixing up the 73rd (Panchayats) and 74th (Municipalities) Amendments.",
+          "Thinking Ladakh UT has its own legislature — under the 2019 Act it does not.",
+          "Calling Article 356 'National Emergency' — that is Article 352."
+        ],
+        "speed_tips": [
+          "Make a 2-column card: amendment number → subject + year. Ten lines cover most questions.",
+          "For article questions, first decide the Part (rights, DPSP, President, emergency); the right range then leaves only one option."
+        ],
+        "remember": [
+          "Adopted 26 Nov 1949; in force 26 Jan 1950.",
+          "Ambedkar — Drafting Committee chairman; Rajendra Prasad — Constituent Assembly President.",
+          "Part III = Fundamental Rights; Part IV = DPSP; Part IVA = Fundamental Duties.",
+          "Article 32 = 'heart and soul'.",
+          "352 national, 356 state, 360 financial emergency.",
+          "42nd (1976) Fundamental Duties; 44th (1978) property right removed; 61st (1988) voting age 18.",
+          "73rd/74th (1992) Panchayats/Municipalities; 101st (2016) GST.",
+          "Tenth Schedule = anti-defection.",
+          "Ladakh became a UT without a legislature on 31 October 2019."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "On which date did the Constitution of India come into force?",
+          "steps": [
+            "The Constituent Assembly adopted the Constitution on 26 November 1949.",
+            "It came into force on 26 January 1950, celebrated as Republic Day."
+          ],
+          "answer": "26 January 1950",
+          "options": [
+            "26 November 1949",
+            "15 August 1947",
+            "26 January 1950",
+            "26 January 1949"
+          ],
+          "correct": "C",
+          "shortcut": "Adopted in November, in force in January.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Which amendment added Fundamental Duties to the Constitution?",
+          "steps": [
+            "Fundamental Duties were recommended by the Swaran Singh Committee.",
+            "They were added as Part IVA (Article 51A) by the 42nd Amendment in 1976."
+          ],
+          "answer": "42nd Amendment, 1976",
+          "options": [
+            "42nd Amendment, 1976",
+            "44th Amendment, 1978",
+            "86th Amendment, 2002",
+            "24th Amendment, 1971"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Amendments with years",
+            "headers": [
+              "Amendment",
+              "Year",
+              "What it did"
+            ],
+            "rows": [
+              [
+                "42nd",
+                "1976",
+                "Fundamental Duties; Socialist, Secular, Integrity in the Preamble"
+              ],
+              [
+                "44th",
+                "1978",
+                "Right to Property removed from Fundamental Rights (now Art. 300A)"
+              ],
+              [
+                "61st",
+                "1988",
+                "Voting age 21 → 18"
+              ],
+              [
+                "73rd",
+                "1992",
+                "Panchayati Raj (villages)"
+              ],
+              [
+                "74th",
+                "1992",
+                "Municipalities (towns)"
+              ],
+              [
+                "86th",
+                "2002",
+                "Right to Education (Art. 21A); 11th Fundamental Duty"
+              ],
+              [
+                "101st",
+                "2016",
+                "GST"
+              ]
+            ]
+          }
+        },
+        {
+          "prompt": "Under the J&K Reorganisation Act, 2019, what kind of Union Territory is Ladakh?",
+          "steps": [
+            "The Act divided the state into two Union Territories from 31 October 2019.",
+            "J&K UT has a legislature; Ladakh UT does not."
+          ],
+          "answer": "A Union Territory without a legislature (formed 31 October 2019)",
+          "options": [
+            "A Union Territory with a legislature (formed 31 October 2019)",
+            "A Union Territory without a legislature (formed 26 January 2020)",
+            "A Union Territory without a legislature (formed 31 October 2019)",
+            "A full state with its own legislature (formed 31 October 2019)"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "J&K Reorganisation Act, 2019: two UTs from 31 October 2019",
+            "headers": [
+              "Union Territory",
+              "Legislature?"
+            ],
+            "rows": [
+              [
+                "Jammu and Kashmir",
+                "Yes"
+              ],
+              [
+                "Ladakh",
+                "No"
+              ]
+            ]
+          }
+        },
+        {
+          "prompt": "Which article lets the President impose President's Rule in a state?",
+          "steps": [
+            "The emergency articles are 352 (national), 356 (failure of constitutional machinery in a state) and 360 (financial).",
+            "President's Rule in a state is the state-level one."
+          ],
+          "answer": "Article 356",
+          "options": [
+            "Article 352",
+            "Article 360",
+            "Article 370",
+            "Article 356"
+          ],
+          "correct": "D",
+          "shortcut": "352-356-360: nation, state, money.",
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "The three emergencies",
+            "headers": [
+              "Article",
+              "Emergency"
+            ],
+            "rows": [
+              [
+                "352",
+                "National Emergency"
+              ],
+              [
+                "356",
+                "President's Rule in a state"
+              ],
+              [
+                "360",
+                "Financial Emergency"
+              ]
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-indian-polity-01",
+          "prompt": "The Constitution of India came into force on:",
+          "options": [
+            "26 November 1949",
+            "15 August 1947",
+            "26 January 1950",
+            "9 December 1946"
+          ],
+          "answer": "C",
+          "explanation": "It was adopted on 26 November 1949 and came into force on 26 January 1950. The Constituent Assembly first met on 9 December 1946.",
+          "steps": [
+            "In force → 26 January 1950 (Republic Day)."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-polity-02",
+          "prompt": "Who was the Chairman of the Drafting Committee of the Constitution?",
+          "options": [
+            "Dr Rajendra Prasad",
+            "Dr B.R. Ambedkar",
+            "Jawaharlal Nehru",
+            "Sardar Vallabhbhai Patel"
+          ],
+          "answer": "B",
+          "explanation": "Dr B.R. Ambedkar chaired the Drafting Committee; Dr Rajendra Prasad was President of the Constituent Assembly.",
+          "steps": [
+            "Drafting Committee → Ambedkar."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-polity-03",
+          "prompt": "Fundamental Rights are given in which Part of the Constitution?",
+          "options": [
+            "Part III",
+            "Part IV",
+            "Part IVA",
+            "Part II"
+          ],
+          "answer": "A",
+          "explanation": "Fundamental Rights are in Part III (Articles 12–35). Part IV has the Directive Principles and Part IVA the Fundamental Duties; Part II is Citizenship.",
+          "steps": [
+            "Rights → Part III."
+          ],
+          "difficulty": "easy",
+          "diagram": {
+            "type": "grid",
+            "title": "Parts you must know",
+            "headers": [
+              "Part",
+              "Covers",
+              "Articles"
+            ],
+            "rows": [
+              [
+                "III",
+                "Fundamental Rights",
+                "12–35"
+              ],
+              [
+                "IV",
+                "Directive Principles of State Policy",
+                "36–51"
+              ],
+              [
+                "IVA",
+                "Fundamental Duties",
+                "51A"
+              ],
+              [
+                "IX",
+                "Panchayats",
+                ""
+              ],
+              [
+                "IXA",
+                "Municipalities",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lsb-indian-polity-04",
+          "prompt": "Article 17 of the Constitution deals with:",
+          "options": [
+            "Protection of life and personal liberty",
+            "Freedom of speech and expression",
+            "Equality before law",
+            "Abolition of untouchability"
+          ],
+          "answer": "D",
+          "explanation": "Article 17 abolishes untouchability. Article 14 is equality before law, Article 19 covers freedom of speech and Article 21 protects life and personal liberty.",
+          "steps": [
+            "Article 17 → untouchability abolished."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-polity-05",
+          "prompt": "What is the minimum age to be elected President of India?",
+          "options": [
+            "25 years",
+            "30 years",
+            "35 years",
+            "40 years"
+          ],
+          "answer": "C",
+          "explanation": "A candidate for President must be at least 35 years old.",
+          "steps": [
+            "President → 35 years."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-polity-06",
+          "prompt": "Fundamental Duties were added to the Constitution by which amendment?",
+          "options": [
+            "44th Amendment, 1978",
+            "42nd Amendment, 1976",
+            "73rd Amendment, 1992",
+            "86th Amendment, 2002"
+          ],
+          "answer": "B",
+          "explanation": "The 42nd Amendment (1976), on the Swaran Singh Committee's advice, added Part IVA (Article 51A). The 86th Amendment later added the 11th duty.",
+          "steps": [
+            "Fundamental Duties → 42nd, 1976."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-polity-07",
+          "prompt": "The 73rd Constitutional Amendment Act, 1992 relates to:",
+          "options": [
+            "Panchayati Raj institutions",
+            "Urban local bodies (Municipalities)",
+            "Goods and Services Tax",
+            "Anti-defection law"
+          ],
+          "answer": "A",
+          "explanation": "The 73rd Amendment gave constitutional status to Panchayats (Part IX, Eleventh Schedule). The 74th covers Municipalities.",
+          "steps": [
+            "73 → villages → Panchayats."
+          ],
+          "shortcut": "73 villages, 74 towns.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "73rd vs 74th Amendment (1992)",
+            "headers": [
+              "Amendment",
+              "For"
+            ],
+            "rows": [
+              [
+                "73rd",
+                "Panchayats (villages)"
+              ],
+              [
+                "74th",
+                "Municipalities (towns)"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lsb-indian-polity-08",
+          "prompt": "The anti-defection law is contained in which Schedule?",
+          "options": [
+            "Eighth Schedule",
+            "Eleventh Schedule",
+            "Third Schedule",
+            "Tenth Schedule"
+          ],
+          "answer": "D",
+          "explanation": "The Tenth Schedule (added by the 52nd Amendment, 1985) deals with disqualification on grounds of defection. The Eighth lists languages, the Eleventh Panchayat subjects and the Third oaths.",
+          "steps": [
+            "Defection → Tenth Schedule."
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Schedules to remember (12 in all)",
+            "headers": [
+              "Schedule",
+              "Subject"
+            ],
+            "rows": [
+              [
+                "Seventh",
+                "Union, State and Concurrent Lists"
+              ],
+              [
+                "Eighth",
+                "Official languages (22 since 2003)"
+              ],
+              [
+                "Tenth",
+                "Anti-defection (52nd Amendment, 1985)"
+              ],
+              [
+                "Eleventh",
+                "Panchayats' subjects"
+              ],
+              [
+                "Twelfth",
+                "Municipalities' subjects"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lsb-indian-polity-09",
+          "prompt": "Dr B.R. Ambedkar called which Article the 'heart and soul' of the Constitution?",
+          "options": [
+            "Article 14",
+            "Article 21",
+            "Article 32",
+            "Article 356"
+          ],
+          "answer": "C",
+          "explanation": "Article 32, the Right to Constitutional Remedies, lets a person go directly to the Supreme Court to enforce Fundamental Rights.",
+          "steps": [
+            "Heart and soul → Article 32."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-polity-10",
+          "prompt": "Under the Jammu and Kashmir Reorganisation Act, 2019, the Union Territory of Ladakh came into existence on:",
+          "options": [
+            "5 August 2019",
+            "31 October 2019",
+            "15 August 2019",
+            "26 January 2020"
+          ],
+          "answer": "B",
+          "explanation": "The Act took effect on 31 October 2019, creating the UT of J&K (with a legislature) and the UT of Ladakh (without a legislature).",
+          "steps": [
+            "UT formation day → 31 October 2019."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-polity-11",
+          "prompt": "The Constitution (101st Amendment) Act, 2016 is related to:",
+          "options": [
+            "Introduction of the Goods and Services Tax",
+            "Lowering the voting age to 18",
+            "Right to Education",
+            "Anti-defection"
+          ],
+          "answer": "A",
+          "explanation": "The 101st Amendment (2016) made way for GST, which was rolled out on 1 July 2017.",
+          "steps": [
+            "101st → GST."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-indian-polity-12",
+          "prompt": "The voting age in India was lowered from 21 to 18 years by the:",
+          "options": [
+            "42nd Amendment, 1976",
+            "52nd Amendment, 1985",
+            "86th Amendment, 2002",
+            "61st Amendment, 1988"
+          ],
+          "answer": "D",
+          "explanation": "The 61st Amendment Act, 1988 lowered the voting age to 18.",
+          "steps": [
+            "Voting age 18 → 61st, 1988."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Amendments with years",
+            "headers": [
+              "Amendment",
+              "Year",
+              "What it did"
+            ],
+            "rows": [
+              [
+                "42nd",
+                "1976",
+                "Fundamental Duties; Socialist, Secular, Integrity in the Preamble"
+              ],
+              [
+                "44th",
+                "1978",
+                "Right to Property removed from Fundamental Rights (now Art. 300A)"
+              ],
+              [
+                "61st",
+                "1988",
+                "Voting age 21 → 18"
+              ],
+              [
+                "73rd",
+                "1992",
+                "Panchayati Raj (villages)"
+              ],
+              [
+                "74th",
+                "1992",
+                "Municipalities (towns)"
+              ],
+              [
+                "86th",
+                "2002",
+                "Right to Education (Art. 21A); 11th Fundamental Duty"
+              ],
+              [
+                "101st",
+                "2016",
+                "GST"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lsb-indian-polity-13",
+          "prompt": "The Right to Property was removed from the list of Fundamental Rights by the:",
+          "options": [
+            "42nd Amendment, 1976",
+            "24th Amendment, 1971",
+            "44th Amendment, 1978",
+            "1st Amendment, 1951"
+          ],
+          "answer": "C",
+          "explanation": "The 44th Amendment (1978) removed it from Part III; it is now a legal right under Article 300A.",
+          "steps": [
+            "Property removed → 44th, 1978 → Article 300A."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Amendments with years",
+            "headers": [
+              "Amendment",
+              "Year",
+              "What it did"
+            ],
+            "rows": [
+              [
+                "42nd",
+                "1976",
+                "Fundamental Duties; Socialist, Secular, Integrity in the Preamble"
+              ],
+              [
+                "44th",
+                "1978",
+                "Right to Property removed from Fundamental Rights (now Art. 300A)"
+              ],
+              [
+                "61st",
+                "1988",
+                "Voting age 21 → 18"
+              ],
+              [
+                "73rd",
+                "1992",
+                "Panchayati Raj (villages)"
+              ],
+              [
+                "74th",
+                "1992",
+                "Municipalities (towns)"
+              ],
+              [
+                "86th",
+                "2002",
+                "Right to Education (Art. 21A); 11th Fundamental Duty"
+              ],
+              [
+                "101st",
+                "2016",
+                "GST"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lsb-indian-polity-14",
+          "prompt": "Which statement about the Jammu and Kashmir Reorganisation Act, 2019 is correct?",
+          "options": [
+            "It created both J&K and Ladakh as Union Territories with legislatures",
+            "It created the UT of J&K with a legislature and the UT of Ladakh without a legislature",
+            "It created the UT of Ladakh with a legislature and the UT of J&K without one",
+            "It made Ladakh a separate state"
+          ],
+          "answer": "B",
+          "explanation": "From 31 October 2019 J&K became a UT with a legislature and Ladakh a UT without a legislature.",
+          "steps": [
+            "J&K UT → has a legislature.",
+            "Ladakh UT → no legislature."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "J&K Reorganisation Act, 2019: two UTs from 31 October 2019",
+            "headers": [
+              "Union Territory",
+              "Legislature?"
+            ],
+            "rows": [
+              [
+                "Jammu and Kashmir",
+                "Yes"
+              ],
+              [
+                "Ladakh",
+                "No"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lsb-indian-polity-15",
+          "prompt": "A Financial Emergency can be proclaimed under which Article?",
+          "options": [
+            "Article 360",
+            "Article 352",
+            "Article 356",
+            "Article 365"
+          ],
+          "answer": "A",
+          "explanation": "Article 360 deals with Financial Emergency; 352 is National Emergency and 356 is President's Rule in a state.",
+          "steps": [
+            "352 nation, 356 state, 360 money."
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "The three emergencies",
+            "headers": [
+              "Article",
+              "Emergency"
+            ],
+            "rows": [
+              [
+                "352",
+                "National Emergency"
+              ],
+              [
+                "356",
+                "President's Rule in a state"
+              ],
+              [
+                "360",
+                "Financial Emergency"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lsb-indian-economy",
+      "title": "Indian Economy",
+      "tagline": "GDP, inflation, RBI, banking, plans and taxes — the basic ideas, with their key dates.",
+      "position": 8,
+      "estimated_minutes": 35,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Indian Economy in Paper-I tests basic ideas, not numbers from the newspaper. You need to know what GDP and inflation mean, what the RBI does, the main banking terms like repo rate and CRR, the story of Five-Year Plans and NITI Aayog, and the difference between direct and indirect taxes.",
+          "Expect about 2 of the 25 General Awareness questions in the LSSSSB Paper-I from Economy. They are either a definition ('What is stagflation?') or a dated fact ('GST came into force on…').",
+          "Learn each term with a household example. Once the idea is clear, the definition question becomes easy elimination."
+        ],
+        "real_life": "Your household is a tiny economy. Your salary is income, your rent and groceries are expenditure, and if prices of milk and vegetables keep rising every month, that is inflation. If you borrow to cover the gap, that is like a government's fiscal deficit.",
+        "key_concepts": [
+          {
+            "title": "GDP, GNP and inflation",
+            "body": "GDP is the value of all final goods and services produced inside a country in a year. GNP = GDP + net factor income from abroad. Inflation is a sustained rise in the general price level; deflation is a fall. Stagflation is high inflation together with slow growth and high unemployment.",
+            "example": "If GDP is ₹100 and Indians earn ₹5 more abroad than foreigners earn in India, GNP is ₹105."
+          },
+          {
+            "title": "Reserve Bank of India",
+            "body": "Set up on 1 April 1935 under the RBI Act, 1934; nationalised on 1 January 1949; headquarters in Mumbai. It issues currency notes (except the ₹1 note, which the Ministry of Finance issues), is banker to the government, banker to banks, lender of last resort and keeper of foreign-exchange reserves. It does not open savings accounts for the general public.",
+            "example": "'Bankers' bank' → RBI."
+          },
+          {
+            "title": "Banking terms",
+            "body": "Repo rate: rate at which the RBI lends short-term money to banks. Reverse repo: rate at which the RBI borrows from banks. CRR (Cash Reserve Ratio): share of deposits a bank must keep with the RBI as cash. SLR (Statutory Liquidity Ratio): share of deposits a bank must keep with itself in cash, gold or approved securities. 14 major banks were nationalised on 19 July 1969 and 6 more in 1980.",
+            "example": "RBI raising the repo rate makes loans costlier, which helps fight inflation."
+          },
+          {
+            "title": "Plans and NITI Aayog",
+            "body": "The Planning Commission was set up on 15 March 1950. The First Five-Year Plan (1951–56) focused on agriculture and was based on the Harrod–Domar model; the Second (1956–61) stressed heavy industry and followed the Mahalanobis model. The Twelfth Plan (2012–17) was the last. NITI Aayog replaced the Planning Commission on 1 January 2015. Economic reforms (liberalisation, privatisation, globalisation) began in 1991.",
+            "example": "1st plan → farms; 2nd plan → factories."
+          },
+          {
+            "title": "Taxes and budget",
+            "body": "Direct taxes are paid by the person on whom they fall: income tax, corporation tax. Indirect taxes are passed on to the buyer: GST, customs duty. GST came into force on 1 July 2017 under the 101st Amendment. The Union Budget is called the 'Annual Financial Statement' under Article 112. Fiscal deficit = total expenditure − total receipts excluding borrowings.",
+            "example": "You pay income tax yourself (direct); a shopkeeper adds GST to your bill (indirect)."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Repo vs reverse repo",
+            "trick": "Repo = RBI gives money (Repo = 'RBI pays out'). Reverse = the reverse: RBI takes money.",
+            "example": "'Rate at which RBI lends to banks' → repo rate."
+          },
+          {
+            "title": "C for Central, S for Self",
+            "trick": "CRR is kept with the Central bank (RBI); SLR is kept by the bank with itSelf.",
+            "example": "'Kept with the RBI in cash' → CRR."
+          },
+          {
+            "title": "Date ladder",
+            "trick": "1935 RBI → 1949 RBI nationalised → 1950 Planning Commission → 1969 bank nationalisation → 1991 reforms → 2015 NITI Aayog → 2017 GST.",
+            "example": "Any option giving GST in 2015 is wrong."
+          },
+          {
+            "title": "GNP = GDP + abroad",
+            "trick": "N for 'National' people wherever they are; D for 'Domestic' land only.",
+            "example": "Income of Indians working in Dubai counts in GNP, not GDP."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Definition question",
+            "how_to_spot": "'What is meant by…', 'The term … refers to'.",
+            "approach": "Recall the household example of the term; reject options describing its opposite (deflation vs inflation, repo vs reverse repo)."
+          },
+          {
+            "name": "Date or institution fact",
+            "how_to_spot": "A year or 'established/replaced/introduced' in the question.",
+            "approach": "Use the date ladder; distractors are usually other real dates from the same ladder."
+          },
+          {
+            "name": "Odd one out (functions / taxes)",
+            "how_to_spot": "'Which is NOT a function of RBI', 'Which is a direct tax'.",
+            "approach": "Classify each option quickly; the one that does not fit is the answer."
+          }
+        ],
+        "common_mistakes": [
+          "Mixing up repo (RBI lends) and reverse repo (RBI borrows).",
+          "Thinking the RBI issues the ₹1 note — the Ministry of Finance does.",
+          "Calling GST a direct tax — it is indirect.",
+          "Answering with current repo rates or budget figures — Paper-I basics test concepts, and numbers change.",
+          "Confusing fiscal deficit with revenue deficit (revenue expenditure − revenue receipts)."
+        ],
+        "speed_tips": [
+          "Keep the date ladder on one card; most economy date questions come from it.",
+          "For 'NOT a function' questions, think 'does the RBI do this for me as a customer?' — usually not."
+        ],
+        "remember": [
+          "RBI: 1 April 1935; nationalised 1 January 1949; HQ Mumbai.",
+          "₹1 note → Ministry of Finance; other notes → RBI.",
+          "Repo = RBI lends; reverse repo = RBI borrows.",
+          "CRR with RBI; SLR with the bank itself.",
+          "14 banks nationalised 1969; 6 more in 1980.",
+          "1st plan Harrod–Domar (agriculture); 2nd plan Mahalanobis (industry).",
+          "NITI Aayog: 1 January 2015; GST: 1 July 2017.",
+          "GNP = GDP + net factor income from abroad.",
+          "Stagflation = inflation + stagnation."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Which body replaced the Planning Commission, and when?",
+          "steps": [
+            "The Planning Commission had been set up in 1950 to run Five-Year Plans.",
+            "It was replaced by NITI Aayog on 1 January 2015."
+          ],
+          "answer": "NITI Aayog, on 1 January 2015",
+          "options": [
+            "NITI Aayog, on 1 January 2014",
+            "NITI Aayog, on 1 January 2015",
+            "Finance Commission, on 1 April 2015",
+            "National Development Council, on 1 January 2015"
+          ],
+          "correct": "B",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "GDP of a country is ₹500 crore. Its citizens earn ₹30 crore abroad and foreigners earn ₹20 crore inside it. Find GNP.",
+          "steps": [
+            "Net factor income from abroad = 30 − 20 = ₹10 crore.",
+            "GNP = GDP + net factor income = 500 + 10 = ₹510 crore."
+          ],
+          "answer": "₹510 crore",
+          "options": [
+            "₹490 crore",
+            "₹550 crore",
+            "₹530 crore",
+            "₹510 crore"
+          ],
+          "correct": "D",
+          "shortcut": "GNP = GDP + (earned abroad − paid abroad).",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "If the RBI wants banks to lend less to control inflation, what can it do with the repo rate?",
+          "steps": [
+            "Repo is the rate at which the RBI lends to banks.",
+            "Raising it makes money costlier for banks, so they charge more and lend less, cooling prices."
+          ],
+          "answer": "Raise the repo rate",
+          "options": [
+            "Raise the repo rate",
+            "Cut the repo rate",
+            "Cut the repo rate and the CRR",
+            "Leave it unchanged and cut the CRR"
+          ],
+          "correct": "A",
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-indian-economy-01",
+          "prompt": "The Goods and Services Tax (GST) came into force in India on:",
+          "options": [
+            "1 April 2017",
+            "1 January 2016",
+            "15 August 2017",
+            "1 July 2017"
+          ],
+          "answer": "D",
+          "explanation": "GST was launched on 1 July 2017, after the 101st Constitutional Amendment (2016).",
+          "steps": [
+            "GST → 1 July 2017."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-economy-02",
+          "prompt": "The Reserve Bank of India was established in:",
+          "options": [
+            "1949",
+            "1947",
+            "1935",
+            "1969"
+          ],
+          "answer": "C",
+          "explanation": "The RBI began on 1 April 1935 under the RBI Act, 1934, and was nationalised on 1 January 1949.",
+          "steps": [
+            "Established 1935; nationalised 1949."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-economy-03",
+          "prompt": "NITI Aayog replaced which body on 1 January 2015?",
+          "options": [
+            "Finance Commission",
+            "Planning Commission",
+            "Election Commission",
+            "National Development Council"
+          ],
+          "answer": "B",
+          "explanation": "NITI Aayog replaced the Planning Commission, which had existed since 1950.",
+          "steps": [
+            "NITI Aayog ← Planning Commission."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-economy-04",
+          "prompt": "Inflation means:",
+          "options": [
+            "A sustained rise in the general price level",
+            "A sustained fall in the general price level",
+            "A rise in unemployment",
+            "A rise in exports"
+          ],
+          "answer": "A",
+          "explanation": "Inflation is a continuing rise in the general level of prices; a continuing fall is deflation.",
+          "steps": [
+            "Prices up over time → inflation."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-economy-05",
+          "prompt": "Which of the following is a direct tax?",
+          "options": [
+            "Goods and Services Tax",
+            "Customs duty",
+            "Excise duty",
+            "Income tax"
+          ],
+          "answer": "D",
+          "explanation": "Income tax is paid directly by the earner and cannot be shifted. GST, customs and excise are indirect taxes passed on to buyers.",
+          "steps": [
+            "Paid by the person it is levied on → direct → income tax."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-indian-economy-06",
+          "prompt": "Repo rate is the rate at which:",
+          "options": [
+            "Commercial banks lend to the public",
+            "The RBI borrows from commercial banks",
+            "The RBI lends short-term funds to commercial banks",
+            "Banks pay interest on savings deposits"
+          ],
+          "answer": "C",
+          "explanation": "Repo rate is what the RBI charges banks for short-term loans against government securities. The rate at which the RBI borrows from banks is the reverse repo rate.",
+          "steps": [
+            "Repo = RBI lends to banks.",
+            "Reverse repo = RBI borrows from banks."
+          ],
+          "shortcut": "Repo = 'RBI pays out'.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-economy-07",
+          "prompt": "In which year were 14 major commercial banks nationalised in India?",
+          "options": [
+            "1949",
+            "1969",
+            "1980",
+            "1991"
+          ],
+          "answer": "B",
+          "explanation": "Fourteen major banks were nationalised on 19 July 1969; six more followed in 1980.",
+          "steps": [
+            "14 banks → 1969; 6 banks → 1980."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-economy-08",
+          "prompt": "The First Five-Year Plan (1951–56) mainly focused on:",
+          "options": [
+            "Agriculture and irrigation",
+            "Heavy and basic industries",
+            "Removal of poverty ('Garibi Hatao')",
+            "Faster and more inclusive growth"
+          ],
+          "answer": "A",
+          "explanation": "The First Plan, based on the Harrod–Domar model, gave priority to agriculture and irrigation. The Second Plan stressed heavy industry.",
+          "steps": [
+            "1st plan → farms; 2nd plan → factories."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-economy-09",
+          "prompt": "Which currency note is issued by the Ministry of Finance and not by the RBI?",
+          "options": [
+            "₹10 note",
+            "₹100 note",
+            "₹500 note",
+            "₹1 note"
+          ],
+          "answer": "D",
+          "explanation": "The ₹1 note is issued by the Government of India (Ministry of Finance) and signed by the Finance Secretary. All other notes are issued by the RBI.",
+          "steps": [
+            "₹1 note → Ministry of Finance."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-economy-10",
+          "prompt": "The share of deposits that a bank must keep with the RBI in the form of cash is called:",
+          "options": [
+            "Statutory Liquidity Ratio",
+            "Repo rate",
+            "Cash Reserve Ratio",
+            "Bank rate"
+          ],
+          "answer": "C",
+          "explanation": "CRR is the cash share kept with the RBI. SLR is kept by the bank itself in cash, gold or approved securities.",
+          "steps": [
+            "Kept with RBI as cash → CRR."
+          ],
+          "shortcut": "C for Central bank, S for Self.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-indian-economy-11",
+          "prompt": "Gross National Product (GNP) is equal to:",
+          "options": [
+            "GDP − depreciation",
+            "GDP + net factor income from abroad",
+            "GDP + indirect taxes",
+            "GDP − net factor income from abroad"
+          ],
+          "answer": "B",
+          "explanation": "GNP adds to GDP what residents earn abroad minus what foreigners earn in the country. GDP − depreciation gives NDP.",
+          "steps": [
+            "GNP = GDP + NFIA.",
+            "GDP − depreciation = NDP (a distractor)."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-indian-economy-12",
+          "prompt": "Fiscal deficit of the government is:",
+          "options": [
+            "Total expenditure minus total receipts excluding borrowings",
+            "Revenue expenditure minus revenue receipts",
+            "Total expenditure minus tax receipts only",
+            "Total receipts minus total expenditure"
+          ],
+          "answer": "A",
+          "explanation": "Fiscal deficit = total expenditure − total receipts other than borrowings; it shows how much the government must borrow. Revenue expenditure − revenue receipts is the revenue deficit.",
+          "steps": [
+            "Fiscal deficit = borrowing need = total expenditure − non-debt receipts."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-indian-economy-13",
+          "prompt": "The Second Five-Year Plan (1956–61) was based on the:",
+          "options": [
+            "Harrod–Domar model",
+            "Gadgil formula",
+            "Bombay Plan",
+            "Mahalanobis model"
+          ],
+          "answer": "D",
+          "explanation": "The Second Plan, stressing rapid industrialisation, followed the model of P.C. Mahalanobis. The First Plan followed the Harrod–Domar model.",
+          "steps": [
+            "2nd plan → heavy industry → Mahalanobis."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-indian-economy-14",
+          "prompt": "A situation of high inflation together with stagnant growth and high unemployment is called:",
+          "options": [
+            "Deflation",
+            "Disinflation",
+            "Stagflation",
+            "Hyperinflation"
+          ],
+          "answer": "C",
+          "explanation": "Stagflation = stagnation + inflation. Disinflation is a slowing in the rate of inflation; deflation is a fall in prices.",
+          "steps": [
+            "Stag(nation) + (in)flation → stagflation."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-indian-economy-15",
+          "prompt": "Which of the following is NOT a function of the Reserve Bank of India?",
+          "options": [
+            "Issuing currency notes",
+            "Opening savings accounts for the general public",
+            "Acting as banker to the government",
+            "Acting as lender of last resort to banks"
+          ],
+          "answer": "B",
+          "explanation": "The RBI does not serve the public as an ordinary bank. It issues notes, acts as banker to the government and to banks, and is the lender of last resort.",
+          "steps": [
+            "RBI is a bank for banks and the government, not for individuals."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-general-science",
+      "title": "General Science",
+      "tagline": "Physics, chemistry and biology at SSC level — units, formulas, vitamins, diseases and the human body.",
+      "position": 9,
+      "estimated_minutes": 45,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "General Science is the biggest single block of General Awareness — expect about 4 of the 25 questions in the LSSSSB Paper-I. It covers class 6–10 level physics, chemistry and biology.",
+          "Physics questions ask about SI units, simple laws like Ohm's law, mirrors and lenses, and sound and light. Chemistry asks about chemical names and formulas of everyday substances, acids and bases, and the air we breathe. Biology asks about cells, the human body, vitamins and diseases.",
+          "You do not need deep theory. You need a short list of 'one fact each' items and a little understanding so you can eliminate wrong options."
+        ],
+        "real_life": "Science is all around your kitchen: common salt is sodium chloride (NaCl), baking soda (NaHCO₃) makes the dough rise, a bulb's brightness depends on current, and fruits like lemon and amla give vitamin C that keeps your gums healthy.",
+        "key_concepts": [
+          {
+            "title": "SI units",
+            "body": "Force — newton (N); work and energy — joule (J); power — watt (W); pressure — pascal (Pa); electric current — ampere (A); resistance — ohm (Ω); charge — coulomb (C); frequency — hertz (Hz). 1 horsepower ≈ 746 watts.",
+            "example": "'Unit of power?' → watt."
+          },
+          {
+            "title": "Light, electricity and sound",
+            "body": "Ohm's law: V = I × R. Myopia (short-sightedness) is corrected by a concave lens; hypermetropia (long-sightedness) by a convex lens. Vehicles use convex rear-view mirrors for a wider view. Sound needs a medium and cannot travel through a vacuum.",
+            "example": "12 V across 4 Ω → I = 12 ÷ 4 = 3 A."
+          },
+          {
+            "title": "Everyday chemistry",
+            "body": "Common salt NaCl; baking soda NaHCO₃ (sodium bicarbonate); washing soda Na₂CO₃·10H₂O; bleaching powder CaOCl₂; plaster of Paris CaSO₄·½H₂O. Air is about 78% nitrogen and 21% oxygen. pH 7 is neutral, below 7 acidic, above 7 basic. Mercury is a metal that is liquid at room temperature.",
+            "example": "'Most abundant gas in air?' → nitrogen."
+          },
+          {
+            "title": "Cell and human body",
+            "body": "Mitochondria are the 'powerhouse of the cell'. The liver is the largest gland; the skin is the largest organ; the stapes (in the ear) is the smallest bone and the femur the longest. Insulin is made by the beta cells of the islets of Langerhans in the pancreas. Blood group O is the universal donor and AB the universal recipient.",
+            "example": "Pituitary = 'master gland', but the largest gland is the liver."
+          },
+          {
+            "title": "Vitamins and diseases",
+            "body": "Vitamin A — night blindness; B1 — beriberi; C — scurvy; D — rickets; K — blood clotting. Bacterial diseases: tuberculosis, typhoid, cholera. Viral: measles, chickenpox, dengue. Malaria is caused by the protozoan Plasmodium and spread by the female Anopheles mosquito; dengue is spread by Aedes.",
+            "example": "Bleeding gums → scurvy → vitamin C."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Vitamin rhyme",
+            "trick": "'A for eyes, B for beriberi, C for scurvy, D for bones, K for clotting'.",
+            "example": "Rickets (soft bones) → D."
+          },
+          {
+            "title": "Mosquito map",
+            "trick": "Anopheles → malaria; Aedes → dengue (and chikungunya); Culex → filaria.",
+            "example": "'Female Anopheles' in a question → malaria."
+          },
+          {
+            "title": "Lens for eyes",
+            "trick": "Myopia = 'can't see far' → conCAVE ('cave' pushes light out). Hypermetropia → convex.",
+            "example": "Short-sighted student → concave lens."
+          },
+          {
+            "title": "Soda pair",
+            "trick": "Baking soda = bicarbonate (HCO₃); washing soda = carbonate with 10 water molecules.",
+            "example": "NaHCO₃ → baking soda."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Unit or formula",
+            "how_to_spot": "'SI unit of…', 'chemical formula of…'.",
+            "approach": "Recall the unit table or the kitchen-chemistry list; the distractors are other real units/formulas."
+          },
+          {
+            "name": "Deficiency or disease cause",
+            "how_to_spot": "A disease name with 'caused by' or 'deficiency of'.",
+            "approach": "Classify: vitamin deficiency, bacterium, virus or protozoan; then pick."
+          },
+          {
+            "name": "Small calculation",
+            "how_to_spot": "Numbers with volts, ohms, watts.",
+            "approach": "Write the formula (V = IR, P = VI) and substitute; check units."
+          },
+          {
+            "name": "Superlatives in the body",
+            "how_to_spot": "'Largest gland', 'smallest bone'.",
+            "approach": "Use the fixed list: liver, skin, stapes, femur."
+          }
+        ],
+        "common_mistakes": [
+          "Saying the pituitary is the largest gland — it is the master gland; the liver is the largest.",
+          "Calling malaria a viral disease — it is caused by a protozoan (Plasmodium).",
+          "Swapping concave and convex lenses for myopia and hypermetropia.",
+          "Mixing up baking soda (NaHCO₃) and washing soda (Na₂CO₃·10H₂O).",
+          "Answering oxygen for the most abundant gas in air — it is nitrogen (~78%)."
+        ],
+        "speed_tips": [
+          "Science questions are fast marks — aim for 20 seconds each and save time for quant.",
+          "For calculations, check whether the answer must be bigger or smaller than the inputs before computing."
+        ],
+        "remember": [
+          "Force N, energy J, power W, pressure Pa, current A, resistance Ω.",
+          "V = I × R; 1 hp ≈ 746 W.",
+          "Myopia → concave lens; rear-view mirror → convex.",
+          "NaCl salt; NaHCO₃ baking soda; CaOCl₂ bleaching powder.",
+          "Air: ~78% nitrogen.",
+          "Mitochondria = powerhouse; liver = largest gland; stapes = smallest bone.",
+          "Insulin → beta cells, islets of Langerhans, pancreas.",
+          "Vitamin C → scurvy; D → rickets; A → night blindness.",
+          "Malaria → Plasmodium via female Anopheles; typhoid and TB → bacteria."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A person's gums bleed and wounds heal slowly. Which vitamin is lacking?",
+          "steps": [
+            "Bleeding gums and slow healing are signs of scurvy.",
+            "Scurvy is caused by a lack of vitamin C (found in amla, lemon, oranges)."
+          ],
+          "answer": "Vitamin C",
+          "options": [
+            "Vitamin D",
+            "Vitamin C",
+            "Vitamin A",
+            "Vitamin B1"
+          ],
+          "correct": "B",
+          "shortcut": "C for scurvy.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A bulb draws 2 A from a 220 V supply. What is its resistance and power?",
+          "steps": [
+            "Resistance R = V ÷ I = 220 ÷ 2 = 110 Ω.",
+            "Power P = V × I = 220 × 2 = 440 W."
+          ],
+          "answer": "110 Ω and 440 W",
+          "options": [
+            "440 Ω and 110 W",
+            "110 Ω and 220 W",
+            "110 Ω and 440 W",
+            "55 Ω and 440 W"
+          ],
+          "correct": "C",
+          "shortcut": "R = V/I, P = VI.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Why is a convex mirror used as a rear-view mirror in vehicles?",
+          "steps": [
+            "A convex mirror always forms a small, upright image.",
+            "Because the image is small, it shows a much wider area behind the vehicle."
+          ],
+          "answer": "It gives an upright image and a wider field of view",
+          "options": [
+            "It gives an enlarged, upright image of the vehicles behind",
+            "It gives an upright image and a wider field of view",
+            "It gives an inverted image that makes distances easier to judge",
+            "It gives a real image of the same size as the object"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Which disease in this list is caused by a protozoan: typhoid, malaria, measles?",
+          "steps": [
+            "Typhoid is bacterial (Salmonella typhi); measles is viral.",
+            "Malaria is caused by Plasmodium, a protozoan, spread by the female Anopheles mosquito."
+          ],
+          "answer": "Malaria",
+          "options": [
+            "Malaria",
+            "Typhoid",
+            "Measles",
+            "Typhoid and malaria"
+          ],
+          "correct": "A",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-general-science-01",
+          "prompt": "What is the SI unit of force?",
+          "options": [
+            "Newton",
+            "Joule",
+            "Watt",
+            "Pascal"
+          ],
+          "answer": "A",
+          "explanation": "Force is measured in newtons. Joule is for work/energy, watt for power and pascal for pressure.",
+          "steps": [
+            "Force → newton."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-general-science-02",
+          "prompt": "Scurvy is caused by the deficiency of which vitamin?",
+          "options": [
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin K",
+            "Vitamin C"
+          ],
+          "answer": "D",
+          "explanation": "Lack of vitamin C causes scurvy (bleeding gums). Vitamin A → night blindness, D → rickets, K → poor clotting.",
+          "steps": [
+            "Scurvy → vitamin C."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-general-science-03",
+          "prompt": "Which cell organelle is known as the 'powerhouse of the cell'?",
+          "options": [
+            "Nucleus",
+            "Ribosome",
+            "Mitochondria",
+            "Golgi apparatus"
+          ],
+          "answer": "C",
+          "explanation": "Mitochondria release energy from food during cellular respiration (as ATP).",
+          "steps": [
+            "Energy → mitochondria."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-general-science-04",
+          "prompt": "What is the chemical formula of common salt?",
+          "options": [
+            "NaHCO₃",
+            "NaCl",
+            "Na₂CO₃",
+            "CaCO₃"
+          ],
+          "answer": "B",
+          "explanation": "Common salt is sodium chloride, NaCl. NaHCO₃ is baking soda, Na₂CO₃ is sodium carbonate and CaCO₃ is limestone/chalk.",
+          "steps": [
+            "Sodium chloride → NaCl."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-general-science-05",
+          "prompt": "Malaria is spread by the bite of which mosquito?",
+          "options": [
+            "Female Anopheles",
+            "Aedes",
+            "Culex",
+            "Male Anopheles"
+          ],
+          "answer": "A",
+          "explanation": "Malaria parasites (Plasmodium) are carried by the female Anopheles mosquito; males do not bite. Aedes spreads dengue and Culex spreads filaria.",
+          "steps": [
+            "Malaria → female Anopheles."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-general-science-06",
+          "prompt": "Which is the largest gland in the human body?",
+          "options": [
+            "Pancreas",
+            "Thyroid",
+            "Pituitary",
+            "Liver"
+          ],
+          "answer": "D",
+          "explanation": "The liver is the largest gland. The pituitary is called the master gland but is small.",
+          "steps": [
+            "Largest gland → liver."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-general-science-07",
+          "prompt": "Myopia (short-sightedness) is corrected by using a:",
+          "options": [
+            "Convex lens",
+            "Cylindrical lens",
+            "Concave lens",
+            "Plane glass"
+          ],
+          "answer": "C",
+          "explanation": "In myopia the image forms in front of the retina; a concave (diverging) lens moves it back onto the retina.",
+          "steps": [
+            "Can't see far → concave lens."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-general-science-08",
+          "prompt": "Which blood group is known as the universal donor?",
+          "options": [
+            "AB",
+            "O",
+            "A",
+            "B"
+          ],
+          "answer": "B",
+          "explanation": "Group O red cells carry no A or B antigens, so O (strictly O negative) can be given to people of any group. AB is the universal recipient.",
+          "steps": [
+            "No antigens → O → universal donor."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-general-science-09",
+          "prompt": "A potential difference of 12 V is applied across a resistor of 4 Ω. What current flows?",
+          "options": [
+            "3 A",
+            "48 A",
+            "0.33 A",
+            "16 A"
+          ],
+          "answer": "A",
+          "explanation": "By Ohm's law I = V ÷ R = 12 ÷ 4 = 3 A.",
+          "steps": [
+            "I = V ÷ R.",
+            "12 ÷ 4 = 3 A."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-general-science-10",
+          "prompt": "Which gas makes up the largest share of the Earth's atmosphere?",
+          "options": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Argon",
+            "Nitrogen"
+          ],
+          "answer": "D",
+          "explanation": "Air is about 78% nitrogen, 21% oxygen and about 0.9% argon; carbon dioxide is a tiny fraction.",
+          "steps": [
+            "Nitrogen ~78% → largest."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-general-science-11",
+          "prompt": "Baking soda is chemically:",
+          "options": [
+            "Sodium carbonate decahydrate (Na₂CO₃·10H₂O)",
+            "Calcium oxychloride (CaOCl₂)",
+            "Sodium bicarbonate (NaHCO₃)",
+            "Calcium sulphate hemihydrate (CaSO₄·½H₂O)"
+          ],
+          "answer": "C",
+          "explanation": "Baking soda is NaHCO₃. Washing soda is Na₂CO₃·10H₂O, bleaching powder is CaOCl₂ and plaster of Paris is CaSO₄·½H₂O.",
+          "steps": [
+            "Baking → bicarbonate → NaHCO₃."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-general-science-12",
+          "prompt": "The smallest bone in the human body is the:",
+          "options": [
+            "Femur",
+            "Stapes",
+            "Incus",
+            "Malleus"
+          ],
+          "answer": "B",
+          "explanation": "The stapes in the middle ear is the smallest bone. The femur (thigh) is the longest. Incus and malleus are the other ear bones but are larger than the stapes.",
+          "steps": [
+            "Three ear ossicles; the smallest is the stapes."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-general-science-13",
+          "prompt": "Insulin is secreted by:",
+          "options": [
+            "Beta cells of the islets of Langerhans in the pancreas",
+            "Alpha cells of the islets of Langerhans in the pancreas",
+            "The thyroid gland",
+            "The adrenal gland"
+          ],
+          "answer": "A",
+          "explanation": "Beta cells make insulin, which lowers blood sugar. Alpha cells make glucagon, which raises it.",
+          "steps": [
+            "Insulin → beta; glucagon → alpha."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-general-science-14",
+          "prompt": "Which of these diseases is caused by a bacterium?",
+          "options": [
+            "Measles",
+            "Malaria",
+            "Chickenpox",
+            "Typhoid"
+          ],
+          "answer": "D",
+          "explanation": "Typhoid is caused by the bacterium Salmonella typhi. Measles and chickenpox are viral; malaria is caused by a protozoan.",
+          "steps": [
+            "Typhoid → bacterium.",
+            "Measles, chickenpox → virus; malaria → protozoan."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-general-science-15",
+          "prompt": "One horsepower is approximately equal to:",
+          "options": [
+            "1000 watts",
+            "500 watts",
+            "746 watts",
+            "980 watts"
+          ],
+          "answer": "C",
+          "explanation": "1 horsepower ≈ 746 W, a standard conversion for power.",
+          "steps": [
+            "1 hp ≈ 746 W."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-static-gk",
+      "title": "Static GK",
+      "tagline": "National symbols, important days, world bodies, sports, firsts and famous books — facts that never change.",
+      "position": 10,
+      "estimated_minutes": 35,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Static GK means general knowledge that does not change with time: India's national symbols, important days, headquarters of international organisations, sports terms and trophies, 'first in India' facts and famous books with their authors.",
+          "Expect about 2 of the 25 General Awareness questions in the LSSSSB Paper-I from Static GK. Because the facts are fixed, every hour you spend here pays off in every exam you take.",
+          "Learn in small sets — five symbols, five days, five headquarters — and revise them often. Groups help memory far more than one long list."
+        ],
+        "real_life": "Static GK is like the birthdays of your friends: once you know Ravi's birthday is 12 January, it never changes. National Youth Day is 12 January every year too — learn it once and it is yours forever.",
+        "key_concepts": [
+          {
+            "title": "National symbols",
+            "body": "National animal — tiger; bird — peacock; flower — lotus; tree — banyan; aquatic animal — Ganges river dolphin. National anthem 'Jana Gana Mana' by Rabindranath Tagore (about 52 seconds); national song 'Vande Mataram' by Bankim Chandra Chatterjee from 'Anandamath'. The flag (ratio 3:2) has a navy-blue Ashoka Chakra with 24 spokes. The motto 'Satyameva Jayate' comes from the Mundaka Upanishad. The national calendar is the Saka calendar (adopted 22 March 1957).",
+            "example": "'Number of spokes in the Ashoka Chakra?' → 24."
+          },
+          {
+            "title": "Important days",
+            "body": "12 January — National Youth Day (Swami Vivekananda). 28 February — National Science Day (Raman Effect, 1928). 7 April — World Health Day. 5 June — World Environment Day. 21 June — International Day of Yoga. 29 August — National Sports Day (Major Dhyan Chand). 5 September — Teachers' Day (Dr S. Radhakrishnan). 31 October — National Unity Day (Sardar Patel). 14 November — Children's Day. 26 November — Constitution Day.",
+            "example": "Dhyan Chand's birthday → National Sports Day → 29 August."
+          },
+          {
+            "title": "International organisations and HQs",
+            "body": "UN, UNICEF — New York. UNESCO — Paris. WHO, WTO, ILO, ICRC (Red Cross) — Geneva. IMF, World Bank — Washington DC. FAO — Rome. International Court of Justice — The Hague. IAEA, OPEC — Vienna. UNEP — Nairobi. SAARC — Kathmandu. ASEAN — Jakarta. IOC — Lausanne. FIFA — Zurich.",
+            "example": "UNESCO → Paris (education, science, culture)."
+          },
+          {
+            "title": "Sports terms and trophies",
+            "body": "Cricket — googly, LBW, maiden over; Ranji Trophy, Duleep Trophy. Football — Durand Cup, Santosh Trophy, Subroto Cup. Hockey — penalty corner; Beighton Cup, Aga Khan Cup. Badminton — Thomas Cup (men's team), Uber Cup (women's team). Tennis — deuce, love; Davis Cup. Golf — birdie, eagle, bogey; Ryder Cup. Chess — checkmate, castling.",
+            "example": "'Birdie' → golf; 'Thomas Cup' → badminton."
+          },
+          {
+            "title": "Firsts and famous books",
+            "body": "First Bharat Ratna (1954): C. Rajagopalachari, S. Radhakrishnan and C.V. Raman. First Indian Nobel: Rabindranath Tagore (Literature, 1913). First Indian woman to climb Mount Everest: Bachendri Pal (1984). Books: Gitanjali — Tagore; Arthashastra — Kautilya; Rajatarangini (history of Kashmir) — Kalhana; Abhijnanashakuntalam — Kalidasa; Godan — Premchand; Discovery of India — Jawaharlal Nehru; My Experiments with Truth — M.K. Gandhi; Wings of Fire — A.P.J. Abdul Kalam with Arun Tiwari.",
+            "example": "Rajatarangini → Kalhana (12th century)."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Geneva cluster",
+            "trick": "Health, Trade, Labour and Red Cross live in Geneva: WHO, WTO, ILO, ICRC.",
+            "example": "'HQ of the ILO?' → Geneva."
+          },
+          {
+            "title": "Money in Washington",
+            "trick": "The two money bodies — IMF and World Bank — sit together in Washington DC.",
+            "example": "World Bank HQ → Washington DC."
+          },
+          {
+            "title": "Birthday days",
+            "trick": "Many Indian days are birthdays: Vivekananda (12 Jan), Dhyan Chand (29 Aug), Radhakrishnan (5 Sep), Patel (31 Oct), Nehru (14 Nov).",
+            "example": "Teachers' Day = Radhakrishnan's birthday = 5 September."
+          },
+          {
+            "title": "Cup by shape of sport",
+            "trick": "Thomas & Uber = shuttle; Durand & Santosh = football; Ranji & Duleep = cricket; Davis = tennis; Ryder = golf.",
+            "example": "Santosh Trophy → football."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Symbol / day fact",
+            "how_to_spot": "'National … of India', 'is observed on'.",
+            "approach": "Recall from the grouped list; options are usually other real days or symbols."
+          },
+          {
+            "name": "Organisation and HQ",
+            "how_to_spot": "'Headquarters of … is in'.",
+            "approach": "Use the city clusters (Geneva, Washington, New York, Vienna)."
+          },
+          {
+            "name": "Odd one out / NOT among",
+            "how_to_spot": "'Which was NOT among…', 'Which term belongs to…'.",
+            "approach": "Tick the ones you know belong; the remaining option is the answer."
+          }
+        ],
+        "common_mistakes": [
+          "Thinking the Ashoka Chakra has 22 or 32 spokes — it has 24.",
+          "Placing UNESCO in Geneva — it is in Paris.",
+          "Putting Nehru among the 1954 Bharat Ratna awardees — he received it in 1955.",
+          "Mixing up Thomas Cup (men's badminton) and Davis Cup (men's tennis).",
+          "Confusing 'Satyameva Jayate' (Mundaka Upanishad) with a line from the Bhagavad Gita."
+        ],
+        "speed_tips": [
+          "Static GK is recall-only — answer in 10–15 seconds or guess after elimination and move on.",
+          "Revise one group (symbols, days, HQs, sports, books) each day for a week; repetition is the whole game."
+        ],
+        "remember": [
+          "Tiger, peacock, lotus, banyan, Ganges river dolphin.",
+          "Ashoka Chakra: 24 spokes; flag ratio 3:2.",
+          "'Satyameva Jayate' → Mundaka Upanishad; Saka calendar → 22 March 1957.",
+          "28 Feb Science Day; 29 Aug Sports Day; 5 Sep Teachers' Day.",
+          "UNESCO Paris; WHO/WTO/ILO Geneva; IMF/World Bank Washington; ICJ The Hague.",
+          "Thomas/Uber Cup → badminton; Durand/Santosh → football; Ranji → cricket.",
+          "First Bharat Ratna 1954: Rajagopalachari, Radhakrishnan, C.V. Raman.",
+          "Rajatarangini → Kalhana; Gitanjali → Tagore."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Why is National Science Day observed on 28 February?",
+          "steps": [
+            "On 28 February 1928 C.V. Raman announced the discovery of the Raman Effect.",
+            "India marks that day every year as National Science Day."
+          ],
+          "answer": "To mark C.V. Raman's discovery of the Raman Effect (1928)",
+          "options": [
+            "To mark C.V. Raman's Nobel Prize (1930)",
+            "To mark the birth anniversary of Homi J. Bhabha",
+            "To mark India's first nuclear test (1974)",
+            "To mark C.V. Raman's discovery of the Raman Effect (1928)"
+          ],
+          "correct": "D",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Where are the headquarters of the WHO and the IMF?",
+          "steps": [
+            "WHO is in the Geneva cluster (WHO, WTO, ILO, ICRC).",
+            "IMF is in the Washington DC pair (IMF, World Bank)."
+          ],
+          "answer": "WHO — Geneva; IMF — Washington DC",
+          "options": [
+            "WHO — New York; IMF — Washington DC",
+            "WHO — Geneva; IMF — New York",
+            "WHO — Geneva; IMF — Washington DC",
+            "WHO — Washington DC; IMF — Geneva"
+          ],
+          "correct": "C",
+          "shortcut": "Health in Geneva, money in Washington.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Who wrote the 'Rajatarangini', and what is it about?",
+          "steps": [
+            "Rajatarangini means 'river of kings'.",
+            "It was written in Sanskrit by Kalhana in the 12th century and tells the history of the kings of Kashmir."
+          ],
+          "answer": "Kalhana; a history of Kashmir's kings",
+          "options": [
+            "Kalhana; a history of Kashmir's kings",
+            "Kalidasa; a history of Kashmir's kings",
+            "Kalhana; a history of the Mughal emperors",
+            "Amir Khusrau; a history of the Delhi Sultans"
+          ],
+          "correct": "A",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-static-gk-01",
+          "prompt": "What is the national aquatic animal of India?",
+          "options": [
+            "Gharial",
+            "Ganges river dolphin",
+            "Olive ridley turtle",
+            "Mahseer"
+          ],
+          "answer": "B",
+          "explanation": "The Ganges river dolphin was declared India's national aquatic animal in 2009.",
+          "steps": [
+            "National aquatic animal → Ganges river dolphin."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-static-gk-02",
+          "prompt": "National Science Day is observed in India on:",
+          "options": [
+            "28 February",
+            "5 June",
+            "21 June",
+            "29 August"
+          ],
+          "answer": "A",
+          "explanation": "28 February marks C.V. Raman's discovery of the Raman Effect in 1928. 5 June is World Environment Day, 21 June International Day of Yoga and 29 August National Sports Day.",
+          "steps": [
+            "Science Day → 28 February."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-static-gk-03",
+          "prompt": "The Thomas Cup is associated with which sport?",
+          "options": [
+            "Tennis",
+            "Football",
+            "Hockey",
+            "Badminton"
+          ],
+          "answer": "D",
+          "explanation": "The Thomas Cup is the men's world team championship in badminton; the Uber Cup is the women's.",
+          "steps": [
+            "Thomas & Uber → badminton."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-static-gk-04",
+          "prompt": "Where is the headquarters of UNESCO?",
+          "options": [
+            "Geneva",
+            "New York",
+            "Paris",
+            "Rome"
+          ],
+          "answer": "C",
+          "explanation": "UNESCO is headquartered in Paris. Geneva hosts WHO/ILO/WTO, New York hosts the UN and UNICEF, and Rome hosts FAO.",
+          "steps": [
+            "UNESCO → Paris."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-static-gk-05",
+          "prompt": "Who wrote 'Gitanjali'?",
+          "options": [
+            "Bankim Chandra Chatterjee",
+            "Rabindranath Tagore",
+            "Munshi Premchand",
+            "Sarojini Naidu"
+          ],
+          "answer": "B",
+          "explanation": "Rabindranath Tagore wrote Gitanjali and won the Nobel Prize in Literature in 1913.",
+          "steps": [
+            "Gitanjali → Tagore."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-static-gk-06",
+          "prompt": "National Sports Day (29 August) is observed on the birth anniversary of:",
+          "options": [
+            "Major Dhyan Chand",
+            "Milkha Singh",
+            "P.T. Usha",
+            "Sachin Tendulkar"
+          ],
+          "answer": "A",
+          "explanation": "29 August is the birth anniversary of hockey legend Major Dhyan Chand.",
+          "steps": [
+            "29 August → Dhyan Chand."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-static-gk-07",
+          "prompt": "How many spokes does the Ashoka Chakra on the national flag have?",
+          "options": [
+            "12",
+            "22",
+            "32",
+            "24"
+          ],
+          "answer": "D",
+          "explanation": "The navy-blue Ashoka Chakra at the centre of the flag has 24 spokes.",
+          "steps": [
+            "Ashoka Chakra → 24 spokes."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-static-gk-08",
+          "prompt": "'Rajatarangini', a chronicle of the kings of Kashmir, was written by:",
+          "options": [
+            "Bilhana",
+            "Banabhatta",
+            "Kalhana",
+            "Kalidasa"
+          ],
+          "answer": "C",
+          "explanation": "Kalhana wrote the Rajatarangini in Sanskrit in the 12th century. Banabhatta wrote Harshacharita.",
+          "steps": [
+            "Rajatarangini → Kalhana."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-static-gk-09",
+          "prompt": "Who was the first Indian woman to climb Mount Everest?",
+          "options": [
+            "Santosh Yadav",
+            "Bachendri Pal",
+            "Arunima Sinha",
+            "Premlata Agarwal"
+          ],
+          "answer": "B",
+          "explanation": "Bachendri Pal reached the summit of Everest in 1984, the first Indian woman to do so.",
+          "steps": [
+            "First Indian woman on Everest → Bachendri Pal, 1984."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-static-gk-10",
+          "prompt": "The Durand Cup is associated with which sport?",
+          "options": [
+            "Football",
+            "Cricket",
+            "Hockey",
+            "Golf"
+          ],
+          "answer": "A",
+          "explanation": "The Durand Cup, first held in 1888, is one of the oldest football tournaments in the world.",
+          "steps": [
+            "Durand Cup → football."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-static-gk-11",
+          "prompt": "The International Court of Justice is located in:",
+          "options": [
+            "Geneva",
+            "Vienna",
+            "New York",
+            "The Hague"
+          ],
+          "answer": "D",
+          "explanation": "The ICJ, the main judicial organ of the UN, sits at the Peace Palace in The Hague, Netherlands.",
+          "steps": [
+            "ICJ → The Hague."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-static-gk-12",
+          "prompt": "Which of these terms is associated with golf?",
+          "options": [
+            "Googly",
+            "Deuce",
+            "Birdie",
+            "Checkmate"
+          ],
+          "answer": "C",
+          "explanation": "Birdie (one under par) is a golf term. Googly is cricket, deuce is tennis and checkmate is chess.",
+          "steps": [
+            "Birdie → golf; googly → cricket; deuce → tennis; checkmate → chess."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-static-gk-13",
+          "prompt": "Who among the following was NOT among the first recipients of the Bharat Ratna in 1954?",
+          "options": [
+            "C.V. Raman",
+            "Jawaharlal Nehru",
+            "C. Rajagopalachari",
+            "S. Radhakrishnan"
+          ],
+          "answer": "B",
+          "explanation": "The first Bharat Ratna awards (1954) went to C. Rajagopalachari, S. Radhakrishnan and C.V. Raman. Nehru received it in 1955.",
+          "steps": [
+            "1954 trio: Rajagopalachari, Radhakrishnan, Raman.",
+            "Nehru → 1955 → not in the first list."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-static-gk-14",
+          "prompt": "Which calendar was adopted as the national calendar of India on 22 March 1957?",
+          "options": [
+            "Saka calendar",
+            "Vikram Samvat",
+            "Gregorian calendar",
+            "Hijri calendar"
+          ],
+          "answer": "A",
+          "explanation": "The Saka calendar was adopted as the national calendar from 22 March 1957, alongside the Gregorian calendar.",
+          "steps": [
+            "National calendar → Saka."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-static-gk-15",
+          "prompt": "The national motto 'Satyameva Jayate' is taken from the:",
+          "options": [
+            "Rigveda",
+            "Bhagavad Gita",
+            "Ramayana",
+            "Mundaka Upanishad"
+          ],
+          "answer": "D",
+          "explanation": "'Satyameva Jayate' (Truth alone triumphs) comes from the Mundaka Upanishad and is inscribed below the national emblem.",
+          "steps": [
+            "Satyameva Jayate → Mundaka Upanishad."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

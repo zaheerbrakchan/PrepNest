@@ -1,0 +1,2263 @@
+{
+  "section": "quant",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "m1-qa-01",
+          "topic": "simplification-approximation",
+          "prompt": "45% of 360 + 18 × 7 = ?",
+          "options": [
+            "288",
+            "278",
+            "298",
+            "268",
+            "308"
+          ],
+          "answer": "A",
+          "explanation": "45% of 360 is 162 and 18 × 7 is 126, so the total is 288.",
+          "steps": [
+            "45% of 360 = 360 × 45 ÷ 100 = 162",
+            "18 × 7 = 126",
+            "162 + 126 = 288"
+          ],
+          "shortcut": "45% = 50% − 5%: 180 − 18 = 162.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-qa-02",
+          "topic": "simplification-approximation",
+          "prompt": "√1764 + 23² − 15 × 12 = ?",
+          "options": [
+            "381",
+            "371",
+            "401",
+            "391",
+            "411"
+          ],
+          "answer": "D",
+          "explanation": "√1764 = 42 and 23² = 529. Multiplication first: 15 × 12 = 180. So 42 + 529 − 180 = 391.",
+          "steps": [
+            "√1764 = 42 (42 × 42 = 1764)",
+            "23² = 529",
+            "15 × 12 = 180",
+            "42 + 529 − 180 = 391"
+          ],
+          "shortcut": "Unit digits: 2 + 9 − 0 = 11 → answer ends in 1.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-03",
+          "topic": "simplification-approximation",
+          "prompt": "59.97% of 849.8 + 21.03 × 13.98 ≈ ?",
+          "options": [
+            "804",
+            "784",
+            "824",
+            "764",
+            "844"
+          ],
+          "answer": "A",
+          "explanation": "Round to 60% of 850 = 510 and 21 × 14 = 294. Total ≈ 804.",
+          "steps": [
+            "Round: 59.97% → 60%, 849.8 → 850, 21.03 → 21, 13.98 → 14",
+            "60% of 850 = 850 × 6 ÷ 10 = 510",
+            "21 × 14 = 294",
+            "510 + 294 = 804"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-04",
+          "topic": "simplification-approximation",
+          "prompt": "?% of 750 + 4/9 of 1215 = 1.5 × 520",
+          "options": [
+            "28",
+            "30",
+            "34",
+            "32",
+            "36"
+          ],
+          "answer": "D",
+          "explanation": "Right side is 780. 4/9 of 1215 = 540. So ?% of 750 = 240, which gives ? = 32.",
+          "steps": [
+            "1.5 × 520 = 780",
+            "1215 ÷ 9 = 135, 135 × 4 = 540",
+            "?% of 750 = 780 − 540 = 240",
+            "? = 240 × 100 ÷ 750 = 32"
+          ],
+          "shortcut": "1% of 750 = 7.5, so 240 ÷ 7.5 = 32.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-qa-05",
+          "topic": "simplification-approximation",
+          "prompt": "∛3374.8 × 11.97 + 1439.9 ÷ 23.98 ≈ ?",
+          "options": [
+            "220",
+            "240",
+            "260",
+            "280",
+            "200"
+          ],
+          "answer": "B",
+          "explanation": "∛3375 = 15, so 15 × 12 = 180. 1440 ÷ 24 = 60. Total ≈ 240.",
+          "steps": [
+            "Round: 3374.8 → 3375, 11.97 → 12, 1439.9 → 1440, 23.98 → 24",
+            "∛3375 = 15 (15 × 15 × 15 = 3375)",
+            "15 × 12 = 180 and 1440 ÷ 24 = 60",
+            "180 + 60 = 240"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-qa-06",
+          "topic": "number-series",
+          "prompt": "12, 19, 33, 54, 82, ?",
+          "options": [
+            "112",
+            "117",
+            "115",
+            "121",
+            "110"
+          ],
+          "answer": "B",
+          "explanation": "The differences are 7, 14, 21, 28 (the 7 table). Next difference is 35, so 82 + 35 = 117.",
+          "steps": [
+            "Differences: 19−12 = 7, 33−19 = 14, 54−33 = 21, 82−54 = 28",
+            "They go up by 7 each time → next is 35",
+            "82 + 35 = 117"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-qa-07",
+          "topic": "number-series",
+          "prompt": "1, 1, 3, 15, 105, ?",
+          "options": [
+            "954",
+            "840",
+            "1050",
+            "935",
+            "945"
+          ],
+          "answer": "E",
+          "explanation": "Each term is multiplied by the odd numbers 1, 3, 5, 7, … So the next term is 105 × 9 = 945.",
+          "steps": [
+            "1 × 1 = 1, 1 × 3 = 3",
+            "3 × 5 = 15, 15 × 7 = 105",
+            "Next multiplier = 9",
+            "105 × 9 = 945"
+          ],
+          "shortcut": "Divide each term by the one before it: 1, 3, 5, 7 — the pattern jumps out.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-08",
+          "topic": "number-series",
+          "prompt": "Find the wrong number in the series: 3, 5, 13, 45, 177, 891",
+          "options": [
+            "5",
+            "13",
+            "45",
+            "177",
+            "891"
+          ],
+          "answer": "C",
+          "explanation": "The rule is ×1 + 2, ×2 + 3, ×3 + 4, ×4 + 5, ×5 + 6. After 13 the term should be 13 × 3 + 4 = 43, not 45.",
+          "steps": [
+            "3 × 1 + 2 = 5",
+            "5 × 2 + 3 = 13",
+            "13 × 3 + 4 = 43 (series shows 45 ✗)",
+            "43 × 4 + 5 = 177 ✓, 177 × 5 + 6 = 891 ✓"
+          ],
+          "shortcut": "Check the next term too: 177 comes from 43, not from 45 — this confirms 45 is wrong.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-09",
+          "topic": "number-series",
+          "prompt": "Find the wrong number in the series: 120, 99, 80, 65, 48, 35",
+          "options": [
+            "99",
+            "80",
+            "65",
+            "48",
+            "35"
+          ],
+          "answer": "C",
+          "explanation": "Terms are (11² − 1), (10² − 1), (9² − 1), … So the 4th term should be 8² − 1 = 63, not 65.",
+          "steps": [
+            "120 = 11² − 1, 99 = 10² − 1, 80 = 9² − 1",
+            "Next should be 8² − 1 = 63 (series shows 65 ✗)",
+            "48 = 7² − 1 ✓, 35 = 6² − 1 ✓"
+          ],
+          "shortcut": "Differences should be 21, 19, 17, 15, 13 — here they are 21, 19, 15, 17, 13, so the term in the middle is wrong.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-qa-10",
+          "topic": "number-series",
+          "prompt": "5, 9, 25, 61, 125, ?",
+          "options": [
+            "205",
+            "225",
+            "216",
+            "235",
+            "245"
+          ],
+          "answer": "B",
+          "explanation": "Differences are 4, 16, 36, 64 — the squares of 2, 4, 6, 8. Next difference is 10² = 100, so 125 + 100 = 225.",
+          "steps": [
+            "Differences: 4, 16, 36, 64",
+            "These are 2², 4², 6², 8²",
+            "Next difference = 10² = 100",
+            "125 + 100 = 225"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-qa-11",
+          "topic": "quadratic-equations",
+          "prompt": "I. x² − 11x + 30 = 0\nII. y² − 17y + 72 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "C",
+          "explanation": "x = 5, 6 and y = 8, 9. Every value of x is smaller than every value of y, so x < y.",
+          "steps": [
+            "x² − 11x + 30 = (x − 5)(x − 6) → x = 5, 6",
+            "y² − 17y + 72 = (y − 8)(y − 9) → y = 8, 9",
+            "Largest x (6) < smallest y (8) → x < y"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-qa-12",
+          "topic": "quadratic-equations",
+          "prompt": "I. x² + 9x + 20 = 0\nII. y² + 8y + 15 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "E",
+          "explanation": "x = −4, −5 and y = −3, −5. Compare: −4 > −5 but −4 < −3, so no single relation holds.",
+          "steps": [
+            "x² + 9x + 20 = (x + 4)(x + 5) → x = −4, −5",
+            "y² + 8y + 15 = (y + 3)(y + 5) → y = −3, −5",
+            "x = −4, y = −5 → x > y; x = −4, y = −3 → x < y",
+            "Relation cannot be established"
+          ],
+          "shortcut": "When all signs in both equations are +, both roots are negative.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-13",
+          "topic": "quadratic-equations",
+          "prompt": "I. 2x² − 15x + 28 = 0\nII. 3y² − 11y + 10 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "A",
+          "explanation": "x = 3.5, 4 and y = 5/3 (about 1.67), 2. Smallest x (3.5) is bigger than largest y (2), so x > y.",
+          "steps": [
+            "2x² − 8x − 7x + 28 = (x − 4)(2x − 7) → x = 4, 3.5",
+            "3y² − 6y − 5y + 10 = (y − 2)(3y − 5) → y = 2, 1.67",
+            "Smallest x (3.5) > largest y (2) → x > y"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-14",
+          "topic": "quadratic-equations",
+          "prompt": "I. 6x² − 19x + 15 = 0\nII. 10y² − 29y + 21 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "B",
+          "explanation": "x = 1.5, 1.67 and y = 1.5, 1.4. The smallest x (1.5) is equal to the largest y (1.5), so x ≥ y.",
+          "steps": [
+            "6x² − 9x − 10x + 15 = (2x − 3)(3x − 5) → x = 1.5, 1.67",
+            "10y² − 15y − 14y + 21 = (2y − 3)(5y − 7) → y = 1.5, 1.4",
+            "x = 1.5, y = 1.5 gives x = y; all other pairs give x > y",
+            "So x ≥ y"
+          ],
+          "shortcut": "If one root is common, the answer has an 'equal to' sign (≥ or ≤) or cannot be established.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-qa-15",
+          "topic": "quadratic-equations",
+          "prompt": "I. x² − 196 = 0\nII. y² − 29y + 210 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "D",
+          "explanation": "x = +14 or −14, and y = 14, 15. Largest x (14) equals smallest y (14), so x ≤ y.",
+          "steps": [
+            "x² = 196 → x = 14 or x = −14 (both signs!)",
+            "y² − 29y + 210 = (y − 14)(y − 15) → y = 14, 15",
+            "Largest x (14) = smallest y (14) → x ≤ y"
+          ],
+          "shortcut": "x² = k always gives two roots, +√k and −√k. Do not forget the negative one.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-qa-16",
+          "topic": "data-interpretation",
+          "passage": "The table shows the number of two-wheelers sold by five showrooms (A to E) of a city in January and February.\n\nShowroom | January | February\nA        |   240   |   300\nB        |   180   |   225\nC        |   320   |   280\nD        |   150   |   210\nE        |   210   |   285",
+          "prompt": "What is the total number of two-wheelers sold by all five showrooms in February?",
+          "options": [
+            "1250",
+            "1350",
+            "1280",
+            "1320",
+            "1300"
+          ],
+          "answer": "E",
+          "explanation": "Add the February column: 300 + 225 + 280 + 210 + 285 = 1300.",
+          "steps": [
+            "300 + 225 = 525",
+            "525 + 280 = 805",
+            "805 + 210 = 1015",
+            "1015 + 285 = 1300"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-qa-17",
+          "topic": "data-interpretation",
+          "passage": "The table shows the number of two-wheelers sold by five showrooms (A to E) of a city in January and February.\n\nShowroom | January | February\nA        |   240   |   300\nB        |   180   |   225\nC        |   320   |   280\nD        |   150   |   210\nE        |   210   |   285",
+          "prompt": "What is the percentage increase in the sales of showroom D from January to February?",
+          "options": [
+            "35%",
+            "40%",
+            "45%",
+            "30%",
+            "60%"
+          ],
+          "answer": "B",
+          "explanation": "D sold 150 in January and 210 in February. Increase = 60, and 60 ÷ 150 × 100 = 40%.",
+          "steps": [
+            "Increase = 210 − 150 = 60",
+            "% increase = 60 ÷ 150 × 100",
+            "= 40%"
+          ],
+          "shortcut": "Always divide by the OLD value (January) for % increase.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-qa-18",
+          "topic": "data-interpretation",
+          "passage": "The table shows the number of two-wheelers sold by five showrooms (A to E) of a city in January and February.\n\nShowroom | January | February\nA        |   240   |   300\nB        |   180   |   225\nC        |   320   |   280\nD        |   150   |   210\nE        |   210   |   285",
+          "prompt": "What is the ratio of the total sales of showroom B in both months to the total sales of showroom E in both months?",
+          "options": [
+            "7:9",
+            "8:11",
+            "9:10",
+            "9:11",
+            "11:13"
+          ],
+          "answer": "D",
+          "explanation": "B sold 180 + 225 = 405 and E sold 210 + 285 = 495. 405 : 495 = 9 : 11 (divide both by 45).",
+          "steps": [
+            "B total = 180 + 225 = 405",
+            "E total = 210 + 285 = 495",
+            "405 : 495 → divide by 45 → 9 : 11"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-19",
+          "topic": "data-interpretation",
+          "passage": "The table shows the number of two-wheelers sold by five showrooms (A to E) of a city in January and February.\n\nShowroom | January | February\nA        |   240   |   300\nB        |   180   |   225\nC        |   320   |   280\nD        |   150   |   210\nE        |   210   |   285",
+          "prompt": "In March, showroom C sold 25% more than its February sales and showroom B sold 20% less than its February sales. What is the difference between the March sales of C and B?",
+          "options": [
+            "160",
+            "180",
+            "150",
+            "170",
+            "145"
+          ],
+          "answer": "D",
+          "explanation": "C in March = 280 × 1.25 = 350. B in March = 225 × 0.8 = 180. Difference = 350 − 180 = 170.",
+          "steps": [
+            "C (March) = 280 + 25% of 280 = 280 + 70 = 350",
+            "B (March) = 225 − 20% of 225 = 225 − 45 = 180",
+            "Difference = 350 − 180 = 170"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-20",
+          "topic": "data-interpretation",
+          "passage": "The table shows the number of two-wheelers sold by five showrooms (A to E) of a city in January and February.\n\nShowroom | January | February\nA        |   240   |   300\nB        |   180   |   225\nC        |   320   |   280\nD        |   150   |   210\nE        |   210   |   285",
+          "prompt": "What is the total February sales of all those showrooms whose February sales were more than their January sales by over 50 units?",
+          "options": [
+            "795",
+            "1020",
+            "1080",
+            "735",
+            "585"
+          ],
+          "answer": "A",
+          "explanation": "Changes: A +60, B +45, C −40, D +60, E +75. Only A, D and E went up by more than 50. Their February sales: 300 + 210 + 285 = 795.",
+          "steps": [
+            "A: 300 − 240 = 60 ✓",
+            "B: 225 − 180 = 45 ✗ (not over 50)",
+            "C: 280 − 320 = −40 ✗",
+            "D: 210 − 150 = 60 ✓, E: 285 − 210 = 75 ✓",
+            "300 + 210 + 285 = 795"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-qa-21",
+          "topic": "percentage",
+          "prompt": "In an election between two candidates, 10% of the voters on the list did not vote and 60 votes cast were invalid. The winner got 55% of the valid votes and won by 750 votes. How many voters were there on the list?",
+          "options": [
+            "8200",
+            "8400",
+            "8600",
+            "8000",
+            "8800"
+          ],
+          "answer": "B",
+          "explanation": "The winner got 55% and the loser 45% of valid votes, so the gap of 10% = 750 votes. Valid votes = 7500. Votes cast = 7500 + 60 = 7560. This is 90% of the list, so the list has 7560 ÷ 0.9 = 8400 voters.",
+          "steps": [
+            "Gap = 55% − 45% = 10% of valid votes = 750",
+            "Valid votes = 750 × 10 = 7500",
+            "Votes cast = 7500 + 60 invalid = 7560",
+            "90% of list = 7560 → list = 7560 × 100 ÷ 90 = 8400"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-qa-22",
+          "topic": "profit-loss",
+          "prompt": "An article is sold for ₹1,380 at a profit of 15%. What would be the profit or loss percentage if it were sold for ₹1,140?",
+          "options": [
+            "6% loss",
+            "5% profit",
+            "4% loss",
+            "5% loss",
+            "3% loss"
+          ],
+          "answer": "D",
+          "explanation": "Cost price = 1380 ÷ 1.15 = ₹1,200. Selling at ₹1,140 means a loss of ₹60. 60 ÷ 1200 × 100 = 5% loss.",
+          "steps": [
+            "SP = 115% of CP → CP = 1380 × 100 ÷ 115 = ₹1,200",
+            "New SP = ₹1,140 < CP → loss",
+            "Loss = 1200 − 1140 = ₹60",
+            "Loss % = 60 ÷ 1200 × 100 = 5%"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-qa-23",
+          "topic": "profit-loss",
+          "prompt": "Arjun sold a mobile phone at a loss of 12%. Had he sold it for ₹1,350 more, he would have gained 6%. What is the cost price of the phone?",
+          "options": [
+            "₹6,500",
+            "₹7,000",
+            "₹8,000",
+            "₹7,500",
+            "₹8,500"
+          ],
+          "answer": "D",
+          "explanation": "Going from 12% loss to 6% gain is a change of 18% of cost price. So 18% of CP = ₹1,350, which gives CP = ₹7,500.",
+          "steps": [
+            "Change = 12% (loss) + 6% (gain) = 18% of CP",
+            "18% of CP = ₹1,350",
+            "CP = 1350 × 100 ÷ 18 = ₹7,500"
+          ],
+          "shortcut": "Loss to gain → ADD the two percentages.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-24",
+          "topic": "interest",
+          "prompt": "The simple interest on a sum of money for 2 years at 8% per annum is ₹1,600. What is the compound interest on the same sum for 2 years at the same rate, compounded annually?",
+          "options": [
+            "₹1,664",
+            "₹1,600",
+            "₹1,632",
+            "₹1,696",
+            "₹1,728"
+          ],
+          "answer": "A",
+          "explanation": "SI for 2 years = 16% of the sum = ₹1,600, so the sum is ₹10,000. CI = 10000 × (1.08)² − 10000 = 11664 − 10000 = ₹1,664.",
+          "steps": [
+            "SI for 2 years at 8% = 16% of sum = ₹1,600",
+            "Sum = 1600 × 100 ÷ 16 = ₹10,000",
+            "Amount = 10000 × 1.08 × 1.08 = ₹11,664",
+            "CI = 11664 − 10000 = ₹1,664"
+          ],
+          "shortcut": "CI (2 years) = SI + SI × R/200 = 1600 + 1600 × 8/200 = 1600 + 64 = ₹1,664.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-25",
+          "topic": "interest",
+          "prompt": "A sum of money at compound interest (compounded annually) amounts to ₹8,820 in 2 years and ₹9,261 in 3 years. What is the sum?",
+          "options": [
+            "₹8,200",
+            "₹7,500",
+            "₹8,000",
+            "₹7,800",
+            "₹8,400"
+          ],
+          "answer": "C",
+          "explanation": "In the 3rd year, ₹8,820 grows by ₹441, which is 5%. So the rate is 5%. Sum = 8820 ÷ (1.05 × 1.05) = ₹8,000.",
+          "steps": [
+            "Interest in 3rd year = 9261 − 8820 = ₹441",
+            "Rate = 441 ÷ 8820 × 100 = 5%",
+            "P × 1.05 × 1.05 = 8820 → P × 1.1025 = 8820",
+            "P = ₹8,000"
+          ],
+          "shortcut": "Interest of one year on the previous amount gives the rate directly.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-26",
+          "topic": "ratio-proportion",
+          "prompt": "The monthly salaries of A, B and C are in the ratio 2 : 3 : 5. If they get increments of 15%, 10% and 20% respectively, what will be the new ratio of their salaries?",
+          "options": [
+            "22:33:60",
+            "23:33:50",
+            "23:33:60",
+            "23:30:60",
+            "20:33:60"
+          ],
+          "answer": "C",
+          "explanation": "New salaries: 2 × 1.15 = 2.3, 3 × 1.10 = 3.3, 5 × 1.20 = 6. Ratio 2.3 : 3.3 : 6 = 23 : 33 : 60 (multiply by 10).",
+          "steps": [
+            "A: 2 + 15% of 2 = 2.3",
+            "B: 3 + 10% of 3 = 3.3",
+            "C: 5 + 20% of 5 = 6",
+            "2.3 : 3.3 : 6 → × 10 → 23 : 33 : 60"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-27",
+          "topic": "average",
+          "prompt": "The average of A, B and C is 48. The average of B, C and D is 52. If D is 30, what is the value of A?",
+          "options": [
+            "24",
+            "18",
+            "12",
+            "42",
+            "30"
+          ],
+          "answer": "B",
+          "explanation": "A + B + C = 144 and B + C + D = 156. With D = 30, B + C = 126. So A = 144 − 126 = 18.",
+          "steps": [
+            "A + B + C = 3 × 48 = 144",
+            "B + C + D = 3 × 52 = 156",
+            "B + C = 156 − 30 = 126",
+            "A = 144 − 126 = 18"
+          ],
+          "shortcut": "A − D = 3 × (48 − 52) = −12 → A = 30 − 12 = 18.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-28",
+          "topic": "ages",
+          "prompt": "The ratio of the present ages of A and B is 5 : 7. After 6 years, the ratio will be 3 : 4. What is B's present age?",
+          "options": [
+            "48 years",
+            "35 years",
+            "49 years",
+            "36 years",
+            "42 years"
+          ],
+          "answer": "E",
+          "explanation": "Let ages be 5k and 7k. After 6 years: (5k + 6) : (7k + 6) = 3 : 4. Cross multiply: 20k + 24 = 21k + 18, so k = 6. B = 7 × 6 = 42 years.",
+          "steps": [
+            "Present ages: A = 5k, B = 7k",
+            "4(5k + 6) = 3(7k + 6)",
+            "20k + 24 = 21k + 18 → k = 6",
+            "B = 7 × 6 = 42 years"
+          ],
+          "shortcut": "Check options: 42 → A = 30; after 6 years 36 : 48 = 3 : 4 ✓",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-29",
+          "topic": "time-work",
+          "prompt": "A is twice as efficient as B, and B is three times as efficient as C. Working together, the three finish a work in 20 days. In how many days can C alone finish it?",
+          "options": [
+            "210 days",
+            "180 days",
+            "120 days",
+            "150 days",
+            "200 days"
+          ],
+          "answer": "E",
+          "explanation": "Let C do 1 unit a day. Then B does 3 units and A does 6 units. Together = 10 units a day. Total work = 10 × 20 = 200 units. C alone takes 200 ÷ 1 = 200 days.",
+          "steps": [
+            "C = 1 unit/day, B = 3 units/day, A = 2 × 3 = 6 units/day",
+            "Together = 1 + 3 + 6 = 10 units/day",
+            "Total work = 10 × 20 = 200 units",
+            "C alone = 200 ÷ 1 = 200 days"
+          ],
+          "shortcut": "Efficiency method: give the slowest worker 1 unit/day.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-qa-30",
+          "topic": "time-speed-distance",
+          "prompt": "A thief runs away at 8 km/h. A policeman starts chasing him 10 minutes later at 10 km/h. How long will the policeman take to catch the thief?",
+          "options": [
+            "40 minutes",
+            "30 minutes",
+            "45 minutes",
+            "50 minutes",
+            "36 minutes"
+          ],
+          "answer": "A",
+          "explanation": "In 10 minutes the thief gets a lead of 8 × 10/60 = 4/3 km. The policeman gains 10 − 8 = 2 km every hour. Time = (4/3) ÷ 2 = 2/3 hour = 40 minutes.",
+          "steps": [
+            "Lead = 8 km/h × 1/6 h = 4/3 km",
+            "Relative speed (same direction) = 10 − 8 = 2 km/h",
+            "Time = 4/3 ÷ 2 = 2/3 hour",
+            "2/3 × 60 = 40 minutes"
+          ],
+          "shortcut": "Chase problems: time = lead distance ÷ difference of speeds.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-31",
+          "topic": "mixture-alligation",
+          "prompt": "A jar has 50 litres of a milk–water mixture in which 20% is water. 10 litres of the mixture is taken out and replaced with 10 litres of water. What is the percentage of water in the jar now?",
+          "options": [
+            "40%",
+            "32%",
+            "36%",
+            "30%",
+            "28%"
+          ],
+          "answer": "C",
+          "explanation": "Milk at first = 80% of 50 = 40 litres. Removing 10 litres (1/5 of the jar) removes 1/5 of the milk = 8 litres, so milk left = 32 litres. The jar is still 50 litres, so water = 18 litres = 36%.",
+          "steps": [
+            "Milk = 80% of 50 = 40 L, water = 10 L",
+            "10 L removed = 1/5 of mixture → milk removed = 8 L",
+            "Milk left = 32 L; jar refilled to 50 L",
+            "Water = 50 − 32 = 18 L → 18 ÷ 50 × 100 = 36%"
+          ],
+          "shortcut": "Milk left = 40 × (1 − 10/50) = 32 L.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-qa-32",
+          "topic": "number-system",
+          "prompt": "What is the smallest number that must be added to 1056 so that the sum is exactly divisible by 23?",
+          "options": [
+            "18",
+            "3",
+            "4",
+            "5",
+            "2"
+          ],
+          "answer": "E",
+          "explanation": "1056 ÷ 23 gives remainder 21 (23 × 45 = 1035). 23 − 21 = 2 more makes it 1058 = 23 × 46.",
+          "steps": [
+            "23 × 45 = 1035, 1056 − 1035 = 21 (remainder)",
+            "Number to add = 23 − 21 = 2",
+            "Check: 1058 ÷ 23 = 46 ✓"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m1-qa-33",
+          "topic": "mensuration",
+          "prompt": "The curved surface area of a cylinder is 1320 cm² and its radius is 14 cm. What is its volume? (Take π = 22/7)",
+          "options": [
+            "8840 cm³",
+            "9420 cm³",
+            "9240 cm³",
+            "9640 cm³",
+            "8960 cm³"
+          ],
+          "answer": "C",
+          "explanation": "CSA = 2πrh = 2 × 22/7 × 14 × h = 88h. So 88h = 1320 and h = 15 cm. Volume = πr²h = 22/7 × 14 × 14 × 15 = 9240 cm³.",
+          "steps": [
+            "2 × 22/7 × 14 = 88, so 88h = 1320 → h = 15 cm",
+            "Volume = 22/7 × 14 × 14 × 15",
+            "= 616 × 15 = 9240 cm³"
+          ],
+          "shortcut": "Volume = CSA × r ÷ 2 = 1320 × 14 ÷ 2 = 9240.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m1-qa-34",
+          "topic": "permutation-combination",
+          "prompt": "In how many ways can the letters of the word ORANGE be arranged so that the vowels occupy only the even places (2nd, 4th and 6th)?",
+          "options": [
+            "36",
+            "72",
+            "144",
+            "18",
+            "720"
+          ],
+          "answer": "A",
+          "explanation": "ORANGE has 3 vowels (O, A, E) and 3 consonants (R, N, G). Vowels go in the 3 even places in 3! = 6 ways. Consonants go in the 3 odd places in 3! = 6 ways. Total = 6 × 6 = 36.",
+          "steps": [
+            "Vowels: O, A, E (3); consonants: R, N, G (3)",
+            "Even places 2, 4, 6 → vowels: 3! = 6",
+            "Odd places 1, 3, 5 → consonants: 3! = 6",
+            "Total = 6 × 6 = 36"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m1-qa-35",
+          "topic": "probability",
+          "prompt": "Two dice are thrown together. What is the probability that the sum of the numbers is a multiple of 3 or a multiple of 4?",
+          "options": [
+            "4/9",
+            "7/12",
+            "1/2",
+            "11/18",
+            "5/9"
+          ],
+          "answer": "E",
+          "explanation": "Multiples of 3: sums 3, 6, 9, 12 → 2 + 5 + 4 + 1 = 12 ways. Multiples of 4: sums 4, 8, 12 → 3 + 5 + 1 = 9 ways. Sum 12 is counted twice, so subtract 1. Favourable = 20 out of 36 = 5/9.",
+          "steps": [
+            "Total outcomes = 36",
+            "Multiple of 3 (3, 6, 9, 12): 2 + 5 + 4 + 1 = 12",
+            "Multiple of 4 (4, 8, 12): 3 + 5 + 1 = 9",
+            "Sum 12 counted twice → 12 + 9 − 1 = 20",
+            "20/36 = 5/9"
+          ],
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "m2-qa-01",
+          "topic": "simplification-approximation",
+          "prompt": "15% of 840 + 2/3 of 213 = ?",
+          "options": [
+            "258",
+            "268",
+            "278",
+            "248",
+            "288"
+          ],
+          "answer": "B",
+          "explanation": "15% of 840 = 126 and 2/3 of 213 = 142. Total = 268.",
+          "steps": [
+            "10% of 840 = 84, 5% = 42 → 15% = 126",
+            "213 ÷ 3 = 71, 71 × 2 = 142",
+            "126 + 142 = 268"
+          ],
+          "shortcut": "15% = 10% + half of 10%.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-qa-02",
+          "topic": "simplification-approximation",
+          "prompt": "1.5 × 24² ÷ 18 + ? = 70",
+          "options": [
+            "22",
+            "20",
+            "18",
+            "24",
+            "26"
+          ],
+          "answer": "A",
+          "explanation": "24² = 576. 1.5 × 576 = 864 and 864 ÷ 18 = 48. So ? = 70 − 48 = 22.",
+          "steps": [
+            "24² = 576",
+            "1.5 × 576 = 864",
+            "864 ÷ 18 = 48",
+            "48 + ? = 70 → ? = 22"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-qa-03",
+          "topic": "simplification-approximation",
+          "prompt": "449.95 ÷ 15.02 × 7.99 + 34.98% of 359.9 ≈ ?",
+          "options": [
+            "346",
+            "326",
+            "386",
+            "366",
+            "406"
+          ],
+          "answer": "D",
+          "explanation": "450 ÷ 15 = 30, 30 × 8 = 240. 35% of 360 = 126. Total ≈ 366.",
+          "steps": [
+            "Round: 449.95 → 450, 15.02 → 15, 7.99 → 8, 34.98% → 35%, 359.9 → 360",
+            "450 ÷ 15 × 8 = 30 × 8 = 240",
+            "35% of 360 = 126",
+            "240 + 126 = 366"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-04",
+          "topic": "simplification-approximation",
+          "prompt": "√(? + 21) = 13 × 3 − 4² + 2",
+          "options": [
+            "604",
+            "584",
+            "625",
+            "646",
+            "594"
+          ],
+          "answer": "A",
+          "explanation": "Right side = 39 − 16 + 2 = 25. So ? + 21 = 25² = 625, which gives ? = 604.",
+          "steps": [
+            "13 × 3 = 39, 4² = 16",
+            "39 − 16 + 2 = 25",
+            "√(? + 21) = 25 → ? + 21 = 625",
+            "? = 625 − 21 = 604"
+          ],
+          "shortcut": "Don't stop at 625 — that is ? + 21, not ?.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-05",
+          "topic": "simplification-approximation",
+          "prompt": "(7.98)³ ÷ 15.97 + 63.98% of 249.9 − ? ≈ 100",
+          "options": [
+            "82",
+            "102",
+            "92",
+            "112",
+            "72"
+          ],
+          "answer": "C",
+          "explanation": "8³ = 512 and 512 ÷ 16 = 32. 64% of 250 = 160. So 32 + 160 − ? = 100, which gives ? ≈ 92.",
+          "steps": [
+            "Round: 7.98 → 8, 15.97 → 16, 63.98% → 64%, 249.9 → 250",
+            "8³ ÷ 16 = 512 ÷ 16 = 32",
+            "64% of 250 = 160",
+            "192 − ? = 100 → ? ≈ 92"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-qa-06",
+          "topic": "number-series",
+          "prompt": "2, 6, 12, 20, 30, ?",
+          "options": [
+            "48",
+            "40",
+            "44",
+            "36",
+            "42"
+          ],
+          "answer": "E",
+          "explanation": "Differences are 4, 6, 8, 10, so the next difference is 12: 30 + 12 = 42.",
+          "steps": [
+            "Differences: 4, 6, 8, 10",
+            "Next difference = 12",
+            "30 + 12 = 42",
+            "(Also: 1×2, 2×3, 3×4, 4×5, 5×6, 6×7 = 42)"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-qa-07",
+          "topic": "number-series",
+          "prompt": "6, 7, 10, 19, 46, ?",
+          "options": [
+            "129",
+            "125",
+            "127",
+            "118",
+            "136"
+          ],
+          "answer": "C",
+          "explanation": "The differences are 1, 3, 9, 27 — each is 3 times the one before. Next difference is 81, so 46 + 81 = 127.",
+          "steps": [
+            "Differences: 7−6 = 1, 10−7 = 3, 19−10 = 9, 46−19 = 27",
+            "Each difference × 3 → next is 27 × 3 = 81",
+            "46 + 81 = 127"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-08",
+          "topic": "number-series",
+          "prompt": "Find the wrong number in the series: 3, 10, 29, 68, 127, 218",
+          "options": [
+            "10",
+            "29",
+            "68",
+            "127",
+            "218"
+          ],
+          "answer": "C",
+          "explanation": "The terms are cubes plus 2: 1³+2, 2³+2, 3³+2, … The 4th term should be 4³ + 2 = 66, not 68.",
+          "steps": [
+            "3 = 1³ + 2, 10 = 2³ + 2, 29 = 3³ + 2",
+            "Next should be 4³ + 2 = 64 + 2 = 66 (series shows 68 ✗)",
+            "127 = 5³ + 2 ✓, 218 = 6³ + 2 ✓"
+          ],
+          "shortcut": "Numbers near 1, 8, 27, 64, 125, 216 → think of cubes.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-09",
+          "topic": "number-series",
+          "prompt": "Find the wrong number in the series: 16, 24, 64, 210, 945, 5197.5",
+          "options": [
+            "24",
+            "64",
+            "210",
+            "945",
+            "5197.5"
+          ],
+          "answer": "B",
+          "explanation": "The rule is ×1.5, ×2.5, ×3.5, ×4.5, ×5.5. So after 24 the term should be 24 × 2.5 = 60, not 64.",
+          "steps": [
+            "16 × 1.5 = 24 ✓",
+            "24 × 2.5 = 60 (series shows 64 ✗)",
+            "60 × 3.5 = 210 ✓",
+            "210 × 4.5 = 945 ✓, 945 × 5.5 = 5197.5 ✓"
+          ],
+          "shortcut": "210 ÷ 3.5 = 60 — the next term confirms 64 is the odd one.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-qa-10",
+          "topic": "number-series",
+          "prompt": "5, 6, 14, 45, 184, ?",
+          "options": [
+            "920",
+            "925",
+            "930",
+            "924",
+            "935"
+          ],
+          "answer": "B",
+          "explanation": "The rule is ×1 + 1, ×2 + 2, ×3 + 3, ×4 + 4. So next is 184 × 5 + 5 = 925.",
+          "steps": [
+            "5 × 1 + 1 = 6",
+            "6 × 2 + 2 = 14",
+            "14 × 3 + 3 = 45, 45 × 4 + 4 = 184",
+            "184 × 5 + 5 = 925"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-11",
+          "topic": "quadratic-equations",
+          "prompt": "I. x² − 13x + 42 = 0\nII. y² − 9y + 20 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "A",
+          "explanation": "x = 6, 7 and y = 4, 5. Every x is bigger than every y, so x > y.",
+          "steps": [
+            "x² − 13x + 42 = (x − 6)(x − 7) → x = 6, 7",
+            "y² − 9y + 20 = (y − 4)(y − 5) → y = 4, 5",
+            "Smallest x (6) > largest y (5) → x > y"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-qa-12",
+          "topic": "quadratic-equations",
+          "prompt": "I. x² + 5x − 24 = 0\nII. y² − 7y + 12 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "D",
+          "explanation": "x = 3, −8 and y = 3, 4. Largest x (3) equals smallest y (3), so x ≤ y.",
+          "steps": [
+            "x² + 8x − 3x − 24 = (x + 8)(x − 3) → x = 3, −8",
+            "y² − 7y + 12 = (y − 3)(y − 4) → y = 3, 4",
+            "Largest x (3) = smallest y (3) → x ≤ y"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-13",
+          "topic": "quadratic-equations",
+          "prompt": "I. 3x² − 17x + 20 = 0\nII. 2y² − 11y + 15 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "E",
+          "explanation": "x = 5/3 (about 1.67), 4 and y = 2.5, 3. y lies between the two values of x, so no relation can be fixed.",
+          "steps": [
+            "3x² − 12x − 5x + 20 = (x − 4)(3x − 5) → x = 4, 1.67",
+            "2y² − 6y − 5y + 15 = (y − 3)(2y − 5) → y = 3, 2.5",
+            "x = 4 > both y; x = 1.67 < both y",
+            "Relation cannot be established"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-14",
+          "topic": "quadratic-equations",
+          "prompt": "I. x = √361\nII. y² = 361",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "B",
+          "explanation": "√361 means only the positive root, so x = 19. But y² = 361 gives y = 19 or −19. So x = y or x > y, which means x ≥ y.",
+          "steps": [
+            "x = √361 = 19 (the √ sign gives only +19)",
+            "y² = 361 → y = +19 or −19",
+            "x = 19, y = 19 → equal; x = 19, y = −19 → x > y",
+            "So x ≥ y"
+          ],
+          "shortcut": "√ gives one positive value; a squared equation gives two values (±).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-qa-15",
+          "topic": "quadratic-equations",
+          "prompt": "I. 4x² + 16x + 15 = 0\nII. 2y² + 3y + 1 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "C",
+          "explanation": "x = −1.5, −2.5 and y = −0.5, −1. Largest x (−1.5) is smaller than smallest y (−1), so x < y.",
+          "steps": [
+            "4x² + 6x + 10x + 15 = (2x + 3)(2x + 5) → x = −1.5, −2.5",
+            "2y² + 2y + y + 1 = (2y + 1)(y + 1) → y = −0.5, −1",
+            "−1.5 < −1 → every x is smaller than every y",
+            "So x < y"
+          ],
+          "shortcut": "With negative numbers, the one closer to zero is bigger: −1 > −1.5.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-qa-16",
+          "topic": "data-interpretation",
+          "passage": "The total expenditure of a company in the year 2025 was ₹48 lakh. A pie chart shows how this expenditure was divided among six heads (percentage of total expenditure):\n\nSalaries       : 30%\nRaw material   : 25%\nAdvertising    : 15%\nTransport      : 12.5%\nRent           : 10%\nOthers         : 7.5%",
+          "prompt": "How much did the company spend on Advertising in 2025?",
+          "options": [
+            "₹6 lakh",
+            "₹6.8 lakh",
+            "₹7.5 lakh",
+            "₹7.2 lakh",
+            "₹8.4 lakh"
+          ],
+          "answer": "D",
+          "explanation": "Advertising is 15% of ₹48 lakh. 10% = 4.8 and 5% = 2.4, so 15% = ₹7.2 lakh.",
+          "steps": [
+            "15% of 48 = 48 × 15 ÷ 100",
+            "= 720 ÷ 100",
+            "= ₹7.2 lakh"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-qa-17",
+          "topic": "data-interpretation",
+          "passage": "The total expenditure of a company in the year 2025 was ₹48 lakh. A pie chart shows how this expenditure was divided among six heads (percentage of total expenditure):\n\nSalaries       : 30%\nRaw material   : 25%\nAdvertising    : 15%\nTransport      : 12.5%\nRent           : 10%\nOthers         : 7.5%",
+          "prompt": "By how much was the expenditure on Salaries more than the expenditure on Rent?",
+          "options": [
+            "₹12 lakh",
+            "₹8.4 lakh",
+            "₹10.2 lakh",
+            "₹9 lakh",
+            "₹9.6 lakh"
+          ],
+          "answer": "E",
+          "explanation": "Salaries − Rent = 30% − 10% = 20% of ₹48 lakh = ₹9.6 lakh.",
+          "steps": [
+            "Difference in % = 30% − 10% = 20%",
+            "20% of 48 = 48 ÷ 5 = 9.6",
+            "= ₹9.6 lakh"
+          ],
+          "shortcut": "Subtract the percentages first, then find the amount once.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-18",
+          "topic": "data-interpretation",
+          "passage": "The total expenditure of a company in the year 2025 was ₹48 lakh. A pie chart shows how this expenditure was divided among six heads (percentage of total expenditure):\n\nSalaries       : 30%\nRaw material   : 25%\nAdvertising    : 15%\nTransport      : 12.5%\nRent           : 10%\nOthers         : 7.5%",
+          "prompt": "In the pie chart, what is the central angle of the sector for Transport?",
+          "options": [
+            "45°",
+            "40°",
+            "50°",
+            "36°",
+            "54°"
+          ],
+          "answer": "A",
+          "explanation": "A full circle is 360°. Transport is 12.5%, so its angle is 12.5% of 360° = 45°.",
+          "steps": [
+            "Angle = % × 360 ÷ 100",
+            "= 12.5 × 3.6",
+            "= 45°"
+          ],
+          "shortcut": "12.5% = 1/8, and 360 ÷ 8 = 45.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-qa-19",
+          "topic": "data-interpretation",
+          "passage": "The total expenditure of a company in the year 2025 was ₹48 lakh. A pie chart shows how this expenditure was divided among six heads (percentage of total expenditure):\n\nSalaries       : 30%\nRaw material   : 25%\nAdvertising    : 15%\nTransport      : 12.5%\nRent           : 10%\nOthers         : 7.5%",
+          "prompt": "What is the ratio of the combined expenditure on Raw material and Others to the combined expenditure on Salaries and Rent?",
+          "options": [
+            "13:16",
+            "13:15",
+            "11:16",
+            "15:16",
+            "12:13"
+          ],
+          "answer": "A",
+          "explanation": "Raw material + Others = 25% + 7.5% = 32.5%. Salaries + Rent = 30% + 10% = 40%. 32.5 : 40 = 325 : 400 = 13 : 16.",
+          "steps": [
+            "25 + 7.5 = 32.5%",
+            "30 + 10 = 40%",
+            "32.5 : 40 = 325 : 400",
+            "Divide by 25 → 13 : 16"
+          ],
+          "shortcut": "Same total, so compare the percentages directly.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-20",
+          "topic": "data-interpretation",
+          "passage": "The total expenditure of a company in the year 2025 was ₹48 lakh. A pie chart shows how this expenditure was divided among six heads (percentage of total expenditure):\n\nSalaries       : 30%\nRaw material   : 25%\nAdvertising    : 15%\nTransport      : 12.5%\nRent           : 10%\nOthers         : 7.5%",
+          "prompt": "In 2026, the total expenditure of the company rose by 25% over 2025, and the expenditure on Salaries became ₹16.2 lakh. Salaries made up what percent of the total expenditure in 2026?",
+          "options": [
+            "28%",
+            "30%",
+            "25%",
+            "27%",
+            "32%"
+          ],
+          "answer": "D",
+          "explanation": "Total in 2026 = ₹48 lakh × 1.25 = ₹60 lakh. Salaries = ₹16.2 lakh. 16.2 ÷ 60 × 100 = 27%.",
+          "steps": [
+            "2026 total = 48 + 25% of 48 = 48 + 12 = ₹60 lakh",
+            "Salaries share = 16.2 ÷ 60 × 100",
+            "= 27%"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-qa-21",
+          "topic": "percentage",
+          "prompt": "A's salary is 25% more than B's salary. By what percent is B's salary less than A's salary?",
+          "options": [
+            "20%",
+            "25%",
+            "22%",
+            "18%",
+            "15%"
+          ],
+          "answer": "A",
+          "explanation": "Let B = ₹100, so A = ₹125. B is ₹25 less than A. 25 ÷ 125 × 100 = 20%.",
+          "steps": [
+            "Let B = ₹100 → A = ₹125",
+            "Difference = ₹25",
+            "% less = 25 ÷ 125 × 100 = 20%"
+          ],
+          "shortcut": "If A is x% more than B, B is x/(100 + x) × 100 % less than A.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-qa-22",
+          "topic": "percentage",
+          "prompt": "A number is first increased by 30% and then the result is decreased by 20%. The final value is 832. What was the original number?",
+          "options": [
+            "820",
+            "780",
+            "800",
+            "760",
+            "840"
+          ],
+          "answer": "C",
+          "explanation": "Increase by 30% means × 1.3, decrease by 20% means × 0.8. Net = × 1.04. So original = 832 ÷ 1.04 = 800.",
+          "steps": [
+            "1.3 × 0.8 = 1.04 (net 4% increase)",
+            "Original × 1.04 = 832",
+            "Original = 832 ÷ 1.04 = 800"
+          ],
+          "shortcut": "Net change = 30 − 20 − (30 × 20)/100 = +4%.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-qa-23",
+          "topic": "profit-loss",
+          "prompt": "A shopkeeper gives two successive discounts of 20% and 10% on the marked price of an article and still makes a profit of 8%. By what percentage above the cost price had he marked the article?",
+          "options": [
+            "60%",
+            "40%",
+            "45%",
+            "35%",
+            "50%"
+          ],
+          "answer": "E",
+          "explanation": "Two discounts of 20% and 10% leave 0.8 × 0.9 = 0.72 of the marked price. This equals 1.08 times the cost price. So marked price = 1.08 ÷ 0.72 = 1.5 times cost price, i.e. 50% above cost.",
+          "steps": [
+            "After discounts, SP = 0.8 × 0.9 × MP = 0.72 MP",
+            "SP = 108% of CP = 1.08 CP",
+            "0.72 MP = 1.08 CP → MP = 1.5 CP",
+            "Marked 50% above cost price"
+          ],
+          "shortcut": "Let CP = ₹100 → SP = ₹108 → MP = 108 ÷ 0.72 = ₹150.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-qa-24",
+          "topic": "interest",
+          "prompt": "The simple interest on a sum of money at 12.5% per annum for 4 years is ₹2,400 less than the sum itself. What is the sum?",
+          "options": [
+            "₹4,500",
+            "₹4,200",
+            "₹5,000",
+            "₹4,800",
+            "₹5,400"
+          ],
+          "answer": "D",
+          "explanation": "SI for 4 years at 12.5% = 50% of the sum. So sum − 50% of sum = 50% of sum = ₹2,400. Sum = ₹4,800.",
+          "steps": [
+            "SI = 12.5 × 4 = 50% of the sum",
+            "Sum − SI = 50% of the sum = ₹2,400",
+            "Sum = 2400 × 2 = ₹4,800"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-25",
+          "topic": "ratio-proportion",
+          "prompt": "The ratio of boys to girls in a school is 5 : 4. If 30 boys leave the school and 20 new girls join, the ratio becomes 1 : 1. How many students were there in the school at first?",
+          "options": [
+            "405",
+            "360",
+            "540",
+            "450",
+            "495"
+          ],
+          "answer": "D",
+          "explanation": "Let boys = 5k and girls = 4k. After the change: 5k − 30 = 4k + 20, so k = 50. Total at first = 9k = 450.",
+          "steps": [
+            "Boys = 5k, girls = 4k",
+            "5k − 30 = 4k + 20 (ratio 1 : 1 means equal)",
+            "k = 50",
+            "Total = 5k + 4k = 9 × 50 = 450"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-26",
+          "topic": "average",
+          "prompt": "The average monthly salary of 20 workers in a factory is ₹18,000. When the manager's salary is added, the average goes up by ₹1,500. What is the manager's monthly salary?",
+          "options": [
+            "₹48,000",
+            "₹46,500",
+            "₹49,500",
+            "₹51,000",
+            "₹19,500"
+          ],
+          "answer": "C",
+          "explanation": "New average = ₹19,500 for 21 people, so new total = ₹4,09,500. Old total = 20 × 18,000 = ₹3,60,000. Manager = 4,09,500 − 3,60,000 = ₹49,500.",
+          "steps": [
+            "New average = 18000 + 1500 = ₹19,500",
+            "New total = 21 × 19500 = ₹4,09,500",
+            "Old total = 20 × 18000 = ₹3,60,000",
+            "Manager = ₹49,500"
+          ],
+          "shortcut": "Manager = old average + (new count × rise) = 18000 + 21 × 1500 = ₹49,500.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-27",
+          "topic": "ages",
+          "prompt": "A father is now 4 times as old as his son. After 5 years, he will be 3 times as old as his son. After how many more years from now will the father be twice as old as the son?",
+          "options": [
+            "25 years",
+            "15 years",
+            "20 years",
+            "10 years",
+            "30 years"
+          ],
+          "answer": "C",
+          "explanation": "Let son = S, father = 4S. After 5 years: 4S + 5 = 3(S + 5) → S = 10, father = 40. For father to be twice: 40 + t = 2(10 + t) → t = 20 years.",
+          "steps": [
+            "Father = 4S",
+            "4S + 5 = 3(S + 5) → 4S + 5 = 3S + 15 → S = 10",
+            "Son = 10, father = 40",
+            "40 + t = 2(10 + t) → t = 20 years"
+          ],
+          "shortcut": "The age difference (30) never changes. Father is twice the son when the son is 30, i.e. after 20 years.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-28",
+          "topic": "time-work",
+          "prompt": "A can finish a work in 12 days and B in 18 days. They start working together, but A leaves 3 days before the work is completed. In how many days is the whole work completed?",
+          "options": [
+            "12 days",
+            "8 days",
+            "10 days",
+            "7.5 days",
+            "9 days"
+          ],
+          "answer": "E",
+          "explanation": "Let the work take t days. B works all t days and A works (t − 3) days. Take total work = 36 units: A = 3 units/day, B = 2 units/day. 3(t − 3) + 2t = 36 → 5t = 45 → t = 9 days.",
+          "steps": [
+            "Total work = LCM(12, 18) = 36 units",
+            "A = 3 units/day, B = 2 units/day",
+            "3(t − 3) + 2t = 36",
+            "5t − 9 = 36 → t = 9 days"
+          ],
+          "shortcut": "Pretend A also worked the last 3 days: extra 9 units → 45 units at 5/day = 9 days.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-29",
+          "topic": "time-speed-distance",
+          "prompt": "A car covers a certain distance in 6 hours at a speed of 60 km/h. At what speed must it travel to cover the same distance in 4½ hours?",
+          "options": [
+            "80 km/h",
+            "75 km/h",
+            "85 km/h",
+            "90 km/h",
+            "72 km/h"
+          ],
+          "answer": "A",
+          "explanation": "Distance = 60 × 6 = 360 km. New speed = 360 ÷ 4.5 = 80 km/h.",
+          "steps": [
+            "Distance = speed × time = 60 × 6 = 360 km",
+            "New time = 4.5 hours",
+            "Speed = 360 ÷ 4.5 = 80 km/h"
+          ],
+          "shortcut": "Speed and time are inversely proportional: 60 × 6/4.5 = 80.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m2-qa-30",
+          "topic": "time-speed-distance",
+          "prompt": "A man goes from P to Q on a scooter at 36 km/h and comes back from Q to P at 24 km/h. The whole journey takes 5 hours. What is the distance between P and Q?",
+          "options": [
+            "64 km",
+            "60 km",
+            "80 km",
+            "90 km",
+            "72 km"
+          ],
+          "answer": "E",
+          "explanation": "Let the distance be d. Time = d/36 + d/24 = 5. Multiply by 72: 2d + 3d = 360, so d = 72 km.",
+          "steps": [
+            "d/36 + d/24 = 5",
+            "Multiply by 72: 2d + 3d = 360",
+            "5d = 360 → d = 72 km"
+          ],
+          "shortcut": "Average speed = 2 × 36 × 24 ÷ 60 = 28.8 km/h; total distance = 28.8 × 5 = 144 → one way = 72 km.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-31",
+          "topic": "mixture-alligation",
+          "prompt": "In what ratio must rice costing ₹42 per kg be mixed with rice costing ₹54 per kg so that the mixture is worth ₹46.50 per kg?",
+          "options": [
+            "3:5",
+            "5:3",
+            "4:3",
+            "7:4",
+            "3:2"
+          ],
+          "answer": "B",
+          "explanation": "By alligation: cheaper : dearer = (54 − 46.50) : (46.50 − 42) = 7.5 : 4.5 = 5 : 3.",
+          "steps": [
+            "Cheaper part = 54 − 46.5 = 7.5",
+            "Dearer part = 46.5 − 42 = 4.5",
+            "7.5 : 4.5 = 75 : 45 = 5 : 3"
+          ],
+          "shortcut": "Alligation cross: each price's share = distance of the OTHER price from the mean.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-32",
+          "topic": "number-system",
+          "prompt": "A number when divided by 357 leaves a remainder of 39. What will be the remainder when the same number is divided by 17?",
+          "options": [
+            "22",
+            "3",
+            "6",
+            "5",
+            "0"
+          ],
+          "answer": "D",
+          "explanation": "357 = 17 × 21, so 17 divides 357 exactly. The number = 357k + 39. Only 39 matters: 39 ÷ 17 leaves remainder 5.",
+          "steps": [
+            "Number = 357k + 39",
+            "357 = 17 × 21 → 357k is divisible by 17",
+            "39 = 17 × 2 + 5",
+            "Remainder = 5"
+          ],
+          "shortcut": "If the new divisor is a factor of the old divisor, just divide the old remainder by it.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-qa-33",
+          "topic": "mensuration",
+          "prompt": "A room is 12 m long, 9 m wide and 4 m high. What is the cost of painting its four walls at ₹25 per square metre?",
+          "options": [
+            "₹3,600",
+            "₹4,200",
+            "₹4,800",
+            "₹6,900",
+            "₹2,700"
+          ],
+          "answer": "B",
+          "explanation": "Area of four walls = 2 × height × (length + breadth) = 2 × 4 × 21 = 168 m². Cost = 168 × 25 = ₹4,200.",
+          "steps": [
+            "Area of 4 walls = 2h(l + b)",
+            "= 2 × 4 × (12 + 9) = 168 m²",
+            "Cost = 168 × ₹25 = ₹4,200"
+          ],
+          "shortcut": "Four walls only — do not add the floor or ceiling.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m2-qa-34",
+          "topic": "permutation-combination",
+          "prompt": "In how many ways can 4 boys and 3 girls sit in a row so that no two girls sit next to each other?",
+          "options": [
+            "960",
+            "720",
+            "2880",
+            "1200",
+            "1440"
+          ],
+          "answer": "E",
+          "explanation": "First seat the 4 boys: 4! = 24 ways. This makes 5 gaps (_B_B_B_B_). Put the 3 girls in 3 of these 5 gaps: 5 × 4 × 3 = 60 ways. Total = 24 × 60 = 1440.",
+          "steps": [
+            "Boys arranged: 4! = 24",
+            "Gaps created: 5",
+            "Girls in gaps: 5P3 = 5 × 4 × 3 = 60",
+            "Total = 24 × 60 = 1440"
+          ],
+          "shortcut": "'Not together' → arrange the others first, then fill the gaps.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m2-qa-35",
+          "topic": "probability",
+          "prompt": "A bag contains 4 red and 5 green balls. Three balls are drawn at random. What is the probability that at least one of them is red?",
+          "options": [
+            "5/42",
+            "37/42",
+            "31/42",
+            "17/21",
+            "6/7"
+          ],
+          "answer": "B",
+          "explanation": "Total ways = C(9,3) = 84. Ways with no red (all 3 green) = C(5,3) = 10. So at least one red = 84 − 10 = 74. Probability = 74/84 = 37/42.",
+          "steps": [
+            "Total = C(9, 3) = 84",
+            "No red = all green = C(5, 3) = 10",
+            "At least one red = 84 − 10 = 74",
+            "74/84 = 37/42"
+          ],
+          "shortcut": "P(at least one) = 1 − P(none).",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "mock": 3,
+      "questions": [
+        {
+          "id": "m3-qa-01",
+          "topic": "simplification-approximation",
+          "prompt": "√2025 + 14 × 6 − 48 ÷ 8 = ?",
+          "options": [
+            "123",
+            "113",
+            "133",
+            "117",
+            "129"
+          ],
+          "answer": "A",
+          "explanation": "√2025 = 45. Then 14 × 6 = 84 and 48 ÷ 8 = 6. So 45 + 84 − 6 = 123.",
+          "steps": [
+            "√2025 = 45 (45 × 45 = 2025)",
+            "14 × 6 = 84",
+            "48 ÷ 8 = 6",
+            "45 + 84 − 6 = 123"
+          ],
+          "shortcut": "A square ending in 25 has a root ending in 5: 4 × 5 = 20 → 45² = 2025.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-qa-02",
+          "topic": "simplification-approximation",
+          "prompt": "2⅓ + 3¾ − 1⅚ = ?",
+          "options": [
+            "4½",
+            "4⅓",
+            "4¼",
+            "3¾",
+            "4⅙"
+          ],
+          "answer": "C",
+          "explanation": "Add the whole numbers: 2 + 3 − 1 = 4. Fractions: 1/3 + 3/4 − 5/6 = 4/12 + 9/12 − 10/12 = 3/12 = 1/4. Answer = 4¼.",
+          "steps": [
+            "Whole parts: 2 + 3 − 1 = 4",
+            "Fractions with LCM 12: 4/12 + 9/12 − 10/12",
+            "= 3/12 = 1/4",
+            "Answer = 4 + 1/4 = 4¼"
+          ],
+          "shortcut": "Handle whole numbers and fractions separately.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-03",
+          "topic": "simplification-approximation",
+          "prompt": "? × 15 = 37.5% of 1120 − 15²",
+          "options": [
+            "11",
+            "12",
+            "15",
+            "14",
+            "13"
+          ],
+          "answer": "E",
+          "explanation": "37.5% = 3/8, so 3/8 of 1120 = 420. 15² = 225. 420 − 225 = 195, and 195 ÷ 15 = 13.",
+          "steps": [
+            "37.5% of 1120 = 1120 ÷ 8 × 3 = 140 × 3 = 420",
+            "15² = 225",
+            "420 − 225 = 195",
+            "? = 195 ÷ 15 = 13"
+          ],
+          "shortcut": "37.5% = 3/8.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-04",
+          "topic": "simplification-approximation",
+          "prompt": "(1124.89 ÷ 14.98) × 6.02 − ? ≈ 17.97²",
+          "options": [
+            "86",
+            "106",
+            "146",
+            "126",
+            "166"
+          ],
+          "answer": "D",
+          "explanation": "1125 ÷ 15 = 75 and 75 × 6 = 450. 18² = 324. So 450 − ? = 324, which gives ? ≈ 126.",
+          "steps": [
+            "Round: 1124.89 → 1125, 14.98 → 15, 6.02 → 6, 17.97 → 18",
+            "1125 ÷ 15 = 75, 75 × 6 = 450",
+            "18² = 324",
+            "450 − ? = 324 → ? ≈ 126"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-qa-05",
+          "topic": "simplification-approximation",
+          "prompt": "64.04% of 1249.9 + √675.9 × 2.99 ≈ ?",
+          "options": [
+            "858",
+            "878",
+            "898",
+            "838",
+            "918"
+          ],
+          "answer": "B",
+          "explanation": "64% of 1250 = 800. √676 = 26, and 26 × 3 = 78. Total ≈ 878.",
+          "steps": [
+            "Round: 64.04% → 64%, 1249.9 → 1250, 675.9 → 676, 2.99 → 3",
+            "64% of 1250 = 1250 × 64 ÷ 100 = 800",
+            "√676 = 26 → 26 × 3 = 78",
+            "800 + 78 = 878"
+          ],
+          "shortcut": "1250 = 10000 ÷ 8, so 64% of 1250 = 6400 ÷ 8 = 800.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-06",
+          "topic": "number-series",
+          "prompt": "100, 91, 83, 76, 70, ?",
+          "options": [
+            "60",
+            "64",
+            "66",
+            "63",
+            "65"
+          ],
+          "answer": "E",
+          "explanation": "We subtract 9, 8, 7, 6, … So next we subtract 5: 70 − 5 = 65.",
+          "steps": [
+            "100 − 9 = 91, 91 − 8 = 83",
+            "83 − 7 = 76, 76 − 6 = 70",
+            "70 − 5 = 65"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-qa-07",
+          "topic": "number-series",
+          "prompt": "2, 12, 36, 80, 150, ?",
+          "options": [
+            "264",
+            "240",
+            "256",
+            "232",
+            "252"
+          ],
+          "answer": "E",
+          "explanation": "Each term is n³ + n²: 1+1, 8+4, 27+9, 64+16, 125+25. Next is 6³ + 6² = 216 + 36 = 252.",
+          "steps": [
+            "2 = 1³ + 1², 12 = 2³ + 2², 36 = 3³ + 3²",
+            "80 = 4³ + 4², 150 = 5³ + 5²",
+            "Next = 6³ + 6² = 216 + 36 = 252"
+          ],
+          "shortcut": "n³ + n² = n² × (n + 1): 36 × 7 = 252.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-08",
+          "topic": "number-series",
+          "prompt": "Find the wrong number in the series: 8, 12, 24, 28, 58, 60, 120",
+          "options": [
+            "12",
+            "24",
+            "28",
+            "58",
+            "60"
+          ],
+          "answer": "D",
+          "explanation": "The pattern is +4, ×2, +4, ×2, … After 28 the term should be 28 × 2 = 56, not 58.",
+          "steps": [
+            "8 + 4 = 12, 12 × 2 = 24",
+            "24 + 4 = 28",
+            "28 × 2 = 56 (series shows 58 ✗)",
+            "56 + 4 = 60 ✓, 60 × 2 = 120 ✓"
+          ],
+          "shortcut": "60 − 4 = 56 also confirms that 58 is wrong.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-qa-09",
+          "topic": "number-series",
+          "prompt": "Find the wrong number in the series: 2, 7, 26, 77, 238, 723",
+          "options": [
+            "7",
+            "26",
+            "77",
+            "238",
+            "723"
+          ],
+          "answer": "B",
+          "explanation": "The rule is ×3 + 1, ×3 + 3, ×3 + 5, ×3 + 7, ×3 + 9. After 7 the term should be 7 × 3 + 3 = 24, not 26.",
+          "steps": [
+            "2 × 3 + 1 = 7 ✓",
+            "7 × 3 + 3 = 24 (series shows 26 ✗)",
+            "24 × 3 + 5 = 77 ✓",
+            "77 × 3 + 7 = 238 ✓, 238 × 3 + 9 = 723 ✓"
+          ],
+          "shortcut": "Terms grow about 3 times each step → test ×3 + something.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-qa-10",
+          "topic": "number-series",
+          "prompt": "4, 9, 25, 64, 169, ?",
+          "options": [
+            "361",
+            "400",
+            "324",
+            "484",
+            "441"
+          ],
+          "answer": "E",
+          "explanation": "The terms are squares: 2², 3², 5², 8², 13². In 2, 3, 5, 8, 13 each number is the sum of the two before it. Next is 8 + 13 = 21, so 21² = 441.",
+          "steps": [
+            "Square roots: 2, 3, 5, 8, 13",
+            "2 + 3 = 5, 3 + 5 = 8, 5 + 8 = 13",
+            "Next root = 8 + 13 = 21",
+            "21² = 441"
+          ],
+          "shortcut": "If every term is a perfect square, study the square roots instead.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-qa-11",
+          "topic": "quadratic-equations",
+          "prompt": "I. x² − 16x + 63 = 0\nII. y² − 20y + 99 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "D",
+          "explanation": "x = 7, 9 and y = 9, 11. Largest x (9) equals smallest y (9), so x ≤ y.",
+          "steps": [
+            "x² − 16x + 63 = (x − 7)(x − 9) → x = 7, 9",
+            "y² − 20y + 99 = (y − 9)(y − 11) → y = 9, 11",
+            "Largest x (9) = smallest y (9) → x ≤ y"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-qa-12",
+          "topic": "quadratic-equations",
+          "prompt": "I. x² + 12x + 35 = 0\nII. y² + 19y + 88 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "A",
+          "explanation": "x = −5, −7 and y = −8, −11. Smallest x (−7) is still bigger than largest y (−8), so x > y.",
+          "steps": [
+            "x² + 12x + 35 = (x + 5)(x + 7) → x = −5, −7",
+            "y² + 19y + 88 = (y + 8)(y + 11) → y = −8, −11",
+            "−7 > −8 → every x is bigger than every y",
+            "So x > y"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-13",
+          "topic": "quadratic-equations",
+          "prompt": "I. 2x² + 7x + 6 = 0\nII. 3y² + 8y + 4 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "E",
+          "explanation": "x = −1.5, −2 and y = −2/3 (about −0.67), −2. x = −1.5 is bigger than y = −2 but smaller than y = −0.67, so no relation can be fixed.",
+          "steps": [
+            "2x² + 4x + 3x + 6 = (x + 2)(2x + 3) → x = −2, −1.5",
+            "3y² + 6y + 2y + 4 = (y + 2)(3y + 2) → y = −2, −0.67",
+            "x = −1.5, y = −2 → x > y; x = −1.5, y = −0.67 → x < y",
+            "Relation cannot be established"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-14",
+          "topic": "quadratic-equations",
+          "prompt": "I. 5x² − 18x + 16 = 0\nII. 4y² − 21y + 27 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "C",
+          "explanation": "x = 1.6, 2 and y = 2.25, 3. Largest x (2) is smaller than smallest y (2.25), so x < y.",
+          "steps": [
+            "5x² − 10x − 8x + 16 = (x − 2)(5x − 8) → x = 2, 1.6",
+            "4y² − 12y − 9y + 27 = (y − 3)(4y − 9) → y = 3, 2.25",
+            "Largest x (2) < smallest y (2.25) → x < y"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-qa-15",
+          "topic": "quadratic-equations",
+          "prompt": "I. x³ = 512\nII. y² − 14y + 48 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "B",
+          "explanation": "x³ = 512 gives only one value, x = 8. y = 6, 8. So x is equal to or bigger than y: x ≥ y.",
+          "steps": [
+            "x³ = 512 → x = 8 (a cube has only one real root)",
+            "y² − 14y + 48 = (y − 6)(y − 8) → y = 6, 8",
+            "x = 8, y = 8 → equal; x = 8, y = 6 → x > y",
+            "So x ≥ y"
+          ],
+          "shortcut": "x² = k gives ±√k, but x³ = k gives just one value with the same sign as k.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-qa-16",
+          "topic": "data-interpretation",
+          "passage": "Read the information carefully and answer the questions.\n\nA bank branch has 480 employees in all. 37.5% of the employees are officers and the rest are clerks. 40% of the officers are women. The number of women clerks is 50% more than the number of women officers. Every employee is either an officer or a clerk, and either a man or a woman.",
+          "prompt": "How many men officers are there in the branch?",
+          "options": [
+            "120",
+            "72",
+            "108",
+            "96",
+            "112"
+          ],
+          "answer": "C",
+          "explanation": "Officers = 37.5% of 480 = 180. Women officers = 40% of 180 = 72. Men officers = 180 − 72 = 108.",
+          "steps": [
+            "Officers = 3/8 × 480 = 180",
+            "Women officers = 40% of 180 = 72",
+            "Men officers = 180 − 72 = 108"
+          ],
+          "shortcut": "Men officers = 60% of 180 = 108 directly.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-qa-17",
+          "topic": "data-interpretation",
+          "passage": "Read the information carefully and answer the questions.\n\nA bank branch has 480 employees in all. 37.5% of the employees are officers and the rest are clerks. 40% of the officers are women. The number of women clerks is 50% more than the number of women officers. Every employee is either an officer or a clerk, and either a man or a woman.",
+          "prompt": "What percentage of all the employees in the branch are women?",
+          "options": [
+            "37.5%",
+            "35%",
+            "40%",
+            "32.5%",
+            "42.5%"
+          ],
+          "answer": "A",
+          "explanation": "Women officers = 72. Women clerks = 72 × 1.5 = 108. Total women = 180. 180 ÷ 480 × 100 = 37.5%.",
+          "steps": [
+            "Women officers = 72",
+            "Women clerks = 72 + 50% of 72 = 108",
+            "Total women = 72 + 108 = 180",
+            "180 ÷ 480 × 100 = 37.5%"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-qa-18",
+          "topic": "data-interpretation",
+          "passage": "Read the information carefully and answer the questions.\n\nA bank branch has 480 employees in all. 37.5% of the employees are officers and the rest are clerks. 40% of the officers are women. The number of women clerks is 50% more than the number of women officers. Every employee is either an officer or a clerk, and either a man or a woman.",
+          "prompt": "What is the ratio of the number of men clerks to the number of women officers?",
+          "options": [
+            "3:1",
+            "8:3",
+            "7:3",
+            "5:2",
+            "9:4"
+          ],
+          "answer": "B",
+          "explanation": "Clerks = 480 − 180 = 300. Women clerks = 108, so men clerks = 192. Women officers = 72. 192 : 72 = 8 : 3.",
+          "steps": [
+            "Clerks = 480 − 180 = 300",
+            "Men clerks = 300 − 108 = 192",
+            "Women officers = 72",
+            "192 : 72 → divide by 24 → 8 : 3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-19",
+          "topic": "data-interpretation",
+          "passage": "Read the information carefully and answer the questions.\n\nA bank branch has 480 employees in all. 37.5% of the employees are officers and the rest are clerks. 40% of the officers are women. The number of women clerks is 50% more than the number of women officers. Every employee is either an officer or a clerk, and either a man or a woman.",
+          "prompt": "Women clerks make up what percentage of all the clerks?",
+          "options": [
+            "32%",
+            "36%",
+            "40%",
+            "30%",
+            "45%"
+          ],
+          "answer": "B",
+          "explanation": "Women clerks = 108 and total clerks = 300. 108 ÷ 300 × 100 = 36%.",
+          "steps": [
+            "Total clerks = 300",
+            "Women clerks = 108",
+            "108 ÷ 300 × 100 = 36%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-20",
+          "topic": "data-interpretation",
+          "passage": "Read the information carefully and answer the questions.\n\nA bank branch has 480 employees in all. 37.5% of the employees are officers and the rest are clerks. 40% of the officers are women. The number of women clerks is 50% more than the number of women officers. Every employee is either an officer or a clerk, and either a man or a woman.",
+          "prompt": "If 20 more women officers join the branch, women officers will form what percentage of all the officers?",
+          "options": [
+            "48%",
+            "44%",
+            "46%",
+            "42%",
+            "50%"
+          ],
+          "answer": "C",
+          "explanation": "Women officers become 72 + 20 = 92. Total officers become 180 + 20 = 200. 92 ÷ 200 × 100 = 46%.",
+          "steps": [
+            "New women officers = 72 + 20 = 92",
+            "New total officers = 180 + 20 = 200 (the total also grows!)",
+            "92 ÷ 200 × 100 = 46%"
+          ],
+          "shortcut": "Remember to add the 20 to the total as well.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-21",
+          "topic": "percentage",
+          "prompt": "In an exam, 65% of the students passed in Maths, 55% passed in English and 30% failed in both subjects. If 360 students passed in both subjects, how many students took the exam?",
+          "options": [
+            "600",
+            "800",
+            "640",
+            "900",
+            "720"
+          ],
+          "answer": "E",
+          "explanation": "Students who passed at least one subject = 100% − 30% = 70%. Passed both = 65% + 55% − 70% = 50%. So 50% of total = 360, and total = 720.",
+          "steps": [
+            "Passed at least one = 100 − 30 = 70%",
+            "Both = Maths + English − at least one = 65 + 55 − 70 = 50%",
+            "50% of total = 360",
+            "Total = 720"
+          ],
+          "shortcut": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-qa-22",
+          "topic": "profit-loss",
+          "prompt": "By selling 18 pens, a shopkeeper gains the selling price of 3 pens. What is his gain percentage?",
+          "options": [
+            "18%",
+            "16.67%",
+            "20%",
+            "25%",
+            "15%"
+          ],
+          "answer": "C",
+          "explanation": "SP of 18 pens − CP of 18 pens = SP of 3 pens. So CP of 18 pens = SP of 15 pens. Gain = SP of 3 on CP worth SP of 15 = 3/15 = 20%.",
+          "steps": [
+            "Gain = SP of 3 pens",
+            "CP of 18 = SP of 18 − SP of 3 = SP of 15",
+            "Gain % = 3 ÷ 15 × 100",
+            "= 20%"
+          ],
+          "shortcut": "Gain % = gain articles ÷ (sold − gain articles) × 100 = 3 ÷ 15 × 100.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-23",
+          "topic": "interest",
+          "prompt": "What is the simple interest on ₹7,500 at 6% per annum for 2½ years?",
+          "options": [
+            "₹975",
+            "₹1,050",
+            "₹1,200",
+            "₹1,125",
+            "₹1,275"
+          ],
+          "answer": "D",
+          "explanation": "SI = P × R × T ÷ 100 = 7500 × 6 × 2.5 ÷ 100 = ₹1,125.",
+          "steps": [
+            "SI = P × R × T ÷ 100",
+            "= 7500 × 6 × 2.5 ÷ 100",
+            "= 75 × 15 = ₹1,125"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-qa-24",
+          "topic": "ratio-proportion",
+          "prompt": "The incomes of A and B are in the ratio 5 : 4 and their expenses are in the ratio 3 : 2. If each of them saves ₹4,000 a month, what is A's monthly income?",
+          "options": [
+            "₹12,000",
+            "₹8,000",
+            "₹10,000",
+            "₹9,000",
+            "₹15,000"
+          ],
+          "answer": "C",
+          "explanation": "Let incomes be 5x and 4x, expenses 3y and 2y. Savings: 5x − 3y = 4000 and 4x − 2y = 4000. From the second, y = 2x − 2000. Put in the first: 5x − 6x + 6000 = 4000 → x = 2000. A's income = 5 × 2000 = ₹10,000.",
+          "steps": [
+            "5x − 3y = 4000 … (1)",
+            "4x − 2y = 4000 → y = 2x − 2000 … (2)",
+            "5x − 3(2x − 2000) = 4000 → −x + 6000 = 4000 → x = 2000",
+            "A's income = 5x = ₹10,000"
+          ],
+          "shortcut": "Check options: A = ₹10,000 → expense ₹6,000; B = ₹8,000 → expense ₹4,000; 6000 : 4000 = 3 : 2 ✓",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-qa-25",
+          "topic": "average",
+          "prompt": "The average of 6 numbers is 24. If the number 39 is removed, what is the average of the remaining numbers?",
+          "options": [
+            "21",
+            "22",
+            "20",
+            "23",
+            "19.5"
+          ],
+          "answer": "A",
+          "explanation": "Total of 6 numbers = 6 × 24 = 144. Remove 39: 144 − 39 = 105. Average of 5 numbers = 105 ÷ 5 = 21.",
+          "steps": [
+            "Total = 6 × 24 = 144",
+            "After removing 39: 144 − 39 = 105",
+            "Average = 105 ÷ 5 = 21"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-qa-26",
+          "topic": "average",
+          "prompt": "A batsman has an average of 36 runs after 10 innings. How many runs must he score in the 11th innings to raise his average to 40?",
+          "options": [
+            "80",
+            "76",
+            "84",
+            "72",
+            "40"
+          ],
+          "answer": "A",
+          "explanation": "Runs needed in total after 11 innings = 11 × 40 = 440. Runs so far = 10 × 36 = 360. So he needs 440 − 360 = 80 runs.",
+          "steps": [
+            "Required total = 11 × 40 = 440",
+            "Present total = 10 × 36 = 360",
+            "Runs needed = 440 − 360 = 80"
+          ],
+          "shortcut": "New average + (old innings × rise) = 40 + 10 × 4 = 80.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-27",
+          "topic": "ages",
+          "prompt": "Ten years ago, A was half as old as B. If the ratio of their present ages is 3 : 4, what is the sum of their present ages?",
+          "options": [
+            "42 years",
+            "30 years",
+            "40 years",
+            "35 years",
+            "28 years"
+          ],
+          "answer": "D",
+          "explanation": "Let present ages be 3k and 4k. Ten years ago: 2(3k − 10) = 4k − 10 → 6k − 20 = 4k − 10 → k = 5. Ages are 15 and 20, sum = 35 years.",
+          "steps": [
+            "Present ages: 3k, 4k",
+            "2(3k − 10) = 4k − 10",
+            "6k − 20 = 4k − 10 → 2k = 10 → k = 5",
+            "Sum = 15 + 20 = 35 years"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-28",
+          "topic": "time-work",
+          "prompt": "12 men can finish a work in 18 days. They work for 6 days and then 4 more men join them. In how many more days will the remaining work be finished?",
+          "options": [
+            "8 days",
+            "9 days",
+            "10 days",
+            "12 days",
+            "7.5 days"
+          ],
+          "answer": "B",
+          "explanation": "Total work = 12 × 18 = 216 man-days. In 6 days, 12 × 6 = 72 man-days are done. Left = 144 man-days. Now 16 men work: 144 ÷ 16 = 9 days.",
+          "steps": [
+            "Total work = 12 × 18 = 216 man-days",
+            "Done in 6 days = 72 man-days",
+            "Remaining = 144 man-days",
+            "16 men → 144 ÷ 16 = 9 days"
+          ],
+          "shortcut": "Remaining 12 days' work for 12 men → 12 × 12 ÷ 16 = 9.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-29",
+          "topic": "time-work",
+          "prompt": "A pipe can fill a tank in 16 hours. Because of a leak at the bottom, it takes 4 hours more to fill the tank. In how many hours can the leak alone empty the full tank?",
+          "options": [
+            "80 hours",
+            "60 hours",
+            "64 hours",
+            "72 hours",
+            "96 hours"
+          ],
+          "answer": "A",
+          "explanation": "With the leak, the tank fills in 20 hours. Take the tank = 80 units (LCM of 16 and 20). Pipe = 5 units/hour, pipe with leak = 4 units/hour. So the leak removes 1 unit/hour and empties 80 units in 80 hours.",
+          "steps": [
+            "Time with leak = 16 + 4 = 20 hours",
+            "Tank = LCM(16, 20) = 80 units",
+            "Pipe = 5 units/h; pipe + leak = 4 units/h → leak = 1 unit/h",
+            "Leak empties 80 units in 80 hours"
+          ],
+          "shortcut": "Leak time = (a × b) ÷ (b − a) = 16 × 20 ÷ 4 = 80.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-qa-30",
+          "topic": "time-speed-distance",
+          "prompt": "Two runners start together from the same point on a 600 m circular track and run in the same direction at 6 m/s and 4 m/s. After how long will the faster runner first overtake the slower one?",
+          "options": [
+            "1 minute",
+            "5 minutes",
+            "4 minutes",
+            "6 minutes",
+            "2.5 minutes"
+          ],
+          "answer": "B",
+          "explanation": "Same direction, so the faster runner gains 6 − 4 = 2 m every second. To overtake, he must gain one full round of 600 m. Time = 600 ÷ 2 = 300 seconds = 5 minutes.",
+          "steps": [
+            "Relative speed (same direction) = 6 − 4 = 2 m/s",
+            "Gap to cover = one full round = 600 m",
+            "Time = 600 ÷ 2 = 300 s",
+            "300 s = 5 minutes"
+          ],
+          "shortcut": "Same direction → subtract speeds; opposite → add speeds.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-31",
+          "topic": "mixture-alligation",
+          "prompt": "Two vessels contain milk and water in the ratios 3 : 2 and 5 : 3. In what ratio should they be mixed to get a mixture with milk and water in the ratio 8 : 5?",
+          "options": [
+            "3:5",
+            "8:5",
+            "5:8",
+            "5:3",
+            "2:3"
+          ],
+          "answer": "C",
+          "explanation": "Milk part: first = 3/5, second = 5/8, needed = 8/13. Alligation: first : second = (5/8 − 8/13) : (8/13 − 3/5) = 1/104 : 1/65 = 65 : 104 = 5 : 8.",
+          "steps": [
+            "Milk fractions: 3/5, 5/8 and target 8/13",
+            "5/8 − 8/13 = (65 − 64)/104 = 1/104",
+            "8/13 − 3/5 = (40 − 39)/65 = 1/65",
+            "Ratio = 1/104 : 1/65 = 65 : 104 = 5 : 8"
+          ],
+          "shortcut": "Use the milk FRACTION of each vessel (milk ÷ total), not milk : water.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "m3-qa-32",
+          "topic": "number-system",
+          "prompt": "How many factors (divisors) does the number 360 have?",
+          "options": [
+            "22",
+            "20",
+            "18",
+            "24",
+            "30"
+          ],
+          "answer": "D",
+          "explanation": "360 = 2³ × 3² × 5¹. Number of factors = (3 + 1)(2 + 1)(1 + 1) = 4 × 3 × 2 = 24.",
+          "steps": [
+            "360 = 8 × 45 = 2³ × 3² × 5",
+            "Add 1 to each power: 4, 3, 2",
+            "Multiply: 4 × 3 × 2 = 24"
+          ],
+          "shortcut": "If N = a^p × b^q × c^r, number of factors = (p + 1)(q + 1)(r + 1).",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-33",
+          "topic": "mensuration",
+          "prompt": "The length of a rectangular field is 3 times its breadth. If its perimeter is 96 m, what is its area?",
+          "options": [
+            "512 m²",
+            "384 m²",
+            "448 m²",
+            "432 m²",
+            "324 m²"
+          ],
+          "answer": "D",
+          "explanation": "Let breadth = b, length = 3b. Perimeter = 2(3b + b) = 8b = 96, so b = 12 m and length = 36 m. Area = 36 × 12 = 432 m².",
+          "steps": [
+            "2(3b + b) = 96 → 8b = 96 → b = 12 m",
+            "Length = 3 × 12 = 36 m",
+            "Area = 36 × 12 = 432 m²"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "m3-qa-34",
+          "topic": "permutation-combination",
+          "prompt": "How many 4-digit numbers divisible by 5 can be formed using the digits 1, 2, 3, 4, 5, 6 and 7 if no digit is repeated?",
+          "options": [
+            "150",
+            "210",
+            "180",
+            "240",
+            "120"
+          ],
+          "answer": "E",
+          "explanation": "To be divisible by 5, the last digit must be 5 (there is no 0). The other 3 places are filled from the remaining 6 digits: 6 × 5 × 4 = 120.",
+          "steps": [
+            "Last digit must be 5 → 1 way",
+            "Remaining digits = 6",
+            "First three places: 6 × 5 × 4 = 120",
+            "Total = 120"
+          ],
+          "shortcut": "Fill the restricted place first.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "m3-qa-35",
+          "topic": "probability",
+          "prompt": "Two cards are drawn together at random from a well-shuffled pack of 52 cards. What is the probability that one is a spade and the other is a heart?",
+          "options": [
+            "13/102",
+            "1/4",
+            "13/51",
+            "1/8",
+            "26/51"
+          ],
+          "answer": "A",
+          "explanation": "Total ways = C(52,2) = 1326. One spade and one heart = 13 × 13 = 169 ways. Probability = 169/1326 = 13/102.",
+          "steps": [
+            "Total = C(52, 2) = 52 × 51 ÷ 2 = 1326",
+            "Spade: 13 ways, heart: 13 ways → 13 × 13 = 169",
+            "169/1326 → divide by 13 → 13/102"
+          ],
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ]
+}

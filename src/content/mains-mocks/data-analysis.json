@@ -1,0 +1,3228 @@
+{
+  "section": "data-analysis",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "mains-m1-da-01",
+          "topic": "table-di",
+          "passage": "The table shows the number of Life, Health and Motor insurance policies sold by five agents P, Q, R, S and T in a quarter.",
+          "prompt": "How many policies in all did agent S sell?",
+          "options": [
+            "160",
+            "170",
+            "130",
+            "140",
+            "150"
+          ],
+          "answer": "E",
+          "explanation": "= 150",
+          "steps": [
+            "30 + 75 + 45",
+            "= 150"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "grid",
+            "title": "Policies sold by five agents",
+            "headers": [
+              "Agent",
+              "Life",
+              "Health",
+              "Motor"
+            ],
+            "rows": [
+              [
+                "P",
+                "45",
+                "60",
+                "35"
+              ],
+              [
+                "Q",
+                "50",
+                "40",
+                "70"
+              ],
+              [
+                "R",
+                "65",
+                "55",
+                "40"
+              ],
+              [
+                "S",
+                "30",
+                "75",
+                "45"
+              ],
+              [
+                "T",
+                "55",
+                "50",
+                "60"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m1-da-02",
+          "topic": "table-di",
+          "passage": "The table shows the number of Life, Health and Motor insurance policies sold by five agents P, Q, R, S and T in a quarter.",
+          "prompt": "What is the average number of Motor policies sold per agent?",
+          "options": [
+            "54",
+            "50",
+            "46",
+            "62",
+            "58"
+          ],
+          "answer": "B",
+          "explanation": "250 ÷ 5 = 50",
+          "steps": [
+            "Motor total = 35 + 70 + 40 + 45 + 60 = 250",
+            "250 ÷ 5 = 50"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "grid",
+            "title": "Policies sold by five agents",
+            "headers": [
+              "Agent",
+              "Life",
+              "Health",
+              "Motor"
+            ],
+            "rows": [
+              [
+                "P",
+                "45",
+                "60",
+                "35"
+              ],
+              [
+                "Q",
+                "50",
+                "40",
+                "70"
+              ],
+              [
+                "R",
+                "65",
+                "55",
+                "40"
+              ],
+              [
+                "S",
+                "30",
+                "75",
+                "45"
+              ],
+              [
+                "T",
+                "55",
+                "50",
+                "60"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m1-da-03",
+          "topic": "table-di",
+          "passage": "The table shows the number of Life, Health and Motor insurance policies sold by five agents P, Q, R, S and T in a quarter.",
+          "prompt": "The number of Health policies sold by S is what percent more than the number sold by Q?",
+          "options": [
+            "87.5%",
+            "100%",
+            "62.5%",
+            "50%",
+            "75%"
+          ],
+          "answer": "A",
+          "explanation": "35 ÷ 40 × 100 = 87.5%",
+          "steps": [
+            "S = 75, Q = 40, difference 35",
+            "35 ÷ 40 × 100 = 87.5%"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "grid",
+            "title": "Policies sold by five agents",
+            "headers": [
+              "Agent",
+              "Life",
+              "Health",
+              "Motor"
+            ],
+            "rows": [
+              [
+                "P",
+                "45",
+                "60",
+                "35"
+              ],
+              [
+                "Q",
+                "50",
+                "40",
+                "70"
+              ],
+              [
+                "R",
+                "65",
+                "55",
+                "40"
+              ],
+              [
+                "S",
+                "30",
+                "75",
+                "45"
+              ],
+              [
+                "T",
+                "55",
+                "50",
+                "60"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m1-da-04",
+          "topic": "table-di",
+          "passage": "The table shows the number of Life, Health and Motor insurance policies sold by five agents P, Q, R, S and T in a quarter.",
+          "prompt": "What is the ratio of the total Life policies to the total Health policies sold by all five agents?",
+          "options": [
+            "7 : 9",
+            "9 : 10",
+            "6 : 7",
+            "7 : 8",
+            "8 : 7"
+          ],
+          "answer": "D",
+          "explanation": "245 : 280 = 7 : 8",
+          "steps": [
+            "Life = 45 + 50 + 65 + 30 + 55 = 245",
+            "Health = 60 + 40 + 55 + 75 + 50 = 280",
+            "245 : 280 = 7 : 8"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "grid",
+            "title": "Policies sold by five agents",
+            "headers": [
+              "Agent",
+              "Life",
+              "Health",
+              "Motor"
+            ],
+            "rows": [
+              [
+                "P",
+                "45",
+                "60",
+                "35"
+              ],
+              [
+                "Q",
+                "50",
+                "40",
+                "70"
+              ],
+              [
+                "R",
+                "65",
+                "55",
+                "40"
+              ],
+              [
+                "S",
+                "30",
+                "75",
+                "45"
+              ],
+              [
+                "T",
+                "55",
+                "50",
+                "60"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m1-da-05",
+          "topic": "table-di",
+          "passage": "The table shows the number of Life, Health and Motor insurance policies sold by five agents P, Q, R, S and T in a quarter.",
+          "prompt": "The premium per policy is ₹12,000 for Life, ₹8,000 for Health and ₹5,000 for Motor. What total premium (in ₹) did agent R collect?",
+          "options": [
+            "₹14,80,000",
+            "₹13,60,000",
+            "₹14,20,000",
+            "₹13,00,000",
+            "₹16,00,000"
+          ],
+          "answer": "C",
+          "explanation": "Total = ₹14,20,000",
+          "steps": [
+            "Life: 65 × 12,000 = 7,80,000",
+            "Health: 55 × 8,000 = 4,40,000",
+            "Motor: 40 × 5,000 = 2,00,000",
+            "Total = ₹14,20,000"
+          ],
+          "difficulty": "hard",
+          "figure": {
+            "type": "grid",
+            "title": "Policies sold by five agents",
+            "headers": [
+              "Agent",
+              "Life",
+              "Health",
+              "Motor"
+            ],
+            "rows": [
+              [
+                "P",
+                "45",
+                "60",
+                "35"
+              ],
+              [
+                "Q",
+                "50",
+                "40",
+                "70"
+              ],
+              [
+                "R",
+                "65",
+                "55",
+                "40"
+              ],
+              [
+                "S",
+                "30",
+                "75",
+                "45"
+              ],
+              [
+                "T",
+                "55",
+                "50",
+                "60"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m1-da-06",
+          "topic": "bar-line-di",
+          "passage": "The line graph shows the exports and imports (in ₹ thousand crore) of a country from 2019 to 2024. Trade deficit = Imports − Exports.",
+          "prompt": "What was the trade deficit (in ₹ thousand crore) in 2023?",
+          "options": [
+            "18",
+            "6",
+            "21",
+            "12",
+            "15"
+          ],
+          "answer": "E",
+          "explanation": "Deficit = 15",
+          "steps": [
+            "2023: imports 75, exports 60",
+            "Deficit = 15"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "line",
+            "title": "Exports and imports of a country (₹ thousand crore)",
+            "categories": [
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024"
+            ],
+            "series": [
+              {
+                "name": "Exports",
+                "values": [
+                  40,
+                  48,
+                  45,
+                  54,
+                  60,
+                  66
+                ]
+              },
+              {
+                "name": "Imports",
+                "values": [
+                  50,
+                  52,
+                  54,
+                  60,
+                  75,
+                  72
+                ]
+              }
+            ],
+            "unit": "₹ thousand crore"
+          }
+        },
+        {
+          "id": "mains-m1-da-07",
+          "topic": "bar-line-di",
+          "passage": "The line graph shows the exports and imports (in ₹ thousand crore) of a country from 2019 to 2024. Trade deficit = Imports − Exports.",
+          "prompt": "What was the percentage increase in exports from 2021 to 2022?",
+          "options": [
+            "15%",
+            "40%",
+            "35%",
+            "20%",
+            "25%"
+          ],
+          "answer": "D",
+          "explanation": "9 ÷ 45 × 100 = 20%",
+          "steps": [
+            "45 → 54, increase 9",
+            "9 ÷ 45 × 100 = 20%"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "line",
+            "title": "Exports and imports of a country (₹ thousand crore)",
+            "categories": [
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024"
+            ],
+            "series": [
+              {
+                "name": "Exports",
+                "values": [
+                  40,
+                  48,
+                  45,
+                  54,
+                  60,
+                  66
+                ]
+              },
+              {
+                "name": "Imports",
+                "values": [
+                  50,
+                  52,
+                  54,
+                  60,
+                  75,
+                  72
+                ]
+              }
+            ],
+            "unit": "₹ thousand crore"
+          }
+        },
+        {
+          "id": "mains-m1-da-08",
+          "topic": "bar-line-di",
+          "passage": "The line graph shows the exports and imports (in ₹ thousand crore) of a country from 2019 to 2024. Trade deficit = Imports − Exports.",
+          "prompt": "In which year was the trade deficit the lowest?",
+          "options": [
+            "2020",
+            "2024",
+            "2022",
+            "2019",
+            "2021"
+          ],
+          "answer": "A",
+          "explanation": "Deficits: 10, 4, 9, 6, 15, 6 → lowest in 2020.",
+          "steps": [
+            "Deficits 2019–2024: 10, 4, 9, 6, 15, 6",
+            "Lowest = 4 in 2020"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "line",
+            "title": "Exports and imports of a country (₹ thousand crore)",
+            "categories": [
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024"
+            ],
+            "series": [
+              {
+                "name": "Exports",
+                "values": [
+                  40,
+                  48,
+                  45,
+                  54,
+                  60,
+                  66
+                ]
+              },
+              {
+                "name": "Imports",
+                "values": [
+                  50,
+                  52,
+                  54,
+                  60,
+                  75,
+                  72
+                ]
+              }
+            ],
+            "unit": "₹ thousand crore"
+          }
+        },
+        {
+          "id": "mains-m1-da-09",
+          "topic": "bar-line-di",
+          "passage": "The line graph shows the exports and imports (in ₹ thousand crore) of a country from 2019 to 2024. Trade deficit = Imports − Exports.",
+          "prompt": "Exports in 2024 were approximately what percent of imports in 2024?",
+          "options": [
+            "84%",
+            "88%",
+            "92%",
+            "96%",
+            "76%"
+          ],
+          "answer": "C",
+          "explanation": "11/12 × 100 = 91.67% ≈ 92%",
+          "steps": [
+            "66 ÷ 72 = 11/12",
+            "11/12 × 100 = 91.67% ≈ 92%"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "line",
+            "title": "Exports and imports of a country (₹ thousand crore)",
+            "categories": [
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024"
+            ],
+            "series": [
+              {
+                "name": "Exports",
+                "values": [
+                  40,
+                  48,
+                  45,
+                  54,
+                  60,
+                  66
+                ]
+              },
+              {
+                "name": "Imports",
+                "values": [
+                  50,
+                  52,
+                  54,
+                  60,
+                  75,
+                  72
+                ]
+              }
+            ],
+            "unit": "₹ thousand crore"
+          }
+        },
+        {
+          "id": "mains-m1-da-10",
+          "topic": "bar-line-di",
+          "passage": "The line graph shows the exports and imports (in ₹ thousand crore) of a country from 2019 to 2024. Trade deficit = Imports − Exports.",
+          "prompt": "Total imports over 2019–2024 exceeded total exports over the same period by approximately what percent?",
+          "options": [
+            "8%",
+            "16%",
+            "12%",
+            "24%",
+            "20%"
+          ],
+          "answer": "B",
+          "explanation": "(363 − 313) ÷ 313 × 100 = 15.97% ≈ 16%",
+          "steps": [
+            "Imports = 50 + 52 + 54 + 60 + 75 + 72 = 363",
+            "Exports = 40 + 48 + 45 + 54 + 60 + 66 = 313",
+            "(363 − 313) ÷ 313 × 100 = 15.97% ≈ 16%"
+          ],
+          "difficulty": "hard",
+          "figure": {
+            "type": "line",
+            "title": "Exports and imports of a country (₹ thousand crore)",
+            "categories": [
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024"
+            ],
+            "series": [
+              {
+                "name": "Exports",
+                "values": [
+                  40,
+                  48,
+                  45,
+                  54,
+                  60,
+                  66
+                ]
+              },
+              {
+                "name": "Imports",
+                "values": [
+                  50,
+                  52,
+                  54,
+                  60,
+                  75,
+                  72
+                ]
+              }
+            ],
+            "unit": "₹ thousand crore"
+          }
+        },
+        {
+          "id": "mains-m1-da-11",
+          "topic": "pie-di",
+          "passage": "The pie chart shows how a family spends its monthly income of ₹60,000.",
+          "prompt": "How much (in ₹) does the family spend on Food every month?",
+          "options": [
+            "₹10,800",
+            "₹13,200",
+            "₹15,600",
+            "₹12,000",
+            "₹14,400"
+          ],
+          "answer": "D",
+          "explanation": "= ₹12,000",
+          "steps": [
+            "20% of 60,000",
+            "= ₹12,000"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "pie",
+            "title": "Monthly budget of a family (%)",
+            "slices": [
+              {
+                "label": "Rent",
+                "value": 25
+              },
+              {
+                "label": "Food",
+                "value": 20
+              },
+              {
+                "label": "Education",
+                "value": 15
+              },
+              {
+                "label": "Transport",
+                "value": 10
+              },
+              {
+                "label": "Savings",
+                "value": 18
+              },
+              {
+                "label": "Others",
+                "value": 12
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "mains-m1-da-12",
+          "topic": "pie-di",
+          "passage": "The pie chart shows how a family spends its monthly income of ₹60,000.",
+          "prompt": "By how much (in ₹) does the combined spending on Education and Transport exceed the spending on Others?",
+          "options": [
+            "₹8,700",
+            "₹6,900",
+            "₹7,800",
+            "₹6,000",
+            "₹5,100"
+          ],
+          "answer": "C",
+          "explanation": "13% of 60,000 = ₹7,800",
+          "steps": [
+            "(15% + 10%) − 12% = 13%",
+            "13% of 60,000 = ₹7,800"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "pie",
+            "title": "Monthly budget of a family (%)",
+            "slices": [
+              {
+                "label": "Rent",
+                "value": 25
+              },
+              {
+                "label": "Food",
+                "value": 20
+              },
+              {
+                "label": "Education",
+                "value": 15
+              },
+              {
+                "label": "Transport",
+                "value": 10
+              },
+              {
+                "label": "Savings",
+                "value": 18
+              },
+              {
+                "label": "Others",
+                "value": 12
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "mains-m1-da-13",
+          "topic": "pie-di",
+          "passage": "The pie chart shows how a family spends its monthly income of ₹60,000.",
+          "prompt": "What is the central angle of the Savings sector?",
+          "options": [
+            "64.8°",
+            "86.4°",
+            "50.4°",
+            "57.6°",
+            "72°"
+          ],
+          "answer": "A",
+          "explanation": "= 64.8°",
+          "steps": [
+            "18 × 3.6",
+            "= 64.8°"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "pie",
+            "title": "Monthly budget of a family (%)",
+            "slices": [
+              {
+                "label": "Rent",
+                "value": 25
+              },
+              {
+                "label": "Food",
+                "value": 20
+              },
+              {
+                "label": "Education",
+                "value": 15
+              },
+              {
+                "label": "Transport",
+                "value": 10
+              },
+              {
+                "label": "Savings",
+                "value": 18
+              },
+              {
+                "label": "Others",
+                "value": 12
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "mains-m1-da-14",
+          "topic": "pie-di",
+          "passage": "The pie chart shows how a family spends its monthly income of ₹60,000.",
+          "prompt": "How much (in ₹) does the family save in one year?",
+          "options": [
+            "₹1,08,000",
+            "₹1,36,800",
+            "₹1,22,400",
+            "₹1,44,000",
+            "₹1,29,600"
+          ],
+          "answer": "E",
+          "explanation": "Yearly = 10,800 × 12 = ₹1,29,600",
+          "steps": [
+            "Monthly savings = 18% of 60,000 = 10,800",
+            "Yearly = 10,800 × 12 = ₹1,29,600"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "pie",
+            "title": "Monthly budget of a family (%)",
+            "slices": [
+              {
+                "label": "Rent",
+                "value": 25
+              },
+              {
+                "label": "Food",
+                "value": 20
+              },
+              {
+                "label": "Education",
+                "value": 15
+              },
+              {
+                "label": "Transport",
+                "value": 10
+              },
+              {
+                "label": "Savings",
+                "value": 18
+              },
+              {
+                "label": "Others",
+                "value": 12
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "mains-m1-da-15",
+          "topic": "pie-di",
+          "passage": "The pie chart shows how a family spends its monthly income of ₹60,000.",
+          "prompt": "If the monthly income rises by 20% but the rent amount stays the same, what will rent be as a percentage of the new income (approximately)?",
+          "options": [
+            "18.5%",
+            "21%",
+            "23.5%",
+            "31%",
+            "28.5%"
+          ],
+          "answer": "B",
+          "explanation": "15,000 ÷ 72,000 × 100 = 20.83% ≈ 21%",
+          "steps": [
+            "Rent = 25% of 60,000 = 15,000",
+            "New income = 72,000",
+            "15,000 ÷ 72,000 × 100 = 20.83% ≈ 21%"
+          ],
+          "difficulty": "hard",
+          "figure": {
+            "type": "pie",
+            "title": "Monthly budget of a family (%)",
+            "slices": [
+              {
+                "label": "Rent",
+                "value": 25
+              },
+              {
+                "label": "Food",
+                "value": 20
+              },
+              {
+                "label": "Education",
+                "value": 15
+              },
+              {
+                "label": "Transport",
+                "value": 10
+              },
+              {
+                "label": "Savings",
+                "value": 18
+              },
+              {
+                "label": "Others",
+                "value": 12
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "mains-m1-da-16",
+          "topic": "caselet-di",
+          "passage": "Three branches X, Y and Z of a bank disbursed 900 loans last year, each either a home loan or a vehicle loan. Branch X disbursed one-third of all the loans, and 40% of X's loans were home loans. Branch Y disbursed 60 more loans than branch Z. Y disbursed 175 home loans, and Z's vehicle loans were 30 fewer than Z's home loans.",
+          "prompt": "How many vehicle loans did branch Y disburse?",
+          "options": [
+            "170",
+            "140",
+            "125",
+            "95",
+            "155"
+          ],
+          "answer": "E",
+          "explanation": "Vehicle loans of Y = 330 − 175 = 155",
+          "steps": [
+            "Y + Z = 600 and Y = Z + 60 → Z = 270, Y = 330",
+            "Vehicle loans of Y = 330 − 175 = 155"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-da-17",
+          "topic": "caselet-di",
+          "passage": "Three branches X, Y and Z of a bank disbursed 900 loans last year, each either a home loan or a vehicle loan. Branch X disbursed one-third of all the loans, and 40% of X's loans were home loans. Branch Y disbursed 60 more loans than branch Z. Y disbursed 175 home loans, and Z's vehicle loans were 30 fewer than Z's home loans.",
+          "prompt": "What is the total number of home loans disbursed by the three branches?",
+          "options": [
+            "445",
+            "485",
+            "425",
+            "465",
+            "405"
+          ],
+          "answer": "A",
+          "explanation": "Total = 120 + 175 + 150 = 445",
+          "steps": [
+            "X: 40% of 300 = 120",
+            "Z: h + (h − 30) = 270 → h = 150",
+            "Total = 120 + 175 + 150 = 445"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-da-18",
+          "topic": "caselet-di",
+          "passage": "Three branches X, Y and Z of a bank disbursed 900 loans last year, each either a home loan or a vehicle loan. Branch X disbursed one-third of all the loans, and 40% of X's loans were home loans. Branch Y disbursed 60 more loans than branch Z. Y disbursed 175 home loans, and Z's vehicle loans were 30 fewer than Z's home loans.",
+          "prompt": "Vehicle loans of branch X are approximately what percent of all vehicle loans?",
+          "options": [
+            "36%",
+            "40%",
+            "52%",
+            "48%",
+            "44%"
+          ],
+          "answer": "B",
+          "explanation": "180 ÷ 455 × 100 = 39.56% ≈ 40%",
+          "steps": [
+            "Vehicle: X 180, Y 155, Z 120 → 455",
+            "180 ÷ 455 × 100 = 39.56% ≈ 40%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-da-19",
+          "topic": "caselet-di",
+          "passage": "Three branches X, Y and Z of a bank disbursed 900 loans last year, each either a home loan or a vehicle loan. Branch X disbursed one-third of all the loans, and 40% of X's loans were home loans. Branch Y disbursed 60 more loans than branch Z. Y disbursed 175 home loans, and Z's vehicle loans were 30 fewer than Z's home loans.",
+          "prompt": "What is the ratio of home loans of Z to the vehicle loans of Y and Z together?",
+          "options": [
+            "6 : 13",
+            "5 : 9",
+            "6 : 11",
+            "3 : 5",
+            "11 : 6"
+          ],
+          "answer": "C",
+          "explanation": "150 : 275 = 6 : 11",
+          "steps": [
+            "Home loans of Z = 150",
+            "Vehicle loans Y + Z = 155 + 120 = 275",
+            "150 : 275 = 6 : 11"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-da-20",
+          "topic": "caselet-di",
+          "passage": "Three branches X, Y and Z of a bank disbursed 900 loans last year, each either a home loan or a vehicle loan. Branch X disbursed one-third of all the loans, and 40% of X's loans were home loans. Branch Y disbursed 60 more loans than branch Z. Y disbursed 175 home loans, and Z's vehicle loans were 30 fewer than Z's home loans.",
+          "prompt": "The average home loan was ₹24 lakh and the average vehicle loan ₹6 lakh. What total amount (in ₹ crore) did branch Z disburse?",
+          "options": [
+            "₹39.6 crore",
+            "₹32.4 crore",
+            "₹36 crore",
+            "₹43.2 crore",
+            "₹46.8 crore"
+          ],
+          "answer": "D",
+          "explanation": "150 × 24 + 120 × 6 = 4,320 lakh = ₹43.2 crore.",
+          "steps": [
+            "Home: 150 × 24 = 3,600 lakh",
+            "Vehicle: 120 × 6 = 720 lakh",
+            "Total = 4,320 lakh = ₹43.2 crore"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-da-21",
+          "topic": "missing-di",
+          "passage": "The table gives details of five trains. Some values are missing ('?'). Every train crosses a pole and a 300 m long platform at its own constant speed.",
+          "prompt": "How many seconds does train T1 take to cross a pole?",
+          "options": [
+            "10 s",
+            "8 s",
+            "14 s",
+            "18 s",
+            "12 s"
+          ],
+          "answer": "E",
+          "explanation": "240 ÷ 20 = 12 s",
+          "steps": [
+            "72 km/h = 20 m/s",
+            "240 ÷ 20 = 12 s"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "grid",
+            "title": "Five trains",
+            "headers": [
+              "Train",
+              "Length (m)",
+              "Speed (km/h)",
+              "Time to cross a pole (s)",
+              "Time to cross a 300 m platform (s)"
+            ],
+            "rows": [
+              [
+                "T1",
+                "240",
+                "72",
+                "?",
+                "?"
+              ],
+              [
+                "T2",
+                "?",
+                "54",
+                "16",
+                "?"
+              ],
+              [
+                "T3",
+                "180",
+                "?",
+                "9",
+                "?"
+              ],
+              [
+                "T4",
+                "360",
+                "?",
+                "?",
+                "33"
+              ],
+              [
+                "T5",
+                "?",
+                "90",
+                "?",
+                "20"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m1-da-22",
+          "topic": "missing-di",
+          "passage": "The table gives details of five trains. Some values are missing ('?'). Every train crosses a pole and a 300 m long platform at its own constant speed.",
+          "prompt": "What is the length of train T2?",
+          "options": [
+            "150 m",
+            "240 m",
+            "270 m",
+            "300 m",
+            "210 m"
+          ],
+          "answer": "B",
+          "explanation": "Length = 15 × 16 = 240 m",
+          "steps": [
+            "54 km/h = 15 m/s",
+            "Length = 15 × 16 = 240 m"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "grid",
+            "title": "Five trains",
+            "headers": [
+              "Train",
+              "Length (m)",
+              "Speed (km/h)",
+              "Time to cross a pole (s)",
+              "Time to cross a 300 m platform (s)"
+            ],
+            "rows": [
+              [
+                "T1",
+                "240",
+                "72",
+                "?",
+                "?"
+              ],
+              [
+                "T2",
+                "?",
+                "54",
+                "16",
+                "?"
+              ],
+              [
+                "T3",
+                "180",
+                "?",
+                "9",
+                "?"
+              ],
+              [
+                "T4",
+                "360",
+                "?",
+                "?",
+                "33"
+              ],
+              [
+                "T5",
+                "?",
+                "90",
+                "?",
+                "20"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m1-da-23",
+          "topic": "missing-di",
+          "passage": "The table gives details of five trains. Some values are missing ('?'). Every train crosses a pole and a 300 m long platform at its own constant speed.",
+          "prompt": "What is the speed of train T4 in km/h?",
+          "options": [
+            "72 km/h",
+            "96 km/h",
+            "90 km/h",
+            "78 km/h",
+            "66 km/h"
+          ],
+          "answer": "A",
+          "explanation": "= 72 km/h",
+          "steps": [
+            "Distance for the platform = 360 + 300 = 660 m",
+            "Speed = 660 ÷ 33 = 20 m/s",
+            "= 72 km/h"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "grid",
+            "title": "Five trains",
+            "headers": [
+              "Train",
+              "Length (m)",
+              "Speed (km/h)",
+              "Time to cross a pole (s)",
+              "Time to cross a 300 m platform (s)"
+            ],
+            "rows": [
+              [
+                "T1",
+                "240",
+                "72",
+                "?",
+                "?"
+              ],
+              [
+                "T2",
+                "?",
+                "54",
+                "16",
+                "?"
+              ],
+              [
+                "T3",
+                "180",
+                "?",
+                "9",
+                "?"
+              ],
+              [
+                "T4",
+                "360",
+                "?",
+                "?",
+                "33"
+              ],
+              [
+                "T5",
+                "?",
+                "90",
+                "?",
+                "20"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m1-da-24",
+          "topic": "missing-di",
+          "passage": "The table gives details of five trains. Some values are missing ('?'). Every train crosses a pole and a 300 m long platform at its own constant speed.",
+          "prompt": "What is the length of train T5?",
+          "options": [
+            "100 m",
+            "150 m",
+            "175 m",
+            "200 m",
+            "225 m"
+          ],
+          "answer": "D",
+          "explanation": "Length = 500 − 300 = 200 m",
+          "steps": [
+            "90 km/h = 25 m/s",
+            "Platform crossing distance = 25 × 20 = 500 m",
+            "Length = 500 − 300 = 200 m"
+          ],
+          "difficulty": "hard",
+          "figure": {
+            "type": "grid",
+            "title": "Five trains",
+            "headers": [
+              "Train",
+              "Length (m)",
+              "Speed (km/h)",
+              "Time to cross a pole (s)",
+              "Time to cross a 300 m platform (s)"
+            ],
+            "rows": [
+              [
+                "T1",
+                "240",
+                "72",
+                "?",
+                "?"
+              ],
+              [
+                "T2",
+                "?",
+                "54",
+                "16",
+                "?"
+              ],
+              [
+                "T3",
+                "180",
+                "?",
+                "9",
+                "?"
+              ],
+              [
+                "T4",
+                "360",
+                "?",
+                "?",
+                "33"
+              ],
+              [
+                "T5",
+                "?",
+                "90",
+                "?",
+                "20"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m1-da-25",
+          "topic": "missing-di",
+          "passage": "The table gives details of five trains. Some values are missing ('?'). Every train crosses a pole and a 300 m long platform at its own constant speed.",
+          "prompt": "Trains T3 and T5 run in the same direction on parallel tracks. How many seconds will T5 take to cross T3 completely?",
+          "options": [
+            "60 s",
+            "84 s",
+            "76 s",
+            "92 s",
+            "68 s"
+          ],
+          "answer": "C",
+          "explanation": "Time = 380 ÷ 5 = 76 s",
+          "steps": [
+            "T3 speed = 180 ÷ 9 = 20 m/s; T5 = 25 m/s, length 200 m",
+            "Relative speed = 5 m/s; distance = 180 + 200 = 380 m",
+            "Time = 380 ÷ 5 = 76 s"
+          ],
+          "difficulty": "hard",
+          "figure": {
+            "type": "grid",
+            "title": "Five trains",
+            "headers": [
+              "Train",
+              "Length (m)",
+              "Speed (km/h)",
+              "Time to cross a pole (s)",
+              "Time to cross a 300 m platform (s)"
+            ],
+            "rows": [
+              [
+                "T1",
+                "240",
+                "72",
+                "?",
+                "?"
+              ],
+              [
+                "T2",
+                "?",
+                "54",
+                "16",
+                "?"
+              ],
+              [
+                "T3",
+                "180",
+                "?",
+                "9",
+                "?"
+              ],
+              [
+                "T4",
+                "360",
+                "?",
+                "?",
+                "33"
+              ],
+              [
+                "T5",
+                "?",
+                "90",
+                "?",
+                "20"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m1-da-26",
+          "topic": "quantity-comparison",
+          "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: 25% of 480\nQuantity II: 40% of 320",
+          "options": [
+            "Quantity I > Quantity II",
+            "Quantity I < Quantity II",
+            "Quantity I ≥ Quantity II",
+            "Quantity I ≤ Quantity II",
+            "Quantity I = Quantity II or relation cannot be established"
+          ],
+          "answer": "B",
+          "explanation": "120 < 128.",
+          "steps": [
+            "25% of 480 = 120",
+            "40% of 320 = 128",
+            "120 < 128"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-da-27",
+          "topic": "quantity-comparison",
+          "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: Time (hours) to cover 225 km at 45 km/h\nQuantity II: Time (hours) to cover 180 km at 40 km/h",
+          "options": [
+            "Quantity I > Quantity II",
+            "Quantity I < Quantity II",
+            "Quantity I ≥ Quantity II",
+            "Quantity I ≤ Quantity II",
+            "Quantity I = Quantity II or relation cannot be established"
+          ],
+          "answer": "A",
+          "explanation": "5 h > 4.5 h.",
+          "steps": [
+            "225 ÷ 45 = 5",
+            "180 ÷ 40 = 4.5",
+            "5 > 4.5"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-da-28",
+          "topic": "quantity-comparison",
+          "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: Compound interest (in ₹) on ₹8,000 at 5% p.a. for 2 years, compounded yearly\nQuantity II: Simple interest (in ₹) on ₹8,200 at 5% p.a. for 2 years",
+          "options": [
+            "Quantity I > Quantity II",
+            "Quantity I < Quantity II",
+            "Quantity I ≥ Quantity II",
+            "Quantity I ≤ Quantity II",
+            "Quantity I = Quantity II or relation cannot be established"
+          ],
+          "answer": "E",
+          "explanation": "Both are ₹820.",
+          "steps": [
+            "CI = 8,000 × 10.25% = 820",
+            "SI = 8,200 × 10% = 820",
+            "Equal"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-da-29",
+          "topic": "quantity-comparison",
+          "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: Time (in seconds) for a 200 m train at 60 km/h and a 250 m train at 48 km/h on parallel tracks to cross each other (direction not stated)\nQuantity II: 15 seconds",
+          "options": [
+            "Quantity I > Quantity II",
+            "Quantity I < Quantity II",
+            "Quantity I ≥ Quantity II",
+            "Quantity I ≤ Quantity II",
+            "Quantity I = Quantity II or relation cannot be established"
+          ],
+          "answer": "C",
+          "explanation": "Opposite directions: 15 s; same direction: 135 s. Both ≥ 15.",
+          "steps": [
+            "Opposite: 108 km/h = 30 m/s → 450 ÷ 30 = 15 s",
+            "Same: 12 km/h = 10/3 m/s → 450 ÷ 10/3 = 135 s",
+            "Quantity I ≥ 15"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-da-30",
+          "topic": "quantity-comparison",
+          "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: Days to finish a work if A (12 days alone) and B (16 days alone) work on alternate days — either may start\nQuantity II: 13¾ days",
+          "options": [
+            "Quantity I > Quantity II",
+            "Quantity I < Quantity II",
+            "Quantity I ≥ Quantity II",
+            "Quantity I ≤ Quantity II",
+            "Quantity I = Quantity II or relation cannot be established"
+          ],
+          "answer": "D",
+          "explanation": "A first: 13⅔ days; B first: 13¾ days. Both ≤ 13¾.",
+          "steps": [
+            "Work = 48 units; A = 4/day, B = 3/day; every 2 days = 7 units",
+            "After 12 days 42 units; 6 left",
+            "A starts: day 13 A does 4, B does 2 in ⅔ day → 13⅔",
+            "B starts: day 13 B does 3, A does 3 in ¾ day → 13¾"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-da-31",
+          "topic": "data-sufficiency-quant",
+          "prompt": "Decide whether the data in the statements are sufficient to answer the question.\n\nWhat is the length of the train?\nI. The train crosses a 150 m long platform in 15 seconds.\nII. The train crosses a pole in 9 seconds.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "E",
+          "explanation": "Together: 150 m extra takes 6 s → 25 m/s; length = 25 × 9 = 225 m.",
+          "steps": [
+            "I: L + 150 = 15v — two unknowns ✘",
+            "II: L = 9v ✘",
+            "Together: 6v = 150 → v = 25, L = 225 m ✔"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-da-32",
+          "topic": "data-sufficiency-quant",
+          "prompt": "Decide whether the data in the statements are sufficient to answer the question.\n\nWhat is the selling price of the article?\nI. Its cost price is ₹800 and it is sold at a profit of 25%.\nII. Its marked price is ₹1,200.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "A",
+          "explanation": "I gives SP = 800 × 1.25 = ₹1,000. II does not give the discount.",
+          "steps": [
+            "I: SP = 1,000 ✔",
+            "II: discount unknown ✘",
+            "I alone"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-da-33",
+          "topic": "data-sufficiency-quant",
+          "prompt": "Decide whether the data in the statements are sufficient to answer the question.\n\nIn how many days can A alone finish a work?\nI. A and B together finish it in 6 days, and B alone takes 10 days.\nII. A finishes 40% of the work in 6 days.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "C",
+          "explanation": "I: 1/6 − 1/10 = 1/15 → 15 days. II: 6 ÷ 0.4 = 15 days.",
+          "steps": [
+            "I: A's rate = 1/6 − 1/10 = 1/15 ✔",
+            "II: 40% in 6 days → 100% in 15 days ✔",
+            "Either alone"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-da-34",
+          "topic": "arithmetic-word-problems",
+          "prompt": "A, B and C invest ₹20,000, ₹30,000 and ₹50,000 in a business for the same period. Out of a profit of ₹18,000, what is C's share?",
+          "options": [
+            "₹9,900",
+            "₹8,100",
+            "₹11,700",
+            "₹9,000",
+            "₹10,800"
+          ],
+          "answer": "D",
+          "explanation": "C = 5/10 × 18,000 = ₹9,000",
+          "steps": [
+            "Ratio = 2 : 3 : 5",
+            "C = 5/10 × 18,000 = ₹9,000"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-da-35",
+          "topic": "arithmetic-word-problems",
+          "prompt": "What amount will ₹15,000 become in 2 years at 10% p.a. compound interest, compounded yearly?",
+          "options": [
+            "₹17,250",
+            "₹17,550",
+            "₹18,450",
+            "₹17,850",
+            "₹18,150"
+          ],
+          "answer": "E",
+          "explanation": "= ₹18,150",
+          "steps": [
+            "15,000 × 1.1 × 1.1",
+            "= ₹18,150"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m1-da-36",
+          "topic": "arithmetic-word-problems",
+          "prompt": "A boat goes 48 km downstream in 4 hours and 30 km upstream in 5 hours. What is the speed of the boat in still water?",
+          "options": [
+            "13.5 km/h",
+            "9 km/h",
+            "7.5 km/h",
+            "6 km/h",
+            "10.5 km/h"
+          ],
+          "answer": "B",
+          "explanation": "Boat = (12 + 6) ÷ 2 = 9 km/h",
+          "steps": [
+            "Downstream = 12 km/h, upstream = 6 km/h",
+            "Boat = (12 + 6) ÷ 2 = 9 km/h"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-da-37",
+          "topic": "arithmetic-word-problems",
+          "prompt": "A, B and C can do a work alone in 12, 15 and 20 days. Working together they finish it and receive ₹14,400. What is B's share?",
+          "options": [
+            "₹4,800",
+            "₹5,400",
+            "₹4,200",
+            "₹6,000",
+            "₹3,000"
+          ],
+          "answer": "A",
+          "explanation": "B's share = 4/12 × 14,400 = ₹4,800",
+          "steps": [
+            "Work = 60 units; rates 5, 4, 3",
+            "B's share = 4/12 × 14,400 = ₹4,800"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-da-38",
+          "topic": "arithmetic-word-problems",
+          "prompt": "A cask holds 120 litres of wine. 24 litres are drawn out and replaced with water, and this is done 3 times in all. How much wine is left?",
+          "options": [
+            "56.64 litres",
+            "80.64 litres",
+            "61.44 litres",
+            "75.84 litres",
+            "66.24 litres"
+          ],
+          "answer": "C",
+          "explanation": "= 61.44 litres",
+          "steps": [
+            "Each time wine × (1 − 24/120) = × 4/5",
+            "120 × (4/5)³ = 120 × 64/125",
+            "= 61.44 litres"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m1-da-39",
+          "topic": "arithmetic-word-problems",
+          "prompt": "The cost price of an article is ₹5,000. After giving successive discounts of 20% and 25% on the marked price, a shopkeeper still gains 8%. What is the marked price?",
+          "options": [
+            "₹9,000",
+            "₹8,500",
+            "₹9,500",
+            "₹7,000",
+            "₹8,000"
+          ],
+          "answer": "A",
+          "explanation": "MP = ₹9,000",
+          "steps": [
+            "SP = 5,000 × 1.08 = ₹5,400",
+            "MP × 0.8 × 0.75 = 5,400 → MP × 0.6 = 5,400",
+            "MP = ₹9,000"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m1-da-40",
+          "topic": "arithmetic-word-problems",
+          "prompt": "Stations A and B are 435 km apart. A train leaves A for B at 60 km/h. One hour later another train leaves B for A at 90 km/h. How far from A do they meet?",
+          "options": [
+            "180 km",
+            "225 km",
+            "210 km",
+            "195 km",
+            "240 km"
+          ],
+          "answer": "C",
+          "explanation": "Distance from A = 60 × 3.5 = 210 km",
+          "steps": [
+            "In the first hour train 1 covers 60 km; gap = 375 km",
+            "Closing speed = 150 km/h → 2.5 h more",
+            "Distance from A = 60 × 3.5 = 210 km"
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "mains-m2-da-01",
+          "topic": "table-di",
+          "passage": "The table shows the production (in thousand tonnes) of four crops in five states J, K, L, M and N in a year.",
+          "prompt": "What is the total production (in thousand tonnes) of all four crops in state L?",
+          "options": [
+            "300",
+            "260",
+            "240",
+            "320",
+            "280"
+          ],
+          "answer": "B",
+          "explanation": "= 260",
+          "steps": [
+            "90 + 110 + 35 + 25",
+            "= 260"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "grid",
+            "title": "Crop production ('000 tonnes)",
+            "headers": [
+              "State",
+              "Rice",
+              "Wheat",
+              "Maize",
+              "Pulses"
+            ],
+            "rows": [
+              [
+                "J",
+                "120",
+                "80",
+                "45",
+                "30"
+              ],
+              [
+                "K",
+                "150",
+                "60",
+                "50",
+                "40"
+              ],
+              [
+                "L",
+                "90",
+                "110",
+                "35",
+                "25"
+              ],
+              [
+                "M",
+                "135",
+                "95",
+                "60",
+                "35"
+              ],
+              [
+                "N",
+                "105",
+                "125",
+                "40",
+                "50"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m2-da-02",
+          "topic": "table-di",
+          "passage": "The table shows the production (in thousand tonnes) of four crops in five states J, K, L, M and N in a year.",
+          "prompt": "What is the average wheat production (in thousand tonnes) of the five states?",
+          "options": [
+            "76",
+            "100",
+            "82",
+            "94",
+            "88"
+          ],
+          "answer": "D",
+          "explanation": "470 ÷ 5 = 94",
+          "steps": [
+            "Wheat total = 80 + 60 + 110 + 95 + 125 = 470",
+            "470 ÷ 5 = 94"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "grid",
+            "title": "Crop production ('000 tonnes)",
+            "headers": [
+              "State",
+              "Rice",
+              "Wheat",
+              "Maize",
+              "Pulses"
+            ],
+            "rows": [
+              [
+                "J",
+                "120",
+                "80",
+                "45",
+                "30"
+              ],
+              [
+                "K",
+                "150",
+                "60",
+                "50",
+                "40"
+              ],
+              [
+                "L",
+                "90",
+                "110",
+                "35",
+                "25"
+              ],
+              [
+                "M",
+                "135",
+                "95",
+                "60",
+                "35"
+              ],
+              [
+                "N",
+                "105",
+                "125",
+                "40",
+                "50"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m2-da-03",
+          "topic": "table-di",
+          "passage": "The table shows the production (in thousand tonnes) of four crops in five states J, K, L, M and N in a year.",
+          "prompt": "Rice production of state M is what percent of the total rice production of all five states?",
+          "options": [
+            "20%",
+            "25%",
+            "17.5%",
+            "30%",
+            "22.5%"
+          ],
+          "answer": "E",
+          "explanation": "135 ÷ 600 × 100 = 22.5%",
+          "steps": [
+            "Rice total = 600",
+            "135 ÷ 600 × 100 = 22.5%"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "grid",
+            "title": "Crop production ('000 tonnes)",
+            "headers": [
+              "State",
+              "Rice",
+              "Wheat",
+              "Maize",
+              "Pulses"
+            ],
+            "rows": [
+              [
+                "J",
+                "120",
+                "80",
+                "45",
+                "30"
+              ],
+              [
+                "K",
+                "150",
+                "60",
+                "50",
+                "40"
+              ],
+              [
+                "L",
+                "90",
+                "110",
+                "35",
+                "25"
+              ],
+              [
+                "M",
+                "135",
+                "95",
+                "60",
+                "35"
+              ],
+              [
+                "N",
+                "105",
+                "125",
+                "40",
+                "50"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m2-da-04",
+          "topic": "table-di",
+          "passage": "The table shows the production (in thousand tonnes) of four crops in five states J, K, L, M and N in a year.",
+          "prompt": "What is the ratio of the total maize production to the total pulses production of the five states?",
+          "options": [
+            "23 : 18",
+            "23 : 16",
+            "5 : 4",
+            "21 : 18",
+            "18 : 23"
+          ],
+          "answer": "A",
+          "explanation": "230 : 180 = 23 : 18",
+          "steps": [
+            "Maize = 45 + 50 + 35 + 60 + 40 = 230",
+            "Pulses = 30 + 40 + 25 + 35 + 50 = 180",
+            "230 : 180 = 23 : 18"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "grid",
+            "title": "Crop production ('000 tonnes)",
+            "headers": [
+              "State",
+              "Rice",
+              "Wheat",
+              "Maize",
+              "Pulses"
+            ],
+            "rows": [
+              [
+                "J",
+                "120",
+                "80",
+                "45",
+                "30"
+              ],
+              [
+                "K",
+                "150",
+                "60",
+                "50",
+                "40"
+              ],
+              [
+                "L",
+                "90",
+                "110",
+                "35",
+                "25"
+              ],
+              [
+                "M",
+                "135",
+                "95",
+                "60",
+                "35"
+              ],
+              [
+                "N",
+                "105",
+                "125",
+                "40",
+                "50"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m2-da-05",
+          "topic": "table-di",
+          "passage": "The table shows the production (in thousand tonnes) of four crops in five states J, K, L, M and N in a year.",
+          "prompt": "Next year rice production in state K rises by 20% and wheat production in K falls by 25%; maize and pulses stay the same. What will K's total production of the four crops be (in thousand tonnes)?",
+          "options": [
+            "330",
+            "300",
+            "315",
+            "270",
+            "345"
+          ],
+          "answer": "C",
+          "explanation": "Total = 180 + 45 + 50 + 40 = 315",
+          "steps": [
+            "Rice: 150 × 1.2 = 180",
+            "Wheat: 60 × 0.75 = 45",
+            "Total = 180 + 45 + 50 + 40 = 315"
+          ],
+          "difficulty": "hard",
+          "figure": {
+            "type": "grid",
+            "title": "Crop production ('000 tonnes)",
+            "headers": [
+              "State",
+              "Rice",
+              "Wheat",
+              "Maize",
+              "Pulses"
+            ],
+            "rows": [
+              [
+                "J",
+                "120",
+                "80",
+                "45",
+                "30"
+              ],
+              [
+                "K",
+                "150",
+                "60",
+                "50",
+                "40"
+              ],
+              [
+                "L",
+                "90",
+                "110",
+                "35",
+                "25"
+              ],
+              [
+                "M",
+                "135",
+                "95",
+                "60",
+                "35"
+              ],
+              [
+                "N",
+                "105",
+                "125",
+                "40",
+                "50"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m2-da-06",
+          "topic": "bar-line-di",
+          "passage": "The bar graph shows the revenue and expenditure (in ₹ lakh) of a company from 2021 to 2025. Profit = Revenue − Expenditure, and Profit % = Profit ÷ Expenditure × 100.",
+          "prompt": "What was the company's profit (in ₹ lakh) in 2024?",
+          "options": [
+            "110",
+            "70",
+            "90",
+            "80",
+            "120"
+          ],
+          "answer": "D",
+          "explanation": "= ₹80 lakh",
+          "steps": [
+            "360 − 280",
+            "= ₹80 lakh"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "bar",
+            "title": "Revenue and expenditure of a company (₹ lakh)",
+            "categories": [
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  250,
+                  300,
+                  280,
+                  360,
+                  400
+                ]
+              },
+              {
+                "name": "Expenditure",
+                "values": [
+                  200,
+                  225,
+                  245,
+                  280,
+                  320
+                ]
+              }
+            ],
+            "unit": "₹ lakh"
+          }
+        },
+        {
+          "id": "mains-m2-da-07",
+          "topic": "bar-line-di",
+          "passage": "The bar graph shows the revenue and expenditure (in ₹ lakh) of a company from 2021 to 2025. Profit = Revenue − Expenditure, and Profit % = Profit ÷ Expenditure × 100.",
+          "prompt": "By what percent did revenue increase from 2021 to 2025?",
+          "options": [
+            "60%",
+            "40%",
+            "20%",
+            "70%",
+            "50%"
+          ],
+          "answer": "A",
+          "explanation": "150 ÷ 250 × 100 = 60%",
+          "steps": [
+            "250 → 400, increase 150",
+            "150 ÷ 250 × 100 = 60%"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "bar",
+            "title": "Revenue and expenditure of a company (₹ lakh)",
+            "categories": [
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  250,
+                  300,
+                  280,
+                  360,
+                  400
+                ]
+              },
+              {
+                "name": "Expenditure",
+                "values": [
+                  200,
+                  225,
+                  245,
+                  280,
+                  320
+                ]
+              }
+            ],
+            "unit": "₹ lakh"
+          }
+        },
+        {
+          "id": "mains-m2-da-08",
+          "topic": "bar-line-di",
+          "passage": "The bar graph shows the revenue and expenditure (in ₹ lakh) of a company from 2021 to 2025. Profit = Revenue − Expenditure, and Profit % = Profit ÷ Expenditure × 100.",
+          "prompt": "What was the profit percentage in 2022 (approximately)?",
+          "options": [
+            "25%",
+            "41%",
+            "33%",
+            "37%",
+            "29%"
+          ],
+          "answer": "C",
+          "explanation": "75 ÷ 225 × 100 = 33.33% ≈ 33%",
+          "steps": [
+            "Profit = 300 − 225 = 75",
+            "75 ÷ 225 × 100 = 33.33% ≈ 33%"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "bar",
+            "title": "Revenue and expenditure of a company (₹ lakh)",
+            "categories": [
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  250,
+                  300,
+                  280,
+                  360,
+                  400
+                ]
+              },
+              {
+                "name": "Expenditure",
+                "values": [
+                  200,
+                  225,
+                  245,
+                  280,
+                  320
+                ]
+              }
+            ],
+            "unit": "₹ lakh"
+          }
+        },
+        {
+          "id": "mains-m2-da-09",
+          "topic": "bar-line-di",
+          "passage": "The bar graph shows the revenue and expenditure (in ₹ lakh) of a company from 2021 to 2025. Profit = Revenue − Expenditure, and Profit % = Profit ÷ Expenditure × 100.",
+          "prompt": "In which year was the profit percentage the highest?",
+          "options": [
+            "2023",
+            "2022",
+            "2024",
+            "2025",
+            "2021"
+          ],
+          "answer": "B",
+          "explanation": "Profit %: 25, 33.3, 14.3, 28.6, 25 → highest in 2022.",
+          "steps": [
+            "2021: 50/200 = 25%; 2022: 75/225 = 33.3%",
+            "2023: 35/245 = 14.3%; 2024: 80/280 = 28.6%",
+            "2025: 80/320 = 25% → 2022"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "bar",
+            "title": "Revenue and expenditure of a company (₹ lakh)",
+            "categories": [
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  250,
+                  300,
+                  280,
+                  360,
+                  400
+                ]
+              },
+              {
+                "name": "Expenditure",
+                "values": [
+                  200,
+                  225,
+                  245,
+                  280,
+                  320
+                ]
+              }
+            ],
+            "unit": "₹ lakh"
+          }
+        },
+        {
+          "id": "mains-m2-da-10",
+          "topic": "bar-line-di",
+          "passage": "The bar graph shows the revenue and expenditure (in ₹ lakh) of a company from 2021 to 2025. Profit = Revenue − Expenditure, and Profit % = Profit ÷ Expenditure × 100.",
+          "prompt": "The total profit over 2021–2025 is approximately what percent of the total expenditure over the same period?",
+          "options": [
+            "31%",
+            "22%",
+            "34%",
+            "28%",
+            "25%"
+          ],
+          "answer": "E",
+          "explanation": "320 ÷ 1,270 × 100 = 25.20% ≈ 25%",
+          "steps": [
+            "Total profit = 50 + 75 + 35 + 80 + 80 = 320",
+            "Total expenditure = 200 + 225 + 245 + 280 + 320 = 1,270",
+            "320 ÷ 1,270 × 100 = 25.20% ≈ 25%"
+          ],
+          "difficulty": "hard",
+          "figure": {
+            "type": "bar",
+            "title": "Revenue and expenditure of a company (₹ lakh)",
+            "categories": [
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  250,
+                  300,
+                  280,
+                  360,
+                  400
+                ]
+              },
+              {
+                "name": "Expenditure",
+                "values": [
+                  200,
+                  225,
+                  245,
+                  280,
+                  320
+                ]
+              }
+            ],
+            "unit": "₹ lakh"
+          }
+        },
+        {
+          "id": "mains-m2-da-11",
+          "topic": "pie-di",
+          "passage": "The pie chart shows the distribution (in degrees) of a company's total CSR spending of ₹7.2 crore (₹720 lakh) in a year.",
+          "prompt": "How much (in ₹ lakh) was spent on Health?",
+          "options": [
+            "₹144 lakh",
+            "₹126 lakh",
+            "₹108 lakh",
+            "₹162 lakh",
+            "₹90 lakh"
+          ],
+          "answer": "A",
+          "explanation": "72° × ₹2 lakh per degree = ₹144 lakh.",
+          "steps": [
+            "1° = 720 ÷ 360 = ₹2 lakh",
+            "72 × 2 = ₹144 lakh"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "pie",
+            "title": "CSR spending by head (degrees)",
+            "slices": [
+              {
+                "label": "Education",
+                "value": 90
+              },
+              {
+                "label": "Health",
+                "value": 72
+              },
+              {
+                "label": "Environment",
+                "value": 54
+              },
+              {
+                "label": "Rural development",
+                "value": 63
+              },
+              {
+                "label": "Sports",
+                "value": 36
+              },
+              {
+                "label": "Others",
+                "value": 45
+              }
+            ],
+            "unit": "°"
+          }
+        },
+        {
+          "id": "mains-m2-da-12",
+          "topic": "pie-di",
+          "passage": "The pie chart shows the distribution (in degrees) of a company's total CSR spending of ₹7.2 crore (₹720 lakh) in a year.",
+          "prompt": "What percent of the total CSR spending went to Education?",
+          "options": [
+            "15%",
+            "20%",
+            "25%",
+            "40%",
+            "30%"
+          ],
+          "answer": "C",
+          "explanation": "= 25%",
+          "steps": [
+            "90 ÷ 3.6",
+            "= 25%"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "pie",
+            "title": "CSR spending by head (degrees)",
+            "slices": [
+              {
+                "label": "Education",
+                "value": 90
+              },
+              {
+                "label": "Health",
+                "value": 72
+              },
+              {
+                "label": "Environment",
+                "value": 54
+              },
+              {
+                "label": "Rural development",
+                "value": 63
+              },
+              {
+                "label": "Sports",
+                "value": 36
+              },
+              {
+                "label": "Others",
+                "value": 45
+              }
+            ],
+            "unit": "°"
+          }
+        },
+        {
+          "id": "mains-m2-da-13",
+          "topic": "pie-di",
+          "passage": "The pie chart shows the distribution (in degrees) of a company's total CSR spending of ₹7.2 crore (₹720 lakh) in a year.",
+          "prompt": "Spending on Rural development is what percent more than spending on Sports?",
+          "options": [
+            "100%",
+            "87.5%",
+            "37.5%",
+            "75%",
+            "62.5%"
+          ],
+          "answer": "D",
+          "explanation": "(63 − 36) ÷ 36 × 100 = 75%",
+          "steps": [
+            "Compare angles 63° and 36°",
+            "(63 − 36) ÷ 36 × 100 = 75%"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "pie",
+            "title": "CSR spending by head (degrees)",
+            "slices": [
+              {
+                "label": "Education",
+                "value": 90
+              },
+              {
+                "label": "Health",
+                "value": 72
+              },
+              {
+                "label": "Environment",
+                "value": 54
+              },
+              {
+                "label": "Rural development",
+                "value": 63
+              },
+              {
+                "label": "Sports",
+                "value": 36
+              },
+              {
+                "label": "Others",
+                "value": 45
+              }
+            ],
+            "unit": "°"
+          }
+        },
+        {
+          "id": "mains-m2-da-14",
+          "topic": "pie-di",
+          "passage": "The pie chart shows the distribution (in degrees) of a company's total CSR spending of ₹7.2 crore (₹720 lakh) in a year.",
+          "prompt": "What is the ratio of the spending on Environment and Sports together to the spending on Education and Others together?",
+          "options": [
+            "4 : 5",
+            "2 : 3",
+            "3 : 2",
+            "3 : 5",
+            "5 : 7"
+          ],
+          "answer": "B",
+          "explanation": "90 : 135 = 2 : 3",
+          "steps": [
+            "Environment + Sports = 54 + 36 = 90°",
+            "Education + Others = 90 + 45 = 135°",
+            "90 : 135 = 2 : 3"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "pie",
+            "title": "CSR spending by head (degrees)",
+            "slices": [
+              {
+                "label": "Education",
+                "value": 90
+              },
+              {
+                "label": "Health",
+                "value": 72
+              },
+              {
+                "label": "Environment",
+                "value": 54
+              },
+              {
+                "label": "Rural development",
+                "value": 63
+              },
+              {
+                "label": "Sports",
+                "value": 36
+              },
+              {
+                "label": "Others",
+                "value": 45
+              }
+            ],
+            "unit": "°"
+          }
+        },
+        {
+          "id": "mains-m2-da-15",
+          "topic": "pie-di",
+          "passage": "The pie chart shows the distribution (in degrees) of a company's total CSR spending of ₹7.2 crore (₹720 lakh) in a year.",
+          "prompt": "Next year the total CSR spending rises by 25% and Education's share becomes 30%. By how much (in ₹ lakh) does spending on Education increase?",
+          "options": [
+            "₹105 lakh",
+            "₹135 lakh",
+            "₹150 lakh",
+            "₹75 lakh",
+            "₹90 lakh"
+          ],
+          "answer": "E",
+          "explanation": "New Education = 30% of ₹900 lakh = ₹270 lakh; increase = ₹90 lakh.",
+          "steps": [
+            "New total = 720 × 1.25 = ₹900 lakh",
+            "Education = 30% of 900 = ₹270 lakh",
+            "Increase = 270 − 180 = ₹90 lakh"
+          ],
+          "difficulty": "hard",
+          "figure": {
+            "type": "pie",
+            "title": "CSR spending by head (degrees)",
+            "slices": [
+              {
+                "label": "Education",
+                "value": 90
+              },
+              {
+                "label": "Health",
+                "value": 72
+              },
+              {
+                "label": "Environment",
+                "value": 54
+              },
+              {
+                "label": "Rural development",
+                "value": 63
+              },
+              {
+                "label": "Sports",
+                "value": 36
+              },
+              {
+                "label": "Others",
+                "value": 45
+              }
+            ],
+            "unit": "°"
+          }
+        },
+        {
+          "id": "mains-m2-da-16",
+          "topic": "caselet-di",
+          "passage": "A coaching institute has 800 students in three batches — Morning, Afternoon and Evening. 35% of the students are in the Morning batch, where boys and girls are in the ratio 4 : 3. The Afternoon batch has 40 fewer students than the Evening batch. Girls make up 45% of the Afternoon batch, and in the Evening batch there are 60 more boys than girls.",
+          "prompt": "How many girls are there in the Evening batch?",
+          "options": [
+            "90",
+            "100",
+            "120",
+            "70",
+            "110"
+          ],
+          "answer": "E",
+          "explanation": "Girls = 110",
+          "steps": [
+            "Afternoon + Evening = 520, Evening − Afternoon = 40 → Evening 280",
+            "Boys + girls = 280, boys − girls = 60",
+            "Girls = 110"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-da-17",
+          "topic": "caselet-di",
+          "passage": "A coaching institute has 800 students in three batches — Morning, Afternoon and Evening. 35% of the students are in the Morning batch, where boys and girls are in the ratio 4 : 3. The Afternoon batch has 40 fewer students than the Evening batch. Girls make up 45% of the Afternoon batch, and in the Evening batch there are 60 more boys than girls.",
+          "prompt": "What is the total number of boys in the institute?",
+          "options": [
+            "462",
+            "450",
+            "486",
+            "438",
+            "474"
+          ],
+          "answer": "A",
+          "explanation": "Evening boys 170 → total = 462",
+          "steps": [
+            "Morning boys = 4/7 × 280 = 160",
+            "Afternoon (240): girls 108, boys 132",
+            "Evening boys 170 → total = 462"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-da-18",
+          "topic": "caselet-di",
+          "passage": "A coaching institute has 800 students in three batches — Morning, Afternoon and Evening. 35% of the students are in the Morning batch, where boys and girls are in the ratio 4 : 3. The Afternoon batch has 40 fewer students than the Evening batch. Girls make up 45% of the Afternoon batch, and in the Evening batch there are 60 more boys than girls.",
+          "prompt": "Girls in the Afternoon batch are approximately what percent of all the girls in the institute?",
+          "options": [
+            "36%",
+            "44%",
+            "32%",
+            "40%",
+            "28%"
+          ],
+          "answer": "C",
+          "explanation": "108 ÷ 338 × 100 = 31.95% ≈ 32%",
+          "steps": [
+            "Total girls = 120 + 108 + 110 = 338",
+            "108 ÷ 338 × 100 = 31.95% ≈ 32%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-da-19",
+          "topic": "caselet-di",
+          "passage": "A coaching institute has 800 students in three batches — Morning, Afternoon and Evening. 35% of the students are in the Morning batch, where boys and girls are in the ratio 4 : 3. The Afternoon batch has 40 fewer students than the Evening batch. Girls make up 45% of the Afternoon batch, and in the Evening batch there are 60 more boys than girls.",
+          "prompt": "What is the ratio of boys in the Morning batch to girls in the Afternoon and Evening batches together?",
+          "options": [
+            "109 : 80",
+            "80 : 109",
+            "80 : 107",
+            "8 : 11",
+            "40 : 57"
+          ],
+          "answer": "B",
+          "explanation": "160 : 218 = 80 : 109",
+          "steps": [
+            "Morning boys = 160",
+            "Girls in Afternoon + Evening = 108 + 110 = 218",
+            "160 : 218 = 80 : 109"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-da-20",
+          "topic": "caselet-di",
+          "passage": "A coaching institute has 800 students in three batches — Morning, Afternoon and Evening. 35% of the students are in the Morning batch, where boys and girls are in the ratio 4 : 3. The Afternoon batch has 40 fewer students than the Evening batch. Girls make up 45% of the Afternoon batch, and in the Evening batch there are 60 more boys than girls.",
+          "prompt": "The fee per student is ₹4,500 in the Morning batch, ₹4,000 in the Afternoon batch and ₹5,000 in the Evening batch. What is the total fee collected (in ₹)?",
+          "options": [
+            "₹32,60,000",
+            "₹33,80,000",
+            "₹37,40,000",
+            "₹36,20,000",
+            "₹35,00,000"
+          ],
+          "answer": "D",
+          "explanation": "Total = ₹36,20,000",
+          "steps": [
+            "Morning: 280 × 4,500 = 12,60,000",
+            "Afternoon: 240 × 4,000 = 9,60,000",
+            "Evening: 280 × 5,000 = 14,00,000",
+            "Total = ₹36,20,000"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-da-21",
+          "topic": "missing-di",
+          "passage": "The table shows milk–water mixtures in five vessels. Some values are missing ('?'). Milk % is the share of milk in the total mixture.",
+          "prompt": "How much water (in litres) is there in vessel V1?",
+          "options": [
+            "32 L",
+            "12 L",
+            "16 L",
+            "24 L",
+            "20 L"
+          ],
+          "answer": "E",
+          "explanation": "Water = 80 − 60 = 20 L",
+          "steps": [
+            "Milk = 75% of 80 = 60 L",
+            "Water = 80 − 60 = 20 L"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "grid",
+            "title": "Milk–water mixtures in five vessels",
+            "headers": [
+              "Vessel",
+              "Total mixture (L)",
+              "Milk %",
+              "Milk (L)",
+              "Water (L)"
+            ],
+            "rows": [
+              [
+                "V1",
+                "80",
+                "75%",
+                "?",
+                "?"
+              ],
+              [
+                "V2",
+                "?",
+                "60%",
+                "54",
+                "?"
+              ],
+              [
+                "V3",
+                "120",
+                "?",
+                "?",
+                "42"
+              ],
+              [
+                "V4",
+                "?",
+                "?",
+                "63",
+                "27"
+              ],
+              [
+                "V5",
+                "150",
+                "80%",
+                "?",
+                "?"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m2-da-22",
+          "topic": "missing-di",
+          "passage": "The table shows milk–water mixtures in five vessels. Some values are missing ('?'). Milk % is the share of milk in the total mixture.",
+          "prompt": "What is the total quantity of mixture in vessel V2?",
+          "options": [
+            "60 L",
+            "80 L",
+            "90 L",
+            "110 L",
+            "100 L"
+          ],
+          "answer": "C",
+          "explanation": "Total = 54 ÷ 0.6 = 90 L",
+          "steps": [
+            "60% of total = 54 L",
+            "Total = 54 ÷ 0.6 = 90 L"
+          ],
+          "difficulty": "easy",
+          "figure": {
+            "type": "grid",
+            "title": "Milk–water mixtures in five vessels",
+            "headers": [
+              "Vessel",
+              "Total mixture (L)",
+              "Milk %",
+              "Milk (L)",
+              "Water (L)"
+            ],
+            "rows": [
+              [
+                "V1",
+                "80",
+                "75%",
+                "?",
+                "?"
+              ],
+              [
+                "V2",
+                "?",
+                "60%",
+                "54",
+                "?"
+              ],
+              [
+                "V3",
+                "120",
+                "?",
+                "?",
+                "42"
+              ],
+              [
+                "V4",
+                "?",
+                "?",
+                "63",
+                "27"
+              ],
+              [
+                "V5",
+                "150",
+                "80%",
+                "?",
+                "?"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m2-da-23",
+          "topic": "missing-di",
+          "passage": "The table shows milk–water mixtures in five vessels. Some values are missing ('?'). Milk % is the share of milk in the total mixture.",
+          "prompt": "What is the milk percentage in vessel V3?",
+          "options": [
+            "60%",
+            "65%",
+            "70%",
+            "80%",
+            "85%"
+          ],
+          "answer": "B",
+          "explanation": "78 ÷ 120 × 100 = 65%",
+          "steps": [
+            "Milk = 120 − 42 = 78 L",
+            "78 ÷ 120 × 100 = 65%"
+          ],
+          "difficulty": "medium",
+          "figure": {
+            "type": "grid",
+            "title": "Milk–water mixtures in five vessels",
+            "headers": [
+              "Vessel",
+              "Total mixture (L)",
+              "Milk %",
+              "Milk (L)",
+              "Water (L)"
+            ],
+            "rows": [
+              [
+                "V1",
+                "80",
+                "75%",
+                "?",
+                "?"
+              ],
+              [
+                "V2",
+                "?",
+                "60%",
+                "54",
+                "?"
+              ],
+              [
+                "V3",
+                "120",
+                "?",
+                "?",
+                "42"
+              ],
+              [
+                "V4",
+                "?",
+                "?",
+                "63",
+                "27"
+              ],
+              [
+                "V5",
+                "150",
+                "80%",
+                "?",
+                "?"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m2-da-24",
+          "topic": "missing-di",
+          "passage": "The table shows milk–water mixtures in five vessels. Some values are missing ('?'). Milk % is the share of milk in the total mixture.",
+          "prompt": "If the mixtures of V1 and V4 are poured into one container, what is the milk percentage of the new mixture (approximately)?",
+          "options": [
+            "72%",
+            "69%",
+            "60%",
+            "75%",
+            "66%"
+          ],
+          "answer": "A",
+          "explanation": "123 ÷ 170 × 100 = 72.35% ≈ 72%",
+          "steps": [
+            "Milk = 60 + 63 = 123 L",
+            "Total = 80 + 90 = 170 L",
+            "123 ÷ 170 × 100 = 72.35% ≈ 72%"
+          ],
+          "difficulty": "hard",
+          "figure": {
+            "type": "grid",
+            "title": "Milk–water mixtures in five vessels",
+            "headers": [
+              "Vessel",
+              "Total mixture (L)",
+              "Milk %",
+              "Milk (L)",
+              "Water (L)"
+            ],
+            "rows": [
+              [
+                "V1",
+                "80",
+                "75%",
+                "?",
+                "?"
+              ],
+              [
+                "V2",
+                "?",
+                "60%",
+                "54",
+                "?"
+              ],
+              [
+                "V3",
+                "120",
+                "?",
+                "?",
+                "42"
+              ],
+              [
+                "V4",
+                "?",
+                "?",
+                "63",
+                "27"
+              ],
+              [
+                "V5",
+                "150",
+                "80%",
+                "?",
+                "?"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m2-da-25",
+          "topic": "missing-di",
+          "passage": "The table shows milk–water mixtures in five vessels. Some values are missing ('?'). Milk % is the share of milk in the total mixture.",
+          "prompt": "How many litres of water must be added to vessel V5 so that milk becomes 60% of the mixture?",
+          "options": [
+            "40 L",
+            "60 L",
+            "30 L",
+            "50 L",
+            "70 L"
+          ],
+          "answer": "D",
+          "explanation": "Water to add = 200 − 150 = 50 L",
+          "steps": [
+            "Milk in V5 = 80% of 150 = 120 L (stays the same)",
+            "New total = 120 ÷ 0.6 = 200 L",
+            "Water to add = 200 − 150 = 50 L"
+          ],
+          "difficulty": "hard",
+          "figure": {
+            "type": "grid",
+            "title": "Milk–water mixtures in five vessels",
+            "headers": [
+              "Vessel",
+              "Total mixture (L)",
+              "Milk %",
+              "Milk (L)",
+              "Water (L)"
+            ],
+            "rows": [
+              [
+                "V1",
+                "80",
+                "75%",
+                "?",
+                "?"
+              ],
+              [
+                "V2",
+                "?",
+                "60%",
+                "54",
+                "?"
+              ],
+              [
+                "V3",
+                "120",
+                "?",
+                "?",
+                "42"
+              ],
+              [
+                "V4",
+                "?",
+                "?",
+                "63",
+                "27"
+              ],
+              [
+                "V5",
+                "150",
+                "80%",
+                "?",
+                "?"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "mains-m2-da-26",
+          "topic": "quantity-comparison",
+          "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: Average of 24, 36, 42, 50 and 48\nQuantity II: 42",
+          "options": [
+            "Quantity I > Quantity II",
+            "Quantity I < Quantity II",
+            "Quantity I ≥ Quantity II",
+            "Quantity I ≤ Quantity II",
+            "Quantity I = Quantity II or relation cannot be established"
+          ],
+          "answer": "B",
+          "explanation": "Average = 200 ÷ 5 = 40 < 42.",
+          "steps": [
+            "Sum = 200",
+            "Average = 40",
+            "40 < 42"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-da-27",
+          "topic": "quantity-comparison",
+          "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: Selling price (in ₹) of an article marked ₹5,000 after successive discounts of 10% and 20%\nQuantity II: Selling price (in ₹) of the same article after a single discount of 30%",
+          "options": [
+            "Quantity I > Quantity II",
+            "Quantity I < Quantity II",
+            "Quantity I ≥ Quantity II",
+            "Quantity I ≤ Quantity II",
+            "Quantity I = Quantity II or relation cannot be established"
+          ],
+          "answer": "A",
+          "explanation": "₹3,600 > ₹3,500.",
+          "steps": [
+            "5,000 × 0.9 × 0.8 = 3,600",
+            "5,000 × 0.7 = 3,500",
+            "3,600 > 3,500"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-da-28",
+          "topic": "quantity-comparison",
+          "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: B's share (in ₹) when A invests ₹24,000 for 12 months, B invests ₹36,000 for 8 months, and the profit is ₹15,000\nQuantity II: ₹7,500",
+          "options": [
+            "Quantity I > Quantity II",
+            "Quantity I < Quantity II",
+            "Quantity I ≥ Quantity II",
+            "Quantity I ≤ Quantity II",
+            "Quantity I = Quantity II or relation cannot be established"
+          ],
+          "answer": "E",
+          "explanation": "24,000 × 12 = 36,000 × 8, so the profit is shared equally: ₹7,500.",
+          "steps": [
+            "A: 2,88,000; B: 2,88,000 → 1 : 1",
+            "B = 15,000 ÷ 2 = 7,500",
+            "Equal"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-da-29",
+          "topic": "quantity-comparison",
+          "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: Time (hours) for a boat with speed 12 km/h in still water to cover 45 km in a river flowing at 3 km/h (direction not stated)\nQuantity II: 3 hours",
+          "options": [
+            "Quantity I > Quantity II",
+            "Quantity I < Quantity II",
+            "Quantity I ≥ Quantity II",
+            "Quantity I ≤ Quantity II",
+            "Quantity I = Quantity II or relation cannot be established"
+          ],
+          "answer": "C",
+          "explanation": "Downstream 3 h, upstream 5 h. Both ≥ 3.",
+          "steps": [
+            "Downstream: 45 ÷ 15 = 3 h",
+            "Upstream: 45 ÷ 9 = 5 h",
+            "Quantity I ≥ 3"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-da-30",
+          "topic": "quantity-comparison",
+          "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: Amount (in ₹) on ₹10,000 at 20% p.a. for 1 year, compounded either yearly or half-yearly (not stated)\nQuantity II: ₹12,100",
+          "options": [
+            "Quantity I > Quantity II",
+            "Quantity I < Quantity II",
+            "Quantity I ≥ Quantity II",
+            "Quantity I ≤ Quantity II",
+            "Quantity I = Quantity II or relation cannot be established"
+          ],
+          "answer": "D",
+          "explanation": "Yearly: ₹12,000; half-yearly: ₹12,100. Both ≤ 12,100.",
+          "steps": [
+            "Yearly: 10,000 × 1.2 = 12,000",
+            "Half-yearly: 10% for 2 periods → 10,000 × 1.21 = 12,100",
+            "Quantity I ≤ Quantity II"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-da-31",
+          "topic": "data-sufficiency-quant",
+          "prompt": "Decide whether the data in the statements are sufficient to answer the question.\n\nAt what rate of simple interest was a sum invested?\nI. The sum doubles itself in some years.\nII. ₹5,000 at this rate becomes ₹6,500 in 3 years.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "B",
+          "explanation": "II: SI = 1,500 = 5,000 × R × 3 ÷ 100 → R = 10%. I has no number of years.",
+          "steps": [
+            "I: years unknown ✘",
+            "II: 1,500 = 150R → R = 10% ✔",
+            "II alone"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-da-32",
+          "topic": "data-sufficiency-quant",
+          "prompt": "Decide whether the data in the statements are sufficient to answer the question.\n\nWhat is the average age of a family of five (two parents and three children)?\nI. The average age of the two parents is 40 years.\nII. The youngest child is 8 years old and the eldest is 14 years old.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "D",
+          "explanation": "Even together, the middle child's age is unknown, so the total age is not fixed.",
+          "steps": [
+            "I: parents' total = 80 ✘",
+            "II: two children known ✘",
+            "Together: middle child unknown ✘"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-da-33",
+          "topic": "data-sufficiency-quant",
+          "prompt": "Decide whether the data in the statements are sufficient to answer the question.\n\nWhat is the speed of the stream?\nI. A boat goes 40 km downstream in 2 hours and 40 km upstream in 4 hours.\nII. The boat's speed in still water is 3 times the speed of the stream.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "A",
+          "explanation": "I: downstream 20, upstream 10 → stream = 5 km/h. II gives only a ratio.",
+          "steps": [
+            "I: (20 − 10) ÷ 2 = 5 km/h ✔",
+            "II: only b = 3s ✘",
+            "I alone"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-da-34",
+          "topic": "arithmetic-word-problems",
+          "prompt": "An article marked at ₹12,000 is sold after successive discounts of 15% and 10%. What is the selling price?",
+          "options": [
+            "₹9,720",
+            "₹9,450",
+            "₹9,990",
+            "₹9,180",
+            "₹8,910"
+          ],
+          "answer": "D",
+          "explanation": "10,200 × 0.9 = ₹9,180",
+          "steps": [
+            "12,000 × 0.85 = 10,200",
+            "10,200 × 0.9 = ₹9,180"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "mains-m2-da-35",
+          "topic": "arithmetic-word-problems",
+          "prompt": "A 450 m long train passes a man walking at 6 km/h in the same direction in 30 seconds. What is the speed of the train?",
+          "options": [
+            "66 km/h",
+            "60 km/h",
+            "42 km/h",
+            "48 km/h",
+            "54 km/h"
+          ],
+          "answer": "B",
+          "explanation": "Train speed = 54 + 6 = 60 km/h",
+          "steps": [
+            "Relative speed = 450 ÷ 30 = 15 m/s = 54 km/h",
+            "Train speed = 54 + 6 = 60 km/h"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-da-36",
+          "topic": "arithmetic-word-problems",
+          "prompt": "What is the compound interest on ₹50,000 at 12% p.a. for 1 year, compounded half-yearly?",
+          "options": [
+            "₹6,000",
+            "₹6,720",
+            "₹5,820",
+            "₹6,360",
+            "₹6,180"
+          ],
+          "answer": "E",
+          "explanation": "12.36% of 50,000 = ₹6,180",
+          "steps": [
+            "6% for 2 half-years → 12.36%",
+            "12.36% of 50,000 = ₹6,180"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-da-37",
+          "topic": "arithmetic-word-problems",
+          "prompt": "A starts a business with ₹50,000. After 6 months B joins with ₹75,000 and at the same time A withdraws ₹10,000. Out of a yearly profit of ₹22,000, what is A's share?",
+          "options": [
+            "₹13,000",
+            "₹14,000",
+            "₹12,000",
+            "₹9,000",
+            "₹11,000"
+          ],
+          "answer": "C",
+          "explanation": "A = 6/11 × 22,000 = ₹12,000",
+          "steps": [
+            "A: 50,000 × 6 + 40,000 × 6 = 5,40,000",
+            "B: 75,000 × 6 = 4,50,000 → ratio 6 : 5",
+            "A = 6/11 × 22,000 = ₹12,000"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-da-38",
+          "topic": "arithmetic-word-problems",
+          "prompt": "A 56-litre mixture has milk and water in the ratio 7 : 1. How many litres of the mixture must be drawn off and replaced with water so that the ratio becomes 3 : 1?",
+          "options": [
+            "8 litres",
+            "14 litres",
+            "16 litres",
+            "10 litres",
+            "6 litres"
+          ],
+          "answer": "A",
+          "explanation": "56 − x = 48 → x = 8 litres",
+          "steps": [
+            "Milk share must fall from 7/8 to 3/4",
+            "(56 − x)/56 × 7/8 = 3/4 → (56 − x)/56 = 6/7",
+            "56 − x = 48 → x = 8 litres"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "mains-m2-da-39",
+          "topic": "arithmetic-word-problems",
+          "prompt": "A and B together can do a work in 8 days, B and C in 12 days, and A and C in 8 days. All three work together and are paid ₹21,000. What is C's share?",
+          "options": [
+            "₹5,250",
+            "₹3,750",
+            "₹4,500",
+            "₹6,000",
+            "₹2,250"
+          ],
+          "answer": "A",
+          "explanation": "C's share = (1/24 ÷ 1/6) × 21,000 = ¼ × 21,000 = ₹5,250",
+          "steps": [
+            "2(A + B + C) = 1/8 + 1/12 + 1/8 = 1/3 → A + B + C = 1/6",
+            "C = 1/6 − 1/8 = 1/24",
+            "C's share = (1/24 ÷ 1/6) × 21,000 = ¼ × 21,000 = ₹5,250"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "mains-m2-da-40",
+          "topic": "arithmetic-word-problems",
+          "prompt": "A sum at simple interest amounts to ₹13,200 in 2 years and ₹14,400 in 4 years. What would be the compound interest (compounded yearly) on the same sum at the same rate for 2 years?",
+          "options": [
+            "₹1,350",
+            "₹1,170",
+            "₹1,110",
+            "₹1,290",
+            "₹1,230"
+          ],
+          "answer": "E",
+          "explanation": "CI = 12,000 × 10.25% = ₹1,230",
+          "steps": [
+            "SI for 2 years = 14,400 − 13,200 = 1,200 → ₹600 per year",
+            "Sum = 13,200 − 1,200 = 12,000; rate = 600/12,000 = 5%",
+            "CI = 12,000 × 10.25% = ₹1,230"
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

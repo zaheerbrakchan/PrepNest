@@ -1,0 +1,3527 @@
+{
+  "subject": {
+    "slug": "lsb-quant",
+    "name": "Quantitative Aptitude",
+    "description": "Arithmetic, algebra, geometry, trigonometry, mensuration and data — graduate-level maths made simple.",
+    "icon": "01",
+    "color": "peach",
+    "position": 23,
+    "track": "ladakh"
+  },
+  "topics": [
+    {
+      "slug": "lsb-number-system",
+      "title": "Number System",
+      "tagline": "Divisibility, HCF, LCM, remainders and unit digits — the building blocks of all maths.",
+      "position": 1,
+      "estimated_minutes": 40,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "The number system is about how whole numbers behave: which numbers divide which, what is left over after dividing (the remainder), the biggest common divisor (HCF) and the smallest common multiple (LCM). Every other chapter of arithmetic uses these ideas, so learning them well makes the rest easier.",
+          "Most questions are short. You may be asked to test whether a big number is divisible by 9 or 11, find the HCF or LCM of two or three numbers, find the last digit (unit digit) of a big power like 7²³, or count how many factors a number has.",
+          "You do not need to do long division. Each question type has a small rule — add the digits for 3 and 9, look at the last digits for 2, 4 and 8, use the cycle of 4 for unit digits. Learn the rule and the question takes less than a minute.",
+          "In the Ladakh SSB Paper-I you can expect about 2 questions from the number system in the 25-question Quantitative Aptitude section. They are among the quickest marks in the paper."
+        ],
+        "real_life": "Imagine packing 36 apricots and 84 walnuts into identical gift bags with nothing left over. The largest number of bags you can make is the HCF (12 bags). Now imagine two buses leaving Leh, one every 12 minutes and one every 18 minutes. The next time they leave together is the LCM (36 minutes later).",
+        "key_concepts": [
+          {
+            "title": "Divisibility rules",
+            "body": "By 2: last digit even. By 3: sum of digits divisible by 3. By 4: last two digits divisible by 4. By 5: last digit 0 or 5. By 8: last three digits divisible by 8. By 9: sum of digits divisible by 9. By 11: (sum of digits in odd places) − (sum in even places) is 0 or a multiple of 11.",
+            "example": "38,151 → 3 + 8 + 1 + 5 + 1 = 18, which is divisible by 9, so 38,151 is divisible by 9."
+          },
+          {
+            "title": "HCF and LCM",
+            "body": "HCF (Highest Common Factor) is the biggest number that divides all the given numbers. LCM (Lowest Common Multiple) is the smallest number that all the given numbers divide. For two numbers: HCF × LCM = product of the numbers.",
+            "example": "12 and 18: HCF = 6, LCM = 36, and 6 × 36 = 216 = 12 × 18."
+          },
+          {
+            "title": "Remainders",
+            "body": "Dividend = Divisor × Quotient + Remainder. The remainder is always smaller than the divisor. If a number leaves remainder r when divided by 56, it leaves (r mod 8) when divided by 8, because 8 divides 56.",
+            "example": "A number = 56k + 29. Divided by 8: 56k leaves 0, 29 leaves 5. Remainder = 5."
+          },
+          {
+            "title": "Unit digit of powers",
+            "body": "The last digit of powers repeats in a cycle of at most 4. Divide the power by 4 and use the remainder (a remainder of 0 means use the 4th term of the cycle). Digits 0, 1, 5, 6 always end in themselves.",
+            "example": "Cycle of 7: 7, 9, 3, 1. 7²³: 23 ÷ 4 leaves 3 → third term → unit digit 3."
+          },
+          {
+            "title": "Number of factors",
+            "body": "Break the number into prime powers: N = a^p × b^q × c^r. The number of factors is (p + 1)(q + 1)(r + 1).",
+            "example": "360 = 2³ × 3² × 5¹ → (3 + 1)(2 + 1)(1 + 1) = 24 factors."
+          },
+          {
+            "title": "Trailing zeros of n!",
+            "body": "Each zero at the end needs a 10 = 2 × 5. There are always more 2s than 5s, so count the 5s: n ÷ 5 + n ÷ 25 + n ÷ 125 … (take only whole parts).",
+            "example": "100! → 20 + 4 = 24 zeros."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Same remainder from several divisors",
+            "trick": "If a number leaves the same remainder r when divided by a, b and c, the smallest such number is LCM(a, b, c) + r.",
+            "example": "Remainder 5 when divided by 12, 15, 20 → LCM 60 + 5 = 65."
+          },
+          {
+            "title": "Largest number giving equal remainders",
+            "trick": "The greatest number that divides x, y, z leaving the same remainder is the HCF of their differences (y − x, z − y, z − x).",
+            "example": "43, 91, 183 → differences 48, 92, 140 → HCF = 4."
+          },
+          {
+            "title": "aⁿ + bⁿ when n is odd",
+            "trick": "If n is odd, aⁿ + bⁿ is always divisible by (a + b). If n is even, aⁿ − bⁿ is divisible by (a + b).",
+            "example": "17²³ + 23²³ is divisible by 17 + 23 = 40, so the remainder is 0."
+          },
+          {
+            "title": "Find a cycle of remainders",
+            "trick": "For remainders of powers, find the smallest power that leaves remainder 1, then break the big power into that block.",
+            "example": "2³ = 8 leaves 1 when divided by 7. 2¹⁰⁰ = (2³)³³ × 2 → remainder 2."
+          },
+          {
+            "title": "Unit digit of a product",
+            "trick": "Only the last digits matter. Find the unit digit of each part and multiply those.",
+            "example": "Unit digit of 23 × 47 × 19 → 3 × 7 × 9 = 189 → 9."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Divisibility check / missing digit",
+            "how_to_spot": "A big number, or a number with a blank digit, and 'divisible by 3, 4, 8, 9 or 11'.",
+            "approach": "Apply the rule for that divisor. For a missing digit, write the digit sum and find which digit makes it fit."
+          },
+          {
+            "name": "HCF / LCM word problems",
+            "how_to_spot": "'Largest', 'greatest', 'maximum size', 'equal groups' → HCF. 'Smallest', 'least', 'together again', 'at the same time' → LCM.",
+            "approach": "Decide HCF or LCM first, then factorise. Adjust for any remainder given in the question."
+          },
+          {
+            "name": "Unit digit and remainder of powers",
+            "how_to_spot": "A large power like 7²³ or 2¹⁰⁰ with 'unit digit' or 'remainder'.",
+            "approach": "Use the cycle of last digits (length 4) or find a power that leaves remainder 1."
+          },
+          {
+            "name": "Number of factors / trailing zeros",
+            "how_to_spot": "'How many factors / divisors' or 'how many zeros at the end of n!'.",
+            "approach": "Prime factorise and use (p + 1)(q + 1)…; for zeros, count factors of 5."
+          }
+        ],
+        "common_mistakes": [
+          "Using the digit-sum rule for 4 or 8 — those rules look at the last two or three digits, not the digit sum.",
+          "In unit-digit questions, forgetting that a remainder of 0 (when dividing the power by 4) means the 4th term of the cycle, not the 'zeroth'.",
+          "Confusing HCF with LCM in word problems — 'largest size' needs HCF, 'next time together' needs LCM.",
+          "Counting factors without first writing the number in prime powers.",
+          "Forgetting to add the remainder after finding the LCM."
+        ],
+        "speed_tips": [
+          "Learn the unit-digit cycles of 2, 3, 7 and 8 by heart: 2 → 2, 4, 8, 6; 3 → 3, 9, 7, 1; 7 → 7, 9, 3, 1; 8 → 8, 4, 2, 6.",
+          "For HCF of two numbers, subtract the smaller from the larger repeatedly — the HCF also divides the difference.",
+          "Check options with the divisibility rule first; often only one option passes."
+        ],
+        "remember": [
+          "HCF × LCM = product of the two numbers",
+          "Number of factors of a^p × b^q = (p + 1)(q + 1)",
+          "Unit digit cycle length is at most 4",
+          "aⁿ + bⁿ is divisible by a + b when n is odd",
+          "Trailing zeros of n! = n/5 + n/25 + n/125 … (whole parts)",
+          "Same remainder r from divisors a, b, c → LCM + r"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Find the HCF and LCM of 48 and 180. Then check that HCF × LCM equals 48 × 180. What is the LCM?",
+          "steps": [
+            "48 = 2⁴ × 3 and 180 = 2² × 3² × 5",
+            "HCF = lowest powers of common primes = 2² × 3 = 12",
+            "LCM = highest powers of all primes = 2⁴ × 3² × 5 = 720",
+            "Check: 12 × 720 = 8,640 and 48 × 180 = 8,640 ✓"
+          ],
+          "answer": "720",
+          "options": [
+            "12",
+            "720",
+            "1440",
+            "360"
+          ],
+          "correct": "B",
+          "shortcut": "LCM = (48 × 180) ÷ HCF = 8,640 ÷ 12 = 720.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "What is the unit digit of 3⁶⁵?",
+          "steps": [
+            "Unit digits of powers of 3 repeat: 3, 9, 7, 1 (cycle of 4)",
+            "65 ÷ 4 = 16 remainder 1",
+            "Remainder 1 → first term of the cycle → 3"
+          ],
+          "answer": "3",
+          "options": [
+            "9",
+            "7",
+            "1",
+            "3"
+          ],
+          "correct": "D",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "How many factors does 540 have?",
+          "steps": [
+            "540 = 2² × 3³ × 5¹",
+            "Add 1 to each power and multiply: (2 + 1)(3 + 1)(1 + 1)",
+            "3 × 4 × 2 = 24 factors"
+          ],
+          "answer": "24",
+          "options": [
+            "24",
+            "12",
+            "18",
+            "30"
+          ],
+          "correct": "A",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Find the remainder when 2¹⁰⁰ is divided by 7.",
+          "steps": [
+            "2³ = 8 = 7 + 1, so 2³ leaves remainder 1",
+            "2¹⁰⁰ = (2³)³³ × 2¹",
+            "(2³)³³ leaves 1³³ = 1, so the remainder is 1 × 2 = 2"
+          ],
+          "answer": "2",
+          "options": [
+            "1",
+            "4",
+            "2",
+            "3"
+          ],
+          "correct": "C",
+          "shortcut": "Look for a small power that leaves remainder 1.",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-number-system-01",
+          "prompt": "Which of the following numbers is divisible by 9?",
+          "options": [
+            "45,672",
+            "38,151",
+            "52,341",
+            "71,204"
+          ],
+          "answer": "B",
+          "explanation": "A number is divisible by 9 when its digit sum is divisible by 9. For 38,151 the digit sum is 3 + 8 + 1 + 5 + 1 = 18, which is divisible by 9. The others give 24, 15 and 14.",
+          "steps": [
+            "38,151 → 3 + 8 + 1 + 5 + 1 = 18 ✓",
+            "45,672 → 24 ✗; 52,341 → 15 ✗; 71,204 → 14 ✗"
+          ],
+          "shortcut": "Digit sum divisible by 9 → number divisible by 9.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-number-system-02",
+          "prompt": "What is the HCF of 36 and 84?",
+          "options": [
+            "6",
+            "18",
+            "4",
+            "12"
+          ],
+          "answer": "D",
+          "explanation": "36 = 2² × 3² and 84 = 2² × 3 × 7. The common part with lowest powers is 2² × 3 = 12.",
+          "steps": [
+            "36 = 2² × 3²",
+            "84 = 2² × 3 × 7",
+            "HCF = 2² × 3 = 12"
+          ],
+          "shortcut": "84 − 36 = 48 and 48 − 36 = 12; 12 divides both.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-number-system-03",
+          "prompt": "What is the LCM of 12, 18 and 30?",
+          "options": [
+            "180",
+            "90",
+            "360",
+            "120"
+          ],
+          "answer": "A",
+          "explanation": "12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5. Take the highest power of each prime: 2² × 3² × 5 = 180.",
+          "steps": [
+            "Highest power of 2 is 2² = 4",
+            "Highest power of 3 is 3² = 9",
+            "Also 5, so LCM = 4 × 9 × 5 = 180"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-number-system-04",
+          "prompt": "What is the unit digit of 7²³?",
+          "options": [
+            "7",
+            "9",
+            "3",
+            "1"
+          ],
+          "answer": "C",
+          "explanation": "Powers of 7 end in 7, 9, 3, 1 and then repeat. 23 ÷ 4 leaves remainder 3, so take the third term: 3.",
+          "steps": [
+            "Cycle of 7: 7, 9, 3, 1",
+            "23 ÷ 4 = 5 remainder 3",
+            "Third term → 3"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-number-system-05",
+          "prompt": "What is the remainder when 2,468 is divided by 9?",
+          "options": [
+            "1",
+            "4",
+            "2",
+            "8"
+          ],
+          "answer": "C",
+          "explanation": "The remainder on dividing by 9 equals the remainder of the digit sum. 2 + 4 + 6 + 8 = 20, and 20 leaves 2 when divided by 9.",
+          "steps": [
+            "Digit sum = 2 + 4 + 6 + 8 = 20",
+            "20 ÷ 9 = 2 remainder 2"
+          ],
+          "shortcut": "Digit sum trick works for 3 and 9.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-number-system-06",
+          "prompt": "How many factors does 360 have?",
+          "options": [
+            "24",
+            "18",
+            "20",
+            "36"
+          ],
+          "answer": "A",
+          "explanation": "360 = 2³ × 3² × 5¹. Number of factors = (3 + 1)(2 + 1)(1 + 1) = 4 × 3 × 2 = 24.",
+          "steps": [
+            "360 = 2³ × 3² × 5",
+            "Add 1 to each power: 4, 3, 2",
+            "Multiply: 4 × 3 × 2 = 24"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-number-system-07",
+          "prompt": "What is the smallest number which leaves a remainder of 5 when divided by 12, 15 or 20?",
+          "options": [
+            "60",
+            "55",
+            "125",
+            "65"
+          ],
+          "answer": "D",
+          "explanation": "LCM of 12, 15 and 20 is 60. A number that leaves the same remainder 5 is 60 + 5 = 65.",
+          "steps": [
+            "LCM(12, 15, 20) = 60",
+            "Add the common remainder: 60 + 5 = 65"
+          ],
+          "shortcut": "Same remainder → LCM + remainder.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-number-system-08",
+          "prompt": "What is the greatest number that divides 43, 91 and 183 leaving the same remainder in each case?",
+          "options": [
+            "2",
+            "4",
+            "8",
+            "12"
+          ],
+          "answer": "B",
+          "explanation": "Take the differences: 91 − 43 = 48, 183 − 91 = 92, 183 − 43 = 140. The HCF of 48, 92 and 140 is 4.",
+          "steps": [
+            "Differences: 48, 92, 140",
+            "HCF(48, 92) = 4",
+            "HCF(4, 140) = 4"
+          ],
+          "shortcut": "Equal remainders → HCF of the differences.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-number-system-09",
+          "prompt": "A number leaves a remainder of 29 when divided by 56. What remainder will it leave when divided by 8?",
+          "options": [
+            "5",
+            "3",
+            "1",
+            "7"
+          ],
+          "answer": "A",
+          "explanation": "The number is 56k + 29. Since 8 divides 56, only 29 matters: 29 = 8 × 3 + 5, so the remainder is 5.",
+          "steps": [
+            "Number = 56k + 29",
+            "56k is divisible by 8",
+            "29 ÷ 8 leaves 5"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-number-system-10",
+          "prompt": "If the three-digit number 7x5 is divisible by 9, what is the digit x?",
+          "options": [
+            "3",
+            "4",
+            "6",
+            "5"
+          ],
+          "answer": "C",
+          "explanation": "The digit sum 7 + x + 5 = 12 + x must be a multiple of 9. The only digit that works is x = 6 (sum 18).",
+          "steps": [
+            "Digit sum = 12 + x",
+            "Next multiple of 9 after 12 is 18",
+            "x = 18 − 12 = 6"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-number-system-11",
+          "prompt": "What is the unit digit of 2⁵¹ × 3⁴² × 7³³?",
+          "options": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "answer": "B",
+          "explanation": "2⁵¹: 51 ÷ 4 leaves 3 → 8. 3⁴²: 42 ÷ 4 leaves 2 → 9. 7³³: 33 ÷ 4 leaves 1 → 7. 8 × 9 × 7 = 504, so the unit digit is 4.",
+          "steps": [
+            "2⁵¹ → cycle 2, 4, 8, 6; remainder 3 → 8",
+            "3⁴² → cycle 3, 9, 7, 1; remainder 2 → 9",
+            "7³³ → cycle 7, 9, 3, 1; remainder 1 → 7",
+            "8 × 9 × 7 = 504 → unit digit 4"
+          ],
+          "shortcut": "Multiply only the unit digits.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-number-system-12",
+          "prompt": "What is the remainder when 2¹⁰⁰ is divided by 7?",
+          "options": [
+            "1",
+            "4",
+            "6",
+            "2"
+          ],
+          "answer": "D",
+          "explanation": "2³ = 8 leaves remainder 1 on division by 7. 2¹⁰⁰ = (2³)³³ × 2, so the remainder is 1 × 2 = 2.",
+          "steps": [
+            "2³ = 8 ≡ 1 (mod 7)",
+            "100 = 3 × 33 + 1",
+            "Remainder = 1³³ × 2 = 2"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-number-system-13",
+          "prompt": "The product of two numbers is 2,028 and their HCF is 13. How many such pairs of numbers are possible?",
+          "options": [
+            "1",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": "D",
+          "explanation": "Write the numbers as 13a and 13b with a and b co-prime. Then 169ab = 2,028, so ab = 12. Co-prime pairs with product 12 are (1, 12) and (3, 4) — so 2 pairs: (13, 156) and (39, 52).",
+          "steps": [
+            "Numbers = 13a and 13b, a and b co-prime",
+            "169 × ab = 2,028 → ab = 12",
+            "Co-prime pairs: (1, 12), (3, 4); (2, 6) is not co-prime",
+            "So 2 pairs"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-number-system-14",
+          "prompt": "How many zeros are there at the end of 150! (150 factorial)?",
+          "options": [
+            "30",
+            "37",
+            "36",
+            "39"
+          ],
+          "answer": "B",
+          "explanation": "Count the factors of 5: 150 ÷ 5 = 30, 150 ÷ 25 = 6, 150 ÷ 125 = 1. Total = 30 + 6 + 1 = 37.",
+          "steps": [
+            "150 ÷ 5 = 30",
+            "150 ÷ 25 = 6",
+            "150 ÷ 125 = 1",
+            "Total = 37"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-number-system-15",
+          "prompt": "What is the remainder when 17²³ + 23²³ is divided by 40?",
+          "options": [
+            "0",
+            "1",
+            "6",
+            "17"
+          ],
+          "answer": "A",
+          "explanation": "When n is odd, aⁿ + bⁿ is divisible by a + b. Here 17 + 23 = 40 and the power 23 is odd, so the sum is divisible by 40 and the remainder is 0.",
+          "steps": [
+            "Power 23 is odd",
+            "aⁿ + bⁿ is divisible by a + b = 40",
+            "Remainder = 0"
+          ],
+          "shortcut": "Odd power: aⁿ + bⁿ ÷ (a + b) leaves 0.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-simplification",
+      "title": "Simplification, Surds & Indices",
+      "tagline": "BODMAS, fractions, decimals, roots and powers — solve long expressions without mistakes.",
+      "position": 2,
+      "estimated_minutes": 35,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Simplification questions give you a long expression and ask for its value. Nothing new is tested: only the four operations, fractions, decimals, square roots, cube roots and powers. What is tested is whether you follow the right order and avoid careless slips.",
+          "The order is BODMAS: Brackets, then Of, then Division and Multiplication (whichever comes first from the left), then Addition and Subtraction (left to right).",
+          "Surds are roots that do not come out as whole numbers, like √2 or √15. Indices are powers like 2⁵. A few rules — such as aᵐ × aⁿ = aᵐ⁺ⁿ and 'multiply top and bottom by the conjugate' — turn hard-looking surd and index questions into one-line answers.",
+          "Approximation questions use messy decimals like 17.98 × 25.03. Round each number to the nearest easy value, calculate and pick the closest option.",
+          "In the Ladakh SSB Paper-I you can expect about 2 questions of this kind in the Quantitative Aptitude section."
+        ],
+        "real_life": "A shopkeeper in Leh market adds a bill of ₹49.50 + ₹99 + ₹150.25 and says 'about ₹300' — that is approximation. When he gives exact change, he follows the steps in the right order — that is simplification.",
+        "key_concepts": [
+          {
+            "title": "BODMAS order",
+            "body": "Brackets → Of → Division and Multiplication (left to right) → Addition and Subtraction (left to right). Division and multiplication have equal rank; do whichever comes first from the left.",
+            "example": "48 ÷ 6 × 4 + 12 − 5 = 8 × 4 + 12 − 5 = 32 + 12 − 5 = 39"
+          },
+          {
+            "title": "Fractions and decimals",
+            "body": "To add fractions, make the denominators equal using the LCM. To divide by a decimal, shift the decimal point in both numbers until the divisor is a whole number.",
+            "example": "0.1 ÷ 0.05 = 10 ÷ 5 = 2"
+          },
+          {
+            "title": "Laws of indices",
+            "body": "aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ. If aˣ = aʸ (same base), then x = y.",
+            "example": "2⁵ × 2³ ÷ 2⁶ = 2⁵⁺³⁻⁶ = 2² = 4"
+          },
+          {
+            "title": "Surds and the conjugate",
+            "body": "To remove a root from the bottom of a fraction, multiply top and bottom by the conjugate: the conjugate of (√a − √b) is (√a + √b). This uses (x + y)(x − y) = x² − y².",
+            "example": "1/(√3 − √2) = (√3 + √2)/(3 − 2) = √3 + √2"
+          },
+          {
+            "title": "Algebraic identities in numbers",
+            "body": "(a³ + b³) = (a + b)(a² − ab + b²) and (a³ − b³) = (a − b)(a² + ab + b²). When you see these shapes, the big expression cancels down.",
+            "example": "(3.7³ + 1.3³) ÷ (3.7² − 3.7 × 1.3 + 1.3²) = 3.7 + 1.3 = 5"
+          },
+          {
+            "title": "Approximation",
+            "body": "Round each number to the nearest whole or easy number, calculate, then choose the closest option.",
+            "example": "17.98 × 25.03 ≈ 18 × 25 = 450"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "x + 1/x trick",
+            "trick": "If x + 1/x = k, then x² + 1/x² = k² − 2. For x = a + √b with a² − b = 1, 1/x is simply a − √b.",
+            "example": "x = 3 + 2√2 → 1/x = 3 − 2√2 → x + 1/x = 6 → x² + 1/x² = 36 − 2 = 34"
+          },
+          {
+            "title": "Endless roots",
+            "trick": "For √(n + √(n + √(n + …))), find two consecutive numbers whose product is n; the answer is the larger one.",
+            "example": "√(12 + √(12 + …)): 12 = 3 × 4 → answer 4"
+          },
+          {
+            "title": "Recurring decimals",
+            "trick": "0.aaa… = a/9; 0.ababab… = ab/99.",
+            "example": "0.454545… = 45/99 = 5/11"
+          },
+          {
+            "title": "Same base, compare powers",
+            "trick": "Write both sides with the same base, then equate the powers.",
+            "example": "3²ˣ⁻¹ = 243 = 3⁵ → 2x − 1 = 5 → x = 3"
+          },
+          {
+            "title": "Continued fractions: work from the bottom",
+            "trick": "Always simplify the lowest fraction first and move upward.",
+            "example": "1 + 1/(1 + 1/2) = 1 + 1/(3/2) = 1 + 2/3 = 5/3"
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "BODMAS expression",
+            "how_to_spot": "Whole numbers with ÷, ×, +, − and brackets, ending in '= ?'.",
+            "approach": "Follow BODMAS step by step and use the unit digit to check against the options."
+          },
+          {
+            "name": "Fractions, decimals and recurring decimals",
+            "how_to_spot": "Many fractions, decimals or bars over digits.",
+            "approach": "Convert everything to fractions, use the LCM of denominators, then simplify."
+          },
+          {
+            "name": "Surds and indices",
+            "how_to_spot": "√ symbols in the denominator, or powers with unknown x.",
+            "approach": "Use the conjugate to rationalise; use the same base to equate powers."
+          },
+          {
+            "name": "Approximation",
+            "how_to_spot": "Decimals like 17.98 or 149.9 and the sign '≈'.",
+            "approach": "Round boldly, calculate and pick the nearest option."
+          }
+        ],
+        "common_mistakes": [
+          "Adding before dividing: 18 + 24 ÷ 6 is 22, not 7.",
+          "Doing multiplication before division when division comes first from the left: 48 ÷ 6 × 4 is 32, not 2.",
+          "Writing √a + √b = √(a + b) — that is wrong. √9 + √16 = 7, but √25 = 5.",
+          "Multiplying powers when you should add them: 2⁵ × 2³ = 2⁸, not 2¹⁵.",
+          "Rationalising with the wrong sign — the conjugate of √5 − √3 is √5 + √3."
+        ],
+        "speed_tips": [
+          "Memorise squares to 30 and cubes to 20; most roots in the paper come from these.",
+          "Before calculating, look for an identity like a³ + b³ — it often cancels the whole expression.",
+          "In approximation, if options are far apart, round to the nearest 10 without fear."
+        ],
+        "remember": [
+          "BODMAS: Brackets → Of → ÷ × → + −",
+          "aᵐ × aⁿ = aᵐ⁺ⁿ, (aᵐ)ⁿ = aᵐⁿ, a⁰ = 1",
+          "(√a + √b)(√a − √b) = a − b",
+          "a³ + b³ = (a + b)(a² − ab + b²)",
+          "x + 1/x = k → x² + 1/x² = k² − 2",
+          "0.aaa… = a/9, 0.abab… = ab/99"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Simplify: 36 ÷ 4 × 3 + 2 × (15 − 7)",
+          "steps": [
+            "Bracket first: 15 − 7 = 8",
+            "Left to right ÷ and ×: 36 ÷ 4 = 9, 9 × 3 = 27; then 2 × 8 = 16",
+            "Add: 27 + 16 = 43"
+          ],
+          "answer": "43",
+          "options": [
+            "19",
+            "35",
+            "43",
+            "51"
+          ],
+          "correct": "C",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Find x if 5ˣ⁺¹ = 625.",
+          "steps": [
+            "625 = 5⁴",
+            "So 5ˣ⁺¹ = 5⁴, and the powers must be equal: x + 1 = 4",
+            "x = 3"
+          ],
+          "answer": "3",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "2"
+          ],
+          "correct": "A",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Rationalise and simplify 1/(√7 − √6).",
+          "steps": [
+            "Multiply top and bottom by the conjugate √7 + √6",
+            "Bottom: (√7)² − (√6)² = 7 − 6 = 1",
+            "Result: √7 + √6"
+          ],
+          "answer": "√7 + √6",
+          "options": [
+            "√7 − √6",
+            "√13",
+            "1",
+            "√7 + √6"
+          ],
+          "correct": "D",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Approximately, 24.98 × 11.97 + 399.8 ÷ 20.02 = ?",
+          "steps": [
+            "Round: 25 × 12 = 300",
+            "Round: 400 ÷ 20 = 20",
+            "Add: 300 + 20 = 320"
+          ],
+          "answer": "320",
+          "options": [
+            "300",
+            "320",
+            "340",
+            "280"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-simplification-01",
+          "prompt": "48 ÷ 6 × 4 + 12 − 5 = ?",
+          "options": [
+            "9",
+            "37",
+            "39",
+            "41"
+          ],
+          "answer": "C",
+          "explanation": "Division first from the left: 48 ÷ 6 = 8. Then 8 × 4 = 32. Then 32 + 12 − 5 = 39.",
+          "steps": [
+            "48 ÷ 6 = 8",
+            "8 × 4 = 32",
+            "32 + 12 − 5 = 39"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-simplification-02",
+          "prompt": "3/4 + 5/6 − 7/12 = ?",
+          "options": [
+            "1",
+            "1/2",
+            "3/4",
+            "7/6"
+          ],
+          "answer": "A",
+          "explanation": "LCM of 4, 6 and 12 is 12. 9/12 + 10/12 − 7/12 = 12/12 = 1.",
+          "steps": [
+            "3/4 = 9/12, 5/6 = 10/12",
+            "9/12 + 10/12 − 7/12 = 12/12",
+            "= 1"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-simplification-03",
+          "prompt": "0.25 × 0.4 ÷ 0.05 = ?",
+          "options": [
+            "0.2",
+            "2",
+            "20",
+            "0.5"
+          ],
+          "answer": "B",
+          "explanation": "0.25 × 0.4 = 0.1. Then 0.1 ÷ 0.05 = 10 ÷ 5 = 2.",
+          "steps": [
+            "0.25 × 0.4 = 0.1",
+            "0.1 ÷ 0.05 = 10 ÷ 5 = 2"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-simplification-04",
+          "prompt": "√625 + ∛512 = ?",
+          "options": [
+            "31",
+            "35",
+            "41",
+            "33"
+          ],
+          "answer": "D",
+          "explanation": "√625 = 25 and ∛512 = 8, so the sum is 33.",
+          "steps": [
+            "25 × 25 = 625 → √625 = 25",
+            "8 × 8 × 8 = 512 → ∛512 = 8",
+            "25 + 8 = 33"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-simplification-05",
+          "prompt": "(2⁵ × 2³) ÷ 2⁶ = ?",
+          "options": [
+            "2",
+            "8",
+            "16",
+            "4"
+          ],
+          "answer": "D",
+          "explanation": "Add powers when multiplying and subtract when dividing: 2⁵⁺³⁻⁶ = 2² = 4.",
+          "steps": [
+            "2⁵ × 2³ = 2⁸",
+            "2⁸ ÷ 2⁶ = 2²",
+            "2² = 4"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-simplification-06",
+          "prompt": "What is the approximate value of 17.98 × 25.03 + 149.9 ÷ 5.02?",
+          "options": [
+            "460",
+            "480",
+            "500",
+            "520"
+          ],
+          "answer": "B",
+          "explanation": "Round: 18 × 25 = 450 and 150 ÷ 5 = 30. Total ≈ 480.",
+          "steps": [
+            "17.98 × 25.03 ≈ 18 × 25 = 450",
+            "149.9 ÷ 5.02 ≈ 150 ÷ 5 = 30",
+            "450 + 30 = 480"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-simplification-07",
+          "prompt": "Find the value of 1 + 1/(1 + 1/(1 + 1/2)).",
+          "options": [
+            "8/5",
+            "5/3",
+            "3/2",
+            "13/8"
+          ],
+          "answer": "A",
+          "explanation": "From the bottom: 1 + 1/2 = 3/2; 1/(3/2) = 2/3; 1 + 2/3 = 5/3; 1/(5/3) = 3/5; 1 + 3/5 = 8/5.",
+          "steps": [
+            "1 + 1/2 = 3/2",
+            "1 + 2/3 = 5/3",
+            "1 + 3/5 = 8/5"
+          ],
+          "shortcut": "Always start at the bottom of a continued fraction.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-simplification-08",
+          "prompt": "Simplify: (3.7³ + 1.3³) ÷ (3.7² − 3.7 × 1.3 + 1.3²)",
+          "options": [
+            "2.4",
+            "4.81",
+            "5",
+            "6.3"
+          ],
+          "answer": "C",
+          "explanation": "This is (a³ + b³) ÷ (a² − ab + b²) with a = 3.7 and b = 1.3. It equals a + b = 3.7 + 1.3 = 5.",
+          "steps": [
+            "a³ + b³ = (a + b)(a² − ab + b²)",
+            "So the expression = a + b",
+            "3.7 + 1.3 = 5"
+          ],
+          "shortcut": "Spot the identity; no cubing needed.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-simplification-09",
+          "prompt": "If 3²ˣ⁻¹ = 243, what is the value of x?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": "B",
+          "explanation": "243 = 3⁵, so 2x − 1 = 5, which gives 2x = 6 and x = 3.",
+          "steps": [
+            "243 = 3⁵",
+            "2x − 1 = 5",
+            "x = 3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-simplification-10",
+          "prompt": "Find the value of √(12 + √(12 + √(12 + …))) (going on forever).",
+          "options": [
+            "3",
+            "6",
+            "2√3",
+            "4"
+          ],
+          "answer": "D",
+          "explanation": "Let the value be x. Then x = √(12 + x), so x² = 12 + x, giving x² − x − 12 = 0, (x − 4)(x + 3) = 0. Since x is positive, x = 4.",
+          "steps": [
+            "x = √(12 + x)",
+            "x² − x − 12 = 0",
+            "(x − 4)(x + 3) = 0 → x = 4"
+          ],
+          "shortcut": "12 = 3 × 4 → answer is the larger factor, 4.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-simplification-11",
+          "prompt": "(√5 + √3) ÷ (√5 − √3) = ?",
+          "options": [
+            "8 + √15",
+            "4 − √15",
+            "4 + √15",
+            "8 + 2√15"
+          ],
+          "answer": "C",
+          "explanation": "Multiply top and bottom by (√5 + √3). Top: (√5 + √3)² = 5 + 3 + 2√15 = 8 + 2√15. Bottom: 5 − 3 = 2. Result: (8 + 2√15)/2 = 4 + √15.",
+          "steps": [
+            "Multiply by the conjugate (√5 + √3)/(√5 + √3)",
+            "Top = 8 + 2√15, bottom = 2",
+            "Divide: 4 + √15"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-simplification-12",
+          "prompt": "What is the approximate value of 4.98% of 1,199.8 + 29.97²?",
+          "options": [
+            "960",
+            "940",
+            "990",
+            "1,020"
+          ],
+          "answer": "A",
+          "explanation": "Round: 5% of 1,200 = 60 and 30² = 900. Total ≈ 960.",
+          "steps": [
+            "4.98% of 1,199.8 ≈ 5% of 1,200 = 60",
+            "29.97² ≈ 30² = 900",
+            "60 + 900 = 960"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-simplification-13",
+          "prompt": "If x = 3 + 2√2, what is the value of x² + 1/x²?",
+          "options": [
+            "34",
+            "32",
+            "36",
+            "38"
+          ],
+          "answer": "A",
+          "explanation": "1/x = 1/(3 + 2√2) = 3 − 2√2 (because 9 − 8 = 1). So x + 1/x = 6, and x² + 1/x² = 6² − 2 = 34.",
+          "steps": [
+            "1/x = 3 − 2√2",
+            "x + 1/x = 6",
+            "x² + 1/x² = 36 − 2 = 34"
+          ],
+          "shortcut": "x² + 1/x² = (x + 1/x)² − 2.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-simplification-14",
+          "prompt": "Find the value of 0.333… + 0.666… + 0.4545… (all recurring).",
+          "options": [
+            "15/11",
+            "14/11",
+            "16/11",
+            "17/11"
+          ],
+          "answer": "C",
+          "explanation": "0.333… = 1/3, 0.666… = 2/3 and 0.4545… = 45/99 = 5/11. Sum = 1 + 5/11 = 16/11.",
+          "steps": [
+            "0.333… + 0.666… = 1/3 + 2/3 = 1",
+            "0.4545… = 45/99 = 5/11",
+            "1 + 5/11 = 16/11"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-simplification-15",
+          "prompt": "If 2ˣ = 3ʸ = 6ᶻ, which of the following is true?",
+          "options": [
+            "z = (x + y)/xy",
+            "z = xy/(x + y)",
+            "z = x + y",
+            "z = √(xy)"
+          ],
+          "answer": "B",
+          "explanation": "Let each equal k. Then 2 = k^(1/x), 3 = k^(1/y), 6 = k^(1/z). Since 2 × 3 = 6, 1/x + 1/y = 1/z, so z = xy/(x + y).",
+          "steps": [
+            "Let 2ˣ = 3ʸ = 6ᶻ = k",
+            "2 = k^(1/x), 3 = k^(1/y), 6 = k^(1/z)",
+            "2 × 3 = 6 → 1/x + 1/y = 1/z",
+            "z = xy/(x + y)"
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-percentage",
+      "title": "Percentage",
+      "tagline": "Per hundred — the language of marks, prices, population and elections.",
+      "position": 3,
+      "estimated_minutes": 35,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Percent means 'out of 100'. 35% means 35 out of every 100. A percentage is just a fraction with 100 at the bottom, so 35% = 35/100 = 0.35.",
+          "Percentage is the base of profit and loss, interest, data interpretation and many everyday questions — marks, salaries, prices, population growth and election results.",
+          "The single most useful idea is the multiplier: increasing by 20% means multiplying by 1.2; decreasing by 20% means multiplying by 0.8. Successive changes are just multipliers multiplied together.",
+          "In the Ladakh SSB Paper-I you can expect about 2 direct percentage questions, plus percentage ideas inside other chapters."
+        ],
+        "real_life": "If a packet of tea in Kargil costs ₹40 and next month costs ₹50, the price went up by ₹10 out of the old ₹40 — that is 10/40 × 100 = 25%. Shopkeepers, banks and newspapers all speak in percentages because it lets you compare changes of different sizes.",
+        "key_concepts": [
+          {
+            "title": "x% of y",
+            "body": "x% of y = (x/100) × y. Also x% of y = y% of x, so pick whichever is easier.",
+            "example": "35% of 840 = 0.35 × 840 = 294",
+            "diagram": {
+              "type": "pie",
+              "title": "35% of 840 = 294",
+              "note": "The whole pie is 840. The 35% slice is 294; the other 65% is 546.",
+              "slices": [
+                {
+                  "label": "35% → 294",
+                  "value": 294
+                },
+                {
+                  "label": "Other 65% → 546",
+                  "value": 546
+                }
+              ]
+            }
+          },
+          {
+            "title": "What percent is A of B?",
+            "body": "(A ÷ B) × 100. The number after 'of' goes at the bottom.",
+            "example": "28 is what % of 80? 28/80 × 100 = 35%",
+            "diagram": {
+              "type": "pie",
+              "title": "28 out of 80 is 35%",
+              "note": "The whole (80) is the full pie. 28 ÷ 80 × 100 = 35%.",
+              "slices": [
+                {
+                  "label": "The part: 28",
+                  "value": 28
+                },
+                {
+                  "label": "Rest of 80: 52",
+                  "value": 52
+                }
+              ]
+            }
+          },
+          {
+            "title": "Percentage change",
+            "body": "Change % = (New − Old) ÷ Old × 100. Always divide by the OLD value.",
+            "example": "₹40 → ₹50: 10/40 × 100 = 25% increase",
+            "diagram": {
+              "type": "bar",
+              "title": "₹40 → ₹50: a rise of ₹10",
+              "note": "Divide by the OLD price: 10 ÷ 40 × 100 = 25% increase.",
+              "categories": [
+                "Old price",
+                "New price"
+              ],
+              "series": [
+                {
+                  "name": "Price",
+                  "values": [
+                    40,
+                    50
+                  ]
+                }
+              ],
+              "unit": "₹"
+            }
+          },
+          {
+            "title": "Multipliers",
+            "body": "Increase by r% → multiply by (1 + r/100). Decrease by r% → multiply by (1 − r/100). To go back to the original, divide by the multiplier.",
+            "example": "After a 20% increase a number is 480 → original = 480 ÷ 1.2 = 400"
+          },
+          {
+            "title": "Successive change",
+            "body": "Two changes a% and b% give a net change of a + b + ab/100 (use minus signs for decreases).",
+            "example": "+10% then +20% → 10 + 20 + 200/100 = 32%"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Fraction table",
+            "trick": "50% = 1/2, 25% = 1/4, 20% = 1/5, 12.5% = 1/8, 33⅓% = 1/3, 16⅔% = 1/6, 37.5% = 3/8, 62.5% = 5/8.",
+            "example": "37.5% of 256 = 3/8 × 256 = 96",
+            "diagram": {
+              "type": "pie",
+              "title": "25% = 1/4: one quarter of the pie",
+              "slices": [
+                {
+                  "label": "25% = 1/4",
+                  "value": 25
+                },
+                {
+                  "label": "Other 75% = 3/4",
+                  "value": 75
+                }
+              ],
+              "unit": "%"
+            }
+          },
+          {
+            "title": "Price up, consumption down",
+            "trick": "If the price rises by r%, consumption must fall by r/(100 + r) × 100% to keep spending the same.",
+            "example": "Price +25% → cut = 25/125 × 100 = 20%"
+          },
+          {
+            "title": "A more than B vs B less than A",
+            "trick": "If A is r% more than B, then B is r/(100 + r) × 100% less than A.",
+            "example": "A is 25% more than B → B is 20% less than A"
+          },
+          {
+            "title": "Two-candidate election",
+            "trick": "If the winner gets w%, the loser gets (100 − w)%, and the winning margin is (2w − 100)% of the total votes.",
+            "example": "Winner 58% → margin 16% of total",
+            "diagram": {
+              "type": "pie",
+              "title": "Winner 58%, loser 42%",
+              "note": "Margin = 58 − 42 = 16% of all votes.",
+              "slices": [
+                {
+                  "label": "Winner",
+                  "value": 58
+                },
+                {
+                  "label": "Loser",
+                  "value": 42
+                }
+              ],
+              "unit": "%"
+            }
+          },
+          {
+            "title": "Same change up and down",
+            "trick": "An increase of r% followed by a decrease of r% (or the reverse) always gives a net loss of r²/100 %.",
+            "example": "−20% then +20% → net −4%"
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Basic percentage",
+            "how_to_spot": "'x% of y', 'what percent of', 'percentage increase'.",
+            "approach": "Use the formula directly; use the fraction table to avoid decimals."
+          },
+          {
+            "name": "Successive change and multipliers",
+            "how_to_spot": "Two or more changes one after another, or 'after an increase the value became …'.",
+            "approach": "Multiply the multipliers; divide to go back to the original."
+          },
+          {
+            "name": "Marks and pass percentage",
+            "how_to_spot": "'Needs x% to pass, got y marks and failed by z marks'.",
+            "approach": "Pass marks = y + z. Then maximum marks = pass marks ÷ (x/100)."
+          },
+          {
+            "name": "Elections and population",
+            "how_to_spot": "Votes, winning margins, population growing yearly.",
+            "approach": "Elections: margin = (2w − 100)% of total. Population: multiply by (1 + r/100) each year."
+          }
+        ],
+        "common_mistakes": [
+          "Dividing by the new value instead of the old value when finding percentage change.",
+          "Thinking +20% then −20% brings you back to the start — it gives a 4% loss.",
+          "Adding successive percentages directly: +10% and +20% is 32%, not 30%.",
+          "Confusing 'A is 25% more than B' with 'B is 25% less than A'.",
+          "Forgetting to add the failed-by marks to the marks obtained."
+        ],
+        "speed_tips": [
+          "Convert percentages to fractions whenever the fraction is simple — it is faster than decimals.",
+          "For 'after an r% increase the value is N', divide N by the multiplier in one step.",
+          "Use ab/100 for successive changes instead of calculating step by step."
+        ],
+        "remember": [
+          "x% of y = y% of x",
+          "% change = change ÷ old × 100",
+          "Successive a%, b% → a + b + ab/100",
+          "Price +r% → consumption −r/(100 + r) × 100%",
+          "+r% then −r% → net −r²/100 %",
+          "12.5% = 1/8, 37.5% = 3/8, 16⅔% = 1/6"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "What is 62.5% of 480?",
+          "steps": [
+            "62.5% = 5/8",
+            "480 ÷ 8 = 60",
+            "60 × 5 = 300"
+          ],
+          "answer": "300",
+          "options": [
+            "280",
+            "320",
+            "250",
+            "300"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "pie",
+            "title": "62.5% = 5/8 of 480",
+            "note": "480 ÷ 8 = 60 for each eighth. 5 eighths = 300, the other 3 eighths = 180.",
+            "slices": [
+              {
+                "label": "5/8 → 300",
+                "value": 300
+              },
+              {
+                "label": "3/8 → 180",
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "A number is first increased by 10% and then increased by 20%. What is the total percentage increase?",
+          "steps": [
+            "Use a + b + ab/100",
+            "10 + 20 + (10 × 20)/100 = 30 + 2",
+            "Total increase = 32%"
+          ],
+          "answer": "32%",
+          "options": [
+            "30%",
+            "32%",
+            "28%",
+            "35%"
+          ],
+          "correct": "B",
+          "shortcut": "Check: 100 → 110 → 132.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A student needs 40% marks to pass. She gets 180 marks and fails by 20 marks. What are the maximum marks?",
+          "steps": [
+            "Pass marks = 180 + 20 = 200",
+            "200 is 40% of the maximum",
+            "Maximum = 200 ÷ 0.4 = 500"
+          ],
+          "answer": "500",
+          "options": [
+            "450",
+            "550",
+            "500",
+            "400"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "bar",
+            "title": "Pass mark 200 is 40% of the maximum",
+            "note": "180 + 20 = 200 is the pass mark; 200 ÷ 0.4 = 500.",
+            "categories": [
+              "Marks scored",
+              "Pass mark",
+              "Maximum"
+            ],
+            "series": [
+              {
+                "name": "Marks",
+                "values": [
+                  180,
+                  200,
+                  500
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-percentage-01",
+          "prompt": "What is 35% of 840?",
+          "options": [
+            "284",
+            "304",
+            "274",
+            "294"
+          ],
+          "answer": "D",
+          "explanation": "35% of 840 = 0.35 × 840 = 294. (10% is 84, so 30% = 252 and 5% = 42; 252 + 42 = 294.)",
+          "steps": [
+            "10% of 840 = 84 → 30% = 252",
+            "5% = 42",
+            "252 + 42 = 294"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-percentage-02",
+          "prompt": "28 is what percent of 80?",
+          "options": [
+            "30%",
+            "35%",
+            "40%",
+            "32%"
+          ],
+          "answer": "B",
+          "explanation": "(28 ÷ 80) × 100 = 0.35 × 100 = 35%.",
+          "steps": [
+            "28/80 = 0.35",
+            "0.35 × 100 = 35%"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-percentage-03",
+          "prompt": "When a number is increased by 20%, it becomes 480. What is the number?",
+          "options": [
+            "384",
+            "576",
+            "400",
+            "420"
+          ],
+          "answer": "C",
+          "explanation": "A 20% increase means multiplying by 1.2. So the number = 480 ÷ 1.2 = 400.",
+          "steps": [
+            "Number × 1.2 = 480",
+            "Number = 480 ÷ 1.2 = 400"
+          ],
+          "shortcut": "Do not take 20% of 480 — divide by 1.2.",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "bar",
+            "title": "400 grows by 20% to 480",
+            "note": "480 ÷ 1.2 = 400",
+            "categories": [
+              "Original number",
+              "After +20%"
+            ],
+            "series": [
+              {
+                "name": "Value",
+                "values": [
+                  400,
+                  480
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-percentage-04",
+          "prompt": "Express 3/8 as a percentage.",
+          "options": [
+            "37.5%",
+            "35%",
+            "38%",
+            "32.5%"
+          ],
+          "answer": "A",
+          "explanation": "3/8 × 100 = 300/8 = 37.5%.",
+          "steps": [
+            "3/8 × 100",
+            "= 37.5%"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-percentage-05",
+          "prompt": "The price of sugar rises from ₹40 per kg to ₹50 per kg. What is the percentage increase?",
+          "options": [
+            "25%",
+            "20%",
+            "10%",
+            "30%"
+          ],
+          "answer": "A",
+          "explanation": "Increase = ₹10 on the old price of ₹40. 10/40 × 100 = 25%.",
+          "steps": [
+            "Change = 50 − 40 = 10",
+            "10 ÷ 40 × 100 = 25%"
+          ],
+          "shortcut": "Always divide by the old value.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-percentage-06",
+          "prompt": "The price of a commodity increases by 25%. By what percentage must a family reduce its consumption so that its expenditure stays the same?",
+          "options": [
+            "25%",
+            "18%",
+            "20%",
+            "22.5%"
+          ],
+          "answer": "C",
+          "explanation": "Reduction = 25/(100 + 25) × 100 = 25/125 × 100 = 20%.",
+          "steps": [
+            "Use r/(100 + r) × 100",
+            "25/125 × 100 = 20%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-percentage-07",
+          "prompt": "A price is increased by 10% and then again by 20%. What is the net percentage increase?",
+          "options": [
+            "30%",
+            "32%",
+            "28%",
+            "34%"
+          ],
+          "answer": "B",
+          "explanation": "Net = 10 + 20 + (10 × 20)/100 = 32%.",
+          "steps": [
+            "a + b + ab/100",
+            "10 + 20 + 2 = 32%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-percentage-08",
+          "prompt": "The population of a town is 64,000. It grows by 5% every year. What will the population be after 2 years?",
+          "options": [
+            "70,400",
+            "71,000",
+            "69,760",
+            "70,560"
+          ],
+          "answer": "D",
+          "explanation": "After 1 year: 64,000 × 1.05 = 67,200. After 2 years: 67,200 × 1.05 = 70,560.",
+          "steps": [
+            "Year 1: 64,000 + 3,200 = 67,200",
+            "Year 2: 67,200 + 3,360 = 70,560"
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "bar",
+            "title": "5% more every year",
+            "note": "64,000 × 1.05 = 67,200; 67,200 × 1.05 = 70,560",
+            "categories": [
+              "Now",
+              "After 1 year",
+              "After 2 years"
+            ],
+            "series": [
+              {
+                "name": "Population",
+                "values": [
+                  64000,
+                  67200,
+                  70560
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-percentage-09",
+          "prompt": "A candidate needs 36% marks to pass. He gets 198 marks and fails by 18 marks. What are the maximum marks?",
+          "options": [
+            "550",
+            "640",
+            "600",
+            "500"
+          ],
+          "answer": "C",
+          "explanation": "Pass marks = 198 + 18 = 216. 216 is 36% of the maximum, so maximum = 216 ÷ 0.36 = 600.",
+          "steps": [
+            "Pass marks = 198 + 18 = 216",
+            "216 = 36% of maximum",
+            "Maximum = 216 ÷ 0.36 = 600"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-percentage-10",
+          "prompt": "A's salary is 25% more than B's salary. By what percentage is B's salary less than A's?",
+          "options": [
+            "20%",
+            "25%",
+            "15%",
+            "22%"
+          ],
+          "answer": "A",
+          "explanation": "Let B = 100, so A = 125. B is 25 less than A: 25/125 × 100 = 20%.",
+          "steps": [
+            "B = 100, A = 125",
+            "Difference = 25",
+            "25/125 × 100 = 20%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-percentage-11",
+          "prompt": "In an election between two candidates, the winner got 58% of the votes and won by 4,800 votes. If all votes were valid, how many votes were cast in total?",
+          "options": [
+            "24,000",
+            "28,000",
+            "32,000",
+            "30,000"
+          ],
+          "answer": "D",
+          "explanation": "The loser got 42%. The margin is 58% − 42% = 16% of the total. 16% = 4,800, so total = 4,800 ÷ 0.16 = 30,000.",
+          "steps": [
+            "Loser = 100% − 58% = 42%",
+            "Margin = 16% of total = 4,800",
+            "Total = 4,800 ÷ 0.16 = 30,000"
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "pie",
+            "title": "16% of all votes = 4,800",
+            "note": "Total = 4,800 ÷ 0.16 = 30,000. Winner 17,400, loser 12,600.",
+            "slices": [
+              {
+                "label": "Winner 58%",
+                "value": 17400
+              },
+              {
+                "label": "Loser 42%",
+                "value": 12600
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-percentage-12",
+          "prompt": "A village in Ladakh has 2,500 people, of whom 40% are women. If 30% of the women and 50% of the men are literate, what percentage of the whole village is literate?",
+          "options": [
+            "40%",
+            "42%",
+            "45%",
+            "38%"
+          ],
+          "answer": "B",
+          "explanation": "Women = 1,000, men = 1,500. Literate women = 300, literate men = 750. Total literate = 1,050, which is 1,050/2,500 × 100 = 42%.",
+          "steps": [
+            "Women = 40% of 2,500 = 1,000; men = 1,500",
+            "Literate: 30% of 1,000 = 300; 50% of 1,500 = 750",
+            "1,050 ÷ 2,500 × 100 = 42%"
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "bar",
+            "title": "Literate people out of 2,500",
+            "note": "300 + 750 = 1,050 literate; 1,050 ÷ 2,500 × 100 = 42%",
+            "categories": [
+              "Women",
+              "Men"
+            ],
+            "series": [
+              {
+                "name": "Total",
+                "values": [
+                  1000,
+                  1500
+                ]
+              },
+              {
+                "name": "Literate",
+                "values": [
+                  300,
+                  750
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-percentage-13",
+          "prompt": "The price of an article is first decreased by 20% and then increased by 20%. The final price is ₹2,400. What was the original price?",
+          "options": [
+            "₹2,400",
+            "₹2,500",
+            "₹2,600",
+            "₹2,304"
+          ],
+          "answer": "B",
+          "explanation": "Net multiplier = 0.8 × 1.2 = 0.96. Original = 2,400 ÷ 0.96 = ₹2,500.",
+          "steps": [
+            "Multiplier = 0.8 × 1.2 = 0.96",
+            "Original × 0.96 = 2,400",
+            "Original = ₹2,500"
+          ],
+          "shortcut": "−20% then +20% is a net 4% fall.",
+          "difficulty": "hard",
+          "diagram": {
+            "type": "bar",
+            "title": "−20% then +20% ends lower",
+            "note": "Net change −4%: 2,400 ÷ 0.96 = 2,500",
+            "categories": [
+              "Original",
+              "After −20%",
+              "After +20%"
+            ],
+            "series": [
+              {
+                "name": "Price (₹)",
+                "values": [
+                  2500,
+                  2000,
+                  2400
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-percentage-14",
+          "prompt": "Due to a 20% fall in the price of rice, a person can buy 5 kg more rice for ₹800. What was the original price per kg?",
+          "options": [
+            "₹32",
+            "₹36",
+            "₹45",
+            "₹40"
+          ],
+          "answer": "D",
+          "explanation": "20% of ₹800 = ₹160 is the money saved, and it buys the extra 5 kg at the new price. New price = 160 ÷ 5 = ₹32 per kg. Original = 32 ÷ 0.8 = ₹40 per kg.",
+          "steps": [
+            "Saving = 20% of 800 = ₹160",
+            "New price = 160 ÷ 5 = ₹32 per kg",
+            "Original price = 32 ÷ 0.8 = ₹40"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-percentage-15",
+          "prompt": "Two numbers are 20% and 50% more than a third number. What percentage is the first number of the second?",
+          "options": [
+            "75%",
+            "70%",
+            "80%",
+            "85%"
+          ],
+          "answer": "C",
+          "explanation": "Let the third number be 100. Then the first is 120 and the second is 150. 120/150 × 100 = 80%.",
+          "steps": [
+            "Third = 100 → first = 120, second = 150",
+            "120 ÷ 150 × 100 = 80%"
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "bar",
+            "title": "Take the third number as 100",
+            "note": "120 ÷ 150 × 100 = 80%",
+            "categories": [
+              "Third number",
+              "First (+20%)",
+              "Second (+50%)"
+            ],
+            "series": [
+              {
+                "name": "Value",
+                "values": [
+                  100,
+                  120,
+                  150
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lsb-ratio-average",
+      "title": "Ratio, Proportion, Partnership & Average",
+      "tagline": "Sharing, comparing and finding the middle value — fair shares made simple.",
+      "position": 4,
+      "estimated_minutes": 40,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "A ratio compares two quantities of the same kind: if a class has 12 boys and 18 girls, boys : girls = 12 : 18 = 2 : 3. A proportion says two ratios are equal, like 4 : 6 = 10 : 15.",
+          "Partnership is ratio in business: partners share profit in the ratio of (money invested × time it stayed invested).",
+          "An average is the 'fair share' value: total ÷ number of items. If one value is added or removed, the change in the total tells you the missing number.",
+          "Mixtures are an average of prices or strengths. The alligation rule quickly tells you in what ratio two items must be mixed to get a given average.",
+          "In the Ladakh SSB Paper-I you can expect about 2 questions from ratio, partnership, average and mixtures."
+        ],
+        "real_life": "Two friends start a small guest-house in Nubra. One puts in ₹40,000 for the whole year, the other ₹60,000 but only for 8 months. At the end of the season, they share profit in the ratio 40,000 × 12 : 60,000 × 8 = 1 : 1. That is partnership — ratio with time.",
+        "key_concepts": [
+          {
+            "title": "Dividing in a ratio",
+            "body": "To divide an amount in the ratio a : b, the shares are a/(a + b) and b/(a + b) of the total.",
+            "example": "₹1,200 in 3 : 5 → 3/8 × 1,200 = 450 and 5/8 × 1,200 = 750",
+            "diagram": {
+              "type": "bar",
+              "title": "₹1,200 in the ratio 3 : 5",
+              "note": "3 + 5 = 8 parts; one part = ₹150. Shares ₹450 and ₹750.",
+              "categories": [
+                "First (3 parts)",
+                "Second (5 parts)"
+              ],
+              "series": [
+                {
+                  "name": "Share (₹)",
+                  "values": [
+                    450,
+                    750
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "title": "Combining ratios",
+            "body": "If A : B and B : C are given, make B the same in both (use the LCM of the two B values), then write A : B : C.",
+            "example": "A : B = 2 : 3, B : C = 4 : 5 → 8 : 12 and 12 : 15 → 8 : 12 : 15",
+            "diagram": {
+              "type": "bar",
+              "title": "A : B : C = 8 : 12 : 15",
+              "note": "B is made 12 in both ratios (LCM of 3 and 4).",
+              "categories": [
+                "A",
+                "B",
+                "C"
+              ],
+              "series": [
+                {
+                  "name": "Parts",
+                  "values": [
+                    8,
+                    12,
+                    15
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "title": "Proportionals",
+            "body": "In a : b = c : d, d is the fourth proportional: d = bc/a. The mean proportional between a and b is √(ab).",
+            "example": "Fourth proportional to 4, 6, 10 = 6 × 10 ÷ 4 = 15"
+          },
+          {
+            "title": "Partnership",
+            "body": "Profit is shared in the ratio of capital × time for each partner.",
+            "example": "₹8,000 for 12 months and ₹12,000 for 9 months → 96,000 : 108,000 = 8 : 9",
+            "diagram": {
+              "type": "bar",
+              "title": "Capital × months",
+              "note": "96,000 : 1,08,000 = 8 : 9, so the profit is shared 8 : 9.",
+              "categories": [
+                "₹8,000 × 12",
+                "₹12,000 × 9"
+              ],
+              "series": [
+                {
+                  "name": "Capital × months",
+                  "values": [
+                    96000,
+                    108000
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "title": "Average",
+            "body": "Average = sum ÷ count, so sum = average × count. When a value is added or removed, compare the totals before and after.",
+            "example": "Average of 5 numbers is 40 → total 200"
+          },
+          {
+            "title": "Alligation (mixtures)",
+            "body": "Mixing a cheaper item (price c) and a dearer item (price d) to get mean price m: Cheaper : Dearer = (d − m) : (m − c).",
+            "example": "₹40 and ₹55 to get ₹45 → (55 − 45) : (45 − 40) = 10 : 5 = 2 : 1"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "New average after adding one value",
+            "trick": "New value = old average + (number of values after adding) × (increase in average).",
+            "example": "Average 36 over 16 innings rises by 3 after the 17th → 17th score = 36 + 17 × 3 = 87"
+          },
+          {
+            "title": "Teacher joins the class",
+            "trick": "Teacher's age = new average + (old count) × (rise in average).",
+            "example": "30 students average 14, with teacher 15 → teacher = 15 + 30 × 1 = 45"
+          },
+          {
+            "title": "Ratio change by adding/subtracting",
+            "trick": "Write the numbers as ax and bx, apply the change, and cross-multiply to find x.",
+            "example": "5x − 6 : 7x − 6 = 3 : 5 → x = 3"
+          },
+          {
+            "title": "Average of consecutive numbers",
+            "trick": "Average of numbers in an equal-step sequence = (first + last) ÷ 2.",
+            "example": "1 to 10 → (1 + 10) ÷ 2 = 5.5"
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Divide or combine ratios",
+            "how_to_spot": "'Divide ₹X in the ratio', or A : B and B : C both given.",
+            "approach": "Use parts of the total; for combining, equalise the common term."
+          },
+          {
+            "name": "Partnership",
+            "how_to_spot": "Investments with different amounts or joining times, and a profit to share.",
+            "approach": "Multiply each capital by its months, reduce the ratio, share the profit."
+          },
+          {
+            "name": "Average — add, remove or replace",
+            "how_to_spot": "An average changes when a person, score or number joins or leaves.",
+            "approach": "Work with totals: new total − old total = the value added."
+          },
+          {
+            "name": "Mixtures and alligation",
+            "how_to_spot": "Two prices or strengths and a mean value; or adding water to milk.",
+            "approach": "Use alligation for ratios; for adding water, keep the milk quantity fixed."
+          }
+        ],
+        "common_mistakes": [
+          "Ignoring time in partnership — money that stays for fewer months earns a smaller share.",
+          "Combining A : B and B : C without making B equal first.",
+          "Averaging the averages of two groups of different sizes — always go through totals.",
+          "In mixture questions, changing the quantity of milk when only water is added.",
+          "Writing alligation the wrong way round — the cheaper item's share is (dearer − mean)."
+        ],
+        "speed_tips": [
+          "Use 'parts' thinking: in 3 : 5, there are 8 parts in all.",
+          "Check ratio answers in the options by plugging them back into the condition.",
+          "For averages, write the totals as numbers before doing anything else."
+        ],
+        "remember": [
+          "Share = (part ÷ total parts) × amount",
+          "Fourth proportional d = bc/a; mean proportional = √(ab)",
+          "Partnership ratio = capital × time",
+          "Sum = average × count",
+          "Alligation: cheaper : dearer = (d − m) : (m − c)"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Divide ₹2,800 between A and B in the ratio 3 : 4. What is B's share?",
+          "steps": [
+            "Total parts = 3 + 4 = 7",
+            "One part = 2,800 ÷ 7 = 400",
+            "B = 4 parts = ₹1,600"
+          ],
+          "answer": "₹1,600",
+          "options": [
+            "₹1,600",
+            "₹1,200",
+            "₹2,100",
+            "₹1,400"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "bar",
+            "title": "₹2,800 in the ratio 3 : 4",
+            "note": "7 parts of ₹400 each: A gets ₹1,200, B gets ₹1,600.",
+            "categories": [
+              "A (3 parts)",
+              "B (4 parts)"
+            ],
+            "series": [
+              {
+                "name": "Share (₹)",
+                "values": [
+                  1200,
+                  1600
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "The average of 6 numbers is 25. If one number is removed, the average of the rest is 24. Which number was removed?",
+          "steps": [
+            "Total of 6 numbers = 6 × 25 = 150",
+            "Total of 5 numbers = 5 × 24 = 120",
+            "Removed number = 150 − 120 = 30"
+          ],
+          "answer": "30",
+          "options": [
+            "30",
+            "24",
+            "25",
+            "6"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "bar",
+            "title": "Compare the totals",
+            "note": "150 − 120 = 30 is the number taken out.",
+            "categories": [
+              "Total of 6 numbers",
+              "Total of 5 numbers"
+            ],
+            "series": [
+              {
+                "name": "Total",
+                "values": [
+                  150,
+                  120
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "A invests ₹30,000 for 12 months and B invests ₹45,000 for 6 months. Out of a profit of ₹7,000, what is A's share?",
+          "steps": [
+            "A : B = 30,000 × 12 : 45,000 × 6 = 3,60,000 : 2,70,000",
+            "= 4 : 3",
+            "A's share = 4/7 × 7,000 = ₹4,000"
+          ],
+          "answer": "₹4,000",
+          "options": [
+            "₹3,000",
+            "₹2,800",
+            "₹4,000",
+            "₹3,500"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "pie",
+            "title": "Profit ₹7,000 shared 4 : 3",
+            "slices": [
+              {
+                "label": "A (4 parts) ₹4,000",
+                "value": 4000
+              },
+              {
+                "label": "B (3 parts) ₹3,000",
+                "value": 3000
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-ratio-average-01",
+          "prompt": "₹1,200 is divided between two people in the ratio 3 : 5. What is the larger share?",
+          "options": [
+            "₹750",
+            "₹450",
+            "₹720",
+            "₹800"
+          ],
+          "answer": "A",
+          "explanation": "Total parts = 8. One part = 1,200 ÷ 8 = 150. The larger share = 5 × 150 = ₹750.",
+          "steps": [
+            "3 + 5 = 8 parts",
+            "1 part = ₹150",
+            "5 parts = ₹750"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ratio-average-02",
+          "prompt": "What is the average of 12, 18, 25, 31 and 44?",
+          "options": [
+            "25",
+            "27",
+            "26",
+            "28"
+          ],
+          "answer": "C",
+          "explanation": "Sum = 12 + 18 + 25 + 31 + 44 = 130. Average = 130 ÷ 5 = 26.",
+          "steps": [
+            "Sum = 130",
+            "130 ÷ 5 = 26"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ratio-average-03",
+          "prompt": "What is the fourth proportional to 4, 6 and 10?",
+          "options": [
+            "12",
+            "16",
+            "20",
+            "15"
+          ],
+          "answer": "D",
+          "explanation": "If 4 : 6 = 10 : d, then d = 6 × 10 ÷ 4 = 15.",
+          "steps": [
+            "4 : 6 = 10 : d",
+            "d = (6 × 10) ÷ 4 = 15"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ratio-average-04",
+          "prompt": "If A : B = 2 : 3 and B : C = 4 : 5, then A : B : C = ?",
+          "options": [
+            "2 : 3 : 5",
+            "8 : 12 : 15",
+            "8 : 12 : 5",
+            "4 : 6 : 15"
+          ],
+          "answer": "B",
+          "explanation": "Make B equal: multiply the first ratio by 4 (8 : 12) and the second by 3 (12 : 15). So A : B : C = 8 : 12 : 15.",
+          "steps": [
+            "LCM of 3 and 4 = 12",
+            "A : B = 8 : 12, B : C = 12 : 15",
+            "A : B : C = 8 : 12 : 15"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ratio-average-05",
+          "prompt": "What is the average of the first 10 natural numbers?",
+          "options": [
+            "5",
+            "5.5",
+            "6",
+            "55"
+          ],
+          "answer": "B",
+          "explanation": "The numbers 1 to 10 add up to 55. Average = 55 ÷ 10 = 5.5. (Or (1 + 10) ÷ 2 = 5.5.)",
+          "steps": [
+            "Sum of 1 to 10 = 55",
+            "55 ÷ 10 = 5.5"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-ratio-average-06",
+          "prompt": "What is the mean proportional between 9 and 16?",
+          "options": [
+            "12.5",
+            "13",
+            "144",
+            "12"
+          ],
+          "answer": "D",
+          "explanation": "Mean proportional = √(9 × 16) = √144 = 12.",
+          "steps": [
+            "√(9 × 16)",
+            "= √144 = 12"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ratio-average-07",
+          "prompt": "A invests ₹40,000 for 12 months and B invests ₹60,000 for 8 months in a business. The total profit is ₹15,000. What is B's share?",
+          "options": [
+            "₹9,000",
+            "₹6,000",
+            "₹7,500",
+            "₹8,000"
+          ],
+          "answer": "C",
+          "explanation": "A : B = 40,000 × 12 : 60,000 × 8 = 4,80,000 : 4,80,000 = 1 : 1. So B gets half of ₹15,000 = ₹7,500.",
+          "steps": [
+            "A = 40,000 × 12 = 4,80,000",
+            "B = 60,000 × 8 = 4,80,000",
+            "Ratio 1 : 1 → B = ₹7,500"
+          ],
+          "shortcut": "Do not forget the months.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "pie",
+            "title": "Equal capital × months → equal shares",
+            "note": "40,000 × 12 = 60,000 × 8 = 4,80,000, so ₹15,000 is split 1 : 1.",
+            "slices": [
+              {
+                "label": "A ₹7,500",
+                "value": 7500
+              },
+              {
+                "label": "B ₹7,500",
+                "value": 7500
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-ratio-average-08",
+          "prompt": "The average of 5 numbers is 40. When one number is removed, the average of the remaining numbers is 38. Which number was removed?",
+          "options": [
+            "48",
+            "42",
+            "46",
+            "50"
+          ],
+          "answer": "A",
+          "explanation": "Total of 5 = 200. Total of 4 = 152. Removed number = 200 − 152 = 48.",
+          "steps": [
+            "5 × 40 = 200",
+            "4 × 38 = 152",
+            "200 − 152 = 48"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ratio-average-09",
+          "prompt": "The average age of 30 students is 14 years. When the teacher's age is included, the average becomes 15 years. What is the teacher's age?",
+          "options": [
+            "44 years",
+            "46 years",
+            "30 years",
+            "45 years"
+          ],
+          "answer": "D",
+          "explanation": "Students' total = 30 × 14 = 420. With teacher, total = 31 × 15 = 465. Teacher = 465 − 420 = 45 years.",
+          "steps": [
+            "30 × 14 = 420",
+            "31 × 15 = 465",
+            "465 − 420 = 45 years"
+          ],
+          "shortcut": "15 + 30 × 1 = 45.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-ratio-average-10",
+          "prompt": "A 40-litre mixture contains milk and water in the ratio 3 : 1. How much water must be added to make the ratio 3 : 2?",
+          "options": [
+            "5 litres",
+            "10 litres",
+            "8 litres",
+            "12 litres"
+          ],
+          "answer": "B",
+          "explanation": "Milk = 30 L, water = 10 L. For 3 : 2, water should be 30 × 2/3 = 20 L. Add 20 − 10 = 10 litres.",
+          "steps": [
+            "Milk = 3/4 × 40 = 30 L, water = 10 L",
+            "Needed water = 30 × 2 ÷ 3 = 20 L",
+            "Add 20 − 10 = 10 litres"
+          ],
+          "difficulty": "medium",
+          "diagram": {
+            "type": "bar",
+            "title": "Milk stays 30 L; water goes from 10 L to 20 L",
+            "note": "30 : 20 = 3 : 2, so 10 litres of water is added.",
+            "categories": [
+              "Before",
+              "After adding water"
+            ],
+            "series": [
+              {
+                "name": "Milk",
+                "values": [
+                  30,
+                  30
+                ]
+              },
+              {
+                "name": "Water",
+                "values": [
+                  10,
+                  20
+                ]
+              }
+            ],
+            "unit": "litres"
+          }
+        },
+        {
+          "id": "lsb-ratio-average-11",
+          "prompt": "Two numbers are in the ratio 5 : 7. If 6 is subtracted from each, the ratio becomes 3 : 5. What is the larger number?",
+          "options": [
+            "21",
+            "28",
+            "35",
+            "14"
+          ],
+          "answer": "A",
+          "explanation": "(5x − 6) : (7x − 6) = 3 : 5. Cross-multiply: 25x − 30 = 21x − 18, so 4x = 12 and x = 3. The numbers are 15 and 21; the larger is 21.",
+          "steps": [
+            "5(5x − 6) = 3(7x − 6)",
+            "25x − 30 = 21x − 18 → x = 3",
+            "Larger = 7 × 3 = 21"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ratio-average-12",
+          "prompt": "The average of 11 results is 50. The average of the first six is 49 and the average of the last six is 52. What is the sixth result?",
+          "options": [
+            "54",
+            "50",
+            "56",
+            "58"
+          ],
+          "answer": "C",
+          "explanation": "First six total = 294, last six total = 312. Together they count the sixth result twice: 294 + 312 = 606. All 11 total = 550. Sixth result = 606 − 550 = 56.",
+          "steps": [
+            "6 × 49 = 294, 6 × 52 = 312",
+            "294 + 312 = 606 (sixth counted twice)",
+            "11 × 50 = 550",
+            "606 − 550 = 56"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ratio-average-13",
+          "prompt": "A starts a business with ₹8,000. After 3 months, B joins with ₹12,000. At the end of the year, the profit is ₹8,500. What is B's share?",
+          "options": [
+            "₹4,000",
+            "₹5,100",
+            "₹4,500",
+            "₹4,250"
+          ],
+          "answer": "C",
+          "explanation": "A = 8,000 × 12 = 96,000; B = 12,000 × 9 = 1,08,000. Ratio = 8 : 9. B's share = 9/17 × 8,500 = ₹4,500.",
+          "steps": [
+            "A: 8,000 × 12 = 96,000",
+            "B: 12,000 × 9 = 1,08,000",
+            "Ratio 8 : 9, total 17 parts",
+            "B = 9 × 500 = ₹4,500"
+          ],
+          "difficulty": "hard",
+          "diagram": {
+            "type": "pie",
+            "title": "Profit ₹8,500 shared 8 : 9",
+            "note": "A: 8,000 × 12; B: 12,000 × 9 (B joins after 3 months).",
+            "slices": [
+              {
+                "label": "A ₹4,000",
+                "value": 4000
+              },
+              {
+                "label": "B ₹4,500",
+                "value": 4500
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsb-ratio-average-14",
+          "prompt": "In what ratio must rice costing ₹40 per kg be mixed with rice costing ₹55 per kg so that the mixture costs ₹45 per kg?",
+          "options": [
+            "2 : 1",
+            "1 : 2",
+            "3 : 2",
+            "2 : 3"
+          ],
+          "answer": "A",
+          "explanation": "By alligation, cheaper : dearer = (55 − 45) : (45 − 40) = 10 : 5 = 2 : 1.",
+          "steps": [
+            "Cheaper share = 55 − 45 = 10",
+            "Dearer share = 45 − 40 = 5",
+            "Ratio = 10 : 5 = 2 : 1"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-ratio-average-15",
+          "prompt": "A batsman scores 87 runs in his 17th innings and thereby increases his average by 3. What is his average after the 17th innings?",
+          "options": [
+            "36",
+            "40",
+            "42",
+            "39"
+          ],
+          "answer": "D",
+          "explanation": "Let the old average be x. 16x + 87 = 17(x + 3), so x = 87 − 51 = 36. New average = 36 + 3 = 39.",
+          "steps": [
+            "16x + 87 = 17x + 51",
+            "x = 36",
+            "New average = 39"
+          ],
+          "shortcut": "Old average = 87 − 17 × 3 = 36; new = 39.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-profit-loss",
+      "title": "Profit, Loss & Discount",
+      "tagline": "Cost price, selling price, marked price and discounts — think like a shopkeeper.",
+      "position": 5,
+      "estimated_minutes": 40,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Every shop deal has a cost price (CP — what the shopkeeper paid) and a selling price (SP — what the customer pays). If SP is more than CP, there is a profit; if less, a loss. Profit and loss percentages are always calculated on the CP.",
+          "Many shops also put a marked price (MP, the price on the tag) and then give a discount. Discount is always calculated on the MP. So a question can have three prices: CP < SP ≤ MP.",
+          "The fastest method is the multiplier: a 20% profit means SP = 1.2 × CP; a 15% discount means SP = 0.85 × MP. Chains of profits, losses and discounts become simple multiplication.",
+          "In the Ladakh SSB Paper-I you can expect about 2 questions from profit, loss and discount."
+        ],
+        "real_life": "A shawl seller in Leh buys a pashmina shawl for ₹4,000, puts a tag of ₹6,000 and gives a 'festival discount' of 20%. The customer pays ₹4,800. The seller still earns ₹800, a 20% profit on his cost. Tag price, discount and profit all in one sale.",
+        "key_concepts": [
+          {
+            "title": "Profit and loss %",
+            "body": "Profit = SP − CP; Loss = CP − SP. Profit % = Profit ÷ CP × 100. Loss % = Loss ÷ CP × 100.",
+            "example": "CP ₹400, SP ₹500 → profit ₹100 → 100/400 × 100 = 25%"
+          },
+          {
+            "title": "Finding SP or CP",
+            "body": "SP = CP × (100 + profit%)/100 or CP × (100 − loss%)/100. To find CP from SP, divide instead of multiply.",
+            "example": "SP ₹540 at 20% profit → CP = 540 ÷ 1.2 = ₹450"
+          },
+          {
+            "title": "Marked price and discount",
+            "body": "Discount is on the marked price. SP = MP × (100 − discount%)/100.",
+            "example": "MP ₹1,200, discount 15% → SP = 1,200 × 0.85 = ₹1,020"
+          },
+          {
+            "title": "Successive discounts",
+            "body": "Two discounts a% and b% equal a single discount of a + b − ab/100. For three or more, multiply the multipliers.",
+            "example": "20% and 10% → 20 + 10 − 2 = 28%"
+          },
+          {
+            "title": "Mark-up with discount",
+            "body": "If goods are marked m% above CP and a discount d% is given, SP = CP × (1 + m/100)(1 − d/100).",
+            "example": "Marked 40% up, 20% off → 1.4 × 0.8 = 1.12 → 12% profit"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Same SP, same % gain and loss",
+            "trick": "If two items are sold at the same price, one at x% gain and the other at x% loss, there is always a LOSS of x²/100 %.",
+            "example": "10% gain and 10% loss → loss of 1%"
+          },
+          {
+            "title": "CP of x items = SP of y items",
+            "trick": "Profit % = (x − y)/y × 100.",
+            "example": "CP of 20 = SP of 16 → (20 − 16)/16 × 100 = 25%"
+          },
+          {
+            "title": "False weights",
+            "trick": "Profit % = (true weight − false weight) ÷ false weight × 100.",
+            "example": "900 g for 1 kg → 100/900 × 100 = 11 1/9%"
+          },
+          {
+            "title": "Use 100 as CP",
+            "trick": "Assume CP = ₹100 when no amount is given; percentages become rupees.",
+            "example": "Marked 60% above and 25% off: MP = 160, SP = 120 → 20% profit"
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Direct profit / loss",
+            "how_to_spot": "CP and SP given, or one of them with a percentage.",
+            "approach": "Use multipliers on CP."
+          },
+          {
+            "name": "Marked price and discounts",
+            "how_to_spot": "'Marked price', 'list price', 'discount', 'successive discounts'.",
+            "approach": "Discounts on MP; combine with a + b − ab/100 or multiply multipliers."
+          },
+          {
+            "name": "Two items or chain of sales",
+            "how_to_spot": "Two articles at the same SP, or A sells to B, B sells to C.",
+            "approach": "Find each CP separately, or multiply the chain of multipliers."
+          },
+          {
+            "name": "Dishonest dealer / free items",
+            "how_to_spot": "False weights, 'one free with every …'.",
+            "approach": "Compare what the customer pays with what the dealer actually gives."
+          }
+        ],
+        "common_mistakes": [
+          "Calculating profit % on SP instead of CP.",
+          "Calculating discount % on CP instead of MP.",
+          "Adding successive discounts: 20% + 10% is 28%, not 30%.",
+          "Thinking a 10% gain on one item and a 10% loss on another always cancel out.",
+          "Forgetting to divide (not multiply) when going back from SP to CP."
+        ],
+        "speed_tips": [
+          "Write every percentage as a multiplier: +25% = × 5/4, −20% = × 4/5.",
+          "Assume CP = 100 when the question gives only percentages.",
+          "In chain sales, multiply all multipliers in one line."
+        ],
+        "remember": [
+          "Profit/loss % is on CP; discount % is on MP",
+          "SP = CP × (100 ± p)/100",
+          "Successive discounts a, b → a + b − ab/100",
+          "Same SP, x% gain and x% loss → loss of x²/100 %",
+          "False weight profit % = error ÷ false weight × 100"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A shawl is bought for ₹4,000, marked at ₹6,000 and sold after a 20% discount. What is the profit percentage?",
+          "steps": [
+            "SP = 6,000 × 0.8 = ₹4,800",
+            "Profit = 4,800 − 4,000 = ₹800",
+            "Profit % = 800 ÷ 4,000 × 100 = 20%"
+          ],
+          "answer": "20%",
+          "options": [
+            "16⅔%",
+            "20%",
+            "50%",
+            "25%"
+          ],
+          "correct": "B",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "What single discount is equal to two successive discounts of 20% and 10%?",
+          "steps": [
+            "Use a + b − ab/100",
+            "20 + 10 − (20 × 10)/100 = 30 − 2",
+            "= 28%"
+          ],
+          "answer": "28%",
+          "options": [
+            "30%",
+            "32%",
+            "27%",
+            "28%"
+          ],
+          "correct": "D",
+          "shortcut": "Check with ₹100: 100 → 80 → 72; discount 28%.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "An article is sold for ₹1,140 at a loss of 5%. At what price should it be sold to gain 10%?",
+          "steps": [
+            "CP = 1,140 ÷ 0.95 = ₹1,200",
+            "SP for 10% gain = 1,200 × 1.1",
+            "= ₹1,320"
+          ],
+          "answer": "₹1,320",
+          "options": [
+            "₹1,254",
+            "₹1,320",
+            "₹1,311",
+            "₹1,200"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-profit-loss-01",
+          "prompt": "An article is bought for ₹400 and sold for ₹500. What is the profit percentage?",
+          "options": [
+            "20%",
+            "25%",
+            "30%",
+            "15%"
+          ],
+          "answer": "B",
+          "explanation": "Profit = ₹100. Profit % = 100 ÷ 400 × 100 = 25%.",
+          "steps": [
+            "Profit = 500 − 400 = 100",
+            "100 ÷ 400 × 100 = 25%"
+          ],
+          "shortcut": "Profit % is on CP, not SP.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-profit-loss-02",
+          "prompt": "An article costing ₹750 is sold at a loss of 12%. What is the selling price?",
+          "options": [
+            "₹690",
+            "₹640",
+            "₹650",
+            "₹660"
+          ],
+          "answer": "D",
+          "explanation": "SP = 750 × 88/100 = ₹660.",
+          "steps": [
+            "Loss = 12% of 750 = 90",
+            "SP = 750 − 90 = ₹660"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-profit-loss-03",
+          "prompt": "The marked price of a jacket is ₹1,200. A discount of 15% is given. What is the selling price?",
+          "options": [
+            "₹1,020",
+            "₹1,050",
+            "₹1,000",
+            "₹980"
+          ],
+          "answer": "A",
+          "explanation": "Discount = 15% of 1,200 = ₹180. SP = 1,200 − 180 = ₹1,020.",
+          "steps": [
+            "15% of 1,200 = 180",
+            "1,200 − 180 = ₹1,020"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-profit-loss-04",
+          "prompt": "By selling an article for ₹540, a shopkeeper gains 20%. What is the cost price?",
+          "options": [
+            "₹432",
+            "₹440",
+            "₹450",
+            "₹460"
+          ],
+          "answer": "C",
+          "explanation": "SP = 1.2 × CP, so CP = 540 ÷ 1.2 = ₹450.",
+          "steps": [
+            "SP = CP × 1.2",
+            "CP = 540 ÷ 1.2 = ₹450"
+          ],
+          "shortcut": "Do not take 20% of 540 — divide by 1.2.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-profit-loss-05",
+          "prompt": "Two successive discounts of 20% and 10% are equal to a single discount of:",
+          "options": [
+            "30%",
+            "25%",
+            "28%",
+            "27%"
+          ],
+          "answer": "C",
+          "explanation": "Single discount = 20 + 10 − (20 × 10)/100 = 28%.",
+          "steps": [
+            "a + b − ab/100",
+            "30 − 2 = 28%"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-profit-loss-06",
+          "prompt": "The cost price of 20 articles is equal to the selling price of 16 articles. What is the profit percentage?",
+          "options": [
+            "25%",
+            "20%",
+            "16%",
+            "30%"
+          ],
+          "answer": "A",
+          "explanation": "Let each article cost ₹1. CP of 20 = ₹20 = SP of 16, so SP of 1 = 20/16 = 1.25. Profit = 25%.",
+          "steps": [
+            "CP of 1 = ₹1, SP of 1 = 20/16 = ₹1.25",
+            "Profit % = 0.25 × 100 = 25%"
+          ],
+          "shortcut": "(20 − 16)/16 × 100 = 25%.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-profit-loss-07",
+          "prompt": "A shopkeeper marks his goods 40% above the cost price and gives a discount of 20%. What is his profit percentage?",
+          "options": [
+            "20%",
+            "10%",
+            "15%",
+            "12%"
+          ],
+          "answer": "D",
+          "explanation": "Take CP = 100. MP = 140. SP = 140 × 0.8 = 112. Profit = 12%.",
+          "steps": [
+            "CP = 100 → MP = 140",
+            "SP = 140 × 0.8 = 112",
+            "Profit = 12%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-profit-loss-08",
+          "prompt": "A dishonest dealer claims to sell at cost price but uses a 900 g weight in place of 1 kg. What is his profit percentage?",
+          "options": [
+            "10%",
+            "11 1/9%",
+            "9 1/11%",
+            "12 1/2%"
+          ],
+          "answer": "B",
+          "explanation": "He gives 900 g but charges for 1,000 g. Profit = 100 g on 900 g = 100/900 × 100 = 11 1/9%.",
+          "steps": [
+            "Gain = 1,000 − 900 = 100 g",
+            "Profit % = 100 ÷ 900 × 100 = 11 1/9%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-profit-loss-09",
+          "prompt": "By selling an article for ₹1,140, a man loses 5%. At what price should he sell it to gain 10%?",
+          "options": [
+            "₹1,320",
+            "₹1,254",
+            "₹1,300",
+            "₹1,340"
+          ],
+          "answer": "A",
+          "explanation": "CP = 1,140 ÷ 0.95 = ₹1,200. For a 10% gain, SP = 1,200 × 1.1 = ₹1,320.",
+          "steps": [
+            "CP = 1,140 ÷ 0.95 = 1,200",
+            "SP = 1,200 × 1.1 = ₹1,320"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-profit-loss-10",
+          "prompt": "A man buys oranges at 6 for ₹10 and sells them at 4 for ₹10. What is his profit percentage?",
+          "options": [
+            "40%",
+            "25%",
+            "50%",
+            "33 1/3%"
+          ],
+          "answer": "C",
+          "explanation": "Buy 12 oranges for ₹20 (2 lots of 6). Sell 12 oranges for ₹30 (3 lots of 4). Profit = ₹10 on ₹20 = 50%.",
+          "steps": [
+            "Take 12 oranges (LCM of 6 and 4)",
+            "CP = ₹20, SP = ₹30",
+            "Profit % = 10/20 × 100 = 50%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-profit-loss-11",
+          "prompt": "Two articles are sold for ₹990 each. One is sold at a 10% gain and the other at a 10% loss. What is the overall result?",
+          "options": [
+            "No profit, no loss",
+            "1% loss",
+            "1% gain",
+            "2% loss"
+          ],
+          "answer": "B",
+          "explanation": "CP of first = 990 ÷ 1.1 = ₹900; CP of second = 990 ÷ 0.9 = ₹1,100. Total CP = ₹2,000, total SP = ₹1,980. Loss = ₹20 = 1% loss.",
+          "steps": [
+            "CP₁ = 900, CP₂ = 1,100",
+            "Total CP = 2,000; total SP = 1,980",
+            "Loss = 20/2,000 × 100 = 1%"
+          ],
+          "shortcut": "Same SP, x% gain and x% loss → loss of x²/100 = 1%.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-profit-loss-12",
+          "prompt": "After allowing a discount of 25% on the marked price, a trader still makes a profit of 20%. By what percentage is the marked price above the cost price?",
+          "options": [
+            "45%",
+            "50%",
+            "55%",
+            "60%"
+          ],
+          "answer": "D",
+          "explanation": "Let CP = 100. SP = 120. SP = 0.75 × MP, so MP = 120 ÷ 0.75 = 160. MP is 60% above CP.",
+          "steps": [
+            "CP = 100 → SP = 120",
+            "MP = 120 ÷ 0.75 = 160",
+            "Mark-up = 60%"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-profit-loss-13",
+          "prompt": "What is the selling price of an item marked at ₹5,000 after successive discounts of 20%, 10% and 5%?",
+          "options": [
+            "₹3,250",
+            "₹3,500",
+            "₹3,600",
+            "₹3,420"
+          ],
+          "answer": "D",
+          "explanation": "5,000 × 0.8 = 4,000; 4,000 × 0.9 = 3,600; 3,600 × 0.95 = ₹3,420.",
+          "steps": [
+            "After 20%: 4,000",
+            "After 10%: 3,600",
+            "After 5%: 3,420"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-profit-loss-14",
+          "prompt": "A trader marks goods 50% above cost price, gives a 10% discount, and also gives one article free with every 5 bought. What is his profit percentage?",
+          "options": [
+            "15%",
+            "12.5%",
+            "10%",
+            "35%"
+          ],
+          "answer": "B",
+          "explanation": "Let CP = ₹100 per article. SP per paid article = 150 × 0.9 = ₹135. The customer pays for 5 (₹675) and takes 6 (cost ₹600). Profit = 75/600 × 100 = 12.5%.",
+          "steps": [
+            "MP = 150, SP = 135 per article",
+            "Paid: 5 × 135 = 675; given: 6 articles costing 600",
+            "Profit % = 75 ÷ 600 × 100 = 12.5%"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-profit-loss-15",
+          "prompt": "A sells a bicycle to B at a 20% profit. B sells it to C at a 10% loss. If C pays ₹2,160, what did A pay for it?",
+          "options": [
+            "₹2,000",
+            "₹1,800",
+            "₹2,100",
+            "₹2,200"
+          ],
+          "answer": "A",
+          "explanation": "A's cost × 1.2 × 0.9 = 2,160. So A's cost = 2,160 ÷ 1.08 = ₹2,000.",
+          "steps": [
+            "Combined multiplier = 1.2 × 0.9 = 1.08",
+            "A's cost = 2,160 ÷ 1.08 = ₹2,000"
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-interest",
+      "title": "Simple & Compound Interest",
+      "tagline": "How money grows — straight lines with SI, snowballs with CI.",
+      "position": 6,
+      "estimated_minutes": 40,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Interest is the extra money paid for using someone else's money. The original amount is the principal (P), the yearly percentage is the rate (R) and the period is the time (T). Principal + interest = amount (A).",
+          "In simple interest (SI), interest is calculated only on the original principal, so it is the same every year. In compound interest (CI), each year's interest is added to the principal, and the next year's interest is calculated on this bigger amount — interest on interest.",
+          "For 1 year, SI and CI are the same. From the second year onward CI is larger, and the gap grows each year. 'Compounded half-yearly' means the rate is halved and the number of periods is doubled.",
+          "In the Ladakh SSB Paper-I you can expect about 2 questions from simple and compound interest."
+        ],
+        "real_life": "If you keep ₹10,000 in a bank at 10% compound interest, after one year you have ₹11,000. In the second year the bank pays 10% on ₹11,000, not on ₹10,000, so you get ₹1,100 and end with ₹12,100. With simple interest you would have only ₹12,000. That extra ₹100 is 'interest on interest'.",
+        "key_concepts": [
+          {
+            "title": "Simple interest",
+            "body": "SI = P × R × T ÷ 100. Amount = P + SI. The interest is the same every year.",
+            "example": "₹5,000 at 8% for 3 years → 5,000 × 8 × 3 ÷ 100 = ₹1,200"
+          },
+          {
+            "title": "Compound interest",
+            "body": "A = P(1 + R/100)ᵀ; CI = A − P.",
+            "example": "₹10,000 at 10% for 2 years → 10,000 × 1.21 = 12,100 → CI ₹2,100"
+          },
+          {
+            "title": "Half-yearly compounding",
+            "body": "Use rate R/2 and time 2T (number of half-years). Quarterly: R/4 and 4T.",
+            "example": "10% p.a. half-yearly for 1 year → 5% for 2 periods"
+          },
+          {
+            "title": "CI − SI for 2 and 3 years",
+            "body": "2 years: CI − SI = P(R/100)². 3 years: CI − SI = P(R/100)²(3 + R/100).",
+            "example": "₹15,000, 8%, 2 years → 15,000 × 0.0064 = ₹96"
+          },
+          {
+            "title": "Two amounts in consecutive years (CI)",
+            "body": "In CI, the amount for year n+1 divided by the amount for year n equals (1 + R/100). This gives the rate directly.",
+            "example": "₹4,840 then ₹5,324 → 5,324/4,840 = 1.1 → R = 10%"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Doubling with SI",
+            "trick": "If a sum doubles in T years at SI, the interest equals P every T years. To become n times, it needs (n − 1) × T years.",
+            "example": "Doubles in 6 years → 4 times in 3 × 6 = 18 years"
+          },
+          {
+            "title": "Doubling with CI",
+            "trick": "If a sum becomes 2 times in T years at CI, it becomes 4 times in 2T, 8 times in 3T years (powers of 2).",
+            "example": "Doubles in 4 years → 8 times (2³) in 12 years"
+          },
+          {
+            "title": "Two SI amounts",
+            "trick": "With SI, the difference between two amounts = SI for the difference in years. Then subtract to find P.",
+            "example": "₹6,200 in 3 years, ₹7,000 in 5 years → SI for 2 years = 800 → 400 per year → P = 6,200 − 1,200 = 5,000"
+          },
+          {
+            "title": "Compound 10% quickly",
+            "trick": "10% for 2 years = 21%, for 3 years = 33.1%. 20% for 2 years = 44%.",
+            "example": "₹8,000 for 2 years at 10% CI → 8,000 × 1.21 = 9,680"
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Direct SI / CI",
+            "how_to_spot": "P, R, T given and SI, CI or amount asked.",
+            "approach": "Use the formulas directly; for CI with 2 years, use the % shortcut."
+          },
+          {
+            "name": "Find P, R or T",
+            "how_to_spot": "Interest or amount given, one of P, R, T missing.",
+            "approach": "SI: rearrange P × R × T/100. CI: divide by (1 + R/100)ᵀ."
+          },
+          {
+            "name": "Difference between CI and SI",
+            "how_to_spot": "'difference between CI and SI'.",
+            "approach": "Use P(R/100)² for 2 years and P(R/100)²(3 + R/100) for 3 years."
+          },
+          {
+            "name": "Half-yearly / multiples / doubling",
+            "how_to_spot": "'compounded half-yearly', 'doubles in', 'becomes 4 times'.",
+            "approach": "Halve the rate and double the periods; use the doubling shortcuts."
+          }
+        ],
+        "common_mistakes": [
+          "Using the SI formula when the question says compound interest.",
+          "For half-yearly compounding, forgetting to both halve the rate AND double the number of periods.",
+          "Giving the amount when the question asks for interest (or the other way round).",
+          "With SI doubling, thinking 4 times needs 2T years — it needs 3T years.",
+          "Calculating each year's CI on the original principal."
+        ],
+        "speed_tips": [
+          "Remember: 10% CI for 2 years = 21%, 3 years = 33.1%; 5% for 2 years = 10.25%.",
+          "For CI − SI questions, use the formula instead of finding CI and SI separately.",
+          "Write the rate as a fraction: 10% = 1/10, so (11/10)² = 121/100."
+        ],
+        "remember": [
+          "SI = PRT/100",
+          "A = P(1 + R/100)ᵀ, CI = A − P",
+          "Half-yearly: R/2, 2T",
+          "CI − SI (2 years) = P(R/100)²",
+          "CI − SI (3 years) = P(R/100)²(3 + R/100)",
+          "SI: n times in (n − 1)T years; CI: 2ᵏ times in kT years"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Find the simple interest on ₹12,000 at 7% per annum for 4 years.",
+          "steps": [
+            "SI = P × R × T ÷ 100",
+            "= 12,000 × 7 × 4 ÷ 100",
+            "= ₹3,360"
+          ],
+          "answer": "₹3,360",
+          "options": [
+            "₹840",
+            "₹15,360",
+            "₹3,600",
+            "₹3,360"
+          ],
+          "correct": "D",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Find the compound interest on ₹10,000 at 10% per annum for 2 years.",
+          "steps": [
+            "Amount = 10,000 × 1.1 × 1.1 = ₹12,100",
+            "CI = 12,100 − 10,000 = ₹2,100"
+          ],
+          "answer": "₹2,100",
+          "options": [
+            "₹2,100",
+            "₹2,000",
+            "₹12,100",
+            "₹2,200"
+          ],
+          "correct": "A",
+          "shortcut": "10% for 2 years = 21% → 21% of 10,000 = 2,100.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Find the compound interest on ₹16,000 at 10% per annum for 1 year, compounded half-yearly.",
+          "steps": [
+            "Half-yearly: rate = 5%, periods = 2",
+            "Amount = 16,000 × 1.05 × 1.05 = ₹17,640",
+            "CI = 17,640 − 16,000 = ₹1,640"
+          ],
+          "answer": "₹1,640",
+          "options": [
+            "₹1,600",
+            "₹17,640",
+            "₹1,640",
+            "₹1,680"
+          ],
+          "correct": "C",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "The difference between CI and SI on a sum for 2 years at 5% per annum is ₹25. Find the sum.",
+          "steps": [
+            "CI − SI = P(R/100)²",
+            "25 = P × (5/100)² = P/400",
+            "P = 25 × 400 = ₹10,000"
+          ],
+          "answer": "₹10,000",
+          "options": [
+            "₹5,000",
+            "₹20,000",
+            "₹10,000",
+            "₹12,500"
+          ],
+          "correct": "C",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-interest-01",
+          "prompt": "What is the simple interest on ₹5,000 at 8% per annum for 3 years?",
+          "options": [
+            "₹1,000",
+            "₹1,400",
+            "₹1,200",
+            "₹1,250"
+          ],
+          "answer": "C",
+          "explanation": "SI = 5,000 × 8 × 3 ÷ 100 = ₹1,200.",
+          "steps": [
+            "SI = PRT/100",
+            "5,000 × 8 × 3 ÷ 100 = ₹1,200"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-interest-02",
+          "prompt": "What is the compound interest on ₹10,000 at 10% per annum for 2 years (compounded yearly)?",
+          "options": [
+            "₹2,100",
+            "₹2,000",
+            "₹2,200",
+            "₹2,010"
+          ],
+          "answer": "A",
+          "explanation": "Amount = 10,000 × 1.1 × 1.1 = 12,100. CI = 12,100 − 10,000 = ₹2,100.",
+          "steps": [
+            "Year 1: 10,000 → 11,000",
+            "Year 2: 11,000 → 12,100",
+            "CI = ₹2,100"
+          ],
+          "shortcut": "10% for 2 years = 21%.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-interest-03",
+          "prompt": "At what rate of simple interest per annum will a sum double itself in 8 years?",
+          "options": [
+            "10%",
+            "12.5%",
+            "8%",
+            "15%"
+          ],
+          "answer": "B",
+          "explanation": "To double, SI must equal the principal: P = P × R × 8 ÷ 100, so R = 100 ÷ 8 = 12.5%.",
+          "steps": [
+            "SI = P when the sum doubles",
+            "R × 8 = 100",
+            "R = 12.5%"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-interest-04",
+          "prompt": "What amount will ₹8,000 become at 5% per annum compound interest in 2 years?",
+          "options": [
+            "₹8,800",
+            "₹8,840",
+            "₹8,400",
+            "₹8,820"
+          ],
+          "answer": "D",
+          "explanation": "Amount = 8,000 × 1.05 × 1.05 = 8,400 × 1.05 = ₹8,820.",
+          "steps": [
+            "Year 1: 8,000 × 1.05 = 8,400",
+            "Year 2: 8,400 × 1.05 = ₹8,820"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-interest-05",
+          "prompt": "The simple interest on a sum for 4 years at 6% per annum is ₹1,920. What is the sum?",
+          "options": [
+            "₹7,500",
+            "₹8,400",
+            "₹9,600",
+            "₹8,000"
+          ],
+          "answer": "D",
+          "explanation": "P = SI × 100 ÷ (R × T) = 1,920 × 100 ÷ 24 = ₹8,000.",
+          "steps": [
+            "P = SI × 100 ÷ (R × T)",
+            "1,92,000 ÷ 24 = ₹8,000"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-interest-06",
+          "prompt": "What is the difference between compound interest and simple interest on ₹15,000 for 2 years at 8% per annum?",
+          "options": [
+            "₹92",
+            "₹96",
+            "₹100",
+            "₹120"
+          ],
+          "answer": "B",
+          "explanation": "For 2 years, CI − SI = P(R/100)² = 15,000 × (0.08)² = 15,000 × 0.0064 = ₹96.",
+          "steps": [
+            "CI − SI = P(R/100)²",
+            "15,000 × 0.0064 = ₹96"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-interest-07",
+          "prompt": "What is the compound interest on ₹16,000 for 1 year at 10% per annum, compounded half-yearly?",
+          "options": [
+            "₹1,640",
+            "₹1,600",
+            "₹1,680",
+            "₹1,620"
+          ],
+          "answer": "A",
+          "explanation": "Half-yearly: 5% for 2 periods. Amount = 16,000 × 1.05² = 17,640. CI = ₹1,640.",
+          "steps": [
+            "Rate = 10 ÷ 2 = 5%, periods = 2",
+            "16,000 × 1.1025 = 17,640",
+            "CI = ₹1,640"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-interest-08",
+          "prompt": "A sum of money becomes ₹9,680 in 2 years at 10% per annum compound interest. What is the sum?",
+          "options": [
+            "₹8,800",
+            "₹7,800",
+            "₹8,000",
+            "₹8,200"
+          ],
+          "answer": "C",
+          "explanation": "P × 1.21 = 9,680, so P = 9,680 ÷ 1.21 = ₹8,000.",
+          "steps": [
+            "(1.1)² = 1.21",
+            "P = 9,680 ÷ 1.21 = ₹8,000"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-interest-09",
+          "prompt": "A sum doubles itself in 6 years at simple interest. In how many years will it become 4 times?",
+          "options": [
+            "12 years",
+            "18 years",
+            "24 years",
+            "16 years"
+          ],
+          "answer": "B",
+          "explanation": "Doubling means interest = P in 6 years. To become 4 times, interest must be 3P, which takes 3 × 6 = 18 years.",
+          "steps": [
+            "Interest P takes 6 years",
+            "4 times needs interest 3P",
+            "3 × 6 = 18 years"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-interest-10",
+          "prompt": "At simple interest, a sum amounts to ₹6,200 in 3 years and to ₹7,000 in 5 years. What is the rate of interest per annum?",
+          "options": [
+            "6%",
+            "7.5%",
+            "10%",
+            "8%"
+          ],
+          "answer": "D",
+          "explanation": "SI for 2 years = 7,000 − 6,200 = 800, so 400 per year. P = 6,200 − 3 × 400 = 5,000. Rate = 400/5,000 × 100 = 8%.",
+          "steps": [
+            "SI for 2 years = 800 → 400 per year",
+            "P = 6,200 − 1,200 = 5,000",
+            "R = 400 ÷ 5,000 × 100 = 8%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-interest-11",
+          "prompt": "The difference between compound interest and simple interest on a sum for 3 years at 10% per annum is ₹93. What is the sum?",
+          "options": [
+            "₹3,100",
+            "₹2,800",
+            "₹3,000",
+            "₹3,300"
+          ],
+          "answer": "C",
+          "explanation": "For 3 years, CI − SI = P(R/100)²(3 + R/100) = P × 0.01 × 3.1 = 0.031P. So 0.031P = 93 and P = ₹3,000.",
+          "steps": [
+            "CI − SI = P × (0.1)² × 3.1 = 0.031P",
+            "0.031P = 93",
+            "P = ₹3,000"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-interest-12",
+          "prompt": "A sum of money at compound interest amounts to ₹4,840 in 2 years and to ₹5,324 in 3 years. What is the sum?",
+          "options": [
+            "₹4,000",
+            "₹3,600",
+            "₹4,400",
+            "₹3,800"
+          ],
+          "answer": "A",
+          "explanation": "5,324 ÷ 4,840 = 1.1, so the rate is 10%. P = 4,840 ÷ 1.1² = 4,840 ÷ 1.21 = ₹4,000.",
+          "steps": [
+            "One year's growth: 5,324 ÷ 4,840 = 1.1 → R = 10%",
+            "P × 1.21 = 4,840",
+            "P = ₹4,000"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-interest-13",
+          "prompt": "What is the compound interest on ₹20,000 at 20% per annum for 1½ years, compounded half-yearly?",
+          "options": [
+            "₹6,620",
+            "₹6,000",
+            "₹6,400",
+            "₹6,820"
+          ],
+          "answer": "A",
+          "explanation": "Half-yearly: 10% for 3 periods. Amount = 20,000 × 1.1³ = 20,000 × 1.331 = 26,620. CI = ₹6,620.",
+          "steps": [
+            "Rate = 10% per half-year, 3 periods",
+            "1.1³ = 1.331",
+            "20,000 × 0.331 = ₹6,620"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-interest-14",
+          "prompt": "A sum of money doubles itself at compound interest in 4 years. In how many years will it become 8 times?",
+          "options": [
+            "16 years",
+            "24 years",
+            "12 years",
+            "32 years"
+          ],
+          "answer": "C",
+          "explanation": "At CI, 2 times in 4 years means 2² = 4 times in 8 years and 2³ = 8 times in 12 years.",
+          "steps": [
+            "8 = 2³",
+            "Each doubling takes 4 years",
+            "3 × 4 = 12 years"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-interest-15",
+          "prompt": "₹12,000 is lent in two parts, one at 8% and the other at 10% simple interest per annum. The total yearly interest is ₹1,060. How much was lent at 8%?",
+          "options": [
+            "₹5,000",
+            "₹7,000",
+            "₹6,000",
+            "₹8,000"
+          ],
+          "answer": "B",
+          "explanation": "Let x be lent at 8%. 0.08x + 0.10(12,000 − x) = 1,060 → 1,200 − 0.02x = 1,060 → x = ₹7,000.",
+          "steps": [
+            "0.08x + 1,200 − 0.10x = 1,060",
+            "0.02x = 140",
+            "x = ₹7,000"
+          ],
+          "shortcut": "If all were at 10%: ₹1,200. Shortfall ₹140 ÷ 2% = ₹7,000 at 8%.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "lsb-time-work",
+      "title": "Time & Work, Pipes & Cisterns",
+      "tagline": "Who works faster, how long together, and who earns how much.",
+      "position": 7,
+      "estimated_minutes": 40,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Time and work questions ask how long people take to finish a job alone or together. The key idea: if A finishes a job in 12 days, A does 1/12 of the job each day. Work done in one day is called the rate or efficiency.",
+          "When people work together, their daily work adds up. When someone leaves or joins midway, add up the work each person actually did.",
+          "Pipes and cisterns are the same idea. A filling pipe does positive work and a leak or emptying pipe does negative work.",
+          "Wages are shared in the ratio of work done, not in the ratio of days taken.",
+          "In the Ladakh SSB Paper-I you can expect about 2 questions from time and work, pipes and cisterns."
+        ],
+        "real_life": "Two farmers in a Ladakhi village are clearing a field after the barley harvest. One alone takes 12 days, the other 18 days. Working together they finish faster, because each day they clear 1/12 + 1/18 of the field. The money the owner pays is shared by how much each one cleared.",
+        "key_concepts": [
+          {
+            "title": "One day's work",
+            "body": "If a job takes n days, one day's work = 1/n of the job. Time = 1 ÷ (one day's work).",
+            "example": "A takes 12 days → 1/12 per day"
+          },
+          {
+            "title": "Working together",
+            "body": "Add the one-day works. Together time = 1 ÷ (1/a + 1/b) = ab/(a + b).",
+            "example": "12 and 18 days → 12 × 18/30 = 7.2 days"
+          },
+          {
+            "title": "LCM method (total work units)",
+            "body": "Take total work = LCM of the days. Then each person's efficiency is units per day. This avoids fractions.",
+            "example": "A 20 days, B 30 days → work = 60 units; A does 3, B does 2 per day"
+          },
+          {
+            "title": "Man-days rule",
+            "body": "M₁ × D₁ × H₁ ÷ W₁ = M₂ × D₂ × H₂ ÷ W₂ (men × days × hours per day ÷ work).",
+            "example": "15 men in 20 days = 300 man-days → 25 men take 12 days"
+          },
+          {
+            "title": "Pipes and leaks",
+            "body": "Filling pipes add, emptying pipes and leaks subtract. Net rate = sum of fill rates − sum of empty rates.",
+            "example": "Fill in 6 h, empty in 9 h → 1/6 − 1/9 = 1/18 → 18 hours"
+          },
+          {
+            "title": "Wages",
+            "body": "Wages are divided in the ratio of work done. If they work the same number of days, that is the ratio of efficiencies.",
+            "example": "A 10 days, B 15 days → efficiencies 3 : 2 → ₹3,000 shared ₹1,800 : ₹1,200"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Two people together",
+            "trick": "Time together = (a × b) ÷ (a + b).",
+            "example": "12 and 18 → 216 ÷ 30 = 7.2 days"
+          },
+          {
+            "title": "Efficiency percentage",
+            "trick": "If A is r% more efficient than B, A : B efficiency = (100 + r) : 100, and time is the opposite ratio.",
+            "example": "A 50% more efficient → 3 : 2 efficiency; together 18 days → work 90 units; A alone 30 days"
+          },
+          {
+            "title": "Find B from A and together",
+            "trick": "B alone = (A × together) ÷ (A − together).",
+            "example": "A 15, together 10 → B = 150 ÷ 5 = 30 days"
+          },
+          {
+            "title": "Leak time",
+            "trick": "If a pipe fills in a hours but takes b hours with a leak, the leak alone empties in ab ÷ (b − a) hours.",
+            "example": "8 and 10 → 80 ÷ 2 = 40 hours"
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Together / alone",
+            "how_to_spot": "Times for individuals and 'together', or together and one person's time.",
+            "approach": "Use the LCM method or ab/(a + b)."
+          },
+          {
+            "name": "Someone leaves or joins",
+            "how_to_spot": "'A leaves after 2 days', 'B joins later', 'leaves 3 days before completion'.",
+            "approach": "Count the days each person actually worked and make the work units add up to the total."
+          },
+          {
+            "name": "Men–days–hours",
+            "how_to_spot": "Groups of men or women, hours per day, length of wall or road.",
+            "approach": "Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂; convert men to women if both appear."
+          },
+          {
+            "name": "Pipes and wages",
+            "how_to_spot": "Tanks, inlet and outlet pipes, leaks; or a payment to share.",
+            "approach": "Emptying rates are negative. Share wages by work done."
+          }
+        ],
+        "common_mistakes": [
+          "Adding the days instead of adding the one-day works.",
+          "Sharing wages in the ratio of days taken — it should be the ratio of work done.",
+          "Treating a leak as filling instead of emptying.",
+          "Forgetting that someone who left early did only part of the work.",
+          "Mixing up 'more efficient' with 'takes more time'."
+        ],
+        "speed_tips": [
+          "Use the LCM method: total work = LCM of the days, so everything is in whole units.",
+          "Write efficiencies above each person's name before starting.",
+          "For 'leaves before completion' questions, write one equation in T (total days)."
+        ],
+        "remember": [
+          "One day's work = 1 ÷ days",
+          "Together = ab/(a + b)",
+          "M₁D₁H₁/W₁ = M₂D₂H₂/W₂",
+          "Leak/emptying pipe → subtract its rate",
+          "Wages ∝ work done",
+          "Efficiency and time are in opposite ratio"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A can do a job in 12 days and B in 18 days. How long will they take together?",
+          "steps": [
+            "Total work = LCM(12, 18) = 36 units",
+            "A does 3 units/day, B does 2 units/day → 5 units/day together",
+            "Time = 36 ÷ 5 = 7.2 days = 7 1/5 days"
+          ],
+          "answer": "7 1/5 days",
+          "options": [
+            "7 1/5 days",
+            "15 days",
+            "6 days",
+            "7 1/2 days"
+          ],
+          "correct": "A",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A can do a job in 20 days and B in 30 days. They work together for 6 days, then A leaves. In how many more days will B finish the job?",
+          "steps": [
+            "Total work = 60 units; A = 3, B = 2 units/day",
+            "In 6 days together: 6 × 5 = 30 units",
+            "Remaining 30 units by B: 30 ÷ 2 = 15 days"
+          ],
+          "answer": "15 days",
+          "options": [
+            "12 days",
+            "18 days",
+            "10 days",
+            "15 days"
+          ],
+          "correct": "D",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Pipe A fills a tank in 20 minutes and pipe B in 30 minutes. Pipe C empties it in 15 minutes. If all three are opened, how long will the tank take to fill?",
+          "steps": [
+            "Total = LCM(20, 30, 15) = 60 units",
+            "A = +3, B = +2, C = −4 units per minute",
+            "Net = 1 unit per minute → 60 minutes"
+          ],
+          "answer": "60 minutes",
+          "options": [
+            "30 minutes",
+            "60 minutes",
+            "45 minutes",
+            "90 minutes"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "lsb-time-work-01",
+          "prompt": "A can do a piece of work in 12 days and B can do it in 18 days. In how many days can they finish it working together?",
+          "options": [
+            "7 days",
+            "15 days",
+            "6 1/2 days",
+            "7 1/5 days"
+          ],
+          "answer": "D",
+          "explanation": "Together they do 1/12 + 1/18 = 5/36 of the work per day, so they need 36/5 = 7 1/5 days.",
+          "steps": [
+            "1/12 + 1/18 = 3/36 + 2/36 = 5/36",
+            "Time = 36/5 = 7 1/5 days"
+          ],
+          "shortcut": "ab/(a + b) = 216/30 = 7.2.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-time-work-02",
+          "prompt": "15 men can complete a job in 20 days. How many days will 25 men take to complete the same job?",
+          "options": [
+            "10 days",
+            "12 days",
+            "15 days",
+            "18 days"
+          ],
+          "answer": "B",
+          "explanation": "Total work = 15 × 20 = 300 man-days. 25 men need 300 ÷ 25 = 12 days.",
+          "steps": [
+            "15 × 20 = 300 man-days",
+            "300 ÷ 25 = 12 days"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-time-work-03",
+          "prompt": "A pipe can fill a tank in 6 hours and another pipe can empty it in 9 hours. If both are opened together, how long will it take to fill the empty tank?",
+          "options": [
+            "12 hours",
+            "15 hours",
+            "18 hours",
+            "24 hours"
+          ],
+          "answer": "C",
+          "explanation": "Net filling per hour = 1/6 − 1/9 = 3/18 − 2/18 = 1/18. So the tank fills in 18 hours.",
+          "steps": [
+            "1/6 − 1/9 = 1/18",
+            "Time = 18 hours"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-time-work-04",
+          "prompt": "A can do 1/4 of a work in 5 days. In how many days can A do the whole work?",
+          "options": [
+            "20 days",
+            "9 days",
+            "25 days",
+            "15 days"
+          ],
+          "answer": "A",
+          "explanation": "1/4 of the work takes 5 days, so the whole work takes 5 × 4 = 20 days.",
+          "steps": [
+            "1/4 → 5 days",
+            "Whole → 5 × 4 = 20 days"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-time-work-05",
+          "prompt": "A works twice as fast as B. B alone can finish a job in 30 days. In how many days can A and B finish it together?",
+          "options": [
+            "10 days",
+            "15 days",
+            "12 days",
+            "20 days"
+          ],
+          "answer": "A",
+          "explanation": "A takes 15 days. Together: 1/15 + 1/30 = 3/30 = 1/10, so 10 days.",
+          "steps": [
+            "A alone = 30 ÷ 2 = 15 days",
+            "1/15 + 1/30 = 1/10",
+            "Together = 10 days"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "lsb-time-work-06",
+          "prompt": "A and B together can do a job in 10 days. A alone can do it in 15 days. How long will B alone take?",
+          "options": [
+            "25 days",
+            "20 days",
+            "30 days",
+            "5 days"
+          ],
+          "answer": "C",
+          "explanation": "B's one day's work = 1/10 − 1/15 = 3/30 − 2/30 = 1/30. So B alone takes 30 days.",
+          "steps": [
+            "1/10 − 1/15 = 1/30",
+            "B alone = 30 days"
+          ],
+          "shortcut": "(15 × 10) ÷ (15 − 10) = 30.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-time-work-07",
+          "prompt": "A can do a job in 20 days and B in 30 days. They work together for 6 days and then A leaves. How many more days will B take to finish the job?",
+          "options": [
+            "12 days",
+            "15 days",
+            "10 days",
+            "18 days"
+          ],
+          "answer": "B",
+          "explanation": "Total = 60 units; A does 3, B does 2 per day. In 6 days they do 30 units. B does the remaining 30 units in 30 ÷ 2 = 15 days.",
+          "steps": [
+            "Work = 60 units; A = 3, B = 2 per day",
+            "6 days × 5 = 30 units done",
+            "Remaining 30 ÷ 2 = 15 days"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-time-work-08",
+          "prompt": "A can do a job in 10 days and B in 15 days. Working together they earn ₹3,000 for the job. What is A's share?",
+          "options": [
+            "₹1,200",
+            "₹1,500",
+            "₹2,000",
+            "₹1,800"
+          ],
+          "answer": "D",
+          "explanation": "Efficiencies: A = 1/10, B = 1/15, ratio 3 : 2. A's share = 3/5 × 3,000 = ₹1,800.",
+          "steps": [
+            "Efficiency ratio = 1/10 : 1/15 = 3 : 2",
+            "A = 3/5 × 3,000 = ₹1,800"
+          ],
+          "shortcut": "Wages follow work done, not days taken.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-time-work-09",
+          "prompt": "Pipes A and B can fill a tank in 20 and 30 minutes. Pipe C can empty it in 15 minutes. If all three are opened together on an empty tank, how long will it take to fill?",
+          "options": [
+            "30 minutes",
+            "45 minutes",
+            "60 minutes",
+            "40 minutes"
+          ],
+          "answer": "C",
+          "explanation": "Take 60 units. A = +3, B = +2, C = −4 units per minute. Net = 1 unit per minute, so 60 minutes.",
+          "steps": [
+            "LCM = 60 units",
+            "Net = 3 + 2 − 4 = 1 unit/minute",
+            "60 minutes"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-time-work-10",
+          "prompt": "12 men or 18 women can do a piece of work in 14 days. In how many days will 8 men and 16 women together do it?",
+          "options": [
+            "9 days",
+            "7 days",
+            "8 days",
+            "12 days"
+          ],
+          "answer": "A",
+          "explanation": "12 men = 18 women, so 1 man = 1.5 women. 8 men = 12 women; with 16 women that is 28 women. Work = 18 × 14 = 252 woman-days. Days = 252 ÷ 28 = 9 days.",
+          "steps": [
+            "1 man = 1.5 women",
+            "8 men + 16 women = 28 women",
+            "252 ÷ 28 = 9 days"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "lsb-time-work-11",
+          "prompt": "10 men working 6 hours a day build a 60 m long wall in 12 days. In how many days will 8 men working 9 hours a day build a 72 m long wall?",
+          "options": [
+            "10 days",
+            "15 days",
+            "14 days",
+            "12 days"
+          ],
+          "answer": "D",
+          "explanation": "M₁D₁H₁/W₁ = M₂D₂H₂/W₂: (10 × 12 × 6)/60 = (8 × D × 9)/72. 12 = D, so D = 12 days.",
+          "steps": [
+            "10 × 12 × 6 ÷ 60 = 12",
+            "8 × D × 9 ÷ 72 = D",
+            "D = 12 days"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-time-work-12",
+          "prompt": "A is 50% more efficient than B. Together they finish a job in 18 days. How many days will A alone take?",
+          "options": [
+            "27 days",
+            "30 days",
+            "36 days",
+            "45 days"
+          ],
+          "answer": "B",
+          "explanation": "Efficiency A : B = 150 : 100 = 3 : 2. Total work = 5 × 18 = 90 units. A alone = 90 ÷ 3 = 30 days.",
+          "steps": [
+            "A : B = 3 : 2",
+            "Work = (3 + 2) × 18 = 90 units",
+            "A alone = 90 ÷ 3 = 30 days"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-time-work-13",
+          "prompt": "A, B and C can do a job in 10, 15 and 30 days respectively. They start together. A leaves after 2 days, and C leaves 3 days before the job is finished. In how many days is the job finished?",
+          "options": [
+            "8 days",
+            "9 days",
+            "10 days",
+            "7 days"
+          ],
+          "answer": "B",
+          "explanation": "Total = 30 units; A = 3, B = 2, C = 1 per day. Let the job take T days. A works 2 days (6 units), B works T days (2T units), C works T − 3 days. 6 + 2T + T − 3 = 30, so 3T = 27 and T = 9 days.",
+          "steps": [
+            "Work = 30 units; A = 3, B = 2, C = 1",
+            "6 + 2T + (T − 3) = 30",
+            "3T = 27 → T = 9 days"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-time-work-14",
+          "prompt": "A pipe can fill a tank in 8 hours. Because of a leak at the bottom, it takes 10 hours to fill. In how many hours can the leak alone empty the full tank?",
+          "options": [
+            "18 hours",
+            "20 hours",
+            "80 hours",
+            "40 hours"
+          ],
+          "answer": "D",
+          "explanation": "Leak's rate = 1/8 − 1/10 = 5/40 − 4/40 = 1/40. So the leak empties the full tank in 40 hours.",
+          "steps": [
+            "1/8 − 1/10 = 1/40",
+            "Leak alone = 40 hours"
+          ],
+          "shortcut": "ab ÷ (b − a) = 80 ÷ 2 = 40.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "lsb-time-work-15",
+          "prompt": "A, B and C together finish a job in 6 days and are paid ₹3,600. A alone can do it in 12 days and B alone in 18 days. What is C's share?",
+          "options": [
+            "₹900",
+            "₹1,200",
+            "₹600",
+            "₹400"
+          ],
+          "answer": "C",
+          "explanation": "C's one day's work = 1/6 − 1/12 − 1/18 = (6 − 3 − 2)/36 = 1/36. In 6 days C does 6/36 = 1/6 of the job, so C gets 1/6 × 3,600 = ₹600.",
+          "steps": [
+            "C = 1/6 − 1/12 − 1/18 = 1/36 per day",
+            "In 6 days C does 1/6 of the work",
+            "C's share = 3,600 ÷ 6 = ₹600"
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}
