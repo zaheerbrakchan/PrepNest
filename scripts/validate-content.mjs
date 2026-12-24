@@ -1,11 +1,11 @@
 // Validates PrepNest content files. Usage: node scripts/validate-content.mjs src/content/*.json
 import { readFileSync } from "node:fs";
 // Diagram specs are checked against the same schema the app uses.
-const { DiagramSchema, diagramTypesFor, FIGURE_TOPICS } = await import("../src/lib/diagram.ts");
+const { DiagramSchema, diagramTypesFor, figureTypesFor } = await import("../src/lib/diagram.ts");
 // A figure is part of the question (e.g. a DI chart), allowed only in data-interpretation topics.
 const checkFigure = (where, d) => {
   if (d === undefined) return;
-  const allowed = FIGURE_TOPICS[topicSlug] ?? [];
+  const allowed = figureTypesFor(topicSlug);
   if (!allowed.includes(d?.type)) return fail(where, allowed.length ? `figure must be ${allowed.join("/")} in this topic` : "this topic should not have figures");
   const r = DiagramSchema.safeParse(d);
   if (!r.success) fail(where, `invalid figure: ${r.error.issues.map((i) => i.path.join(".") + " " + i.message).join("; ")}`);
@@ -52,11 +52,12 @@ for (const file of files) {
   }
   const s = data.subject;
   if (!s || !str(s.slug) || !str(s.name) || !str(s.description)) fail(file, "subject needs slug, name, description");
-  if (s && s.track !== undefined && !["prelims", "mains", "ladakh"].includes(s.track)) fail(file, 'subject.track must be "prelims", "mains" or "ladakh"');
+  if (s && s.track !== undefined && !["prelims", "mains", "ladakh", "rbi"].includes(s.track)) fail(file, 'subject.track must be "prelims", "mains", "ladakh" or "rbi"');
   // Ladakh SSB questions have 4 options (A-D), like SSC-style tests; bank-exam questions have 5.
   const nOpt = s?.track === "ladakh" ? 4 : 5;
   const okLetters = LETTERS.slice(0, nOpt);
   if (s?.track === "ladakh") for (const t of data.topics ?? []) if (t.slug && !String(t.slug).startsWith("lsb-")) fail(file, `Ladakh topic slugs start with "lsb-" (${t.slug})`);
+  if (s?.track === "rbi") for (const t of data.topics ?? []) if (t.slug && !String(t.slug).startsWith("rga-")) fail(file, `RBI Grade A topic slugs start with "rga-" (${t.slug})`);
   // Descriptive writing subjects have writing tasks instead of multiple-choice questions.
   const descriptive = s?.kind === "descriptive";
   if (!arr(data.topics, 1)) {
@@ -106,9 +107,9 @@ for (const file of files) {
         if (!str(k.id)) fail(kw, "missing id");
         else if (seenIds.has(k.id)) fail(kw, `duplicate id ${k.id}`);
         else seenIds.add(k.id);
-        if (!["essay", "comprehension", "letter"].includes(k.kind)) fail(kw, "kind must be essay|comprehension|letter");
+        if (!["essay", "comprehension", "letter", "precis"].includes(k.kind)) fail(kw, "kind must be essay|comprehension|letter|precis");
         if (!str(k.prompt)) fail(kw, "missing prompt");
-        if (k.kind === "comprehension" && !str(k.passage)) fail(kw, "comprehension needs a passage");
+        if ((k.kind === "comprehension" || k.kind === "precis") && !str(k.passage)) fail(kw, `${k.kind} needs a passage`);
         if (!Number.isInteger(k.word_limit) || k.word_limit < 50 || k.word_limit > 400) fail(kw, "word_limit: 50-400");
         if (!Number.isInteger(k.minutes) || k.minutes < 5 || k.minutes > 30) fail(kw, "minutes: 5-30");
         if (!Number.isInteger(k.marks) || k.marks < 5 || k.marks > 25) fail(kw, "marks: 5-25");

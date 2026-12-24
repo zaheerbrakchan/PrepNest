@@ -1,0 +1,176 @@
+{
+  "section": "descriptive",
+  "mocks": [
+    {
+      "mock": 1,
+      "tasks": [
+        {
+          "id": "rga-m1-desc-1",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250 words on 'Rising Household Debt in India: Opportunity or Risk?'.",
+          "word_limit": 250,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Indian households have traditionally been savers rather than borrowers. That is changing. Easy digital loans, credit cards and buy-now-pay-later offers have made borrowing quick and simple, and household debt has been rising faster than incomes in recent years.\n\nBorrowing is not bad in itself. A home loan helps a family build an asset, an education loan raises future earnings, and a loan for a small business creates income. Wider access to formal credit also frees families from moneylenders. In this sense, rising household credit reflects financial deepening.\n\nThe concern lies in the type of borrowing. A growing share is unsecured credit used for consumption: phones, holidays and gadgets. If incomes do not rise as expected, repayments can squeeze budgets, and some borrowers take new loans to repay old ones. Young first-time borrowers are especially vulnerable, and a rise in defaults would hurt lenders too. The RBI recognised this risk in 2023 when it raised risk weights on certain unsecured consumer loans.\n\nThe way forward is responsible lending based on proper checks of repayment capacity, clear disclosure of interest and charges, and better financial literacy so that borrowers understand the true cost of credit. Credit bureaus must capture all loans, including small digital ones.\n\nOn balance, household debt is an opportunity when it builds assets and incomes, and a risk when it only fuels consumption beyond means. Prudence by lenders and borrowers alike will decide which way it turns.",
+          "points": [
+            "Shift from saving to borrowing; digital credit, cards, buy-now-pay-later",
+            "Positive side: home, education and business loans; formal credit replaces moneylenders",
+            "Risks: unsecured consumption credit, debt traps, young borrowers, defaults",
+            "RBI action: higher risk weights on some unsecured consumer loans (2023)",
+            "Way forward: responsible lending, disclosure, literacy, full credit reporting",
+            "Balanced verdict"
+          ]
+        },
+        {
+          "id": "rga-m1-desc-2",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250 words on 'Internationalisation of the Indian Rupee'.",
+          "word_limit": 250,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "A currency becomes international when foreigners use it to trade, invest and hold savings. The US dollar dominates this role today. As India's share in world trade grows, there is a natural interest in making the rupee more widely used beyond its borders.\n\nThe benefits are significant. If Indian exporters and importers can invoice and settle trade in rupees, they avoid the cost and risk of converting into dollars. India would need to hold fewer foreign exchange reserves for trade, and Indian companies could borrow abroad in their own currency. Greater use of the rupee would also raise India's standing in the global economy.\n\nIndia has taken steps in this direction. Since 2022, the RBI has allowed international trade to be settled in rupees through special vostro accounts. India has also linked UPI with payment systems in several countries and signed agreements to use local currencies for trade with some partners.\n\nHowever, internationalisation brings challenges. Foreigners will hold rupees only if they can freely move money in and out, which requires a more open capital account. That in turn exposes the economy to sudden capital flows and exchange rate swings. India's persistent trade deficit also means it has fewer rupees to supply abroad naturally.\n\nThe way forward is gradual: deepen domestic financial markets, keep inflation and the fiscal deficit low, and expand rupee trade with willing partners. A currency earns international trust through the strength of its economy, not by decree. Patient reform can make the rupee a truly global currency.",
+          "points": [
+            "Define an international currency; dollar dominance",
+            "Benefits: lower conversion cost and risk, smaller reserve needs, rupee borrowing, global standing",
+            "Steps: rupee trade settlement via vostro accounts (2022), UPI links, local-currency agreements",
+            "Challenges: capital account openness, volatility, trade deficit",
+            "Way forward: deep markets, macro stability, gradual expansion",
+            "Conclusion: trust comes from economic strength"
+          ]
+        },
+        {
+          "id": "rga-m1-desc-3",
+          "kind": "precis",
+          "prompt": "Write a précis of the following passage in about 105 words (about one third of its length) and give it a suitable title.",
+          "passage": "Indian households are believed to hold one of the largest stocks of gold in the world. For many families, gold is far more than an investment. It is jewellery for weddings, a symbol of status, and a form of security that can be pledged or sold quickly in an emergency. In rural areas, where access to banks was limited for many years, gold has long served as a savings account that no one could freeze. At weddings and festivals, gifts of gold are common, and a bride's jewellery is often seen as her own financial security.\n\nFrom the economy's point of view, however, this love of gold has costs. India produces very little gold, so almost all of it is imported. Large imports add to the trade deficit and put pressure on the rupee, especially when global gold prices are high. Gold kept in lockers and cupboards also does not finance productive activity in the way that bank deposits or investments in shares and bonds do.\n\nThe government has tried to channel this demand in more productive directions. Schemes have been introduced that allow households to deposit idle gold with banks and earn interest, or to invest in paper and electronic forms of gold instead of buying physical metal. These have met with mixed success. Many families are reluctant to part with jewellery that has sentimental value, and some distrust the process of testing and melting their ornaments. Others simply prefer to keep their gold where they can see it.\n\nGold loans, by contrast, have grown rapidly. Banks and finance companies lend against jewellery, allowing families to raise money without selling their gold. This turns an idle asset into a source of credit, although lenders must guard against overvaluation and harsh auction practices. Ultimately, reducing the economy's dependence on imported gold will depend on offering savers financial products that are just as safe, liquid and trusted.",
+          "word_limit": 105,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Title: Putting Household Gold to Work\n\nIndian households hold vast amounts of gold, valued as jewellery, status and emergency security, especially in rural areas with limited banking. But nearly all gold is imported, widening the trade deficit and weakening the rupee, and stored gold does not fund productive activity. Government schemes letting households earn interest on deposited gold or buy paper and electronic gold have had mixed results, owing to sentiment and distrust. Gold loans, meanwhile, have grown fast, converting idle gold into credit, though lenders must avoid unfair practices. Lasting change needs equally safe, liquid and trusted savings products.",
+          "points": [
+            "Gold's role for households: jewellery, status, security, rural savings",
+            "Economic costs: imports, trade deficit, pressure on rupee, idle savings",
+            "Government schemes (gold deposits, paper and electronic gold): mixed success due to sentiment and distrust",
+            "Gold loans unlock credit; need fair valuation and auctions",
+            "Solution: safe, liquid, trusted financial alternatives",
+            "Title"
+          ]
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "tasks": [
+        {
+          "id": "rga-m2-desc-1",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250 words on 'Public Sector Banks: Consolidation and Governance'.",
+          "word_limit": 250,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Public sector banks (PSBs) have been central to India's banking story since nationalisation. They took banking to villages, financed agriculture and small industry, and still hold a large share of deposits. In recent years, the government has sought to make them stronger through consolidation and better governance.\n\nThe biggest change was a series of mergers that reduced the number of PSBs from 27 in 2017 to 12 by 2020. Larger banks can spread costs over more customers, invest in technology, and lend to big projects without excessive concentration. Mergers also combined weaker banks with stronger ones, reducing the risk of failure.\n\nConsolidation went hand in hand with a clean-up of balance sheets. After bad loans were recognised and the government recapitalised the banks, their profits and capital improved markedly. Many PSBs now raise funds from markets on their own strength.\n\nGovernance, however, remains the key unfinished task. Board appointments, the independence of directors and the freedom to take commercial decisions without outside pressure all affect performance. Mergers also bring challenges of integrating different technology systems and work cultures, and must not lead to branch closures that hurt rural customers.\n\nThe way forward is to give PSB boards greater professional autonomy, hold managements accountable for results, attract specialist talent, and keep investing in technology and risk management. Ownership should not mean interference.\n\nIn conclusion, consolidation has made public sector banks bigger and healthier. Better governance can now make them more efficient and competitive, while preserving their role in inclusive growth.",
+          "points": [
+            "Role of PSBs since nationalisation",
+            "Mergers: 27 PSBs (2017) to 12 (2020); scale, technology, stability",
+            "Balance-sheet clean-up and recapitalisation; improved profits",
+            "Governance gaps: appointments, autonomy, integration, rural access",
+            "Way forward: professional boards, accountability, talent, technology",
+            "Conclusion"
+          ]
+        },
+        {
+          "id": "rga-m2-desc-2",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250 words on 'Data Protection and Privacy in Digital Finance'.",
+          "word_limit": 250,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Every digital payment, loan application and investment leaves a trail of personal data. This data helps lenders judge creditworthiness and helps firms design better products. But in the wrong hands, it can be misused for fraud, harassment or unfair profiling. Protecting it is now essential for trust in digital finance.\n\nThe benefits of using financial data are real. With the customer's consent, lenders can use payment and tax records to offer loans to people without collateral. The account aggregator framework allows such data to be shared securely and only with permission.\n\nThe risks are equally real. Some lending apps have collected contact lists and photos from borrowers' phones and used them to shame defaulters. Data breaches at firms can expose millions of records, and customers often accept long consent forms without reading them.\n\nIndia has strengthened its framework. The Digital Personal Data Protection Act, 2023 requires firms to collect data only for clear purposes with consent and to protect it, with penalties for violations. The RBI's digital lending rules restrict what data apps may access, and banks must report cyber incidents promptly.\n\nGaps remain in enforcement, in the awareness of users and in the security of smaller firms. The way forward is simple consent forms in local languages, strict limits on data collection, regular audits, and quick redressal of complaints.\n\nIn conclusion, data can power financial inclusion only if people trust how it is used. Privacy is not a barrier to innovation; it is the foundation on which lasting innovation is built.",
+          "points": [
+            "Data trail in digital finance: benefits and dangers",
+            "Benefits: consent-based data for credit; account aggregators",
+            "Risks: intrusive lending apps, breaches, uninformed consent",
+            "Framework: DPDP Act 2023, RBI digital lending rules, incident reporting",
+            "Gaps and way forward: simple consent, data minimisation, audits, redressal",
+            "Conclusion: privacy builds trust"
+          ]
+        },
+        {
+          "id": "rga-m2-desc-3",
+          "kind": "precis",
+          "prompt": "Write a précis of the following passage in about 105 words (about one third of its length) and give it a suitable title.",
+          "passage": "Urban cooperative banks occupy a special place in India's financial system. Set up by communities of traders, workers and professionals, they were meant to provide credit to people whom large commercial banks often overlooked. Many of them have served their members well for decades, building deep relationships in their localities and lending to small shopkeepers, artisans and salaried families. Customers often knew the manager personally, and decisions on small loans could be taken quickly.\n\nOver time, however, weaknesses became evident in a section of these banks. Some grew rapidly without matching improvements in risk management. Boards were sometimes dominated by a few influential members, and loans were given to connected parties without proper checks. Because these banks were supervised partly by the Reserve Bank and partly by state cooperative authorities, this dual control left gaps in oversight. When a few large cooperative banks failed, thousands of depositors found their savings frozen, many of them elderly people who had kept their life savings in these banks, and public confidence in the sector suffered.\n\nThe response has been to strengthen regulation while preserving the cooperative spirit. Amendments to the banking law in 2020 brought these banks more firmly under the supervision of the Reserve Bank, particularly in matters of management, capital and audit. Professional qualifications have been required for key positions, and a tiered approach applies stricter rules to larger banks and simpler rules to small ones. Weak banks have been encouraged to merge with stronger ones.\n\nThe challenge now is to help sound cooperative banks thrive rather than merely survive. Many need better technology, access to capital and skilled staff to compete in a digital age. An umbrella organisation that provides shared technology and liquidity support has been set up for the sector. If governance improves and depositors' trust is restored, urban cooperative banks can continue to serve communities that value their local touch.",
+          "word_limit": 105,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Title: Reviving Trust in Urban Cooperative Banks\n\nUrban cooperative banks, created by communities to lend to those ignored by big banks, have long served local members. Some, however, expanded without sound risk management, suffered from dominant boards and connected lending, and escaped scrutiny under dual regulation; a few large failures froze deposits and hurt confidence. The 2020 legal amendments strengthened the Reserve Bank's oversight, required qualified management, introduced tiered rules and encouraged mergers. Sound banks now need technology, capital and skills, aided by an umbrella body, so that better governance can restore trust in their local role.",
+          "points": [
+            "Purpose and value of urban cooperative banks",
+            "Weaknesses: rapid growth, poor risk management, dominant boards, connected lending, dual control",
+            "Failures froze deposits and hurt confidence",
+            "Reforms: 2020 amendments, RBI oversight, qualified management, tiered regulation, mergers",
+            "Future: technology, capital, skills, umbrella organisation, governance and trust",
+            "Title"
+          ]
+        }
+      ]
+    },
+    {
+      "mock": 3,
+      "tasks": [
+        {
+          "id": "rga-m3-desc-1",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250 words on 'Foreign Exchange Reserves: Why They Matter'.",
+          "word_limit": 250,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Foreign exchange reserves are the assets a central bank holds in foreign currencies, gold and other reserve assets. In India, they are managed by the Reserve Bank. India today holds one of the largest stocks of reserves in the world, a sharp contrast to 1991, when reserves fell so low that the country could pay for only a few weeks of imports.\n\nReserves serve as a shield. They allow the country to pay for essential imports such as oil even if export earnings fall. They give foreign investors confidence that India can meet its external obligations, which keeps borrowing costs lower.\n\nThey also help to manage the rupee. When large amounts of foreign capital flow out, the rupee can fall sharply, raising the cost of imports and adding to inflation. The RBI can sell dollars from its reserves to smooth such swings, and buy dollars when inflows are strong.\n\nHolding reserves has costs, however. They are usually invested in safe, low-yielding assets, while the country may be paying higher interest on its own borrowing. Using reserves to defend a particular exchange rate can also drain them quickly, so the RBI aims to curb volatility rather than fix a level.\n\nThe way forward is to keep reserves adequate for imports, short-term debt and possible capital outflows, diversify their composition, and strengthen the economy's fundamentals through export growth and a stable inflation record.\n\nIn conclusion, foreign exchange reserves are a nation's insurance policy. Their true value lies in the confidence they create, which is best preserved by sound economic management.",
+          "points": [
+            "Define reserves; RBI manages them; contrast with the 1991 crisis",
+            "Shield: import cover, investor confidence",
+            "Exchange rate management: smoothing volatility",
+            "Costs: low returns, risk of depletion; curb volatility, not fix a level",
+            "Way forward: adequacy, diversification, strong fundamentals",
+            "Conclusion: insurance and confidence"
+          ]
+        },
+        {
+          "id": "rga-m3-desc-2",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250 words on 'Strengthening India's Manufacturing Base'.",
+          "word_limit": 250,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "For a country with a large, young workforce, manufacturing offers a path to millions of productive jobs. Yet manufacturing's share in India's output has remained modest for decades, while services have grown faster. Building a stronger manufacturing base is therefore central to India's development goals.\n\nThere are encouraging signs. The production-linked incentive (PLI) schemes reward firms for raising output in sectors such as mobile phones, electronics, pharmaceuticals and automobiles. India has become a major producer of mobile phones, and global companies seeking to diversify their supply chains are looking at India as an alternative manufacturing base.\n\nImproved infrastructure helps too. New highways, dedicated freight corridors and better ports reduce logistics costs, while GST has created a more unified national market. Digital systems have made many approvals faster.\n\nSignificant obstacles remain. Land acquisition is slow, labour rules have been complex, and the cost of power and credit is often higher than in competing countries. Many small manufacturers lack the technology and skills to become part of global value chains. Dependence on imported components also limits the value added within India.\n\nThe way forward is to make reforms of land and labour work on the ground, invest in skills linked to industry needs, ensure reliable and affordable power, and help small firms upgrade their technology and access credit. Stable trade and tax policies will give investors confidence.\n\nIn conclusion, manufacturing can turn India's demographic advantage into prosperity. Success will depend on steady reforms that make it easier and cheaper to make things in India.",
+          "points": [
+            "Importance of manufacturing for jobs; modest share in output",
+            "PLI schemes, mobile phone production, supply-chain diversification",
+            "Infrastructure, GST, digital approvals",
+            "Obstacles: land, labour rules, power and credit costs, MSME skills, import dependence",
+            "Way forward: reforms on the ground, skills, power, MSME support, policy stability",
+            "Conclusion"
+          ]
+        },
+        {
+          "id": "rga-m3-desc-3",
+          "kind": "precis",
+          "prompt": "Write a précis of the following passage in about 105 words (about one third of its length) and give it a suitable title.",
+          "passage": "Water is so basic to life that its economic value is easily overlooked. Yet India, with a large share of the world's population, has only a small share of its fresh water. Many regions already face severe shortages in summer, and groundwater levels in several states have been falling steadily as wells are dug deeper every year. In some cities, residents queue for water tankers, and rationing of piped supply has become routine during the hottest months.\n\nAgriculture uses the largest part of India's water, and much of it is used inefficiently. Free or cheap electricity encourages farmers to pump groundwater without limit, and water-hungry crops such as paddy and sugarcane are often grown in dry regions. Flood irrigation wastes a large part of the water before it reaches the roots of plants. Cities, meanwhile, lose a considerable share of their piped water through leaks, while untreated sewage pollutes rivers and lakes.\n\nThe economic costs of scarcity are significant. Crop failures reduce farm incomes and push up food prices. Industries in water-stressed areas face disruptions and higher costs, and some have been forced to shut temporarily. Power plants, which need water for cooling, may also have to cut output during droughts. Women and girls in many villages spend hours fetching water, time that could be spent in school or paid work. Over time, water stress could also force people to migrate in search of livelihoods.\n\nSolutions exist, but they require changes in incentives and habits. Micro-irrigation methods such as drip and sprinkler systems can sharply reduce water use on farms. Encouraging crops suited to local conditions, pricing electricity and water sensibly while protecting poor users, recharging groundwater through rainwater harvesting and treating wastewater for reuse can all help. Water must be managed as a scarce economic resource, not as an unlimited free gift, if growth is to remain sustainable.",
+          "word_limit": 105,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Title: Managing Water as a Scarce Resource\n\nIndia holds a small share of the world's fresh water for a large share of its population, and shortages and falling groundwater are widespread. Agriculture, the biggest user, wastes water through unlimited pumping encouraged by cheap power, water-intensive crops in dry areas and flood irrigation, while cities lose water to leaks and pollute rivers with sewage. Scarcity hurts farm incomes and food prices, disrupts industry, burdens women and girls, and may drive migration. Micro-irrigation, suitable crops, sensible pricing, groundwater recharge and wastewater reuse can help sustain growth.",
+          "points": [
+            "Scarcity: small share of fresh water, falling groundwater",
+            "Inefficient use: cheap power and over-pumping, unsuitable crops, flood irrigation, urban leaks, sewage",
+            "Economic costs: farm incomes, food prices, industry, burden on women, migration",
+            "Solutions: micro-irrigation, crop choice, pricing, recharge, wastewater reuse",
+            "Conclusion: treat water as a scarce economic resource",
+            "Title"
+          ]
+        }
+      ]
+    }
+  ]
+}

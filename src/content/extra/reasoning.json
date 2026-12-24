@@ -1,0 +1,2778 @@
+{
+  "questions": {
+    "puzzles": [
+      {
+        "id": "ext-puzzles-01",
+        "passage": "Eight persons — P, Q, R, S, T, U, V and W — live on different floors of an 8-storey building. The ground floor is numbered 1 and the top floor is numbered 8.\n• Only two persons live above V.\n• P lives immediately below V.\n• Exactly two persons live between P and U.\n• R lives immediately below U.\n• S lives immediately above U.\n• W lives on an even-numbered floor below P.\n• T lives on a floor above Q.",
+        "prompt": "Who lives on the topmost floor?",
+        "options": [
+          "Q",
+          "V",
+          "W",
+          "T",
+          "S"
+        ],
+        "answer": "D",
+        "explanation": "Final floors (8 → 1): T, Q, V, P, W, S, U, R. T lives on floor 8.",
+        "steps": [
+          "Only two persons above V → V = 6. P immediately below V → P = 5.",
+          "Two persons between P and U → U = 2 (U = 8 fails, as S must be immediately above U). R = 1, S = 3.",
+          "Floors left: 4, 7, 8. W is on an even floor below P → W = 4.",
+          "T above Q → T = 8, Q = 7."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Person"
+          ],
+          "rows": [
+            [
+              "8",
+              "T"
+            ],
+            [
+              "7",
+              "Q"
+            ],
+            [
+              "6",
+              "V"
+            ],
+            [
+              "5",
+              "P"
+            ],
+            [
+              "4",
+              "W"
+            ],
+            [
+              "3",
+              "S"
+            ],
+            [
+              "2",
+              "U"
+            ],
+            [
+              "1",
+              "R"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-02",
+        "passage": "Eight persons — P, Q, R, S, T, U, V and W — live on different floors of an 8-storey building. The ground floor is numbered 1 and the top floor is numbered 8.\n• Only two persons live above V.\n• P lives immediately below V.\n• Exactly two persons live between P and U.\n• R lives immediately below U.\n• S lives immediately above U.\n• W lives on an even-numbered floor below P.\n• T lives on a floor above Q.",
+        "prompt": "How many persons live between W and T?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four",
+          "None"
+        ],
+        "answer": "C",
+        "explanation": "W is on floor 4 and T on floor 8. Floors 5, 6 and 7 (P, V, Q) lie between — three persons.",
+        "steps": [
+          "Arrangement (8 → 1): T, Q, V, P, W, S, U, R.",
+          "W = 4, T = 8.",
+          "Between them: P (5), V (6), Q (7) → three persons."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Person"
+          ],
+          "rows": [
+            [
+              "8",
+              "T"
+            ],
+            [
+              "7",
+              "Q"
+            ],
+            [
+              "6",
+              "V"
+            ],
+            [
+              "5",
+              "P"
+            ],
+            [
+              "4",
+              "W"
+            ],
+            [
+              "3",
+              "S"
+            ],
+            [
+              "2",
+              "U"
+            ],
+            [
+              "1",
+              "R"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-03",
+        "passage": "Eight persons — P, Q, R, S, T, U, V and W — live on different floors of an 8-storey building. The ground floor is numbered 1 and the top floor is numbered 8.\n• Only two persons live above V.\n• P lives immediately below V.\n• Exactly two persons live between P and U.\n• R lives immediately below U.\n• S lives immediately above U.\n• W lives on an even-numbered floor below P.\n• T lives on a floor above Q.",
+        "prompt": "Four of the following five pairs are alike in a certain way based on their positions in the building. Which pair does not belong to the group?",
+        "options": [
+          "V – P",
+          "S – U",
+          "T – Q",
+          "U – R",
+          "P – S"
+        ],
+        "answer": "E",
+        "explanation": "In each pair the first person lives immediately above the second: V(6)–P(5), S(3)–U(2), T(8)–Q(7), U(2)–R(1). P(5) and S(3) have a gap of two floors, so P – S is the odd one.",
+        "steps": [
+          "Arrangement (8 → 1): T, Q, V, P, W, S, U, R.",
+          "V–P, S–U, T–Q, U–R: first person is exactly one floor above the second.",
+          "P–S: P on 5, S on 3 → not adjacent. Odd one out."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Person"
+          ],
+          "rows": [
+            [
+              "8",
+              "T"
+            ],
+            [
+              "7",
+              "Q"
+            ],
+            [
+              "6",
+              "V"
+            ],
+            [
+              "5",
+              "P"
+            ],
+            [
+              "4",
+              "W"
+            ],
+            [
+              "3",
+              "S"
+            ],
+            [
+              "2",
+              "U"
+            ],
+            [
+              "1",
+              "R"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-04",
+        "passage": "Eight persons — P, Q, R, S, T, U, V and W — live on different floors of an 8-storey building. The ground floor is numbered 1 and the top floor is numbered 8.\n• Only two persons live above V.\n• P lives immediately below V.\n• Exactly two persons live between P and U.\n• R lives immediately below U.\n• S lives immediately above U.\n• W lives on an even-numbered floor below P.\n• T lives on a floor above Q.",
+        "prompt": "Which of the following statements is true?",
+        "options": [
+          "R lives on floor 2",
+          "Only two persons live above P",
+          "Q lives immediately above V",
+          "W lives on an odd-numbered floor",
+          "S lives immediately above W"
+        ],
+        "answer": "C",
+        "explanation": "Q is on floor 7 and V on floor 6, so Q lives immediately above V. R is on floor 1, three persons live above P, W is on floor 4 (even), and S (3) is below W (4).",
+        "steps": [
+          "Arrangement (8 → 1): T, Q, V, P, W, S, U, R.",
+          "Check each: R = 1 (false); above P: V, Q, T = three (false); Q = 7, V = 6 (true); W = 4 (false); S = 3 is below W (false)."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Person"
+          ],
+          "rows": [
+            [
+              "8",
+              "T"
+            ],
+            [
+              "7",
+              "Q"
+            ],
+            [
+              "6",
+              "V"
+            ],
+            [
+              "5",
+              "P"
+            ],
+            [
+              "4",
+              "W"
+            ],
+            [
+              "3",
+              "S"
+            ],
+            [
+              "2",
+              "U"
+            ],
+            [
+              "1",
+              "R"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-05",
+        "passage": "Eight persons — P, Q, R, S, T, U, V and W — live on different floors of an 8-storey building. The ground floor is numbered 1 and the top floor is numbered 8.\n• Only two persons live above V.\n• P lives immediately below V.\n• Exactly two persons live between P and U.\n• R lives immediately below U.\n• S lives immediately above U.\n• W lives on an even-numbered floor below P.\n• T lives on a floor above Q.",
+        "prompt": "Who lives immediately below S?",
+        "options": [
+          "R",
+          "U",
+          "W",
+          "P",
+          "No one"
+        ],
+        "answer": "B",
+        "explanation": "S lives on floor 3; floor 2 belongs to U.",
+        "steps": [
+          "Arrangement (8 → 1): T, Q, V, P, W, S, U, R.",
+          "S = 3 → floor 2 = U."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Person"
+          ],
+          "rows": [
+            [
+              "8",
+              "T"
+            ],
+            [
+              "7",
+              "Q"
+            ],
+            [
+              "6",
+              "V"
+            ],
+            [
+              "5",
+              "P"
+            ],
+            [
+              "4",
+              "W"
+            ],
+            [
+              "3",
+              "S"
+            ],
+            [
+              "2",
+              "U"
+            ],
+            [
+              "1",
+              "R"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-06",
+        "passage": "Seven boxes — A, B, C, D, E, F and G — are kept one above the other in a single stack. The bottommost position is numbered 1 and the topmost position is numbered 7.\n• Box G is kept exactly in the middle of the stack.\n• Exactly two boxes are kept between G and D.\n• Box D is not kept at the top.\n• Box B is kept immediately above D.\n• Box E is kept immediately below G.\n• Box C is kept immediately above A.\n• Box F is kept somewhere above C.",
+        "prompt": "Which box is kept at the top of the stack?",
+        "options": [
+          "C",
+          "A",
+          "F",
+          "B",
+          "E"
+        ],
+        "answer": "C",
+        "explanation": "Final stack (top → bottom): F, C, A, G, E, B, D. Box F is at the top.",
+        "steps": [
+          "G is in the middle → position 4. E immediately below G → 3.",
+          "Two boxes between G and D → D = 1 or 7; D is not at the top → D = 1. B immediately above D → 2.",
+          "Positions 5, 6, 7 remain for A, C, F. C immediately above A and F above C → A = 5, C = 6, F = 7."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Position",
+            "Box"
+          ],
+          "rows": [
+            [
+              "7",
+              "F"
+            ],
+            [
+              "6",
+              "C"
+            ],
+            [
+              "5",
+              "A"
+            ],
+            [
+              "4",
+              "G"
+            ],
+            [
+              "3",
+              "E"
+            ],
+            [
+              "2",
+              "B"
+            ],
+            [
+              "1",
+              "D"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-07",
+        "passage": "Seven boxes — A, B, C, D, E, F and G — are kept one above the other in a single stack. The bottommost position is numbered 1 and the topmost position is numbered 7.\n• Box G is kept exactly in the middle of the stack.\n• Exactly two boxes are kept between G and D.\n• Box D is not kept at the top.\n• Box B is kept immediately above D.\n• Box E is kept immediately below G.\n• Box C is kept immediately above A.\n• Box F is kept somewhere above C.",
+        "prompt": "How many boxes are kept between B and C?",
+        "options": [
+          "Two",
+          "Four",
+          "One",
+          "Five",
+          "Three"
+        ],
+        "answer": "E",
+        "explanation": "B is at position 2 and C at position 6. E, G and A (positions 3, 4, 5) lie between — three boxes.",
+        "steps": [
+          "Stack (top → bottom): F, C, A, G, E, B, D.",
+          "B = 2, C = 6.",
+          "Between: E (3), G (4), A (5) → three boxes."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Position",
+            "Box"
+          ],
+          "rows": [
+            [
+              "7",
+              "F"
+            ],
+            [
+              "6",
+              "C"
+            ],
+            [
+              "5",
+              "A"
+            ],
+            [
+              "4",
+              "G"
+            ],
+            [
+              "3",
+              "E"
+            ],
+            [
+              "2",
+              "B"
+            ],
+            [
+              "1",
+              "D"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-08",
+        "passage": "Seven boxes — A, B, C, D, E, F and G — are kept one above the other in a single stack. The bottommost position is numbered 1 and the topmost position is numbered 7.\n• Box G is kept exactly in the middle of the stack.\n• Exactly two boxes are kept between G and D.\n• Box D is not kept at the top.\n• Box B is kept immediately above D.\n• Box E is kept immediately below G.\n• Box C is kept immediately above A.\n• Box F is kept somewhere above C.",
+        "prompt": "Which box is kept immediately below box A?",
+        "options": [
+          "G",
+          "E",
+          "C",
+          "B",
+          "F"
+        ],
+        "answer": "A",
+        "explanation": "A is at position 5, so the box immediately below it (position 4) is G.",
+        "steps": [
+          "Stack (top → bottom): F, C, A, G, E, B, D.",
+          "A = 5 → position 4 = G."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Position",
+            "Box"
+          ],
+          "rows": [
+            [
+              "7",
+              "F"
+            ],
+            [
+              "6",
+              "C"
+            ],
+            [
+              "5",
+              "A"
+            ],
+            [
+              "4",
+              "G"
+            ],
+            [
+              "3",
+              "E"
+            ],
+            [
+              "2",
+              "B"
+            ],
+            [
+              "1",
+              "D"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-09",
+        "passage": "Seven boxes — A, B, C, D, E, F and G — are kept one above the other in a single stack. The bottommost position is numbered 1 and the topmost position is numbered 7.\n• Box G is kept exactly in the middle of the stack.\n• Exactly two boxes are kept between G and D.\n• Box D is not kept at the top.\n• Box B is kept immediately above D.\n• Box E is kept immediately below G.\n• Box C is kept immediately above A.\n• Box F is kept somewhere above C.",
+        "prompt": "Four of the following five pairs are alike in a certain way based on their positions in the stack. Which pair does not belong to the group?",
+        "options": [
+          "F – A",
+          "C – G",
+          "A – E",
+          "B – D",
+          "G – B"
+        ],
+        "answer": "D",
+        "explanation": "In four pairs the first box is exactly two positions above the second: F(7)–A(5), C(6)–G(4), A(5)–E(3), G(4)–B(2). B(2) is only one position above D(1), so B – D is the odd one.",
+        "steps": [
+          "Stack (top → bottom): F, C, A, G, E, B, D.",
+          "F–A, C–G, A–E, G–B: gap of two positions each.",
+          "B–D: gap of one → odd one out."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Position",
+            "Box"
+          ],
+          "rows": [
+            [
+              "7",
+              "F"
+            ],
+            [
+              "6",
+              "C"
+            ],
+            [
+              "5",
+              "A"
+            ],
+            [
+              "4",
+              "G"
+            ],
+            [
+              "3",
+              "E"
+            ],
+            [
+              "2",
+              "B"
+            ],
+            [
+              "1",
+              "D"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-10",
+        "passage": "Seven boxes — A, B, C, D, E, F and G — are kept one above the other in a single stack. The bottommost position is numbered 1 and the topmost position is numbered 7.\n• Box G is kept exactly in the middle of the stack.\n• Exactly two boxes are kept between G and D.\n• Box D is not kept at the top.\n• Box B is kept immediately above D.\n• Box E is kept immediately below G.\n• Box C is kept immediately above A.\n• Box F is kept somewhere above C.",
+        "prompt": "If all seven boxes are rearranged in alphabetical order from bottom to top (A at position 1, G at position 7), the position of how many boxes will remain unchanged?",
+        "options": [
+          "None",
+          "One",
+          "Two",
+          "Three",
+          "More than three"
+        ],
+        "answer": "B",
+        "explanation": "Current positions (1 → 7): D, B, E, G, A, C, F. Alphabetical (1 → 7): A, B, C, D, E, F, G. Only B stays at position 2.",
+        "steps": [
+          "Bottom → top now: D, B, E, G, A, C, F.",
+          "Alphabetical bottom → top: A, B, C, D, E, F, G.",
+          "Compare position by position: only position 2 (B) matches → one box."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Position",
+            "Box"
+          ],
+          "rows": [
+            [
+              "7",
+              "F"
+            ],
+            [
+              "6",
+              "C"
+            ],
+            [
+              "5",
+              "A"
+            ],
+            [
+              "4",
+              "G"
+            ],
+            [
+              "3",
+              "E"
+            ],
+            [
+              "2",
+              "B"
+            ],
+            [
+              "1",
+              "D"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-11",
+        "passage": "Seven persons — L, M, N, O, P, Q and R — attend a seminar on different dates. The seminars are held on either the 14th or the 25th of four months — April, May, June and July (in that order) of the same year. Only one person attends on each date, so one of the eight dates remains vacant.\n• L attends on the 14th of a month that has 30 days.\n• P attends on the 25th of the month immediately before L's month.\n• Only one person attends a seminar in May.\n• Exactly two persons attend between P and N, and N attends after P.\n• Q attends after N.\n• O attends in the same month as L.\n• M attends before R.",
+        "prompt": "Who attends the seminar on 25th April?",
+        "options": [
+          "M",
+          "O",
+          "R",
+          "Q",
+          "No one"
+        ],
+        "answer": "C",
+        "explanation": "Final schedule: 14 Apr – M, 25 Apr – R, 14 May – vacant, 25 May – P, 14 Jun – L, 25 Jun – O, 14 Jul – N, 25 Jul – Q. R attends on 25th April.",
+        "steps": [
+          "Months with 30 days: April, June → L on 14th April or 14th June.",
+          "P is on the 25th of the month before L's month. L in April is impossible (no earlier month) → L = 14 June, P = 25 May.",
+          "Only one person in May → 14th May is vacant.",
+          "All dates after P are filled; two persons between P and N → N = 14 July. Q after N → 25 July.",
+          "O in L's month → 25 June. M before R → M = 14 April, R = 25 April."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Month",
+            "14th",
+            "25th"
+          ],
+          "rows": [
+            [
+              "April",
+              "M",
+              "R"
+            ],
+            [
+              "May",
+              "—",
+              "P"
+            ],
+            [
+              "June",
+              "L",
+              "O"
+            ],
+            [
+              "July",
+              "N",
+              "Q"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-12",
+        "passage": "Seven persons — L, M, N, O, P, Q and R — attend a seminar on different dates. The seminars are held on either the 14th or the 25th of four months — April, May, June and July (in that order) of the same year. Only one person attends on each date, so one of the eight dates remains vacant.\n• L attends on the 14th of a month that has 30 days.\n• P attends on the 25th of the month immediately before L's month.\n• Only one person attends a seminar in May.\n• Exactly two persons attend between P and N, and N attends after P.\n• Q attends after N.\n• O attends in the same month as L.\n• M attends before R.",
+        "prompt": "How many persons attend seminars between M and L?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "None",
+          "Four"
+        ],
+        "answer": "B",
+        "explanation": "M is on 14th April and L on 14th June. Between them: R (25 April) and P (25 May); 14th May is vacant. So two persons.",
+        "steps": [
+          "Schedule: M, R, vacant, P, L, O, N, Q.",
+          "Between M and L: R, (vacant), P → two persons."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Month",
+            "14th",
+            "25th"
+          ],
+          "rows": [
+            [
+              "April",
+              "M",
+              "R"
+            ],
+            [
+              "May",
+              "—",
+              "P"
+            ],
+            [
+              "June",
+              "L",
+              "O"
+            ],
+            [
+              "July",
+              "N",
+              "Q"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-13",
+        "passage": "Seven persons — L, M, N, O, P, Q and R — attend a seminar on different dates. The seminars are held on either the 14th or the 25th of four months — April, May, June and July (in that order) of the same year. Only one person attends on each date, so one of the eight dates remains vacant.\n• L attends on the 14th of a month that has 30 days.\n• P attends on the 25th of the month immediately before L's month.\n• Only one person attends a seminar in May.\n• Exactly two persons attend between P and N, and N attends after P.\n• Q attends after N.\n• O attends in the same month as L.\n• M attends before R.",
+        "prompt": "In which month does N attend the seminar?",
+        "options": [
+          "April",
+          "May",
+          "June",
+          "July",
+          "Cannot be determined"
+        ],
+        "answer": "D",
+        "explanation": "N attends on 14th July — exactly two persons (L and O) attend between P (25 May) and N.",
+        "steps": [
+          "P = 25 May; every date after it is filled.",
+          "Two persons between P and N → L (14 Jun), O (25 Jun) between → N = 14 July."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Month",
+            "14th",
+            "25th"
+          ],
+          "rows": [
+            [
+              "April",
+              "M",
+              "R"
+            ],
+            [
+              "May",
+              "—",
+              "P"
+            ],
+            [
+              "June",
+              "L",
+              "O"
+            ],
+            [
+              "July",
+              "N",
+              "Q"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-14",
+        "passage": "Seven persons — L, M, N, O, P, Q and R — attend a seminar on different dates. The seminars are held on either the 14th or the 25th of four months — April, May, June and July (in that order) of the same year. Only one person attends on each date, so one of the eight dates remains vacant.\n• L attends on the 14th of a month that has 30 days.\n• P attends on the 25th of the month immediately before L's month.\n• Only one person attends a seminar in May.\n• Exactly two persons attend between P and N, and N attends after P.\n• Q attends after N.\n• O attends in the same month as L.\n• M attends before R.",
+        "prompt": "Which date remains vacant?",
+        "options": [
+          "14th April",
+          "25th May",
+          "14th May",
+          "25th June",
+          "14th July"
+        ],
+        "answer": "C",
+        "explanation": "Only one person (P, on 25th May) attends in May, so 14th May is vacant.",
+        "steps": [
+          "P = 25 May.",
+          "Only one person in May → the 14th of May has no seminar."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Month",
+            "14th",
+            "25th"
+          ],
+          "rows": [
+            [
+              "April",
+              "M",
+              "R"
+            ],
+            [
+              "May",
+              "—",
+              "P"
+            ],
+            [
+              "June",
+              "L",
+              "O"
+            ],
+            [
+              "July",
+              "N",
+              "Q"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-15",
+        "passage": "Seven persons — L, M, N, O, P, Q and R — attend a seminar on different dates. The seminars are held on either the 14th or the 25th of four months — April, May, June and July (in that order) of the same year. Only one person attends on each date, so one of the eight dates remains vacant.\n• L attends on the 14th of a month that has 30 days.\n• P attends on the 25th of the month immediately before L's month.\n• Only one person attends a seminar in May.\n• Exactly two persons attend between P and N, and N attends after P.\n• Q attends after N.\n• O attends in the same month as L.\n• M attends before R.",
+        "prompt": "Which of the following statements is true?",
+        "options": [
+          "O attends on 14th June",
+          "M attends on 25th April",
+          "Only two persons attend after L",
+          "Q attends in the same month as N",
+          "R attends immediately after P"
+        ],
+        "answer": "D",
+        "explanation": "N (14 July) and Q (25 July) both attend in July. O is on 25 June, M on 14 April, three persons (O, N, Q) attend after L, and R attends before P.",
+        "steps": [
+          "Schedule: M, R, vacant, P, L, O, N, Q.",
+          "Q and N → both July. True.",
+          "Others: O = 25 Jun; M = 14 Apr; after L = O, N, Q (three); R is before P. All false."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Month",
+            "14th",
+            "25th"
+          ],
+          "rows": [
+            [
+              "April",
+              "M",
+              "R"
+            ],
+            [
+              "May",
+              "—",
+              "P"
+            ],
+            [
+              "June",
+              "L",
+              "O"
+            ],
+            [
+              "July",
+              "N",
+              "Q"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-16",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — live in a 4-storey building. The ground floor is numbered 1 and the top floor is numbered 4. Each floor has two flats: Flat X (on the west) and Flat Y (on the east). Flat X of each floor is exactly above Flat X of the floor below, and likewise for Flat Y. Each flat has exactly one person. (\"Immediately above/below\" means in the same flat type on the adjacent floor.)\n• A lives in Flat X on an odd-numbered floor.\n• B lives in Flat Y, immediately below H.\n• A and H live on the same floor.\n• G lives in Flat X on a floor above A.\n• C lives on the same floor as G.\n• F lives in Flat Y.\n• E lives on a floor above D.",
+        "prompt": "Who lives in Flat X on floor 2?",
+        "options": [
+          "D",
+          "B",
+          "H",
+          "C",
+          "E"
+        ],
+        "answer": "E",
+        "explanation": "Final arrangement — Floor 4: G (X), C (Y); Floor 3: A (X), H (Y); Floor 2: E (X), B (Y); Floor 1: D (X), F (Y). E lives in Flat X of floor 2.",
+        "steps": [
+          "A is in Flat X on floor 1 or 3. H is on A's floor in Flat Y, and B is immediately below H → H cannot be on floor 1 → A = 3X, H = 3Y, B = 2Y.",
+          "G is in Flat X above A → G = 4X; C on G's floor → C = 4Y.",
+          "Left: 2X, 1X, 1Y. F in Flat Y → F = 1Y.",
+          "E above D → E = 2X, D = 1X."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Flat X (west)",
+            "Flat Y (east)"
+          ],
+          "rows": [
+            [
+              "4",
+              "G",
+              "C"
+            ],
+            [
+              "3",
+              "A",
+              "H"
+            ],
+            [
+              "2",
+              "E",
+              "B"
+            ],
+            [
+              "1",
+              "D",
+              "F"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-17",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — live in a 4-storey building. The ground floor is numbered 1 and the top floor is numbered 4. Each floor has two flats: Flat X (on the west) and Flat Y (on the east). Flat X of each floor is exactly above Flat X of the floor below, and likewise for Flat Y. Each flat has exactly one person. (\"Immediately above/below\" means in the same flat type on the adjacent floor.)\n• A lives in Flat X on an odd-numbered floor.\n• B lives in Flat Y, immediately below H.\n• A and H live on the same floor.\n• G lives in Flat X on a floor above A.\n• C lives on the same floor as G.\n• F lives in Flat Y.\n• E lives on a floor above D.",
+        "prompt": "Who lives immediately above F?",
+        "options": [
+          "E",
+          "H",
+          "B",
+          "D",
+          "No one"
+        ],
+        "answer": "C",
+        "explanation": "F lives in Flat Y of floor 1; Flat Y of floor 2 belongs to B.",
+        "steps": [
+          "F = 1Y.",
+          "Immediately above = Flat Y of floor 2 = B."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Flat X (west)",
+            "Flat Y (east)"
+          ],
+          "rows": [
+            [
+              "4",
+              "G",
+              "C"
+            ],
+            [
+              "3",
+              "A",
+              "H"
+            ],
+            [
+              "2",
+              "E",
+              "B"
+            ],
+            [
+              "1",
+              "D",
+              "F"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-18",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — live in a 4-storey building. The ground floor is numbered 1 and the top floor is numbered 4. Each floor has two flats: Flat X (on the west) and Flat Y (on the east). Flat X of each floor is exactly above Flat X of the floor below, and likewise for Flat Y. Each flat has exactly one person. (\"Immediately above/below\" means in the same flat type on the adjacent floor.)\n• A lives in Flat X on an odd-numbered floor.\n• B lives in Flat Y, immediately below H.\n• A and H live on the same floor.\n• G lives in Flat X on a floor above A.\n• C lives on the same floor as G.\n• F lives in Flat Y.\n• E lives on a floor above D.",
+        "prompt": "Who lives on the same floor as D?",
+        "options": [
+          "F",
+          "E",
+          "B",
+          "A",
+          "H"
+        ],
+        "answer": "A",
+        "explanation": "D lives in Flat X of floor 1, and F lives in Flat Y of the same floor.",
+        "steps": [
+          "D = 1X.",
+          "Other flat on floor 1 = 1Y = F."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Flat X (west)",
+            "Flat Y (east)"
+          ],
+          "rows": [
+            [
+              "4",
+              "G",
+              "C"
+            ],
+            [
+              "3",
+              "A",
+              "H"
+            ],
+            [
+              "2",
+              "E",
+              "B"
+            ],
+            [
+              "1",
+              "D",
+              "F"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-19",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — live in a 4-storey building. The ground floor is numbered 1 and the top floor is numbered 4. Each floor has two flats: Flat X (on the west) and Flat Y (on the east). Flat X of each floor is exactly above Flat X of the floor below, and likewise for Flat Y. Each flat has exactly one person. (\"Immediately above/below\" means in the same flat type on the adjacent floor.)\n• A lives in Flat X on an odd-numbered floor.\n• B lives in Flat Y, immediately below H.\n• A and H live on the same floor.\n• G lives in Flat X on a floor above A.\n• C lives on the same floor as G.\n• F lives in Flat Y.\n• E lives on a floor above D.",
+        "prompt": "Four of the following five pairs are alike in a certain way based on where they live. Which pair does not belong to the group?",
+        "options": [
+          "G – A",
+          "C – H",
+          "A – B",
+          "E – D",
+          "H – B"
+        ],
+        "answer": "C",
+        "explanation": "In four pairs the first person lives immediately above the second in the same flat type: G(4X)–A(3X), C(4Y)–H(3Y), E(2X)–D(1X), H(3Y)–B(2Y). A (3X) and B (2Y) are in different flat types, so A – B is the odd one.",
+        "steps": [
+          "Arrangement: 4 – G, C; 3 – A, H; 2 – E, B; 1 – D, F (X, Y).",
+          "G–A, C–H, E–D, H–B: first person exactly above the second.",
+          "A–B: A in Flat X, B in Flat Y → odd one out."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Flat X (west)",
+            "Flat Y (east)"
+          ],
+          "rows": [
+            [
+              "4",
+              "G",
+              "C"
+            ],
+            [
+              "3",
+              "A",
+              "H"
+            ],
+            [
+              "2",
+              "E",
+              "B"
+            ],
+            [
+              "1",
+              "D",
+              "F"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-20",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — live in a 4-storey building. The ground floor is numbered 1 and the top floor is numbered 4. Each floor has two flats: Flat X (on the west) and Flat Y (on the east). Flat X of each floor is exactly above Flat X of the floor below, and likewise for Flat Y. Each flat has exactly one person. (\"Immediately above/below\" means in the same flat type on the adjacent floor.)\n• A lives in Flat X on an odd-numbered floor.\n• B lives in Flat Y, immediately below H.\n• A and H live on the same floor.\n• G lives in Flat X on a floor above A.\n• C lives on the same floor as G.\n• F lives in Flat Y.\n• E lives on a floor above D.",
+        "prompt": "Which of the following groups of persons live in Flat Y?",
+        "options": [
+          "C, A, B, F",
+          "G, H, B, F",
+          "C, H, E, F",
+          "C, H, B, D",
+          "C, H, B, F"
+        ],
+        "answer": "E",
+        "explanation": "Flat Y from top to bottom: C (4), H (3), B (2), F (1).",
+        "steps": [
+          "Arrangement: 4 – G, C; 3 – A, H; 2 – E, B; 1 – D, F (X, Y).",
+          "Flat Y column: C, H, B, F."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Flat X (west)",
+            "Flat Y (east)"
+          ],
+          "rows": [
+            [
+              "4",
+              "G",
+              "C"
+            ],
+            [
+              "3",
+              "A",
+              "H"
+            ],
+            [
+              "2",
+              "E",
+              "B"
+            ],
+            [
+              "1",
+              "D",
+              "F"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-21",
+        "passage": "Seven persons — P, Q, R, S, T, U and V — live on different floors of a 7-storey building. The ground floor is numbered 1 and the top floor is numbered 7. Each person likes a different fruit: Apple, Banana, Cherry, Grapes, Mango, Orange and Papaya.\n• P lives on an odd-numbered floor, but not on the topmost floor.\n• Only two persons live between P and the one who likes Cherry.\n• The one who likes Cherry lives on an even-numbered floor.\n• Q lives immediately above the one who likes Cherry.\n• Only two persons live between Q and T.\n• V likes Orange and lives immediately above Q.\n• The one who likes Mango lives immediately above T.\n• S lives immediately below U.\n• S does not like Mango.\n• The one who likes Papaya lives immediately below the one who likes Orange.\n• The one who likes Grapes lives on an odd-numbered floor.\n• The one who likes Banana lives on a floor below the one who likes Grapes.",
+        "prompt": "Who likes Apple?",
+        "options": [
+          "P",
+          "S",
+          "U",
+          "R",
+          "T"
+        ],
+        "answer": "E",
+        "explanation": "Final arrangement (floor 7 → 1): R–Mango, T–Apple, P–Grapes, V–Orange, Q–Papaya, U–Cherry, S–Banana. T likes Apple.",
+        "steps": [
+          "P is on 1, 3 or 5. Cherry is three floors away from P on an even floor; Q is just above Cherry and V just above Q.",
+          "P = 3 → Cherry 6, Q 7, V 8 → impossible.",
+          "P = 1 → Cherry 4, Q 5, V 6, T 2 (two persons between Q and T), Mango 3. R, S, U take 3, 4, 7; S just below U → S 3, U 4 → S likes Mango, which is not allowed. Rejected.",
+          "P = 5 → Cherry 2, Q 3, V 4, T 6, Mango 7. R, S, U take 1, 2, 7; S just below U → S 1, U 2 (Cherry), R 7 (Mango).",
+          "Papaya just below Orange (V on 4) → Q likes Papaya. Apple, Banana, Grapes remain for S (1), P (5), T (6).",
+          "Grapes on an odd floor and Banana below Grapes → Grapes = P (5), Banana = S (1), so T likes Apple."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Person",
+            "Fruit"
+          ],
+          "rows": [
+            [
+              "7",
+              "R",
+              "Mango"
+            ],
+            [
+              "6",
+              "T",
+              "Apple"
+            ],
+            [
+              "5",
+              "P",
+              "Grapes"
+            ],
+            [
+              "4",
+              "V",
+              "Orange"
+            ],
+            [
+              "3",
+              "Q",
+              "Papaya"
+            ],
+            [
+              "2",
+              "U",
+              "Cherry"
+            ],
+            [
+              "1",
+              "S",
+              "Banana"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-22",
+        "passage": "Seven persons — P, Q, R, S, T, U and V — live on different floors of a 7-storey building. The ground floor is numbered 1 and the top floor is numbered 7. Each person likes a different fruit: Apple, Banana, Cherry, Grapes, Mango, Orange and Papaya.\n• P lives on an odd-numbered floor, but not on the topmost floor.\n• Only two persons live between P and the one who likes Cherry.\n• The one who likes Cherry lives on an even-numbered floor.\n• Q lives immediately above the one who likes Cherry.\n• Only two persons live between Q and T.\n• V likes Orange and lives immediately above Q.\n• The one who likes Mango lives immediately above T.\n• S lives immediately below U.\n• S does not like Mango.\n• The one who likes Papaya lives immediately below the one who likes Orange.\n• The one who likes Grapes lives on an odd-numbered floor.\n• The one who likes Banana lives on a floor below the one who likes Grapes.",
+        "prompt": "How many persons live between R and the one who likes Papaya?",
+        "options": [
+          "Two",
+          "Four",
+          "One",
+          "Three",
+          "None"
+        ],
+        "answer": "D",
+        "explanation": "R is on floor 7 and Papaya (Q) is on floor 3. Floors 4, 5 and 6 (V, P, T) lie between — three persons.",
+        "steps": [
+          "Arrangement (7 → 1): R, T, P, V, Q, U, S.",
+          "Papaya → Q on floor 3; R on floor 7.",
+          "Between: V, P, T → three persons."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Person",
+            "Fruit"
+          ],
+          "rows": [
+            [
+              "7",
+              "R",
+              "Mango"
+            ],
+            [
+              "6",
+              "T",
+              "Apple"
+            ],
+            [
+              "5",
+              "P",
+              "Grapes"
+            ],
+            [
+              "4",
+              "V",
+              "Orange"
+            ],
+            [
+              "3",
+              "Q",
+              "Papaya"
+            ],
+            [
+              "2",
+              "U",
+              "Cherry"
+            ],
+            [
+              "1",
+              "S",
+              "Banana"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-23",
+        "passage": "Seven persons — P, Q, R, S, T, U and V — live on different floors of a 7-storey building. The ground floor is numbered 1 and the top floor is numbered 7. Each person likes a different fruit: Apple, Banana, Cherry, Grapes, Mango, Orange and Papaya.\n• P lives on an odd-numbered floor, but not on the topmost floor.\n• Only two persons live between P and the one who likes Cherry.\n• The one who likes Cherry lives on an even-numbered floor.\n• Q lives immediately above the one who likes Cherry.\n• Only two persons live between Q and T.\n• V likes Orange and lives immediately above Q.\n• The one who likes Mango lives immediately above T.\n• S lives immediately below U.\n• S does not like Mango.\n• The one who likes Papaya lives immediately below the one who likes Orange.\n• The one who likes Grapes lives on an odd-numbered floor.\n• The one who likes Banana lives on a floor below the one who likes Grapes.",
+        "prompt": "Which fruit does the person on floor 5 like?",
+        "options": [
+          "Grapes",
+          "Apple",
+          "Orange",
+          "Banana",
+          "Mango"
+        ],
+        "answer": "A",
+        "explanation": "P lives on floor 5 and likes Grapes.",
+        "steps": [
+          "Floor 5 → P.",
+          "Grapes is on an odd floor with Banana below it → P likes Grapes."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Person",
+            "Fruit"
+          ],
+          "rows": [
+            [
+              "7",
+              "R",
+              "Mango"
+            ],
+            [
+              "6",
+              "T",
+              "Apple"
+            ],
+            [
+              "5",
+              "P",
+              "Grapes"
+            ],
+            [
+              "4",
+              "V",
+              "Orange"
+            ],
+            [
+              "3",
+              "Q",
+              "Papaya"
+            ],
+            [
+              "2",
+              "U",
+              "Cherry"
+            ],
+            [
+              "1",
+              "S",
+              "Banana"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-24",
+        "passage": "Seven persons — P, Q, R, S, T, U and V — live on different floors of a 7-storey building. The ground floor is numbered 1 and the top floor is numbered 7. Each person likes a different fruit: Apple, Banana, Cherry, Grapes, Mango, Orange and Papaya.\n• P lives on an odd-numbered floor, but not on the topmost floor.\n• Only two persons live between P and the one who likes Cherry.\n• The one who likes Cherry lives on an even-numbered floor.\n• Q lives immediately above the one who likes Cherry.\n• Only two persons live between Q and T.\n• V likes Orange and lives immediately above Q.\n• The one who likes Mango lives immediately above T.\n• S lives immediately below U.\n• S does not like Mango.\n• The one who likes Papaya lives immediately below the one who likes Orange.\n• The one who likes Grapes lives on an odd-numbered floor.\n• The one who likes Banana lives on a floor below the one who likes Grapes.",
+        "prompt": "Four of the following five are alike in a certain way based on the given arrangement. Which one does not belong to the group?",
+        "options": [
+          "R – Apple",
+          "P – Orange",
+          "T – Banana",
+          "Q – Cherry",
+          "V – Papaya"
+        ],
+        "answer": "C",
+        "explanation": "In four pairs the person lives immediately above the one who likes the fruit: R(7) above Apple(T, 6), P(5) above Orange(V, 4), Q(3) above Cherry(U, 2), V(4) above Papaya(Q, 3). T (6) and Banana (S, 1) are far apart, so T – Banana is the odd one.",
+        "steps": [
+          "Arrangement (7 → 1): R–Mango, T–Apple, P–Grapes, V–Orange, Q–Papaya, U–Cherry, S–Banana.",
+          "Pattern: person is one floor above the fruit-lover.",
+          "T (6) vs Banana (S on 1) → does not fit."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Person",
+            "Fruit"
+          ],
+          "rows": [
+            [
+              "7",
+              "R",
+              "Mango"
+            ],
+            [
+              "6",
+              "T",
+              "Apple"
+            ],
+            [
+              "5",
+              "P",
+              "Grapes"
+            ],
+            [
+              "4",
+              "V",
+              "Orange"
+            ],
+            [
+              "3",
+              "Q",
+              "Papaya"
+            ],
+            [
+              "2",
+              "U",
+              "Cherry"
+            ],
+            [
+              "1",
+              "S",
+              "Banana"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-25",
+        "passage": "Seven persons — P, Q, R, S, T, U and V — live on different floors of a 7-storey building. The ground floor is numbered 1 and the top floor is numbered 7. Each person likes a different fruit: Apple, Banana, Cherry, Grapes, Mango, Orange and Papaya.\n• P lives on an odd-numbered floor, but not on the topmost floor.\n• Only two persons live between P and the one who likes Cherry.\n• The one who likes Cherry lives on an even-numbered floor.\n• Q lives immediately above the one who likes Cherry.\n• Only two persons live between Q and T.\n• V likes Orange and lives immediately above Q.\n• The one who likes Mango lives immediately above T.\n• S lives immediately below U.\n• S does not like Mango.\n• The one who likes Papaya lives immediately below the one who likes Orange.\n• The one who likes Grapes lives on an odd-numbered floor.\n• The one who likes Banana lives on a floor below the one who likes Grapes.",
+        "prompt": "Which of the following statements is true?",
+        "options": [
+          "U likes Banana",
+          "S lives on floor 2",
+          "Only two persons live above T",
+          "The one who likes Grapes lives immediately above V",
+          "Q likes Cherry"
+        ],
+        "answer": "D",
+        "explanation": "Grapes (P, floor 5) is immediately above V (floor 4). U likes Cherry, S is on floor 1, only one person (R) lives above T, and Q likes Papaya.",
+        "steps": [
+          "Arrangement (7 → 1): R–Mango, T–Apple, P–Grapes, V–Orange, Q–Papaya, U–Cherry, S–Banana.",
+          "Grapes = P (5), V = 4 → immediately above. True.",
+          "Others are false: U–Cherry, S on 1, only R above T, Q–Papaya."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Person",
+            "Fruit"
+          ],
+          "rows": [
+            [
+              "7",
+              "R",
+              "Mango"
+            ],
+            [
+              "6",
+              "T",
+              "Apple"
+            ],
+            [
+              "5",
+              "P",
+              "Grapes"
+            ],
+            [
+              "4",
+              "V",
+              "Orange"
+            ],
+            [
+              "3",
+              "Q",
+              "Papaya"
+            ],
+            [
+              "2",
+              "U",
+              "Cherry"
+            ],
+            [
+              "1",
+              "S",
+              "Banana"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-26",
+        "passage": "Seven persons — J, K, L, M, N, O and P — were born in different years: 1971, 1977, 1982, 1986, 1993, 1997 and 2004. Each is from a different city: Agra, Delhi, Goa, Kota, Leh, Pune and Surat. Ages are calculated as of 2026 (assume everyone has had their birthday).\n• J was born in an even-numbered year, and J's age is a multiple of 5.\n• O is older than J but younger than N.\n• Only two persons are older than the person from Delhi.\n• K is 11 years younger than M.\n• The person from Agra is exactly 4 years older than P.\n• The youngest person is from Leh.\n• L is from Pune and is older than the person from Kota.\n• The person from Goa is younger than the person from Delhi but older than the person from Agra.\n• The person from Kota was born in the 1970s.",
+        "prompt": "Who is from Surat?",
+        "options": [
+          "N",
+          "K",
+          "M",
+          "P",
+          "O"
+        ],
+        "answer": "D",
+        "explanation": "Final table (oldest → youngest): L 1971 (55) Pune, N 1977 (49) Kota, O 1982 (44) Delhi, J 1986 (40) Goa, M 1993 (33) Agra, P 1997 (29) Surat, K 2004 (22) Leh. P is from Surat.",
+        "steps": [
+          "Ages in 2026: 55, 49, 44, 40, 33, 29, 22. Even year with age a multiple of 5 → J = 1986 (40).",
+          "Delhi has two persons older → Delhi = 44. Agra is 4 years older than P → (44, 40) or (33, 29); 44 is Delhi and 40 is J → Agra = 33, P = 29.",
+          "Goa is younger than Delhi (44) and older than Agra (33) → Goa = 40 = J.",
+          "M − K = 11 → (M, K) = (55, 44), (44, 33) or (33, 22).",
+          "(55, 44): O, N, L get 49, 33, 22; O must be older than J and younger than N → O = 49 needs N > 49 → impossible.",
+          "(44, 33): O = 49, N = 55, L = 22 → L is youngest → from Leh, but L is from Pune → rejected.",
+          "(33, 22): M = 33 (Agra), K = 22 (Leh). O, N, L take 55, 49, 44 with N > O > 40; L (Pune) cannot be 44 (Delhi) → O = 44 (Delhi).",
+          "Kota was born in the 1970s and is younger than L → L = 55, N = 49 (Kota). P gets Surat."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Person",
+            "Year",
+            "Age",
+            "City"
+          ],
+          "rows": [
+            [
+              "L",
+              "1971",
+              "55",
+              "Pune"
+            ],
+            [
+              "N",
+              "1977",
+              "49",
+              "Kota"
+            ],
+            [
+              "O",
+              "1982",
+              "44",
+              "Delhi"
+            ],
+            [
+              "J",
+              "1986",
+              "40",
+              "Goa"
+            ],
+            [
+              "M",
+              "1993",
+              "33",
+              "Agra"
+            ],
+            [
+              "P",
+              "1997",
+              "29",
+              "Surat"
+            ],
+            [
+              "K",
+              "2004",
+              "22",
+              "Leh"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-27",
+        "passage": "Seven persons — J, K, L, M, N, O and P — were born in different years: 1971, 1977, 1982, 1986, 1993, 1997 and 2004. Each is from a different city: Agra, Delhi, Goa, Kota, Leh, Pune and Surat. Ages are calculated as of 2026 (assume everyone has had their birthday).\n• J was born in an even-numbered year, and J's age is a multiple of 5.\n• O is older than J but younger than N.\n• Only two persons are older than the person from Delhi.\n• K is 11 years younger than M.\n• The person from Agra is exactly 4 years older than P.\n• The youngest person is from Leh.\n• L is from Pune and is older than the person from Kota.\n• The person from Goa is younger than the person from Delhi but older than the person from Agra.\n• The person from Kota was born in the 1970s.",
+        "prompt": "What is the age of the person from Kota?",
+        "options": [
+          "44 years",
+          "55 years",
+          "49 years",
+          "40 years",
+          "33 years"
+        ],
+        "answer": "C",
+        "explanation": "N is from Kota and was born in 1977, so N is 2026 − 1977 = 49 years old.",
+        "steps": [
+          "Kota → born in the 1970s and younger than L (1971) → 1977.",
+          "Kota = N, age 49."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Person",
+            "Year",
+            "Age",
+            "City"
+          ],
+          "rows": [
+            [
+              "L",
+              "1971",
+              "55",
+              "Pune"
+            ],
+            [
+              "N",
+              "1977",
+              "49",
+              "Kota"
+            ],
+            [
+              "O",
+              "1982",
+              "44",
+              "Delhi"
+            ],
+            [
+              "J",
+              "1986",
+              "40",
+              "Goa"
+            ],
+            [
+              "M",
+              "1993",
+              "33",
+              "Agra"
+            ],
+            [
+              "P",
+              "1997",
+              "29",
+              "Surat"
+            ],
+            [
+              "K",
+              "2004",
+              "22",
+              "Leh"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-28",
+        "passage": "Seven persons — J, K, L, M, N, O and P — were born in different years: 1971, 1977, 1982, 1986, 1993, 1997 and 2004. Each is from a different city: Agra, Delhi, Goa, Kota, Leh, Pune and Surat. Ages are calculated as of 2026 (assume everyone has had their birthday).\n• J was born in an even-numbered year, and J's age is a multiple of 5.\n• O is older than J but younger than N.\n• Only two persons are older than the person from Delhi.\n• K is 11 years younger than M.\n• The person from Agra is exactly 4 years older than P.\n• The youngest person is from Leh.\n• L is from Pune and is older than the person from Kota.\n• The person from Goa is younger than the person from Delhi but older than the person from Agra.\n• The person from Kota was born in the 1970s.",
+        "prompt": "How many persons are younger than M?",
+        "options": [
+          "One",
+          "Three",
+          "Four",
+          "None",
+          "Two"
+        ],
+        "answer": "E",
+        "explanation": "M was born in 1993 (age 33). Only P (1997) and K (2004) are younger — two persons.",
+        "steps": [
+          "M = 1993.",
+          "Born after 1993: P (1997), K (2004) → two persons."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Person",
+            "Year",
+            "Age",
+            "City"
+          ],
+          "rows": [
+            [
+              "L",
+              "1971",
+              "55",
+              "Pune"
+            ],
+            [
+              "N",
+              "1977",
+              "49",
+              "Kota"
+            ],
+            [
+              "O",
+              "1982",
+              "44",
+              "Delhi"
+            ],
+            [
+              "J",
+              "1986",
+              "40",
+              "Goa"
+            ],
+            [
+              "M",
+              "1993",
+              "33",
+              "Agra"
+            ],
+            [
+              "P",
+              "1997",
+              "29",
+              "Surat"
+            ],
+            [
+              "K",
+              "2004",
+              "22",
+              "Leh"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-29",
+        "passage": "Seven persons — J, K, L, M, N, O and P — were born in different years: 1971, 1977, 1982, 1986, 1993, 1997 and 2004. Each is from a different city: Agra, Delhi, Goa, Kota, Leh, Pune and Surat. Ages are calculated as of 2026 (assume everyone has had their birthday).\n• J was born in an even-numbered year, and J's age is a multiple of 5.\n• O is older than J but younger than N.\n• Only two persons are older than the person from Delhi.\n• K is 11 years younger than M.\n• The person from Agra is exactly 4 years older than P.\n• The youngest person is from Leh.\n• L is from Pune and is older than the person from Kota.\n• The person from Goa is younger than the person from Delhi but older than the person from Agra.\n• The person from Kota was born in the 1970s.",
+        "prompt": "What is the difference between the ages of L and the person from Goa?",
+        "options": [
+          "15 years",
+          "11 years",
+          "9 years",
+          "22 years",
+          "6 years"
+        ],
+        "answer": "A",
+        "explanation": "L is 55 (born 1971) and the person from Goa, J, is 40 (born 1986). Difference = 15 years.",
+        "steps": [
+          "L = 1971 → 55 years.",
+          "Goa = J = 1986 → 40 years.",
+          "55 − 40 = 15 years."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Person",
+            "Year",
+            "Age",
+            "City"
+          ],
+          "rows": [
+            [
+              "L",
+              "1971",
+              "55",
+              "Pune"
+            ],
+            [
+              "N",
+              "1977",
+              "49",
+              "Kota"
+            ],
+            [
+              "O",
+              "1982",
+              "44",
+              "Delhi"
+            ],
+            [
+              "J",
+              "1986",
+              "40",
+              "Goa"
+            ],
+            [
+              "M",
+              "1993",
+              "33",
+              "Agra"
+            ],
+            [
+              "P",
+              "1997",
+              "29",
+              "Surat"
+            ],
+            [
+              "K",
+              "2004",
+              "22",
+              "Leh"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-puzzles-30",
+        "passage": "Seven persons — J, K, L, M, N, O and P — were born in different years: 1971, 1977, 1982, 1986, 1993, 1997 and 2004. Each is from a different city: Agra, Delhi, Goa, Kota, Leh, Pune and Surat. Ages are calculated as of 2026 (assume everyone has had their birthday).\n• J was born in an even-numbered year, and J's age is a multiple of 5.\n• O is older than J but younger than N.\n• Only two persons are older than the person from Delhi.\n• K is 11 years younger than M.\n• The person from Agra is exactly 4 years older than P.\n• The youngest person is from Leh.\n• L is from Pune and is older than the person from Kota.\n• The person from Goa is younger than the person from Delhi but older than the person from Agra.\n• The person from Kota was born in the 1970s.",
+        "prompt": "Which of the following combinations is correct?",
+        "options": [
+          "N – 1971 – Kota",
+          "J – 1986 – Agra",
+          "M – 1997 – Agra",
+          "K – 2004 – Surat",
+          "O – 1982 – Delhi"
+        ],
+        "answer": "E",
+        "explanation": "O was born in 1982 and is from Delhi. N was born in 1977, J is from Goa, M was born in 1993, and K is from Leh.",
+        "steps": [
+          "Table: L 1971 Pune, N 1977 Kota, O 1982 Delhi, J 1986 Goa, M 1993 Agra, P 1997 Surat, K 2004 Leh.",
+          "Only 'O – 1982 – Delhi' matches."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Person",
+            "Year",
+            "Age",
+            "City"
+          ],
+          "rows": [
+            [
+              "L",
+              "1971",
+              "55",
+              "Pune"
+            ],
+            [
+              "N",
+              "1977",
+              "49",
+              "Kota"
+            ],
+            [
+              "O",
+              "1982",
+              "44",
+              "Delhi"
+            ],
+            [
+              "J",
+              "1986",
+              "40",
+              "Goa"
+            ],
+            [
+              "M",
+              "1993",
+              "33",
+              "Agra"
+            ],
+            [
+              "P",
+              "1997",
+              "29",
+              "Surat"
+            ],
+            [
+              "K",
+              "2004",
+              "22",
+              "Leh"
+            ]
+          ]
+        }
+      }
+    ],
+    "inequality": [
+      {
+        "id": "ext-inequality-01",
+        "difficulty": "easy",
+        "prompt": "Statement: M ≥ N > O = P ≤ Q\nConclusions:\nI. M > P\nII. Q > O",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "A",
+        "explanation": "M ≥ N > O = P gives M > P. But Q ≥ P = O only gives Q ≥ O, so Q > O is not certain.",
+        "steps": [
+          "I: M → N → O → P: ≥, >, = (same direction, one strict) → M > P. True.",
+          "II: Q → P → O: Q ≥ P and P = O → Q ≥ O. Strict '>' not guaranteed. False.",
+          "Only I follows."
+        ]
+      },
+      {
+        "id": "ext-inequality-02",
+        "difficulty": "easy",
+        "prompt": "Statement: D < E ≤ F = G > H\nConclusions:\nI. G > E\nII. G = E",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "C",
+        "explanation": "E ≤ F = G gives G ≥ E. Neither G > E nor G = E is certain alone, but one of them must be true, and they use the same pair — so either I or II follows.",
+        "steps": [
+          "E ≤ F = G → G ≥ E.",
+          "I (G > E) alone is not certain; II (G = E) alone is not certain.",
+          "Together they make G ≥ E, which is definitely true, and both use G and E → Either I or II follows."
+        ]
+      },
+      {
+        "id": "ext-inequality-03",
+        "difficulty": "easy",
+        "prompt": "Statement: S > T = U ≥ V > W\nConclusions:\nI. S > W\nII. U > S",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "A",
+        "explanation": "S > T = U ≥ V > W gives S > W. Also S > T = U means U < S, so U > S is false.",
+        "steps": [
+          "I: S → T → U → V → W: >, =, ≥, > all point the same way → S > W. True.",
+          "II: S > T = U → S > U, so U > S is definitely false.",
+          "Only I follows."
+        ]
+      },
+      {
+        "id": "ext-inequality-04",
+        "difficulty": "medium",
+        "prompt": "In the following question, the symbols have these meanings:\nP @ Q means P ≥ Q\nP # Q means P > Q\nP $ Q means P ≤ Q\nP % Q means P < Q\nP & Q means P = Q\nStatements: J % K, K & L, L @ M, N # L\nConclusions:\nI. N % J\nII. M % N",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "B",
+        "explanation": "Decoded: J < K = L ≥ M and N > L. So N > L = K > J (N is greater than J, not smaller) and M ≤ L < N gives M < N.",
+        "steps": [
+          "Decode: J < K, K = L, L ≥ M, N > L.",
+          "I: N % J means N < J. But N > L = K > J → N > J. False.",
+          "II: M % N means M < N. M ≤ L < N → M < N. True.",
+          "Only II follows."
+        ]
+      },
+      {
+        "id": "ext-inequality-05",
+        "difficulty": "medium",
+        "prompt": "In the following question, the symbols have these meanings:\nP @ Q means P ≥ Q\nP # Q means P > Q\nP $ Q means P ≤ Q\nP % Q means P < Q\nP & Q means P = Q\nStatements: A @ B, B # C, D & C, D $ E\nConclusions:\nI. A # D\nII. E # A",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "A",
+        "explanation": "Decoded: A ≥ B > C = D ≤ E. A ≥ B > C = D gives A > D. Between A and E the signs change direction (A > D ≤ E), so no relation.",
+        "steps": [
+          "Decode: A ≥ B, B > C, D = C, D ≤ E → A ≥ B > C = D ≤ E.",
+          "I: A # D means A > D. A ≥ B > C = D → A > D. True.",
+          "II: E # A means E > A. Path A … D is '>' and D … E is '≤' — opposite directions. No relation. False.",
+          "Only I follows."
+        ]
+      },
+      {
+        "id": "ext-inequality-06",
+        "difficulty": "medium",
+        "prompt": "Statements: P ≤ Q < R = S; S < T ≤ U\nConclusions:\nI. R ≥ U\nII. U > P",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "B",
+        "explanation": "Combined: P ≤ Q < R = S < T ≤ U. So U > R (I is false) and U > P (II is true).",
+        "steps": [
+          "Combine: P ≤ Q < R = S < T ≤ U.",
+          "I: R = S < T ≤ U → R < U, so R ≥ U is false.",
+          "II: P ≤ Q < R = S < T ≤ U → P < U, i.e. U > P. True.",
+          "Only II follows."
+        ]
+      },
+      {
+        "id": "ext-inequality-07",
+        "difficulty": "medium",
+        "prompt": "Statements: K > L ≥ M; N ≥ M; O < N\nConclusions:\nI. K > N\nII. O < L",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "D",
+        "explanation": "K > L ≥ M ≤ N: signs change at M, so K and N cannot be compared. O < N ≥ M ≤ L: signs change again, so O and L cannot be compared.",
+        "steps": [
+          "Combine: K > L ≥ M ≤ N > O.",
+          "I: K → M is '>', M → N is '≤' — opposite. No relation. False.",
+          "II: O → N is '<', N → M is '≥' — opposite. No relation. False.",
+          "Neither follows."
+        ]
+      },
+      {
+        "id": "ext-inequality-08",
+        "difficulty": "hard",
+        "prompt": "Statements: W > X ≥ Y; Y = Z; Z ≤ V; V < U\nConclusions:\nI. W > V\nII. U > Y",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "B",
+        "explanation": "Combined: W > X ≥ Y = Z ≤ V < U. W and V are on opposite sides of a direction change (no relation). U > V ≥ Z = Y gives U > Y.",
+        "steps": [
+          "Combine: W > X ≥ Y = Z ≤ V < U.",
+          "I: W → Z is '>', Z → V is '≤' — opposite. No relation. False.",
+          "II: U > V ≥ Z = Y → U > Y. True.",
+          "Only II follows."
+        ]
+      },
+      {
+        "id": "ext-inequality-09",
+        "difficulty": "hard",
+        "prompt": "Statements: Q ≥ R > S; T ≤ S; U = R; V ≥ U\nConclusions:\nI. Q > U\nII. Q = U",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "C",
+        "explanation": "Q ≥ R and R = U give Q ≥ U. Q > U alone and Q = U alone are not certain, but together they cover Q ≥ U — either I or II follows.",
+        "steps": [
+          "Q ≥ R = U → Q ≥ U. (The other statements do not involve Q and U together.)",
+          "I (Q > U) alone: not certain. II (Q = U) alone: not certain.",
+          "Same pair, and together they form Q ≥ U, which is certain → Either I or II follows."
+        ]
+      },
+      {
+        "id": "ext-inequality-10",
+        "difficulty": "hard",
+        "prompt": "In the following question, the symbols have these meanings:\nP @ Q means P ≥ Q\nP # Q means P > Q\nP $ Q means P ≤ Q\nP % Q means P < Q\nP & Q means P = Q\nStatements: E $ F, F % G, H & G, H @ I, J # I\nConclusions:\nI. J # E\nII. I % F",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "D",
+        "explanation": "Decoded: E ≤ F < G = H ≥ I < J. Both conclusions compare elements across a change of direction, so neither is definite.",
+        "steps": [
+          "Decode: E ≤ F, F < G, H = G, H ≥ I, J > I → E ≤ F < G = H ≥ I < J.",
+          "I: J # E means J > E. E … H is '<' and H … I is '≥' — opposite. No relation. False.",
+          "II: I % F means I < F. F < H and H ≥ I — opposite. No relation. False.",
+          "Neither follows."
+        ]
+      }
+    ],
+    "coding-decoding": [
+      {
+        "id": "ext-coding-decoding-01",
+        "prompt": "In a certain code, DOG is written as WLT. How is CAT written in that code?",
+        "options": [
+          "XZG",
+          "XYG",
+          "WZG",
+          "XZH",
+          "YZG"
+        ],
+        "answer": "A",
+        "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, …): the two positions add up to 27. C→X, A→Z, T→G.",
+        "steps": [
+          "D(4) → W(23), O(15) → L(12), G(7) → T(20): positions add to 27 — opposite letters.",
+          "C(3) → X(24), A(1) → Z(26), T(20) → G(7).",
+          "Code: XZG."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-coding-decoding-02",
+        "prompt": "In a certain code, ACE is written as 135 and BIG is written as 297. How is FEED written in that code?",
+        "options": [
+          "6545",
+          "6554",
+          "6455",
+          "5654",
+          "6564"
+        ],
+        "answer": "B",
+        "explanation": "Each letter is written as its position in the alphabet: F = 6, E = 5, E = 5, D = 4.",
+        "steps": [
+          "A = 1, C = 3, E = 5 → 135; B = 2, I = 9, G = 7 → 297.",
+          "F = 6, E = 5, E = 5, D = 4.",
+          "Code: 6554."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-coding-decoding-03",
+        "prompt": "In a certain code, WORD is written as ESPX. How is NEST written in that code?",
+        "options": [
+          "OFTU",
+          "UTFP",
+          "TUFO",
+          "UTEO",
+          "UTFO"
+        ],
+        "answer": "E",
+        "explanation": "Each letter moves one step forward and the result is written in reverse. NEST → OFTU → UTFO.",
+        "steps": [
+          "WORD +1 each → XPSE; reversed → ESPX.",
+          "NEST +1 each → OFTU.",
+          "Reverse → UTFO."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-coding-decoding-04",
+        "prompt": "In a certain code, FRIEND is written as IRFDNE. How is CANDLE written in that code?",
+        "options": [
+          "ELDNAC",
+          "NACDLE",
+          "CANELD",
+          "NACELD",
+          "DLENAC"
+        ],
+        "answer": "D",
+        "explanation": "The word is split into two halves and each half is written in reverse: CAN → NAC, DLE → ELD.",
+        "steps": [
+          "FRIEND = FRI | END → IRF | DNE = IRFDNE.",
+          "CANDLE = CAN | DLE.",
+          "Reverse each half → NAC | ELD = NACELD."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-coding-decoding-05",
+        "prompt": "If BED is coded as 4-25-16, how is HIDE coded?",
+        "options": [
+          "64-81-16-25",
+          "64-81-25-16",
+          "49-81-16-25",
+          "64-72-16-25",
+          "16-81-64-25"
+        ],
+        "answer": "A",
+        "explanation": "Each letter is written as the square of its alphabet position: H = 8² = 64, I = 9² = 81, D = 4² = 16, E = 5² = 25.",
+        "steps": [
+          "B = 2 → 4, E = 5 → 25, D = 4 → 16: squares of positions.",
+          "H = 8 → 64, I = 9 → 81, D = 4 → 16, E = 5 → 25.",
+          "Code: 64-81-16-25."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-coding-decoding-06",
+        "prompt": "In a certain code, ROSE is written as 6821, CHAIR as 73456 and PREACH as 961473. How is SEARCH written in that code?",
+        "options": [
+          "214763",
+          "214673",
+          "241673",
+          "214637",
+          "124673"
+        ],
+        "answer": "B",
+        "explanation": "Each letter has a fixed digit: R = 6, O = 8, S = 2, E = 1, C = 7, H = 3, A = 4, I = 5, P = 9. SEARCH = 2 1 4 6 7 3.",
+        "steps": [
+          "ROSE → R 6, O 8, S 2, E 1.",
+          "CHAIR → C 7, H 3, A 4, I 5, R 6 (R = 6 confirms). PREACH → P 9 (others match).",
+          "S 2, E 1, A 4, R 6, C 7, H 3 → 214673."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-coding-decoding-07",
+        "prompt": "In a certain code, 'market' is written as 'L6S', 'bank' as 'A4J' and 'cash' as 'B4G'. How will 'credit' be written in that code?",
+        "options": [
+          "D6U",
+          "B6U",
+          "C6S",
+          "B5S",
+          "B6S"
+        ],
+        "answer": "E",
+        "explanation": "Code = (first letter − 1) + (number of letters) + (last letter − 1). credit: C − 1 = B, 6 letters, T − 1 = S → B6S.",
+        "steps": [
+          "market: M − 1 = L, 6 letters, T − 1 = S → L6S. bank: B − 1 = A, 4, K − 1 = J → A4J.",
+          "credit: first letter C → B; letters = 6; last letter T → S.",
+          "Code: B6S."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-coding-decoding-08",
+        "prompt": "In a certain code language:\n'gold silver price rise' is written as 'ka ne lo ti'\n'price of gold falls' is written as 'ne pa ka ru'\n'silver falls sharply today' is written as 'lo ru zi mo'\n'today price rise' is written as 'mo ti ne'\nWhat is the code for 'gold'?",
+        "options": [
+          "ka",
+          "ne",
+          "lo",
+          "pa",
+          "ru"
+        ],
+        "answer": "A",
+        "explanation": "Sentences 1 and 2 share 'gold, price' → codes 'ka, ne'. Sentences 1, 2 and 4 all contain 'price' and the only code common to all three is 'ne', so price = ne and gold = ka.",
+        "steps": [
+          "Sentences 1 & 2 share 'gold' and 'price' → codes 'ka' and 'ne'.",
+          "Sentence 4 also has 'price' and contains 'ne' but not 'ka' → price = ne.",
+          "So gold = ka."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-coding-decoding-09",
+        "prompt": "In a certain code language:\n'team wins final match' is written as 'su ri bo ka'\n'final score was high' is written as 'ka de mi lu'\n'high team spirit' is written as 'lu su fe'\n'match was won' is written as 'ri mi ta'\nWhat is the code for 'score'?",
+        "options": [
+          "ka",
+          "de",
+          "mi",
+          "lu",
+          "fe"
+        ],
+        "answer": "B",
+        "explanation": "Sentence 2 is 'final score was high' = 'ka de mi lu'. final = ka (sentences 1 & 2), high = lu (sentences 2 & 3), was = mi (sentences 2 & 4). The remaining code 'de' is 'score'.",
+        "steps": [
+          "1 & 2 share only 'final' and only 'ka' → final = ka.",
+          "2 & 3 share only 'high' and only 'lu' → high = lu.",
+          "2 & 4 share only 'was' and only 'mi' → was = mi.",
+          "Left in sentence 2: score = de."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-coding-decoding-10",
+        "prompt": "In a certain code, BOARD is written as CQDVI. How is TRAIN written in that code?",
+        "options": [
+          "UTDLS",
+          "USDMR",
+          "VTDMS",
+          "UTDMS",
+          "UTCMS"
+        ],
+        "answer": "D",
+        "explanation": "The 1st letter moves +1, the 2nd +2, the 3rd +3, the 4th +4 and the 5th +5. T→U, R→T, A→D, I→M, N→S.",
+        "steps": [
+          "B+1 = C, O+2 = Q, A+3 = D, R+4 = V, D+5 = I.",
+          "T+1 = U, R+2 = T, A+3 = D, I+4 = M, N+5 = S.",
+          "Code: UTDMS."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "blood-relations": [
+      {
+        "id": "ext-blood-relations-01",
+        "difficulty": "easy",
+        "prompt": "Pointing to a girl, Rohan (a man) said, \"Her mother is the only daughter of my mother.\" How is the girl related to Rohan?",
+        "options": [
+          "Niece",
+          "Daughter",
+          "Sister",
+          "Cousin",
+          "Granddaughter"
+        ],
+        "answer": "A",
+        "explanation": "Rohan is a man, so his mother's only daughter is his sister. The girl is his sister's daughter — his niece.",
+        "steps": [
+          "My mother's only daughter = Rohan's sister (Rohan himself is male).",
+          "The girl's mother = Rohan's sister.",
+          "Sister's daughter = niece."
+        ],
+        "diagram": {
+          "type": "family",
+          "note": "The girl is Rohan's niece.",
+          "people": [
+            {
+              "id": "M",
+              "label": "Rohan's mother",
+              "gender": "f"
+            },
+            {
+              "id": "R",
+              "label": "Rohan",
+              "gender": "m"
+            },
+            {
+              "id": "S",
+              "label": "Sister",
+              "gender": "f"
+            },
+            {
+              "id": "G",
+              "label": "Girl",
+              "gender": "f"
+            }
+          ],
+          "couples": [],
+          "children": [
+            {
+              "parents": [
+                "M"
+              ],
+              "child": "R"
+            },
+            {
+              "parents": [
+                "M"
+              ],
+              "child": "S"
+            },
+            {
+              "parents": [
+                "S"
+              ],
+              "child": "G"
+            }
+          ],
+          "highlight": [
+            "R",
+            "G"
+          ]
+        }
+      },
+      {
+        "id": "ext-blood-relations-02",
+        "difficulty": "easy",
+        "prompt": "X is the brother of Y. Y is the daughter of Z. Z is the wife of W. How is X related to W?",
+        "options": [
+          "Brother",
+          "Son",
+          "Nephew",
+          "Father",
+          "Grandson"
+        ],
+        "answer": "B",
+        "explanation": "Y is the daughter of Z and W (Z's husband). X is Y's brother, so X is also W's child — W's son.",
+        "steps": [
+          "Z is the wife of W → W and Z are Y's parents.",
+          "X is Y's brother → X is also their child.",
+          "X is male → X is W's son."
+        ],
+        "diagram": {
+          "type": "family",
+          "note": "X is W's son.",
+          "people": [
+            {
+              "id": "W",
+              "label": "W",
+              "gender": "m"
+            },
+            {
+              "id": "Z",
+              "label": "Z",
+              "gender": "f"
+            },
+            {
+              "id": "X",
+              "label": "X",
+              "gender": "m"
+            },
+            {
+              "id": "Y",
+              "label": "Y",
+              "gender": "f"
+            }
+          ],
+          "couples": [
+            [
+              "W",
+              "Z"
+            ]
+          ],
+          "children": [
+            {
+              "parents": [
+                "W",
+                "Z"
+              ],
+              "child": "X"
+            },
+            {
+              "parents": [
+                "W",
+                "Z"
+              ],
+              "child": "Y"
+            }
+          ],
+          "highlight": [
+            "X",
+            "W"
+          ]
+        }
+      },
+      {
+        "id": "ext-blood-relations-03",
+        "difficulty": "easy",
+        "prompt": "A is the mother of B. C is the father of A. D is the son of C. How is D related to B?",
+        "options": [
+          "Father",
+          "Brother",
+          "Cousin",
+          "Grandfather",
+          "Maternal uncle"
+        ],
+        "answer": "E",
+        "explanation": "D is the son of C, and A (a woman) is C's daughter, so D is A's brother. A's brother is B's maternal uncle.",
+        "steps": [
+          "C is the father of A and of D → A and D are siblings (D is male, A is female, so D ≠ A).",
+          "A is B's mother.",
+          "Mother's brother = maternal uncle."
+        ],
+        "diagram": {
+          "type": "family",
+          "note": "D is B's maternal uncle.",
+          "people": [
+            {
+              "id": "C",
+              "label": "C",
+              "gender": "m"
+            },
+            {
+              "id": "A",
+              "label": "A",
+              "gender": "f"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "gender": "m"
+            },
+            {
+              "id": "B",
+              "label": "B"
+            }
+          ],
+          "couples": [],
+          "children": [
+            {
+              "parents": [
+                "C"
+              ],
+              "child": "A"
+            },
+            {
+              "parents": [
+                "C"
+              ],
+              "child": "D"
+            },
+            {
+              "parents": [
+                "A"
+              ],
+              "child": "B"
+            }
+          ],
+          "highlight": [
+            "D",
+            "B"
+          ]
+        }
+      },
+      {
+        "id": "ext-blood-relations-04",
+        "difficulty": "medium",
+        "prompt": "'P + Q' means P is the father of Q; 'P − Q' means P is the wife of Q; 'P × Q' means P is the brother of Q.\nIf M × N + O − R, how is R related to N?",
+        "options": [
+          "Son",
+          "Brother-in-law",
+          "Son-in-law",
+          "Nephew",
+          "Father-in-law"
+        ],
+        "answer": "C",
+        "explanation": "N + O: N is the father of O. O − R: O is the wife of R. So R is the husband of N's daughter — N's son-in-law. (M × N only says M is N's brother.)",
+        "steps": [
+          "M × N → M is the brother of N.",
+          "N + O → N is the father of O.",
+          "O − R → O is the wife of R, so O is female (N's daughter).",
+          "Daughter's husband = son-in-law."
+        ],
+        "diagram": {
+          "type": "family",
+          "note": "R is N's son-in-law.",
+          "people": [
+            {
+              "id": "M",
+              "label": "M",
+              "gender": "m"
+            },
+            {
+              "id": "N",
+              "label": "N",
+              "gender": "m"
+            },
+            {
+              "id": "O",
+              "label": "O",
+              "gender": "f"
+            },
+            {
+              "id": "R",
+              "label": "R",
+              "gender": "m"
+            }
+          ],
+          "couples": [
+            [
+              "R",
+              "O"
+            ]
+          ],
+          "children": [
+            {
+              "parents": [
+                "N"
+              ],
+              "child": "O"
+            }
+          ],
+          "highlight": [
+            "R",
+            "N"
+          ]
+        }
+      },
+      {
+        "id": "ext-blood-relations-05",
+        "difficulty": "medium",
+        "prompt": "'P @ Q' means P is the son of Q; 'P # Q' means P is the sister of Q; 'P $ Q' means P is the husband of Q; 'P % Q' means P is the mother of Q.\nIf K @ L $ M % N # O, how is N related to L?",
+        "options": [
+          "Daughter",
+          "Sister",
+          "Niece",
+          "Wife",
+          "Mother"
+        ],
+        "answer": "A",
+        "explanation": "L $ M: L is M's husband. M % N: M is N's mother. N # O: N is a sister, so N is female. N is the daughter of M and her husband L.",
+        "steps": [
+          "K @ L → K is L's son.",
+          "L $ M → L is the husband of M.",
+          "M % N → M is N's mother; N # O → N is female.",
+          "L is the husband of N's mother → N is L's daughter."
+        ],
+        "diagram": {
+          "type": "family",
+          "note": "N is L's daughter.",
+          "people": [
+            {
+              "id": "L",
+              "label": "L",
+              "gender": "m"
+            },
+            {
+              "id": "M",
+              "label": "M",
+              "gender": "f"
+            },
+            {
+              "id": "K",
+              "label": "K",
+              "gender": "m"
+            },
+            {
+              "id": "N",
+              "label": "N",
+              "gender": "f"
+            },
+            {
+              "id": "O",
+              "label": "O"
+            }
+          ],
+          "couples": [
+            [
+              "L",
+              "M"
+            ]
+          ],
+          "children": [
+            {
+              "parents": [
+                "L",
+                "M"
+              ],
+              "child": "K"
+            },
+            {
+              "parents": [
+                "L",
+                "M"
+              ],
+              "child": "N"
+            },
+            {
+              "parents": [
+                "L",
+                "M"
+              ],
+              "child": "O"
+            }
+          ],
+          "highlight": [
+            "N",
+            "L"
+          ]
+        }
+      },
+      {
+        "id": "ext-blood-relations-06",
+        "difficulty": "hard",
+        "prompt": "A family of six members — P, Q, R, S, T and U — has three generations and exactly two married couples. Q is the husband of P. R is the only son of Q. S is the daughter-in-law of P. T is the granddaughter of Q. U is the brother of T. How is U related to S?",
+        "options": [
+          "Brother",
+          "Son",
+          "Nephew",
+          "Grandson",
+          "Husband"
+        ],
+        "answer": "B",
+        "explanation": "S is P's daughter-in-law, so S is the wife of R (Q and P's only son). The two couples are Q–P and R–S. T and U are Q's grandchildren, so they are children of R and S. U is S's son.",
+        "steps": [
+          "Q–P is one couple; R is their only son.",
+          "S is P's daughter-in-law → S is R's wife (second couple).",
+          "T is Q's granddaughter → T is a child of R and S; U is T's brother → also their child.",
+          "U is male → S's son."
+        ],
+        "diagram": {
+          "type": "family",
+          "note": "U is S's son.",
+          "people": [
+            {
+              "id": "Q",
+              "label": "Q",
+              "gender": "m"
+            },
+            {
+              "id": "P",
+              "label": "P",
+              "gender": "f"
+            },
+            {
+              "id": "R",
+              "label": "R",
+              "gender": "m"
+            },
+            {
+              "id": "S",
+              "label": "S",
+              "gender": "f"
+            },
+            {
+              "id": "T",
+              "label": "T",
+              "gender": "f"
+            },
+            {
+              "id": "U",
+              "label": "U",
+              "gender": "m"
+            }
+          ],
+          "couples": [
+            [
+              "Q",
+              "P"
+            ],
+            [
+              "R",
+              "S"
+            ]
+          ],
+          "children": [
+            {
+              "parents": [
+                "Q",
+                "P"
+              ],
+              "child": "R"
+            },
+            {
+              "parents": [
+                "R",
+                "S"
+              ],
+              "child": "T"
+            },
+            {
+              "parents": [
+                "R",
+                "S"
+              ],
+              "child": "U"
+            }
+          ],
+          "highlight": [
+            "U",
+            "S"
+          ]
+        }
+      },
+      {
+        "id": "ext-blood-relations-07",
+        "difficulty": "hard",
+        "prompt": "Pointing to a man, Arjun said, \"His mother's only daughter is the wife of my father's only son.\" If Arjun is the only son of his parents, how is the man related to Arjun?",
+        "options": [
+          "Brother",
+          "Cousin",
+          "Father-in-law",
+          "Son-in-law",
+          "Brother-in-law"
+        ],
+        "answer": "E",
+        "explanation": "Arjun's father's only son is Arjun. The man's mother's only daughter is the man's sister. So the man's sister is Arjun's wife, making the man Arjun's brother-in-law (wife's brother).",
+        "steps": [
+          "My father's only son = Arjun (he is the only son).",
+          "His mother's only daughter = the man's sister.",
+          "The man's sister is Arjun's wife.",
+          "Wife's brother = brother-in-law."
+        ],
+        "diagram": {
+          "type": "family",
+          "note": "The man is Arjun's brother-in-law.",
+          "people": [
+            {
+              "id": "Mo",
+              "label": "Man's mother",
+              "gender": "f"
+            },
+            {
+              "id": "Man",
+              "label": "Man",
+              "gender": "m"
+            },
+            {
+              "id": "W",
+              "label": "Sister (Arjun's wife)",
+              "gender": "f"
+            },
+            {
+              "id": "A",
+              "label": "Arjun",
+              "gender": "m"
+            }
+          ],
+          "couples": [
+            [
+              "A",
+              "W"
+            ]
+          ],
+          "children": [
+            {
+              "parents": [
+                "Mo"
+              ],
+              "child": "Man"
+            },
+            {
+              "parents": [
+                "Mo"
+              ],
+              "child": "W"
+            }
+          ],
+          "highlight": [
+            "Man",
+            "A"
+          ]
+        }
+      },
+      {
+        "id": "ext-blood-relations-08",
+        "difficulty": "hard",
+        "prompt": "'P + Q' means P is the son of Q; 'P − Q' means P is the wife of Q; 'P × Q' means P is the father of Q; 'P ÷ Q' means P is the sister of Q.\nWhich of the following expressions means that X is the maternal grandmother of Y?",
+        "options": [
+          "X − Z × W × Y",
+          "X ÷ Z × W − V × Y",
+          "X × W − V × Y",
+          "X − Z × W − V × Y",
+          "Y + V − Z × X"
+        ],
+        "answer": "D",
+        "explanation": "X − Z × W − V × Y: X is the wife of Z, Z is the father of W, W is the wife of V, V is the father of Y. So W is Y's mother and X is W's mother — Y's maternal grandmother.",
+        "steps": [
+          "Option D: X − Z (X is Z's wife), Z × W (Z is W's father) → X is W's mother.",
+          "W − V (W is V's wife), V × Y (V is Y's father) → W is Y's mother.",
+          "X = mother's mother = maternal grandmother.",
+          "Others: A makes W Y's father (paternal grandmother); B makes X a sister of the grandfather; C makes X male (grandfather); E makes X and Y siblings."
+        ],
+        "diagram": {
+          "type": "family",
+          "note": "X is Y's maternal grandmother.",
+          "people": [
+            {
+              "id": "Z",
+              "label": "Z",
+              "gender": "m"
+            },
+            {
+              "id": "X",
+              "label": "X",
+              "gender": "f"
+            },
+            {
+              "id": "W",
+              "label": "W",
+              "gender": "f"
+            },
+            {
+              "id": "V",
+              "label": "V",
+              "gender": "m"
+            },
+            {
+              "id": "Y",
+              "label": "Y"
+            }
+          ],
+          "couples": [
+            [
+              "Z",
+              "X"
+            ],
+            [
+              "V",
+              "W"
+            ]
+          ],
+          "children": [
+            {
+              "parents": [
+                "Z",
+                "X"
+              ],
+              "child": "W"
+            },
+            {
+              "parents": [
+                "V",
+                "W"
+              ],
+              "child": "Y"
+            }
+          ],
+          "highlight": [
+            "X",
+            "Y"
+          ]
+        }
+      }
+    ]
+  }
+}

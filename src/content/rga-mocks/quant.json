@@ -1,0 +1,4907 @@
+{
+  "section": "quant",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "rga-m1-q-01",
+          "topic": "rga-table-di",
+          "prompt": "What is the total number of loan applications approved by all five banks together?",
+          "options": [
+            "3,960",
+            "4,120",
+            "4,280",
+            "4,060",
+            "4,210"
+          ],
+          "answer": "B",
+          "explanation": "P: 65% of 1,200 = 780. Q: 72% of 1,500 = 1,080. R: 80% of 900 = 720. S: 55% of 1,600 = 880. T: 60% of 1,100 = 660. Total = 780 + 1,080 + 720 + 880 + 660 = 4,120.",
+          "steps": [
+            "P: 65% of 1,200 = 780",
+            "Q: 72% of 1,500 = 1,080",
+            "R: 80% of 900 = 720",
+            "S: 55% of 1,600 = 880",
+            "T: 60% of 1,100 = 660",
+            "Total = 780 + 1,080 + 720 + 880 + 660 = 4,120"
+          ],
+          "difficulty": "easy",
+          "passage": "The table shows the number of loan applications received by five banks P, Q, R, S and T in 2025, the percentage of those applications that were approved, and the percentage of approved loans that were home loans. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Loan applications in 2025",
+            "headers": [
+              "Bank",
+              "Applications received",
+              "Approved (%)",
+              "Home loans (% of approved)"
+            ],
+            "rows": [
+              [
+                "P",
+                "1,200",
+                "65",
+                "40"
+              ],
+              [
+                "Q",
+                "1,500",
+                "72",
+                "35"
+              ],
+              [
+                "R",
+                "900",
+                "80",
+                "45"
+              ],
+              [
+                "S",
+                "1,600",
+                "55",
+                "50"
+              ],
+              [
+                "T",
+                "1,100",
+                "60",
+                "30"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m1-q-02",
+          "topic": "rga-table-di",
+          "prompt": "The number of home loans approved by bank S is approximately what percent more than the number of home loans approved by bank R?",
+          "options": [
+            "26.4%",
+            "32.4%",
+            "35.8%",
+            "38.2%",
+            "29.6%"
+          ],
+          "answer": "C",
+          "explanation": "Home loans of S = 50% of 880 = 440. Home loans of R = 45% of 720 = 324. Extra = 440 − 324 = 116. 116 ÷ 324 × 100 ≈ 35.8%.",
+          "steps": [
+            "Home loans of S = 50% of 880 = 440",
+            "Home loans of R = 45% of 720 = 324",
+            "Extra = 440 − 324 = 116",
+            "116 ÷ 324 × 100 ≈ 35.8%"
+          ],
+          "difficulty": "medium",
+          "passage": "The table shows the number of loan applications received by five banks P, Q, R, S and T in 2025, the percentage of those applications that were approved, and the percentage of approved loans that were home loans. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Loan applications in 2025",
+            "headers": [
+              "Bank",
+              "Applications received",
+              "Approved (%)",
+              "Home loans (% of approved)"
+            ],
+            "rows": [
+              [
+                "P",
+                "1,200",
+                "65",
+                "40"
+              ],
+              [
+                "Q",
+                "1,500",
+                "72",
+                "35"
+              ],
+              [
+                "R",
+                "900",
+                "80",
+                "45"
+              ],
+              [
+                "S",
+                "1,600",
+                "55",
+                "50"
+              ],
+              [
+                "T",
+                "1,100",
+                "60",
+                "30"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m1-q-03",
+          "topic": "rga-table-di",
+          "prompt": "What is the ratio of the number of applications rejected by bank Q to the number rejected by bank T?",
+          "options": [
+            "9 : 11",
+            "22 : 21",
+            "7 : 8",
+            "14 : 11",
+            "21 : 22"
+          ],
+          "answer": "E",
+          "explanation": "Q rejected 1,500 − 1,080 = 420 and T rejected 1,100 − 660 = 440, so the ratio is 420 : 440 = 21 : 22.",
+          "steps": [
+            "Q rejected 28% of 1,500 = 420",
+            "T rejected 40% of 1,100 = 440",
+            "420 : 440 = 21 : 22"
+          ],
+          "difficulty": "easy",
+          "passage": "The table shows the number of loan applications received by five banks P, Q, R, S and T in 2025, the percentage of those applications that were approved, and the percentage of approved loans that were home loans. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Loan applications in 2025",
+            "headers": [
+              "Bank",
+              "Applications received",
+              "Approved (%)",
+              "Home loans (% of approved)"
+            ],
+            "rows": [
+              [
+                "P",
+                "1,200",
+                "65",
+                "40"
+              ],
+              [
+                "Q",
+                "1,500",
+                "72",
+                "35"
+              ],
+              [
+                "R",
+                "900",
+                "80",
+                "45"
+              ],
+              [
+                "S",
+                "1,600",
+                "55",
+                "50"
+              ],
+              [
+                "T",
+                "1,100",
+                "60",
+                "30"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m1-q-04",
+          "topic": "rga-table-di",
+          "prompt": "What is the average number of approved loans that were NOT home loans for banks P, R and T?",
+          "options": [
+            "436",
+            "456",
+            "468",
+            "442",
+            "428"
+          ],
+          "answer": "D",
+          "explanation": "P: 780 − 312 = 468. R: 720 − 324 = 396. T: 660 − 198 = 462. Average = (468 + 396 + 462) ÷ 3 = 1,326 ÷ 3 = 442.",
+          "steps": [
+            "P: 780 − 312 = 468",
+            "R: 720 − 324 = 396",
+            "T: 660 − 198 = 462",
+            "Average = (468 + 396 + 462) ÷ 3 = 1,326 ÷ 3 = 442"
+          ],
+          "shortcut": "Non-home loans = approved × (100 − home %) / 100: 780 × 0.6, 720 × 0.55, 660 × 0.7.",
+          "difficulty": "medium",
+          "passage": "The table shows the number of loan applications received by five banks P, Q, R, S and T in 2025, the percentage of those applications that were approved, and the percentage of approved loans that were home loans. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Loan applications in 2025",
+            "headers": [
+              "Bank",
+              "Applications received",
+              "Approved (%)",
+              "Home loans (% of approved)"
+            ],
+            "rows": [
+              [
+                "P",
+                "1,200",
+                "65",
+                "40"
+              ],
+              [
+                "Q",
+                "1,500",
+                "72",
+                "35"
+              ],
+              [
+                "R",
+                "900",
+                "80",
+                "45"
+              ],
+              [
+                "S",
+                "1,600",
+                "55",
+                "50"
+              ],
+              [
+                "T",
+                "1,100",
+                "60",
+                "30"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m1-q-05",
+          "topic": "rga-table-di",
+          "prompt": "Next year, applications received by bank P rise by 25% and its approval rate rises to 70%, while the share of home loans in approved loans stays the same. How many home loans will bank P approve next year?",
+          "options": [
+            "420",
+            "378",
+            "450",
+            "390",
+            "405"
+          ],
+          "answer": "A",
+          "explanation": "Applications = 1,200 × 1.25 = 1,500. Approved = 70% of 1,500 = 1,050. Home loans = 40% of 1,050 = 420.",
+          "steps": [
+            "Applications = 1,200 × 1.25 = 1,500",
+            "Approved = 70% of 1,500 = 1,050",
+            "Home loans = 40% of 1,050 = 420"
+          ],
+          "difficulty": "medium",
+          "passage": "The table shows the number of loan applications received by five banks P, Q, R, S and T in 2025, the percentage of those applications that were approved, and the percentage of approved loans that were home loans. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Loan applications in 2025",
+            "headers": [
+              "Bank",
+              "Applications received",
+              "Approved (%)",
+              "Home loans (% of approved)"
+            ],
+            "rows": [
+              [
+                "P",
+                "1,200",
+                "65",
+                "40"
+              ],
+              [
+                "Q",
+                "1,500",
+                "72",
+                "35"
+              ],
+              [
+                "R",
+                "900",
+                "80",
+                "45"
+              ],
+              [
+                "S",
+                "1,600",
+                "55",
+                "50"
+              ],
+              [
+                "T",
+                "1,100",
+                "60",
+                "30"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m1-q-06",
+          "topic": "rga-bar-line-di",
+          "prompt": "By what percent did the number of policies sold by company A increase from 2020 to 2025?",
+          "options": [
+            "46.43%",
+            "75.33%",
+            "92.5%",
+            "80.25%",
+            "86.67%"
+          ],
+          "answer": "E",
+          "explanation": "2020: 45 thousand; 2025: 84 thousand. Increase = 39 thousand. 39 ÷ 45 × 100 = 86.67%.",
+          "steps": [
+            "2020: 45 thousand; 2025: 84 thousand",
+            "Increase = 39 thousand",
+            "39 ÷ 45 × 100 = 86.67%"
+          ],
+          "difficulty": "easy",
+          "passage": "The bar graph shows the number of insurance policies (in thousands) sold by two companies A and B from 2020 to 2025. Study it and answer the questions.",
+          "figure": {
+            "type": "bar",
+            "title": "Policies sold by companies A and B (thousand)",
+            "categories": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "A",
+                "values": [
+                  45,
+                  52,
+                  60,
+                  48,
+                  75,
+                  84
+                ]
+              },
+              {
+                "name": "B",
+                "values": [
+                  38,
+                  56,
+                  54,
+                  66,
+                  70,
+                  64
+                ]
+              }
+            ],
+            "unit": "thousand"
+          }
+        },
+        {
+          "id": "rga-m1-q-07",
+          "topic": "rga-bar-line-di",
+          "prompt": "In which year was the combined number of policies sold by A and B the second highest?",
+          "options": [
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "answer": "D",
+          "explanation": "Totals: 2020 → 83, 2021 → 108, 2022 → 114, 2023 → 114, 2024 → 145, 2025 → 148. Highest is 2025 (148); second highest is 2024 (145).",
+          "steps": [
+            "Totals: 2020 → 83, 2021 → 108, 2022 → 114, 2023 → 114, 2024 → 145, 2025 → 148",
+            "Highest is 2025 (148); second highest is 2024 (145)"
+          ],
+          "difficulty": "easy",
+          "passage": "The bar graph shows the number of insurance policies (in thousands) sold by two companies A and B from 2020 to 2025. Study it and answer the questions.",
+          "figure": {
+            "type": "bar",
+            "title": "Policies sold by companies A and B (thousand)",
+            "categories": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "A",
+                "values": [
+                  45,
+                  52,
+                  60,
+                  48,
+                  75,
+                  84
+                ]
+              },
+              {
+                "name": "B",
+                "values": [
+                  38,
+                  56,
+                  54,
+                  66,
+                  70,
+                  64
+                ]
+              }
+            ],
+            "unit": "thousand"
+          }
+        },
+        {
+          "id": "rga-m1-q-08",
+          "topic": "rga-bar-line-di",
+          "prompt": "What is the average number of policies (in thousands) sold by company B per year over the six years?",
+          "options": [
+            "58",
+            "57.5",
+            "56",
+            "60",
+            "59"
+          ],
+          "answer": "A",
+          "explanation": "Total of B = 38 + 56 + 54 + 66 + 70 + 64 = 348 thousand. Average = 348 ÷ 6 = 58 thousand.",
+          "steps": [
+            "Total of B = 38 + 56 + 54 + 66 + 70 + 64 = 348 thousand",
+            "Average = 348 ÷ 6 = 58 thousand"
+          ],
+          "difficulty": "easy",
+          "passage": "The bar graph shows the number of insurance policies (in thousands) sold by two companies A and B from 2020 to 2025. Study it and answer the questions.",
+          "figure": {
+            "type": "bar",
+            "title": "Policies sold by companies A and B (thousand)",
+            "categories": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "A",
+                "values": [
+                  45,
+                  52,
+                  60,
+                  48,
+                  75,
+                  84
+                ]
+              },
+              {
+                "name": "B",
+                "values": [
+                  38,
+                  56,
+                  54,
+                  66,
+                  70,
+                  64
+                ]
+              }
+            ],
+            "unit": "thousand"
+          }
+        },
+        {
+          "id": "rga-m1-q-09",
+          "topic": "rga-bar-line-di",
+          "prompt": "The policies sold by A in 2021 and 2022 together are approximately what percent of the policies sold by B in 2023 and 2024 together?",
+          "options": [
+            "85.25%",
+            "78.65%",
+            "88.4%",
+            "82.35%",
+            "76.2%"
+          ],
+          "answer": "D",
+          "explanation": "A (2021 + 2022) = 52 + 60 = 112. B (2023 + 2024) = 66 + 70 = 136. 112 ÷ 136 × 100 ≈ 82.35%.",
+          "steps": [
+            "A (2021 + 2022) = 52 + 60 = 112",
+            "B (2023 + 2024) = 66 + 70 = 136",
+            "112 ÷ 136 × 100 ≈ 82.35%"
+          ],
+          "difficulty": "medium",
+          "passage": "The bar graph shows the number of insurance policies (in thousands) sold by two companies A and B from 2020 to 2025. Study it and answer the questions.",
+          "figure": {
+            "type": "bar",
+            "title": "Policies sold by companies A and B (thousand)",
+            "categories": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "A",
+                "values": [
+                  45,
+                  52,
+                  60,
+                  48,
+                  75,
+                  84
+                ]
+              },
+              {
+                "name": "B",
+                "values": [
+                  38,
+                  56,
+                  54,
+                  66,
+                  70,
+                  64
+                ]
+              }
+            ],
+            "unit": "thousand"
+          }
+        },
+        {
+          "id": "rga-m1-q-10",
+          "topic": "rga-bar-line-di",
+          "prompt": "In how many of the six years did company A sell more policies than company B?",
+          "options": [
+            "4",
+            "3",
+            "5",
+            "1",
+            "2"
+          ],
+          "answer": "A",
+          "explanation": "A > B in 2020 (45 > 38), 2022 (60 > 54), 2024 (75 > 70) and 2025 (84 > 64). A < B in 2021 and 2023. So 4 years.",
+          "steps": [
+            "A > B in 2020 (45 > 38), 2022 (60 > 54), 2024 (75 > 70) and 2025 (84 > 64)",
+            "A < B in 2021 and 2023",
+            "So 4 years"
+          ],
+          "difficulty": "easy",
+          "passage": "The bar graph shows the number of insurance policies (in thousands) sold by two companies A and B from 2020 to 2025. Study it and answer the questions.",
+          "figure": {
+            "type": "bar",
+            "title": "Policies sold by companies A and B (thousand)",
+            "categories": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "A",
+                "values": [
+                  45,
+                  52,
+                  60,
+                  48,
+                  75,
+                  84
+                ]
+              },
+              {
+                "name": "B",
+                "values": [
+                  38,
+                  56,
+                  54,
+                  66,
+                  70,
+                  64
+                ]
+              }
+            ],
+            "unit": "thousand"
+          }
+        },
+        {
+          "id": "rga-m1-q-11",
+          "topic": "rga-pie-di",
+          "prompt": "How many female employees are there in the IT and HR departments together?",
+          "options": [
+            "432",
+            "396",
+            "456",
+            "412",
+            "468"
+          ],
+          "answer": "A",
+          "explanation": "IT = 18% of 3,600 = 648 → female = 2/9 × 648 = 144. HR = 12% of 3,600 = 432 → female = 2/3 × 432 = 288. Total = 144 + 288 = 432.",
+          "steps": [
+            "IT = 18% of 3,600 = 648 → female = 2/9 × 648 = 144",
+            "HR = 12% of 3,600 = 432 → female = 2/3 × 432 = 288",
+            "Total = 144 + 288 = 432"
+          ],
+          "difficulty": "medium",
+          "passage": "The pie chart shows the percentage distribution of the 3,600 employees of a bank across six departments. The ratio of male to female employees in each department is: Retail 5 : 4, Corporate 7 : 5, Treasury 5 : 3, IT 7 : 2, HR 1 : 2 and Operations 5 : 3.",
+          "figure": {
+            "type": "pie",
+            "title": "Employees of a bank by department (%) — total 3,600",
+            "note": "Male : Female — Retail 5:4, Corporate 7:5, Treasury 5:3, IT 7:2, HR 1:2, Operations 5:3",
+            "slices": [
+              {
+                "label": "Retail",
+                "value": 25
+              },
+              {
+                "label": "Corporate",
+                "value": 15
+              },
+              {
+                "label": "Treasury",
+                "value": 8
+              },
+              {
+                "label": "IT",
+                "value": 18
+              },
+              {
+                "label": "HR",
+                "value": 12
+              },
+              {
+                "label": "Operations",
+                "value": 22
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "rga-m1-q-12",
+          "topic": "rga-pie-di",
+          "prompt": "What is the central angle (in degrees) of the sector for the Operations department?",
+          "options": [
+            "72.8°",
+            "75.6°",
+            "79.2°",
+            "82.4°",
+            "86.4°"
+          ],
+          "answer": "C",
+          "explanation": "Angle = 22% of 360°. = 0.22 × 360 = 79.2°.",
+          "steps": [
+            "Angle = 22% of 360°",
+            "= 0.22 × 360 = 79.2°"
+          ],
+          "difficulty": "easy",
+          "passage": "The pie chart shows the percentage distribution of the 3,600 employees of a bank across six departments. The ratio of male to female employees in each department is: Retail 5 : 4, Corporate 7 : 5, Treasury 5 : 3, IT 7 : 2, HR 1 : 2 and Operations 5 : 3.",
+          "figure": {
+            "type": "pie",
+            "title": "Employees of a bank by department (%) — total 3,600",
+            "note": "Male : Female — Retail 5:4, Corporate 7:5, Treasury 5:3, IT 7:2, HR 1:2, Operations 5:3",
+            "slices": [
+              {
+                "label": "Retail",
+                "value": 25
+              },
+              {
+                "label": "Corporate",
+                "value": 15
+              },
+              {
+                "label": "Treasury",
+                "value": 8
+              },
+              {
+                "label": "IT",
+                "value": 18
+              },
+              {
+                "label": "HR",
+                "value": 12
+              },
+              {
+                "label": "Operations",
+                "value": 22
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "rga-m1-q-13",
+          "topic": "rga-pie-di",
+          "prompt": "The number of male employees in Retail is approximately what percent more than the number of female employees in Operations?",
+          "options": [
+            "71.2%",
+            "74.85%",
+            "68.35%",
+            "58.6%",
+            "62.45%"
+          ],
+          "answer": "C",
+          "explanation": "Retail = 25% of 3,600 = 900 → male = 5/9 × 900 = 500. Operations = 22% of 3,600 = 792 → female = 3/8 × 792 = 297. Extra = 500 − 297 = 203. 203 ÷ 297 × 100 ≈ 68.35%.",
+          "steps": [
+            "Retail = 25% of 3,600 = 900 → male = 5/9 × 900 = 500",
+            "Operations = 22% of 3,600 = 792 → female = 3/8 × 792 = 297",
+            "Extra = 500 − 297 = 203",
+            "203 ÷ 297 × 100 ≈ 68.35%"
+          ],
+          "difficulty": "hard",
+          "passage": "The pie chart shows the percentage distribution of the 3,600 employees of a bank across six departments. The ratio of male to female employees in each department is: Retail 5 : 4, Corporate 7 : 5, Treasury 5 : 3, IT 7 : 2, HR 1 : 2 and Operations 5 : 3.",
+          "figure": {
+            "type": "pie",
+            "title": "Employees of a bank by department (%) — total 3,600",
+            "note": "Male : Female — Retail 5:4, Corporate 7:5, Treasury 5:3, IT 7:2, HR 1:2, Operations 5:3",
+            "slices": [
+              {
+                "label": "Retail",
+                "value": 25
+              },
+              {
+                "label": "Corporate",
+                "value": 15
+              },
+              {
+                "label": "Treasury",
+                "value": 8
+              },
+              {
+                "label": "IT",
+                "value": 18
+              },
+              {
+                "label": "HR",
+                "value": 12
+              },
+              {
+                "label": "Operations",
+                "value": 22
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "rga-m1-q-14",
+          "topic": "rga-pie-di",
+          "prompt": "What is the total number of male employees in the bank?",
+          "options": [
+            "2,112",
+            "2,162",
+            "2,196",
+            "2,084",
+            "2,138"
+          ],
+          "answer": "E",
+          "explanation": "Retail 500, Corporate 7/12 × 540 = 315, Treasury 5/8 × 288 = 180. IT 7/9 × 648 = 504, HR 1/3 × 432 = 144, Operations 5/8 × 792 = 495. Total = 500 + 315 + 180 + 504 + 144 + 495 = 2,138.",
+          "steps": [
+            "Retail 500, Corporate 7/12 × 540 = 315, Treasury 5/8 × 288 = 180",
+            "IT 7/9 × 648 = 504, HR 1/3 × 432 = 144, Operations 5/8 × 792 = 495",
+            "Total = 500 + 315 + 180 + 504 + 144 + 495 = 2,138"
+          ],
+          "difficulty": "hard",
+          "passage": "The pie chart shows the percentage distribution of the 3,600 employees of a bank across six departments. The ratio of male to female employees in each department is: Retail 5 : 4, Corporate 7 : 5, Treasury 5 : 3, IT 7 : 2, HR 1 : 2 and Operations 5 : 3.",
+          "figure": {
+            "type": "pie",
+            "title": "Employees of a bank by department (%) — total 3,600",
+            "note": "Male : Female — Retail 5:4, Corporate 7:5, Treasury 5:3, IT 7:2, HR 1:2, Operations 5:3",
+            "slices": [
+              {
+                "label": "Retail",
+                "value": 25
+              },
+              {
+                "label": "Corporate",
+                "value": 15
+              },
+              {
+                "label": "Treasury",
+                "value": 8
+              },
+              {
+                "label": "IT",
+                "value": 18
+              },
+              {
+                "label": "HR",
+                "value": 12
+              },
+              {
+                "label": "Operations",
+                "value": 22
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "rga-m1-q-15",
+          "topic": "rga-pie-di",
+          "prompt": "If 25% of the Treasury employees are moved to the Corporate department, Corporate will then have what percent of all employees?",
+          "options": [
+            "16%",
+            "17%",
+            "18%",
+            "16.5%",
+            "17.5%"
+          ],
+          "answer": "B",
+          "explanation": "Treasury = 288 → 25% = 72 move. Corporate = 540 + 72 = 612. 612 ÷ 3,600 × 100 = 17%.",
+          "steps": [
+            "Treasury = 288 → 25% = 72 move",
+            "Corporate = 540 + 72 = 612",
+            "612 ÷ 3,600 × 100 = 17%"
+          ],
+          "shortcut": "In percentage terms: 15% + 25% of 8% = 15% + 2% = 17%.",
+          "difficulty": "medium",
+          "passage": "The pie chart shows the percentage distribution of the 3,600 employees of a bank across six departments. The ratio of male to female employees in each department is: Retail 5 : 4, Corporate 7 : 5, Treasury 5 : 3, IT 7 : 2, HR 1 : 2 and Operations 5 : 3.",
+          "figure": {
+            "type": "pie",
+            "title": "Employees of a bank by department (%) — total 3,600",
+            "note": "Male : Female — Retail 5:4, Corporate 7:5, Treasury 5:3, IT 7:2, HR 1:2, Operations 5:3",
+            "slices": [
+              {
+                "label": "Retail",
+                "value": 25
+              },
+              {
+                "label": "Corporate",
+                "value": 15
+              },
+              {
+                "label": "Treasury",
+                "value": 8
+              },
+              {
+                "label": "IT",
+                "value": 18
+              },
+              {
+                "label": "HR",
+                "value": 12
+              },
+              {
+                "label": "Operations",
+                "value": 22
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "rga-m1-q-16",
+          "topic": "rga-caselet-di",
+          "prompt": "How many complaints in all were resolved within the month?",
+          "options": [
+            "1,716",
+            "1,788",
+            "1,680",
+            "1,824",
+            "1,752"
+          ],
+          "answer": "E",
+          "explanation": "Credit Cards = 40% of 2,400 = 960 → resolved 720. Loans = 3/4 × 960 = 720 → resolved 480. Accounts = 2,400 − 960 − 720 = 720 → resolved 720 − 168 = 552. Total resolved = 720 + 480 + 552 = 1,752.",
+          "steps": [
+            "Credit Cards = 40% of 2,400 = 960 → resolved 720",
+            "Loans = 3/4 × 960 = 720 → resolved 480",
+            "Accounts = 2,400 − 960 − 720 = 720 → resolved 720 − 168 = 552",
+            "Total resolved = 720 + 480 + 552 = 1,752"
+          ],
+          "difficulty": "medium",
+          "passage": "A bank's call centre received 2,400 complaints in a month about three products: Credit Cards, Loans and Accounts. 40% of the complaints were about Credit Cards, and complaints about Loans were three-fourths of those about Credit Cards. The rest were about Accounts. 75% of the Credit Card complaints and two-thirds of the Loan complaints were resolved within the month, while 168 Account complaints remained unresolved."
+        },
+        {
+          "id": "rga-m1-q-17",
+          "topic": "rga-caselet-di",
+          "prompt": "Approximately what percent of the Account complaints were resolved?",
+          "options": [
+            "76.67%",
+            "78.25%",
+            "80.5%",
+            "74.33%",
+            "72.5%"
+          ],
+          "answer": "A",
+          "explanation": "Account complaints = 720. Resolved = 720 − 168 = 552. 552 ÷ 720 × 100 ≈ 76.67%.",
+          "steps": [
+            "Account complaints = 720",
+            "Resolved = 720 − 168 = 552",
+            "552 ÷ 720 × 100 ≈ 76.67%"
+          ],
+          "difficulty": "easy",
+          "passage": "A bank's call centre received 2,400 complaints in a month about three products: Credit Cards, Loans and Accounts. 40% of the complaints were about Credit Cards, and complaints about Loans were three-fourths of those about Credit Cards. The rest were about Accounts. 75% of the Credit Card complaints and two-thirds of the Loan complaints were resolved within the month, while 168 Account complaints remained unresolved."
+        },
+        {
+          "id": "rga-m1-q-18",
+          "topic": "rga-caselet-di",
+          "prompt": "What is the ratio of unresolved Credit Card complaints to unresolved Account complaints?",
+          "options": [
+            "9 : 7",
+            "10 : 7",
+            "12 : 7",
+            "5 : 4",
+            "7 : 10"
+          ],
+          "answer": "B",
+          "explanation": "Unresolved Credit Card complaints = 960 − 720 = 240. Unresolved Account complaints = 168. 240 : 168 = 10 : 7.",
+          "steps": [
+            "Unresolved Credit Card complaints = 960 − 720 = 240",
+            "Unresolved Account complaints = 168",
+            "240 : 168 = 10 : 7"
+          ],
+          "difficulty": "easy",
+          "passage": "A bank's call centre received 2,400 complaints in a month about three products: Credit Cards, Loans and Accounts. 40% of the complaints were about Credit Cards, and complaints about Loans were three-fourths of those about Credit Cards. The rest were about Accounts. 75% of the Credit Card complaints and two-thirds of the Loan complaints were resolved within the month, while 168 Account complaints remained unresolved."
+        },
+        {
+          "id": "rga-m1-q-19",
+          "topic": "rga-caselet-di",
+          "prompt": "What percent of all the complaints received were resolved within the month?",
+          "options": [
+            "73%",
+            "74%",
+            "75%",
+            "71%",
+            "72.5%"
+          ],
+          "answer": "A",
+          "explanation": "Resolved = 1,752. 1,752 ÷ 2,400 × 100 = 73%.",
+          "steps": [
+            "Resolved = 1,752",
+            "1,752 ÷ 2,400 × 100 = 73%"
+          ],
+          "difficulty": "medium",
+          "passage": "A bank's call centre received 2,400 complaints in a month about three products: Credit Cards, Loans and Accounts. 40% of the complaints were about Credit Cards, and complaints about Loans were three-fourths of those about Credit Cards. The rest were about Accounts. 75% of the Credit Card complaints and two-thirds of the Loan complaints were resolved within the month, while 168 Account complaints remained unresolved."
+        },
+        {
+          "id": "rga-m1-q-20",
+          "topic": "rga-caselet-di",
+          "prompt": "Next month the total number of complaints rises by 15%, with the same share for each product, and 75% of the Loan complaints are resolved. How many Loan complaints will remain unresolved next month?",
+          "options": [
+            "180",
+            "207",
+            "276",
+            "216",
+            "240"
+          ],
+          "answer": "B",
+          "explanation": "Loan complaints next month = 720 × 1.15 = 828. Unresolved = 25% of 828 = 207.",
+          "steps": [
+            "Loan complaints next month = 720 × 1.15 = 828",
+            "Unresolved = 25% of 828 = 207"
+          ],
+          "difficulty": "medium",
+          "passage": "A bank's call centre received 2,400 complaints in a month about three products: Credit Cards, Loans and Accounts. 40% of the complaints were about Credit Cards, and complaints about Loans were three-fourths of those about Credit Cards. The rest were about Accounts. 75% of the Credit Card complaints and two-thirds of the Loan complaints were resolved within the month, while 168 Account complaints remained unresolved."
+        },
+        {
+          "id": "rga-m1-q-21",
+          "topic": "rga-number-series",
+          "prompt": "What will come in place of the question mark (?) in the following number series?\n\n7, 15, 32, 67, 138, ?",
+          "options": [
+            "283",
+            "277",
+            "279",
+            "281",
+            "285"
+          ],
+          "answer": "D",
+          "explanation": "Each term is the previous term × 2 plus 1, 2, 3, 4, … in turn, so the next term is 138 × 2 + 5 = 281.",
+          "steps": [
+            "7 × 2 + 1 = 15",
+            "15 × 2 + 2 = 32",
+            "32 × 2 + 3 = 67",
+            "67 × 2 + 4 = 138",
+            "138 × 2 + 5 = 281"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-22",
+          "topic": "rga-number-series",
+          "prompt": "What will come in place of the question mark (?) in the following number series?\n\n120, 119, 115, 106, 90, ?",
+          "options": [
+            "65",
+            "61",
+            "64",
+            "70",
+            "66"
+          ],
+          "answer": "A",
+          "explanation": "Differences: −1, −4, −9, −16 (squares 1², 2², 3², 4²). Next difference = −5² = −25. 90 − 25 = 65.",
+          "steps": [
+            "Differences: −1, −4, −9, −16 (squares 1², 2², 3², 4²)",
+            "Next difference = −5² = −25",
+            "90 − 25 = 65"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-q-23",
+          "topic": "rga-number-series",
+          "prompt": "Find the wrong number in the following number series.\n\n3, 4, 10, 34, 136, 685, 4,116",
+          "options": [
+            "4",
+            "10",
+            "34",
+            "136",
+            "685"
+          ],
+          "answer": "C",
+          "explanation": "Rule: each term = previous term × n + n, for n = 1, 2, 3, …. The term after 10 should be 33, not 34.",
+          "steps": [
+            "Pattern: each term = previous term × n + n, for n = 1, 2, 3, …",
+            "Term 2: 4 ✓",
+            "Term 3: 10 ✓",
+            "Term 4: 33 ✗ (given 34)",
+            "Term 5: 136 ✓",
+            "Term 6: 685 ✓",
+            "Term 7: 4,116 ✓",
+            "So 34 is wrong; it should be 33"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m1-q-24",
+          "topic": "rga-number-series",
+          "prompt": "Find the wrong number in the following number series.\n\n2, 6, 15, 31, 56, 93, 141",
+          "options": [
+            "15",
+            "31",
+            "56",
+            "93",
+            "141"
+          ],
+          "answer": "D",
+          "explanation": "Rule: the differences are 2², 3², 4², 5², 6², 7². The term after 56 should be 92, not 93.",
+          "steps": [
+            "Pattern: the differences are 2², 3², 4², 5², 6², 7²",
+            "Term 2: 6 ✓",
+            "Term 3: 15 ✓",
+            "Term 4: 31 ✓",
+            "Term 5: 56 ✓",
+            "Term 6: 92 ✗ (given 93)",
+            "Term 7: 141 ✓",
+            "So 93 is wrong; it should be 92"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-25",
+          "topic": "rga-number-series",
+          "prompt": "What will come in place of the question mark (?) in the following number series?\n\n2, 3, 11, 38, 102, ?",
+          "options": [
+            "202",
+            "237",
+            "227",
+            "217",
+            "229"
+          ],
+          "answer": "C",
+          "explanation": "Differences: 1, 8, 27, 64 (cubes 1³, 2³, 3³, 4³). Next difference = 5³ = 125. 102 + 125 = 227.",
+          "steps": [
+            "Differences: 1, 8, 27, 64 (cubes 1³, 2³, 3³, 4³)",
+            "Next difference = 5³ = 125",
+            "102 + 125 = 227"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-26",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. x² − 11x + 30 = 0\nII. y² − 15y + 56 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "C",
+          "explanation": "x = 5, 6 and y = 7, 8; every value of x is less than every value of y, so x < y.",
+          "steps": [
+            "x² − 11x + 30 = 0: D = (−11)² − 4 × 1 × 30 = 1 → x = 5 or 6",
+            "y² − 15y + 56 = 0: D = (−15)² − 4 × 1 × 56 = 1 → y = 7 or 8",
+            "Compare every pair: every value of x is less than every value of y, so x < y"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-q-27",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. 2x² + 7x + 6 = 0\nII. 3y² + 13y + 14 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "B",
+          "explanation": "x = −2, −3/2 and y = −7/3, −2; every x is greater than or equal to every y (one pair is equal), so x ≥ y.",
+          "steps": [
+            "2x² + 7x + 6 = 0: D = 7² − 4 × 2 × 6 = 1 → x = −2 or −3/2",
+            "3y² + 13y + 14 = 0: D = 13² − 4 × 3 × 14 = 1 → y = −7/3 or −2",
+            "Compare every pair: every x is greater than or equal to every y (one pair is equal), so x ≥ y"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-28",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. x² − 196 = 0\nII. y² − 29y + 210 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "D",
+          "explanation": "x = −14, 14 and y = 14, 15; every x is less than or equal to every y (one pair is equal), so x ≤ y.",
+          "steps": [
+            "x² = 196 → x = −14 or 14",
+            "y² − 29y + 210 = 0: D = (−29)² − 4 × 1 × 210 = 1 → y = 14 or 15",
+            "Compare every pair: every x is less than or equal to every y (one pair is equal), so x ≤ y"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-29",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. x² + 3x − 40 = 0\nII. y² − 2y − 15 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "E",
+          "explanation": "x = −8, 5 and y = −3, 5; some x are bigger and some smaller than y (or all are equal), so the relationship cannot be established.",
+          "steps": [
+            "x² + 3x − 40 = 0: D = 3² − 4 × 1 × (−40) = 169 → x = −8 or 5",
+            "y² − 2y − 15 = 0: D = (−2)² − 4 × 1 × (−15) = 64 → y = −3 or 5",
+            "Compare every pair: some x are bigger and some smaller than y (or all are equal), so the relationship cannot be established"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-30",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. 6x² − 25x + 24 = 0\nII. 2y² − y − 1 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "A",
+          "explanation": "x = 3/2, 8/3 and y = −1/2, 1; every value of x is greater than every value of y, so x > y.",
+          "steps": [
+            "6x² − 25x + 24 = 0: D = (−25)² − 4 × 6 × 24 = 49 → x = 3/2 or 8/3",
+            "2y² − y − 1 = 0: D = (−1)² − 4 × 2 × (−1) = 9 → y = −1/2 or 1",
+            "Compare every pair: every value of x is greater than every value of y, so x > y"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m1-q-31",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What will come in place of the question mark (?)\n\n35% of 840 + 18² − √1369 = ?",
+          "options": [
+            "571",
+            "545",
+            "655",
+            "581",
+            "591"
+          ],
+          "answer": "D",
+          "explanation": "35% of 840 = 294. 18² = 324. √1369 = 37. 294 + 324 − 37 = 581.",
+          "steps": [
+            "35% of 840 = 294",
+            "18² = 324",
+            "√1369 = 37",
+            "294 + 324 − 37 = 581"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-q-32",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What approximate value will come in place of the question mark (?)\n\n24.98% of 1199.8 + 15.02 × 17.96 ≈ ?",
+          "options": [
+            "520",
+            "610",
+            "640",
+            "540",
+            "570"
+          ],
+          "answer": "E",
+          "explanation": "Round: 25% of 1200 + 15 × 18. 25% of 1200 = 300. 15 × 18 = 270. 300 + 270 = 570.",
+          "steps": [
+            "Round: 25% of 1200 + 15 × 18",
+            "25% of 1200 = 300",
+            "15 × 18 = 270",
+            "300 + 270 = 570"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-q-33",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What will come in place of the question mark (?)\n\n? ÷ 12 × 8 = 25% of 960 + 16",
+          "options": [
+            "416",
+            "392",
+            "364",
+            "384",
+            "256"
+          ],
+          "answer": "D",
+          "explanation": "Right side = 240 + 16 = 256. ? × 8/12 = 256. ? = 256 × 12 ÷ 8 = 384.",
+          "steps": [
+            "Right side = 240 + 16 = 256",
+            "? × 8/12 = 256",
+            "? = 256 × 12 ÷ 8 = 384"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-34",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What approximate value will come in place of the question mark (?)\n\n√624 × 11.97 + 3.99³ ≈ ?",
+          "options": [
+            "340",
+            "320",
+            "388",
+            "410",
+            "364"
+          ],
+          "answer": "E",
+          "explanation": "Round: √625 × 12 + 4³. √625 = 25 → 25 × 12 = 300. 4³ = 64. 300 + 64 = 364.",
+          "steps": [
+            "Round: √625 × 12 + 4³",
+            "√625 = 25 → 25 × 12 = 300",
+            "4³ = 64",
+            "300 + 64 = 364"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-35",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What approximate value will come in place of the question mark (?)\n\n(1249.93 ÷ 24.99) × 6.02 − 119.97 ≈ ?",
+          "options": [
+            "180",
+            "220",
+            "160",
+            "140",
+            "200"
+          ],
+          "answer": "A",
+          "explanation": "Round: (1250 ÷ 25) × 6 − 120. 1250 ÷ 25 = 50. 50 × 6 = 300. 300 − 120 = 180.",
+          "steps": [
+            "Round: (1250 ÷ 25) × 6 − 120",
+            "1250 ÷ 25 = 50",
+            "50 × 6 = 300",
+            "300 − 120 = 180"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-q-36",
+          "topic": "rga-percentage",
+          "prompt": "B's salary is 25% less than C's salary, and A's salary is 30% more than B's salary. If C earns ₹48,000 a month, A's salary is what percent of C's salary?",
+          "options": [
+            "92.5%",
+            "102.5%",
+            "95%",
+            "97.5%",
+            "105%"
+          ],
+          "answer": "D",
+          "explanation": "B = 75% of 48,000 = ₹36,000. A = 130% of 36,000 = ₹46,800. 46,800 ÷ 48,000 × 100 = 97.5%.",
+          "steps": [
+            "B = 75% of 48,000 = ₹36,000",
+            "A = 130% of 36,000 = ₹46,800",
+            "46,800 ÷ 48,000 × 100 = 97.5%"
+          ],
+          "shortcut": "0.75 × 1.3 = 0.975 → 97.5%; C's actual salary is not even needed.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-q-37",
+          "topic": "rga-percentage",
+          "prompt": "The population of a town rose by 10% in the first year, fell by 10% in the second year and rose by 20% in the third year. If the population after three years is 23,760, what was it at the start?",
+          "options": [
+            "18,000",
+            "21,600",
+            "19,800",
+            "20,000",
+            "20,400"
+          ],
+          "answer": "D",
+          "explanation": "Overall factor = 1.1 × 0.9 × 1.2 = 1.188. Start = 23,760 ÷ 1.188. = 20,000.",
+          "steps": [
+            "Overall factor = 1.1 × 0.9 × 1.2 = 1.188",
+            "Start = 23,760 ÷ 1.188",
+            "= 20,000"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-38",
+          "topic": "rga-profit-loss",
+          "prompt": "A shopkeeper marks an article 40% above its cost price and then gives two successive discounts of 10% and 5%. What is his profit percent?",
+          "options": [
+            "25%",
+            "19.7%",
+            "26%",
+            "21.5%",
+            "18.3%"
+          ],
+          "answer": "B",
+          "explanation": "Let CP = 100 → MP = 140. After 10% discount: 126. After 5% more: 126 × 0.95 = 119.7. Profit = 19.7%.",
+          "steps": [
+            "Let CP = 100 → MP = 140",
+            "After 10% discount: 126",
+            "After 5% more: 126 × 0.95 = 119.7",
+            "Profit = 19.7%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-39",
+          "topic": "rga-profit-loss",
+          "prompt": "A dealer sold two scooters for ₹99,000 each. On one he gained 10% and on the other he lost 10%. What was his overall gain or loss?",
+          "options": [
+            "Loss of ₹2,000",
+            "Gain of ₹2,000",
+            "Loss of ₹1,000",
+            "No gain, no loss",
+            "Loss of ₹1,980"
+          ],
+          "answer": "A",
+          "explanation": "CP of first = 99,000 ÷ 1.1 = ₹90,000. CP of second = 99,000 ÷ 0.9 = ₹1,10,000. Total CP = ₹2,00,000; total SP = ₹1,98,000. Loss = ₹2,000.",
+          "steps": [
+            "CP of first = 99,000 ÷ 1.1 = ₹90,000",
+            "CP of second = 99,000 ÷ 0.9 = ₹1,10,000",
+            "Total CP = ₹2,00,000; total SP = ₹1,98,000",
+            "Loss = ₹2,000"
+          ],
+          "shortcut": "Same SP with x% gain and x% loss always gives a loss of x²/100 % = 1% of the total CP.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-40",
+          "topic": "rga-interest",
+          "prompt": "What is the difference between the compound interest (compounded annually) and the simple interest on ₹25,000 for 2 years at 12% per annum?",
+          "options": [
+            "₹300",
+            "₹360",
+            "₹420",
+            "₹324",
+            "₹240"
+          ],
+          "answer": "B",
+          "explanation": "SI = 25,000 × 12 × 2 ÷ 100 = ₹6,000. CI = 25,000 × (1.12² − 1) = 25,000 × 0.2544 = ₹6,360. Difference = ₹360.",
+          "steps": [
+            "SI = 25,000 × 12 × 2 ÷ 100 = ₹6,000",
+            "CI = 25,000 × (1.12² − 1) = 25,000 × 0.2544 = ₹6,360",
+            "Difference = ₹360"
+          ],
+          "shortcut": "For 2 years, CI − SI = P × (R/100)² = 25,000 × 0.0144 = ₹360.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-q-41",
+          "topic": "rga-interest",
+          "prompt": "Meena invests ₹x at 8% per annum simple interest for 3 years, and ₹(x + 5,000) at 10% per annum compound interest (compounded annually) for 2 years. If her total interest is ₹5,550, what is x?",
+          "options": [
+            "₹9,000",
+            "₹12,000",
+            "₹8,000",
+            "₹11,000",
+            "₹10,000"
+          ],
+          "answer": "E",
+          "explanation": "SI part = x × 8 × 3 ÷ 100 = 0.24x. CI part = (x + 5,000) × (1.1² − 1) = 0.21x + 1,050. 0.45x + 1,050 = 5,550 → 0.45x = 4,500. x = ₹10,000.",
+          "steps": [
+            "SI part = x × 8 × 3 ÷ 100 = 0.24x",
+            "CI part = (x + 5,000) × (1.1² − 1) = 0.21x + 1,050",
+            "0.45x + 1,050 = 5,550 → 0.45x = 4,500",
+            "x = ₹10,000"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m1-q-42",
+          "topic": "rga-time-work",
+          "prompt": "A can finish a piece of work in 12 days and B in 18 days. They work together for 4 days, then A leaves. In how many more days will B finish the remaining work?",
+          "options": [
+            "6 days",
+            "8 days",
+            "7 days",
+            "10 days",
+            "9 days"
+          ],
+          "answer": "B",
+          "explanation": "Total work = LCM(12, 18) = 36 units. A = 3 units/day, B = 2 units/day. In 4 days together: 4 × 5 = 20 units. Left = 16 units → B takes 16 ÷ 2 = 8 days.",
+          "steps": [
+            "Total work = LCM(12, 18) = 36 units",
+            "A = 3 units/day, B = 2 units/day",
+            "In 4 days together: 4 × 5 = 20 units",
+            "Left = 16 units → B takes 16 ÷ 2 = 8 days"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-q-43",
+          "topic": "rga-time-work",
+          "prompt": "Pipes A and B can fill a tank in 20 minutes and 30 minutes respectively, and pipe C can empty the full tank in 15 minutes. If all three are opened together on an empty tank, in how long will it be filled?",
+          "options": [
+            "75 minutes",
+            "90 minutes",
+            "45 minutes",
+            "50 minutes",
+            "60 minutes"
+          ],
+          "answer": "E",
+          "explanation": "Tank = LCM(20, 30, 15) = 60 units. A = +3, B = +2, C = −4 units per minute. Net = +1 unit per minute. Time = 60 minutes.",
+          "steps": [
+            "Tank = LCM(20, 30, 15) = 60 units",
+            "A = +3, B = +2, C = −4 units per minute",
+            "Net = +1 unit per minute",
+            "Time = 60 minutes"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-44",
+          "topic": "rga-time-speed-distance",
+          "prompt": "A 240 m long train crosses a pole in 12 seconds and a platform in 30 seconds. What is the length of the platform?",
+          "options": [
+            "480 m",
+            "360 m",
+            "320 m",
+            "400 m",
+            "300 m"
+          ],
+          "answer": "B",
+          "explanation": "Speed = 240 ÷ 12 = 20 m/s. Distance in 30 s = 600 m (train + platform). Platform = 600 − 240 = 360 m.",
+          "steps": [
+            "Speed = 240 ÷ 12 = 20 m/s",
+            "Distance in 30 s = 600 m (train + platform)",
+            "Platform = 600 − 240 = 360 m"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-q-45",
+          "topic": "rga-time-speed-distance",
+          "prompt": "A boat goes 36 km downstream in 2 hours and 24 km upstream in 3 hours. What is the speed of the stream?",
+          "options": [
+            "6 km/h",
+            "3 km/h",
+            "5 km/h",
+            "4 km/h",
+            "13 km/h"
+          ],
+          "answer": "C",
+          "explanation": "Downstream speed = 36 ÷ 2 = 18 km/h. Upstream speed = 24 ÷ 3 = 8 km/h. Stream = (18 − 8) ÷ 2 = 5 km/h.",
+          "steps": [
+            "Downstream speed = 36 ÷ 2 = 18 km/h",
+            "Upstream speed = 24 ÷ 3 = 8 km/h",
+            "Stream = (18 − 8) ÷ 2 = 5 km/h"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-q-46",
+          "topic": "rga-ratio-proportion",
+          "prompt": "₹18,600 is divided among A, B and C such that A : B = 3 : 4 and B : C = 6 : 5. What is C's share?",
+          "options": [
+            "₹5,400",
+            "₹5,800",
+            "₹6,000",
+            "₹6,200",
+            "₹7,200"
+          ],
+          "answer": "C",
+          "explanation": "Make B equal: A : B = 9 : 12, B : C = 12 : 10. A : B : C = 9 : 12 : 10 (31 parts). 1 part = 18,600 ÷ 31 = 600. C = 10 × 600 = ₹6,000.",
+          "steps": [
+            "Make B equal: A : B = 9 : 12, B : C = 12 : 10",
+            "A : B : C = 9 : 12 : 10 (31 parts)",
+            "1 part = 18,600 ÷ 31 = 600",
+            "C = 10 × 600 = ₹6,000"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-47",
+          "topic": "rga-mixture-alligation",
+          "prompt": "In what ratio must rice costing ₹42 per kg be mixed with rice costing ₹54 per kg so that selling the mixture at ₹55.20 per kg gives a profit of 20%?",
+          "options": [
+            "1 : 2",
+            "3 : 2",
+            "3 : 1",
+            "2 : 3",
+            "2 : 1"
+          ],
+          "answer": "E",
+          "explanation": "CP of mixture = 55.20 ÷ 1.2 = ₹46. Alligation: (54 − 46) : (46 − 42) = 8 : 4. = 2 : 1.",
+          "steps": [
+            "CP of mixture = 55.20 ÷ 1.2 = ₹46",
+            "Alligation: (54 − 46) : (46 − 42) = 8 : 4",
+            "= 2 : 1"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-48",
+          "topic": "rga-ages",
+          "prompt": "The ratio of the present ages of A and B is 5 : 7. After 6 years the ratio will be 3 : 4. What is the sum of their present ages?",
+          "options": [
+            "66 years",
+            "72 years",
+            "84 years",
+            "78 years",
+            "60 years"
+          ],
+          "answer": "B",
+          "explanation": "Ages 5x and 7x. (5x + 6) ÷ (7x + 6) = 3 ÷ 4 → 20x + 24 = 21x + 18. x = 6. Sum = 30 + 42 = 72 years.",
+          "steps": [
+            "Ages 5x and 7x",
+            "(5x + 6) ÷ (7x + 6) = 3 ÷ 4 → 20x + 24 = 21x + 18",
+            "x = 6",
+            "Sum = 30 + 42 = 72 years"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-q-49",
+          "topic": "rga-probability",
+          "prompt": "A bag has 5 red, 4 blue and 3 green balls. Two balls are drawn at random. What is the probability that both are of the same colour?",
+          "options": [
+            "1/3",
+            "23/66",
+            "19/66",
+            "5/22",
+            "17/66"
+          ],
+          "answer": "C",
+          "explanation": "Total ways = ¹²C₂ = 66. Both red = ⁵C₂ = 10, both blue = ⁴C₂ = 6, both green = ³C₂ = 3. Favourable = 19. Probability = 19/66.",
+          "steps": [
+            "Total ways = ¹²C₂ = 66",
+            "Both red = ⁵C₂ = 10, both blue = ⁴C₂ = 6, both green = ³C₂ = 3",
+            "Favourable = 19",
+            "Probability = 19/66"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-q-50",
+          "topic": "rga-data-sufficiency-quant",
+          "prompt": "The question below is followed by two statements I and II. Decide whether the data in the statements are sufficient to answer the question.\n\nWhat is the cost price of the article?\nI. The article is sold for ₹1,150 at a profit of 15%.\nII. Selling the article for ₹950 results in a loss of 5%.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "C",
+          "explanation": "I gives CP = 1,150 ÷ 1.15 = ₹1,000. II gives CP = 950 ÷ 0.95 = ₹1,000. Each statement alone is enough.",
+          "steps": [
+            "I: 1.15 × CP = 1,150 → CP = ₹1,000 ✔",
+            "II: 0.95 × CP = 950 → CP = ₹1,000 ✔",
+            "Either statement alone is sufficient"
+          ],
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "rga-m2-q-01",
+          "topic": "rga-table-di",
+          "prompt": "What was the total quantity (in thousand tonnes) sold by all five plants in 2024?",
+          "options": [
+            "1,086",
+            "1,124",
+            "1,076",
+            "1,112",
+            "1,094"
+          ],
+          "answer": "E",
+          "explanation": "P: 85% of 240 = 204. Q: 75% of 320 = 240. R: 90% of 180 = 162. S: 70% of 400 = 280. T: 80% of 260 = 208. Total = 204 + 240 + 162 + 280 + 208 = 1,094.",
+          "steps": [
+            "P: 85% of 240 = 204",
+            "Q: 75% of 320 = 240",
+            "R: 90% of 180 = 162",
+            "S: 70% of 400 = 280",
+            "T: 80% of 260 = 208",
+            "Total = 204 + 240 + 162 + 280 + 208 = 1,094"
+          ],
+          "difficulty": "easy",
+          "passage": "The table shows the production (in thousand tonnes) of five plants P, Q, R, S and T of a fertiliser company in 2024 and 2025, and the percentage of each year's production that was sold. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Production ('000 tonnes) and % sold",
+            "headers": [
+              "Plant",
+              "Production 2024",
+              "Sold 2024 (%)",
+              "Production 2025",
+              "Sold 2025 (%)"
+            ],
+            "rows": [
+              [
+                "P",
+                "240",
+                "85",
+                "280",
+                "90"
+              ],
+              [
+                "Q",
+                "320",
+                "75",
+                "300",
+                "82"
+              ],
+              [
+                "R",
+                "180",
+                "90",
+                "225",
+                "80"
+              ],
+              [
+                "S",
+                "400",
+                "70",
+                "360",
+                "75"
+              ],
+              [
+                "T",
+                "260",
+                "80",
+                "320",
+                "85"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m2-q-02",
+          "topic": "rga-table-di",
+          "prompt": "By approximately what percent did the production of plant T increase from 2024 to 2025?",
+          "options": [
+            "23.08%",
+            "30.77%",
+            "25.5%",
+            "21.32%",
+            "18.75%"
+          ],
+          "answer": "A",
+          "explanation": "Increase = 320 − 260 = 60. 60 ÷ 260 × 100 ≈ 23.08%.",
+          "steps": [
+            "Increase = 320 − 260 = 60",
+            "60 ÷ 260 × 100 ≈ 23.08%"
+          ],
+          "difficulty": "easy",
+          "passage": "The table shows the production (in thousand tonnes) of five plants P, Q, R, S and T of a fertiliser company in 2024 and 2025, and the percentage of each year's production that was sold. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Production ('000 tonnes) and % sold",
+            "headers": [
+              "Plant",
+              "Production 2024",
+              "Sold 2024 (%)",
+              "Production 2025",
+              "Sold 2025 (%)"
+            ],
+            "rows": [
+              [
+                "P",
+                "240",
+                "85",
+                "280",
+                "90"
+              ],
+              [
+                "Q",
+                "320",
+                "75",
+                "300",
+                "82"
+              ],
+              [
+                "R",
+                "180",
+                "90",
+                "225",
+                "80"
+              ],
+              [
+                "S",
+                "400",
+                "70",
+                "360",
+                "75"
+              ],
+              [
+                "T",
+                "260",
+                "80",
+                "320",
+                "85"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m2-q-03",
+          "topic": "rga-table-di",
+          "prompt": "The unsold quantity of plant S in 2025 is what percent of the unsold quantity of plant Q in 2024?",
+          "options": [
+            "112.5%",
+            "88.89%",
+            "108%",
+            "125%",
+            "120.5%"
+          ],
+          "answer": "A",
+          "explanation": "S unsold 2025 = 25% of 360 = 90. Q unsold 2024 = 25% of 320 = 80. 90 ÷ 80 × 100 = 112.5%.",
+          "steps": [
+            "S unsold 2025 = 25% of 360 = 90",
+            "Q unsold 2024 = 25% of 320 = 80",
+            "90 ÷ 80 × 100 = 112.5%"
+          ],
+          "difficulty": "medium",
+          "passage": "The table shows the production (in thousand tonnes) of five plants P, Q, R, S and T of a fertiliser company in 2024 and 2025, and the percentage of each year's production that was sold. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Production ('000 tonnes) and % sold",
+            "headers": [
+              "Plant",
+              "Production 2024",
+              "Sold 2024 (%)",
+              "Production 2025",
+              "Sold 2025 (%)"
+            ],
+            "rows": [
+              [
+                "P",
+                "240",
+                "85",
+                "280",
+                "90"
+              ],
+              [
+                "Q",
+                "320",
+                "75",
+                "300",
+                "82"
+              ],
+              [
+                "R",
+                "180",
+                "90",
+                "225",
+                "80"
+              ],
+              [
+                "S",
+                "400",
+                "70",
+                "360",
+                "75"
+              ],
+              [
+                "T",
+                "260",
+                "80",
+                "320",
+                "85"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m2-q-04",
+          "topic": "rga-table-di",
+          "prompt": "What was the average quantity (in thousand tonnes) sold per plant in 2025?",
+          "options": [
+            "244",
+            "248",
+            "240.5",
+            "236",
+            "252"
+          ],
+          "answer": "A",
+          "explanation": "P: 90% of 280 = 252. Q: 82% of 300 = 246. R: 80% of 225 = 180. S: 75% of 360 = 270. T: 85% of 320 = 272. Total = 1,220 → average = 1,220 ÷ 5 = 244.",
+          "steps": [
+            "P: 90% of 280 = 252",
+            "Q: 82% of 300 = 246",
+            "R: 80% of 225 = 180",
+            "S: 75% of 360 = 270",
+            "T: 85% of 320 = 272",
+            "Total = 1,220 → average = 1,220 ÷ 5 = 244"
+          ],
+          "difficulty": "medium",
+          "passage": "The table shows the production (in thousand tonnes) of five plants P, Q, R, S and T of a fertiliser company in 2024 and 2025, and the percentage of each year's production that was sold. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Production ('000 tonnes) and % sold",
+            "headers": [
+              "Plant",
+              "Production 2024",
+              "Sold 2024 (%)",
+              "Production 2025",
+              "Sold 2025 (%)"
+            ],
+            "rows": [
+              [
+                "P",
+                "240",
+                "85",
+                "280",
+                "90"
+              ],
+              [
+                "Q",
+                "320",
+                "75",
+                "300",
+                "82"
+              ],
+              [
+                "R",
+                "180",
+                "90",
+                "225",
+                "80"
+              ],
+              [
+                "S",
+                "400",
+                "70",
+                "360",
+                "75"
+              ],
+              [
+                "T",
+                "260",
+                "80",
+                "320",
+                "85"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m2-q-05",
+          "topic": "rga-table-di",
+          "prompt": "For which plant was the quantity sold in 2025, compared with the quantity sold in 2024, the highest (largest ratio of 2025 sales to 2024 sales)?",
+          "options": [
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T"
+          ],
+          "answer": "E",
+          "explanation": "Sales 2024: P 204, Q 240, R 162, S 280, T 208. Sales 2025: P 252, Q 246, R 180, S 270, T 272. Ratios: P 1.24, Q 1.03, R 1.11, S 0.96, T 1.31. T has the highest ratio.",
+          "steps": [
+            "Sales 2024: P 204, Q 240, R 162, S 280, T 208",
+            "Sales 2025: P 252, Q 246, R 180, S 270, T 272",
+            "Ratios: P 1.24, Q 1.03, R 1.11, S 0.96, T 1.31",
+            "T has the highest ratio"
+          ],
+          "difficulty": "hard",
+          "passage": "The table shows the production (in thousand tonnes) of five plants P, Q, R, S and T of a fertiliser company in 2024 and 2025, and the percentage of each year's production that was sold. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Production ('000 tonnes) and % sold",
+            "headers": [
+              "Plant",
+              "Production 2024",
+              "Sold 2024 (%)",
+              "Production 2025",
+              "Sold 2025 (%)"
+            ],
+            "rows": [
+              [
+                "P",
+                "240",
+                "85",
+                "280",
+                "90"
+              ],
+              [
+                "Q",
+                "320",
+                "75",
+                "300",
+                "82"
+              ],
+              [
+                "R",
+                "180",
+                "90",
+                "225",
+                "80"
+              ],
+              [
+                "S",
+                "400",
+                "70",
+                "360",
+                "75"
+              ],
+              [
+                "T",
+                "260",
+                "80",
+                "320",
+                "85"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m2-q-06",
+          "topic": "rga-bar-line-di",
+          "prompt": "What was the total number of passengers (in lakh) carried by airline Y from July to December?",
+          "options": [
+            "87.9",
+            "89.2",
+            "86.4",
+            "92.8",
+            "85.7"
+          ],
+          "answer": "A",
+          "explanation": "10.8 + 12.4 + 14.5 + 13.0 + 16.2 + 21.0. = 87.9 lakh.",
+          "steps": [
+            "10.8 + 12.4 + 14.5 + 13.0 + 16.2 + 21.0",
+            "= 87.9 lakh"
+          ],
+          "difficulty": "easy",
+          "passage": "The line graph shows the number of passengers (in lakh) carried by two airlines X and Y in each month from July to December. Study it and answer the questions.",
+          "figure": {
+            "type": "line",
+            "title": "Passengers carried by airlines X and Y (lakh)",
+            "categories": [
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "series": [
+              {
+                "name": "X",
+                "values": [
+                  12.5,
+                  14,
+                  13.2,
+                  15.6,
+                  18,
+                  19.5
+                ]
+              },
+              {
+                "name": "Y",
+                "values": [
+                  10.8,
+                  12.4,
+                  14.5,
+                  13,
+                  16.2,
+                  21
+                ]
+              }
+            ],
+            "unit": "lakh"
+          }
+        },
+        {
+          "id": "rga-m2-q-07",
+          "topic": "rga-bar-line-di",
+          "prompt": "In which month was the percentage increase in passengers of airline X over the previous month the highest?",
+          "options": [
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "answer": "C",
+          "explanation": "Same absolute rise (2.4 lakh) in October and November, but October's base (13.2) is smaller, so its percentage rise (about 18.2%) is the highest.",
+          "steps": [
+            "Aug: 1.5 ÷ 12.5 = 12%",
+            "Sep: fall",
+            "Oct: 2.4 ÷ 13.2 ≈ 18.2%",
+            "Nov: 2.4 ÷ 15.6 ≈ 15.4%",
+            "Dec: 1.5 ÷ 18 ≈ 8.3%",
+            "Highest in October"
+          ],
+          "difficulty": "medium",
+          "passage": "The line graph shows the number of passengers (in lakh) carried by two airlines X and Y in each month from July to December. Study it and answer the questions.",
+          "figure": {
+            "type": "line",
+            "title": "Passengers carried by airlines X and Y (lakh)",
+            "categories": [
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "series": [
+              {
+                "name": "X",
+                "values": [
+                  12.5,
+                  14,
+                  13.2,
+                  15.6,
+                  18,
+                  19.5
+                ]
+              },
+              {
+                "name": "Y",
+                "values": [
+                  10.8,
+                  12.4,
+                  14.5,
+                  13,
+                  16.2,
+                  21
+                ]
+              }
+            ],
+            "unit": "lakh"
+          }
+        },
+        {
+          "id": "rga-m2-q-08",
+          "topic": "rga-bar-line-di",
+          "prompt": "The passengers carried by X in November are approximately what percent of the passengers carried by Y in December?",
+          "options": [
+            "85.71%",
+            "82.25%",
+            "88.4%",
+            "79.5%",
+            "92.86%"
+          ],
+          "answer": "A",
+          "explanation": "X in Nov = 18.0 lakh. Y in Dec = 21.0 lakh. 18 ÷ 21 × 100 ≈ 85.71%.",
+          "steps": [
+            "X in Nov = 18.0 lakh",
+            "Y in Dec = 21.0 lakh",
+            "18 ÷ 21 × 100 ≈ 85.71%"
+          ],
+          "difficulty": "easy",
+          "passage": "The line graph shows the number of passengers (in lakh) carried by two airlines X and Y in each month from July to December. Study it and answer the questions.",
+          "figure": {
+            "type": "line",
+            "title": "Passengers carried by airlines X and Y (lakh)",
+            "categories": [
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "series": [
+              {
+                "name": "X",
+                "values": [
+                  12.5,
+                  14,
+                  13.2,
+                  15.6,
+                  18,
+                  19.5
+                ]
+              },
+              {
+                "name": "Y",
+                "values": [
+                  10.8,
+                  12.4,
+                  14.5,
+                  13,
+                  16.2,
+                  21
+                ]
+              }
+            ],
+            "unit": "lakh"
+          }
+        },
+        {
+          "id": "rga-m2-q-09",
+          "topic": "rga-bar-line-di",
+          "prompt": "If airline X earned an average of ₹4,500 per passenger in December, what was its passenger revenue in December (in ₹ crore)?",
+          "options": [
+            "₹945 crore",
+            "₹810 crore",
+            "₹87.75 crore",
+            "₹877.5 crore",
+            "₹8,775 crore"
+          ],
+          "answer": "D",
+          "explanation": "Passengers = 19.5 lakh = 19,50,000. Revenue = 19,50,000 × 4,500 = ₹8,77,50,00,000. = ₹877.5 crore.",
+          "steps": [
+            "Passengers = 19.5 lakh = 19,50,000",
+            "Revenue = 19,50,000 × 4,500 = ₹8,77,50,00,000",
+            "= ₹877.5 crore"
+          ],
+          "shortcut": "lakh × thousand rupees: 19.5 × 4,500 = 87,750 lakh rupees = 877.5 crore (100 lakh = 1 crore).",
+          "difficulty": "hard",
+          "passage": "The line graph shows the number of passengers (in lakh) carried by two airlines X and Y in each month from July to December. Study it and answer the questions.",
+          "figure": {
+            "type": "line",
+            "title": "Passengers carried by airlines X and Y (lakh)",
+            "categories": [
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "series": [
+              {
+                "name": "X",
+                "values": [
+                  12.5,
+                  14,
+                  13.2,
+                  15.6,
+                  18,
+                  19.5
+                ]
+              },
+              {
+                "name": "Y",
+                "values": [
+                  10.8,
+                  12.4,
+                  14.5,
+                  13,
+                  16.2,
+                  21
+                ]
+              }
+            ],
+            "unit": "lakh"
+          }
+        },
+        {
+          "id": "rga-m2-q-10",
+          "topic": "rga-bar-line-di",
+          "prompt": "By how many lakh did the total number of passengers of X over the six months exceed that of Y?",
+          "options": [
+            "4.9",
+            "5.6",
+            "6.1",
+            "3.8",
+            "4.2"
+          ],
+          "answer": "A",
+          "explanation": "Total X = 12.5 + 14.0 + 13.2 + 15.6 + 18.0 + 19.5 = 92.8. Total Y = 87.9. Difference = 4.9 lakh.",
+          "steps": [
+            "Total X = 12.5 + 14.0 + 13.2 + 15.6 + 18.0 + 19.5 = 92.8",
+            "Total Y = 87.9",
+            "Difference = 4.9 lakh"
+          ],
+          "difficulty": "medium",
+          "passage": "The line graph shows the number of passengers (in lakh) carried by two airlines X and Y in each month from July to December. Study it and answer the questions.",
+          "figure": {
+            "type": "line",
+            "title": "Passengers carried by airlines X and Y (lakh)",
+            "categories": [
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "series": [
+              {
+                "name": "X",
+                "values": [
+                  12.5,
+                  14,
+                  13.2,
+                  15.6,
+                  18,
+                  19.5
+                ]
+              },
+              {
+                "name": "Y",
+                "values": [
+                  10.8,
+                  12.4,
+                  14.5,
+                  13,
+                  16.2,
+                  21
+                ]
+              }
+            ],
+            "unit": "lakh"
+          }
+        },
+        {
+          "id": "rga-m2-q-11",
+          "topic": "rga-pie-di",
+          "prompt": "How much (in ₹ crore) was spent on Health?",
+          "options": [
+            "₹9.6 crore",
+            "₹14.4 crore",
+            "₹10.8 crore",
+            "₹10.2 crore",
+            "₹12.6 crore"
+          ],
+          "answer": "C",
+          "explanation": "Health = 72° of 360°. 72 ÷ 360 × 54 = 0.2 × 54 = ₹10.8 crore.",
+          "steps": [
+            "Health = 72° of 360°",
+            "72 ÷ 360 × 54 = 0.2 × 54 = ₹10.8 crore"
+          ],
+          "difficulty": "easy",
+          "passage": "The pie chart shows how a bank's CSR fund of ₹54 crore for 2025 was divided among six heads. The values are central angles in degrees.",
+          "figure": {
+            "type": "pie",
+            "title": "CSR fund of ₹54 crore (central angles, degrees)",
+            "slices": [
+              {
+                "label": "Education",
+                "value": 108
+              },
+              {
+                "label": "Health",
+                "value": 72
+              },
+              {
+                "label": "Rural development",
+                "value": 54
+              },
+              {
+                "label": "Environment",
+                "value": 45
+              },
+              {
+                "label": "Skill training",
+                "value": 36
+              },
+              {
+                "label": "Others",
+                "value": 45
+              }
+            ],
+            "unit": "°"
+          }
+        },
+        {
+          "id": "rga-m2-q-12",
+          "topic": "rga-pie-di",
+          "prompt": "The amount spent on Education is what percent more than the amount spent on Skill training?",
+          "options": [
+            "250%",
+            "66.67%",
+            "300%",
+            "150%",
+            "200%"
+          ],
+          "answer": "E",
+          "explanation": "Compare the angles directly: 108° and 36°. Extra = 72°. 72 ÷ 36 × 100 = 200%.",
+          "steps": [
+            "Compare the angles directly: 108° and 36°",
+            "Extra = 72°",
+            "72 ÷ 36 × 100 = 200%"
+          ],
+          "difficulty": "easy",
+          "passage": "The pie chart shows how a bank's CSR fund of ₹54 crore for 2025 was divided among six heads. The values are central angles in degrees.",
+          "figure": {
+            "type": "pie",
+            "title": "CSR fund of ₹54 crore (central angles, degrees)",
+            "slices": [
+              {
+                "label": "Education",
+                "value": 108
+              },
+              {
+                "label": "Health",
+                "value": 72
+              },
+              {
+                "label": "Rural development",
+                "value": 54
+              },
+              {
+                "label": "Environment",
+                "value": 45
+              },
+              {
+                "label": "Skill training",
+                "value": 36
+              },
+              {
+                "label": "Others",
+                "value": 45
+              }
+            ],
+            "unit": "°"
+          }
+        },
+        {
+          "id": "rga-m2-q-13",
+          "topic": "rga-pie-di",
+          "prompt": "Rural development and Environment together received what percent of the fund?",
+          "options": [
+            "28.75%",
+            "26.5%",
+            "27.5%",
+            "30%",
+            "25%"
+          ],
+          "answer": "C",
+          "explanation": "54° + 45° = 99°. 99 ÷ 360 × 100 = 27.5%.",
+          "steps": [
+            "54° + 45° = 99°",
+            "99 ÷ 360 × 100 = 27.5%"
+          ],
+          "difficulty": "easy",
+          "passage": "The pie chart shows how a bank's CSR fund of ₹54 crore for 2025 was divided among six heads. The values are central angles in degrees.",
+          "figure": {
+            "type": "pie",
+            "title": "CSR fund of ₹54 crore (central angles, degrees)",
+            "slices": [
+              {
+                "label": "Education",
+                "value": 108
+              },
+              {
+                "label": "Health",
+                "value": 72
+              },
+              {
+                "label": "Rural development",
+                "value": 54
+              },
+              {
+                "label": "Environment",
+                "value": 45
+              },
+              {
+                "label": "Skill training",
+                "value": 36
+              },
+              {
+                "label": "Others",
+                "value": 45
+              }
+            ],
+            "unit": "°"
+          }
+        },
+        {
+          "id": "rga-m2-q-14",
+          "topic": "rga-pie-di",
+          "prompt": "In 2026 the fund grows by 20% and the central angle for Health becomes 90°. How much (in ₹ crore) will be spent on Health in 2026?",
+          "options": [
+            "₹15.4 crore",
+            "₹18 crore",
+            "₹13.5 crore",
+            "₹16.2 crore",
+            "₹12.96 crore"
+          ],
+          "answer": "D",
+          "explanation": "Fund 2026 = 54 × 1.2 = ₹64.8 crore. Health = 90 ÷ 360 = 1/4 of it. 64.8 ÷ 4 = ₹16.2 crore.",
+          "steps": [
+            "Fund 2026 = 54 × 1.2 = ₹64.8 crore",
+            "Health = 90 ÷ 360 = 1/4 of it",
+            "64.8 ÷ 4 = ₹16.2 crore"
+          ],
+          "difficulty": "medium",
+          "passage": "The pie chart shows how a bank's CSR fund of ₹54 crore for 2025 was divided among six heads. The values are central angles in degrees.",
+          "figure": {
+            "type": "pie",
+            "title": "CSR fund of ₹54 crore (central angles, degrees)",
+            "slices": [
+              {
+                "label": "Education",
+                "value": 108
+              },
+              {
+                "label": "Health",
+                "value": 72
+              },
+              {
+                "label": "Rural development",
+                "value": 54
+              },
+              {
+                "label": "Environment",
+                "value": 45
+              },
+              {
+                "label": "Skill training",
+                "value": 36
+              },
+              {
+                "label": "Others",
+                "value": 45
+              }
+            ],
+            "unit": "°"
+          }
+        },
+        {
+          "id": "rga-m2-q-15",
+          "topic": "rga-pie-di",
+          "prompt": "What is the ratio of the amount spent on Education to the combined amount spent on Health and Others?",
+          "options": [
+            "6 : 5",
+            "13 : 12",
+            "12 : 13",
+            "9 : 10",
+            "4 : 3"
+          ],
+          "answer": "C",
+          "explanation": "Education = 108°. Health + Others = 72° + 45° = 117°. 108 : 117 = 12 : 13 (divide by 9).",
+          "steps": [
+            "Education = 108°",
+            "Health + Others = 72° + 45° = 117°",
+            "108 : 117 = 12 : 13 (divide by 9)"
+          ],
+          "difficulty": "medium",
+          "passage": "The pie chart shows how a bank's CSR fund of ₹54 crore for 2025 was divided among six heads. The values are central angles in degrees.",
+          "figure": {
+            "type": "pie",
+            "title": "CSR fund of ₹54 crore (central angles, degrees)",
+            "slices": [
+              {
+                "label": "Education",
+                "value": 108
+              },
+              {
+                "label": "Health",
+                "value": 72
+              },
+              {
+                "label": "Rural development",
+                "value": 54
+              },
+              {
+                "label": "Environment",
+                "value": 45
+              },
+              {
+                "label": "Skill training",
+                "value": 36
+              },
+              {
+                "label": "Others",
+                "value": 45
+              }
+            ],
+            "unit": "°"
+          }
+        },
+        {
+          "id": "rga-m2-q-16",
+          "topic": "rga-caselet-di",
+          "prompt": "What is Bina's share of the profit?",
+          "options": [
+            "₹60,000",
+            "₹72,000",
+            "₹76,000",
+            "₹64,000",
+            "₹70,000"
+          ],
+          "answer": "E",
+          "explanation": "Arun: 60,000 × 12 = 7,20,000. Bina: 80,000 × 6 + 60,000 × 6 = 8,40,000. Chetan: 96,000 × 8 = 7,68,000. Ratio 720 : 840 : 768 = 30 : 35 : 32 (97 parts). 1 part = 1,94,000 ÷ 97 = 2,000 → Bina = 35 × 2,000 = ₹70,000.",
+          "steps": [
+            "Arun: 60,000 × 12 = 7,20,000",
+            "Bina: 80,000 × 6 + 60,000 × 6 = 8,40,000",
+            "Chetan: 96,000 × 8 = 7,68,000",
+            "Ratio 720 : 840 : 768 = 30 : 35 : 32 (97 parts)",
+            "1 part = 1,94,000 ÷ 97 = 2,000 → Bina = 35 × 2,000 = ₹70,000"
+          ],
+          "difficulty": "medium",
+          "passage": "Arun, Bina and Chetan started a business. Arun invested ₹60,000 for the whole year. Bina invested ₹80,000 at the start but withdrew ₹20,000 after 6 months. Chetan joined after 4 months with ₹96,000. At the end of the year the business made a profit of ₹1,94,000, which was shared in the ratio of their capital multiplied by the months it was invested."
+        },
+        {
+          "id": "rga-m2-q-17",
+          "topic": "rga-caselet-di",
+          "prompt": "Chetan's share of the profit is approximately what percent of Arun's share?",
+          "options": [
+            "116.67%",
+            "93.75%",
+            "104.5%",
+            "106.67%",
+            "110.25%"
+          ],
+          "answer": "D",
+          "explanation": "Arun : Chetan = 30 : 32. 32 ÷ 30 × 100 ≈ 106.67%.",
+          "steps": [
+            "Arun : Chetan = 30 : 32",
+            "32 ÷ 30 × 100 ≈ 106.67%"
+          ],
+          "difficulty": "medium",
+          "passage": "Arun, Bina and Chetan started a business. Arun invested ₹60,000 for the whole year. Bina invested ₹80,000 at the start but withdrew ₹20,000 after 6 months. Chetan joined after 4 months with ₹96,000. At the end of the year the business made a profit of ₹1,94,000, which was shared in the ratio of their capital multiplied by the months it was invested."
+        },
+        {
+          "id": "rga-m2-q-18",
+          "topic": "rga-caselet-di",
+          "prompt": "If 10% of the profit had first been kept aside as a reserve and only the rest shared in the same ratio, how much would Arun have received?",
+          "options": [
+            "₹58,200",
+            "₹54,000",
+            "₹52,000",
+            "₹56,400",
+            "₹60,000"
+          ],
+          "answer": "B",
+          "explanation": "Amount shared = 90% of 1,94,000 = 1,74,600. Arun's share = 30/97 × 1,74,600 = ₹54,000.",
+          "steps": [
+            "Amount shared = 90% of 1,94,000 = 1,74,600",
+            "Arun's share = 30/97 × 1,74,600 = ₹54,000"
+          ],
+          "difficulty": "medium",
+          "passage": "Arun, Bina and Chetan started a business. Arun invested ₹60,000 for the whole year. Bina invested ₹80,000 at the start but withdrew ₹20,000 after 6 months. Chetan joined after 4 months with ₹96,000. At the end of the year the business made a profit of ₹1,94,000, which was shared in the ratio of their capital multiplied by the months it was invested."
+        },
+        {
+          "id": "rga-m2-q-19",
+          "topic": "rga-caselet-di",
+          "prompt": "By how much does Bina's share exceed Chetan's share?",
+          "options": [
+            "₹10,000",
+            "₹6,000",
+            "₹8,000",
+            "₹3,000",
+            "₹4,000"
+          ],
+          "answer": "B",
+          "explanation": "Bina − Chetan = 35 − 32 = 3 parts. 3 × 2,000 = ₹6,000.",
+          "steps": [
+            "Bina − Chetan = 35 − 32 = 3 parts",
+            "3 × 2,000 = ₹6,000"
+          ],
+          "difficulty": "easy",
+          "passage": "Arun, Bina and Chetan started a business. Arun invested ₹60,000 for the whole year. Bina invested ₹80,000 at the start but withdrew ₹20,000 after 6 months. Chetan joined after 4 months with ₹96,000. At the end of the year the business made a profit of ₹1,94,000, which was shared in the ratio of their capital multiplied by the months it was invested."
+        },
+        {
+          "id": "rga-m2-q-20",
+          "topic": "rga-caselet-di",
+          "prompt": "What is the ratio of Chetan's investment (capital × months) to Bina's investment (capital × months)?",
+          "options": [
+            "6 : 7",
+            "16 : 15",
+            "8 : 9",
+            "32 : 35",
+            "35 : 32"
+          ],
+          "answer": "D",
+          "explanation": "Chetan: 7,68,000; Bina: 8,40,000. 768 : 840 = 32 : 35 (divide by 24).",
+          "steps": [
+            "Chetan: 7,68,000; Bina: 8,40,000",
+            "768 : 840 = 32 : 35 (divide by 24)"
+          ],
+          "difficulty": "easy",
+          "passage": "Arun, Bina and Chetan started a business. Arun invested ₹60,000 for the whole year. Bina invested ₹80,000 at the start but withdrew ₹20,000 after 6 months. Chetan joined after 4 months with ₹96,000. At the end of the year the business made a profit of ₹1,94,000, which was shared in the ratio of their capital multiplied by the months it was invested."
+        },
+        {
+          "id": "rga-m2-q-21",
+          "topic": "rga-number-series",
+          "prompt": "What will come in place of the question mark (?) in the following number series?\n\n5, 11, 35, 143, 719, ?",
+          "options": [
+            "4,309",
+            "4,319",
+            "4,321",
+            "4,314",
+            "3,600"
+          ],
+          "answer": "B",
+          "explanation": "5 × 2 + 1 = 11. 11 × 3 + 2 = 35. 35 × 4 + 3 = 143. 143 × 5 + 4 = 719. 719 × 6 + 5 = 4,319.",
+          "steps": [
+            "5 × 2 + 1 = 11",
+            "11 × 3 + 2 = 35",
+            "35 × 4 + 3 = 143",
+            "143 × 5 + 4 = 719",
+            "719 × 6 + 5 = 4,319"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-q-22",
+          "topic": "rga-number-series",
+          "prompt": "What will come in place of the question mark (?) in the following number series?\n\n2,880, 1,440, 480, 120, 24, ?",
+          "options": [
+            "4",
+            "3",
+            "12",
+            "6",
+            "8"
+          ],
+          "answer": "A",
+          "explanation": "2,880 ÷ 2 = 1,440. 1,440 ÷ 3 = 480. 480 ÷ 4 = 120. 120 ÷ 5 = 24. 24 ÷ 6 = 4.",
+          "steps": [
+            "2,880 ÷ 2 = 1,440",
+            "1,440 ÷ 3 = 480",
+            "480 ÷ 4 = 120",
+            "120 ÷ 5 = 24",
+            "24 ÷ 6 = 4"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-q-23",
+          "topic": "rga-number-series",
+          "prompt": "Find the wrong number in the following number series.\n\n6, 7, 15, 42, 105, 231, 447",
+          "options": [
+            "7",
+            "15",
+            "42",
+            "105",
+            "231"
+          ],
+          "answer": "D",
+          "explanation": "Rule: the differences are cubes 1³, 2³, 3³, 4³, 5³, 6³. The term after 42 should be 106, not 105.",
+          "steps": [
+            "Pattern: the differences are cubes 1³, 2³, 3³, 4³, 5³, 6³",
+            "Term 2: 7 ✓",
+            "Term 3: 15 ✓",
+            "Term 4: 42 ✓",
+            "Term 5: 106 ✗ (given 105)",
+            "Term 6: 231 ✓",
+            "Term 7: 447 ✓",
+            "So 105 is wrong; it should be 106"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-q-24",
+          "topic": "rga-number-series",
+          "prompt": "Find the wrong number in the following number series.\n\n3, 5, 13, 45, 177, 891, 5,353",
+          "options": [
+            "13",
+            "45",
+            "177",
+            "891",
+            "5,353"
+          ],
+          "answer": "B",
+          "explanation": "Rule: each term = previous × n + (n + 1), for n = 1, 2, 3, …. The term after 13 should be 43, not 45.",
+          "steps": [
+            "Pattern: each term = previous × n + (n + 1), for n = 1, 2, 3, …",
+            "Term 2: 5 ✓",
+            "Term 3: 13 ✓",
+            "Term 4: 43 ✗ (given 45)",
+            "Term 5: 177 ✓",
+            "Term 6: 891 ✓",
+            "Term 7: 5,353 ✓",
+            "So 45 is wrong; it should be 43"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m2-q-25",
+          "topic": "rga-number-series",
+          "prompt": "What will come in place of the question mark (?) in the following number series?\n\n17, 26, 44, 80, 152, ?",
+          "options": [
+            "288",
+            "304",
+            "306",
+            "296",
+            "224"
+          ],
+          "answer": "D",
+          "explanation": "Differences: 9, 18, 36, 72 (each doubles). Next difference = 144. 152 + 144 = 296.",
+          "steps": [
+            "Differences: 9, 18, 36, 72 (each doubles)",
+            "Next difference = 144",
+            "152 + 144 = 296"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-q-26",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. x² − 16x + 63 = 0\nII. y² − 12y + 35 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "B",
+          "explanation": "x = 7, 9 and y = 5, 7; every x is greater than or equal to every y (one pair is equal), so x ≥ y.",
+          "steps": [
+            "x² − 16x + 63 = 0: D = (−16)² − 4 × 1 × 63 = 4 → x = 7 or 9",
+            "y² − 12y + 35 = 0: D = (−12)² − 4 × 1 × 35 = 4 → y = 5 or 7",
+            "Compare every pair: every x is greater than or equal to every y (one pair is equal), so x ≥ y"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-q-27",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. 3x² + 11x + 10 = 0\nII. y² + 7y + 12 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "A",
+          "explanation": "x = −2, −5/3 and y = −4, −3; every value of x is greater than every value of y, so x > y.",
+          "steps": [
+            "3x² + 11x + 10 = 0: D = 11² − 4 × 3 × 10 = 1 → x = −2 or −5/3",
+            "y² + 7y + 12 = 0: D = 7² − 4 × 1 × 12 = 1 → y = −4 or −3",
+            "Compare every pair: every value of x is greater than every value of y, so x > y"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-q-28",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. x² + x − 20 = 0\nII. y² − 9y + 20 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "D",
+          "explanation": "x = −5, 4 and y = 4, 5; every x is less than or equal to every y (one pair is equal), so x ≤ y.",
+          "steps": [
+            "x² + x − 20 = 0: D = 1² − 4 × 1 × (−20) = 81 → x = −5 or 4",
+            "y² − 9y + 20 = 0: D = (−9)² − 4 × 1 × 20 = 1 → y = 4 or 5",
+            "Compare every pair: every x is less than or equal to every y (one pair is equal), so x ≤ y"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-q-29",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. 4x² − 17x + 15 = 0\nII. 5y² − 23y + 24 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "E",
+          "explanation": "x = 5/4, 3 and y = 8/5, 3; some x are bigger and some smaller than y (or all are equal), so the relationship cannot be established.",
+          "steps": [
+            "4x² − 17x + 15 = 0: D = (−17)² − 4 × 4 × 15 = 49 → x = 5/4 or 3",
+            "5y² − 23y + 24 = 0: D = (−23)² − 4 × 5 × 24 = 49 → y = 8/5 or 3",
+            "Compare every pair: some x are bigger and some smaller than y (or all are equal), so the relationship cannot be established"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m2-q-30",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. x² − 5x + 6 = 0\nII. y² − 11y + 30 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "C",
+          "explanation": "x = 2, 3 and y = 5, 6; every value of x is less than every value of y, so x < y.",
+          "steps": [
+            "x² − 5x + 6 = 0: D = (−5)² − 4 × 1 × 6 = 1 → x = 2 or 3",
+            "y² − 11y + 30 = 0: D = (−11)² − 4 × 1 × 30 = 1 → y = 5 or 6",
+            "Compare every pair: every value of x is less than every value of y, so x < y"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-q-31",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What will come in place of the question mark (?)\n\n3/5 of 4/7 of 2,450 + 12.5% of 640 = ?",
+          "options": [
+            "840",
+            "920",
+            "1,000",
+            "960",
+            "880"
+          ],
+          "answer": "B",
+          "explanation": "4/7 of 2,450 = 1,400. 3/5 of 1,400 = 840. 12.5% of 640 = 80. 840 + 80 = 920.",
+          "steps": [
+            "4/7 of 2,450 = 1,400",
+            "3/5 of 1,400 = 840",
+            "12.5% of 640 = 80",
+            "840 + 80 = 920"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-q-32",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What approximate value will come in place of the question mark (?)\n\n44.89% of 659.97 − 12.02² + √399 ≈ ?",
+          "options": [
+            "193",
+            "213",
+            "173",
+            "153",
+            "133"
+          ],
+          "answer": "C",
+          "explanation": "Round: 45% of 660 − 12² + √400. 45% of 660 = 297. 12² = 144, √400 = 20. 297 − 144 + 20 = 173.",
+          "steps": [
+            "Round: 45% of 660 − 12² + √400",
+            "45% of 660 = 297",
+            "12² = 144, √400 = 20",
+            "297 − 144 + 20 = 173"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-q-33",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What will come in place of the question mark (?)\n\n√? × 14 + 6² = 540",
+          "options": [
+            "1,444",
+            "1,296",
+            "1,156",
+            "1,225",
+            "36"
+          ],
+          "answer": "B",
+          "explanation": "√? × 14 = 540 − 36 = 504. √? = 504 ÷ 14 = 36. ? = 36² = 1,296.",
+          "steps": [
+            "√? × 14 = 540 − 36 = 504",
+            "√? = 504 ÷ 14 = 36",
+            "? = 36² = 1,296"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-q-34",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What approximate value will come in place of the question mark (?)\n\n7999.8 ÷ 39.97 + 21.03 × 14.98 ≈ ?",
+          "options": [
+            "545",
+            "485",
+            "575",
+            "455",
+            "515"
+          ],
+          "answer": "E",
+          "explanation": "Round: 8000 ÷ 40 + 21 × 15. 8000 ÷ 40 = 200. 21 × 15 = 315. 200 + 315 = 515.",
+          "steps": [
+            "Round: 8000 ÷ 40 + 21 × 15",
+            "8000 ÷ 40 = 200",
+            "21 × 15 = 315",
+            "200 + 315 = 515"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-q-35",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What approximate value will come in place of the question mark (?)\n\n(18.02)² − 3.98 × 51.03 + 159.96 ÷ 7.99 ≈ ?",
+          "options": [
+            "120",
+            "160",
+            "140",
+            "100",
+            "180"
+          ],
+          "answer": "C",
+          "explanation": "Round: 18² − 4 × 51 + 160 ÷ 8. 18² = 324. 4 × 51 = 204. 160 ÷ 8 = 20. 324 − 204 + 20 = 140.",
+          "steps": [
+            "Round: 18² − 4 × 51 + 160 ÷ 8",
+            "18² = 324",
+            "4 × 51 = 204",
+            "160 ÷ 8 = 20",
+            "324 − 204 + 20 = 140"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-q-36",
+          "topic": "rga-percentage",
+          "prompt": "In a town of 25,000 people, 60% are literate. 70% of the men and 45% of the women are literate. How many women in the town are literate?",
+          "options": [
+            "5,400",
+            "4,500",
+            "4,000",
+            "6,750",
+            "3,600"
+          ],
+          "answer": "B",
+          "explanation": "Let men = m (as a fraction): 0.70m + 0.45(1 − m) = 0.60. 0.25m = 0.15 → m = 0.6. Women = 40% of 25,000 = 10,000. Literate women = 45% of 10,000 = 4,500.",
+          "steps": [
+            "Let men = m (as a fraction): 0.70m + 0.45(1 − m) = 0.60",
+            "0.25m = 0.15 → m = 0.6",
+            "Women = 40% of 25,000 = 10,000",
+            "Literate women = 45% of 10,000 = 4,500"
+          ],
+          "shortcut": "Alligation: men : women = (60 − 45) : (70 − 60) = 15 : 10 = 3 : 2.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m2-q-37",
+          "topic": "rga-percentage",
+          "prompt": "The price of sugar rises by 25%. A family wants its spending on sugar to rise by only 10%. By what percent must it cut its consumption?",
+          "options": [
+            "10%",
+            "15%",
+            "13.5%",
+            "20%",
+            "12%"
+          ],
+          "answer": "E",
+          "explanation": "Spending = price × quantity. New quantity factor = 1.10 ÷ 1.25 = 0.88. Cut = 12%.",
+          "steps": [
+            "Spending = price × quantity",
+            "New quantity factor = 1.10 ÷ 1.25 = 0.88",
+            "Cut = 12%"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-q-38",
+          "topic": "rga-profit-loss",
+          "prompt": "A dishonest shopkeeper uses a 900 g weight in place of 1 kg and sells his goods at 8% above the cost price. What is his actual gain percent?",
+          "options": [
+            "17.2%",
+            "8%",
+            "20%",
+            "18%",
+            "22.5%"
+          ],
+          "answer": "C",
+          "explanation": "Let CP of 1 kg = ₹100 → CP of 900 g = ₹90. He charges for 1 kg: ₹108. Gain = 18 on 90. 18 ÷ 90 × 100 = 20%.",
+          "steps": [
+            "Let CP of 1 kg = ₹100 → CP of 900 g = ₹90",
+            "He charges for 1 kg: ₹108",
+            "Gain = 18 on 90",
+            "18 ÷ 90 × 100 = 20%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-q-39",
+          "topic": "rga-profit-loss",
+          "prompt": "An article is sold at a loss of 12%. Had it been sold for ₹432 more, there would have been a gain of 6%. What is its cost price?",
+          "options": [
+            "₹2,400",
+            "₹2,700",
+            "₹2,160",
+            "₹3,600",
+            "₹2,000"
+          ],
+          "answer": "A",
+          "explanation": "From −12% to +6% is a swing of 18% of CP. 18% of CP = 432. CP = 432 ÷ 0.18 = ₹2,400.",
+          "steps": [
+            "From −12% to +6% is a swing of 18% of CP",
+            "18% of CP = 432",
+            "CP = 432 ÷ 0.18 = ₹2,400"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-q-40",
+          "topic": "rga-interest",
+          "prompt": "The simple interest on a sum for 3 years at 9% per annum is ₹4,050. What is the compound interest on the same sum for 2 years at 10% per annum, compounded annually?",
+          "options": [
+            "₹3,000",
+            "₹2,835",
+            "₹3,150",
+            "₹3,465",
+            "₹3,300"
+          ],
+          "answer": "C",
+          "explanation": "Sum = 4,050 ÷ (9 × 3 ÷ 100) = 4,050 ÷ 0.27 = ₹15,000. CI = 15,000 × (1.1² − 1) = 15,000 × 0.21. = ₹3,150.",
+          "steps": [
+            "Sum = 4,050 ÷ (9 × 3 ÷ 100) = 4,050 ÷ 0.27 = ₹15,000",
+            "CI = 15,000 × (1.1² − 1) = 15,000 × 0.21",
+            "= ₹3,150"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-q-41",
+          "topic": "rga-interest",
+          "prompt": "A sum of money doubles itself in 5 years at compound interest. In how many years will it become 8 times itself at the same rate?",
+          "options": [
+            "15 years",
+            "25 years",
+            "20 years",
+            "40 years",
+            "10 years"
+          ],
+          "answer": "A",
+          "explanation": "2 times in 5 years. 8 = 2³ → three doublings. 3 × 5 = 15 years.",
+          "steps": [
+            "2 times in 5 years",
+            "8 = 2³ → three doublings",
+            "3 × 5 = 15 years"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-q-42",
+          "topic": "rga-time-work",
+          "prompt": "12 men can finish a job in 18 days and 18 women can finish it in 24 days. In how many days will 8 men and 16 women together finish it?",
+          "options": [
+            "15 days",
+            "12 days",
+            "16 days",
+            "13.5 days",
+            "14.4 days"
+          ],
+          "answer": "D",
+          "explanation": "Work = 12 × 18 = 216 man-days = 18 × 24 = 432 woman-days → 1 man = 2 women. 8 men + 16 women = 16 + 16 = 32 women. Days = 432 ÷ 32 = 13.5.",
+          "steps": [
+            "Work = 12 × 18 = 216 man-days = 18 × 24 = 432 woman-days → 1 man = 2 women",
+            "8 men + 16 women = 16 + 16 = 32 women",
+            "Days = 432 ÷ 32 = 13.5"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-q-43",
+          "topic": "rga-time-work",
+          "prompt": "A and B together can do a job in 15 days, B and C in 20 days, and A and C in 12 days. In how many days can A, B and C together do it?",
+          "options": [
+            "15 days",
+            "10 days",
+            "12 days",
+            "9 days",
+            "8 days"
+          ],
+          "answer": "B",
+          "explanation": "Work = LCM(15, 20, 12) = 60 units. A + B = 4, B + C = 3, A + C = 5 units/day. 2(A + B + C) = 12 → A + B + C = 6 units/day. Time = 60 ÷ 6 = 10 days.",
+          "steps": [
+            "Work = LCM(15, 20, 12) = 60 units",
+            "A + B = 4, B + C = 3, A + C = 5 units/day",
+            "2(A + B + C) = 12 → A + B + C = 6 units/day",
+            "Time = 60 ÷ 6 = 10 days"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-q-44",
+          "topic": "rga-time-speed-distance",
+          "prompt": "A car covers the first 120 km of a journey at 40 km/h and the next 180 km at 60 km/h. What is its average speed for the whole journey?",
+          "options": [
+            "55 km/h",
+            "48 km/h",
+            "45 km/h",
+            "50 km/h",
+            "52 km/h"
+          ],
+          "answer": "D",
+          "explanation": "Time for 120 km = 3 h. Time for 180 km = 3 h. Average speed = 300 ÷ 6 = 50 km/h.",
+          "steps": [
+            "Time for 120 km = 3 h",
+            "Time for 180 km = 3 h",
+            "Average speed = 300 ÷ 6 = 50 km/h"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-q-45",
+          "topic": "rga-time-speed-distance",
+          "prompt": "Two trains 150 m and 210 m long run on parallel tracks in opposite directions at 48 km/h and 60 km/h. How long will they take to cross each other completely?",
+          "options": [
+            "9 seconds",
+            "15 seconds",
+            "10 seconds",
+            "18 seconds",
+            "12 seconds"
+          ],
+          "answer": "E",
+          "explanation": "Relative speed = 48 + 60 = 108 km/h = 108 × 5/18 = 30 m/s. Distance = 150 + 210 = 360 m. Time = 360 ÷ 30 = 12 s.",
+          "steps": [
+            "Relative speed = 48 + 60 = 108 km/h = 108 × 5/18 = 30 m/s",
+            "Distance = 150 + 210 = 360 m",
+            "Time = 360 ÷ 30 = 12 s"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-q-46",
+          "topic": "rga-ratio-proportion",
+          "prompt": "Two numbers are in the ratio 5 : 8. If 12 is added to each, the ratio becomes 2 : 3. What is the larger number?",
+          "options": [
+            "108",
+            "96",
+            "84",
+            "72",
+            "60"
+          ],
+          "answer": "B",
+          "explanation": "Numbers 5x and 8x. 3(5x + 12) = 2(8x + 12) → 15x + 36 = 16x + 24. x = 12. Larger = 8 × 12 = 96.",
+          "steps": [
+            "Numbers 5x and 8x",
+            "3(5x + 12) = 2(8x + 12) → 15x + 36 = 16x + 24",
+            "x = 12",
+            "Larger = 8 × 12 = 96"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-q-47",
+          "topic": "rga-mixture-alligation",
+          "prompt": "60 litres of a mixture has milk and water in the ratio 7 : 3. How much water must be added to make the ratio 3 : 2?",
+          "options": [
+            "6 litres",
+            "12 litres",
+            "15 litres",
+            "8 litres",
+            "10 litres"
+          ],
+          "answer": "E",
+          "explanation": "Milk = 7/10 × 60 = 42 L, water = 18 L. For 3 : 2, water = 42 × 2/3 = 28 L. Water to add = 28 − 18 = 10 L.",
+          "steps": [
+            "Milk = 7/10 × 60 = 42 L, water = 18 L",
+            "For 3 : 2, water = 42 × 2/3 = 28 L",
+            "Water to add = 28 − 18 = 10 L"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-q-48",
+          "topic": "rga-ages",
+          "prompt": "The sum of the present ages of a father and his son is 56 years. Four years ago, the father was three times as old as the son. What will be the ratio of their ages 4 years from now?",
+          "options": [
+            "5 : 2",
+            "7 : 3",
+            "11 : 5",
+            "9 : 4",
+            "3 : 1"
+          ],
+          "answer": "C",
+          "explanation": "Let son = s, father = 56 − s. 52 − s = 3(s − 4) → 4s = 64 → s = 16, father = 40. In 4 years: 44 and 20. 44 : 20 = 11 : 5.",
+          "steps": [
+            "Let son = s, father = 56 − s",
+            "52 − s = 3(s − 4) → 4s = 64 → s = 16, father = 40",
+            "In 4 years: 44 and 20",
+            "44 : 20 = 11 : 5"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-q-49",
+          "topic": "rga-probability",
+          "prompt": "Two fair dice are thrown together. What is the probability that the sum of the numbers shown is a prime number?",
+          "options": [
+            "4/9",
+            "1/3",
+            "7/18",
+            "5/12",
+            "1/2"
+          ],
+          "answer": "D",
+          "explanation": "Prime sums: 2, 3, 5, 7, 11. Ways: 2 → 1, 3 → 2, 5 → 4, 7 → 6, 11 → 2 = 15. Probability = 15/36 = 5/12.",
+          "steps": [
+            "Prime sums: 2, 3, 5, 7, 11",
+            "Ways: 2 → 1, 3 → 2, 5 → 4, 7 → 6, 11 → 2 = 15",
+            "Probability = 15/36 = 5/12"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-q-50",
+          "topic": "rga-data-sufficiency-quant",
+          "prompt": "The question below is followed by two statements I and II. Decide whether the data in the statements are sufficient to answer the question.\n\nWhat is the speed of the train?\nI. The train crosses a 180 m long platform in 15 seconds.\nII. The train crosses a signal pole in 9 seconds.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "E",
+          "explanation": "Each statement alone has two unknowns (length and speed). Together: L ÷ 9 = (L + 180) ÷ 15 gives L = 270 m and speed = 30 m/s (108 km/h).",
+          "steps": [
+            "I: (L + 180) ÷ 15 = speed — length unknown ✘",
+            "II: L ÷ 9 = speed — length unknown ✘",
+            "Together: 15L = 9L + 1,620 → L = 270 m, speed = 30 m/s ✔",
+            "Both statements are needed"
+          ],
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "mock": 3,
+      "questions": [
+        {
+          "id": "rga-m3-q-01",
+          "topic": "rga-table-di",
+          "prompt": "How many candidates qualified from all five cities together in 2025?",
+          "options": [
+            "3,904",
+            "4,012",
+            "3,872",
+            "3,986",
+            "3,932"
+          ],
+          "answer": "E",
+          "explanation": "Pune: 18% of 5,400 = 972. Jaipur: 15% of 4,200 = 630. Patna: 14% of 6,500 = 910. Indore: 20% of 3,800 = 760. Kochi: 22% of 3,000 = 660. Total = 3,932.",
+          "steps": [
+            "Pune: 18% of 5,400 = 972",
+            "Jaipur: 15% of 4,200 = 630",
+            "Patna: 14% of 6,500 = 910",
+            "Indore: 20% of 3,800 = 760",
+            "Kochi: 22% of 3,000 = 660",
+            "Total = 3,932"
+          ],
+          "difficulty": "easy",
+          "passage": "The table shows the number of candidates who appeared in a recruitment exam from five cities in 2024 and 2025, and the percentage of the appeared candidates who qualified. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Candidates appeared and % qualified",
+            "headers": [
+              "City",
+              "Appeared 2024",
+              "Qualified 2024 (%)",
+              "Appeared 2025",
+              "Qualified 2025 (%)"
+            ],
+            "rows": [
+              [
+                "Pune",
+                "4,800",
+                "15",
+                "5,400",
+                "18"
+              ],
+              [
+                "Jaipur",
+                "3,600",
+                "22",
+                "4,200",
+                "15"
+              ],
+              [
+                "Patna",
+                "6,000",
+                "12",
+                "6,500",
+                "14"
+              ],
+              [
+                "Indore",
+                "4,000",
+                "16",
+                "3,800",
+                "20"
+              ],
+              [
+                "Kochi",
+                "2,500",
+                "24",
+                "3,000",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m3-q-02",
+          "topic": "rga-table-di",
+          "prompt": "What was the approximate percentage change in the number of qualified candidates from Jaipur from 2024 to 2025?",
+          "options": [
+            "16.67% increase",
+            "20.45% increase",
+            "20.45% decrease",
+            "25.71% decrease",
+            "17.65% decrease"
+          ],
+          "answer": "C",
+          "explanation": "2024: 22% of 3,600 = 792. 2025: 15% of 4,200 = 630. Change = 630 − 792 = −162. 162 ÷ 792 × 100 ≈ 20.45% decrease.",
+          "steps": [
+            "2024: 22% of 3,600 = 792",
+            "2025: 15% of 4,200 = 630",
+            "Change = 630 − 792 = −162",
+            "162 ÷ 792 × 100 ≈ 20.45% decrease"
+          ],
+          "difficulty": "medium",
+          "passage": "The table shows the number of candidates who appeared in a recruitment exam from five cities in 2024 and 2025, and the percentage of the appeared candidates who qualified. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Candidates appeared and % qualified",
+            "headers": [
+              "City",
+              "Appeared 2024",
+              "Qualified 2024 (%)",
+              "Appeared 2025",
+              "Qualified 2025 (%)"
+            ],
+            "rows": [
+              [
+                "Pune",
+                "4,800",
+                "15",
+                "5,400",
+                "18"
+              ],
+              [
+                "Jaipur",
+                "3,600",
+                "22",
+                "4,200",
+                "15"
+              ],
+              [
+                "Patna",
+                "6,000",
+                "12",
+                "6,500",
+                "14"
+              ],
+              [
+                "Indore",
+                "4,000",
+                "16",
+                "3,800",
+                "20"
+              ],
+              [
+                "Kochi",
+                "2,500",
+                "24",
+                "3,000",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m3-q-03",
+          "topic": "rga-table-di",
+          "prompt": "What is the ratio of the candidates from Patna who did NOT qualify in 2024 to the candidates from Kochi who did NOT qualify in 2025?",
+          "options": [
+            "22 : 9",
+            "80 : 39",
+            "44 : 21",
+            "88 : 39",
+            "39 : 88"
+          ],
+          "answer": "D",
+          "explanation": "Patna 2024 not qualified = 6,000 − 720 = 5,280. Kochi 2025 not qualified = 3,000 − 660 = 2,340. 5,280 : 2,340 = 88 : 39 (divide by 60).",
+          "steps": [
+            "Patna 2024 not qualified = 6,000 − 720 = 5,280",
+            "Kochi 2025 not qualified = 3,000 − 660 = 2,340",
+            "5,280 : 2,340 = 88 : 39 (divide by 60)"
+          ],
+          "difficulty": "medium",
+          "passage": "The table shows the number of candidates who appeared in a recruitment exam from five cities in 2024 and 2025, and the percentage of the appeared candidates who qualified. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Candidates appeared and % qualified",
+            "headers": [
+              "City",
+              "Appeared 2024",
+              "Qualified 2024 (%)",
+              "Appeared 2025",
+              "Qualified 2025 (%)"
+            ],
+            "rows": [
+              [
+                "Pune",
+                "4,800",
+                "15",
+                "5,400",
+                "18"
+              ],
+              [
+                "Jaipur",
+                "3,600",
+                "22",
+                "4,200",
+                "15"
+              ],
+              [
+                "Patna",
+                "6,000",
+                "12",
+                "6,500",
+                "14"
+              ],
+              [
+                "Indore",
+                "4,000",
+                "16",
+                "3,800",
+                "20"
+              ],
+              [
+                "Kochi",
+                "2,500",
+                "24",
+                "3,000",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m3-q-04",
+          "topic": "rga-table-di",
+          "prompt": "Taking all five cities together, approximately what percentage of the appeared candidates qualified in 2024?",
+          "options": [
+            "16.61%",
+            "15.92%",
+            "18.25%",
+            "16.04%",
+            "17.8%"
+          ],
+          "answer": "A",
+          "explanation": "Qualified 2024 = 720 + 792 + 720 + 640 + 600 = 3,472. Appeared 2024 = 4,800 + 3,600 + 6,000 + 4,000 + 2,500 = 20,900. 3,472 ÷ 20,900 × 100 ≈ 16.61%.",
+          "steps": [
+            "Qualified 2024 = 720 + 792 + 720 + 640 + 600 = 3,472",
+            "Appeared 2024 = 4,800 + 3,600 + 6,000 + 4,000 + 2,500 = 20,900",
+            "3,472 ÷ 20,900 × 100 ≈ 16.61%"
+          ],
+          "difficulty": "hard",
+          "passage": "The table shows the number of candidates who appeared in a recruitment exam from five cities in 2024 and 2025, and the percentage of the appeared candidates who qualified. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Candidates appeared and % qualified",
+            "headers": [
+              "City",
+              "Appeared 2024",
+              "Qualified 2024 (%)",
+              "Appeared 2025",
+              "Qualified 2025 (%)"
+            ],
+            "rows": [
+              [
+                "Pune",
+                "4,800",
+                "15",
+                "5,400",
+                "18"
+              ],
+              [
+                "Jaipur",
+                "3,600",
+                "22",
+                "4,200",
+                "15"
+              ],
+              [
+                "Patna",
+                "6,000",
+                "12",
+                "6,500",
+                "14"
+              ],
+              [
+                "Indore",
+                "4,000",
+                "16",
+                "3,800",
+                "20"
+              ],
+              [
+                "Kochi",
+                "2,500",
+                "24",
+                "3,000",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m3-q-05",
+          "topic": "rga-table-di",
+          "prompt": "What was the average number of candidates who appeared per city in 2025?",
+          "options": [
+            "4,620",
+            "4,480",
+            "4,580",
+            "4,180",
+            "4,750"
+          ],
+          "answer": "C",
+          "explanation": "Total 2025 = 5,400 + 4,200 + 6,500 + 3,800 + 3,000 = 22,900. Average = 22,900 ÷ 5 = 4,580.",
+          "steps": [
+            "Total 2025 = 5,400 + 4,200 + 6,500 + 3,800 + 3,000 = 22,900",
+            "Average = 22,900 ÷ 5 = 4,580"
+          ],
+          "difficulty": "easy",
+          "passage": "The table shows the number of candidates who appeared in a recruitment exam from five cities in 2024 and 2025, and the percentage of the appeared candidates who qualified. Study it and answer the questions.",
+          "figure": {
+            "type": "grid",
+            "title": "Candidates appeared and % qualified",
+            "headers": [
+              "City",
+              "Appeared 2024",
+              "Qualified 2024 (%)",
+              "Appeared 2025",
+              "Qualified 2025 (%)"
+            ],
+            "rows": [
+              [
+                "Pune",
+                "4,800",
+                "15",
+                "5,400",
+                "18"
+              ],
+              [
+                "Jaipur",
+                "3,600",
+                "22",
+                "4,200",
+                "15"
+              ],
+              [
+                "Patna",
+                "6,000",
+                "12",
+                "6,500",
+                "14"
+              ],
+              [
+                "Indore",
+                "4,000",
+                "16",
+                "3,800",
+                "20"
+              ],
+              [
+                "Kochi",
+                "2,500",
+                "24",
+                "3,000",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rga-m3-q-06",
+          "topic": "rga-bar-line-di",
+          "prompt": "In which year was the profit percent (profit as a percentage of expenditure) the highest?",
+          "options": [
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "answer": "E",
+          "explanation": "2021: 90 ÷ 390 ≈ 23.1%. 2022: 40 ÷ 410 ≈ 9.8%. 2023: 120 ÷ 440 ≈ 27.3%. 2024: 110 ÷ 500 = 22%. 2025: 150 ÷ 530 ≈ 28.3% (2020: 20%). Highest in 2025.",
+          "steps": [
+            "2021: 90 ÷ 390 ≈ 23.1%",
+            "2022: 40 ÷ 410 ≈ 9.8%",
+            "2023: 120 ÷ 440 ≈ 27.3%",
+            "2024: 110 ÷ 500 = 22%",
+            "2025: 150 ÷ 530 ≈ 28.3% (2020: 20%)",
+            "Highest in 2025"
+          ],
+          "difficulty": "hard",
+          "passage": "The bar graph shows the revenue and the expenditure (in ₹ crore) of a company from 2020 to 2025. Profit = Revenue − Expenditure. Study it and answer the questions.",
+          "figure": {
+            "type": "bar",
+            "title": "Revenue and expenditure of a company (₹ crore)",
+            "categories": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  420,
+                  480,
+                  450,
+                  560,
+                  610,
+                  680
+                ]
+              },
+              {
+                "name": "Expenditure",
+                "values": [
+                  350,
+                  390,
+                  410,
+                  440,
+                  500,
+                  530
+                ]
+              }
+            ],
+            "unit": "₹ crore"
+          }
+        },
+        {
+          "id": "rga-m3-q-07",
+          "topic": "rga-bar-line-di",
+          "prompt": "What was the total profit (in ₹ crore) of the company over the six years?",
+          "options": [
+            "560",
+            "580",
+            "600",
+            "620",
+            "540"
+          ],
+          "answer": "B",
+          "explanation": "Profits: 70, 90, 40, 120, 110, 150. Total = 580.",
+          "steps": [
+            "Profits: 70, 90, 40, 120, 110, 150",
+            "Total = 580"
+          ],
+          "shortcut": "Total revenue 3,200 − total expenditure 2,620 = 580.",
+          "difficulty": "easy",
+          "passage": "The bar graph shows the revenue and the expenditure (in ₹ crore) of a company from 2020 to 2025. Profit = Revenue − Expenditure. Study it and answer the questions.",
+          "figure": {
+            "type": "bar",
+            "title": "Revenue and expenditure of a company (₹ crore)",
+            "categories": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  420,
+                  480,
+                  450,
+                  560,
+                  610,
+                  680
+                ]
+              },
+              {
+                "name": "Expenditure",
+                "values": [
+                  350,
+                  390,
+                  410,
+                  440,
+                  500,
+                  530
+                ]
+              }
+            ],
+            "unit": "₹ crore"
+          }
+        },
+        {
+          "id": "rga-m3-q-08",
+          "topic": "rga-bar-line-di",
+          "prompt": "By approximately what percent did the revenue increase from 2022 to 2025?",
+          "options": [
+            "41.67%",
+            "51.11%",
+            "33.82%",
+            "55.56%",
+            "46.25%"
+          ],
+          "answer": "B",
+          "explanation": "Increase = 680 − 450 = 230. 230 ÷ 450 × 100 ≈ 51.11%.",
+          "steps": [
+            "Increase = 680 − 450 = 230",
+            "230 ÷ 450 × 100 ≈ 51.11%"
+          ],
+          "difficulty": "easy",
+          "passage": "The bar graph shows the revenue and the expenditure (in ₹ crore) of a company from 2020 to 2025. Profit = Revenue − Expenditure. Study it and answer the questions.",
+          "figure": {
+            "type": "bar",
+            "title": "Revenue and expenditure of a company (₹ crore)",
+            "categories": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  420,
+                  480,
+                  450,
+                  560,
+                  610,
+                  680
+                ]
+              },
+              {
+                "name": "Expenditure",
+                "values": [
+                  350,
+                  390,
+                  410,
+                  440,
+                  500,
+                  530
+                ]
+              }
+            ],
+            "unit": "₹ crore"
+          }
+        },
+        {
+          "id": "rga-m3-q-09",
+          "topic": "rga-bar-line-di",
+          "prompt": "The profit in 2023 is what percent of the profit in 2025?",
+          "options": [
+            "125%",
+            "72%",
+            "80%",
+            "85%",
+            "75%"
+          ],
+          "answer": "C",
+          "explanation": "Profit 2023 = 560 − 440 = 120. Profit 2025 = 680 − 530 = 150. 120 ÷ 150 × 100 = 80%.",
+          "steps": [
+            "Profit 2023 = 560 − 440 = 120",
+            "Profit 2025 = 680 − 530 = 150",
+            "120 ÷ 150 × 100 = 80%"
+          ],
+          "difficulty": "medium",
+          "passage": "The bar graph shows the revenue and the expenditure (in ₹ crore) of a company from 2020 to 2025. Profit = Revenue − Expenditure. Study it and answer the questions.",
+          "figure": {
+            "type": "bar",
+            "title": "Revenue and expenditure of a company (₹ crore)",
+            "categories": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  420,
+                  480,
+                  450,
+                  560,
+                  610,
+                  680
+                ]
+              },
+              {
+                "name": "Expenditure",
+                "values": [
+                  350,
+                  390,
+                  410,
+                  440,
+                  500,
+                  530
+                ]
+              }
+            ],
+            "unit": "₹ crore"
+          }
+        },
+        {
+          "id": "rga-m3-q-10",
+          "topic": "rga-bar-line-di",
+          "prompt": "What is the ratio of the total expenditure in 2020–2022 to the total revenue in 2023–2025?",
+          "options": [
+            "37 : 23",
+            "23 : 37",
+            "23 : 35",
+            "21 : 37",
+            "5 : 8"
+          ],
+          "answer": "B",
+          "explanation": "Expenditure 2020–22 = 350 + 390 + 410 = 1,150. Revenue 2023–25 = 560 + 610 + 680 = 1,850. 1,150 : 1,850 = 23 : 37 (divide by 50).",
+          "steps": [
+            "Expenditure 2020–22 = 350 + 390 + 410 = 1,150",
+            "Revenue 2023–25 = 560 + 610 + 680 = 1,850",
+            "1,150 : 1,850 = 23 : 37 (divide by 50)"
+          ],
+          "difficulty": "medium",
+          "passage": "The bar graph shows the revenue and the expenditure (in ₹ crore) of a company from 2020 to 2025. Profit = Revenue − Expenditure. Study it and answer the questions.",
+          "figure": {
+            "type": "bar",
+            "title": "Revenue and expenditure of a company (₹ crore)",
+            "categories": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  420,
+                  480,
+                  450,
+                  560,
+                  610,
+                  680
+                ]
+              },
+              {
+                "name": "Expenditure",
+                "values": [
+                  350,
+                  390,
+                  410,
+                  440,
+                  500,
+                  530
+                ]
+              }
+            ],
+            "unit": "₹ crore"
+          }
+        },
+        {
+          "id": "rga-m3-q-11",
+          "topic": "rga-pie-di",
+          "prompt": "How many cars of model D were sold?",
+          "options": [
+            "8,640",
+            "8,460",
+            "9,120",
+            "8,840",
+            "7,680"
+          ],
+          "answer": "A",
+          "explanation": "18% of 48,000. = 8,640.",
+          "steps": [
+            "18% of 48,000",
+            "= 8,640"
+          ],
+          "difficulty": "easy",
+          "passage": "The pie chart shows the percentage share of six car models A, B, C, D, E and F in the total of 48,000 cars sold by a company in 2025.",
+          "figure": {
+            "type": "pie",
+            "title": "Cars sold in 2025 by model (%) — total 48,000",
+            "slices": [
+              {
+                "label": "Model A",
+                "value": 20
+              },
+              {
+                "label": "Model B",
+                "value": 15
+              },
+              {
+                "label": "Model C",
+                "value": 12
+              },
+              {
+                "label": "Model D",
+                "value": 18
+              },
+              {
+                "label": "Model E",
+                "value": 25
+              },
+              {
+                "label": "Model F",
+                "value": 10
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "rga-m3-q-12",
+          "topic": "rga-pie-di",
+          "prompt": "By how many cars did the sales of model E exceed the sales of model C?",
+          "options": [
+            "5,760",
+            "6,720",
+            "6,240",
+            "5,880",
+            "6,480"
+          ],
+          "answer": "C",
+          "explanation": "Difference in share = 25% − 12% = 13%. 13% of 48,000 = 6,240.",
+          "steps": [
+            "Difference in share = 25% − 12% = 13%",
+            "13% of 48,000 = 6,240"
+          ],
+          "difficulty": "easy",
+          "passage": "The pie chart shows the percentage share of six car models A, B, C, D, E and F in the total of 48,000 cars sold by a company in 2025.",
+          "figure": {
+            "type": "pie",
+            "title": "Cars sold in 2025 by model (%) — total 48,000",
+            "slices": [
+              {
+                "label": "Model A",
+                "value": 20
+              },
+              {
+                "label": "Model B",
+                "value": 15
+              },
+              {
+                "label": "Model C",
+                "value": 12
+              },
+              {
+                "label": "Model D",
+                "value": 18
+              },
+              {
+                "label": "Model E",
+                "value": 25
+              },
+              {
+                "label": "Model F",
+                "value": 10
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "rga-m3-q-13",
+          "topic": "rga-pie-di",
+          "prompt": "If each car of model A sells for ₹6.5 lakh, what is the total revenue from model A (in ₹ crore)?",
+          "options": [
+            "₹62.4 crore",
+            "₹624 crore",
+            "₹6,240 crore",
+            "₹676 crore",
+            "₹585 crore"
+          ],
+          "answer": "B",
+          "explanation": "Model A = 20% of 48,000 = 9,600 cars. Revenue = 9,600 × 6.5 lakh = 62,400 lakh. 100 lakh = 1 crore → ₹624 crore.",
+          "steps": [
+            "Model A = 20% of 48,000 = 9,600 cars",
+            "Revenue = 9,600 × 6.5 lakh = 62,400 lakh",
+            "100 lakh = 1 crore → ₹624 crore"
+          ],
+          "difficulty": "medium",
+          "passage": "The pie chart shows the percentage share of six car models A, B, C, D, E and F in the total of 48,000 cars sold by a company in 2025.",
+          "figure": {
+            "type": "pie",
+            "title": "Cars sold in 2025 by model (%) — total 48,000",
+            "slices": [
+              {
+                "label": "Model A",
+                "value": 20
+              },
+              {
+                "label": "Model B",
+                "value": 15
+              },
+              {
+                "label": "Model C",
+                "value": 12
+              },
+              {
+                "label": "Model D",
+                "value": 18
+              },
+              {
+                "label": "Model E",
+                "value": 25
+              },
+              {
+                "label": "Model F",
+                "value": 10
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "rga-m3-q-14",
+          "topic": "rga-pie-di",
+          "prompt": "The combined sales of models B and C are what percent more than the sales of model F?",
+          "options": [
+            "170%",
+            "150%",
+            "270%",
+            "180%",
+            "127%"
+          ],
+          "answer": "A",
+          "explanation": "B + C = 15% + 12% = 27%. F = 10%. Extra = 17% on 10% → 170%.",
+          "steps": [
+            "B + C = 15% + 12% = 27%",
+            "F = 10%",
+            "Extra = 17% on 10% → 170%"
+          ],
+          "difficulty": "medium",
+          "passage": "The pie chart shows the percentage share of six car models A, B, C, D, E and F in the total of 48,000 cars sold by a company in 2025.",
+          "figure": {
+            "type": "pie",
+            "title": "Cars sold in 2025 by model (%) — total 48,000",
+            "slices": [
+              {
+                "label": "Model A",
+                "value": 20
+              },
+              {
+                "label": "Model B",
+                "value": 15
+              },
+              {
+                "label": "Model C",
+                "value": 12
+              },
+              {
+                "label": "Model D",
+                "value": 18
+              },
+              {
+                "label": "Model E",
+                "value": 25
+              },
+              {
+                "label": "Model F",
+                "value": 10
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "rga-m3-q-15",
+          "topic": "rga-pie-di",
+          "prompt": "In 2026 the company's total sales rise by 12.5%, but model E's share falls to 22%. By how many cars do the sales of model E fall compared with 2025?",
+          "options": [
+            "96",
+            "360",
+            "240",
+            "1,440",
+            "120"
+          ],
+          "answer": "E",
+          "explanation": "E in 2025 = 25% of 48,000 = 12,000. Total 2026 = 48,000 × 1.125 = 54,000. E in 2026 = 22% of 54,000 = 11,880. Fall = 12,000 − 11,880 = 120.",
+          "steps": [
+            "E in 2025 = 25% of 48,000 = 12,000",
+            "Total 2026 = 48,000 × 1.125 = 54,000",
+            "E in 2026 = 22% of 54,000 = 11,880",
+            "Fall = 12,000 − 11,880 = 120"
+          ],
+          "difficulty": "hard",
+          "passage": "The pie chart shows the percentage share of six car models A, B, C, D, E and F in the total of 48,000 cars sold by a company in 2025.",
+          "figure": {
+            "type": "pie",
+            "title": "Cars sold in 2025 by model (%) — total 48,000",
+            "slices": [
+              {
+                "label": "Model A",
+                "value": 20
+              },
+              {
+                "label": "Model B",
+                "value": 15
+              },
+              {
+                "label": "Model C",
+                "value": 12
+              },
+              {
+                "label": "Model D",
+                "value": 18
+              },
+              {
+                "label": "Model E",
+                "value": 25
+              },
+              {
+                "label": "Model F",
+                "value": 10
+              }
+            ],
+            "unit": "%"
+          }
+        },
+        {
+          "id": "rga-m3-q-16",
+          "topic": "rga-caselet-di",
+          "prompt": "How many girls are there in the three classes together?",
+          "options": [
+            "600",
+            "520",
+            "560",
+            "540",
+            "580"
+          ],
+          "answer": "C",
+          "explanation": "IX = 500, X = 400, XI = 300. IX girls = 40% of 500 = 200. X: B + G = 400, B − G = 40 → G = 180. XI girls = 3/5 × 300 = 180. Total girls = 200 + 180 + 180 = 560.",
+          "steps": [
+            "IX = 500, X = 400, XI = 300",
+            "IX girls = 40% of 500 = 200",
+            "X: B + G = 400, B − G = 40 → G = 180",
+            "XI girls = 3/5 × 300 = 180",
+            "Total girls = 200 + 180 + 180 = 560"
+          ],
+          "difficulty": "medium",
+          "passage": "A school has 1,200 students in classes IX, X and XI in the ratio 5 : 4 : 3. In class IX, 60% of the students are boys. In class X, the number of girls is 40 less than the number of boys. In class XI, three-fifths of the students are girls."
+        },
+        {
+          "id": "rga-m3-q-17",
+          "topic": "rga-caselet-di",
+          "prompt": "The number of boys in class X is approximately what percent of the number of boys in class IX?",
+          "options": [
+            "81.82%",
+            "70.5%",
+            "66.67%",
+            "76.25%",
+            "73.33%"
+          ],
+          "answer": "E",
+          "explanation": "Boys in X = 400 − 180 = 220. Boys in IX = 60% of 500 = 300. 220 ÷ 300 × 100 ≈ 73.33%.",
+          "steps": [
+            "Boys in X = 400 − 180 = 220",
+            "Boys in IX = 60% of 500 = 300",
+            "220 ÷ 300 × 100 ≈ 73.33%"
+          ],
+          "difficulty": "easy",
+          "passage": "A school has 1,200 students in classes IX, X and XI in the ratio 5 : 4 : 3. In class IX, 60% of the students are boys. In class X, the number of girls is 40 less than the number of boys. In class XI, three-fifths of the students are girls."
+        },
+        {
+          "id": "rga-m3-q-18",
+          "topic": "rga-caselet-di",
+          "prompt": "What is the ratio of girls in class IX to boys in class XI?",
+          "options": [
+            "5 : 3",
+            "4 : 3",
+            "3 : 5",
+            "5 : 2",
+            "10 : 9"
+          ],
+          "answer": "A",
+          "explanation": "Girls in IX = 200. Boys in XI = 300 − 180 = 120. 200 : 120 = 5 : 3.",
+          "steps": [
+            "Girls in IX = 200",
+            "Boys in XI = 300 − 180 = 120",
+            "200 : 120 = 5 : 3"
+          ],
+          "difficulty": "easy",
+          "passage": "A school has 1,200 students in classes IX, X and XI in the ratio 5 : 4 : 3. In class IX, 60% of the students are boys. In class X, the number of girls is 40 less than the number of boys. In class XI, three-fifths of the students are girls."
+        },
+        {
+          "id": "rga-m3-q-19",
+          "topic": "rga-caselet-di",
+          "prompt": "If 20% of the boys of class IX and 25% of the girls of class X join a sports camp, how many students join the camp?",
+          "options": [
+            "115",
+            "110",
+            "100",
+            "105",
+            "95"
+          ],
+          "answer": "D",
+          "explanation": "20% of 300 boys (IX) = 60. 25% of 180 girls (X) = 45. Total = 105.",
+          "steps": [
+            "20% of 300 boys (IX) = 60",
+            "25% of 180 girls (X) = 45",
+            "Total = 105"
+          ],
+          "difficulty": "medium",
+          "passage": "A school has 1,200 students in classes IX, X and XI in the ratio 5 : 4 : 3. In class IX, 60% of the students are boys. In class X, the number of girls is 40 less than the number of boys. In class XI, three-fifths of the students are girls."
+        },
+        {
+          "id": "rga-m3-q-20",
+          "topic": "rga-caselet-di",
+          "prompt": "Approximately what percentage of all the students in the three classes are girls?",
+          "options": [
+            "48.33%",
+            "46.67%",
+            "45%",
+            "53.33%",
+            "43.75%"
+          ],
+          "answer": "B",
+          "explanation": "Girls = 560. 560 ÷ 1,200 × 100 ≈ 46.67%.",
+          "steps": [
+            "Girls = 560",
+            "560 ÷ 1,200 × 100 ≈ 46.67%"
+          ],
+          "difficulty": "easy",
+          "passage": "A school has 1,200 students in classes IX, X and XI in the ratio 5 : 4 : 3. In class IX, 60% of the students are boys. In class X, the number of girls is 40 less than the number of boys. In class XI, three-fifths of the students are girls."
+        },
+        {
+          "id": "rga-m3-q-21",
+          "topic": "rga-number-series",
+          "prompt": "What will come in place of the question mark (?) in the following number series?\n\n4, 9, 25, 64, 169, ?",
+          "options": [
+            "361",
+            "400",
+            "441",
+            "289",
+            "484"
+          ],
+          "answer": "C",
+          "explanation": "4 = 2², 9 = 3², 25 = 5², 64 = 8², 169 = 13². 2, 3, 5, 8, 13: each is the sum of the two before it. Next base = 8 + 13 = 21. 21² = 441.",
+          "steps": [
+            "4 = 2², 9 = 3², 25 = 5², 64 = 8², 169 = 13²",
+            "2, 3, 5, 8, 13: each is the sum of the two before it",
+            "Next base = 8 + 13 = 21",
+            "21² = 441"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m3-q-22",
+          "topic": "rga-number-series",
+          "prompt": "What will come in place of the question mark (?) in the following number series?\n\n120, 60, 180, 90, 270, ?",
+          "options": [
+            "135",
+            "405",
+            "90",
+            "810",
+            "180"
+          ],
+          "answer": "A",
+          "explanation": "120 ÷ 2 = 60. 60 × 3 = 180. 180 ÷ 2 = 90. 90 × 3 = 270. 270 ÷ 2 = 135.",
+          "steps": [
+            "120 ÷ 2 = 60",
+            "60 × 3 = 180",
+            "180 ÷ 2 = 90",
+            "90 × 3 = 270",
+            "270 ÷ 2 = 135"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-q-23",
+          "topic": "rga-number-series",
+          "prompt": "Find the wrong number in the following number series.\n\n2, 5, 11, 23, 47, 96, 191",
+          "options": [
+            "5",
+            "11",
+            "23",
+            "47",
+            "96"
+          ],
+          "answer": "E",
+          "explanation": "Rule: each term = previous term × 2 + 1. The term after 47 should be 95, not 96.",
+          "steps": [
+            "Pattern: each term = previous term × 2 + 1",
+            "Term 2: 5 ✓",
+            "Term 3: 11 ✓",
+            "Term 4: 23 ✓",
+            "Term 5: 47 ✓",
+            "Term 6: 95 ✗ (given 96)",
+            "Term 7: 191 ✓",
+            "So 96 is wrong; it should be 95"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-q-24",
+          "topic": "rga-number-series",
+          "prompt": "Find the wrong number in the following number series.\n\n5,040, 5,040, 2,520, 840, 220, 42, 7",
+          "options": [
+            "5,040",
+            "2,520",
+            "840",
+            "220",
+            "42"
+          ],
+          "answer": "D",
+          "explanation": "Rule: divide by 1, 2, 3, 4, 5, 6 in turn. The term after 840 should be 210, not 220.",
+          "steps": [
+            "Pattern: divide by 1, 2, 3, 4, 5, 6 in turn",
+            "Term 2: 5,040 ✓",
+            "Term 3: 2,520 ✓",
+            "Term 4: 840 ✓",
+            "Term 5: 210 ✗ (given 220)",
+            "Term 6: 42 ✓",
+            "Term 7: 7 ✓",
+            "So 220 is wrong; it should be 210"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-25",
+          "topic": "rga-number-series",
+          "prompt": "What will come in place of the question mark (?) in the following number series?\n\n8, 15, 28, 53, 102, ?",
+          "options": [
+            "197",
+            "204",
+            "201",
+            "199",
+            "203"
+          ],
+          "answer": "D",
+          "explanation": "8 × 2 − 1 = 15. 15 × 2 − 2 = 28. 28 × 2 − 3 = 53. 53 × 2 − 4 = 102. 102 × 2 − 5 = 199.",
+          "steps": [
+            "8 × 2 − 1 = 15",
+            "15 × 2 − 2 = 28",
+            "28 × 2 − 3 = 53",
+            "53 × 2 − 4 = 102",
+            "102 × 2 − 5 = 199"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-26",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. x² − 13x + 42 = 0\nII. y² − 9y + 18 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "B",
+          "explanation": "x = 6, 7 and y = 3, 6; every x is greater than or equal to every y (one pair is equal), so x ≥ y.",
+          "steps": [
+            "x² − 13x + 42 = 0: D = (−13)² − 4 × 1 × 42 = 1 → x = 6 or 7",
+            "y² − 9y + 18 = 0: D = (−9)² − 4 × 1 × 18 = 9 → y = 3 or 6",
+            "Compare every pair: every x is greater than or equal to every y (one pair is equal), so x ≥ y"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-q-27",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. 2x² − 13x + 21 = 0\nII. 2y² − 17y + 36 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "C",
+          "explanation": "x = 3, 7/2 and y = 4, 9/2; every value of x is less than every value of y, so x < y.",
+          "steps": [
+            "2x² − 13x + 21 = 0: D = (−13)² − 4 × 2 × 21 = 1 → x = 3 or 7/2",
+            "2y² − 17y + 36 = 0: D = (−17)² − 4 × 2 × 36 = 1 → y = 4 or 9/2",
+            "Compare every pair: every value of x is less than every value of y, so x < y"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-28",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. x² + 9x + 20 = 0\nII. y² + 13y + 42 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "A",
+          "explanation": "x = −5, −4 and y = −7, −6; every value of x is greater than every value of y, so x > y.",
+          "steps": [
+            "x² + 9x + 20 = 0: D = 9² − 4 × 1 × 20 = 1 → x = −5 or −4",
+            "y² + 13y + 42 = 0: D = 13² − 4 × 1 × 42 = 1 → y = −7 or −6",
+            "Compare every pair: every value of x is greater than every value of y, so x > y"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-29",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. x² − 64 = 0\nII. y² − 16y + 64 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "D",
+          "explanation": "x = −8, 8 and y = 8; every x is less than or equal to every y (one pair is equal), so x ≤ y.",
+          "steps": [
+            "x² = 64 → x = −8 or 8",
+            "y² − 16y + 64 = 0: D = (−16)² − 4 × 1 × 64 = 0 → y = 8",
+            "Compare every pair: every x is less than or equal to every y (one pair is equal), so x ≤ y"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-30",
+          "topic": "rga-quadratic-equations",
+          "prompt": "In the following question, two equations I and II are given. Solve both and choose the correct relationship between x and y.\n\nI. 3x² − 10x + 8 = 0\nII. 2y² − 7y + 6 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "E",
+          "explanation": "x = 4/3, 2 and y = 3/2, 2; some x are bigger and some smaller than y (or all are equal), so the relationship cannot be established.",
+          "steps": [
+            "3x² − 10x + 8 = 0: D = (−10)² − 4 × 3 × 8 = 4 → x = 4/3 or 2",
+            "2y² − 7y + 6 = 0: D = (−7)² − 4 × 2 × 6 = 1 → y = 3/2 or 2",
+            "Compare every pair: some x are bigger and some smaller than y (or all are equal), so the relationship cannot be established"
+          ],
+          "shortcut": "Sign rule for ax² + bx + c = 0 (a > 0): b and c both positive → both roots negative; b negative and c positive → both roots positive; c negative → one positive and one negative root.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m3-q-31",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What will come in place of the question mark (?)\n\n1.5 × 240 + 2.25 × 160 − 15% of 1,200 = ?",
+          "options": [
+            "540",
+            "560",
+            "520",
+            "500",
+            "720"
+          ],
+          "answer": "A",
+          "explanation": "1.5 × 240 = 360. 2.25 × 160 = 360. 15% of 1,200 = 180. 360 + 360 − 180 = 540.",
+          "steps": [
+            "1.5 × 240 = 360",
+            "2.25 × 160 = 360",
+            "15% of 1,200 = 180",
+            "360 + 360 − 180 = 540"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-q-32",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What approximate value will come in place of the question mark (?)\n\n3599.87 ÷ 59.98 × 4.01 + 9.99² ≈ ?",
+          "options": [
+            "300",
+            "380",
+            "420",
+            "340",
+            "260"
+          ],
+          "answer": "D",
+          "explanation": "Round: 3600 ÷ 60 × 4 + 10². 3600 ÷ 60 = 60 → × 4 = 240. 10² = 100. 240 + 100 = 340.",
+          "steps": [
+            "Round: 3600 ÷ 60 × 4 + 10²",
+            "3600 ÷ 60 = 60 → × 4 = 240",
+            "10² = 100",
+            "240 + 100 = 340"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-q-33",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What will come in place of the question mark (?)\n\n40% of ? = 25% of 1,440 + 7² × 2",
+          "options": [
+            "1,125",
+            "1,145",
+            "1,165",
+            "1,245",
+            "1,045"
+          ],
+          "answer": "B",
+          "explanation": "25% of 1,440 = 360. 7² × 2 = 98. 40% of ? = 458. ? = 458 ÷ 0.4 = 1,145.",
+          "steps": [
+            "25% of 1,440 = 360",
+            "7² × 2 = 98",
+            "40% of ? = 458",
+            "? = 458 ÷ 0.4 = 1,145"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-34",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What approximate value will come in place of the question mark (?)\n\n√1763 × 7.97 + 33.03% of 899.9 ≈ ?",
+          "options": [
+            "556",
+            "596",
+            "636",
+            "716",
+            "676"
+          ],
+          "answer": "C",
+          "explanation": "Round: √1764 × 8 + 33⅓% of 900. √1764 = 42 → 42 × 8 = 336. 1/3 of 900 = 300. 336 + 300 = 636.",
+          "steps": [
+            "Round: √1764 × 8 + 33⅓% of 900",
+            "√1764 = 42 → 42 × 8 = 336",
+            "1/3 of 900 = 300",
+            "336 + 300 = 636"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m3-q-35",
+          "topic": "rga-simplification-approximation",
+          "prompt": "What approximate value will come in place of the question mark (?)\n\n(21.97 × 12.04 + 135.96) ÷ 7.98 ≈ ?",
+          "options": [
+            "58",
+            "34",
+            "50",
+            "42",
+            "66"
+          ],
+          "answer": "C",
+          "explanation": "Round: (22 × 12 + 136) ÷ 8. 22 × 12 = 264. 264 + 136 = 400. 400 ÷ 8 = 50.",
+          "steps": [
+            "Round: (22 × 12 + 136) ÷ 8",
+            "22 × 12 = 264",
+            "264 + 136 = 400",
+            "400 ÷ 8 = 50"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-36",
+          "topic": "rga-percentage",
+          "prompt": "Ravi spends 75% of his income. His income rises by 20% and his spending rises by 10%. By what percent do his savings increase?",
+          "options": [
+            "40%",
+            "60%",
+            "50%",
+            "30%",
+            "45%"
+          ],
+          "answer": "C",
+          "explanation": "Let income = 100 → spending 75, savings 25. New income = 120, new spending = 82.5. New savings = 37.5. Increase = 12.5 ÷ 25 × 100 = 50%.",
+          "steps": [
+            "Let income = 100 → spending 75, savings 25",
+            "New income = 120, new spending = 82.5",
+            "New savings = 37.5",
+            "Increase = 12.5 ÷ 25 × 100 = 50%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-37",
+          "topic": "rga-percentage",
+          "prompt": "In an exam, 35% of the students failed in English, 40% failed in Maths and 15% failed in both. If 480 students passed in both subjects, how many students took the exam?",
+          "options": [
+            "1,400",
+            "960",
+            "1,600",
+            "1,200",
+            "1,000"
+          ],
+          "answer": "D",
+          "explanation": "Failed in at least one = 35 + 40 − 15 = 60%. Passed in both = 40%. 40% = 480 → total = 1,200.",
+          "steps": [
+            "Failed in at least one = 35 + 40 − 15 = 60%",
+            "Passed in both = 40%",
+            "40% = 480 → total = 1,200"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-q-38",
+          "topic": "rga-profit-loss",
+          "prompt": "A trader marks his goods 25% above the cost price and allows a discount of 12%. If his profit on an article is ₹600, what is its cost price?",
+          "options": [
+            "₹5,000",
+            "₹6,000",
+            "₹4,800",
+            "₹7,500",
+            "₹5,400"
+          ],
+          "answer": "B",
+          "explanation": "Let CP = 100 → MP = 125. SP = 88% of 125 = 110 → profit 10%. 10% of CP = 600. CP = ₹6,000.",
+          "steps": [
+            "Let CP = 100 → MP = 125",
+            "SP = 88% of 125 = 110 → profit 10%",
+            "10% of CP = 600",
+            "CP = ₹6,000"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-q-39",
+          "topic": "rga-profit-loss",
+          "prompt": "By selling 33 metres of cloth, a shopkeeper gains the selling price of 11 metres. What is his gain percent?",
+          "options": [
+            "50%",
+            "25%",
+            "45%",
+            "33.33%",
+            "66.67%"
+          ],
+          "answer": "A",
+          "explanation": "SP(33) − CP(33) = SP(11). So CP(33) = SP(22). Gain = 11 m on a cost of 22 m. 11 ÷ 22 × 100 = 50%.",
+          "steps": [
+            "SP(33) − CP(33) = SP(11)",
+            "So CP(33) = SP(22)",
+            "Gain = 11 m on a cost of 22 m",
+            "11 ÷ 22 × 100 = 50%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-40",
+          "topic": "rga-interest",
+          "prompt": "What is the compound interest on ₹16,000 for 1½ years at 10% per annum, compounded half-yearly?",
+          "options": [
+            "₹2,522",
+            "₹2,646",
+            "₹2,480",
+            "₹2,320",
+            "₹2,400"
+          ],
+          "answer": "A",
+          "explanation": "Half-yearly: rate = 5% per half-year, 3 half-years. Amount = 16,000 × 1.05³ = 16,000 × 1.157625 = ₹18,522. CI = 18,522 − 16,000 = ₹2,522.",
+          "steps": [
+            "Half-yearly: rate = 5% per half-year, 3 half-years",
+            "Amount = 16,000 × 1.05³ = 16,000 × 1.157625 = ₹18,522",
+            "CI = 18,522 − 16,000 = ₹2,522"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-41",
+          "topic": "rga-interest",
+          "prompt": "₹24,000 is lent in two parts, one at 6% and the other at 9% simple interest per annum. If the total interest for one year is ₹1,800, how much was lent at 9%?",
+          "options": [
+            "₹10,000",
+            "₹12,000",
+            "₹14,000",
+            "₹16,000",
+            "₹8,000"
+          ],
+          "answer": "B",
+          "explanation": "If all were at 6%: interest = ₹1,440. Extra interest = 1,800 − 1,440 = ₹360. Each rupee at 9% earns 3% extra → amount = 360 ÷ 0.03 = ₹12,000.",
+          "steps": [
+            "If all were at 6%: interest = ₹1,440",
+            "Extra interest = 1,800 − 1,440 = ₹360",
+            "Each rupee at 9% earns 3% extra → amount = 360 ÷ 0.03 = ₹12,000"
+          ],
+          "shortcut": "Average rate = 1,800 ÷ 24,000 = 7.5% → alligation 1.5 : 1.5 = 1 : 1, so half (₹12,000) at 9%.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-42",
+          "topic": "rga-time-work",
+          "prompt": "A is twice as efficient as B. Working together they finish a job in 16 days. In how many days can A alone finish it?",
+          "options": [
+            "48 days",
+            "20 days",
+            "32 days",
+            "18 days",
+            "24 days"
+          ],
+          "answer": "E",
+          "explanation": "A = 2 units/day, B = 1 unit/day. Work = 3 × 16 = 48 units. A alone = 48 ÷ 2 = 24 days.",
+          "steps": [
+            "A = 2 units/day, B = 1 unit/day",
+            "Work = 3 × 16 = 48 units",
+            "A alone = 48 ÷ 2 = 24 days"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-q-43",
+          "topic": "rga-time-work",
+          "prompt": "Pipes A and B can fill a tank in 10 hours and 15 hours respectively. Both are opened together, and after 4 hours pipe B is closed. How long does it take in all to fill the tank?",
+          "options": [
+            "7 h 20 min",
+            "8 h",
+            "6 h 40 min",
+            "7 h 40 min",
+            "7 h"
+          ],
+          "answer": "A",
+          "explanation": "Tank = 30 units; A = 3, B = 2 units/hour. In 4 hours together: 20 units. Left = 10 units → A takes 10 ÷ 3 = 3 h 20 min. Total = 4 h + 3 h 20 min = 7 h 20 min.",
+          "steps": [
+            "Tank = 30 units; A = 3, B = 2 units/hour",
+            "In 4 hours together: 20 units",
+            "Left = 10 units → A takes 10 ÷ 3 = 3 h 20 min",
+            "Total = 4 h + 3 h 20 min = 7 h 20 min"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-44",
+          "topic": "rga-time-speed-distance",
+          "prompt": "A man rows 30 km downstream and 18 km upstream, taking 3 hours each way. What is his speed in still water?",
+          "options": [
+            "10 km/h",
+            "8 km/h",
+            "6 km/h",
+            "7 km/h",
+            "2 km/h"
+          ],
+          "answer": "B",
+          "explanation": "Downstream = 30 ÷ 3 = 10 km/h. Upstream = 18 ÷ 3 = 6 km/h. Still water = (10 + 6) ÷ 2 = 8 km/h.",
+          "steps": [
+            "Downstream = 30 ÷ 3 = 10 km/h",
+            "Upstream = 18 ÷ 3 = 6 km/h",
+            "Still water = (10 + 6) ÷ 2 = 8 km/h"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-q-45",
+          "topic": "rga-time-speed-distance",
+          "prompt": "A leaves P for Q at 8:00 a.m. at 40 km/h. B leaves Q for P at 9:00 a.m. at 60 km/h. P and Q are 340 km apart. How far from P do they meet?",
+          "options": [
+            "200 km",
+            "120 km",
+            "180 km",
+            "160 km",
+            "136 km"
+          ],
+          "answer": "D",
+          "explanation": "By 9:00 a.m. A has gone 40 km → gap = 300 km. Closing speed = 40 + 60 = 100 km/h → 3 hours. A travels 4 hours in all: 4 × 40 = 160 km from P.",
+          "steps": [
+            "By 9:00 a.m. A has gone 40 km → gap = 300 km",
+            "Closing speed = 40 + 60 = 100 km/h → 3 hours",
+            "A travels 4 hours in all: 4 × 40 = 160 km from P"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m3-q-46",
+          "topic": "rga-ratio-proportion",
+          "prompt": "The incomes of A and B are in the ratio 4 : 3 and their expenses are in the ratio 3 : 2. If each saves ₹6,000 a month, what is A's monthly income?",
+          "options": [
+            "₹20,000",
+            "₹18,000",
+            "₹36,000",
+            "₹30,000",
+            "₹24,000"
+          ],
+          "answer": "E",
+          "explanation": "Incomes 4x, 3x; expenses 3y, 2y. 4x − 3y = 6,000 and 3x − 2y = 6,000. Multiply: 8x − 6y = 12,000 and 9x − 6y = 18,000 → x = 6,000. A's income = 4 × 6,000 = ₹24,000.",
+          "steps": [
+            "Incomes 4x, 3x; expenses 3y, 2y",
+            "4x − 3y = 6,000 and 3x − 2y = 6,000",
+            "Multiply: 8x − 6y = 12,000 and 9x − 6y = 18,000 → x = 6,000",
+            "A's income = 4 × 6,000 = ₹24,000"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-47",
+          "topic": "rga-mixture-alligation",
+          "prompt": "Two vessels contain milk and water in the ratios 3 : 1 and 5 : 3. Equal quantities from the two vessels are mixed. What is the ratio of milk to water in the new mixture?",
+          "options": [
+            "4 : 1",
+            "8 : 4",
+            "7 : 3",
+            "11 : 5",
+            "13 : 7"
+          ],
+          "answer": "D",
+          "explanation": "Take 8 litres from each. Vessel 1: milk 6, water 2. Vessel 2: milk 5, water 3. Milk : water = 11 : 5.",
+          "steps": [
+            "Take 8 litres from each",
+            "Vessel 1: milk 6, water 2",
+            "Vessel 2: milk 5, water 3",
+            "Milk : water = 11 : 5"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-q-48",
+          "topic": "rga-ages",
+          "prompt": "The average age of a family of 5 members is 24 years. The youngest member is 8 years old. What was the average age of the other members of the family when the youngest was born?",
+          "options": [
+            "18 years",
+            "22 years",
+            "24 years",
+            "16 years",
+            "20 years"
+          ],
+          "answer": "E",
+          "explanation": "Total age now = 5 × 24 = 120. Other four now = 120 − 8 = 112. 8 years ago each was 8 younger: 112 − 32 = 80. Average = 80 ÷ 4 = 20 years.",
+          "steps": [
+            "Total age now = 5 × 24 = 120",
+            "Other four now = 120 − 8 = 112",
+            "8 years ago each was 8 younger: 112 − 32 = 80",
+            "Average = 80 ÷ 4 = 20 years"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-49",
+          "topic": "rga-probability",
+          "prompt": "A committee of 3 is chosen at random from 5 men and 4 women. What is the probability that it has at least 2 women?",
+          "options": [
+            "10/21",
+            "1/2",
+            "5/14",
+            "8/21",
+            "17/42"
+          ],
+          "answer": "E",
+          "explanation": "Total = ⁹C₃ = 84. 2 women + 1 man = ⁴C₂ × ⁵C₁ = 30. 3 women = ⁴C₃ = 4. Probability = 34/84 = 17/42.",
+          "steps": [
+            "Total = ⁹C₃ = 84",
+            "2 women + 1 man = ⁴C₂ × ⁵C₁ = 30",
+            "3 women = ⁴C₃ = 4",
+            "Probability = 34/84 = 17/42"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-q-50",
+          "topic": "rga-data-sufficiency-quant",
+          "prompt": "The question below is followed by two statements I and II. Decide whether the data in the statements are sufficient to answer the question.\n\nWhat is Rohan's monthly salary?\nI. Rohan earns ₹6,000 more than Sunil.\nII. Sunil's salary is four-fifths of Mohan's salary.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "answer": "D",
+          "explanation": "No statement gives any salary as a number. Together, Rohan = 4/5 × Mohan + 6,000, which changes with Mohan's unknown salary, so even both together are not enough.",
+          "steps": [
+            "I: R = S + 6,000 — S unknown ✘",
+            "II: S = 4/5 × M — M unknown ✘",
+            "Together: R = 0.8M + 6,000 — M still unknown (M = 50,000 gives 46,000; M = 60,000 gives 54,000) ✘",
+            "Not sufficient even together"
+          ],
+          "difficulty": "easy"
+        }
+      ]
+    }
+  ]
+}

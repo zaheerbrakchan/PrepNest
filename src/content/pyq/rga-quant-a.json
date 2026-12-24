@@ -1,0 +1,1306 @@
+{
+  "pyqs": {
+    "rga-simplification-approximation": [
+      {
+        "id": "rga-pyq-simplification-approximation-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1) Symbols lost in the recalled text were rebuilt from the reported worked solution.",
+        "prompt": "What approximate value should come in place of x?\n779.23 ÷ 13 + 4.98 + 23 = x% of 60.03",
+        "options": [
+          "121",
+          "147",
+          "169",
+          "177",
+          "187"
+        ],
+        "answer": "B",
+        "explanation": "Rounding gives 60 + 5 + 23 = 88 on the left. x% of 60 = 88 means x = 88 × 100 ÷ 60 ≈ 146.7, which is closest to 147.",
+        "steps": [
+          "Round: 779.23 → 780, 4.98 → 5, 60.03 → 60",
+          "780 ÷ 13 = 60",
+          "Left side = 60 + 5 + 23 = 88",
+          "x% of 60 = 0.6x, so 0.6x = 88",
+          "x = 88 ÷ 0.6 ≈ 146.7 → about 147"
+        ],
+        "shortcut": "x% of 60 = 88 → x = 88 × 5 ÷ 3.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-simplification-approximation-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1) Symbols lost in the recalled text were rebuilt from the reported worked solution.",
+        "prompt": "What approximate value should come in place of x?\n39.98% of 249.99 + √196.04 = x² + 55.93",
+        "options": [
+          "5",
+          "6",
+          "8",
+          "9",
+          "4"
+        ],
+        "answer": "C",
+        "explanation": "40% of 250 is 100 and √196 is 14, so x² + 56 = 114 and x² = 58. The square root of 58 is about 7.6, closest to 8.",
+        "steps": [
+          "Round: 39.98% → 40%, 249.99 → 250, √196.04 → √196 = 14, 55.93 → 56",
+          "40% of 250 = 100",
+          "100 + 14 = 114",
+          "x² = 114 − 56 = 58",
+          "√58 ≈ 7.6 → closest option is 8"
+        ],
+        "shortcut": "7² = 49 and 8² = 64; 58 is nearer 64.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-simplification-approximation-03",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1) Symbols lost in the recalled text were rebuilt from the reported worked solution.",
+        "prompt": "What approximate value should come in place of the question mark (?)\n20.99² − 24.97% of 220.02 − ? = 131.13",
+        "options": [
+          "225",
+          "255",
+          "290",
+          "125",
+          "145"
+        ],
+        "answer": "B",
+        "explanation": "21² = 441 and 25% of 220 = 55. So 441 − 55 − ? = 131, which gives ? = 386 − 131 = 255.",
+        "steps": [
+          "Round: 20.99 → 21, 24.97% → 25%, 220.02 → 220, 131.13 → 131",
+          "21² = 441",
+          "25% of 220 = 55",
+          "441 − 55 = 386",
+          "386 − ? = 131 → ? = 255"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-simplification-approximation-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1) Symbols lost in the recalled text were rebuilt from the reported worked solution.",
+        "prompt": "What approximate value should come in place of the question mark (?)\n24.21² + 12.16 = ? × (49.99% of 55.98)",
+        "options": [
+          "29",
+          "33",
+          "17",
+          "21",
+          "25"
+        ],
+        "answer": "D",
+        "explanation": "24² + 12 = 588 and 50% of 56 = 28. So ? = 588 ÷ 28 = 21.",
+        "steps": [
+          "Round: 24.21 → 24, 12.16 → 12, 49.99% → 50%, 55.98 → 56",
+          "24² = 576, plus 12 = 588",
+          "50% of 56 = 28",
+          "? = 588 ÷ 28 = 21"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-simplification-approximation-05",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October) Symbols lost in the recalled text were rebuilt from the reported worked solution.",
+        "prompt": "What approximate value should come in place of the question mark (?)\n5.03% of 39.89 + 10.09% of 450 = ?",
+        "options": [
+          "59",
+          "39",
+          "44",
+          "47",
+          "54"
+        ],
+        "answer": "D",
+        "explanation": "5% of 40 is 2 and 10% of 450 is 45, so the total is about 47.",
+        "steps": [
+          "Round: 5.03% → 5%, 39.89 → 40, 10.09% → 10%",
+          "5% of 40 = 2",
+          "10% of 450 = 45",
+          "2 + 45 = 47"
+        ],
+        "shortcut": "10% = move the decimal one place left.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-simplification-approximation-06",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October) Symbols lost in the recalled text were rebuilt from the reported worked solution.",
+        "prompt": "What approximate value should come in place of the question mark (?)\n√840.99 + (14/19) × 361.09 = ? × 4.88",
+        "options": [
+          "43",
+          "50",
+          "53",
+          "59",
+          "65"
+        ],
+        "answer": "D",
+        "explanation": "√841 = 29 and 361 ÷ 19 = 19, so (14/19) × 361 = 266. The left side is 295, and 295 ÷ 5 = 59.",
+        "steps": [
+          "Round: 840.99 → 841, 361.09 → 361, 4.88 → 5",
+          "√841 = 29",
+          "361 ÷ 19 = 19, then 19 × 14 = 266",
+          "29 + 266 = 295",
+          "? × 5 = 295 → ? = 59"
+        ],
+        "shortcut": "361 = 19², so 361 ÷ 19 is simply 19.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-simplification-approximation-07",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October) Symbols lost in the recalled text were rebuilt from the reported worked solution.",
+        "prompt": "What approximate value should come in place of the question mark (?)\n12.21³ − 108.02 = 24.90% of 399 + ?",
+        "options": [
+          "1120",
+          "1130",
+          "1240",
+          "1520",
+          "1090"
+        ],
+        "answer": "D",
+        "explanation": "12³ = 1728, so the left side is 1728 − 108 = 1620. 25% of 400 is 100, so ? = 1620 − 100 = 1520.",
+        "steps": [
+          "Round: 12.21 → 12, 108.02 → 108, 24.90% → 25%, 399 → 400",
+          "12³ = 12 × 12 × 12 = 1728",
+          "1728 − 108 = 1620",
+          "25% of 400 = 100",
+          "1620 = 100 + ? → ? = 1520"
+        ],
+        "shortcut": "Learn cubes up to 15³; 12³ = 1728 comes up often.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-simplification-approximation-08",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October) Symbols lost in the recalled text were rebuilt from the reported worked solution.",
+        "prompt": "What approximate value should come in place of the question mark (?)\n(256.03 ÷ 15.99) ÷ (3.98 ÷ 1.99) = ? ÷ 12.01",
+        "options": [
+          "91",
+          "96",
+          "103",
+          "67",
+          "87"
+        ],
+        "answer": "B",
+        "explanation": "256 ÷ 16 = 16 and 4 ÷ 2 = 2, so the left side is 16 ÷ 2 = 8. Then ? = 8 × 12 = 96.",
+        "steps": [
+          "Round: 256.03 → 256, 15.99 → 16, 3.98 → 4, 1.99 → 2, 12.01 → 12",
+          "256 ÷ 16 = 16",
+          "4 ÷ 2 = 2",
+          "16 ÷ 2 = 8",
+          "? ÷ 12 = 8 → ? = 96"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-number-series": [
+      {
+        "id": "rga-pyq-number-series-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October)",
+        "prompt": "Find the wrong number in the series:\n188, 177, 199, 166, 210, 150, 221",
+        "options": [
+          "150",
+          "221",
+          "188",
+          "199",
+          "210"
+        ],
+        "answer": "A",
+        "explanation": "The changes are −11, +22, −33, +44, −55, +66. After 210 the next term should be 210 − 55 = 155, not 150.",
+        "steps": [
+          "188 − 11 = 177",
+          "177 + 22 = 199",
+          "199 − 33 = 166",
+          "166 + 44 = 210",
+          "210 − 55 = 155 (series shows 150 → wrong)",
+          "Check: 155 + 66 = 221 ✓"
+        ],
+        "shortcut": "Alternating signs with multiples of 11.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-number-series-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October)",
+        "prompt": "Find the wrong number in the series:\n304, 300, 316, 332, 364, 428, 556",
+        "options": [
+          "556",
+          "300",
+          "316",
+          "332",
+          "428"
+        ],
+        "answer": "B",
+        "explanation": "The differences are +4, +8, +16, +32, +64, +128 (doubling). So the second term should be 304 + 4 = 308, not 300.",
+        "steps": [
+          "Look from the end: 556 − 428 = 128, 428 − 364 = 64, 364 − 332 = 32, 332 − 316 = 16",
+          "Differences double each time, so before 16 comes 8, and before 8 comes 4",
+          "316 − 8 = 308, and 304 + 4 = 308",
+          "The series shows 300 instead of 308 → 300 is wrong"
+        ],
+        "shortcut": "When the start looks odd, work backwards from the end of the series.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-number-series-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October)",
+        "prompt": "Find the wrong number in the series:\n2194, 2175, 2152, 2123, 2092, 2054, 2014",
+        "options": [
+          "2194",
+          "2123",
+          "2092",
+          "2054",
+          "2014"
+        ],
+        "answer": "D",
+        "explanation": "The terms go down by the prime numbers 19, 23, 29, 31, 37, 41. After 2092 the next term should be 2092 − 37 = 2055, not 2054.",
+        "steps": [
+          "2194 − 19 = 2175",
+          "2175 − 23 = 2152",
+          "2152 − 29 = 2123",
+          "2123 − 31 = 2092",
+          "2092 − 37 = 2055 (series shows 2054 → wrong)",
+          "Check: 2055 − 41 = 2014 ✓"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-number-series-04",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "What should come in place of the question mark (?)\n100, ?, 228, 299, 372, 451",
+        "options": [
+          "163",
+          "164",
+          "171",
+          "173",
+          "161"
+        ],
+        "answer": "E",
+        "explanation": "The differences are consecutive prime numbers: 61, 67, 71, 73, 79. So ? = 100 + 61 = 161.",
+        "steps": [
+          "Known differences: 299 − 228 = 71, 372 − 299 = 73, 451 − 372 = 79",
+          "These are primes; the two primes before 71 are 61 and 67",
+          "100 + 61 = 161",
+          "Check: 161 + 67 = 228 ✓"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-number-series-05",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "What should come in place of the question mark (?)\n80, ?, 117, 168, 271, 478",
+        "options": [
+          "91",
+          "92",
+          "95",
+          "87",
+          "89"
+        ],
+        "answer": "B",
+        "explanation": "The differences follow 'double and add 1': 12, 25, 51, 103, 207. So ? = 80 + 12 = 92.",
+        "steps": [
+          "Known differences: 168 − 117 = 51, 271 − 168 = 103, 478 − 271 = 207",
+          "103 = 51 × 2 + 1 and 207 = 103 × 2 + 1",
+          "Going back: 51 = 25 × 2 + 1, and 25 = 12 × 2 + 1",
+          "So the differences are 12, 25, 51, 103, 207",
+          "? = 80 + 12 = 92 (check: 92 + 25 = 117 ✓)"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "rga-pyq-number-series-06",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "What should come in place of the question mark (?)\n40, 66, 116, 198, 320, ?",
+        "options": [
+          "500",
+          "510",
+          "480",
+          "490",
+          "495"
+        ],
+        "answer": "D",
+        "explanation": "The differences are 26, 50, 82, 122, and they grow by 24, 32, 40, so the next difference is 122 + 48 = 170. ? = 320 + 170 = 490.",
+        "steps": [
+          "First differences: 26, 50, 82, 122",
+          "Second differences: 24, 32, 40 (going up by 8)",
+          "Next second difference = 48",
+          "Next first difference = 122 + 48 = 170",
+          "? = 320 + 170 = 490"
+        ],
+        "shortcut": "If first differences don't repeat, take differences of the differences.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-number-series-07",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October)",
+        "prompt": "What should come in place of the question mark (?)\n24, 49, ?, 219, 388, 677",
+        "options": [
+          "108",
+          "78",
+          "88",
+          "96",
+          "98"
+        ],
+        "answer": "E",
+        "explanation": "The differences are squares of prime numbers: 5², 7², 11², 13², 17². So ? = 49 + 49 = 98.",
+        "steps": [
+          "49 − 24 = 25 = 5²",
+          "Next prime is 7, so add 7² = 49: 49 + 49 = 98",
+          "98 + 11² (121) = 219 ✓",
+          "219 + 13² (169) = 388 ✓, 388 + 17² (289) = 677 ✓"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-number-series-08",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October)",
+        "prompt": "What should come in place of the question mark (?)\n2, 6, 30, 210, ?, 20790",
+        "options": [
+          "1830",
+          "1860",
+          "1890",
+          "1960",
+          "1990"
+        ],
+        "answer": "C",
+        "explanation": "Each term is multiplied by the next odd number: ×3, ×5, ×7, ×9, ×11. So ? = 210 × 9 = 1890.",
+        "steps": [
+          "2 × 3 = 6",
+          "6 × 5 = 30",
+          "30 × 7 = 210",
+          "210 × 9 = 1890",
+          "Check: 1890 × 11 = 20790 ✓"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-quadratic-equations": [
+      {
+        "id": "rga-pyq-quadratic-equations-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "I. x² − 10x + 24 = 0\nII. 5y² − 16y + 12 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "A",
+        "explanation": "x is 4 or 6 and y is 1.2 or 2. Even the smallest x (4) is bigger than the largest y (2), so x > y.",
+        "steps": [
+          "x² − 10x + 24: numbers with product 24 and sum −10 are −4, −6 → x = 4, 6",
+          "5y² − 16y + 12: split −16y as −10y − 6y → 5y(y − 2) − 6(y − 2) = (5y − 6)(y − 2) → y = 1.2, 2",
+          "Smallest x = 4 > largest y = 2 → x > y"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-quadratic-equations-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "I. 6x² − 7x + 2 = 0\nII. 10y² − 11y + 3 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "E",
+        "explanation": "x is 0.5 or 0.67 and y is 0.5 or 0.6. When x = 0.5 and y = 0.6, x is smaller, but when x = 0.67, x is bigger. No single relation holds.",
+        "steps": [
+          "6x² − 7x + 2 = (2x − 1)(3x − 2) → x = 0.5, 0.67",
+          "10y² − 11y + 3 = (2y − 1)(5y − 3) → y = 0.5, 0.6",
+          "x = 0.5 < y = 0.6, but x = 0.67 > y = 0.6",
+          "Relation changes → cannot be established"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-quadratic-equations-03",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "I. 2x² + 19x + 42 = 0\nII. 2y² + 7y + 5 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "C",
+        "explanation": "x is −3.5 or −6 and y is −2.5 or −1. Every x is more negative than every y, so x < y.",
+        "steps": [
+          "2x² + 19x + 42: split 19x as 12x + 7x → (2x + 7)(x + 6) = 0 → x = −3.5, −6",
+          "2y² + 7y + 5: split 7y as 2y + 5y → (2y + 5)(y + 1) = 0 → y = −2.5, −1",
+          "Largest x = −3.5 < smallest y = −2.5 → x < y"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-quadratic-equations-04",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23–24 August)",
+        "prompt": "I. x² − 20x + 99 = 0\nII. y² − 25y + 126 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "E",
+        "explanation": "x is 9 or 11 and y is 7 or 18. x is bigger than 7 but smaller than 18, so no single relation holds.",
+        "steps": [
+          "x² − 20x + 99: product 99, sum −20 → −9, −11 → x = 9, 11",
+          "y² − 25y + 126: product 126, sum −25 → −7, −18 → y = 7, 18",
+          "x = 9 > y = 7, but x = 9 < y = 18",
+          "Relation changes → cannot be established"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-quadratic-equations-05",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "I. 2x² − 7x − 15 = 0\nII. 3y² − 6y − 9 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "E",
+        "explanation": "x is 5 or −1.5 and y is 3 or −1. x = 5 is bigger than both y values, but x = −1.5 is smaller than both, so no relation can be fixed.",
+        "steps": [
+          "2x² − 7x − 15: split −7x as −10x + 3x → (x − 5)(2x + 3) = 0 → x = 5, −1.5",
+          "3y² − 6y − 9: divide by 3 → y² − 2y − 3 = (y − 3)(y + 1) = 0 → y = 3, −1",
+          "x = 5 > y, but x = −1.5 < y",
+          "Cannot be established"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-quadratic-equations-06",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "I. 2x² − 11x + 15 = 0\nII. 2y² − 9y + 10 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "B",
+        "explanation": "x is 2.5 or 3 and y is 2 or 2.5. Every x is bigger than or equal to every y (they meet at 2.5), so x ≥ y.",
+        "steps": [
+          "2x² − 11x + 15: split −11x as −6x − 5x → (x − 3)(2x − 5) = 0 → x = 3, 2.5",
+          "2y² − 9y + 10: split −9y as −4y − 5y → (y − 2)(2y − 5) = 0 → y = 2, 2.5",
+          "Smallest x = 2.5 equals largest y = 2.5; all other pairs have x bigger",
+          "So x ≥ y"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-quadratic-equations-07",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October) Coefficients as reported; the x/y labels were restored in standard form.",
+        "prompt": "I. x² − 15x + 56 = 0\nII. y² − 8y + 15 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "A",
+        "explanation": "x is 7 or 8 and y is 3 or 5. Every x is bigger than every y, so x > y.",
+        "steps": [
+          "x² − 15x + 56: product 56, sum −15 → −7, −8 → x = 7, 8",
+          "y² − 8y + 15: product 15, sum −8 → −3, −5 → y = 3, 5",
+          "Smallest x = 7 > largest y = 5 → x > y"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-quadratic-equations-08",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October) Coefficients as reported; the x/y labels were restored in standard form.",
+        "prompt": "I. x² + 12x + 35 = 0\nII. y² + 7y + 10 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "D",
+        "explanation": "x is −5 or −7 and y is −2 or −5. Every x is smaller than or equal to every y (they meet at −5), so x ≤ y.",
+        "steps": [
+          "x² + 12x + 35: product 35, sum 12 → 5, 7 → x = −5, −7",
+          "y² + 7y + 10: product 10, sum 7 → 2, 5 → y = −2, −5",
+          "Largest x = −5 equals smallest y = −5; all other pairs have x smaller",
+          "So x ≤ y"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-percentage": [
+      {
+        "id": "rga-pyq-percentage-01",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "Raman scored 456 marks in an exam. Seeta scored 54% of the maximum marks, which is 24 marks less than Raman. If the passing mark is 34% of the maximum marks, how many marks more than the passing mark did Raman score?",
+        "options": [
+          "180",
+          "184",
+          "190",
+          "196",
+          "None of these"
+        ],
+        "answer": "B",
+        "explanation": "Seeta got 456 − 24 = 432 marks, which is 54%, so the maximum is 800. Passing marks = 34% of 800 = 272, and Raman is 456 − 272 = 184 marks above it.",
+        "steps": [
+          "Seeta's marks = 456 − 24 = 432",
+          "54% of maximum = 432 → maximum = 432 × 100 ÷ 54 = 800",
+          "Passing marks = 34% of 800 = 272",
+          "Raman − pass = 456 − 272 = 184"
+        ],
+        "shortcut": "1% = 432 ÷ 54 = 8 marks, so 34% = 272.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-percentage-02",
+        "exam": "IBPS RRB PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Prelims 2025 (23 November, shift 1)",
+        "prompt": "Ravi's monthly saving is 50% of his monthly expense. If his monthly expense goes up by 50% and his monthly income goes up by 20%, his monthly saving falls by ₹6,000. Find Ravi's original monthly income.",
+        "options": [
+          "₹44,000",
+          "₹45,000",
+          "₹47,000",
+          "₹48,000",
+          "₹42,000"
+        ],
+        "answer": "B",
+        "explanation": "Let expense = E. Saving = 0.5E, so income = 1.5E. New income 1.8E minus new expense 1.5E leaves 0.3E. The saving falls by 0.2E = 6000, so E = 30,000 and income = ₹45,000.",
+        "steps": [
+          "Let expense = E → saving = 0.5E → income = E + 0.5E = 1.5E",
+          "New income = 1.5E × 1.2 = 1.8E",
+          "New expense = 1.5E",
+          "New saving = 1.8E − 1.5E = 0.3E",
+          "Fall in saving = 0.5E − 0.3E = 0.2E = 6000 → E = 30,000",
+          "Income = 1.5 × 30,000 = ₹45,000"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-percentage-03",
+        "exam": "SBI PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Prelims 2023 (1 November)",
+        "prompt": "The length and breadth of a rectangle are in the ratio 3 : 2. If the length is increased by 25% and the breadth stays the same, the area increases by 24 m². Find the original length of the rectangle (in metres).",
+        "options": [
+          "12",
+          "15",
+          "24",
+          "6",
+          "8"
+        ],
+        "answer": "A",
+        "explanation": "Increasing only the length by 25% increases the area by 25%. So 25% of the area = 24 m², the area = 96 m². With sides 3k and 2k, 6k² = 96, k = 4, and the length = 12 m.",
+        "steps": [
+          "Area grows by the same 25% because breadth is unchanged",
+          "25% of original area = 24 → area = 96 m²",
+          "Length = 3k, breadth = 2k → 6k² = 96 → k² = 16 → k = 4",
+          "Length = 3 × 4 = 12 m"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-percentage-04",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October)",
+        "prompt": "A saves 15% of his income in 2017 and 20% of his income in 2018. If A saves ₹45,000 in 2017, find the amount A saved in 2018.",
+        "options": [
+          "₹36,000",
+          "₹40,000",
+          "₹48,000",
+          "₹60,000",
+          "Cannot be determined"
+        ],
+        "answer": "E",
+        "explanation": "From 2017 we get only the 2017 income (₹3,00,000). Nothing tells us the 2018 income, so the 2018 saving cannot be found.",
+        "steps": [
+          "2017: 15% of income = 45,000 → 2017 income = 3,00,000",
+          "2018 saving = 20% of the 2018 income",
+          "The question gives no link between the 2017 and 2018 incomes",
+          "So the 2018 saving cannot be determined"
+        ],
+        "shortcut": "Before calculating, check that every year's base value is given.",
+        "difficulty": "easy"
+      }
+    ],
+    "rga-ratio-proportion": [
+      {
+        "id": "rga-pyq-ratio-proportion-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "The present ages of P and Q add up to 64 years, and those of R and Q add up to 56 years. The ratio of P's age after 12 years to Q's age 6 years ago is 4 : X. If R will be 32 years old after 12 years, find X.",
+        "options": [
+          "7",
+          "9",
+          "1",
+          "3",
+          "5"
+        ],
+        "answer": "D",
+        "explanation": "R is 20 now, so Q = 36 and P = 28. P after 12 years is 40 and Q six years ago was 30, giving 40 : 30 = 4 : 3. So X = 3.",
+        "steps": [
+          "R now = 32 − 12 = 20",
+          "Q = 56 − 20 = 36",
+          "P = 64 − 36 = 28",
+          "P + 12 = 40, Q − 6 = 30",
+          "40 : 30 = 4 : 3 → X = 3"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-ratio-proportion-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "A jar has milk and water in the ratio 8 : x. When 5 litres of milk and 30 litres of water are added, the ratio of milk to water becomes 1 : 1. Find x.",
+        "options": [
+          "2",
+          "3",
+          "5",
+          "6",
+          "Cannot be determined"
+        ],
+        "answer": "E",
+        "explanation": "With milk = 8k and water = xk, we get 8k + 5 = xk + 30, i.e. k(8 − x) = 25. Every x below 8 gives a valid k (for example x = 3, k = 5 or x = 6, k = 12.5), so x cannot be fixed.",
+        "steps": [
+          "Let milk = 8k litres and water = xk litres",
+          "After adding: 8k + 5 = xk + 30",
+          "So k(8 − x) = 25",
+          "x = 3 gives k = 5; x = 6 gives k = 12.5; x = 5 gives k = 25/3 — all possible",
+          "One equation, two unknowns → cannot be determined"
+        ],
+        "shortcut": "One equation with two unknowns usually means 'cannot be determined'.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-ratio-proportion-03",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October)",
+        "prompt": "In mixture A, milk and water are in the ratio 9 : 5. The milk in mixture B is 20% more than the milk in mixture A, and the water in mixture A is 25% more than the water in mixture B. If the water in both mixtures together is 54 litres, find the total quantity of mixture A.",
+        "options": [
+          "84 litres",
+          "64 litres",
+          "72 litres",
+          "75 litres",
+          "80 litres"
+        ],
+        "answer": "A",
+        "explanation": "Let A have 9l milk and 5l water. Water in B = 5l ÷ 1.25 = 4l. So 5l + 4l = 54, l = 6, and mixture A = 14 × 6 = 84 litres.",
+        "steps": [
+          "Mixture A: milk = 9l, water = 5l",
+          "Water in A is 25% more than water in B → water in B = 5l ÷ 1.25 = 4l",
+          "Total water: 5l + 4l = 9l = 54 → l = 6",
+          "Mixture A = 9l + 5l = 14 × 6 = 84 litres"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-ratio-proportion-04",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "₹50,000 is shared among four family members A, B, C and D. A takes 2/3 of the money, B takes 1/5 of the remaining amount, and the rest is divided between C and D in the ratio 2 : 3. About how much does C get?",
+        "options": [
+          "₹5,000",
+          "₹5,334",
+          "₹6,000",
+          "₹7,000",
+          "None of these"
+        ],
+        "answer": "B",
+        "explanation": "After A takes 2/3, ₹16,666.67 remains. B takes 1/5 of that, leaving ₹13,333.33. C gets 2/5 of this, about ₹5,333 — closest to ₹5,334.",
+        "steps": [
+          "A takes 2/3 → remaining = 50,000 ÷ 3 ≈ 16,666.67",
+          "B takes 1/5 → left = 4/5 × 16,666.67 ≈ 13,333.33",
+          "C : D = 2 : 3 → C = 2/5 × 13,333.33 ≈ 5,333.33",
+          "Closest option: ₹5,334"
+        ],
+        "shortcut": "C = 50,000 × 1/3 × 4/5 × 2/5 = 50,000 × 8/75.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-ratio-proportion-05",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "A mother's present age is four times her son's present age. After 8 years, the ratio of their ages will be 16 : 5. If x is the square of the son's present age, find x + 2.",
+        "options": [
+          "450",
+          "480",
+          "481",
+          "485",
+          "486"
+        ],
+        "answer": "E",
+        "explanation": "Let the son be s. (4s + 8) : (s + 8) = 16 : 5 gives 20s + 40 = 16s + 128, so s = 22. Then x = 484 and x + 2 = 486.",
+        "steps": [
+          "Son = s, mother = 4s",
+          "(4s + 8)/(s + 8) = 16/5",
+          "5(4s + 8) = 16(s + 8) → 20s + 40 = 16s + 128",
+          "4s = 88 → s = 22",
+          "x = 22² = 484 → x + 2 = 486"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-ratio-proportion-06",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October)",
+        "prompt": "A is 12 years older than C, and C is 3 years younger than B. The ratio of A's present age to B's present age is 6 : 5. Find the sum of the ages of B and C ten years from now.",
+        "options": [
+          "105",
+          "107",
+          "111",
+          "117",
+          "103"
+        ],
+        "answer": "B",
+        "explanation": "A = C + 12 = B + 9. Since A : B = 6 : 5, the gap of 9 years is 1 part, so B = 45 and C = 42. In ten years: 55 + 52 = 107.",
+        "steps": [
+          "C = B − 3, so A = C + 12 = B + 9",
+          "A : B = 6 : 5 → difference of 1 part = 9 years",
+          "B = 5 × 9 = 45, C = 42 (A = 54)",
+          "After 10 years: B = 55, C = 52",
+          "Sum = 107"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-ratio-proportion-07",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October)",
+        "prompt": "In a vessel, the water is 25% of the milk. 10 litres of the mixture is taken out and 25 litres of milk is added. Now the milk is 400% more than the water. Find the initial quantity of milk (in litres).",
+        "options": [
+          "112",
+          "114",
+          "116",
+          "102",
+          "108"
+        ],
+        "answer": "E",
+        "explanation": "Milk : water = 4 : 1. Taking out 10 litres removes 8 milk and 2 water. 'Milk 400% more than water' means milk = 5 × water: 4k + 17 = 5(k − 2), so k = 27 and the milk was 108 litres.",
+        "steps": [
+          "Water = 25% of milk → milk : water = 4 : 1 → milk = 4k, water = k",
+          "10 litres removed in 4 : 1 → 8 milk, 2 water",
+          "After adding 25 milk: milk = 4k − 8 + 25 = 4k + 17, water = k − 2",
+          "400% more means 5 times: 4k + 17 = 5(k − 2) = 5k − 10",
+          "k = 27 → initial milk = 4 × 27 = 108 litres"
+        ],
+        "shortcut": "'x% more' means multiply by (100 + x)/100 — 400% more is 5 times.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "rga-pyq-ratio-proportion-08",
+        "exam": "IBPS RRB PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Prelims 2025 (23 November, shift 1)",
+        "prompt": "P : Q = 3 : 4 and R is 6 more than Q. If P + Q + R = 83, find Q. (P, Q and R are positive integers.)",
+        "options": [
+          "34",
+          "40",
+          "21",
+          "24",
+          "28"
+        ],
+        "answer": "E",
+        "explanation": "Take P = 3k and Q = 4k, so R = 4k + 6. Then 11k + 6 = 83, k = 7, and Q = 28.",
+        "steps": [
+          "P = 3k, Q = 4k, R = 4k + 6",
+          "3k + 4k + 4k + 6 = 83",
+          "11k = 77 → k = 7",
+          "Q = 4 × 7 = 28"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-average": [
+      {
+        "id": "rga-pyq-average-01",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October)",
+        "prompt": "The average weight of 24 boys and 6 girls in a class is 40 kg. If all the girls are left out, the average weight of the class falls by 4 kg. Find the average weight of the six girls.",
+        "options": [
+          "58 kg",
+          "51 kg",
+          "52 kg",
+          "55 kg",
+          "56 kg"
+        ],
+        "answer": "E",
+        "explanation": "Total weight = 30 × 40 = 1200 kg. The 24 boys average 36 kg, so they weigh 864 kg. The girls weigh 336 kg, an average of 56 kg.",
+        "steps": [
+          "Total = (24 + 6) × 40 = 1200 kg",
+          "Boys' average = 40 − 4 = 36 kg → boys' total = 24 × 36 = 864 kg",
+          "Girls' total = 1200 − 864 = 336 kg",
+          "Girls' average = 336 ÷ 6 = 56 kg"
+        ],
+        "shortcut": "Boys lost 4 kg each = 96 kg; that 96 kg sits with 6 girls → 40 + 96 ÷ 6 = 56.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-average-02",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "Four consecutive multiples of 4 have an average of 30. Another series has five consecutive even numbers whose lowest number equals the second-lowest of those multiples of 4. Find the highest number of the even-number series.",
+        "options": [
+          "30",
+          "32",
+          "34",
+          "36",
+          "38"
+        ],
+        "answer": "D",
+        "explanation": "The four multiples of 4 averaging 30 are 24, 28, 32, 36. The second-lowest is 28, so the even series is 28, 30, 32, 34, 36. The highest is 36.",
+        "steps": [
+          "Four consecutive multiples of 4: a, a + 4, a + 8, a + 12; average = a + 6 = 30 → a = 24",
+          "Multiples: 24, 28, 32, 36 → second-lowest = 28",
+          "Five consecutive even numbers from 28: 28, 30, 32, 34, 36",
+          "Highest = 36"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-average-03",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "The average of five consecutive even numbers is 60. The second-lowest of five consecutive odd numbers is 4 more than 5/12 of the third-highest of the even numbers. Find the difference between the highest numbers of the two series.",
+        "options": [
+          "29",
+          "31",
+          "33",
+          "37",
+          "27"
+        ],
+        "answer": "A",
+        "explanation": "The even numbers are 56 to 64, so the third-highest is 60. 5/12 of 60 is 25, so the second odd number is 29 and the odd series is 27 to 35. Difference of highest numbers = 64 − 35 = 29.",
+        "steps": [
+          "Even series with average 60: 56, 58, 60, 62, 64",
+          "Third-highest = 60 → 5/12 × 60 = 25",
+          "Second-lowest odd = 25 + 4 = 29 → odd series: 27, 29, 31, 33, 35",
+          "Difference = 64 − 35 = 29"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-average-04",
+        "exam": "SBI PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Prelims 2023 (1 November)",
+        "prompt": "The average of 11 numbers is 71. The average of the first five numbers is 67, and the average of the last four numbers is 91.5. The sixth and seventh numbers are in the ratio 9 : 7. Find the sixth number.",
+        "options": [
+          "36",
+          "45",
+          "54",
+          "27",
+          "35"
+        ],
+        "answer": "B",
+        "explanation": "Total of all 11 = 781. First five = 335, last four = 366. The 6th and 7th add up to 80, and 9/16 of 80 is 45.",
+        "steps": [
+          "Sum of 11 numbers = 11 × 71 = 781",
+          "First five = 5 × 67 = 335; last four = 4 × 91.5 = 366",
+          "6th + 7th = 781 − 335 − 366 = 80",
+          "Ratio 9 : 7 → 6th = 80 × 9/16 = 45"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-average-05",
+        "exam": "IBPS RRB PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Prelims 2025 (23 November, shift 1)",
+        "prompt": "35% of A equals 70% of B. The average of A and B is 10 more than B, and the average of A, B and C is 60. Find the average of A and C.",
+        "options": [
+          "90",
+          "100",
+          "50",
+          "70",
+          "80"
+        ],
+        "answer": "E",
+        "explanation": "35% of A = 70% of B means A = 2B. (2B + B)/2 = B + 10 gives B = 20 and A = 40. C = 180 − 60 = 120, so the average of A and C is 80.",
+        "steps": [
+          "0.35A = 0.70B → A = 2B",
+          "(A + B)/2 = B + 10 → 1.5B = B + 10 → B = 20, A = 40",
+          "A + B + C = 3 × 60 = 180 → C = 120",
+          "Average of A and C = (40 + 120)/2 = 80"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-average-06",
+        "exam": "IBPS RRB PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Prelims 2025 (23 November, shift 1); one value adjusted so the answer is unique (reported '4 less' gives an average of 62, which no four consecutive multiples of 8 can have; changed to '6 less')",
+        "prompt": "Set M has five consecutive multiples of 6, and set N has four consecutive multiples of 8. The average of N is 6 less than the average of M, and the average of the smallest and largest numbers of M is 66. Find the sum of the numbers in N.",
+        "options": [
+          "303",
+          "216",
+          "240",
+          "248",
+          "296"
+        ],
+        "answer": "C",
+        "explanation": "For equally spaced numbers, the average = (smallest + largest)/2, so M's average is 66. N's average is 60, so N is 48, 56, 64, 72 and the sum is 240.",
+        "steps": [
+          "For consecutive multiples, average = (smallest + largest) ÷ 2 → average of M = 66 (M: 54, 60, 66, 72, 78)",
+          "Average of N = 66 − 6 = 60",
+          "Four consecutive multiples of 8 with average 60: 48, 56, 64, 72",
+          "Sum = 4 × 60 = 240"
+        ],
+        "shortcut": "Sum = number of terms × average.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-average-07",
+        "exam": "IBPS RRB PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Prelims 2025 (23 November, shift 1)",
+        "prompt": "Riya scores 180 in English and 160 in Science. Meena scores 190 in English. If Meena's average across both subjects is 10 more than Riya's, find the average of Riya's and Meena's Science marks.",
+        "options": [
+          "140",
+          "145",
+          "150",
+          "165",
+          "180"
+        ],
+        "answer": "D",
+        "explanation": "Riya's average is 170, so Meena's is 180 and her total is 360. Meena's Science = 360 − 190 = 170. Average Science = (160 + 170)/2 = 165.",
+        "steps": [
+          "Riya's average = (180 + 160)/2 = 170",
+          "Meena's average = 180 → total = 360",
+          "Meena's Science = 360 − 190 = 170",
+          "Average Science = (160 + 170)/2 = 165"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-profit-loss": [
+      {
+        "id": "rga-pyq-profit-loss-01",
+        "exam": "IBPS PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2025 (23 August, shift 1)",
+        "prompt": "A shopkeeper sells an article for ₹624 and makes a loss of 22%. If he marks the same article 30% above the cost price and makes a profit of ₹84, find the discount percentage he allows.",
+        "options": [
+          "7.5%",
+          "10%",
+          "15%",
+          "20%",
+          "5%"
+        ],
+        "answer": "C",
+        "explanation": "CP = 624 ÷ 0.78 = ₹800. MP = ₹1,040 and the new SP = ₹884. Discount = ₹156, which is 15% of ₹1,040.",
+        "steps": [
+          "22% loss → SP = 78% of CP → CP = 624 ÷ 0.78 = 800",
+          "MP = 800 × 1.3 = 1040",
+          "SP with ₹84 profit = 800 + 84 = 884",
+          "Discount = 1040 − 884 = 156",
+          "Discount % = 156 ÷ 1040 × 100 = 15%"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-profit-loss-02",
+        "exam": "IBPS PO",
+        "year": 2024,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2024 (19 October)",
+        "prompt": "A trader marks an article 60% above its cost price. When he allows a discount of 4d%, he earns a 28% profit. If he allows a discount of 6d% instead, find his profit or loss percentage.",
+        "options": [
+          "18% profit",
+          "20% profit",
+          "24% profit",
+          "12% profit",
+          "15% profit"
+        ],
+        "answer": "D",
+        "explanation": "With CP = 100, MP = 160 and SP = 128, so the discount is 20% and d = 5. A 6d% = 30% discount gives SP = 112, which is a 12% profit.",
+        "steps": [
+          "Let CP = 100 → MP = 160",
+          "28% profit → SP = 128",
+          "Discount = 32 on 160 = 20% → 4d = 20 → d = 5",
+          "New discount = 6d = 30% → SP = 160 × 0.7 = 112",
+          "Profit = 112 − 100 = 12 → 12% profit"
+        ],
+        "shortcut": "Take CP = 100 so the profit in rupees is the profit percent.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-profit-loss-03",
+        "exam": "IBPS PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2023 (23 September, shift 1)",
+        "prompt": "The cost prices of an apple and an orange are in the ratio 4 : 5. The shopkeeper sells the apple at a 20% profit after a 20% discount, and the orange at a 30% profit after a 35% discount. Find the ratio of the marked price of the apple to that of the orange.",
+        "options": [
+          "7 : 6",
+          "11 : 9",
+          "3 : 5",
+          "4 : 5",
+          "7 : 5"
+        ],
+        "answer": "C",
+        "explanation": "Apple: SP = 4 × 1.2 = 4.8, and MP = 4.8 ÷ 0.8 = 6. Orange: SP = 5 × 1.3 = 6.5, and MP = 6.5 ÷ 0.65 = 10. So MP ratio = 6 : 10 = 3 : 5.",
+        "steps": [
+          "Take CP of apple = 4, orange = 5",
+          "Apple SP = 4 × 1.2 = 4.8 → MP = 4.8 ÷ 0.8 = 6",
+          "Orange SP = 5 × 1.3 = 6.5 → MP = 6.5 ÷ 0.65 = 10",
+          "MP ratio = 6 : 10 = 3 : 5"
+        ],
+        "shortcut": "MP = CP × (1 + profit%) ÷ (1 − discount%).",
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-profit-loss-04",
+        "exam": "IBPS PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS PO Prelims 2022 (15 October); the reported options did not include the correct answer (₹150), so one option was replaced",
+        "prompt": "The cost prices of two articles A and B add up to ₹350. Both are marked 60% above their cost prices. If the marked price of B is ₹80 more than that of A, find the cost price of A (in ₹).",
+        "options": [
+          "165",
+          "135",
+          "145",
+          "150",
+          "155"
+        ],
+        "answer": "D",
+        "explanation": "Both are marked up by the same 60%, so the gap in marked prices is 1.6 times the gap in cost prices. CP gap = 80 ÷ 1.6 = ₹50. With a sum of ₹350, A = (350 − 50) ÷ 2 = ₹150.",
+        "steps": [
+          "MP = 1.6 × CP for both articles",
+          "MP(B) − MP(A) = 1.6 × (CP(B) − CP(A)) = 80 → CP gap = 50",
+          "CP(A) + CP(B) = 350 and CP(B) − CP(A) = 50",
+          "CP(A) = (350 − 50) ÷ 2 = 150"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "rga-pyq-profit-loss-05",
+        "exam": "SBI PO",
+        "year": 2023,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Prelims 2023 (1 November)",
+        "prompt": "The average cost price of two articles P and Q is ₹1,350. P is sold at a 10% profit and Q at a 20% profit, and the total selling price is ₹3,120. If Q were sold at a 40% profit instead, what would its selling price be?",
+        "options": [
+          "₹1,680",
+          "₹1,900",
+          "₹2,000",
+          "₹2,100",
+          "₹2,400"
+        ],
+        "answer": "D",
+        "explanation": "Total CP = ₹2,700. If both gave 10% profit, SP would be ₹2,970; the extra ₹150 is Q's additional 10%, so Q's CP = ₹1,500. At 40% profit, Q sells for ₹2,100.",
+        "steps": [
+          "Total CP = 2 × 1350 = 2700",
+          "1.1P + 1.2Q = 3120 and P + Q = 2700",
+          "1.1 × 2700 = 2970 → 0.1Q = 3120 − 2970 = 150 → Q = 1500",
+          "SP of Q at 40% profit = 1500 × 1.4 = 2100"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-profit-loss-06",
+        "exam": "SBI PO",
+        "year": 2022,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of SBI PO Prelims 2022",
+        "prompt": "The marked price and cost price of a mobile phone are in the ratio 9 : 5. The shopkeeper gives two successive discounts of 20% and 25%. If he had given a single discount of 35% instead, he would have gained ₹180 more. Find the selling price of the phone if it is sold at a 30% profit.",
+        "options": [
+          "₹2,600",
+          "₹2,800",
+          "₹3,600",
+          "₹3,900",
+          "₹2,400"
+        ],
+        "answer": "A",
+        "explanation": "Successive 20% and 25% discounts leave 60% of MP; a single 35% discount leaves 65%. The 5% gap is ₹180, so MP = ₹3,600 and CP = ₹2,000. At 30% profit the SP is ₹2,600.",
+        "steps": [
+          "After 20% then 25%: MP × 0.8 × 0.75 = 0.60 MP",
+          "After single 35%: 0.65 MP",
+          "0.65 MP − 0.60 MP = 0.05 MP = 180 → MP = 3600",
+          "CP = 3600 × 5/9 = 2000",
+          "SP at 30% profit = 2000 × 1.3 = 2600"
+        ],
+        "shortcut": "Successive a% and b% = a + b − ab/100 = 20 + 25 − 5 = 40% total discount.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "rga-pyq-profit-loss-07",
+        "exam": "IBPS RRB PO",
+        "year": 2025,
+        "stage": "Prelims",
+        "memory_based": true,
+        "source_note": "Reported in memory-based analyses of IBPS RRB PO Prelims 2025 (23 November, shift 1)",
+        "prompt": "The cost price and selling price of an article are in the ratio 4 : 5. The marked price is ₹8,000 and it is sold after a 20% discount. Find the profit (in ₹).",
+        "options": [
+          "1420",
+          "1540",
+          "1800",
+          "1280",
+          "1340"
+        ],
+        "answer": "D",
+        "explanation": "SP = 80% of ₹8,000 = ₹6,400. CP = 4/5 × 6,400 = ₹5,120, so the profit is ₹1,280.",
+        "steps": [
+          "SP = 8000 × 0.8 = 6400",
+          "CP : SP = 4 : 5 → CP = 6400 × 4/5 = 5120",
+          "Profit = 6400 − 5120 = 1280"
+        ],
+        "shortcut": "CP : SP = 4 : 5 means profit = 1/5 of SP.",
+        "difficulty": "easy"
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 import { Pool } from "pg";
-import { seedContent, seedMocks, seedPyq } from "@/lib/content";
+import { seedContent, seedExtra, seedMocks, seedPyq } from "@/lib/content";
 import { seedAdmin } from "@/lib/admin-seed";
 
 const globalPool = globalThis as typeof globalThis & { prepnestPool?: Pool; prepnestSchemaReady?: Promise<void> };
@@ -72,6 +72,7 @@ export async function ensureSchema() {
       await seedContent(db);
       await seedMocks(db);
       await seedPyq(db);
+      await seedExtra(db);
     })().catch((e) => {
       globalPool.prepnestSchemaReady = undefined;
       throw e;

@@ -1,0 +1,1383 @@
+{
+  "subject": {
+    "slug": "rga-awareness",
+    "name": "General Awareness",
+    "description": "RBI, monetary policy, banking, economy, Budget, schemes and 2026 current affairs: the 50-question, 30-minute test.",
+    "icon": "landmark",
+    "color": "sky",
+    "position": 34,
+    "track": "rbi"
+  },
+  "topics": [
+    {
+      "slug": "rga-budget-survey",
+      "title": "Union Budget 2026-27 & Economic Survey 2025-26",
+      "tagline": "Deficits, receipts, the 2026-27 numbers, tax changes and the Survey's headline figures.",
+      "position": 15,
+      "estimated_minutes": 35,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "The Union Budget is the government's yearly plan of income and spending. The Constitution calls it the 'Annual Financial Statement' (Article 112). It is prepared by the Budget Division of the Department of Economic Affairs (DEA) in the Ministry of Finance and presented in Parliament by the Finance Minister. No tax can be collected without a law (Article 265), so the tax proposals go through the Finance Bill, and spending from the Consolidated Fund of India (Article 266) needs the Appropriation Bill (Article 114).",
+          "The Union Budget 2026-27 was presented by Finance Minister Nirmala Sitharaman on 1 February 2026. It was her ninth consecutive Budget and the first Union Budget ever presented on a Sunday. It was built around three 'kartavyas' (duties): accelerate and sustain growth; fulfil people's aspirations and build capacity; and 'Sabka Saath, Sabka Vikas' (access to resources and amenities for all).",
+          "Headline numbers of Budget 2026-27 (BE): total expenditure about ₹53.47 lakh crore; receipts other than borrowings about ₹36.5 lakh crore; fiscal deficit 4.3% of GDP (down from 4.4% in 2025-26 RE); revenue deficit 1.5% of GDP; public capital expenditure ₹12.2 lakh crore (up from ₹11.2 lakh crore); Centre's debt 55.6% of GDP, with a new anchor of bringing debt to about 50% (±1%) of GDP by 2030-31. The Budget assumed 10% nominal GDP growth.",
+          "The Economic Survey is the government's annual report card on the economy. It is prepared by the Economic Division of the DEA under the Chief Economic Adviser (CEA) and is tabled a day or two before the Budget. The Economic Survey 2025-26 was tabled by the Finance Minister on 29 January 2026 (CEA: V. Anantha Nageswaran). It projected real GDP growth of 6.8%–7.2% for 2026-27, after about 7.4% in 2025-26 (NSO's first advance estimate), and put India's medium-term potential growth at about 7%."
+        ],
+        "real_life": "Think of a family's yearly plan. Salary is like revenue receipts. Money borrowed from a relative is a capital receipt that must be repaid. Rent, food and school fees are revenue spending; buying a house or a machine is capital spending. If the family spends more than it earns (leaving out new borrowing), the gap is its 'fiscal deficit'. If you remove the interest it pays on old loans, what is left is the 'primary deficit': the gap created by this year's choices alone.",
+        "key_concepts": [
+          {
+            "title": "Receipts: revenue vs capital",
+            "body": "Revenue receipts do not create a liability or reduce assets: tax revenue (income tax, corporation tax, GST, customs, excise) and non-tax revenue (dividends from RBI and PSUs, interest, fees). Capital receipts either create a liability (market borrowings, small savings) or reduce assets (disinvestment, recovery of loans). Disinvestment and loan recoveries are 'non-debt capital receipts'.",
+            "example": "RBI's surplus transfer to the government is non-tax revenue; money raised by selling a PSU stake is a non-debt capital receipt."
+          },
+          {
+            "title": "The deficit formulas",
+            "body": "Revenue deficit (RD) = revenue expenditure − revenue receipts. Effective revenue deficit = RD − grants for creation of capital assets. Fiscal deficit (FD) = total expenditure − (revenue receipts + non-debt capital receipts) = the government's total borrowing need. Primary deficit = FD − interest payments.",
+            "example": "Total expenditure 100, revenue receipts 70, non-debt capital receipts 5 → FD = 25. If interest is 20, primary deficit = 5."
+          },
+          {
+            "title": "Budget 2026-27 fiscal numbers",
+            "body": "Fiscal deficit 4.3% of GDP (2025-26 RE 4.4%); revenue deficit 1.5%; capex ₹12.2 lakh crore; total expenditure about ₹53.47 lakh crore (7.7% above 2025-26 RE); debt 55.6% of GDP; target of debt at 50±1% of GDP by 2030-31. Interest payments take about 26% of total expenditure and about 40% of revenue receipts (PRS analysis).",
+            "example": "From 2026-27 the main fiscal anchor shifts from a yearly fiscal-deficit target towards bringing down the debt-to-GDP ratio."
+          },
+          {
+            "title": "Tax changes in Budget 2026-27",
+            "body": "The Income Tax Act, 2025 replaces the Income Tax Act, 1961 from 1 April 2026. Income tax slabs were left unchanged. Securities Transaction Tax (STT) on futures rose from 0.02% to 0.05% and on options from 0.1% to 0.15%. Minimum Alternate Tax (MAT) was cut from 15% to 14%. Share buybacks are taxed as capital gains. TCS on overseas tour packages and on remittances for education/medical purposes was cut to 2%. Foreign cloud-service companies using Indian data centres get a tax holiday till 2047.",
+            "example": "A trader in futures pays more STT from 2026-27; a salaried person's slabs stay the same."
+          },
+          {
+            "title": "Major announcements of Budget 2026-27",
+            "body": "Electronics Components Manufacturing Scheme outlay raised from ₹22,919 crore to ₹40,000 crore; India Semiconductor Mission 2.0; Biopharma SHAKTI (₹10,000 crore over five years); ₹20,000 crore over five years for carbon capture, utilisation and storage (CCUS); a ₹10,000 crore SME Growth Fund; an Infrastructure Risk Guarantee Fund; City Economic Regions (₹5,000 crore each over five years); seven high-speed rail corridors; a Surat–Dankuni dedicated freight corridor; 20 new national waterways over five years; rare-earth corridors in Odisha, Kerala, Andhra Pradesh and Tamil Nadu; revival of 200 legacy industrial clusters.",
+            "example": "Q: Which scheme's outlay was raised to ₹40,000 crore? → Electronics Components Manufacturing Scheme."
+          },
+          {
+            "title": "Economic Survey 2025-26",
+            "body": "Tabled on 29 January 2026 by Nirmala Sitharaman; prepared under CEA V. Anantha Nageswaran. FY27 real GDP growth projected at 6.8%–7.2%; FY26 growth about 7.4% (first advance estimate); potential growth about 7%. Its tone: steady growth amid global uncertainty, calling for caution but not pessimism.",
+            "example": "Q: Growth range projected by the Economic Survey 2025-26 for 2026-27? → 6.8%–7.2%."
+          },
+          {
+            "title": "16th Finance Commission (2026-31)",
+            "body": "A constitutional body under Article 280. The 16th Finance Commission, chaired by Arvind Panagariya (constituted 31 December 2023), covers 2026-27 to 2030-31. Its report was laid in Parliament with the Budget on 1 February 2026. It kept the states' share in the divisible pool of central taxes at 41% (same as the 15th FC), and the government accepted this.",
+            "example": "Vertical devolution = share of states in central taxes = 41% for 2026-31."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Deficit ladder",
+            "trick": "FD = borrowing need. Remove interest → Primary deficit. Revenue side only → Revenue deficit. RD minus capital-asset grants → Effective RD.",
+            "example": "FD 4.3% with interest about 3% of GDP means the primary deficit is roughly 1.3% of GDP."
+          },
+          {
+            "title": "2026-27 number chain: 4.3 – 1.5 – 12.2 – 55.6 – 50",
+            "trick": "Fiscal deficit 4.3%, revenue deficit 1.5%, capex ₹12.2 lakh crore, debt 55.6% of GDP, debt target 50±1% by 2030-31.",
+            "example": "If an option says capex ₹11.2 lakh crore for 2026-27, it is the 2025-26 RE figure: wrong."
+          },
+          {
+            "title": "Survey range '6.8 to 7.2'",
+            "trick": "The Survey gives a range around 7: 7 − 0.2 = 6.8 and 7 + 0.2 = 7.2. Potential growth is also about 7.",
+            "example": "Options like 6.3–6.8% belong to the previous Survey (2024-25), not 2025-26."
+          },
+          {
+            "title": "Articles to remember: 112-110-114-265-266-280",
+            "trick": "112 Budget (AFS), 110 Money Bill, 114 Appropriation Bill, 265 no tax without law, 266 Consolidated Fund, 280 Finance Commission.",
+            "example": "Q: Which Article deals with the Finance Commission? → 280."
+          },
+          {
+            "title": "STT: 'futures 2 → 5, options 10 → 15'",
+            "trick": "In basis points of value: futures 0.02% → 0.05%; options 0.1% → 0.15%.",
+            "example": "STT on futures in 2026-27 = 0.05%."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Direct number recall",
+            "how_to_spot": "'What is the fiscal deficit target / capex / debt ratio in Budget 2026-27?'",
+            "approach": "Recall the number chain 4.3 – 1.5 – 12.2 – 55.6. Watch for the previous year's figures planted as wrong options (4.4%, ₹11.2 lakh crore)."
+          },
+          {
+            "name": "Formula application",
+            "how_to_spot": "Numbers for expenditure, receipts and interest are given; you are asked for fiscal, revenue or primary deficit.",
+            "approach": "Write the formula first, then put the numbers in. Remember borrowings are never counted as receipts when calculating the fiscal deficit."
+          },
+          {
+            "name": "Who prepares / who presents",
+            "how_to_spot": "Questions on the Economic Survey, Budget division, Finance Commission or CEA.",
+            "approach": "Survey → Economic Division of DEA under the CEA. Budget → Budget Division of DEA, presented by the Finance Minister. Finance Commission → Article 280, appointed by the President."
+          },
+          {
+            "name": "Statement-based tax changes",
+            "how_to_spot": "I, II, III statements about slabs, STT, MAT, the new Income Tax Act.",
+            "approach": "Slabs unchanged; Income Tax Act 2025 from 1 April 2026; MAT 15% → 14%; STT up. Any statement saying slabs were cut is false."
+          }
+        ],
+        "common_mistakes": [
+          "Treating borrowings as receipts when computing the fiscal deficit: the fiscal deficit IS the borrowing.",
+          "Mixing 2025-26 RE (fiscal deficit 4.4%, capex ₹11.2 lakh crore) with 2026-27 BE (4.3%, ₹12.2 lakh crore).",
+          "Saying NITI Aayog prepares the Economic Survey: it is the Economic Division of the DEA under the CEA.",
+          "Thinking the 16th Finance Commission changed the states' share: it kept it at 41%.",
+          "Assuming income tax slabs changed in Budget 2026-27: they did not; the big change was the new Income Tax Act, 2025."
+        ],
+        "speed_tips": [
+          "For deficit sums, write FD = TE − RR − NDCR on the rough sheet first; it removes most traps.",
+          "When two options differ by about 0.1% (4.3 vs 4.4), the smaller one is usually the new BE target and the bigger one the old RE.",
+          "Spend at most 20 seconds on Budget number questions: you either remember the figure or you guess and move on."
+        ],
+        "remember": [
+          "Budget 2026-27: 1 February 2026 (Sunday, first ever), Sitharaman's 9th consecutive Budget; three kartavyas.",
+          "Fiscal deficit 4.3% of GDP (2025-26 RE 4.4%); revenue deficit 1.5%.",
+          "Capex ₹12.2 lakh crore; total expenditure about ₹53.47 lakh crore; nominal GDP growth assumed 10%.",
+          "Debt 55.6% of GDP (BE 2026-27); target 50±1% by 2030-31.",
+          "Income Tax Act, 2025 in force from 1 April 2026; slabs unchanged; MAT 14%; STT futures 0.05%, options 0.15%.",
+          "ECMS outlay ₹40,000 crore; Biopharma SHAKTI ₹10,000 crore; CCUS ₹20,000 crore; SME Growth Fund ₹10,000 crore.",
+          "Economic Survey 2025-26: 29 January 2026; CEA V. Anantha Nageswaran; FY27 growth 6.8–7.2%; FY26 about 7.4%; potential growth about 7%.",
+          "16th Finance Commission: Arvind Panagariya; 2026-31; states' share 41%.",
+          "FD = TE − (RR + NDCR); PD = FD − interest; RD = RE − RR."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A government's total expenditure is ₹50 lakh crore, revenue receipts ₹34 lakh crore, non-debt capital receipts ₹1 lakh crore and interest payments ₹12 lakh crore. Find the fiscal deficit and the primary deficit.",
+          "answer": "Fiscal deficit = ₹15 lakh crore; primary deficit = ₹3 lakh crore.",
+          "options": [
+            "Fiscal deficit ₹16 lakh crore; primary deficit ₹4 lakh crore",
+            "Fiscal deficit ₹15 lakh crore; primary deficit ₹3 lakh crore",
+            "Fiscal deficit ₹15 lakh crore; primary deficit ₹27 lakh crore",
+            "Fiscal deficit ₹12 lakh crore; primary deficit ₹0",
+            "Fiscal deficit ₹3 lakh crore; primary deficit ₹15 lakh crore"
+          ],
+          "correct": "B",
+          "steps": [
+            "Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts).",
+            "= 50 − (34 + 1) = ₹15 lakh crore.",
+            "Primary deficit = fiscal deficit − interest payments = 15 − 12 = ₹3 lakh crore."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "What fiscal deficit target did the Union Budget 2026-27 (presented on 1 February 2026) set for 2026-27?",
+          "answer": "4.3% of GDP, down from the revised estimate of 4.4% for 2025-26.",
+          "options": [
+            "4.3% of GDP",
+            "4.4% of GDP",
+            "4.5% of GDP",
+            "4.8% of GDP",
+            "3.0% of GDP"
+          ],
+          "correct": "A",
+          "steps": [
+            "Budget 2026-27 lowered the fiscal deficit from 4.4% (2025-26 RE) to 4.3% (2026-27 BE).",
+            "4.4% is the trap: it is last year's revised figure."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "The Economic Survey 2025-26, tabled on 29 January 2026, was prepared under the guidance of whom, and what growth did it project for 2026-27?",
+          "answer": "CEA V. Anantha Nageswaran; 6.8%–7.2% real GDP growth for 2026-27.",
+          "options": [
+            "RBI Governor; 6.5%–7.0%",
+            "NITI Aayog CEO; 7.5%–8.0%",
+            "Chief Economic Adviser V. Anantha Nageswaran; 6.3%–6.8%",
+            "Chief Economic Adviser V. Anantha Nageswaran; 6.8%–7.2%",
+            "Chairman, 16th Finance Commission; 7.0%–7.4%"
+          ],
+          "correct": "D",
+          "steps": [
+            "The Survey is prepared by the Economic Division of the Department of Economic Affairs under the CEA.",
+            "The 2025-26 Survey projected 6.8%–7.2% for FY27; 6.3%–6.8% was the previous Survey's range for FY26."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Consider the statements on Budget 2026-27: I. The Income Tax Act, 2025 replaces the 1961 Act from 1 April 2026. II. Income tax slabs under the new regime were cut. III. The 16th Finance Commission's recommendation of a 41% share for states was accepted. Which are correct?",
+          "answer": "Only I and III are correct.",
+          "options": [
+            "Only I and II",
+            "Only II and III",
+            "Only I and III",
+            "All of I, II and III",
+            "Only III"
+          ],
+          "correct": "C",
+          "steps": [
+            "I is true: the Income Tax Act, 2025 takes effect from 1 April 2026.",
+            "II is false: slabs were left unchanged in Budget 2026-27.",
+            "III is true: the 41% vertical devolution was retained and accepted on 1 February 2026."
+          ],
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-budget-survey-01",
+          "prompt": "What is the fiscal deficit target for 2026-27 in the Union Budget presented on 1 February 2026?",
+          "options": [
+            "4.4% of GDP",
+            "4.3% of GDP",
+            "4.5% of GDP",
+            "4.9% of GDP",
+            "3.5% of GDP"
+          ],
+          "answer": "B",
+          "explanation": "Budget 2026-27 (1 February 2026) set the fiscal deficit at 4.3% of GDP, down from the revised estimate of 4.4% for 2025-26.",
+          "steps": [
+            "Budget 2026-27 (1 February 2026) set the fiscal deficit at 4.3% of GDP, down from the revised estimate of 4.4% for 2025-26."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-budget-survey-02",
+          "prompt": "The Economic Survey of India is prepared by:",
+          "options": [
+            "NITI Aayog",
+            "The Reserve Bank of India",
+            "The Comptroller and Auditor General",
+            "The Economic Division of the Department of Economic Affairs, under the Chief Economic Adviser",
+            "The Finance Commission"
+          ],
+          "answer": "D",
+          "explanation": "The Economic Survey is prepared by the Economic Division of the DEA (Ministry of Finance) under the CEA. The Economic Survey 2025-26 was tabled on 29 January 2026 under CEA V. Anantha Nageswaran.",
+          "steps": [
+            "The Economic Survey is prepared by the Economic Division of the DEA (Ministry of Finance) under the CEA. The Economic Survey 2025-26 was tabled on 29 January 2026 under CEA V. Anantha Nageswaran."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-budget-survey-03",
+          "prompt": "Under which Article of the Constitution is the Union Budget presented as the 'Annual Financial Statement'?",
+          "options": [
+            "Article 112",
+            "Article 110",
+            "Article 265",
+            "Article 280",
+            "Article 266"
+          ],
+          "answer": "A",
+          "explanation": "Article 112 requires the President to lay the Annual Financial Statement (the Budget) before Parliament. Article 110 defines a Money Bill, 265 says no tax without law, 266 is the Consolidated Fund and 280 the Finance Commission.",
+          "steps": [
+            "Article 112 requires the President to lay the Annual Financial Statement (the Budget) before Parliament. Article 110 defines a Money Bill, 265 says no tax without law, 266 is the Consolidated Fund and 280 the Finance Commission."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-budget-survey-04",
+          "prompt": "How much public capital expenditure did the Union Budget 2026-27 provide?",
+          "options": [
+            "₹11.2 lakh crore",
+            "₹10.0 lakh crore",
+            "₹13.5 lakh crore",
+            "₹15.0 lakh crore",
+            "₹12.2 lakh crore"
+          ],
+          "answer": "E",
+          "explanation": "Budget 2026-27 (1 February 2026) raised public capex to ₹12.2 lakh crore from ₹11.2 lakh crore in 2025-26 (RE).",
+          "steps": [
+            "Budget 2026-27 (1 February 2026) raised public capex to ₹12.2 lakh crore from ₹11.2 lakh crore in 2025-26 (RE)."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-budget-survey-05",
+          "prompt": "What record did the Union Budget 2026-27 set when it was presented on 1 February 2026?",
+          "options": [
+            "It was the first paperless Union Budget",
+            "It was the first Budget presented by a woman Finance Minister",
+            "It was the first Union Budget presented on a Sunday",
+            "It was the first Budget to merge the Railway Budget",
+            "It was the first Budget presented in February"
+          ],
+          "answer": "C",
+          "explanation": "The Union Budget 2026-27 was the first ever presented on a Sunday (1 February 2026), and Nirmala Sitharaman's ninth consecutive Budget. The first paperless Budget was 2021-22 and the Rail Budget was merged in 2017-18.",
+          "steps": [
+            "The Union Budget 2026-27 was the first ever presented on a Sunday (1 February 2026), and Nirmala Sitharaman's ninth consecutive Budget. The first paperless Budget was 2021-22 and the Rail Budget was merged in 2017-18."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-budget-survey-06",
+          "prompt": "Primary deficit is equal to:",
+          "options": [
+            "Revenue deficit minus interest payments",
+            "Fiscal deficit minus interest payments",
+            "Fiscal deficit minus revenue deficit",
+            "Total expenditure minus revenue receipts",
+            "Revenue expenditure minus capital receipts"
+          ],
+          "answer": "B",
+          "explanation": "Primary deficit = fiscal deficit − interest payments. It shows the borrowing needed for this year's spending, leaving aside interest on past debt.",
+          "steps": [
+            "Primary deficit = fiscal deficit − interest payments. It shows the borrowing needed for this year's spending, leaving aside interest on past debt."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-budget-survey-07",
+          "prompt": "What real GDP growth range did the Economic Survey 2025-26 (tabled on 29 January 2026) project for 2026-27?",
+          "options": [
+            "6.3% to 6.8%",
+            "6.5% to 7.0%",
+            "7.2% to 7.6%",
+            "6.8% to 7.2%",
+            "7.5% to 8.0%"
+          ],
+          "answer": "D",
+          "explanation": "The Economic Survey 2025-26, tabled on 29 January 2026, projected real GDP growth of 6.8%–7.2% for 2026-27 and put potential growth at about 7%. 6.3%–6.8% was the previous Survey's projection for 2025-26.",
+          "steps": [
+            "The Economic Survey 2025-26, tabled on 29 January 2026, projected real GDP growth of 6.8%–7.2% for 2026-27 and put potential growth at about 7%. 6.3%–6.8% was the previous Survey's projection for 2025-26."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-budget-survey-08",
+          "prompt": "In Budget 2026-27, the Securities Transaction Tax (STT) on futures was raised to:",
+          "options": [
+            "0.05%",
+            "0.02%",
+            "0.10%",
+            "0.125%",
+            "0.15%"
+          ],
+          "answer": "A",
+          "explanation": "Budget 2026-27 (1 February 2026) raised STT on futures from 0.02% to 0.05% and on options from 0.1% to 0.15%.",
+          "steps": [
+            "Budget 2026-27 (1 February 2026) raised STT on futures from 0.02% to 0.05% and on options from 0.1% to 0.15%."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-budget-survey-09",
+          "prompt": "Budget 2026-27 adopted a debt-based fiscal anchor. What debt-to-GDP level is the Centre aiming for by 2030-31?",
+          "options": [
+            "About 40% of GDP",
+            "About 55.6% of GDP",
+            "About 50% of GDP (±1%)",
+            "About 60% of GDP",
+            "About 45% of GDP (±2%)"
+          ],
+          "answer": "C",
+          "explanation": "Budget 2026-27 (1 February 2026) estimated the Centre's debt at 55.6% of GDP for 2026-27 and set a target of about 50% (±1%) of GDP by 2030-31. 55.6% is the 2026-27 estimate, not the target.",
+          "steps": [
+            "Budget 2026-27 (1 February 2026) estimated the Centre's debt at 55.6% of GDP for 2026-27 and set a target of about 50% (±1%) of GDP by 2030-31. 55.6% is the 2026-27 estimate, not the target."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-budget-survey-10",
+          "prompt": "Who chaired the 16th Finance Commission, and what share of central taxes did it recommend for states for 2026-31?",
+          "options": [
+            "N. K. Singh; 41%",
+            "Arvind Panagariya; 42%",
+            "Y. V. Reddy; 42%",
+            "Arvind Panagariya; 40%",
+            "Arvind Panagariya; 41%"
+          ],
+          "answer": "E",
+          "explanation": "The 16th Finance Commission, chaired by Arvind Panagariya, kept the states' share at 41% for 2026-27 to 2030-31. Its report was laid in Parliament on 1 February 2026 and the government accepted the 41% share. N. K. Singh chaired the 15th FC and Y. V. Reddy the 14th (which gave 42%).",
+          "steps": [
+            "The 16th Finance Commission, chaired by Arvind Panagariya, kept the states' share at 41% for 2026-27 to 2030-31. Its report was laid in Parliament on 1 February 2026 and the government accepted the 41% share. N. K. Singh chaired the 15th FC and Y. V. Reddy the 14th (which gave 42%)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-budget-survey-11",
+          "prompt": "Consider these statements about Budget 2026-27: I. The Income Tax Act, 2025 replaces the 1961 Act from 1 April 2026. II. Minimum Alternate Tax (MAT) was cut from 15% to 14%. III. Income tax slabs under the new regime were reduced. Which are correct?",
+          "options": [
+            "Only I and II",
+            "Only II and III",
+            "Only I and III",
+            "All of I, II and III",
+            "Only I"
+          ],
+          "answer": "A",
+          "explanation": "Budget 2026-27 (1 February 2026): the Income Tax Act, 2025 takes effect from 1 April 2026 and MAT was cut from 15% to 14%. Income tax slabs were left unchanged, so III is false.",
+          "steps": [
+            "I: true. The Income Tax Act, 2025 replaces the 1961 Act from 1 April 2026.",
+            "II: true. MAT was cut from 15% to 14%.",
+            "III: false. Slabs were unchanged in Budget 2026-27."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-budget-survey-12",
+          "prompt": "What nominal GDP growth rate did the Union Budget 2026-27 assume for its estimates?",
+          "options": [
+            "8%",
+            "10%",
+            "10.1%",
+            "11%",
+            "12.5%"
+          ],
+          "answer": "B",
+          "explanation": "According to PRS's analysis of Budget 2026-27 (presented 1 February 2026), the Budget assumed nominal GDP growth (real growth plus inflation) of 10% for 2026-27.",
+          "steps": [
+            "According to PRS's analysis of Budget 2026-27 (presented 1 February 2026), the Budget assumed nominal GDP growth (real growth plus inflation) of 10% for 2026-27."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-budget-survey-13",
+          "prompt": "According to PRS's analysis of Budget 2026-27, interest payments take up roughly what share of the Centre's revenue receipts?",
+          "options": [
+            "About 15%",
+            "About 26%",
+            "About 55%",
+            "About 40%",
+            "About 65%"
+          ],
+          "answer": "D",
+          "explanation": "PRS's analysis of Budget 2026-27 (1 February 2026) shows interest payments at about 26% of total expenditure and about 40% of revenue receipts. 26% is the share of total expenditure, a trap option.",
+          "steps": [
+            "PRS's analysis of Budget 2026-27 (1 February 2026) shows interest payments at about 26% of total expenditure and about 40% of revenue receipts. 26% is the share of total expenditure, a trap option."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-budget-survey-14",
+          "prompt": "In Budget 2026-27, the outlay of which scheme was raised from ₹22,919 crore to ₹40,000 crore?",
+          "options": [
+            "Biopharma SHAKTI",
+            "SME Growth Fund",
+            "PM Surya Ghar Muft Bijli Yojana",
+            "Carbon capture, utilisation and storage programme",
+            "Electronics Components Manufacturing Scheme"
+          ],
+          "answer": "E",
+          "explanation": "Budget 2026-27 (1 February 2026) raised the Electronics Components Manufacturing Scheme outlay from ₹22,919 crore to ₹40,000 crore. Biopharma SHAKTI got ₹10,000 crore, the SME Growth Fund ₹10,000 crore and CCUS ₹20,000 crore over five years.",
+          "steps": [
+            "Budget 2026-27 (1 February 2026) raised the Electronics Components Manufacturing Scheme outlay from ₹22,919 crore to ₹40,000 crore. Biopharma SHAKTI got ₹10,000 crore, the SME Growth Fund ₹10,000 crore and CCUS ₹20,000 crore over five years."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-budget-survey-15",
+          "prompt": "A government's total expenditure is ₹100, revenue receipts ₹70, non-debt capital receipts ₹5, borrowings ₹25 and interest payments ₹20. What is the primary deficit?",
+          "options": [
+            "₹25",
+            "₹30",
+            "₹5",
+            "₹0",
+            "₹10"
+          ],
+          "answer": "C",
+          "explanation": "Fiscal deficit = 100 − (70 + 5) = ₹25 (equal to borrowings). Primary deficit = 25 − 20 = ₹5.",
+          "steps": [
+            "Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts) = 100 − 75 = ₹25.",
+            "Borrowings are not counted as receipts; they equal the fiscal deficit.",
+            "Primary deficit = fiscal deficit − interest = 25 − 20 = ₹5."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-schemes-2026",
+      "title": "Government Schemes & Missions",
+      "tagline": "Financial inclusion, social security, credit, farm, jobs and housing schemes, with the 2025–26 changes.",
+      "position": 16,
+      "estimated_minutes": 35,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Government schemes are a favourite area in RBI Grade A Phase I because many of them run through banks: opening accounts, giving loans, paying insurance premiums and sending subsidies by Direct Benefit Transfer (DBT). For each scheme learn five things: launch year, ministry or regulator, who benefits, the key number (amount, premium, limit) and any recent change.",
+          "The financial-inclusion trio of 2015 sits on top of Jan Dhan accounts (PMJDY, 28 August 2014): Pradhan Mantri Jeevan Jyoti Bima Yojana (life cover), Pradhan Mantri Suraksha Bima Yojana (accident cover) and Atal Pension Yojana (pension). PMJDY completed 12 years on 28 August 2026 with 59.09 crore accounts and deposits of about ₹3.17 lakh crore (data as of 19 August 2026).",
+          "Credit schemes help small borrowers: Mudra loans (2015) for micro businesses, Stand-Up India (2016) for SC/ST and women entrepreneurs, PM SVANidhi (2020) for street vendors and PM Vishwakarma (2023) for traditional artisans. On 27 August 2025 the Cabinet restructured PM SVANidhi and extended its lending period to 31 March 2030.",
+          "Recent big changes: the Pradhan Mantri Viksit Bharat Rozgar Yojana (employment-linked incentives, ₹99,446 crore, from 1 August 2025); PM Dhan-Dhaanya Krishi Yojana for 100 low-productivity farm districts (approved 16 July 2025); and the VB-G RAM G Act, 2025, which replaced MGNREGA and raised guaranteed rural work from 100 to 125 days (Presidential assent on 21 December 2025). In 2026 the Cabinet approved continuing PM-KISAN from 2026-27 to 2030-31 with ₹3.15 lakh crore (31 July 2026)."
+        ],
+        "real_life": "Imagine a village woman, Meena. She opens a zero-balance Jan Dhan account. For ₹20 a year her account buys accident cover (PMSBY) and for ₹436 a year life cover (PMJJBY). She joins Atal Pension Yojana for a fixed pension after 60. Later she takes a Mudra Shishu loan to start a tailoring unit, and her husband gets ₹2,000 PM-KISAN instalments straight into his account. One bank account connects her to all these schemes.",
+        "key_concepts": [
+          {
+            "title": "Financial inclusion: PMJDY",
+            "body": "Launched 28 August 2014 (Department of Financial Services, Ministry of Finance). Zero-balance account, RuPay debit card with accident cover, overdraft facility. 12 years on 28 August 2026: 59.09 crore accounts, about 32.92 crore held by women, deposits about ₹3.17 lakh crore, 41.29 crore RuPay cards (as of 19 August 2026).",
+            "example": "PMJDY is the base on which DBT, insurance and pension schemes are delivered (the JAM trinity: Jan Dhan–Aadhaar–Mobile)."
+          },
+          {
+            "title": "Social security trio (9 May 2015)",
+            "body": "PMJJBY: life cover ₹2 lakh, premium ₹436 a year, age 18–50. PMSBY: accident death/disability cover ₹2 lakh (₹1 lakh partial disability), premium ₹20 a year, age 18–70. Atal Pension Yojana: guaranteed pension of ₹1,000–₹5,000 a month after 60, joining age 18–40, administered by PFRDA.",
+            "example": "Premium memory: '20 for accident, 436 for life'."
+          },
+          {
+            "title": "Credit schemes",
+            "body": "PMMY/Mudra (8 April 2015): Shishu up to ₹50,000; Kishore ₹50,000–₹5 lakh; Tarun ₹5–10 lakh; Tarun Plus ₹10–20 lakh (from October 2024, for those who repaid Tarun loans). Stand-Up India (5 April 2016): ₹10 lakh–₹1 crore for greenfield units of SC/ST and women entrepreneurs. PM SVANidhi (June 2020): street vendors; restructured on 27 August 2025 with lending till 31 March 2030, first loan raised from ₹10,000 to ₹15,000, outlay ₹7,332 crore, a UPI-linked RuPay credit card for good repayers.",
+            "example": "A street vendor's first PM SVANidhi loan is now up to ₹15,000."
+          },
+          {
+            "title": "Jobs and rural employment",
+            "body": "Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY): Cabinet approved 1 July 2025; runs 1 August 2025–31 July 2027; outlay ₹99,446 crore; aims at over 3.5 crore jobs; run by the Labour Ministry through EPFO. First-time employees earning up to ₹1 lakh a month get one month's EPF wage, up to ₹15,000; employers get incentives too. VB-G RAM G Act, 2025 (Viksit Bharat–Guarantee for Rozgar and Ajeevika Mission (Gramin)): passed 18 December 2025, assent 21 December 2025; replaces MGNREGA, 2005; 125 days of wage work per rural household a year.",
+            "example": "On 19 June 2026 the PM released about ₹2,400 crore of PM-VBRY incentives for about 15 lakh new jobs."
+          },
+          {
+            "title": "Agriculture",
+            "body": "PM-KISAN (February 2019): ₹6,000 a year in three ₹2,000 instalments by DBT. 24th instalment: 30 October 2026 from Banaskantha, Gujarat, over ₹18,690 crore to about 9.34 crore farmers. Continuation 2026-27 to 2030-31 approved with ₹3.15 lakh crore (31 July 2026). PM Dhan-Dhaanya Krishi Yojana: approved 16 July 2025; 100 districts with low productivity, low cropping intensity and low credit; ₹24,000 crore a year for six years; merges 36 schemes of 11 departments. PMFBY (2016) crop insurance: farmer premium 2% kharif, 1.5% rabi, 5% commercial/horticulture.",
+            "example": "PM-KISAN money goes to farmers; PM Dhan-Dhaanya targets backward farm districts."
+          },
+          {
+            "title": "Housing, energy and Budget 2026-27 missions",
+            "body": "PMAY-Urban 2.0 (approved August 2024): 1 crore urban houses. PM Surya Ghar Muft Bijli Yojana (February 2024): rooftop solar for 1 crore households, up to 300 units free a month. New in Budget 2026-27 (1 February 2026): Biopharma SHAKTI (₹10,000 crore over five years), India Semiconductor Mission 2.0, SME Growth Fund (₹10,000 crore), CCUS (₹20,000 crore), Infrastructure Risk Guarantee Fund. On 31 July 2026 the Cabinet approved 'Samudra Manthan', a National Offshore Exploration Scheme with ₹84,084 crore up to 2030-31.",
+            "example": "PM Surya Ghar is a 2024 scheme, not a Budget 2026-27 announcement."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "PMJDY numbers '28-8-14' and '59-3.17'",
+            "trick": "Launched 28.8.2014. At 12 years: 59 crore accounts, ₹3.17 lakh crore deposits.",
+            "example": "Q: PMJDY accounts at 12 years? → about 59.09 crore."
+          },
+          {
+            "title": "Insurance premium '20 and 436'",
+            "trick": "Accident (PMSBY) is cheap: ₹20. Life (PMJJBY) costs more: ₹436. Both give ₹2 lakh.",
+            "example": "Q: PMSBY premium? → ₹20 a year."
+          },
+          {
+            "title": "Mudra ladder '50k – 5L – 10L – 20L'",
+            "trick": "Shishu up to ₹50,000; Kishore up to ₹5 lakh; Tarun up to ₹10 lakh; Tarun Plus up to ₹20 lakh.",
+            "example": "A ₹7 lakh Mudra loan falls under Tarun."
+          },
+          {
+            "title": "100 and 125",
+            "trick": "MGNREGA guaranteed 100 days; VB-G RAM G guarantees 125. PM Dhan-Dhaanya covers 100 districts.",
+            "example": "Q: Days of work under VB-G RAM G Act? → 125."
+          },
+          {
+            "title": "PM-VBRY '99,446 – 3.5 crore – 15,000'",
+            "trick": "Outlay ₹99,446 crore, target over 3.5 crore jobs, first-job incentive up to ₹15,000.",
+            "example": "Q: PM-VBRY is implemented through? → EPFO."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Scheme–feature match",
+            "how_to_spot": "A scheme name with a premium, limit, age band or days of work in the options.",
+            "approach": "Use the number tricks: 20/436 for insurance, 18–40 for APY, Mudra ladder, 125 days for VB-G RAM G."
+          },
+          {
+            "name": "Launch date / ministry / regulator",
+            "how_to_spot": "'Launched in', 'administered by', 'implemented through'.",
+            "approach": "PMJDY 2014 (DFS); APY → PFRDA; PM-VBRY → Labour Ministry via EPFO; PM-KISAN → Agriculture Ministry."
+          },
+          {
+            "name": "Latest update",
+            "how_to_spot": "Mentions 'recently', an instalment number, an anniversary or a Cabinet approval.",
+            "approach": "Learn the latest data point: PMJDY 12 years (59.09 crore); PM-KISAN 24th instalment (30 October 2026, Banaskantha); PM-KISAN continuation ₹3.15 lakh crore."
+          },
+          {
+            "name": "Odd one out",
+            "how_to_spot": "'Which of these was NOT announced in Budget 2026-27?'",
+            "approach": "Separate old schemes (PM Surya Ghar 2024, PMAY-U 2.0 2024) from Budget 2026-27 ones (Biopharma SHAKTI, ISM 2.0, SME Growth Fund)."
+          }
+        ],
+        "common_mistakes": [
+          "Swapping the PMSBY (₹20) and PMJJBY (₹436) premiums.",
+          "Saying APY is run by IRDAI or EPFO: it is administered by PFRDA.",
+          "Still saying the rural job guarantee is 100 days: the VB-G RAM G Act, 2025 raised it to 125 days.",
+          "Saying PM-VBRY started on 15 August 2025: it came into effect on 1 August 2025 (announced in the Independence Day speech).",
+          "Calling PM Dhan-Dhaanya a cash-transfer scheme: it is a district convergence programme for 100 low-productivity districts."
+        ],
+        "speed_tips": [
+          "Make a 3-column grid on your rough sheet: scheme – year – key number. Most scheme questions can be answered from it.",
+          "In 'latest update' questions, the biggest or newest number is usually right: count the instalments and anniversaries.",
+          "If two options differ only in the regulator, recall the money type: pension → PFRDA, insurance → IRDAI, provident fund → EPFO."
+        ],
+        "remember": [
+          "PMJDY: 28 August 2014; 12 years (Aug 2026) → 59.09 crore accounts, about ₹3.17 lakh crore deposits.",
+          "PMJJBY ₹436 (life ₹2 lakh, 18–50); PMSBY ₹20 (accident ₹2 lakh, 18–70); APY 18–40, ₹1,000–5,000 pension, PFRDA.",
+          "Mudra: Shishu ₹50k, Kishore ₹5 lakh, Tarun ₹10 lakh, Tarun Plus ₹20 lakh.",
+          "Stand-Up India: ₹10 lakh–₹1 crore, SC/ST and women, 2016.",
+          "PM SVANidhi restructured 27 August 2025: lending till 31 March 2030, first loan ₹15,000, outlay ₹7,332 crore.",
+          "PM-VBRY: ₹99,446 crore, 1 August 2025–31 July 2027, over 3.5 crore jobs, EPFO.",
+          "VB-G RAM G Act, 2025: replaces MGNREGA, 125 days, assent 21 December 2025.",
+          "PM Dhan-Dhaanya Krishi Yojana: 100 districts, ₹24,000 crore a year, 6 years, approved 16 July 2025.",
+          "PM-KISAN: ₹6,000 a year; 24th instalment 30 October 2026 (Banaskantha); continuation to 2030-31 with ₹3.15 lakh crore."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "What are the annual premiums of PMSBY and PMJJBY respectively?",
+          "answer": "PMSBY ₹20 a year; PMJJBY ₹436 a year.",
+          "options": [
+            "₹20 and ₹436",
+            "₹436 and ₹20",
+            "₹12 and ₹330",
+            "₹20 and ₹330",
+            "₹50 and ₹436"
+          ],
+          "correct": "A",
+          "steps": [
+            "PMSBY gives ₹2 lakh accident cover for ₹20 a year.",
+            "PMJJBY gives ₹2 lakh life cover for ₹436 a year (revised from ₹330 in 2022).",
+            "Old figures ₹12 and ₹330 are traps."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "The Pradhan Mantri Viksit Bharat Rozgar Yojana has an outlay of ₹99,446 crore. Through which body is it implemented, and from when is it effective?",
+          "answer": "It is run by the Labour Ministry through EPFO and came into effect on 1 August 2025.",
+          "options": [
+            "ESIC, from 15 August 2025",
+            "NABARD, from 1 April 2025",
+            "EPFO, from 1 August 2025",
+            "EPFO, from 15 August 2025",
+            "SIDBI, from 1 July 2025"
+          ],
+          "correct": "C",
+          "steps": [
+            "The Cabinet approved the scheme on 1 July 2025.",
+            "It runs from 1 August 2025 to 31 July 2027 through EPFO.",
+            "15 August 2025 was when the PM announced it in his Independence Day speech, not the start date."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Under the VB-G RAM G Act, 2025, how many days of wage employment are guaranteed to a rural household each year, and which law did it replace?",
+          "answer": "125 days; it replaced the Mahatma Gandhi National Rural Employment Guarantee Act, 2005.",
+          "options": [
+            "100 days; MGNREGA, 2005",
+            "150 days; National Food Security Act, 2013",
+            "125 days; National Rural Livelihood Mission",
+            "125 days; MGNREGA, 2005",
+            "120 days; MGNREGA, 2005"
+          ],
+          "correct": "D",
+          "steps": [
+            "Parliament passed the Bill on 18 December 2025; the President gave assent on 21 December 2025.",
+            "It raises the guarantee from 100 days (MGNREGA) to 125 days."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Consider the statements: I. PMJDY completed 12 years on 28 August 2026 with over 59 crore accounts. II. The 24th PM-KISAN instalment was released on 30 October 2026 from Banaskantha, Gujarat. III. PM Dhan-Dhaanya Krishi Yojana covers 200 districts. Which are correct?",
+          "answer": "Only I and II are correct.",
+          "options": [
+            "Only II and III",
+            "Only I and III",
+            "All of I, II and III",
+            "Only II",
+            "Only I and II"
+          ],
+          "correct": "E",
+          "steps": [
+            "I: true. 59.09 crore accounts as of 19 August 2026.",
+            "II: true. Over ₹18,690 crore went to about 9.34 crore farmers.",
+            "III: false. PM Dhan-Dhaanya covers 100 districts."
+          ],
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-schemes-2026-01",
+          "prompt": "Pradhan Mantri Jan Dhan Yojana (PMJDY) was launched on:",
+          "options": [
+            "15 August 2014",
+            "9 May 2015",
+            "28 August 2014",
+            "1 July 2015",
+            "2 October 2014"
+          ],
+          "answer": "C",
+          "explanation": "PMJDY was launched on 28 August 2014. It completed 12 years on 28 August 2026. 9 May 2015 is when PMJJBY, PMSBY and APY were launched.",
+          "steps": [
+            "PMJDY was launched on 28 August 2014. It completed 12 years on 28 August 2026. 9 May 2015 is when PMJJBY, PMSBY and APY were launched."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-schemes-2026-02",
+          "prompt": "Atal Pension Yojana is administered by:",
+          "options": [
+            "Pension Fund Regulatory and Development Authority (PFRDA)",
+            "Employees' Provident Fund Organisation (EPFO)",
+            "Insurance Regulatory and Development Authority of India (IRDAI)",
+            "Life Insurance Corporation of India",
+            "NABARD"
+          ],
+          "answer": "A",
+          "explanation": "APY (launched 9 May 2015) is administered by PFRDA. It gives a guaranteed pension of ₹1,000–₹5,000 a month after 60; joining age is 18–40.",
+          "steps": [
+            "APY (launched 9 May 2015) is administered by PFRDA. It gives a guaranteed pension of ₹1,000–₹5,000 a month after 60; joining age is 18–40."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-schemes-2026-03",
+          "prompt": "What is the annual premium of Pradhan Mantri Suraksha Bima Yojana (PMSBY)?",
+          "options": [
+            "₹12",
+            "₹330",
+            "₹436",
+            "₹20",
+            "₹100"
+          ],
+          "answer": "D",
+          "explanation": "PMSBY gives ₹2 lakh accident death/full disability cover for ₹20 a year (revised from ₹12 in 2022). ₹436 is the PMJJBY premium.",
+          "steps": [
+            "PMSBY gives ₹2 lakh accident death/full disability cover for ₹20 a year (revised from ₹12 in 2022). ₹436 is the PMJJBY premium."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-schemes-2026-04",
+          "prompt": "How much income support does a farmer family get each year under PM-KISAN?",
+          "options": [
+            "₹6,000 in two instalments",
+            "₹6,000 in three instalments",
+            "₹10,000 in four instalments",
+            "₹4,000 in two instalments",
+            "₹12,000 in three instalments"
+          ],
+          "answer": "B",
+          "explanation": "PM-KISAN (launched February 2019) gives ₹6,000 a year in three instalments of ₹2,000 each through DBT.",
+          "steps": [
+            "PM-KISAN (launched February 2019) gives ₹6,000 a year in three instalments of ₹2,000 each through DBT."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-schemes-2026-05",
+          "prompt": "The VB-G RAM G Act, 2025, which replaced MGNREGA, guarantees how many days of wage employment to a rural household in a financial year?",
+          "options": [
+            "100 days",
+            "120 days",
+            "150 days",
+            "200 days",
+            "125 days"
+          ],
+          "answer": "E",
+          "explanation": "The VB-G RAM G Act, 2025 (President's assent on 21 December 2025) replaced MGNREGA, 2005 and guarantees not less than 125 days of wage work a year, up from 100.",
+          "steps": [
+            "The VB-G RAM G Act, 2025 (President's assent on 21 December 2025) replaced MGNREGA, 2005 and guarantees not less than 125 days of wage work a year, up from 100."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-schemes-2026-06",
+          "prompt": "When PMJDY completed 12 years on 28 August 2026, how many accounts had been opened under it?",
+          "options": [
+            "About 53.1 crore",
+            "About 50 crore",
+            "About 59.09 crore",
+            "About 65 crore",
+            "About 41.29 crore"
+          ],
+          "answer": "C",
+          "explanation": "As of 19 August 2026, PMJDY had 59.09 crore accounts and deposits of about ₹3.17 lakh crore (Finance Ministry data released on 27 August 2026). 41.29 crore is the number of RuPay cards issued.",
+          "steps": [
+            "As of 19 August 2026, PMJDY had 59.09 crore accounts and deposits of about ₹3.17 lakh crore (Finance Ministry data released on 27 August 2026). 41.29 crore is the number of RuPay cards issued."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-schemes-2026-07",
+          "prompt": "What is the outlay of the Pradhan Mantri Viksit Bharat Rozgar Yojana, approved by the Cabinet on 1 July 2025?",
+          "options": [
+            "₹99,446 crore",
+            "₹1.07 lakh crore",
+            "₹2 lakh crore",
+            "₹59,446 crore",
+            "₹24,000 crore"
+          ],
+          "answer": "A",
+          "explanation": "The Cabinet approved PM-VBRY (the Employment Linked Incentive scheme) on 1 July 2025 with an outlay of ₹99,446 crore. It runs from 1 August 2025 to 31 July 2027 and aims at over 3.5 crore jobs.",
+          "steps": [
+            "The Cabinet approved PM-VBRY (the Employment Linked Incentive scheme) on 1 July 2025 with an outlay of ₹99,446 crore. It runs from 1 August 2025 to 31 July 2027 and aims at over 3.5 crore jobs."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-schemes-2026-08",
+          "prompt": "PM Dhan-Dhaanya Krishi Yojana, approved by the Cabinet on 16 July 2025, covers how many districts and with what annual outlay?",
+          "options": [
+            "112 districts; ₹24,000 crore a year",
+            "100 districts; ₹24,000 crore a year",
+            "100 districts; ₹10,000 crore a year",
+            "200 districts; ₹12,000 crore a year",
+            "150 districts; ₹24,000 crore a year"
+          ],
+          "answer": "B",
+          "explanation": "PM Dhan-Dhaanya Krishi Yojana (approved 16 July 2025) covers 100 districts with low productivity, low cropping intensity and low credit, with ₹24,000 crore a year for six years. It merges 36 schemes of 11 departments. 112 is the number of Aspirational Districts, a trap.",
+          "steps": [
+            "PM Dhan-Dhaanya Krishi Yojana (approved 16 July 2025) covers 100 districts with low productivity, low cropping intensity and low credit, with ₹24,000 crore a year for six years. It merges 36 schemes of 11 departments. 112 is the number of Aspirational Districts, a trap."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-schemes-2026-09",
+          "prompt": "Under PMMY (Mudra), what is the loan range of the 'Tarun Plus' category?",
+          "options": [
+            "₹5 lakh to ₹10 lakh",
+            "₹50,000 to ₹5 lakh",
+            "₹20 lakh to ₹50 lakh",
+            "₹10 lakh to ₹20 lakh",
+            "Up to ₹50,000"
+          ],
+          "answer": "D",
+          "explanation": "Mudra categories: Shishu up to ₹50,000; Kishore ₹50,000–₹5 lakh; Tarun ₹5–10 lakh; Tarun Plus ₹10–20 lakh (from October 2024, for borrowers who have repaid Tarun loans).",
+          "steps": [
+            "Mudra categories: Shishu up to ₹50,000; Kishore ₹50,000–₹5 lakh; Tarun ₹5–10 lakh; Tarun Plus ₹10–20 lakh (from October 2024, for borrowers who have repaid Tarun loans)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-schemes-2026-10",
+          "prompt": "On 27 August 2025, the Cabinet restructured PM SVANidhi. Until when was its lending period extended?",
+          "options": [
+            "31 December 2025",
+            "31 March 2027",
+            "31 December 2028",
+            "31 March 2031",
+            "31 March 2030"
+          ],
+          "answer": "E",
+          "explanation": "On 27 August 2025 the Cabinet extended PM SVANidhi's lending period to 31 March 2030, with an outlay of ₹7,332 crore, a larger first loan (₹15,000) and a UPI-linked RuPay credit card for good repayers.",
+          "steps": [
+            "On 27 August 2025 the Cabinet extended PM SVANidhi's lending period to 31 March 2030, with an outlay of ₹7,332 crore, a larger first loan (₹15,000) and a UPI-linked RuPay credit card for good repayers."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-schemes-2026-11",
+          "prompt": "Consider the statements about PM-KISAN: I. The 24th instalment was released on 30 October 2026 from Banaskantha, Gujarat. II. On 31 July 2026 the Cabinet approved its continuation from 2026-27 to 2030-31 with ₹3.15 lakh crore. III. The benefit was raised to ₹9,000 a year from 2026-27. Which are correct?",
+          "options": [
+            "Only I and II",
+            "Only I and III",
+            "Only II and III",
+            "All of I, II and III",
+            "Only II"
+          ],
+          "answer": "A",
+          "explanation": "The 24th instalment (over ₹18,690 crore to about 9.34 crore farmers) was released on 30 October 2026 from Banaskantha. The Cabinet approved continuing the scheme to 2030-31 with ₹3.15 lakh crore on 31 July 2026. The benefit is still ₹6,000 a year, so III is false.",
+          "steps": [
+            "I: true. 30 October 2026, Bhildi, Banaskantha district, Gujarat.",
+            "II: true. ₹3.15 lakh crore for 2026-27 to 2030-31, approved 31 July 2026.",
+            "III: false. The benefit remains ₹6,000 a year."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-schemes-2026-12",
+          "prompt": "Stand-Up India gives bank loans of what size, and to whom?",
+          "options": [
+            "Up to ₹10 lakh to all first-time micro entrepreneurs",
+            "₹1 crore to ₹5 crore to start-ups recognised by DPIIT",
+            "₹10 lakh to ₹1 crore to SC/ST and women entrepreneurs for greenfield units",
+            "₹10 lakh to ₹1 crore to minority-owned MSMEs only",
+            "Up to ₹50,000 to street vendors"
+          ],
+          "answer": "C",
+          "explanation": "Stand-Up India (launched 5 April 2016) helps at least one SC/ST and one woman borrower per bank branch with loans of ₹10 lakh–₹1 crore for greenfield enterprises.",
+          "steps": [
+            "Stand-Up India (launched 5 April 2016) helps at least one SC/ST and one woman borrower per bank branch with loans of ₹10 lakh–₹1 crore for greenfield enterprises."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-schemes-2026-13",
+          "prompt": "Which pair about Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) is correct?",
+          "options": [
+            "Accident cover ₹2 lakh; age 18–70; premium ₹20 a year",
+            "Life cover ₹2 lakh; age 18–50; premium ₹436 a year",
+            "Life cover ₹1 lakh; age 18–60; premium ₹330 a year",
+            "Life cover ₹5 lakh; age 18–50; premium ₹436 a year",
+            "Life cover ₹2 lakh; age 18–40; premium ₹342 a year"
+          ],
+          "answer": "B",
+          "explanation": "PMJJBY (launched 9 May 2015) gives ₹2 lakh life cover for any cause of death, for people aged 18–50, at ₹436 a year (raised from ₹330 in 2022). The accident cover at ₹20 for 18–70 is PMSBY.",
+          "steps": [
+            "PMJJBY (launched 9 May 2015) gives ₹2 lakh life cover for any cause of death, for people aged 18–50, at ₹436 a year (raised from ₹330 in 2022). The accident cover at ₹20 for 18–70 is PMSBY."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-schemes-2026-14",
+          "prompt": "Under PM-VBRY, what incentive does a first-time employee get?",
+          "options": [
+            "₹3,000 a month for two years, if earning up to ₹15,000 a month",
+            "Six months' wage, up to ₹50,000, if earning up to ₹50,000 a month",
+            "₹15,000 a month for one year, regardless of salary",
+            "One month's EPF wage, up to ₹15,000, if earning up to ₹1 lakh a month",
+            "One month's EPF wage, up to ₹25,000, if earning up to ₹2 lakh a month"
+          ],
+          "answer": "D",
+          "explanation": "Under PM-VBRY (effective 1 August 2025, implemented through EPFO), first-time employees earning up to ₹1 lakh a month get one month's EPF wage, capped at ₹15,000. Employers get incentives for creating extra jobs, and manufacturing employers get them for two more years.",
+          "steps": [
+            "Under PM-VBRY (effective 1 August 2025, implemented through EPFO), first-time employees earning up to ₹1 lakh a month get one month's EPF wage, capped at ₹15,000. Employers get incentives for creating extra jobs, and manufacturing employers get them for two more years."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-schemes-2026-15",
+          "prompt": "Which of the following was NOT a new announcement of the Union Budget 2026-27 (1 February 2026)?",
+          "options": [
+            "Biopharma SHAKTI",
+            "India Semiconductor Mission 2.0",
+            "SME Growth Fund of ₹10,000 crore",
+            "Infrastructure Risk Guarantee Fund",
+            "PM Surya Ghar Muft Bijli Yojana"
+          ],
+          "answer": "E",
+          "explanation": "Biopharma SHAKTI, ISM 2.0, the ₹10,000 crore SME Growth Fund and the Infrastructure Risk Guarantee Fund were announced in Budget 2026-27. PM Surya Ghar Muft Bijli Yojana (rooftop solar for 1 crore households) was launched in February 2024.",
+          "steps": [
+            "Biopharma SHAKTI, ISM 2.0, the ₹10,000 crore SME Growth Fund and the Infrastructure Risk Guarantee Fund were announced in Budget 2026-27. PM Surya Ghar Muft Bijli Yojana (rooftop solar for 1 crore households) was launched in February 2024."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-current-affairs-2026",
+      "title": "Current Affairs June–December 2026",
+      "tagline": "Economy, banking, appointments, summits, awards and sports from the last six months, with dates.",
+      "position": 17,
+      "estimated_minutes": 40,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "RBI Grade A Phase I asks current affairs from roughly the last six to eight months, with the heaviest weight on economy and banking. This topic collects confirmed items from June to December 2026, grouped by theme. Learn each item as 'what – where – when – who – number'.",
+          "Economy and banking: real GDP grew 7.9% in July–September 2026 (Q2 FY27, released 30 November 2026), after 7.8% in Q1. Retail inflation on the new CPI series (base year 2024) rose to 6.09% in October 2026, above the RBI's 6% upper tolerance limit, and 6.17% in November 2026. The MPC raised the repo rate by 25 bps in October 2026 to 5.50% and by 50 bps on 4 December 2026 to 6.00%. Gross GST collections for November 2026 were about ₹2.16 lakh crore, up 27.2%. On 14 October 2026 the Cabinet approved selling 60.72% of IDBI Bank to a Fairfax Financial subsidiary for ₹52,878 crore.",
+          "International: India hosted the 18th BRICS Summit in New Delhi on 12–13 September 2026; the SCO Summit was held in Bishkek (31 August–1 September 2026); the G7 Summit at Évian-les-Bains, France (June 2026); COP31 at Antalya, Türkiye (9–22 November 2026); and the G20 Summit at Doral, Miami, USA (14–15 December 2026). India and the EU signed their free trade agreement in Brussels on 16 December 2026. The UN could not agree on a new Secretary-General, so Catherine Pollard was appointed caretaker Secretary-General for 1 January–28 February 2027.",
+          "People, awards and sports: General Dhiraj Seth became the 31st Chief of the Army Staff on 30 June 2026. The 2026 Nobel Peace Prize went to Navi Pillay, Literature to Anne Carson, and Economics to Robert E. Hall and Michael Woodford. Spain won the FIFA World Cup 2026; India finished fourth at both the Glasgow Commonwealth Games (39 medals) and the Aichi-Nagoya Asian Games (85 medals)."
+        ],
+        "real_life": "Think of current affairs as a news diary. Instead of reading every page again, you keep one line per event: 'Sept 12–13 – BRICS – New Delhi – 18th summit – next China'. Before the exam you revise only these lines, the way a shopkeeper checks a short stock list instead of counting every item on every shelf.",
+        "key_concepts": [
+          {
+            "title": "Economy and data",
+            "body": "Q2 FY27 (July–September 2026) real GDP growth 7.9%, nominal 12.5%, manufacturing 9.3% (NSO, 30 November 2026); Q1 FY27 7.8%. CPI on the new series with base year 2024: 6.09% in October 2026 (food inflation 8.94%), 6.17% in November 2026. Gross GST collections November 2026: ₹2,16,548 crore, up 27.2% (released 1 December 2026); Maharashtra collected the most.",
+            "example": "Q: Base year of India's new CPI series used in 2026? → 2024."
+          },
+          {
+            "title": "Banking and RBI",
+            "body": "MPC, 2–4 December 2026: repo rate up 50 bps to 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%; stance 'calibrated tightening'; vote 5–1 (Nagesh Kumar wanted 25 bps); FY27 GDP forecast raised to 7.5%, CPI 5.3%. Earlier, in October 2026, the repo rate was raised by 25 bps to 5.50%. IDBI Bank: Cabinet on 14 October 2026 approved selling 60.72% (government + LIC) to 10955230 Canada Inc, a Fairfax Financial subsidiary, for ₹52,878.08 crore at ₹81 a share; RBI's fit-and-proper approval is pending. RBI Deputy Governors: Rohit Jain took charge on 4 May 2026 (succeeding T. Rabi Sankar); Swaminathan J. was re-appointed for two years from 26 June 2026.",
+            "example": "Q: Repo rate after the December 2026 policy? → 6.00%."
+          },
+          {
+            "title": "Summits and groupings",
+            "body": "G7 (52nd): Évian-les-Bains, France, June 2026; India attended as an outreach partner. SCO (26th): Bishkek, Kyrgyzstan, 31 August–1 September 2026; Bishkek Declaration; chair passed to Pakistan (host in 2027). BRICS (18th): New Delhi, Bharat Mandapam, 12–13 September 2026; theme 'Building for Resilience, Innovation, Cooperation and Sustainability'; New Delhi Declaration; China chairs in 2027. COP31: Antalya, Türkiye, 9–22 November 2026; Türkiye held the presidency, Australia led negotiations; ended without the proposed 'Antalya Pact'. G20: Trump National Doral, Miami, USA, 14–15 December 2026; Doral Declaration; UK holds the 2027 presidency.",
+            "example": "Q: Next G20 presidency after the USA? → United Kingdom (2027)."
+          },
+          {
+            "title": "Trade and the UN",
+            "body": "India–EU FTA: talks concluded in New Delhi on 27 January 2026; agreement signed in Brussels on 16 December 2026 (not yet in force). India–New Zealand FTA signed in New Delhi on 27 April 2026. UN: António Guterres's term ends 31 December 2026. After 11 rounds of straw polls with no agreed successor, the Security Council unanimously recommended (21 December 2026) that the General Assembly appoint Catherine Pollard as caretaker Secretary-General for 1 January–28 February 2027.",
+            "example": "Q: Where was the India–EU FTA signed? → Brussels, 16 December 2026."
+          },
+          {
+            "title": "Appointments and national",
+            "body": "General Dhiraj Seth took over as the 31st Chief of the Army Staff on 30 June 2026 from General Upendra Dwivedi. International Day of Yoga 2026 (21 June): theme 'Yoga for Healthy Ageing', main national event in Kolkata.",
+            "example": "Q: Theme of International Day of Yoga 2026? → Yoga for Healthy Ageing."
+          },
+          {
+            "title": "Awards",
+            "body": "Nobel Peace Prize 2026: Navi Pillay (South Africa), former UN High Commissioner for Human Rights (announced 9 October 2026). Nobel Literature 2026: Anne Carson (Canada), announced 8 October 2026. Economics 2026: Robert E. Hall and Michael Woodford (USA), 'for microeconomic foundations of macroeconomic stabilisation' (12 October 2026). Booker Prize 2026: M. John Harrison, 'The End of Everything' (9 November 2026). International Booker Prize 2026: 'Taiwan Travelogue' by Yáng Shuāng-zǐ, translated by Lin King (19 May 2026).",
+            "example": "Q: Booker Prize 2026? → M. John Harrison for 'The End of Everything'."
+          },
+          {
+            "title": "Sports",
+            "body": "ICC Women's T20 World Cup 2026: Australia beat hosts England by 7 wickets at Lord's on 5 July 2026 (7th title; Beth Mooney player of the final). Wimbledon 2026: Jannik Sinner and Linda Nosková. FIFA World Cup 2026: Spain beat Argentina 1–0 after extra time on 19 July 2026 at MetLife Stadium, New Jersey (2nd title); Golden Ball Rodri, Golden Boot Kylian Mbappé. Commonwealth Games Glasgow (closed 2 August 2026): India 4th with 39 medals (13 gold, 17 silver, 9 bronze); next CWG 2030 in Ahmedabad. US Open 2026: Alexander Zverev and Elena Rybakina. Asian Games Aichi-Nagoya (19 September–4 October 2026): India 4th with 85 medals (21 gold, 27 silver, 37 bronze); China first.",
+            "example": "Q: India's medal count at the Asian Games 2026? → 85 (21 gold)."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Summit calendar 'G7 – SCO – BRICS – COP – G20'",
+            "trick": "June: G7 in France (Évian). Aug–Sept: SCO in Kyrgyzstan (Bishkek). Sept: BRICS in India (New Delhi). Nov: COP31 in Türkiye (Antalya). Dec: G20 in USA (Miami).",
+            "example": "Q: Which summit did India host in 2026? → the 18th BRICS Summit."
+          },
+          {
+            "title": "Next hosts: China – Pakistan – UK",
+            "trick": "BRICS 2027 → China; SCO 2027 → Pakistan; G20 2027 → UK.",
+            "example": "Q: Who chairs BRICS in 2027? → China."
+          },
+          {
+            "title": "Repo path 2026: 5.25 → 5.50 → 6.00",
+            "trick": "October +25 bps to 5.50%; December +50 bps to 6.00%. SDF = repo − 25 bps (5.75%); MSF = Bank Rate = repo + 25 bps (6.25%).",
+            "example": "Q: MSF after the December 2026 policy? → 6.25%."
+          },
+          {
+            "title": "India's medals '39 and 85, both fourth'",
+            "trick": "CWG Glasgow: 39 medals (13 gold). Asian Games Aichi-Nagoya: 85 medals (21 gold). India was fourth both times.",
+            "example": "Q: India's gold medals at CWG 2026? → 13."
+          },
+          {
+            "title": "Nobel 2026 'P-C-HW'",
+            "trick": "Peace → Pillay; literature → Carson; economics → Hall & Woodford.",
+            "example": "Q: Nobel Peace 2026? → Navi Pillay."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Where / who hosted",
+            "how_to_spot": "'Venue of', 'hosted by', 'held in'.",
+            "approach": "Use the summit calendar. Watch for the trap where a city of the right country but the wrong event is given (e.g. Istanbul instead of Antalya)."
+          },
+          {
+            "name": "Economic data point",
+            "how_to_spot": "GDP, CPI, GST, repo-rate numbers with a month or quarter.",
+            "approach": "Fix the period first (Q2 FY27 = July–September 2026), then recall the number. Inflation above 6% in October/November 2026; GDP 7.9% for Q2."
+          },
+          {
+            "name": "Appointment / award match",
+            "how_to_spot": "A person and a post or prize.",
+            "approach": "Recall the one-line diary entry: name – post – date. Eliminate names from earlier years (e.g. past Army chiefs or earlier Nobel winners)."
+          },
+          {
+            "name": "Statement check",
+            "how_to_spot": "Two or three statements about one event.",
+            "approach": "Check date, place and number in each statement. One wrong detail makes the statement false."
+          }
+        ],
+        "common_mistakes": [
+          "Writing Istanbul for COP31: the venue was Antalya, Türkiye.",
+          "Confusing the Booker Prize (M. John Harrison) with the International Booker Prize ('Taiwan Travelogue').",
+          "Thinking a new UN Secretary-General was chosen in 2026: only a caretaker, Catherine Pollard, was recommended (21 Dec 2026) for January–February 2027.",
+          "Saying the India–EU FTA was signed in January 2026: talks concluded on 27 January; it was signed on 16 December 2026 in Brussels.",
+          "Saying the RBI cut rates in late 2026: it raised the repo rate in October and December 2026."
+        ],
+        "speed_tips": [
+          "Revise the 'remember' list daily for the last week; current-affairs questions are pure recall and take under 15 seconds each.",
+          "For number questions, pick the option that fits the trend you remember (inflation rising above 6%, rates going up).",
+          "Do not spend time on a current-affairs item you have never seen; guess only if you can remove two options."
+        ],
+        "remember": [
+          "GDP Q2 FY27 (Jul–Sep 2026): 7.9% (released 30 Nov 2026); Q1: 7.8%.",
+          "CPI (base 2024): Oct 2026 6.09%, Nov 2026 6.17%: above the 6% upper limit.",
+          "MPC 4 Dec 2026: repo +50 bps to 6.00%; SDF 5.75%; MSF/Bank Rate 6.25%; stance calibrated tightening.",
+          "IDBI Bank: 60.72% to Fairfax subsidiary for ₹52,878 crore (Cabinet, 14 Oct 2026).",
+          "BRICS 18th: New Delhi, 12–13 Sep 2026; SCO: Bishkek, 31 Aug–1 Sep 2026; G7: Évian, June 2026.",
+          "COP31: Antalya, Türkiye, 9–22 Nov 2026; G20: Miami (Doral), 14–15 Dec 2026; UK next G20 president.",
+          "India–EU FTA signed Brussels 16 Dec 2026; India–NZ FTA signed 27 Apr 2026.",
+          "Gen Dhiraj Seth: 31st Army Chief (30 Jun 2026). Caretaker UN SG recommended (21 Dec 2026): Catherine Pollard (1 Jan–28 Feb 2027).",
+          "Nobel 2026: Peace Navi Pillay; Literature Anne Carson; Economics Robert E. Hall & Michael Woodford. Booker: M. John Harrison.",
+          "FIFA WC: Spain (19 Jul 2026). Women's T20 WC: Australia. CWG Glasgow: India 39 medals. Asian Games: India 85 medals (21 gold)."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Where was the 18th BRICS Summit held in September 2026, and which country chairs BRICS in 2027?",
+          "answer": "New Delhi (12–13 September 2026); China chairs in 2027.",
+          "options": [
+            "New Delhi; Brazil",
+            "New Delhi; China",
+            "Kazan; India",
+            "Rio de Janeiro; China",
+            "Johannesburg; Russia"
+          ],
+          "correct": "B",
+          "steps": [
+            "India held the BRICS chair in 2026 and hosted the 18th Summit at Bharat Mandapam, New Delhi, on 12–13 September 2026.",
+            "The New Delhi Declaration was adopted; China will host the 19th Summit in 2027."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "After the MPC meeting of 2–4 December 2026, what were the repo rate and the Marginal Standing Facility (MSF) rate?",
+          "answer": "Repo 6.00% (up 50 bps); MSF and Bank Rate 6.25%; SDF 5.75%.",
+          "options": [
+            "Repo 5.50%; MSF 5.75%",
+            "Repo 6.00%; MSF 5.75%",
+            "Repo 6.00%; MSF 6.25%",
+            "Repo 5.75%; MSF 6.00%",
+            "Repo 6.25%; MSF 6.50%"
+          ],
+          "correct": "C",
+          "steps": [
+            "The repo rate was 5.50% after the October 2026 hike.",
+            "The December 2026 MPC raised it by 50 bps to 6.00%.",
+            "MSF = repo + 25 bps = 6.25%; SDF = repo − 25 bps = 5.75%."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Which pair of 2026 Nobel laureates is correctly matched?",
+          "answer": "Economics 2026 went to Robert E. Hall and Michael Woodford.",
+          "options": [
+            "Economics – Robert E. Hall and Michael Woodford",
+            "Peace – Anne Carson",
+            "Literature – Navi Pillay",
+            "Economics – Daron Acemoglu and Simon Johnson",
+            "Peace – António Guterres"
+          ],
+          "correct": "A",
+          "steps": [
+            "Peace 2026: Navi Pillay (9 October 2026). Literature 2026: Anne Carson (8 October 2026).",
+            "Economics 2026: Hall and Woodford, announced 12 October 2026. Acemoglu and Johnson won in 2024."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Consider: I. COP31 was held in Antalya, Türkiye, in November 2026. II. The G20 Leaders' Summit 2026 was held in Miami, USA, and the UK holds the 2027 presidency. III. The SCO Summit 2026 was held in Islamabad. Which are correct?",
+          "answer": "Only I and II are correct.",
+          "options": [
+            "Only II and III",
+            "Only I and III",
+            "All of I, II and III",
+            "Only I and II",
+            "Only I"
+          ],
+          "correct": "D",
+          "steps": [
+            "I: true. COP31, Antalya, 9–22 November 2026.",
+            "II: true. G20 at Doral, Miami, 14–15 December 2026; UK presidency in 2027.",
+            "III: false. The 2026 SCO Summit was in Bishkek, Kyrgyzstan; Pakistan will host in 2027."
+          ],
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-current-affairs-2026-01",
+          "prompt": "Which city hosted the 18th BRICS Summit on 12–13 September 2026?",
+          "options": [
+            "Rio de Janeiro",
+            "Kazan",
+            "Beijing",
+            "New Delhi",
+            "Johannesburg"
+          ],
+          "answer": "D",
+          "explanation": "India held the BRICS chair in 2026 and hosted the 18th Summit at Bharat Mandapam, New Delhi, on 12–13 September 2026, where the New Delhi Declaration was adopted.",
+          "steps": [
+            "India held the BRICS chair in 2026 and hosted the 18th Summit at Bharat Mandapam, New Delhi, on 12–13 September 2026, where the New Delhi Declaration was adopted."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-current-affairs-2026-02",
+          "prompt": "Which country won the FIFA World Cup 2026, whose final was played on 19 July 2026?",
+          "options": [
+            "Spain",
+            "Argentina",
+            "France",
+            "England",
+            "Brazil"
+          ],
+          "answer": "A",
+          "explanation": "Spain beat Argentina 1–0 after extra time on 19 July 2026 at MetLife Stadium, New Jersey, for their second World Cup title. Rodri won the Golden Ball and Kylian Mbappé the Golden Boot.",
+          "steps": [
+            "Spain beat Argentina 1–0 after extra time on 19 July 2026 at MetLife Stadium, New Jersey, for their second World Cup title. Rodri won the Golden Ball and Kylian Mbappé the Golden Boot."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-current-affairs-2026-03",
+          "prompt": "Who won the Nobel Peace Prize 2026?",
+          "options": [
+            "Anne Carson",
+            "António Guterres",
+            "Navi Pillay",
+            "Narges Mohammadi",
+            "Michael Woodford"
+          ],
+          "answer": "C",
+          "explanation": "The Norwegian Nobel Committee announced on 9 October 2026 that the Peace Prize goes to Navi Pillay of South Africa, former UN High Commissioner for Human Rights, for her efforts to promote peace and international law.",
+          "steps": [
+            "The Norwegian Nobel Committee announced on 9 October 2026 that the Peace Prize goes to Navi Pillay of South Africa, former UN High Commissioner for Human Rights, for her efforts to promote peace and international law."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-current-affairs-2026-04",
+          "prompt": "Who took over as the 31st Chief of the Army Staff on 30 June 2026?",
+          "options": [
+            "General Upendra Dwivedi",
+            "General Manoj Pande",
+            "General Anil Chauhan",
+            "General M. M. Naravane",
+            "General Dhiraj Seth"
+          ],
+          "answer": "E",
+          "explanation": "General Dhiraj Seth took over as the 31st Chief of the Army Staff on 30 June 2026, succeeding General Upendra Dwivedi. He was Vice Chief before that.",
+          "steps": [
+            "General Dhiraj Seth took over as the 31st Chief of the Army Staff on 30 June 2026, succeeding General Upendra Dwivedi. He was Vice Chief before that."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-current-affairs-2026-05",
+          "prompt": "COP31, the UN climate conference held on 9–22 November 2026, took place in which city?",
+          "options": [
+            "Belém, Brazil",
+            "Antalya, Türkiye",
+            "Istanbul, Türkiye",
+            "Adelaide, Australia",
+            "Baku, Azerbaijan"
+          ],
+          "answer": "B",
+          "explanation": "COP31 was held in Antalya, Türkiye, from 9 to 22 November 2026. Türkiye held the presidency and Australia led the negotiations. It ended without the proposed 'Antalya Pact'. COP30 was in Belém and COP29 in Baku.",
+          "steps": [
+            "COP31 was held in Antalya, Türkiye, from 9 to 22 November 2026. Türkiye held the presidency and Australia led the negotiations. It ended without the proposed 'Antalya Pact'. COP30 was in Belém and COP29 in Baku."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-current-affairs-2026-06",
+          "prompt": "What real GDP growth did the NSO estimate for July–September 2026 (Q2 FY27) in its release of 30 November 2026?",
+          "options": [
+            "7.4%",
+            "7.8%",
+            "7.9%",
+            "8.2%",
+            "6.8%"
+          ],
+          "answer": "C",
+          "explanation": "On 30 November 2026 the NSO estimated real GDP growth of 7.9% for Q2 FY27, up from 7.8% in Q1 FY27. Manufacturing grew 9.3% and nominal GDP 12.5%.",
+          "steps": [
+            "On 30 November 2026 the NSO estimated real GDP growth of 7.9% for Q2 FY27, up from 7.8% in Q1 FY27. Manufacturing grew 9.3% and nominal GDP 12.5%."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-current-affairs-2026-07",
+          "prompt": "In its policy of 2–4 December 2026, what did the RBI's MPC do with the repo rate?",
+          "options": [
+            "Cut it by 25 bps to 5.25%",
+            "Kept it unchanged at 5.50%",
+            "Raised it by 25 bps to 5.75%",
+            "Raised it by 50 bps to 6.00%",
+            "Raised it by 50 bps to 6.50%"
+          ],
+          "answer": "D",
+          "explanation": "In its policy of 2–4 December 2026 the MPC raised the repo rate by 50 bps from 5.50% to 6.00% (vote 5–1), keeping the stance of calibrated tightening. SDF became 5.75% and MSF/Bank Rate 6.25%.",
+          "steps": [
+            "In its policy of 2–4 December 2026 the MPC raised the repo rate by 50 bps from 5.50% to 6.00% (vote 5–1), keeping the stance of calibrated tightening. SDF became 5.75% and MSF/Bank Rate 6.25%."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-current-affairs-2026-08",
+          "prompt": "How did India finish at the Asian Games 2026 in Aichi-Nagoya, Japan (19 September–4 October 2026)?",
+          "options": [
+            "4th, with 85 medals including 21 gold",
+            "3rd, with 106 medals including 28 gold",
+            "4th, with 39 medals including 13 gold",
+            "5th, with 70 medals including 21 gold",
+            "4th, with 106 medals including 28 gold"
+          ],
+          "answer": "A",
+          "explanation": "India finished fourth at Aichi-Nagoya 2026 with 85 medals (21 gold, 27 silver, 37 bronze). China topped the table. 106 medals was India's record at Hangzhou; 39 medals was India's tally at the Glasgow Commonwealth Games 2026.",
+          "steps": [
+            "India finished fourth at Aichi-Nagoya 2026 with 85 medals (21 gold, 27 silver, 37 bronze). China topped the table. 106 medals was India's record at Hangzhou; 39 medals was India's tally at the Glasgow Commonwealth Games 2026."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-current-affairs-2026-09",
+          "prompt": "Who won the Booker Prize 2026, announced on 9 November 2026?",
+          "options": [
+            "Yáng Shuāng-zǐ for 'Taiwan Travelogue'",
+            "Anne Carson for 'Autobiography of Red'",
+            "Banu Mushtaq for 'Heart Lamp'",
+            "David Szalay for 'Flesh'",
+            "M. John Harrison for 'The End of Everything'"
+          ],
+          "answer": "E",
+          "explanation": "M. John Harrison won the Booker Prize 2026 for 'The End of Everything' on 9 November 2026; he is the oldest winner. 'Taiwan Travelogue' won the International Booker Prize 2026 (19 May 2026).",
+          "steps": [
+            "M. John Harrison won the Booker Prize 2026 for 'The End of Everything' on 9 November 2026; he is the oldest winner. 'Taiwan Travelogue' won the International Booker Prize 2026 (19 May 2026)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-current-affairs-2026-10",
+          "prompt": "The 2026 Nobel Memorial Prize in Economic Sciences was awarded to:",
+          "options": [
+            "Daron Acemoglu, Simon Johnson and James Robinson",
+            "Robert E. Hall and Michael Woodford",
+            "Ben Bernanke and Douglas Diamond",
+            "Claudia Goldin",
+            "Joel Mokyr, Philippe Aghion and Peter Howitt"
+          ],
+          "answer": "B",
+          "explanation": "On 12 October 2026 the Royal Swedish Academy of Sciences awarded the economics prize to Americans Robert E. Hall and Michael Woodford 'for microeconomic foundations of macroeconomic stabilisation'. The other options are winners of 2022–2025.",
+          "steps": [
+            "On 12 October 2026 the Royal Swedish Academy of Sciences awarded the economics prize to Americans Robert E. Hall and Michael Woodford 'for microeconomic foundations of macroeconomic stabilisation'. The other options are winners of 2022–2025."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-current-affairs-2026-11",
+          "prompt": "On 14 October 2026 the Cabinet approved the strategic sale of IDBI Bank. Which statement is correct?",
+          "options": [
+            "Emirates NBD is to buy 51% for about ₹40,000 crore",
+            "A Fairfax Financial subsidiary is to buy 94.7% for about ₹75,000 crore",
+            "A Fairfax Financial subsidiary is to buy 60.72% for about ₹52,878 crore at ₹81 a share",
+            "LIC is to buy the government's entire stake for about ₹52,878 crore",
+            "Kotak Mahindra Bank is to merge IDBI Bank with itself"
+          ],
+          "answer": "C",
+          "explanation": "On 14 October 2026 the Cabinet approved selling a 60.72% stake (held by the government and LIC) in IDBI Bank to 10955230 Canada Inc, a Fairfax Financial subsidiary, for ₹52,878.08 crore at ₹81 a share. The RBI's fit-and-proper approval was still pending.",
+          "steps": [
+            "On 14 October 2026 the Cabinet approved selling a 60.72% stake (held by the government and LIC) in IDBI Bank to 10955230 Canada Inc, a Fairfax Financial subsidiary, for ₹52,878.08 crore at ₹81 a share. The RBI's fit-and-proper approval was still pending."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-current-affairs-2026-12",
+          "prompt": "Retail inflation crossed the RBI's 6% upper tolerance limit in October 2026 (6.09%). What is the base year of the new CPI series used for this figure?",
+          "options": [
+            "2024",
+            "2012",
+            "2022-23",
+            "2011-12",
+            "2020"
+          ],
+          "answer": "A",
+          "explanation": "MoSPI's new CPI series has base year 2024 (first release for January 2026). On it, inflation was 6.09% in October 2026 (released 12 November 2026) and 6.17% in November 2026. 2012 was the old CPI base.",
+          "steps": [
+            "MoSPI's new CPI series has base year 2024 (first release for January 2026). On it, inflation was 6.09% in October 2026 (released 12 November 2026) and 6.17% in November 2026. 2012 was the old CPI base."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-current-affairs-2026-13",
+          "prompt": "The G20 Leaders' Summit was held at Doral, Miami, on 14–15 December 2026. Which country holds the G20 presidency in 2027?",
+          "options": [
+            "South Africa",
+            "Mexico",
+            "Saudi Arabia",
+            "United Kingdom",
+            "India"
+          ],
+          "answer": "D",
+          "explanation": "The G20 Summit at Trump National Doral, Miami (14–15 December 2026) adopted the Doral Declaration. The United Kingdom takes over the G20 presidency in 2027; the declaration named Mexico as host for 2029.",
+          "steps": [
+            "The G20 Summit at Trump National Doral, Miami (14–15 December 2026) adopted the Doral Declaration. The United Kingdom takes over the G20 presidency in 2027; the declaration named Mexico as host for 2029."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-current-affairs-2026-14",
+          "prompt": "Because no successor to António Guterres was agreed, the UN Security Council on 21 December 2026 recommended a caretaker Secretary-General. Who, and for what period?",
+          "options": [
+            "Rebeca Grynspan, 1 January to 31 December 2027",
+            "Michelle Bachelet, 1 January to 30 June 2027",
+            "Rafael Grossi, 1 January to 31 March 2027",
+            "Amina J. Mohammed, 1 January to 28 February 2027",
+            "Catherine Pollard, 1 January to 28 February 2027"
+          ],
+          "answer": "E",
+          "explanation": "On 21 December 2026 the Security Council unanimously recommended Under-Secretary-General Catherine Pollard (Guyana) to the General Assembly as caretaker Secretary-General for 1 January–28 February 2027. She cannot be considered for the full post; selection continues.",
+          "steps": [
+            "On 21 December 2026 the Security Council unanimously recommended Under-Secretary-General Catherine Pollard (Guyana) to the General Assembly as caretaker Secretary-General for 1 January–28 February 2027. She cannot be considered for the full post; selection continues."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-current-affairs-2026-15",
+          "prompt": "Consider these statements on India's trade deals in 2026: I. The India–EU FTA was signed in Brussels on 16 December 2026. II. India–EU negotiations were concluded in New Delhi on 27 January 2026. III. The India–New Zealand FTA was signed on 27 April 2026. Which are correct?",
+          "options": [
+            "Only I and II",
+            "All of I, II and III",
+            "Only II and III",
+            "Only I and III",
+            "Only I"
+          ],
+          "answer": "B",
+          "explanation": "The India–EU FTA talks concluded in New Delhi on 27 January 2026 and the agreement was signed in Brussels on 16 December 2026. The India–New Zealand FTA was signed in New Delhi on 27 April 2026. All three are correct.",
+          "steps": [
+            "I: true. Signed in Brussels on 16 December 2026 (not yet in force).",
+            "II: true. The political conclusion was announced in New Delhi on 27 January 2026.",
+            "III: true. Signed in New Delhi on 27 April 2026."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

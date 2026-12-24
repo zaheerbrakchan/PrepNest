@@ -210,13 +210,21 @@ export const FIGURE_TOPICS: Record<string, Diagram["type"][]> = {
 };
 
 /** A question figure is kept only if its topic allows that kind of chart. */
+/** RBI Grade A topics ("rga-percentage") reuse the pictures allowed for the bank topic they were copied from. */
+const baseSlug = (slug: string) => slug.replace(/^rga-/, "");
+
+/** Picture types a question in this topic may show while it is being answered. */
+export function figureTypesFor(topicSlug: string | null | undefined): Diagram["type"][] {
+  return (topicSlug && (FIGURE_TOPICS[topicSlug] ?? FIGURE_TOPICS[baseSlug(topicSlug)])) || [];
+}
+
 export function figureFor(topicSlug: string | null | undefined, value: unknown): Diagram | null {
   const d = asDiagram(value);
-  return d && topicSlug && (FIGURE_TOPICS[topicSlug] ?? []).includes(d.type) ? d : null;
+  return d && figureTypesFor(topicSlug).includes(d.type) ? d : null;
 }
 
 export function diagramTypesFor(topicSlug: string | null | undefined): Diagram["type"][] {
-  return (topicSlug && DIAGRAM_TOPICS[topicSlug]) || [];
+  return (topicSlug && (DIAGRAM_TOPICS[topicSlug] ?? DIAGRAM_TOPICS[baseSlug(topicSlug)])) || [];
 }
 
 /** A diagram is kept only if its topic allows that kind of picture. */

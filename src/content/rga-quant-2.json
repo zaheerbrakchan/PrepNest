@@ -1,0 +1,2899 @@
+{
+  "subject": {
+    "slug": "rga-quant",
+    "name": "Quantitative Aptitude & DI",
+    "description": "Data interpretation sets, number series, quadratic equations, approximation and arithmetic for RBI Grade A Phase I.",
+    "icon": "01",
+    "color": "peach",
+    "position": 32,
+    "track": "rbi"
+  },
+  "topics": [
+    {
+      "slug": "rga-interest",
+      "title": "Simple & Compound Interest",
+      "tagline": "Learn how money grows — straight line (SI) or snowball (CI).",
+      "position": 8,
+      "estimated_minutes": 25,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "When you borrow money, you pay back a little extra for using it. When you deposit money in a bank, the bank pays you a little extra. That extra money is called interest.",
+          "The money you start with is the Principal (P). The yearly percentage is the Rate (R). The number of years is the Time (T). Principal + Interest = Amount (A).",
+          "In Simple Interest (SI), interest is calculated only on the original principal, so you earn the same interest every year. It grows in a straight line.",
+          "In Compound Interest (CI), each year's interest is added to the principal, and next year you earn interest on that bigger amount too — interest on interest. It grows like a snowball, so CI is always more than SI after the first year."
+        ],
+        "real_life": "Think of a ₹1,000 fixed deposit at 10%. With SI you get ₹100 every year, like a fixed salary. With CI, year 1 gives ₹100, year 2 gives ₹110 (10% of ₹1,100), year 3 gives ₹121 — the 'salary' itself keeps getting a raise.",
+        "key_concepts": [
+          {
+            "title": "Simple Interest formula",
+            "body": "SI = (P × R × T) ÷ 100. Amount = P + SI.",
+            "example": "P = ₹2,000, R = 5%, T = 3 years → SI = 2000 × 5 × 3 ÷ 100 = ₹300."
+          },
+          {
+            "title": "Compound Interest formula",
+            "body": "Amount = P × (1 + R/100)^T. CI = Amount − P.",
+            "example": "P = ₹1,000, R = 10%, T = 2 → A = 1000 × 1.1 × 1.1 = ₹1,210, CI = ₹210."
+          },
+          {
+            "title": "SI and CI are equal for 1 year",
+            "body": "In the first year both give the same interest (when CI is compounded yearly). The difference starts from year 2.",
+            "example": "₹5,000 at 8% for 1 year: SI = CI = ₹400."
+          },
+          {
+            "title": "Half-yearly / quarterly compounding",
+            "body": "If interest is added every 6 months, halve the rate and double the time. Quarterly: rate ÷ 4, time × 4.",
+            "example": "10% p.a. compounded half-yearly for 1 year = 5% for 2 periods."
+          },
+          {
+            "title": "Doubling and tripling with SI",
+            "body": "With SI, a sum doubles when total interest = principal, i.e. R × T = 100. It triples when R × T = 200.",
+            "example": "At 10% SI a sum doubles in 100 ÷ 10 = 10 years."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "CI − SI for 2 years",
+            "trick": "Difference = P × (R/100)².",
+            "example": "P = ₹10,000, R = 10%: diff = 10000 × 0.01 = ₹100."
+          },
+          {
+            "title": "CI − SI for 3 years",
+            "trick": "Difference = P × (R/100)² × (3 + R/100).",
+            "example": "P = ₹1,000, R = 10%: diff = 1000 × 0.01 × 3.1 = ₹31."
+          },
+          {
+            "title": "Percentage chain for CI",
+            "trick": "For 10% CI over 2 years, total growth = 10 + 10 + (10×10)/100 = 21%. For any rate R over 2 years: 2R + R²/100 %.",
+            "example": "8% for 2 years → 16 + 0.64 = 16.64% of P is the CI."
+          },
+          {
+            "title": "Two amounts given (SI)",
+            "trick": "If amount after T1 and T2 years is given, (difference of amounts) ÷ (difference of years) = SI for one year. Then P = Amount − (years × yearly SI).",
+            "example": "₹1,200 after 2 yrs, ₹1,300 after 3 yrs → yearly SI ₹100, P = 1200 − 200 = ₹1,000."
+          },
+          {
+            "title": "CI multiplying pattern",
+            "trick": "If a sum becomes k times in T years at CI, it becomes k² times in 2T years and k³ times in 3T years.",
+            "example": "Doubles in 4 years → 4 times in 8 years → 8 times in 12 years."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Find SI / CI directly",
+            "how_to_spot": "P, R and T are all given; asked for interest or amount.",
+            "approach": "1) Pick the right formula. 2) For CI with 2–3 years, multiply step by step (or use the % chain). 3) Subtract P if they ask for CI, not amount."
+          },
+          {
+            "name": "Find P, R or T",
+            "how_to_spot": "Interest is given, one of P/R/T is missing.",
+            "approach": "Rearrange SI = PRT/100: P = 100×SI ÷ (R×T), R = 100×SI ÷ (P×T), T = 100×SI ÷ (P×R)."
+          },
+          {
+            "name": "CI − SI difference",
+            "how_to_spot": "Question mentions 'difference between CI and SI'.",
+            "approach": "Use P(R/100)² for 2 years or P(R/100)²(3 + R/100) for 3 years. Solve for P or R."
+          },
+          {
+            "name": "Sum split at two rates",
+            "how_to_spot": "A total sum is divided into two parts lent at different rates, total interest given.",
+            "approach": "Let one part = x, other = total − x. Write the interest equation and solve. Alligation also works on the rates."
+          }
+        ],
+        "common_mistakes": [
+          "Forgetting to subtract the principal when the question asks for CI (not amount).",
+          "Using the yearly rate for half-yearly compounding — remember to halve the rate and double the periods.",
+          "Mixing months and years: 6 months = 1/2 year, 9 months = 3/4 year.",
+          "Applying the CI−SI 2-year formula to a 3-year question.",
+          "Reading 'amount' as 'interest' — amount already includes the principal."
+        ],
+        "speed_tips": [
+          "Memorise 1.1² = 1.21, 1.1³ = 1.331, 1.05² = 1.1025, 1.05³ = 1.157625, 1.2² = 1.44.",
+          "For CI with 2 years, use the % chain (2R + R²/100) — one line, no big multiplication.",
+          "Check options: CI must be a little more than SI for the same P, R, T (beyond 1 year). Eliminate options below SI."
+        ],
+        "remember": [
+          "SI = P × R × T ÷ 100",
+          "Amount (CI) = P × (1 + R/100)^T",
+          "CI − SI (2 yrs) = P × (R/100)²",
+          "CI − SI (3 yrs) = P × (R/100)² × (3 + R/100)",
+          "Half-yearly: rate ÷ 2, time × 2",
+          "SI doubling: R × T = 100"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Find the simple interest and amount on ₹5,000 at 8% per annum for 3 years.",
+          "steps": [
+            "SI = P × R × T ÷ 100",
+            "SI = 5000 × 8 × 3 ÷ 100",
+            "5000 ÷ 100 = 50, and 50 × 8 × 3 = 1,200",
+            "Amount = 5,000 + 1,200 = ₹6,200"
+          ],
+          "answer": "SI = ₹1,200; Amount = ₹6,200",
+          "options": [
+            "SI = ₹1,200; Amount = ₹6,200",
+            "SI = ₹1,200; Amount = ₹5,000",
+            "SI = ₹1,000; Amount = ₹6,000",
+            "SI = ₹1,260; Amount = ₹6,260",
+            "SI = ₹2,400; Amount = ₹7,400"
+          ],
+          "correct": "A",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Find the compound interest on ₹12,000 at 10% per annum for 2 years, compounded yearly.",
+          "steps": [
+            "Year 1 interest = 10% of 12,000 = ₹1,200 → new principal ₹13,200",
+            "Year 2 interest = 10% of 13,200 = ₹1,320",
+            "Total CI = 1,200 + 1,320 = ₹2,520"
+          ],
+          "answer": "CI = ₹2,520",
+          "options": [
+            "CI = ₹2,400",
+            "CI = ₹2,520",
+            "CI = ₹14,520",
+            "CI = ₹2,640",
+            "CI = ₹1,320"
+          ],
+          "correct": "B",
+          "shortcut": "% chain: 10 + 10 + (10×10)/100 = 21%. 21% of 12,000 = ₹2,520.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Find the compound interest on ₹16,000 at 10% per annum for 1 year, compounded half-yearly.",
+          "steps": [
+            "Half-yearly means: rate = 10 ÷ 2 = 5% per period, periods = 1 × 2 = 2",
+            "After 1st half: 16,000 + 5% (800) = ₹16,800",
+            "After 2nd half: 16,800 + 5% (840) = ₹17,640",
+            "CI = 17,640 − 16,000 = ₹1,640"
+          ],
+          "answer": "CI = ₹1,640",
+          "options": [
+            "CI = ₹1,600",
+            "CI = ₹1,680",
+            "CI = ₹1,640",
+            "CI = ₹800",
+            "CI = ₹17,640"
+          ],
+          "correct": "C",
+          "shortcut": "5% for 2 periods = 5 + 5 + 0.25 = 10.25%. 10.25% of 16,000 = ₹1,640.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "The difference between compound interest and simple interest on a sum for 2 years at 5% per annum is ₹25. Find the sum.",
+          "steps": [
+            "Use the formula: CI − SI (2 years) = P × (R/100)²",
+            "25 = P × (5/100)² = P × 1/400",
+            "P = 25 × 400 = ₹10,000",
+            "Check: SI = 1,000; CI = 10,000 × 1.1025 − 10,000 = 1,025; difference = 25 ✓"
+          ],
+          "answer": "₹10,000",
+          "options": [
+            "₹5,000",
+            "₹1,000",
+            "₹20,000",
+            "₹10,000",
+            "₹12,500"
+          ],
+          "correct": "D",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-qa-interest-01",
+          "prompt": "What is the simple interest on ₹8,000 at 6% per annum for 3 years?",
+          "options": [
+            "₹1,240",
+            "₹1,440",
+            "₹1,520",
+            "₹1,360",
+            "₹1,600"
+          ],
+          "answer": "B",
+          "explanation": "SI = 8000 × 6 × 3 ÷ 100 = ₹1,440.",
+          "steps": [
+            "SI = P × R × T ÷ 100",
+            "= 8000 × 6 × 3 ÷ 100",
+            "= 80 × 18 = ₹1,440"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-interest-02",
+          "prompt": "A sum of money doubles itself in 8 years at simple interest. What is the rate of interest per annum?",
+          "options": [
+            "10%",
+            "12%",
+            "8%",
+            "15%",
+            "12.5%"
+          ],
+          "answer": "E",
+          "explanation": "Doubling means interest = principal, so R × T = 100 → R = 100 ÷ 8 = 12.5%.",
+          "steps": [
+            "Let P = 100. It doubles to 200, so SI = 100 in 8 years.",
+            "SI per year = 100 ÷ 8 = 12.5",
+            "Rate = 12.5%"
+          ],
+          "shortcut": "SI doubling rule: R × T = 100.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-interest-03",
+          "prompt": "The simple interest on a sum of money for 4 years at 5% per annum is ₹1,200. What is the sum (principal)?",
+          "options": [
+            "₹6,000",
+            "₹5,000",
+            "₹4,800",
+            "₹6,500",
+            "₹7,200"
+          ],
+          "answer": "A",
+          "explanation": "P = 100 × SI ÷ (R × T) = 100 × 1200 ÷ 20 = ₹6,000.",
+          "steps": [
+            "SI = P × R × T ÷ 100 → P = 100 × SI ÷ (R × T)",
+            "P = 100 × 1200 ÷ (5 × 4)",
+            "= 120000 ÷ 20 = ₹6,000"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-interest-04",
+          "prompt": "What is the compound interest on ₹10,000 at 10% per annum for 2 years, compounded annually?",
+          "options": [
+            "₹2,000",
+            "₹2,200",
+            "₹1,900",
+            "₹2,100",
+            "₹2,010"
+          ],
+          "answer": "D",
+          "explanation": "Amount = 10000 × 1.21 = ₹12,100, so CI = ₹2,100.",
+          "steps": [
+            "Year 1: 10% of 10,000 = 1,000 → 11,000",
+            "Year 2: 10% of 11,000 = 1,100 → 12,100",
+            "CI = 12,100 − 10,000 = ₹2,100"
+          ],
+          "shortcut": "2 years at 10% = 21% growth. 21% of 10,000 = 2,100.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-interest-05",
+          "prompt": "The difference between compound interest and simple interest on a sum for 2 years at 10% per annum is ₹150. Find the sum.",
+          "options": [
+            "₹15,000",
+            "₹12,000",
+            "₹10,000",
+            "₹18,000",
+            "₹16,500"
+          ],
+          "answer": "A",
+          "explanation": "CI − SI (2 yrs) = P × (R/100)² → 150 = P × 1/100 → P = ₹15,000.",
+          "steps": [
+            "Formula: difference = P × (R/100)²",
+            "150 = P × (10/100)² = P ÷ 100",
+            "P = 150 × 100 = ₹15,000"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-interest-06",
+          "prompt": "A sum of money at simple interest amounts to ₹7,200 in 2 years and ₹7,800 in 3 years. What is the rate of interest per annum?",
+          "options": [
+            "8%",
+            "12%",
+            "10%",
+            "9%",
+            "15%"
+          ],
+          "answer": "C",
+          "explanation": "Yearly SI = 7800 − 7200 = ₹600, P = 7200 − 1200 = ₹6,000, rate = 600/6000 × 100 = 10%.",
+          "steps": [
+            "1 extra year adds 7,800 − 7,200 = ₹600, so SI for 1 year = ₹600",
+            "SI for 2 years = ₹1,200, so P = 7,200 − 1,200 = ₹6,000",
+            "Rate = 600 ÷ 6,000 × 100 = 10%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-interest-07",
+          "prompt": "Find the compound interest on ₹8,000 at 5% per annum for 3 years, compounded annually.",
+          "options": [
+            "₹1,200",
+            "₹1,261",
+            "₹1,250",
+            "₹1,323",
+            "₹1,161"
+          ],
+          "answer": "B",
+          "explanation": "Amount = 8000 × (1.05)³ = 8000 × 1.157625 = ₹9,261, so CI = ₹1,261.",
+          "steps": [
+            "Year 1: 5% of 8,000 = 400 → 8,400",
+            "Year 2: 5% of 8,400 = 420 → 8,820",
+            "Year 3: 5% of 8,820 = 441 → 9,261",
+            "CI = 9,261 − 8,000 = ₹1,261"
+          ],
+          "shortcut": "(1.05)³ = 1.157625 → CI is 15.7625% of P.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-interest-08",
+          "prompt": "₹12,000 is divided into two parts. One part is lent at 8% and the other at 10% simple interest per annum. If the total interest in one year is ₹1,060, how much was lent at 8%?",
+          "options": [
+            "₹5,000",
+            "₹6,000",
+            "₹6,500",
+            "₹7,500",
+            "₹7,000"
+          ],
+          "answer": "E",
+          "explanation": "If all ₹12,000 were at 10%, interest = ₹1,200. It is ₹140 less; each rupee moved to 8% loses 2 paise → 140 ÷ 0.02 = ₹7,000.",
+          "steps": [
+            "Let the part at 8% = x, so the part at 10% = 12,000 − x",
+            "0.08x + 0.10(12,000 − x) = 1,060",
+            "0.08x + 1,200 − 0.10x = 1,060",
+            "0.02x = 140 → x = ₹7,000"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-interest-09",
+          "prompt": "The difference between compound interest and simple interest on a sum for 3 years at 10% per annum is ₹93. Find the sum.",
+          "options": [
+            "₹3,100",
+            "₹2,700",
+            "₹3,000",
+            "₹3,300",
+            "₹9,300"
+          ],
+          "answer": "C",
+          "explanation": "CI − SI (3 yrs) = P × (R/100)² × (3 + R/100) = P × 0.01 × 3.1 = 0.031P = 93 → P = ₹3,000.",
+          "steps": [
+            "Formula: difference = P × (R/100)² × (3 + R/100)",
+            "= P × (0.1)² × 3.1 = 0.031 × P",
+            "0.031 × P = 93 → P = 93 ÷ 0.031 = ₹3,000",
+            "Check: SI = 900; CI = 3000 × 1.331 − 3000 = 993; difference = 93 ✓"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-interest-10",
+          "prompt": "A sum of money becomes 2 times itself in 5 years at compound interest. In how many years will it become 8 times itself at the same rate?",
+          "options": [
+            "20 years",
+            "15 years",
+            "10 years",
+            "40 years",
+            "25 years"
+          ],
+          "answer": "B",
+          "explanation": "With CI, 2 times in 5 years → 2² = 4 times in 10 years → 2³ = 8 times in 15 years.",
+          "steps": [
+            "At CI, growth multiplies: every 5 years the money doubles",
+            "After 5 years: 2×, after 10 years: 4×, after 15 years: 8×",
+            "So it becomes 8 times in 15 years"
+          ],
+          "shortcut": "8 = 2³, so time = 3 × 5 = 15 years. (Do NOT use the SI logic of 4 × 5 = 20!)",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-interest-11",
+          "prompt": "At what rate of simple interest per annum will ₹4,000 earn ₹960 as interest in 3 years?",
+          "options": [
+            "6%",
+            "10%",
+            "7.5%",
+            "8%",
+            "12%"
+          ],
+          "answer": "D",
+          "explanation": "R = 100 × SI ÷ (P × T) = 96000 ÷ 12000 = 8%.",
+          "steps": [
+            "R = 100 × SI ÷ (P × T)",
+            "= 100 × 960 ÷ (4000 × 3)",
+            "= 96,000 ÷ 12,000 = 8%"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-interest-12",
+          "prompt": "Find the compound interest on ₹20,000 at 20% per annum for 1 year, compounded half-yearly.",
+          "options": [
+            "₹4,000",
+            "₹4,410",
+            "₹4,200",
+            "₹4,100",
+            "₹4,620"
+          ],
+          "answer": "C",
+          "explanation": "Half-yearly → 10% for 2 periods: 20,000 × 1.21 = 24,200, so CI = ₹4,200.",
+          "steps": [
+            "Half-yearly: rate = 20 ÷ 2 = 10%, periods = 2",
+            "After 1st half: 20,000 + 2,000 = 22,000",
+            "After 2nd half: 22,000 + 2,200 = 24,200",
+            "CI = 24,200 − 20,000 = ₹4,200"
+          ],
+          "shortcut": "10% for 2 periods = 21% growth; 21% of 20,000 = 4,200. ₹4,000 is the SI trap.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-interest-13",
+          "prompt": "A sum of money lent at compound interest (compounded annually) amounts to ₹6,050 in 2 years and to ₹6,655 in 3 years. What is the sum?",
+          "options": [
+            "₹5,500",
+            "₹5,000",
+            "₹4,840",
+            "₹5,050",
+            "₹4,500"
+          ],
+          "answer": "B",
+          "explanation": "One year's growth: 6655 ÷ 6050 = 1.1, so the rate is 10%. Sum = 6,050 ÷ 1.21 = ₹5,000.",
+          "steps": [
+            "Growth in the 3rd year = 6,655 − 6,050 = 605",
+            "Rate = 605 ÷ 6,050 × 100 = 10%",
+            "Amount after 2 years = P × 1.1 × 1.1 = 1.21P = 6,050",
+            "P = 6,050 ÷ 1.21 = ₹5,000"
+          ],
+          "shortcut": "Trap: ₹5,500 comes from going back only one year (6,050 ÷ 1.1).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-interest-14",
+          "prompt": "On a certain sum, the simple interest for 2 years is ₹960 and the difference between compound interest and simple interest for the same 2 years (at the same rate) is ₹48. What is the rate of interest per annum?",
+          "options": [
+            "8%",
+            "12%",
+            "5%",
+            "10%",
+            "15%"
+          ],
+          "answer": "D",
+          "explanation": "SI for 1 year = ₹480. The extra ₹48 in CI is interest on the first year's interest: 48 = 480 × R/100 → R = 10%.",
+          "steps": [
+            "SI for 1 year = 960 ÷ 2 = ₹480",
+            "In year 2, CI also earns interest on that ₹480 — this is the difference",
+            "480 × R ÷ 100 = 48 → R = 10%",
+            "Check: P = 480 × 100 ÷ 10 = ₹4,800; diff = 4,800 × (0.1)² = ₹48 ✓"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-interest-15",
+          "prompt": "A man borrows ₹21,000 at 10% per annum compound interest and repays it in 2 equal annual instalments (each at the end of a year). What is the value of each instalment?",
+          "options": [
+            "₹11,000",
+            "₹12,000",
+            "₹11,550",
+            "₹12,600",
+            "₹12,100"
+          ],
+          "answer": "E",
+          "explanation": "Instalment x satisfies x/1.1 + x/1.21 = 21,000 → x × 2.1/1.21 = 21,000 → x = ₹12,100.",
+          "steps": [
+            "Each instalment must equal the loan in 'present value': x ÷ 1.1 + x ÷ 1.21 = 21,000",
+            "Multiply by 1.21: 1.1x + x = 21,000 × 1.21 = 25,410",
+            "2.1x = 25,410 → x = ₹12,100",
+            "Check: after year 1 owe 23,100 − 12,100 = 11,000; year 2 owe 12,100 − 12,100 = 0 ✓"
+          ],
+          "shortcut": "Trap: ₹11,550 = 23,100 ÷ 2 ignores interest in the second year.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-time-work",
+      "title": "Time & Work (incl. pipes & cisterns)",
+      "tagline": "Turn every work problem into simple 'units of work per day'.",
+      "position": 9,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Time & Work questions ask: if a person (or a pipe) can finish a job in some time, how long will it take when people work together, leave midway, or have different speeds?",
+          "The key idea: if A finishes a job in 10 days, A does 1/10 of the job each day. Work done per day is called efficiency. More efficient people finish faster.",
+          "The easiest method in the exam is the LCM (total work) method: assume the total work = LCM of the given days. Then each person's work per day becomes a whole number, and everything is just addition and division.",
+          "Pipes & cisterns is the same topic in disguise: a filling pipe is a worker who adds work, a leak or outlet pipe is a worker who removes work (negative efficiency)."
+        ],
+        "real_life": "Painting a wall with 60 bricks' worth of area: if Ravi paints 6 per hour and Sita paints 4 per hour, together they paint 10 per hour and finish in 60 ÷ 10 = 6 hours. That is exactly the LCM method.",
+        "key_concepts": [
+          {
+            "title": "Work per day",
+            "body": "If someone finishes a job in n days, their one-day work = 1/n of the job.",
+            "example": "A takes 8 days → A does 1/8 of the job daily."
+          },
+          {
+            "title": "Working together",
+            "body": "One-day works add up. Together time = 1 ÷ (1/a + 1/b). For two people this equals (a × b) ÷ (a + b).",
+            "example": "A = 6 days, B = 12 days → together = 72 ÷ 18 = 4 days."
+          },
+          {
+            "title": "LCM (total work) method",
+            "body": "Take total work = LCM of all the days. Efficiency = total work ÷ days. Time = total work ÷ combined efficiency.",
+            "example": "A 10 days, B 15 days → LCM 30 units; A = 3/day, B = 2/day; together 5/day → 30 ÷ 5 = 6 days."
+          },
+          {
+            "title": "Man-days (M × D = constant)",
+            "body": "For the same work, men × days stays the same. If work changes, use M1 × D1 ÷ W1 = M2 × D2 ÷ W2 (add hours too if given).",
+            "example": "10 men take 12 days → 120 man-days; 15 men take 120 ÷ 15 = 8 days."
+          },
+          {
+            "title": "Pipes and leaks",
+            "body": "Filling pipe = positive work, emptying pipe/leak = negative work. Combine them like workers.",
+            "example": "Fill in 4 h, empty in 12 h → LCM 12: +3 and −1 → net 2 per hour → 6 hours."
+          },
+          {
+            "title": "Efficiency ratio",
+            "body": "If A is twice as efficient as B, A takes half the time of B. Time and efficiency are inversely related.",
+            "example": "Efficiency 3 : 2 → time 2 : 3."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Two-person formula",
+            "trick": "Together time = (a × b) ÷ (a + b).",
+            "example": "12 and 24 days → 288 ÷ 36 = 8 days."
+          },
+          {
+            "title": "Find the missing person",
+            "trick": "If A + B take t days and A alone takes a days, B alone = (a × t) ÷ (a − t).",
+            "example": "Together 12, A 20 → B = 240 ÷ 8 = 30 days."
+          },
+          {
+            "title": "LCM units for 3+ people",
+            "trick": "Never add fractions with different denominators — convert to LCM units and add whole numbers.",
+            "example": "20, 30, 60 days → LCM 60 → 3 + 2 + 1 = 6 units/day → 10 days together."
+          },
+          {
+            "title": "Fill + empty pipe",
+            "trick": "Net time = (a × b) ÷ (b − a), where a = fill time, b = empty time (b > a).",
+            "example": "Fill 10 h, empty 15 h → 150 ÷ 5 = 30 hours."
+          },
+          {
+            "title": "Efficiency via ratio",
+            "trick": "If A is k times as efficient as B, give A k units and B 1 unit; total work = (k + 1) × together-time.",
+            "example": "A twice B, together 14 days → work = 3 × 14 = 42 → A alone 42 ÷ 2 = 21 days."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Together / alone",
+            "how_to_spot": "Individual times given; asked for time together, or together + one given, find the other.",
+            "approach": "Use LCM units or the two-person formula."
+          },
+          {
+            "name": "Someone leaves / joins",
+            "how_to_spot": "'worked together for x days, then A left'.",
+            "approach": "1) Total work = LCM. 2) Work done together = (combined rate) × days. 3) Remaining ÷ rate of the person left."
+          },
+          {
+            "name": "Men, women, days, hours",
+            "how_to_spot": "Groups of workers, 'how many days will 15 men take'.",
+            "approach": "Use M1 × D1 × H1 = M2 × D2 × H2. Convert women/children to men using the given equivalence."
+          },
+          {
+            "name": "Pipes & cisterns",
+            "how_to_spot": "Tank, inlet, outlet, leak.",
+            "approach": "LCM = tank capacity units; inlets +, outlets −; time = capacity ÷ net rate."
+          },
+          {
+            "name": "Alternate days / assistance",
+            "how_to_spot": "'A works every day, B helps every 3rd day'.",
+            "approach": "Find work done in one full cycle, see how many cycles finish the job, then handle the remainder."
+          }
+        ],
+        "common_mistakes": [
+          "Adding days instead of adding one-day work (A 10 days + B 15 days is NOT 25 days together).",
+          "Forgetting that a leak/outlet subtracts work.",
+          "Not adjusting the remaining work after someone leaves.",
+          "Thinking 'twice as efficient' means twice the time — it means half the time."
+        ],
+        "speed_tips": [
+          "Always start with total work = LCM; you will avoid fractions completely.",
+          "Together time is always LESS than the fastest person's alone time — use that to eliminate options.",
+          "Write efficiencies as small whole numbers next to names (A = 3, B = 2) and solve mentally."
+        ],
+        "remember": [
+          "One day's work = 1 ÷ (days to finish)",
+          "Together (2 people) = ab ÷ (a + b)",
+          "Total work = LCM of days; efficiency = work ÷ days",
+          "M1 × D1 × H1 ÷ W1 = M2 × D2 × H2 ÷ W2",
+          "Fill a, empty b → net = ab ÷ (b − a)",
+          "Efficiency ∝ 1 ÷ time"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A can do a piece of work in 10 days and B can do it in 15 days. In how many days can they finish it together?",
+          "steps": [
+            "Total work = LCM(10, 15) = 30 units",
+            "A's work per day = 30 ÷ 10 = 3 units; B's = 30 ÷ 15 = 2 units",
+            "Together = 3 + 2 = 5 units per day",
+            "Time = 30 ÷ 5 = 6 days"
+          ],
+          "answer": "6 days",
+          "options": [
+            "12.5 days",
+            "5 days",
+            "25 days",
+            "7.5 days",
+            "6 days"
+          ],
+          "correct": "E",
+          "shortcut": "ab ÷ (a + b) = 150 ÷ 25 = 6 days.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A and B together finish a work in 12 days. A alone can finish it in 20 days. How long will B alone take?",
+          "steps": [
+            "Total work = LCM(12, 20) = 60 units",
+            "A + B do 60 ÷ 12 = 5 units/day; A does 60 ÷ 20 = 3 units/day",
+            "So B does 5 − 3 = 2 units/day",
+            "B alone = 60 ÷ 2 = 30 days"
+          ],
+          "answer": "30 days",
+          "options": [
+            "30 days",
+            "8 days",
+            "32 days",
+            "7.5 days",
+            "60 days"
+          ],
+          "correct": "A",
+          "shortcut": "B = (a × t) ÷ (a − t) = (20 × 12) ÷ 8 = 30 days.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Pipe A fills a tank in 4 hours. A leak at the bottom empties the full tank in 12 hours. If both work together, how long will it take to fill the tank?",
+          "steps": [
+            "Tank capacity = LCM(4, 12) = 12 units",
+            "Pipe A adds 12 ÷ 4 = 3 units/hour; leak removes 12 ÷ 12 = 1 unit/hour",
+            "Net filling = 3 − 1 = 2 units/hour",
+            "Time = 12 ÷ 2 = 6 hours"
+          ],
+          "answer": "6 hours",
+          "options": [
+            "3 hours",
+            "6 hours",
+            "8 hours",
+            "4 hours",
+            "16 hours"
+          ],
+          "correct": "B",
+          "shortcut": "ab ÷ (b − a) = 48 ÷ 8 = 6 hours.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A, B and C can do a work in 20, 30 and 60 days respectively. A works every day and is helped by B and C on every third day. In how many days will the work be finished?",
+          "steps": [
+            "Total work = LCM(20, 30, 60) = 60 units. A = 3, B = 2, C = 1 unit/day",
+            "In a 3-day cycle: day 1 → 3, day 2 → 3, day 3 → 3 + 2 + 1 = 6. Total = 12 units",
+            "Number of cycles = 60 ÷ 12 = 5 (exact, no remainder)",
+            "Days = 5 × 3 = 15 days"
+          ],
+          "answer": "15 days",
+          "options": [
+            "10 days",
+            "12 days",
+            "15 days",
+            "18 days",
+            "20 days"
+          ],
+          "correct": "C",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-qa-time-work-01",
+          "prompt": "A can complete a work in 12 days and B can complete it in 24 days. In how many days can they complete it working together?",
+          "options": [
+            "6 days",
+            "9 days",
+            "10 days",
+            "8 days",
+            "18 days"
+          ],
+          "answer": "D",
+          "explanation": "Together = (12 × 24) ÷ (12 + 24) = 288 ÷ 36 = 8 days.",
+          "steps": [
+            "Total work = LCM(12, 24) = 24 units",
+            "A = 2 units/day, B = 1 unit/day → together 3 units/day",
+            "Time = 24 ÷ 3 = 8 days"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-time-work-02",
+          "prompt": "A can finish a job in 18 days and B can finish it in 9 days. In how many days will they finish it working together?",
+          "options": [
+            "9 days",
+            "13.5 days",
+            "6 days",
+            "4.5 days",
+            "8 days"
+          ],
+          "answer": "C",
+          "explanation": "Together = (18 × 9) ÷ (18 + 9) = 162 ÷ 27 = 6 days.",
+          "steps": [
+            "Total work = LCM(18, 9) = 18 units",
+            "A = 1 unit/day, B = 2 units/day → 3 units/day",
+            "Time = 18 ÷ 3 = 6 days"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-time-work-03",
+          "prompt": "15 men can build a wall in 20 days. How many days will 25 men take to build the same wall?",
+          "options": [
+            "10 days",
+            "15 days",
+            "12 days",
+            "16 days",
+            "30 days"
+          ],
+          "answer": "C",
+          "explanation": "Man-days = 15 × 20 = 300; with 25 men → 300 ÷ 25 = 12 days.",
+          "steps": [
+            "Total work = 15 × 20 = 300 man-days",
+            "Days for 25 men = 300 ÷ 25 = 12 days"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-time-work-04",
+          "prompt": "Pipe A can fill a tank in 20 hours and pipe B can fill it in 30 hours. If both are opened together, how long will they take to fill the tank?",
+          "options": [
+            "10 hours",
+            "15 hours",
+            "25 hours",
+            "18 hours",
+            "12 hours"
+          ],
+          "answer": "E",
+          "explanation": "Together = (20 × 30) ÷ 50 = 12 hours.",
+          "steps": [
+            "Tank = LCM(20, 30) = 60 units",
+            "A = 3 units/hour, B = 2 units/hour → 5 units/hour",
+            "Time = 60 ÷ 5 = 12 hours"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-time-work-05",
+          "prompt": "A and B together can finish a work in 8 days. A alone can finish it in 12 days. In how many days can B alone finish it?",
+          "options": [
+            "20 days",
+            "24 days",
+            "18 days",
+            "30 days",
+            "16 days"
+          ],
+          "answer": "B",
+          "explanation": "B's one-day work = 1/8 − 1/12 = 1/24, so B takes 24 days.",
+          "steps": [
+            "Total work = LCM(8, 12) = 24 units",
+            "A + B = 3 units/day, A = 2 units/day",
+            "B = 1 unit/day → 24 ÷ 1 = 24 days"
+          ],
+          "shortcut": "B = (a × t) ÷ (a − t) = (12 × 8) ÷ 4 = 24 days.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-time-work-06",
+          "prompt": "A pipe can fill a tank in 10 hours and an outlet pipe can empty the full tank in 15 hours. If both are opened together on an empty tank, in how many hours will it be full?",
+          "options": [
+            "25 hours",
+            "6 hours",
+            "20 hours",
+            "30 hours",
+            "12 hours"
+          ],
+          "answer": "D",
+          "explanation": "Net = 1/10 − 1/15 = 1/30, so the tank fills in 30 hours.",
+          "steps": [
+            "Tank = LCM(10, 15) = 30 units",
+            "Inlet = +3 units/hour, outlet = −2 units/hour",
+            "Net = 1 unit/hour → 30 ÷ 1 = 30 hours"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-time-work-07",
+          "prompt": "A can do a work in 18 days and B in 27 days. They work together for 6 days and then A leaves. In how many more days will B finish the remaining work?",
+          "options": [
+            "10 days",
+            "12 days",
+            "9 days",
+            "15 days",
+            "14 days"
+          ],
+          "answer": "B",
+          "explanation": "Total 54 units; 6 days together do 30 units; B does the remaining 24 at 2 units/day = 12 days.",
+          "steps": [
+            "Total work = LCM(18, 27) = 54 units",
+            "A = 3 units/day, B = 2 units/day",
+            "Together in 6 days = 5 × 6 = 30 units",
+            "Remaining = 54 − 30 = 24 units → B takes 24 ÷ 2 = 12 days"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-time-work-08",
+          "prompt": "A is twice as efficient as B. Together they finish a work in 14 days. How many days will A alone take?",
+          "options": [
+            "21 days",
+            "28 days",
+            "42 days",
+            "18 days",
+            "24 days"
+          ],
+          "answer": "A",
+          "explanation": "Efficiency A : B = 2 : 1; total work = 3 × 14 = 42 units; A alone = 42 ÷ 2 = 21 days.",
+          "steps": [
+            "Let A = 2 units/day and B = 1 unit/day",
+            "Together = 3 units/day × 14 days = 42 units of work",
+            "A alone = 42 ÷ 2 = 21 days"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-time-work-09",
+          "prompt": "A and B can do a work in 12 days and 18 days respectively. They work on alternate days, with B starting on the first day. In how many days will the work be finished?",
+          "options": [
+            "14 days",
+            "14.4 days",
+            "15 days",
+            "14.5 days",
+            "14⅓ days"
+          ],
+          "answer": "D",
+          "explanation": "In every 2 days 5 of 36 units are done. After 14 days 35 units are done; on day 15 B does the last 1 unit in half a day → 14.5 days.",
+          "steps": [
+            "Total work = LCM(12, 18) = 36 units; A = 3, B = 2 units/day",
+            "One 2-day cycle (B then A) = 2 + 3 = 5 units",
+            "7 cycles = 14 days → 35 units done, 1 unit left",
+            "Day 15 is B's turn: 1 unit ÷ 2 units/day = ½ day",
+            "Total = 14 + ½ = 14.5 days"
+          ],
+          "shortcut": "Trap: 14⅓ is the answer if A starts; 14.4 comes from dividing 36 by the average rate 2.5.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-time-work-10",
+          "prompt": "12 men or 18 women can do a work in 14 days. In how many days will 8 men and 16 women do the same work?",
+          "options": [
+            "12 days",
+            "9 days",
+            "10 days",
+            "8 days",
+            "7 days"
+          ],
+          "answer": "B",
+          "explanation": "12 men = 18 women, so 1 man = 1.5 women. 8 men + 16 women = 28 women. Work = 18 × 14 = 252 woman-days → 252 ÷ 28 = 9 days.",
+          "steps": [
+            "12 men = 18 women → 1 man = 18 ÷ 12 = 1.5 women",
+            "8 men = 8 × 1.5 = 12 women, so the group = 12 + 16 = 28 women",
+            "Total work = 18 women × 14 days = 252 woman-days",
+            "Days = 252 ÷ 28 = 9 days"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-time-work-11",
+          "prompt": "8 men can finish a work in 15 days. How many men are needed to finish the same work in 10 days?",
+          "options": [
+            "10 men",
+            "16 men",
+            "14 men",
+            "12 men",
+            "6 men"
+          ],
+          "answer": "D",
+          "explanation": "Man-days = 8 × 15 = 120; for 10 days → 120 ÷ 10 = 12 men.",
+          "steps": [
+            "Total work = 8 × 15 = 120 man-days",
+            "Men needed = 120 ÷ 10 = 12"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-time-work-12",
+          "prompt": "A and B can do a work in 20 days, B and C in 30 days, and C and A in 24 days. In how many days can A, B and C together do it?",
+          "options": [
+            "16 days",
+            "12 days",
+            "18 days",
+            "15 days",
+            "20 days"
+          ],
+          "answer": "A",
+          "explanation": "2(A + B + C) = 1/20 + 1/30 + 1/24 = 1/8, so A + B + C = 1/16 → 16 days.",
+          "steps": [
+            "Total work = LCM(20, 30, 24) = 120 units",
+            "A+B = 6, B+C = 4, C+A = 5 units/day",
+            "Adding: 2(A+B+C) = 15 → A+B+C = 7.5 units/day",
+            "Time = 120 ÷ 7.5 = 16 days"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-time-work-13",
+          "prompt": "Pipes A and B can fill a tank in 30 minutes and 40 minutes respectively. Both are opened together. After how many minutes should B be closed so that the tank is full in exactly 24 minutes?",
+          "options": [
+            "6 minutes",
+            "10 minutes",
+            "8 minutes",
+            "12 minutes",
+            "9 minutes"
+          ],
+          "answer": "C",
+          "explanation": "A runs all 24 minutes (96 of 120 units); B must supply the other 24 units at 3 units/min → 8 minutes.",
+          "steps": [
+            "Tank = LCM(30, 40) = 120 units; A = 4, B = 3 units/minute",
+            "A works the full 24 minutes: 4 × 24 = 96 units",
+            "B must fill 120 − 96 = 24 units",
+            "B's time = 24 ÷ 3 = 8 minutes"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-time-work-14",
+          "prompt": "A is 50% more efficient than B, and B alone can finish a work in 30 days. A and B work together for 6 days, and then C joins them; the remaining work is finished in 4 more days. In how many days can C alone finish the whole work?",
+          "options": [
+            "20 days",
+            "30 days",
+            "36 days",
+            "40 days",
+            "24 days"
+          ],
+          "answer": "E",
+          "explanation": "B = 2, A = 3 units/day, work = 60. 6 days → 30 units. Last 30 units in 4 days → 7.5/day, so C = 2.5/day → 60 ÷ 2.5 = 24 days.",
+          "steps": [
+            "Let B = 2 units/day → total work = 2 × 30 = 60 units; A = 50% more = 3 units/day",
+            "A + B for 6 days = 5 × 6 = 30 units; remaining = 30 units",
+            "A + B + C finish 30 units in 4 days → 7.5 units/day",
+            "C = 7.5 − 5 = 2.5 units/day",
+            "C alone = 60 ÷ 2.5 = 24 days"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-time-work-15",
+          "prompt": "10 men can complete a piece of work in 12 days working 8 hours a day. In how many days can 16 men, working 6 hours a day, complete a work twice as big?",
+          "options": [
+            "15 days",
+            "20 days",
+            "24 days",
+            "18 days",
+            "16 days"
+          ],
+          "answer": "B",
+          "explanation": "M1D1H1/W1 = M2D2H2/W2 → 10 × 12 × 8 ÷ 1 = 16 × D × 6 ÷ 2 → 960 = 48D → D = 20.",
+          "steps": [
+            "Use M1 × D1 × H1 ÷ W1 = M2 × D2 × H2 ÷ W2",
+            "10 × 12 × 8 ÷ 1 = 16 × D × 6 ÷ 2",
+            "960 = 48 × D",
+            "D = 20 days"
+          ],
+          "shortcut": "Trap: 10 days if you forget the work is doubled.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-time-speed-distance",
+      "title": "Time, Speed & Distance (incl. trains, boats & streams)",
+      "tagline": "One formula — Distance = Speed × Time — solves trains, boats and races.",
+      "position": 10,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Speed tells how much distance is covered in one unit of time. If a bike covers 40 km in 1 hour, its speed is 40 km/h. Everything in this topic comes from one formula: Distance = Speed × Time.",
+          "Units matter. Speeds are given in km/h or m/s. To change km/h to m/s, multiply by 5/18. To change m/s to km/h, multiply by 18/5.",
+          "Trains: a train has length. To cross a pole or a person, it travels its own length. To cross a platform or bridge, it travels its own length + the platform length.",
+          "Relative speed: two objects moving in opposite directions approach at (sum of speeds); in the same direction at (difference of speeds). Boats work the same way: downstream speed = boat + stream, upstream speed = boat − stream."
+        ],
+        "real_life": "If you walk at 5 km/h on a moving walkway at an airport that moves at 3 km/h, you go at 8 km/h with it (downstream) and only 2 km/h if you walk against it (upstream). That is boats & streams.",
+        "key_concepts": [
+          {
+            "title": "Basic formula",
+            "body": "Distance = Speed × Time, Speed = Distance ÷ Time, Time = Distance ÷ Speed.",
+            "example": "150 km at 50 km/h → time = 3 hours."
+          },
+          {
+            "title": "Unit conversion",
+            "body": "km/h → m/s: × 5/18. m/s → km/h: × 18/5.",
+            "example": "54 km/h = 54 × 5/18 = 15 m/s."
+          },
+          {
+            "title": "Average speed",
+            "body": "Average speed = total distance ÷ total time (NOT the simple average of speeds). For equal distances at speeds a and b: 2ab ÷ (a + b).",
+            "example": "Go at 40 km/h, return at 60 km/h → 2×40×60 ÷ 100 = 48 km/h."
+          },
+          {
+            "title": "Relative speed",
+            "body": "Opposite directions: add speeds. Same direction: subtract speeds.",
+            "example": "Trains at 50 and 40 km/h opposite → 90 km/h relative."
+          },
+          {
+            "title": "Trains",
+            "body": "Crossing a pole/man: distance = train length. Crossing a platform/bridge/another train: distance = sum of both lengths.",
+            "example": "200 m train, 300 m bridge → distance 500 m."
+          },
+          {
+            "title": "Boats & streams",
+            "body": "Downstream D = B + S, Upstream U = B − S. So B = (D + U) ÷ 2 and S = (D − U) ÷ 2.",
+            "example": "D = 18, U = 12 → boat 15 km/h, stream 3 km/h."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "5/18 trick",
+            "trick": "Multiples of 18 km/h convert neatly: 18 → 5, 36 → 10, 54 → 15, 72 → 20, 90 → 25, 108 → 30 m/s.",
+            "example": "72 km/h = 20 m/s instantly."
+          },
+          {
+            "title": "Equal-distance average speed",
+            "trick": "Average = 2ab ÷ (a + b).",
+            "example": "30 and 60 km/h → 3600 ÷ 90 = 40 km/h."
+          },
+          {
+            "title": "Usual time from late/early",
+            "trick": "If speed becomes (a/b) of usual, time becomes (b/a) of usual. The extra time = (b/a − 1) × usual time.",
+            "example": "At 3/4 speed you are 20 min late → (4/3 − 1) × T = 20 → T = 60 min."
+          },
+          {
+            "title": "Platform + pole combo",
+            "trick": "If a train crosses a pole in t1 s and a platform of length P in t2 s, speed = P ÷ (t2 − t1), and length = speed × t1.",
+            "example": "Pole 12 s, 330 m platform 23 s → speed 30 m/s, length 360 m."
+          },
+          {
+            "title": "Meeting point",
+            "trick": "Two objects starting together toward each other meet after Distance ÷ (sum of speeds). Distances covered are in the ratio of their speeds.",
+            "example": "360 km apart at 50 and 70 km/h → meet after 3 h; first covers 150 km."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Basic speed/time/distance",
+            "how_to_spot": "One object, two of D/S/T given.",
+            "approach": "Convert units first, then use D = S × T."
+          },
+          {
+            "name": "Average speed",
+            "how_to_spot": "Journey in parts at different speeds.",
+            "approach": "Total distance ÷ total time; for equal distances use 2ab/(a+b)."
+          },
+          {
+            "name": "Train crossing",
+            "how_to_spot": "Train with length crossing pole, man, platform or another train.",
+            "approach": "Distance = sum of lengths; speed = relative speed in m/s; time = distance ÷ speed."
+          },
+          {
+            "name": "Boats & streams",
+            "how_to_spot": "Downstream, upstream, still water, current.",
+            "approach": "Write D = B + S and U = B − S; solve or use time = distance ÷ (D or U)."
+          },
+          {
+            "name": "Late / early problems",
+            "how_to_spot": "'reaches 20 minutes late if he walks at 3/4 of his speed'.",
+            "approach": "Use speed ratio → time ratio, then the difference in time gives the usual time."
+          }
+        ],
+        "common_mistakes": [
+          "Mixing km/h with metres and seconds — convert before calculating.",
+          "Taking the simple average of two speeds instead of total distance ÷ total time.",
+          "Forgetting to add the platform length (or the other train's length) when a train crosses it.",
+          "Adding speeds for same-direction motion (you must subtract).",
+          "Mixing up minutes and hours: 20 minutes = 1/3 hour."
+        ],
+        "speed_tips": [
+          "Memorise the 18 → 5 m/s table (18, 36, 54, 72, 90, 108 km/h).",
+          "In train questions, first write total distance in metres and relative speed in m/s, then divide.",
+          "For boats, remember: boat speed = average of downstream and upstream; stream speed = half the difference."
+        ],
+        "remember": [
+          "Distance = Speed × Time",
+          "km/h → m/s: × 5/18; m/s → km/h: × 18/5",
+          "Average speed (equal distances) = 2ab ÷ (a + b)",
+          "Opposite: S1 + S2; Same direction: S1 − S2",
+          "Train crossing object: distance = L(train) + L(object)",
+          "Downstream = B + S, Upstream = B − S",
+          "B = (D + U)/2, S = (D − U)/2"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A train 150 m long is running at 54 km/h. How long will it take to cross an electric pole?",
+          "steps": [
+            "Convert speed: 54 × 5/18 = 15 m/s",
+            "To cross a pole, the train covers its own length = 150 m",
+            "Time = 150 ÷ 15 = 10 seconds"
+          ],
+          "answer": "10 seconds",
+          "options": [
+            "15 seconds",
+            "2.78 seconds",
+            "12 seconds",
+            "10 seconds",
+            "36 seconds"
+          ],
+          "correct": "D",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A man goes from home to office at 40 km/h and returns by the same road at 60 km/h. Find his average speed for the whole journey.",
+          "steps": [
+            "Let the distance be 120 km (LCM of 40 and 60) each way",
+            "Time going = 120 ÷ 40 = 3 h; time returning = 120 ÷ 60 = 2 h",
+            "Total distance = 240 km, total time = 5 h",
+            "Average speed = 240 ÷ 5 = 48 km/h (not 50!)"
+          ],
+          "answer": "48 km/h",
+          "options": [
+            "50 km/h",
+            "45 km/h",
+            "52 km/h",
+            "24 km/h",
+            "48 km/h"
+          ],
+          "correct": "E",
+          "shortcut": "2ab ÷ (a + b) = 4800 ÷ 100 = 48 km/h.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Two trains of lengths 120 m and 180 m run on parallel tracks in opposite directions at 50 km/h and 40 km/h. How long do they take to cross each other completely?",
+          "steps": [
+            "Opposite directions → relative speed = 50 + 40 = 90 km/h",
+            "90 × 5/18 = 25 m/s",
+            "Distance = 120 + 180 = 300 m",
+            "Time = 300 ÷ 25 = 12 seconds"
+          ],
+          "answer": "12 seconds",
+          "options": [
+            "12 seconds",
+            "60 seconds",
+            "4.8 seconds",
+            "10 seconds",
+            "15 seconds"
+          ],
+          "correct": "A",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A boat goes 36 km downstream and comes back the same distance upstream. The speed of the boat in still water is 15 km/h and the stream flows at 3 km/h. Find the total time taken.",
+          "steps": [
+            "Downstream speed = 15 + 3 = 18 km/h; upstream speed = 15 − 3 = 12 km/h",
+            "Time downstream = 36 ÷ 18 = 2 hours",
+            "Time upstream = 36 ÷ 12 = 3 hours",
+            "Total time = 2 + 3 = 5 hours"
+          ],
+          "answer": "5 hours",
+          "options": [
+            "4.8 hours",
+            "5 hours",
+            "4 hours",
+            "6 hours",
+            "2.4 hours"
+          ],
+          "correct": "B",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-qa-time-speed-distance-01",
+          "prompt": "What is 72 km/h in metres per second?",
+          "options": [
+            "18 m/s",
+            "25 m/s",
+            "20 m/s",
+            "15 m/s",
+            "24 m/s"
+          ],
+          "answer": "C",
+          "explanation": "72 × 5/18 = 4 × 5 = 20 m/s.",
+          "steps": [
+            "km/h → m/s: multiply by 5/18",
+            "72 × 5 ÷ 18 = 360 ÷ 18 = 20 m/s"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-02",
+          "prompt": "A car covers 240 km in 4 hours. What is its speed?",
+          "options": [
+            "50 km/h",
+            "60 km/h",
+            "55 km/h",
+            "65 km/h",
+            "80 km/h"
+          ],
+          "answer": "B",
+          "explanation": "Speed = distance ÷ time = 240 ÷ 4 = 60 km/h.",
+          "steps": [
+            "Speed = Distance ÷ Time",
+            "= 240 ÷ 4 = 60 km/h"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-03",
+          "prompt": "A train 240 m long is running at 72 km/h. How long will it take to cross a signal pole?",
+          "options": [
+            "10 seconds",
+            "15 seconds",
+            "18 seconds",
+            "20 seconds",
+            "12 seconds"
+          ],
+          "answer": "E",
+          "explanation": "72 km/h = 20 m/s; time = 240 ÷ 20 = 12 seconds.",
+          "steps": [
+            "Speed = 72 × 5/18 = 20 m/s",
+            "Distance = train length = 240 m",
+            "Time = 240 ÷ 20 = 12 s"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-04",
+          "prompt": "A cyclist goes to the market at 30 km/h and returns along the same road at 20 km/h. What is his average speed for the round trip?",
+          "options": [
+            "25 km/h",
+            "24 km/h",
+            "22 km/h",
+            "26 km/h",
+            "23 km/h"
+          ],
+          "answer": "B",
+          "explanation": "Equal distances → 2 × 30 × 20 ÷ (30 + 20) = 1200 ÷ 50 = 24 km/h.",
+          "steps": [
+            "Equal distances, so use 2ab ÷ (a + b)",
+            "= 2 × 30 × 20 ÷ 50 = 24 km/h"
+          ],
+          "shortcut": "25 (simple average) is the trap.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-05",
+          "prompt": "A train 200 m long crosses a platform 250 m long in 30 seconds. What is the speed of the train in km/h?",
+          "options": [
+            "48 km/h",
+            "54 km/h",
+            "60 km/h",
+            "45 km/h",
+            "50 km/h"
+          ],
+          "answer": "B",
+          "explanation": "Distance = 450 m, speed = 450 ÷ 30 = 15 m/s = 54 km/h.",
+          "steps": [
+            "Distance = 200 + 250 = 450 m",
+            "Speed = 450 ÷ 30 = 15 m/s",
+            "In km/h: 15 × 18/5 = 54 km/h"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-06",
+          "prompt": "Two trains of lengths 140 m and 160 m are running in the same direction on parallel tracks at 60 km/h and 42 km/h. How long will the faster train take to cross the slower one completely?",
+          "options": [
+            "60 seconds",
+            "45 seconds",
+            "30 seconds",
+            "54 seconds",
+            "10.6 seconds"
+          ],
+          "answer": "A",
+          "explanation": "Same direction → relative speed = 18 km/h = 5 m/s; distance = 300 m; time = 60 s.",
+          "steps": [
+            "Same direction → subtract: 60 − 42 = 18 km/h",
+            "18 × 5/18 = 5 m/s",
+            "Distance = 140 + 160 = 300 m",
+            "Time = 300 ÷ 5 = 60 s"
+          ],
+          "shortcut": "Trap: 10.6 s comes from adding the speeds.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-07",
+          "prompt": "A boat's downstream speed is 18 km/h and its upstream speed is 12 km/h. What is the speed of the stream?",
+          "options": [
+            "3 km/h",
+            "6 km/h",
+            "15 km/h",
+            "4 km/h",
+            "2 km/h"
+          ],
+          "answer": "A",
+          "explanation": "Stream speed = (downstream − upstream) ÷ 2 = (18 − 12) ÷ 2 = 3 km/h.",
+          "steps": [
+            "Downstream = B + S = 18, Upstream = B − S = 12",
+            "Subtract: 2S = 6",
+            "S = 3 km/h"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-08",
+          "prompt": "Walking at 3/4 of his usual speed, a man reaches his office 20 minutes late. What is his usual time to reach the office?",
+          "options": [
+            "40 minutes",
+            "80 minutes",
+            "60 minutes",
+            "45 minutes",
+            "75 minutes"
+          ],
+          "answer": "C",
+          "explanation": "At 3/4 speed, time becomes 4/3 of usual. Extra = 1/3 of usual = 20 min → usual = 60 min.",
+          "steps": [
+            "Speed × 3/4 → time × 4/3",
+            "Extra time = 4/3 T − T = T/3",
+            "T/3 = 20 minutes → T = 60 minutes"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-09",
+          "prompt": "A boat goes 24 km upstream and 28 km downstream in 6 hours. It also goes 30 km upstream and 21 km downstream in 6 hours 30 minutes. What is the speed of the boat in still water?",
+          "options": [
+            "8 km/h",
+            "4 km/h",
+            "12 km/h",
+            "10 km/h",
+            "14 km/h"
+          ],
+          "answer": "D",
+          "explanation": "Solving gives upstream speed 6 km/h and downstream 14 km/h, so boat speed = (14 + 6) ÷ 2 = 10 km/h.",
+          "steps": [
+            "Let u = 1/upstream speed, d = 1/downstream speed: 24u + 28d = 6 and 30u + 21d = 6.5",
+            "Multiply the 1st by 3 and the 2nd by 4: 72u + 84d = 18 and 120u + 84d = 26",
+            "Subtract: 48u = 8 → u = 1/6 → upstream speed = 6 km/h",
+            "Then 24/6 + 28d = 6 → 28d = 2 → downstream speed = 14 km/h",
+            "Boat = (14 + 6) ÷ 2 = 10 km/h (stream = 4 km/h)"
+          ],
+          "shortcut": "Trap: 4 km/h is the stream speed, not the boat speed.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-10",
+          "prompt": "A train crosses a pole in 12 seconds and a 330 m long platform in 23 seconds. What is the length of the train?",
+          "options": [
+            "330 m",
+            "300 m",
+            "360 m",
+            "396 m",
+            "420 m"
+          ],
+          "answer": "C",
+          "explanation": "The extra 11 seconds are spent covering the 330 m platform → speed = 30 m/s; length = 30 × 12 = 360 m.",
+          "steps": [
+            "Pole: train covers L in 12 s. Platform: covers L + 330 in 23 s",
+            "So 330 m takes 23 − 12 = 11 s → speed = 330 ÷ 11 = 30 m/s",
+            "Length L = 30 × 12 = 360 m"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-11",
+          "prompt": "How long will a bus take to cover 180 km at a speed of 45 km/h?",
+          "options": [
+            "3 hours",
+            "4.5 hours",
+            "3.5 hours",
+            "5 hours",
+            "4 hours"
+          ],
+          "answer": "E",
+          "explanation": "Time = distance ÷ speed = 180 ÷ 45 = 4 hours.",
+          "steps": [
+            "Time = Distance ÷ Speed",
+            "= 180 ÷ 45 = 4 hours"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-12",
+          "prompt": "A man rows 16 km downstream in 2 hours and 12 km upstream in 3 hours. What is his rowing speed in still water?",
+          "options": [
+            "6 km/h",
+            "2 km/h",
+            "8 km/h",
+            "5 km/h",
+            "7 km/h"
+          ],
+          "answer": "A",
+          "explanation": "Downstream = 8 km/h, upstream = 4 km/h → still water = (8 + 4) ÷ 2 = 6 km/h.",
+          "steps": [
+            "Downstream speed = 16 ÷ 2 = 8 km/h",
+            "Upstream speed = 12 ÷ 3 = 4 km/h",
+            "Speed in still water = (8 + 4) ÷ 2 = 6 km/h"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-13",
+          "prompt": "Stations A and B are 450 km apart. A train leaves A for B at 8:00 AM at 60 km/h. Another train leaves B for A at 9:00 AM at 90 km/h. At what time will they meet?",
+          "options": [
+            "11:00 AM",
+            "11:24 AM",
+            "11:36 AM",
+            "12:00 PM",
+            "11:30 AM"
+          ],
+          "answer": "C",
+          "explanation": "By 9 AM the first train has covered 60 km. Remaining 390 km at 150 km/h takes 2.6 h = 2 h 36 min → 11:36 AM.",
+          "steps": [
+            "From 8 to 9 AM, train 1 covers 60 km → gap = 450 − 60 = 390 km",
+            "From 9 AM both move towards each other: relative speed = 60 + 90 = 150 km/h",
+            "Time = 390 ÷ 150 = 2.6 h = 2 h 36 min",
+            "Meeting time = 9:00 AM + 2 h 36 min = 11:36 AM"
+          ],
+          "shortcut": "Trap: 11:00 AM comes from 450 ÷ 150 = 3 h from 8 AM, ignoring the late start.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-14",
+          "prompt": "A train overtakes a man running at 6 km/h in the same direction in 18 seconds. The same train passes a cyclist riding at 30 km/h in the opposite direction in 9 seconds. What is the speed of the train?",
+          "options": [
+            "48 km/h",
+            "36 km/h",
+            "54 km/h",
+            "42 km/h",
+            "45 km/h"
+          ],
+          "answer": "D",
+          "explanation": "Train length is the same both times: (v − 6) × 18 = (v + 30) × 9 → 2v − 12 = v + 30 → v = 42 km/h.",
+          "steps": [
+            "Length = relative speed × time in both cases",
+            "Same direction: (v − 6) × 18; opposite: (v + 30) × 9 (units cancel)",
+            "18v − 108 = 9v + 270 → 9v = 378 → v = 42 km/h",
+            "Check: length = 36 × 5/18 × 18 = 180 m and 72 × 5/18 × 9 = 180 m ✓"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-time-speed-distance-15",
+          "prompt": "If a man walks to the station at 5 km/h, he misses his train by 7 minutes. If he walks at 6 km/h, he reaches 5 minutes before the train leaves. How far is the station from his home?",
+          "options": [
+            "5 km",
+            "6 km",
+            "7.5 km",
+            "4 km",
+            "8 km"
+          ],
+          "answer": "B",
+          "explanation": "Time difference = 7 + 5 = 12 min = 1/5 h. d/5 − d/6 = 1/5 → d/30 = 1/5 → d = 6 km.",
+          "steps": [
+            "Late by 7 min vs early by 5 min → time difference = 12 min = 12/60 = 1/5 hour",
+            "d ÷ 5 − d ÷ 6 = 1/5",
+            "d ÷ 30 = 1/5 → d = 6 km"
+          ],
+          "shortcut": "Distance = product of speeds × time difference ÷ difference of speeds = 5 × 6 × (1/5) ÷ 1 = 6 km. Trap: using 7 − 5 = 2 min.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-ages",
+      "title": "Problems on Ages",
+      "tagline": "Everyone gets one year older together — use that and ages become easy.",
+      "position": 11,
+      "estimated_minutes": 20,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Age questions describe people's ages now, some years ago, or some years later, and ask you to find someone's age. They are really simple equations in disguise.",
+          "The golden rule: time passes equally for everyone. After 5 years, every person is 5 years older. So the DIFFERENCE between two people's ages never changes.",
+          "Most questions give ratios like 'A : B = 3 : 5'. Write A = 3x and B = 5x, apply the 'years ago/after' change to both, and solve for x."
+        ],
+        "real_life": "If your elder brother is 4 years older than you today, he was 4 years older when you were babies and he will still be 4 years older when you both are 60. The gap is fixed — only the ratio changes.",
+        "key_concepts": [
+          {
+            "title": "Present, past, future",
+            "body": "If the present age is x, then n years ago it was x − n and n years later it will be x + n.",
+            "example": "Present age 20 → 5 years ago 15, 5 years later 25."
+          },
+          {
+            "title": "Age difference is constant",
+            "body": "The difference of two people's ages is the same at every point in time.",
+            "example": "Father 40, son 12 → difference 28 now, and also 28 after 10 years (50 and 22)."
+          },
+          {
+            "title": "Ratio method",
+            "body": "Write ages as multiples of x from the ratio, adjust for past/future, form an equation and solve.",
+            "example": "A : B = 3 : 4 → A = 3x, B = 4x."
+          },
+          {
+            "title": "Average and sum",
+            "body": "Sum of ages = average × number of people. Each year the sum of n people's ages increases by n.",
+            "example": "Average age of 4 people = 25 → sum = 100."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Ratio change trick",
+            "trick": "If the ratio changes from a:b to c:d after n years, and (b − a) = (d − c), the 'parts' directly tell you n: increase in each part = n ÷ (c − a).",
+            "example": "5:6 now, 6:7 after 6 years → difference is 1 part in both, so 1 part = 6 years → ages 30 and 36."
+          },
+          {
+            "title": "Use the options",
+            "trick": "Plug each option into the conditions — usually only one fits. Very fast for ages.",
+            "example": "If options for son's age are 10, 12, 15: test which makes father '3 times now and 2 times after 12 years'."
+          },
+          {
+            "title": "Times older equations",
+            "trick": "'Father is k times son' → F = kS. After n years: F + n = m(S + n). Subtract to find S quickly.",
+            "example": "F = 3S, F + 12 = 2(S + 12) → 3S + 12 = 2S + 24 → S = 12."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Ratio now and later",
+            "how_to_spot": "Present ratio and a future (or past) ratio are given.",
+            "approach": "Let ages be ax and bx, add/subtract n years, set up the new ratio, cross-multiply, solve for x."
+          },
+          {
+            "name": "'k times' problems",
+            "how_to_spot": "'Father is 3 times as old as his son'.",
+            "approach": "Let son = x, father = kx; form the second equation from the future/past condition."
+          },
+          {
+            "name": "Sum and condition",
+            "how_to_spot": "Sum of ages given plus a past/future relation.",
+            "approach": "Use one variable through the sum (other = sum − x) and solve the relation."
+          },
+          {
+            "name": "Averages of ages",
+            "how_to_spot": "'Average age of a family/team'.",
+            "approach": "Convert averages to sums, then subtract sums to find the person."
+          }
+        ],
+        "common_mistakes": [
+          "Adding years to only one person — always change BOTH ages.",
+          "Answering the present age when asked for the age 'after 5 years' (or vice versa). Read the last line carefully.",
+          "Setting up the ratio upside down (A : B vs B : A).",
+          "Forgetting that x is a multiplier, not the age itself."
+        ],
+        "speed_tips": [
+          "Option testing is often faster than algebra — try the middle option first.",
+          "Age answers are almost always whole numbers; if you get a fraction, recheck your equation.",
+          "Use the constant difference to catch mistakes: the gap must stay the same."
+        ],
+        "remember": [
+          "n years ago: x − n; after n years: x + n",
+          "Age difference never changes",
+          "Ratio a : b → ages ax and bx",
+          "Sum of ages = average × number of people",
+          "Each year, the sum of n people's ages rises by n"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "The ages of A and B are in the ratio 3 : 5 and the sum of their ages is 48 years. Find B's age.",
+          "steps": [
+            "Let A = 3x and B = 5x",
+            "3x + 5x = 48 → 8x = 48 → x = 6",
+            "B = 5 × 6 = 30 years"
+          ],
+          "answer": "30 years",
+          "options": [
+            "18 years",
+            "24 years",
+            "30 years",
+            "36 years",
+            "40 years"
+          ],
+          "correct": "C",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A father is 3 times as old as his son. After 12 years, he will be twice as old as his son. Find their present ages.",
+          "steps": [
+            "Let son = x, father = 3x",
+            "After 12 years: father = 3x + 12, son = x + 12",
+            "3x + 12 = 2(x + 12) → 3x + 12 = 2x + 24 → x = 12",
+            "Son = 12 years, father = 36 years. Check after 12 years: 48 = 2 × 24 ✓"
+          ],
+          "answer": "Son 12 years, father 36 years",
+          "options": [
+            "Son 24 years, father 48 years",
+            "Son 6 years, father 18 years",
+            "Son 12 years, father 24 years",
+            "Son 12 years, father 36 years",
+            "Son 18 years, father 54 years"
+          ],
+          "correct": "D",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Six years ago, the ratio of the ages of P and Q was 3 : 4. Six years from now, the ratio will be 5 : 6. Find P's present age.",
+          "steps": [
+            "Six years ago: P = 3x, Q = 4x",
+            "Six years from now (12 years after that): P = 3x + 12, Q = 4x + 12",
+            "(3x + 12) ÷ (4x + 12) = 5 ÷ 6 → 6(3x + 12) = 5(4x + 12)",
+            "18x + 72 = 20x + 60 → 2x = 12 → x = 6",
+            "P six years ago = 18, so P now = 18 + 6 = 24 years"
+          ],
+          "answer": "24 years",
+          "options": [
+            "18 years",
+            "30 years",
+            "20 years",
+            "36 years",
+            "24 years"
+          ],
+          "correct": "E",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-qa-ages-01",
+          "prompt": "The ages of two brothers are in the ratio 2 : 3 and the sum of their ages is 45 years. What is the age of the elder brother?",
+          "options": [
+            "18 years",
+            "30 years",
+            "25 years",
+            "27 years",
+            "24 years"
+          ],
+          "answer": "D",
+          "explanation": "5 parts = 45 → 1 part = 9 → elder = 3 × 9 = 27 years.",
+          "steps": [
+            "Ages = 2x and 3x → 5x = 45",
+            "x = 9",
+            "Elder = 3 × 9 = 27 years"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-ages-02",
+          "prompt": "A father is 3 times as old as his son. If the father is 36 years old now, how old will the son be after 5 years?",
+          "options": [
+            "12 years",
+            "15 years",
+            "17 years",
+            "18 years",
+            "41 years"
+          ],
+          "answer": "C",
+          "explanation": "Son now = 36 ÷ 3 = 12; after 5 years = 17.",
+          "steps": [
+            "Son's present age = 36 ÷ 3 = 12 years",
+            "After 5 years = 12 + 5 = 17 years"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-ages-03",
+          "prompt": "The sum of the ages of A and B is 50 years. A is 10 years older than B. What is A's age?",
+          "options": [
+            "25 years",
+            "35 years",
+            "20 years",
+            "40 years",
+            "30 years"
+          ],
+          "answer": "E",
+          "explanation": "A = (sum + difference) ÷ 2 = (50 + 10) ÷ 2 = 30 years.",
+          "steps": [
+            "A + B = 50 and A − B = 10",
+            "Add them: 2A = 60",
+            "A = 30 years"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-ages-04",
+          "prompt": "The present ages of A and B are in the ratio 4 : 7. If A is 24 years old, what is B's age?",
+          "options": [
+            "42 years",
+            "28 years",
+            "36 years",
+            "48 years",
+            "35 years"
+          ],
+          "answer": "A",
+          "explanation": "1 part = 24 ÷ 4 = 6, so B = 7 × 6 = 42 years.",
+          "steps": [
+            "A = 4x = 24 → x = 6",
+            "B = 7x = 42 years"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-ages-05",
+          "prompt": "Ravi is 8 years older than Sita. Four years ago, Ravi was twice as old as Sita. What is Sita's present age?",
+          "options": [
+            "8 years",
+            "16 years",
+            "10 years",
+            "12 years",
+            "14 years"
+          ],
+          "answer": "D",
+          "explanation": "Four years ago the difference (8) equalled Sita's age then, so Sita was 8 → now 12.",
+          "steps": [
+            "Let Sita now = s, Ravi now = s + 8",
+            "Four years ago: Ravi = s + 4, Sita = s − 4",
+            "s + 4 = 2(s − 4) → s + 4 = 2s − 8 → s = 12",
+            "Sita is 12 years old"
+          ],
+          "shortcut": "If one person is twice the other, the difference equals the younger person's age.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-ages-06",
+          "prompt": "The present ages of A and B are in the ratio 5 : 6. After 6 years, the ratio will be 6 : 7. What is A's present age?",
+          "options": [
+            "25 years",
+            "35 years",
+            "30 years",
+            "36 years",
+            "24 years"
+          ],
+          "answer": "C",
+          "explanation": "(5x + 6)/(6x + 6) = 6/7 → 35x + 42 = 36x + 36 → x = 6 → A = 30.",
+          "steps": [
+            "A = 5x, B = 6x",
+            "After 6 years: (5x + 6) ÷ (6x + 6) = 6 ÷ 7",
+            "7(5x + 6) = 6(6x + 6) → 35x + 42 = 36x + 36",
+            "x = 6 → A = 5 × 6 = 30 years"
+          ],
+          "shortcut": "Difference is 1 part in both ratios, and each part grew by 1 in 6 years → 1 part = 6.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-ages-07",
+          "prompt": "A man is 4 times as old as his son. After 16 years, he will be twice as old as his son. What is the man's present age?",
+          "options": [
+            "36 years",
+            "32 years",
+            "40 years",
+            "28 years",
+            "48 years"
+          ],
+          "answer": "B",
+          "explanation": "4x + 16 = 2(x + 16) → 2x = 16 → x = 8 → man = 32 years.",
+          "steps": [
+            "Son = x, man = 4x",
+            "After 16 years: 4x + 16 = 2(x + 16)",
+            "4x + 16 = 2x + 32 → x = 8",
+            "Man = 4 × 8 = 32 years"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-ages-08",
+          "prompt": "The average age of A, B and C is 30 years. The average age of A and B is 26 years. What is C's age?",
+          "options": [
+            "34 years",
+            "36 years",
+            "40 years",
+            "32 years",
+            "38 years"
+          ],
+          "answer": "E",
+          "explanation": "Sum of A, B, C = 90; sum of A, B = 52; C = 90 − 52 = 38 years.",
+          "steps": [
+            "A + B + C = 30 × 3 = 90",
+            "A + B = 26 × 2 = 52",
+            "C = 90 − 52 = 38 years"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-ages-09",
+          "prompt": "The present ages of A and B are in the ratio 7 : 9. Eight years ago, their ages were in the ratio 3 : 4. What is the sum of their present ages?",
+          "options": [
+            "112 years",
+            "120 years",
+            "128 years",
+            "144 years",
+            "136 years"
+          ],
+          "answer": "C",
+          "explanation": "4(7x − 8) = 3(9x − 8) → x = 8 → ages 56 and 72 → sum 128.",
+          "steps": [
+            "A = 7x, B = 9x",
+            "Eight years ago: (7x − 8) ÷ (9x − 8) = 3 ÷ 4",
+            "4(7x − 8) = 3(9x − 8) → 28x − 32 = 27x − 24 → x = 8",
+            "A = 56, B = 72 → sum = 128 years"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-ages-10",
+          "prompt": "The sum of the present ages of a mother and her daughter is 50 years. Five years ago, the mother was 7 times as old as the daughter. What will be the mother's age after 5 years?",
+          "options": [
+            "40 years",
+            "35 years",
+            "50 years",
+            "45 years",
+            "42 years"
+          ],
+          "answer": "D",
+          "explanation": "Daughter = 10, mother = 40 now, so mother after 5 years = 45.",
+          "steps": [
+            "Let daughter = d, mother = 50 − d",
+            "Five years ago: (50 − d − 5) = 7(d − 5) → 45 − d = 7d − 35",
+            "80 = 8d → d = 10, mother = 40",
+            "Mother after 5 years = 40 + 5 = 45 years"
+          ],
+          "shortcut": "Trap: 40 is her present age — the question asks after 5 years.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-ages-11",
+          "prompt": "Rahul's age after 8 years will be 3 times his age 8 years ago. What is Rahul's present age?",
+          "options": [
+            "12 years",
+            "24 years",
+            "18 years",
+            "20 years",
+            "16 years"
+          ],
+          "answer": "E",
+          "explanation": "x + 8 = 3(x − 8) → x + 8 = 3x − 24 → 2x = 32 → x = 16.",
+          "steps": [
+            "Let present age = x",
+            "x + 8 = 3(x − 8)",
+            "x + 8 = 3x − 24 → 2x = 32",
+            "x = 16 years"
+          ],
+          "shortcut": "Check options: 16 → after 8 = 24, 8 years ago = 8, and 24 = 3 × 8 ✓",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-ages-12",
+          "prompt": "The sum of the ages of 5 children born at intervals of 3 years each is 50 years. What is the age of the youngest child?",
+          "options": [
+            "4 years",
+            "5 years",
+            "6 years",
+            "8 years",
+            "10 years"
+          ],
+          "answer": "A",
+          "explanation": "x + (x+3) + (x+6) + (x+9) + (x+12) = 50 → 5x + 30 = 50 → x = 4.",
+          "steps": [
+            "Youngest = x; others = x+3, x+6, x+9, x+12",
+            "Sum = 5x + 30 = 50",
+            "5x = 20 → x = 4 years"
+          ],
+          "shortcut": "Middle child = average = 50 ÷ 5 = 10; youngest = 10 − 6 = 4.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-ages-13",
+          "prompt": "The average age of a husband and wife was 25 years at the time of their marriage. Six years later, they have a 4-year-old child. What is the average age of the family now?",
+          "options": [
+            "25 years",
+            "22 years",
+            "24 years",
+            "20 years",
+            "18 years"
+          ],
+          "answer": "B",
+          "explanation": "At marriage the couple's total was 50; 6 years later it is 62. Add the child: 66 ÷ 3 = 22 years.",
+          "steps": [
+            "At marriage: total age = 25 × 2 = 50",
+            "After 6 years: 50 + 6 + 6 = 62",
+            "Add the child: 62 + 4 = 66",
+            "Average of 3 people = 66 ÷ 3 = 22 years"
+          ],
+          "shortcut": "Trap: 18 years comes from forgetting to add 6 years to each spouse (54 ÷ 3).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-ages-14",
+          "prompt": "The present ages of A, B and C are in the ratio 4 : 7 : 9. Eight years ago, the sum of their ages was 56 years. What is C's present age?",
+          "options": [
+            "28 years",
+            "32 years",
+            "40 years",
+            "36 years",
+            "27 years"
+          ],
+          "answer": "D",
+          "explanation": "Present sum = 56 + 3 × 8 = 80; 20 parts = 80 → 1 part = 4 → C = 36.",
+          "steps": [
+            "Eight years ago each was 8 younger, so present sum = 56 + 8 × 3 = 80",
+            "4x + 7x + 9x = 20x = 80 → x = 4",
+            "C = 9 × 4 = 36 years"
+          ],
+          "shortcut": "Trap: using 56 as the present sum — always add 8 years for EACH of the 3 people (+24).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-ages-15",
+          "prompt": "Ten years ago, a father's age was three times his son's age. Ten years from now, the father's age will be twice his son's age. What is the ratio of their present ages (father : son)?",
+          "options": [
+            "5 : 2",
+            "3 : 1",
+            "7 : 3",
+            "9 : 4",
+            "8 : 3"
+          ],
+          "answer": "C",
+          "explanation": "F − 10 = 3(S − 10) and F + 10 = 2(S + 10) give S = 30, F = 70 → 7 : 3.",
+          "steps": [
+            "From the first condition: F = 3S − 20",
+            "Second condition: (3S − 20) + 10 = 2(S + 10) → 3S − 10 = 2S + 20",
+            "S = 30, F = 70",
+            "Ratio = 70 : 30 = 7 : 3"
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-mixture-alligation",
+      "title": "Mixture & Alligation",
+      "tagline": "Mix two things, find the ratio — the alligation cross does it in 10 seconds.",
+      "position": 12,
+      "estimated_minutes": 25,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Mixture questions are about mixing two or more things — milk and water, two types of rice at different prices, two alloys — and finding the ratio, the quantity or the final price.",
+          "When you mix a cheap item and a costly item, the mixture's price (the mean price) is always somewhere in between. Alligation is a quick rule that tells you in what ratio you must mix them to get that mean price.",
+          "Alligation rule: (Quantity of cheaper) : (Quantity of dearer) = (Dearer price − Mean price) : (Mean price − Cheaper price). The same rule works for percentages, concentrations, speeds and even interest rates.",
+          "Another common type is 'remove and replace': some liquid is taken out and replaced with water again and again. A neat formula handles that."
+        ],
+        "real_life": "A tea stall mixes ₹200/kg tea leaves with ₹300/kg tea leaves to sell a ₹260/kg blend. Using alligation: (300 − 260) : (260 − 200) = 40 : 60 = 2 : 3. So for every 2 kg of cheap tea, mix 3 kg of costly tea.",
+        "key_concepts": [
+          {
+            "title": "Ratio in a mixture",
+            "body": "If milk : water = a : b in a mixture of total Q litres, milk = Q × a ÷ (a + b) and water = Q × b ÷ (a + b).",
+            "example": "40 L with milk : water = 3 : 1 → milk 30 L, water 10 L."
+          },
+          {
+            "title": "Weighted average (mean price)",
+            "body": "Mean price = (q1 × p1 + q2 × p2) ÷ (q1 + q2).",
+            "example": "2 kg at ₹50 + 3 kg at ₹60 → (100 + 180) ÷ 5 = ₹56/kg."
+          },
+          {
+            "title": "Alligation cross",
+            "body": "Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper).",
+            "example": "₹30 and ₹40 rice to make ₹36 → (40 − 36) : (36 − 30) = 4 : 6 = 2 : 3."
+          },
+          {
+            "title": "Adding water / one component",
+            "body": "When you add only water, the quantity of milk does NOT change. Use the unchanged part to find the new amount.",
+            "example": "30 L milk + 10 L water; to make 3 : 2, water must be 20 L → add 10 L."
+          },
+          {
+            "title": "Remove and replace",
+            "body": "If x litres are taken out of V litres of pure liquid and replaced with water, n times, liquid left = V × (1 − x/V)^n.",
+            "example": "80 L milk, 8 L replaced twice → 80 × (0.9)² = 64.8 L milk."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Alligation cross",
+            "trick": "Write cheaper and dearer on top, mean in the middle, subtract diagonally (always bigger − smaller). The results give the ratio cheaper : dearer.",
+            "example": "₹20 and ₹32 → mean ₹28: (32 − 28) : (28 − 20) = 4 : 8 = 1 : 2."
+          },
+          {
+            "title": "Milk-water profit trick",
+            "trick": "If a milkman adds water and sells at cost price, profit % = water ÷ milk × 100. So water : milk = profit% : 100.",
+            "example": "25% gain → water : milk = 25 : 100 = 1 : 4."
+          },
+          {
+            "title": "Mixing equal quantities",
+            "trick": "When two mixtures are mixed in equal amounts, convert each into the fraction of milk and average the fractions.",
+            "example": "3 : 2 (0.6 milk) and 7 : 3 (0.7 milk) → average 0.65 → 13 : 7."
+          },
+          {
+            "title": "Replacement formula",
+            "trick": "Final pure = Initial × (1 − removed/total)^n.",
+            "example": "Removing 10% each time, 3 times → 0.9³ = 72.9% remains."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Find the mixing ratio",
+            "how_to_spot": "Two prices/concentrations and a target mixture value given.",
+            "approach": "Apply the alligation cross directly."
+          },
+          {
+            "name": "Find a quantity using ratio",
+            "how_to_spot": "Quantity of one item given; find the other to reach a target price.",
+            "approach": "Get the ratio via alligation, then scale using the known quantity."
+          },
+          {
+            "name": "Add/remove one component",
+            "how_to_spot": "'How much water must be added to make the ratio …'.",
+            "approach": "Keep the unchanged component fixed and use it to find the new total of the other."
+          },
+          {
+            "name": "Repeated replacement",
+            "how_to_spot": "'x litres taken out and replaced with water, repeated n times'.",
+            "approach": "Use V × (1 − x/V)^n."
+          },
+          {
+            "name": "Mixing two mixtures",
+            "how_to_spot": "Two vessels with different ratios are mixed.",
+            "approach": "Convert each to the fraction of one component; take a weighted average or use alligation on the fractions."
+          }
+        ],
+        "common_mistakes": [
+          "Putting the alligation ratio the wrong way round — the cheaper item's share comes from (dearer − mean).",
+          "Changing the milk quantity when only water is added.",
+          "Subtracting the removed amount each time in replacement (use the multiplication formula instead).",
+          "Comparing ratios without converting to the same total or the same fraction."
+        ],
+        "speed_tips": [
+          "Alligation is just weighted average backwards — use it for any 'two groups mixed' question (even marks, speeds, interest).",
+          "Convert ratios into fractions (3 : 2 → 3/5 milk) before mixing mixtures.",
+          "Check: the mean must lie between the two values; if your answer gives a ratio favouring the wrong side, flip it."
+        ],
+        "remember": [
+          "Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper)",
+          "Mean = (q1p1 + q2p2) ÷ (q1 + q2)",
+          "Part = Total × (its ratio share)",
+          "Replacement: left = V × (1 − x/V)^n",
+          "Selling watered milk at CP: profit% = water/milk × 100"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "In what ratio must rice at ₹30 per kg be mixed with rice at ₹40 per kg so that the mixture costs ₹36 per kg?",
+          "steps": [
+            "Cheaper = 30, dearer = 40, mean = 36",
+            "Cheaper share = dearer − mean = 40 − 36 = 4",
+            "Dearer share = mean − cheaper = 36 − 30 = 6",
+            "Ratio = 4 : 6 = 2 : 3"
+          ],
+          "answer": "2 : 3",
+          "options": [
+            "2 : 3",
+            "3 : 2",
+            "4 : 3",
+            "3 : 4",
+            "1 : 2"
+          ],
+          "correct": "A",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A 40-litre mixture has milk and water in the ratio 3 : 1. How much water must be added to make the ratio 3 : 2?",
+          "steps": [
+            "Milk = 40 × 3/4 = 30 L; water = 10 L",
+            "Milk stays 30 L. For ratio 3 : 2, water must be 30 × 2/3 = 20 L",
+            "Water to add = 20 − 10 = 10 litres"
+          ],
+          "answer": "10 litres",
+          "options": [
+            "20 litres",
+            "10 litres",
+            "5 litres",
+            "13.33 litres",
+            "15 litres"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A container has 80 litres of pure milk. 8 litres are taken out and replaced with water. This is done one more time. How much milk is now in the container?",
+          "steps": [
+            "Each time 8 out of 80 litres, i.e. 1/10, is removed, so 9/10 of the milk remains",
+            "After 1st replacement: 80 × 9/10 = 72 L milk",
+            "After 2nd replacement: 72 × 9/10 = 64.8 L milk",
+            "Formula check: 80 × (1 − 8/80)² = 80 × 0.81 = 64.8 L"
+          ],
+          "answer": "64.8 litres",
+          "options": [
+            "64 litres",
+            "72 litres",
+            "64.8 litres",
+            "65.6 litres",
+            "56 litres"
+          ],
+          "correct": "C",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-qa-mixture-alligation-01",
+          "prompt": "A 40-litre mixture contains milk and water in the ratio 3 : 1. How much water is in the mixture?",
+          "options": [
+            "10 litres",
+            "12 litres",
+            "8 litres",
+            "30 litres",
+            "13.3 litres"
+          ],
+          "answer": "A",
+          "explanation": "Water = 40 × 1/4 = 10 litres.",
+          "steps": [
+            "Total parts = 3 + 1 = 4",
+            "Water = 40 × 1/4 = 10 litres"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-02",
+          "prompt": "In what ratio must sugar costing ₹25/kg be mixed with sugar costing ₹35/kg to get a mixture worth ₹28/kg?",
+          "options": [
+            "3 : 7",
+            "7 : 3",
+            "5 : 2",
+            "2 : 5",
+            "4 : 3"
+          ],
+          "answer": "B",
+          "explanation": "Alligation: (35 − 28) : (28 − 25) = 7 : 3.",
+          "steps": [
+            "Cheaper share = 35 − 28 = 7",
+            "Dearer share = 28 − 25 = 3",
+            "Cheaper : dearer = 7 : 3"
+          ],
+          "shortcut": "The mean (28) is closer to the cheaper price, so more of the cheaper sugar is needed.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-03",
+          "prompt": "A 60-litre mixture contains 20% water. How many litres of water does it contain?",
+          "options": [
+            "10 litres",
+            "15 litres",
+            "20 litres",
+            "12 litres",
+            "48 litres"
+          ],
+          "answer": "D",
+          "explanation": "20% of 60 = 12 litres.",
+          "steps": [
+            "Water = 20% of 60",
+            "= 60 × 20 ÷ 100 = 12 litres"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-04",
+          "prompt": "A shopkeeper mixes 2 kg of sugar costing ₹50/kg with 3 kg of sugar costing ₹60/kg. What is the cost price of the mixture per kg?",
+          "options": [
+            "₹55",
+            "₹54",
+            "₹58",
+            "₹57",
+            "₹56"
+          ],
+          "answer": "E",
+          "explanation": "Total cost ₹280 for 5 kg → ₹56 per kg.",
+          "steps": [
+            "Cost = 2 × 50 + 3 × 60 = 100 + 180 = ₹280",
+            "Total weight = 5 kg",
+            "Price per kg = 280 ÷ 5 = ₹56"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-05",
+          "prompt": "A 60-litre mixture contains milk and water in the ratio 2 : 1. How much milk must be added to make the ratio 4 : 1?",
+          "options": [
+            "20 litres",
+            "30 litres",
+            "60 litres",
+            "40 litres",
+            "45 litres"
+          ],
+          "answer": "D",
+          "explanation": "Milk 40 L, water 20 L. Water stays 20 L; for 4 : 1 milk must be 80 L → add 40 L.",
+          "steps": [
+            "Milk = 60 × 2/3 = 40 L, water = 20 L",
+            "Water does not change. For milk : water = 4 : 1, milk = 4 × 20 = 80 L",
+            "Milk to add = 80 − 40 = 40 litres"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-06",
+          "prompt": "How many kg of rice costing ₹20/kg must be mixed with 30 kg of rice costing ₹32/kg so that the mixture costs ₹28/kg?",
+          "options": [
+            "20 kg",
+            "10 kg",
+            "12 kg",
+            "15 kg",
+            "18 kg"
+          ],
+          "answer": "D",
+          "explanation": "Alligation gives cheap : dear = 4 : 8 = 1 : 2, so cheap rice = 30 ÷ 2 = 15 kg.",
+          "steps": [
+            "Cheap share = 32 − 28 = 4, dear share = 28 − 20 = 8",
+            "Cheap : dear = 4 : 8 = 1 : 2",
+            "Dear rice = 30 kg = 2 parts → 1 part = 15 kg",
+            "Cheap rice needed = 15 kg"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-07",
+          "prompt": "Two vessels contain milk and water in the ratios 3 : 2 and 7 : 3. Equal quantities from both are mixed. What is the ratio of milk to water in the new mixture?",
+          "options": [
+            "13 : 7",
+            "10 : 5",
+            "21 : 6",
+            "5 : 3",
+            "7 : 4"
+          ],
+          "answer": "A",
+          "explanation": "Milk fractions 3/5 and 7/10 average to 13/20, so milk : water = 13 : 7.",
+          "steps": [
+            "Take 10 L from each vessel",
+            "Vessel 1: milk 6 L, water 4 L. Vessel 2: milk 7 L, water 3 L",
+            "Total: milk 13 L, water 7 L",
+            "Ratio = 13 : 7"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-08",
+          "prompt": "A milkman mixes water with milk and sells the mixture at the cost price of milk. He makes a profit of 25%. What is the ratio of water to milk in the mixture?",
+          "options": [
+            "1 : 5",
+            "1 : 3",
+            "1 : 4",
+            "4 : 1",
+            "1 : 2"
+          ],
+          "answer": "C",
+          "explanation": "Profit comes only from water: water/milk = 25/100 = 1/4.",
+          "steps": [
+            "Let cost of milk = ₹1 per litre",
+            "For 25% profit, 100 L of milk (cost ₹100) must be sold as 125 L (₹125)",
+            "So 25 L water is added to 100 L milk",
+            "Water : milk = 25 : 100 = 1 : 4"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-09",
+          "prompt": "A can contains 40 litres of pure milk. 4 litres are taken out and replaced with water. This process is done 3 times in all. What is the final ratio of milk to water in the can?",
+          "options": [
+            "7 : 3",
+            "729 : 271",
+            "81 : 19",
+            "3 : 1",
+            "729 : 1000"
+          ],
+          "answer": "B",
+          "explanation": "Milk left = 40 × (0.9)³ = 29.16 L, water = 10.84 L → 29.16 : 10.84 = 729 : 271.",
+          "steps": [
+            "Each operation keeps 36/40 = 9/10 of the milk",
+            "Milk after 3 operations = 40 × (9/10)³ = 40 × 729/1000 = 29.16 L",
+            "Water = 40 − 29.16 = 10.84 L",
+            "Ratio = 29.16 : 10.84 = 729 : 271 (multiply both by 25)"
+          ],
+          "shortcut": "Fraction of milk left = (9/10)³ = 729/1000, so water = 271/1000 → 729 : 271. Trap: 7 : 3 comes from simply subtracting 4 L of milk three times (28 : 12) — after the first round you remove mixture, not pure milk.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-10",
+          "prompt": "Alloy X has gold and copper in the ratio 5 : 3, and alloy Y has gold and copper in the ratio 1 : 3. In what ratio should X and Y be mixed to get a new alloy with gold and copper in equal amounts?",
+          "options": [
+            "1 : 2",
+            "2 : 1",
+            "3 : 2",
+            "5 : 3",
+            "3 : 1"
+          ],
+          "answer": "B",
+          "explanation": "Gold fractions: X = 5/8, Y = 1/4, target = 1/2. Alligation: (1/2 − 1/4) : (5/8 − 1/2) = 1/4 : 1/8 = 2 : 1.",
+          "steps": [
+            "Gold in X = 5/8, gold in Y = 1/4 = 2/8, target = 1/2 = 4/8",
+            "X share = target − Y = 4/8 − 2/8 = 2/8",
+            "Y share = X − target = 5/8 − 4/8 = 1/8",
+            "X : Y = 2/8 : 1/8 = 2 : 1"
+          ],
+          "shortcut": "Write all fractions with denominator 8 and use the alligation cross on the numerators: 5, 2 → 4 gives (4 − 2) : (5 − 4) = 2 : 1.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-11",
+          "prompt": "An alloy contains gold and copper in the ratio 7 : 2. How many grams of copper are there in 27 grams of the alloy?",
+          "options": [
+            "6 g",
+            "7 g",
+            "4 g",
+            "9 g",
+            "21 g"
+          ],
+          "answer": "A",
+          "explanation": "Copper = 27 × 2/9 = 6 g.",
+          "steps": [
+            "Total parts = 7 + 2 = 9",
+            "Copper = 27 × 2/9 = 6 grams"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-12",
+          "prompt": "A shopkeeper mixes 20 kg of tea costing ₹120/kg with 30 kg of tea costing ₹170/kg and sells the mixture at ₹180/kg. What is his profit percentage?",
+          "options": [
+            "15%",
+            "25%",
+            "20%",
+            "18%",
+            "12.5%"
+          ],
+          "answer": "C",
+          "explanation": "Cost per kg = (2,400 + 5,100) ÷ 50 = ₹150; profit = 30/150 = 20%.",
+          "steps": [
+            "Total cost = 20 × 120 + 30 × 170 = 2,400 + 5,100 = ₹7,500",
+            "Cost per kg = 7,500 ÷ 50 = ₹150",
+            "Profit per kg = 180 − 150 = ₹30",
+            "Profit % = 30 ÷ 150 × 100 = 20%"
+          ],
+          "shortcut": "Trap: using the simple average (₹145) gives about 24%.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-13",
+          "prompt": "A trader has 50 kg of rice. He sells part of it at 10% profit and the rest at 5% loss. Overall he gains 4%. How much rice did he sell at 10% profit?",
+          "options": [
+            "20 kg",
+            "25 kg",
+            "35 kg",
+            "30 kg",
+            "40 kg"
+          ],
+          "answer": "D",
+          "explanation": "Alligation on profit %: (4 − (−5)) : (10 − 4) = 9 : 6 = 3 : 2 → 3/5 of 50 = 30 kg.",
+          "steps": [
+            "Treat the % values like prices: 10% and −5%, mean = 4%",
+            "Share at 10% = 4 − (−5) = 9; share at −5% = 10 − 4 = 6",
+            "Ratio = 9 : 6 = 3 : 2",
+            "Rice at 10% profit = 50 × 3/5 = 30 kg"
+          ],
+          "shortcut": "Check: 30 kg at +10% and 20 kg at −5% → (3 − 1) ÷ 50 = 4% ✓",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-14",
+          "prompt": "Vessel A contains milk and water in the ratio 4 : 3 and vessel B in the ratio 2 : 3. In what ratio should the contents of A and B be mixed to get a mixture with equal amounts of milk and water?",
+          "options": [
+            "5 : 7",
+            "7 : 5",
+            "3 : 2",
+            "4 : 3",
+            "6 : 5"
+          ],
+          "answer": "B",
+          "explanation": "Milk fractions: A = 4/7, B = 2/5, target = 1/2. A : B = (1/2 − 2/5) : (4/7 − 1/2) = 1/10 : 1/14 = 7 : 5.",
+          "steps": [
+            "Milk in A = 4/7, milk in B = 2/5, target = 1/2",
+            "A's share = 1/2 − 2/5 = 1/10",
+            "B's share = 4/7 − 1/2 = 1/14",
+            "A : B = 1/10 : 1/14 = 14 : 10 = 7 : 5"
+          ],
+          "shortcut": "Trap: 5 : 7 is the ratio written the wrong way round.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-mixture-alligation-15",
+          "prompt": "30 litres of a solution containing 20% alcohol is mixed with 20 litres of a solution containing 45% alcohol. How much water must be added to the mixture so that it contains 25% alcohol?",
+          "options": [
+            "5 litres",
+            "15 litres",
+            "12 litres",
+            "8 litres",
+            "10 litres"
+          ],
+          "answer": "E",
+          "explanation": "Alcohol = 6 + 9 = 15 L in 50 L. For 25%, total must be 15 ÷ 0.25 = 60 L → add 10 L water.",
+          "steps": [
+            "Alcohol = 20% of 30 + 45% of 20 = 6 + 9 = 15 litres",
+            "Current total = 50 L (that is 30% alcohol)",
+            "Alcohol stays 15 L; for 25%, total = 15 ÷ 0.25 = 60 L",
+            "Water to add = 60 − 50 = 10 litres"
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-data-interpretation",
+      "title": "Data Interpretation",
+      "tagline": "Read the table calmly, then it is just percentages, ratios and averages.",
+      "position": 13,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Data Interpretation (DI) gives you a table, bar chart, line graph or pie chart and asks 4–5 questions on it. In bank exams, DI sets carry a lot of marks, so they are very important.",
+          "DI does not need new formulas. It uses the basics you already know: totals, averages, percentages, percentage change and ratios. The real skill is reading the data correctly and calculating fast.",
+          "First spend 15–20 seconds understanding the data: what each row and column means and the units (in hundreds? in ₹ lakh?). Then answer each question by picking only the numbers you need."
+        ],
+        "real_life": "Your monthly electricity bill table — units used each month — is DI. 'Which month had the biggest jump?' and 'What was the average monthly bill?' are exactly the kind of questions the exam asks.",
+        "key_concepts": [
+          {
+            "title": "Total and average",
+            "body": "Total = add all values. Average = total ÷ number of values.",
+            "example": "Sales 30, 45, 40, 50, 35 → total 200, average 40."
+          },
+          {
+            "title": "Percentage change",
+            "body": "% change = (New − Old) ÷ Old × 100. Positive = increase, negative = decrease.",
+            "example": "40 → 50: (10 ÷ 40) × 100 = 25% increase."
+          },
+          {
+            "title": "'A is what % of B'",
+            "body": "= A ÷ B × 100. The number after 'of' goes in the denominator.",
+            "example": "35 is what % of 40 → 35/40 × 100 = 87.5%."
+          },
+          {
+            "title": "Ratio",
+            "body": "Write both values, divide by their HCF to simplify.",
+            "example": "35 : 65 → divide by 5 → 7 : 13."
+          },
+          {
+            "title": "Units",
+            "body": "Always check the unit line (in hundreds, thousands, ₹ lakh, crore). Options may be in a different unit.",
+            "example": "45 (in hundreds) = 4,500 accounts."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Fraction-percent table",
+            "trick": "Know 1/2 = 50%, 1/3 = 33.33%, 1/4 = 25%, 1/5 = 20%, 1/6 = 16.67%, 1/7 ≈ 14.28%, 1/8 = 12.5%, 1/9 ≈ 11.11%, 1/10 = 10%.",
+            "example": "7/8 = 87.5% instantly."
+          },
+          {
+            "title": "Compare growth without full calculation",
+            "trick": "To find the highest % increase, compare (increase ÷ old) as fractions; often you can see the winner without exact percentages.",
+            "example": "10/40 = 1/4, 15/50 = 3/10 → 3/10 is bigger."
+          },
+          {
+            "title": "Approximation",
+            "trick": "When options are far apart, round numbers to the nearest easy value and estimate.",
+            "example": "31/210 ≈ 30/200 = 15% → choose the option near 15%."
+          },
+          {
+            "title": "Sum once, reuse",
+            "trick": "Many questions in one set need column totals or averages — calculate them once and write them beside the table.",
+            "example": "Write total of each column at the bottom before starting questions."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Total / average",
+            "how_to_spot": "'What is the total…', 'average number of…'.",
+            "approach": "Add the needed values carefully; divide by count for average."
+          },
+          {
+            "name": "Percentage change",
+            "how_to_spot": "'percentage increase/decrease from year 1 to year 2'.",
+            "approach": "(New − Old) ÷ Old × 100. Old value is always the base."
+          },
+          {
+            "name": "Ratio of two values",
+            "how_to_spot": "'ratio of A in 2024 to B in 2025'.",
+            "approach": "Pick the two numbers, simplify by HCF."
+          },
+          {
+            "name": "Percentage of",
+            "how_to_spot": "'X is what percent of Y'.",
+            "approach": "X ÷ Y × 100; Y comes after 'of'."
+          },
+          {
+            "name": "Maximum / minimum comparison",
+            "how_to_spot": "'Which branch had the highest…'.",
+            "approach": "Compute the measure for each row quickly (fractions are enough) and compare."
+          }
+        ],
+        "common_mistakes": [
+          "Using the new value as the base in percentage change — the base is the OLD value.",
+          "Ignoring units like 'in hundreds' or '₹ lakh'.",
+          "Reading the wrong row or column under time pressure — put your finger/pen on the row.",
+          "Rounding too early in multi-step calculations."
+        ],
+        "speed_tips": [
+          "Spend 15–20 seconds understanding the table before the first question.",
+          "Write column totals once; many questions reuse them.",
+          "Look at the options before calculating — if they are far apart, approximate.",
+          "Skip a very calculation-heavy question and come back later; other questions in the set may be easy."
+        ],
+        "remember": [
+          "% change = (New − Old) ÷ Old × 100",
+          "A as % of B = A ÷ B × 100",
+          "Average = Total ÷ Count",
+          "Ratio: divide both by HCF",
+          "Always check the units"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A table shows a shop's sales: Mon 20, Tue 30, Wed 25, Thu 35, Fri 40 (in ₹ thousand). What is the average daily sale?",
+          "steps": [
+            "Total = 20 + 30 + 25 + 35 + 40 = 150",
+            "Number of days = 5",
+            "Average = 150 ÷ 5 = 30 → ₹30 thousand = ₹30,000"
+          ],
+          "answer": "₹30,000",
+          "options": [
+            "₹25,000",
+            "₹35,000",
+            "₹1,50,000",
+            "₹30,000",
+            "₹37,500"
+          ],
+          "correct": "D",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A company's profit was ₹80 lakh in 2024 and ₹92 lakh in 2025. What is the percentage increase?",
+          "steps": [
+            "Increase = 92 − 80 = ₹12 lakh",
+            "% increase = 12 ÷ 80 × 100 (old value is the base)",
+            "= 0.15 × 100 = 15%"
+          ],
+          "answer": "15%",
+          "options": [
+            "12%",
+            "13.04%",
+            "18%",
+            "20%",
+            "15%"
+          ],
+          "correct": "E",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Branch A opened 45 accounts in 2024 and 54 in 2025; Branch B opened 60 in 2024 and 69 in 2025. Which branch had the higher percentage increase, and by how many percentage points?",
+          "steps": [
+            "A: increase = 9 → 9 ÷ 45 × 100 = 20%",
+            "B: increase = 9 → 9 ÷ 60 × 100 = 15%",
+            "Same increase, but A started from a smaller base, so its % is higher",
+            "A is higher by 20 − 15 = 5 percentage points"
+          ],
+          "answer": "Branch A, by 5 percentage points",
+          "options": [
+            "Branch A, by 5 percentage points",
+            "Branch B, by 5 percentage points",
+            "Both equal, 0 percentage points",
+            "Branch A, by 9 percentage points",
+            "Branch B, by 15 percentage points"
+          ],
+          "correct": "A",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-qa-data-interpretation-01",
+          "passage": "The table shows the number of new savings accounts opened (in hundreds) by five branches of a bank in two years.\n\nBranch | 2024 | 2025\nP | 40 | 50\nQ | 35 | 42\nR | 60 | 54\nS | 25 | 30\nT | 50 | 65",
+          "prompt": "What is the total number of accounts (in hundreds) opened by all five branches in 2025?",
+          "options": [
+            "236",
+            "241",
+            "231",
+            "246",
+            "210"
+          ],
+          "answer": "B",
+          "explanation": "50 + 42 + 54 + 30 + 65 = 241 (hundred).",
+          "steps": [
+            "Add the 2025 column: 50 + 42 = 92",
+            "92 + 54 = 146; 146 + 30 = 176",
+            "176 + 65 = 241"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-data-interpretation-02",
+          "passage": "The table shows the number of new savings accounts opened (in hundreds) by five branches of a bank in two years.\n\nBranch | 2024 | 2025\nP | 40 | 50\nQ | 35 | 42\nR | 60 | 54\nS | 25 | 30\nT | 50 | 65",
+          "prompt": "What is the percentage increase in the number of accounts opened by branch P from 2024 to 2025?",
+          "options": [
+            "20%",
+            "10%",
+            "25%",
+            "30%",
+            "22.5%"
+          ],
+          "answer": "C",
+          "explanation": "(50 − 40) ÷ 40 × 100 = 25%.",
+          "steps": [
+            "Increase = 50 − 40 = 10",
+            "% increase = 10 ÷ 40 × 100 = 25%"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-data-interpretation-03",
+          "passage": "The table shows the number of new savings accounts opened (in hundreds) by five branches of a bank in two years.\n\nBranch | 2024 | 2025\nP | 40 | 50\nQ | 35 | 42\nR | 60 | 54\nS | 25 | 30\nT | 50 | 65",
+          "prompt": "What is the ratio of accounts opened by branch Q in 2024 to those opened by branch T in 2025?",
+          "options": [
+            "7 : 10",
+            "7 : 12",
+            "6 : 13",
+            "7 : 13",
+            "5 : 9"
+          ],
+          "answer": "D",
+          "explanation": "Q (2024) = 35, T (2025) = 65 → 35 : 65 = 7 : 13.",
+          "steps": [
+            "Q in 2024 = 35, T in 2025 = 65",
+            "Divide both by 5: 7 : 13"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-data-interpretation-04",
+          "passage": "The table shows the number of new savings accounts opened (in hundreds) by five branches of a bank in two years.\n\nBranch | 2024 | 2025\nP | 40 | 50\nQ | 35 | 42\nR | 60 | 54\nS | 25 | 30\nT | 50 | 65",
+          "prompt": "Which branch had the highest percentage increase in accounts opened from 2024 to 2025?",
+          "options": [
+            "P",
+            "Q",
+            "S",
+            "R",
+            "T"
+          ],
+          "answer": "E",
+          "explanation": "T: 15/50 = 30% is the highest (P 25%, Q 20%, S 20%, R −10%).",
+          "steps": [
+            "P: 10/40 = 25%",
+            "Q: 7/35 = 20%",
+            "R: −6/60 = −10% (decrease)",
+            "S: 5/25 = 20%",
+            "T: 15/50 = 30% → highest"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-data-interpretation-05",
+          "passage": "The table shows the number of new savings accounts opened (in hundreds) by five branches of a bank in two years.\n\nBranch | 2024 | 2025\nP | 40 | 50\nQ | 35 | 42\nR | 60 | 54\nS | 25 | 30\nT | 50 | 65",
+          "prompt": "By approximately what percent is the total number of accounts opened in 2025 more than that in 2024?",
+          "options": [
+            "12.4%",
+            "14.8%",
+            "16.2%",
+            "13.5%",
+            "17.9%"
+          ],
+          "answer": "B",
+          "explanation": "Total 2024 = 210, total 2025 = 241; (31 ÷ 210) × 100 ≈ 14.8%.",
+          "steps": [
+            "Total 2024 = 40 + 35 + 60 + 25 + 50 = 210",
+            "Total 2025 = 241 (from Q1)",
+            "Increase = 241 − 210 = 31",
+            "% increase = 31 ÷ 210 × 100 ≈ 14.76% ≈ 14.8%"
+          ],
+          "shortcut": "31/210 is a bit less than 31.5/210 = 15% → pick 14.8%.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-data-interpretation-06",
+          "passage": "The table shows the monthly sales (in ₹ lakh) of mobiles and laptops by an electronics store.\n\nMonth | Mobiles | Laptops\nJan | 30 | 20\nFeb | 45 | 25\nMar | 40 | 35\nApr | 50 | 30\nMay | 35 | 40",
+          "prompt": "What is the total sales of laptops (in ₹ lakh) over the five months?",
+          "options": [
+            "140",
+            "145",
+            "150",
+            "155",
+            "200"
+          ],
+          "answer": "C",
+          "explanation": "20 + 25 + 35 + 30 + 40 = ₹150 lakh.",
+          "steps": [
+            "Add the Laptops column: 20 + 25 = 45",
+            "45 + 35 = 80; 80 + 30 = 110",
+            "110 + 40 = 150"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-data-interpretation-07",
+          "passage": "The table shows the monthly sales (in ₹ lakh) of mobiles and laptops by an electronics store.\n\nMonth | Mobiles | Laptops\nJan | 30 | 20\nFeb | 45 | 25\nMar | 40 | 35\nApr | 50 | 30\nMay | 35 | 40",
+          "prompt": "In which month was the total sales (mobiles + laptops) the highest?",
+          "options": [
+            "Apr",
+            "Feb",
+            "Mar",
+            "May",
+            "Jan"
+          ],
+          "answer": "A",
+          "explanation": "Totals: Jan 50, Feb 70, Mar 75, Apr 80, May 75 → April is highest.",
+          "steps": [
+            "Jan 30 + 20 = 50",
+            "Feb 45 + 25 = 70",
+            "Mar 40 + 35 = 75",
+            "Apr 50 + 30 = 80",
+            "May 35 + 40 = 75 → April (80) is highest"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-data-interpretation-08",
+          "passage": "The table shows the monthly sales (in ₹ lakh) of mobiles and laptops by an electronics store.\n\nMonth | Mobiles | Laptops\nJan | 30 | 20\nFeb | 45 | 25\nMar | 40 | 35\nApr | 50 | 30\nMay | 35 | 40",
+          "prompt": "What is the average monthly sales of mobiles (in ₹ lakh)?",
+          "options": [
+            "38",
+            "40",
+            "42",
+            "45",
+            "36"
+          ],
+          "answer": "B",
+          "explanation": "Total mobiles = 200; average = 200 ÷ 5 = ₹40 lakh.",
+          "steps": [
+            "Total = 30 + 45 + 40 + 50 + 35 = 200",
+            "Average = 200 ÷ 5 = 40"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-data-interpretation-09",
+          "passage": "The table shows the monthly sales (in ₹ lakh) of mobiles and laptops by an electronics store.\n\nMonth | Mobiles | Laptops\nJan | 30 | 20\nFeb | 45 | 25\nMar | 40 | 35\nApr | 50 | 30\nMay | 35 | 40",
+          "prompt": "Laptop sales in March are what percent of mobile sales in March?",
+          "options": [
+            "80%",
+            "85%",
+            "114.3%",
+            "87.5%",
+            "90%"
+          ],
+          "answer": "D",
+          "explanation": "35 ÷ 40 × 100 = 87.5%.",
+          "steps": [
+            "Laptops (Mar) = 35, Mobiles (Mar) = 40",
+            "35 ÷ 40 = 7/8 = 0.875",
+            "= 87.5%"
+          ],
+          "shortcut": "7/8 = 87.5% from the fraction table.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-data-interpretation-10",
+          "passage": "The table shows the monthly sales (in ₹ lakh) of mobiles and laptops by an electronics store.\n\nMonth | Mobiles | Laptops\nJan | 30 | 20\nFeb | 45 | 25\nMar | 40 | 35\nApr | 50 | 30\nMay | 35 | 40",
+          "prompt": "In June, mobile sales increased by 20% over May and laptop sales decreased by 10% from May. What was the total sales (mobiles + laptops) in June (in ₹ lakh)?",
+          "options": [
+            "75",
+            "76",
+            "80",
+            "84",
+            "78"
+          ],
+          "answer": "E",
+          "explanation": "Mobiles = 35 × 1.2 = 42; laptops = 40 × 0.9 = 36; total = ₹78 lakh.",
+          "steps": [
+            "Mobiles in June = 35 + 20% of 35 = 35 + 7 = 42",
+            "Laptops in June = 40 − 10% of 40 = 40 − 4 = 36",
+            "Total = 42 + 36 = 78"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-data-interpretation-11",
+          "passage": "The pie chart (described below) shows how a family spends its total monthly budget of ₹60,000.\n\nItem | Share of budget\nRent | 25%\nFood | 30%\nEducation | 15%\nTransport | 10%\nSavings | 20%",
+          "prompt": "How much does the family spend on food every month?",
+          "options": [
+            "₹15,000",
+            "₹20,000",
+            "₹18,000",
+            "₹12,000",
+            "₹16,000"
+          ],
+          "answer": "C",
+          "explanation": "30% of ₹60,000 = ₹18,000.",
+          "steps": [
+            "Food share = 30%",
+            "30% of 60,000 = 60,000 × 30 ÷ 100 = ₹18,000"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-data-interpretation-12",
+          "passage": "The pie chart (described below) shows how a family spends its total monthly budget of ₹60,000.\n\nItem | Share of budget\nRent | 25%\nFood | 30%\nEducation | 15%\nTransport | 10%\nSavings | 20%",
+          "prompt": "If drawn as a pie chart, what would be the central angle of the sector for Education?",
+          "options": [
+            "54°",
+            "60°",
+            "45°",
+            "36°",
+            "72°"
+          ],
+          "answer": "A",
+          "explanation": "15% of 360° = 54°.",
+          "steps": [
+            "Whole pie = 360° = 100%",
+            "Education = 15% → 360 × 15 ÷ 100 = 54°"
+          ],
+          "shortcut": "Each 10% = 36°, so 15% = 36 + 18 = 54°.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-data-interpretation-13",
+          "passage": "The pie chart (described below) shows how a family spends its total monthly budget of ₹60,000.\n\nItem | Share of budget\nRent | 25%\nFood | 30%\nEducation | 15%\nTransport | 10%\nSavings | 20%",
+          "prompt": "Next month the rent goes up by 12%, while the rupee amounts of all other items stay the same. By what percent does the family's total monthly spending increase?",
+          "options": [
+            "12%",
+            "3%",
+            "2.5%",
+            "4%",
+            "3.5%"
+          ],
+          "answer": "B",
+          "explanation": "Rent rises by 12% of ₹15,000 = ₹1,800; 1,800 ÷ 60,000 = 3%.",
+          "steps": [
+            "Rent = 25% of 60,000 = ₹15,000",
+            "Increase = 12% of 15,000 = ₹1,800",
+            "Total increase % = 1,800 ÷ 60,000 × 100 = 3%"
+          ],
+          "shortcut": "Quick way: 12% of a 25% share = 0.12 × 25 = 3%. Trap: 12% applies only to rent, not the whole budget.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-data-interpretation-14",
+          "passage": "The pie chart (described below) shows how a family spends its total monthly budget of ₹60,000.\n\nItem | Share of budget\nRent | 25%\nFood | 30%\nEducation | 15%\nTransport | 10%\nSavings | 20%",
+          "prompt": "Next year the family's total budget rises by 20%, but the amount spent on food stays exactly the same. What will be food's new share of the budget?",
+          "options": [
+            "30%",
+            "24%",
+            "36%",
+            "25%",
+            "27.5%"
+          ],
+          "answer": "D",
+          "explanation": "New budget = ₹72,000, food stays ₹18,000 → 18,000 ÷ 72,000 = 25%.",
+          "steps": [
+            "Food this year = ₹18,000",
+            "New budget = 60,000 + 20% = ₹72,000",
+            "New share = 18,000 ÷ 72,000 × 100 = 25%"
+          ],
+          "shortcut": "Trap: 24% = 30% − 20% of 30% treats the change as a percentage cut; 36% goes the wrong way.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-data-interpretation-15",
+          "passage": "The pie chart (described below) shows how a family spends its total monthly budget of ₹60,000.\n\nItem | Share of budget\nRent | 25%\nFood | 30%\nEducation | 15%\nTransport | 10%\nSavings | 20%",
+          "prompt": "The family divides one month's savings between a fixed deposit and a mutual fund in the ratio 3 : 1. The fixed deposit earns 8% simple interest per annum. How much interest will the fixed deposit earn in 2 years?",
+          "options": [
+            "₹1,920",
+            "₹1,200",
+            "₹1,440",
+            "₹960",
+            "₹1,500"
+          ],
+          "answer": "C",
+          "explanation": "Savings = ₹12,000; FD = 3/4 × 12,000 = ₹9,000; SI = 9,000 × 8 × 2 ÷ 100 = ₹1,440.",
+          "steps": [
+            "Savings = 20% of 60,000 = ₹12,000",
+            "FD share = 12,000 × 3/4 = ₹9,000",
+            "SI = 9,000 × 8 × 2 ÷ 100 = ₹1,440"
+          ],
+          "shortcut": "Trap: ₹1,920 is the interest on the full ₹12,000.",
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

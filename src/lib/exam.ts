@@ -2,7 +2,7 @@ import { cookies } from "next/headers";
 import { EXAM_FAMILIES, EXAMS, examKey, familyOf, type ExamKey } from "@/lib/mock-plan";
 
 /**
- * Which exam the app is focused on (J&K Bank PO Prelims / Mains, Ladakh SSB Paper-I).
+ * Which exam the app is focused on (J&K Bank PO Prelims / Mains, Ladakh SSB Paper-I, RBI Grade A Phase I).
  * Every learner can prepare for all of them; the menu at the top right picks one and a cookie remembers it.
  */
 export const EXAM_COOKIE = "pn_exam";

@@ -1,0 +1,620 @@
+{
+  "subject": {
+    "slug": "rga-descriptive",
+    "name": "Paper II: Descriptive English",
+    "description": "Essays and précis for the 45-minute Paper II, with planning steps and model answers.",
+    "icon": "pen",
+    "color": "rose",
+    "position": 35,
+    "track": "rbi",
+    "kind": "descriptive"
+  },
+  "topics": [
+    {
+      "slug": "rga-essay-writing",
+      "title": "Essay Writing for Paper II",
+      "tagline": "Plan in 2 minutes, type in 12: a balanced 250–300 word essay on economy and banking themes.",
+      "position": 1,
+      "estimated_minutes": 45,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Paper II of RBI Grade A Phase I is a descriptive English test typed on a keyboard: 30 marks in 45 minutes, made up of two essays of 10 marks each and one précis of 10 marks. A sensible split is about 15 minutes per essay and 15 minutes for the précis, so you must plan quickly and type steadily.",
+          "The essay topics come from the world an RBI officer works in: inflation and interest rates, banking and fintech, financial inclusion, the government's finances, climate and sustainable finance, and India's growth story. The examiner wants to see that you understand the issue, can arrange ideas logically and can write clean, simple English. Fancy words do not earn marks; clear thinking does.",
+          "A good RBI essay of about 250–300 words has four parts: an introduction that defines the issue and says why it matters now, two or three body paragraphs (one idea each, ideally with a fact or example), a short paragraph that shows the other side or the challenges, and a way forward that ends on a balanced, practical note.",
+          "You are not expected to quote exact statistics. One or two safe, well-known facts (for example, 'the RBI targets 4% consumer price inflation with a band of 2–6%') make an essay look informed. A doubtful number looks worse than no number, so use only facts you are sure of."
+        ],
+        "real_life": "Think of how the RBI Governor explains a policy decision: first the situation (inflation, growth), then the reasons for the decision, then the risks, and finally the guidance for the future. A Paper II essay follows the same path: issue, analysis, challenges, way forward.",
+        "key_concepts": [
+          {
+            "title": "The 4-part RBI essay shape",
+            "body": "Introduction (40–50 words) → Body: 2–3 paragraphs of 50–60 words each → Challenges/other side (40–50 words) → Way forward and conclusion (40–50 words). This gives about 250–300 words, which fits 15–20 minutes of typing."
+          },
+          {
+            "title": "Introduction: define + why now",
+            "body": "In two or three sentences, say what the topic is and why it matters today. For example: 'The digital rupee is a digital form of currency issued by the Reserve Bank. With UPI already popular, the real question is what extra value it offers.' Avoid long histories."
+          },
+          {
+            "title": "Body: one idea, one paragraph",
+            "body": "Open each paragraph with a topic sentence, explain it, and support it with a fact, a scheme or an example (PEE: Point, Explain, Example). Useful lenses for economy topics are: households, businesses, banks, government and the wider economy."
+          },
+          {
+            "title": "Balance earns marks",
+            "body": "RBI essays reward a balanced view. Always include a paragraph of challenges or risks: costs, inequality, implementation gaps, privacy, fiscal pressure. Then show how they can be handled. One-sided praise or criticism looks immature."
+          },
+          {
+            "title": "Way forward, not just 'in conclusion'",
+            "body": "End with 2–3 specific, practical steps (who should do what) and one closing line that links back to the introduction. Do not introduce a new argument in the last paragraph."
+          },
+          {
+            "title": "How Paper II is likely to be judged",
+            "body": "Relevance to the topic, organisation and flow, quality of ideas (including awareness of the economy), and language accuracy (grammar, spelling, punctuation). Typing errors count as spelling errors, so keep 1–2 minutes to proofread."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "The 2-minute plan: D-I-C-W",
+            "trick": "Before typing, note four headings: Define (what is it?), Impact (2–3 benefits or effects), Challenges (2 risks), Way forward (2–3 steps). Put two words under each. Your essay is then just these notes in full sentences.",
+            "example": "Topic 'Financial inclusion': Define: access to affordable financial services. Impact: savings, credit, DBT, insurance. Challenges: dormant accounts, low digital literacy, fraud. Way forward: use of accounts, literacy, women-led SHGs."
+          },
+          {
+            "title": "Keep a bank of safe facts",
+            "trick": "Memorise 10–12 stable facts you can use across topics: the inflation target of 4% ± 2% under flexible inflation targeting (since 2016), the 6-member MPC, UPI (2016), the e₹ pilots (from 2022), PMJDY (2014), IBC (2016), the RBI regulatory sandbox (2019), CGTMSE for MSE loans, sovereign green bonds (2023), and India's net-zero goal of 2070.",
+            "example": "In a fintech essay: 'The RBI's regulatory sandbox, launched in 2019, lets new products be tested under supervision before a full launch.'"
+          },
+          {
+            "title": "Openings that work for economy topics",
+            "trick": "Use (1) a simple everyday scene, (2) a sharp question, or (3) a one-line definition plus 'why now'. Keep it to 2–3 sentences.",
+            "example": "'When vegetable prices double in a month, a family's budget feels it before any statistics do. Keeping inflation low and stable is therefore the first duty of a central bank.'"
+          },
+          {
+            "title": "Linkers for analytical writing",
+            "trick": "Cause and effect: as a result, consequently, this means. Contrast: however, on the other hand, yet. Adding: moreover, besides, equally. Concluding: on balance, therefore, the way forward is.",
+            "example": "'Digital lending widens access. However, it also brings risks of mis-selling and data misuse. On balance, regulation should target the risks, not the innovation.'"
+          },
+          {
+            "title": "The balanced conclusion formula",
+            "trick": "On-balance line + 2 or 3 actions by named actors (RBI, government, banks, citizens) + a closing line that echoes the introduction.",
+            "example": "'On balance, the digital rupee is a useful complement to cash and UPI. If the RBI protects privacy, banks build easy wallets and users are educated, it can make payments cheaper and safer. Money may change its form; trust must not.'"
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Policy or framework topic",
+            "how_to_spot": "Names a policy tool or framework: 'Inflation targeting in India', 'Fiscal-monetary coordination', 'Regulation of fintech'.",
+            "approach": "Define the framework → why it was adopted → how it works / what it has achieved → criticisms → reforms or way forward."
+          },
+          {
+            "name": "Opportunity-and-risk topic",
+            "how_to_spot": "Names a new trend or technology: 'Digital rupee', 'Cyber security in banking', 'Climate finance'.",
+            "approach": "Intro with the trend → 2 opportunities → 2 risks → safeguards and roles of RBI, government, banks and users."
+          },
+          {
+            "name": "Problem-solution topic",
+            "how_to_spot": "Names a problem: 'Bad loans in banks', 'MSME credit gap', 'Financial exclusion'.",
+            "approach": "Describe the problem and its causes → its impact on the economy → what has been done → what more is needed."
+          },
+          {
+            "name": "Outlook or assessment topic",
+            "how_to_spot": "Asks for a judgement: 'India's growth outlook', 'Can India become a developed economy by 2047?'",
+            "approach": "State the current position → strengths (drivers) → headwinds (risks) → a clear, reasoned verdict with conditions."
+          }
+        ],
+        "common_mistakes": [
+          "Writing a history lesson in the introduction instead of defining the issue and saying why it matters now.",
+          "Quoting numbers you are not sure of. A wrong figure in an RBI paper damages credibility more than a missing one.",
+          "Giving only praise or only criticism. Without a challenges paragraph the essay looks one-sided.",
+          "Writing one long block of text. Press Enter twice between paragraphs so the structure is visible on screen.",
+          "Spending 25 minutes on the first essay and rushing the second essay and the précis.",
+          "Ending with a vague line like 'everyone should work together' instead of specific actions."
+        ],
+        "speed_tips": [
+          "Use the 15-15-15 split: about 15 minutes for each essay and 15 for the précis. Within an essay: 2 minutes planning, 11–12 typing, 1–2 proofreading.",
+          "Type the body paragraphs first if the introduction does not come to you; then go back and add a 2-sentence opening.",
+          "Practise typing on a plain editor with spell-check switched off, because the exam interface may not correct your spelling.",
+          "Keep sentences between 12 and 20 words. Short sentences are faster to type and carry fewer grammar errors."
+        ],
+        "remember": [
+          "Paper II: 2 essays (10 marks each) + 1 précis (10 marks) = 30 marks in 45 minutes.",
+          "Shape: Define → 2–3 impact paragraphs → challenges → way forward.",
+          "Plan with D-I-C-W in 2 minutes.",
+          "One paragraph = one idea, backed by a fact or example.",
+          "Use only facts you are sure of: the 4% ± 2% target, PMJDY, UPI, IBC, the e₹ pilots, CGTMSE.",
+          "Always show balance, then give practical steps by named actors.",
+          "Leave 1–2 minutes to proofread: typing errors count as spelling errors."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Write an essay of about 250 words on 'Should India move towards a less-cash economy?'",
+          "steps": [
+            "Define: a less-cash economy uses digital payments for most transactions, while cash remains available.",
+            "Impact 1: digital payments are faster, cheaper and leave a record, which helps tax collection and credit history.",
+            "Impact 2: lower cost of printing, storing and moving cash; less scope for counterfeit notes.",
+            "Challenges: digital divide, fraud, network failures, privacy, people who depend on cash.",
+            "Way forward: keep cash as a choice, invest in literacy and security, offline payment options. Verdict: less-cash, not cashless."
+          ],
+          "answer": "Not long ago, a cup of tea was always paid for with coins. Today, even a roadside stall has a QR code. India's rapid adoption of digital payments raises a natural question: should the country deliberately move towards using less cash?\n\nThe case for doing so is strong. Digital payments are quick, cheap and available at any hour. Every transaction leaves a record, which helps small traders build a credit history and makes it harder to hide income from tax. A customer who once needed collateral can now be judged on years of payment data.\n\nThere are also savings for the economy. Printing, transporting, storing and protecting currency notes costs money. Digital money reduces these costs and leaves less room for counterfeit notes.\n\nHowever, a sudden push away from cash would hurt many people. Elderly citizens, workers in the informal sector and residents of areas with weak networks still depend on cash. Digital fraud is rising, and a network failure can stop all transactions at once. Questions about the privacy of payment data also need answers.\n\nThe sensible goal is therefore a less-cash economy, not a cashless one. The government and the RBI should keep cash freely available, improve rural connectivity and support offline payment options. Banks must invest in fraud prevention and in teaching customers simple safety habits.\n\nOn balance, digital payments can make the economy more efficient and transparent. If people move by choice rather than by force, India can enjoy the benefits of digital money without leaving anyone behind.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Write an essay of about 250 words on 'Food inflation and the household budget'.",
+          "steps": [
+            "Define: food inflation is a rise in the prices of food items such as vegetables, pulses and cereals.",
+            "Impact: poorer families spend a larger share of income on food, so they are hit hardest; it can also push up inflation expectations.",
+            "Causes: supply shocks from erratic weather, storage and transport losses, global prices of edible oils.",
+            "Policy: the RBI looks through temporary food shocks but acts if expectations rise; the government uses buffer stocks, imports and storage.",
+            "Way forward: cold chains, crop diversification, better market links, climate-resilient farming."
+          ],
+          "answer": "When the price of tomatoes or onions doubles in a month, every kitchen in India feels it. Food inflation is not just a statistic; it decides what a poor family can put on its plate.\n\nFood price rises hurt the poor the most. A low-income household spends a much larger share of its income on food than a rich one, so the same price rise takes a bigger bite out of its budget. Savings fall, and spending on education or health is often cut.\n\nMost food price spikes in India are caused by supply shocks. Unseasonal rain, heatwaves and floods damage crops. Weak storage and transport mean that a large part of fruit and vegetable output is wasted before it reaches markets. Global prices of items such as edible oils also play a role.\n\nThis makes policy tricky. Higher interest rates cannot grow more vegetables, so the RBI usually looks through short-lived food shocks. But if high food prices last long, people begin to expect higher inflation in general, and the RBI must then act. The government, for its part, uses buffer stocks, imports and export curbs to calm prices.\n\nThe lasting solution lies on the supply side: cold storage and warehouses, better links between farmers and markets, crop diversification and climate-resilient farming practices.\n\nIn short, stable food prices need both a watchful central bank and a stronger farm supply chain. Only then can the household budget stop swinging with every change in the weather.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Write an essay of about 250 words on 'Deposit insurance and depositor confidence'.",
+          "steps": [
+            "Define: deposit insurance protects bank depositors up to a limit if a bank fails; in India it is provided by DICGC, a subsidiary of the RBI.",
+            "Why it matters: banking runs on trust; insurance prevents panic withdrawals and protects small savers.",
+            "Recent improvements: the cover was raised to ₹5 lakh per depositor per bank in 2020, and the law was amended in 2021 so depositors of a bank under restrictions get money within about 90 days.",
+            "Challenges: moral hazard, limited cover for large depositors, and the need for strong supervision.",
+            "Way forward: risk-based premiums, timely supervision, awareness among depositors."
+          ],
+          "answer": "Banking runs on trust. A depositor hands over hard-earned savings believing they can be withdrawn whenever needed. Deposit insurance exists to protect that trust when a bank runs into trouble.\n\nIn India, deposits are insured by the Deposit Insurance and Credit Guarantee Corporation (DICGC), a subsidiary of the RBI. Since 2020, each depositor is covered for up to ₹5 lakh per bank, including principal and interest. This means the vast majority of ordinary savers are fully protected.\n\nThe scheme matters for the whole system, not just for individuals. When people know their money is safe, they do not rush to withdraw it at the first rumour. This prevents a problem at one weak bank from turning into a panic that spreads to healthy banks.\n\nSpeed is as important as the amount. A 2021 amendment to the law allows depositors of a bank placed under restrictions to receive their insured money within about 90 days, instead of waiting for years.\n\nDeposit insurance has limits, however. Large depositors are only partly covered, and generous insurance can make some banks careless, because depositors stop checking how their bank is run. Insurance is therefore no substitute for strong regulation and supervision.\n\nThe way forward is to combine insurance with early supervisory action, consider risk-based premiums so that riskier banks pay more, and make depositors aware of their cover. A safety net works best when it is rarely needed.",
+          "difficulty": "medium"
+        }
+      ],
+      "tasks": [
+        {
+          "id": "rga-essay-writing-t01",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250–300 words on 'Inflation Targeting in India: Achievements and Challenges'.",
+          "word_limit": 300,
+          "minutes": 20,
+          "marks": 10,
+          "model_answer": "Price stability is the foundation of sustainable growth. In 2016, India formally adopted flexible inflation targeting, under which the Reserve Bank aims to keep consumer price inflation at 4%, within a band of 2% to 6%. A six-member Monetary Policy Committee (MPC) decides the policy repo rate to meet this goal.\n\nThe framework has brought clear gains. Before 2016, inflation was often high and unpredictable. A numerical target gave the public a clear yardstick by which to judge the central bank, and regular policy statements made its thinking transparent. Over time, this has helped to anchor inflation expectations, so that a temporary rise in prices is less likely to become permanent.\n\nThe framework is also flexible. It allows the MPC to look through short-lived supply shocks, such as a spike in vegetable prices, and to give weight to growth when inflation is under control. During the pandemic, for example, the RBI cut rates and supplied liquidity to support the economy.\n\nChallenges remain. Food and fuel carry a large weight in the consumer price index, and their prices depend on weather and global markets that interest rates cannot control. Monetary transmission is sometimes slow, as banks take time to pass on rate changes. Large government borrowing can also put upward pressure on interest rates and expectations.\n\nThe way forward lies in steady communication by the RBI, faster transmission through external benchmark-linked loans, and supply-side reforms in food storage and logistics by the government. Fiscal discipline will make the central bank's task easier.\n\nOn balance, inflation targeting has given India a credible anchor for prices. Strengthening it, rather than diluting it, is the best way to protect the purchasing power of every citizen.",
+          "points": [
+            "Define: flexible inflation targeting since 2016; 4% CPI target, 2–6% band; six-member MPC sets the repo rate",
+            "Achievements: transparency, accountability, anchored expectations",
+            "Flexibility: looks through supply shocks; supported growth during the pandemic",
+            "Challenges: high food and fuel weight, slow transmission, fiscal pressure",
+            "Way forward: communication, faster transmission, supply-side reforms, fiscal discipline",
+            "Balanced conclusion: strengthen, not dilute, the framework"
+          ]
+        },
+        {
+          "id": "rga-essay-writing-t02",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250–300 words on 'The Digital Rupee: Opportunities and Concerns'.",
+          "word_limit": 300,
+          "minutes": 20,
+          "marks": 10,
+          "model_answer": "Money has changed its form many times, from coins to paper to bank deposits. The digital rupee, or e₹, is the next step: a central bank digital currency (CBDC) issued by the Reserve Bank. The RBI began pilots in 2022, first for wholesale transactions and then for retail users.\n\nThe e₹ offers several opportunities. Like cash, it is a direct claim on the central bank, so it carries no credit risk. It can reduce the cost of printing, storing and transporting currency. Programmable features could allow government benefits to be used only for their intended purpose, and offline functions could help people in areas with weak networks.\n\nIt can also make cross-border payments faster and cheaper. Sending money abroad today involves several intermediaries and can take days. Linking CBDCs of different countries could cut this time and cost, which would benefit migrant workers and exporters.\n\nThere are genuine concerns, however. India already has UPI, which is fast, free and popular, so the e₹ must offer clear extra value to win users. Privacy is a key worry, because a digital currency can, in principle, record every transaction. If people move large sums from bank deposits into the e₹ during a crisis, banks could lose funds. Cyber security must also be very strong.\n\nThe way forward is a careful, step-by-step rollout. The RBI should design the e₹ to protect privacy for small payments, limit holdings if needed to protect bank deposits, and keep it interoperable with UPI. Clear public communication will build trust.\n\nIn conclusion, the digital rupee is not a replacement for cash or UPI but a useful complement. Its success will depend less on technology and more on trust.",
+          "points": [
+            "Define: e₹ is a CBDC issued by the RBI; pilots began in 2022 (wholesale and retail)",
+            "Opportunities: no credit risk, lower currency management cost, programmability, offline use",
+            "Faster and cheaper cross-border payments",
+            "Concerns: competition with UPI, privacy, deposit flight from banks, cyber risk",
+            "Way forward: phased rollout, privacy by design, holding limits, interoperability",
+            "Conclusion: complement to cash and UPI; trust is key"
+          ]
+        },
+        {
+          "id": "rga-essay-writing-t03",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250–300 words on 'Financial Inclusion: From Access to Usage'.",
+          "word_limit": 300,
+          "minutes": 20,
+          "marks": 10,
+          "model_answer": "Financial inclusion means that every individual and small business has access to affordable financial services: a bank account, credit, insurance, pensions and safe ways to pay. India has made remarkable progress in providing access, but the next challenge is to make sure that these services are actually used.\n\nThe Pradhan Mantri Jan Dhan Yojana, launched in 2014, opened more than 50 crore bank accounts, many of them for women and rural residents. Combined with Aadhaar and mobile phones, these accounts made Direct Benefit Transfer possible, so that subsidies and pensions now reach beneficiaries without middlemen. UPI has added fast, low-cost payments.\n\nLow-cost insurance and pension schemes such as PMJJBY, PMSBY and Atal Pension Yojana have extended social security to people who were never covered before. Self-help groups, supported by bank linkage, have given millions of women access to credit.\n\nYet access is not the same as usage. Some accounts remain dormant or are used only to withdraw government transfers. Many small farmers and micro-entrepreneurs still borrow from moneylenders. Low financial and digital literacy makes people vulnerable to fraud and mis-selling, and the gender gap in the use of financial services persists.\n\nThe way forward is to make accounts useful: small-ticket credit based on transaction data, simple savings and insurance products, and wider use of business correspondents in remote areas. Financial literacy must be taught in local languages, with special attention to women.\n\nIn conclusion, India has built the roads of financial inclusion. The task now is to bring traffic onto them, so that every account becomes a tool for saving, borrowing and building a better life.",
+          "points": [
+            "Define financial inclusion: access to affordable accounts, credit, insurance, pensions, payments",
+            "PMJDY (2014), more than 50 crore accounts; JAM and DBT; UPI",
+            "Social security schemes (PMJJBY, PMSBY, APY) and SHG–bank linkage",
+            "Gaps: dormant accounts, informal credit, low literacy, fraud, gender gap",
+            "Way forward: data-based small credit, simple products, BCs, literacy in local languages",
+            "Conclusion: shift from access to meaningful usage"
+          ]
+        },
+        {
+          "id": "rga-essay-writing-t04",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250–300 words on 'Climate Finance: The Role of Banks and the Central Bank'.",
+          "word_limit": 300,
+          "minutes": 20,
+          "marks": 10,
+          "model_answer": "Climate change is no longer a distant threat. Floods, heatwaves and droughts are already damaging crops, homes and businesses. India has committed to reaching net-zero emissions by 2070, and this transition will require very large investment in renewable energy, clean transport and resilient infrastructure. Mobilising this money is the task of climate finance.\n\nBanks have a central role. They can lend to solar and wind projects, electric vehicles, energy-efficient buildings and climate-smart agriculture. Green deposits and green bonds allow savers and investors to direct their money towards such projects. The government's sovereign green bonds, first issued in 2023, have set a benchmark for this market.\n\nThe central bank's role is different but equally important. Climate events can turn healthy loans into bad loans, and the shift away from fossil fuels can reduce the value of some assets. The RBI has therefore asked banks to understand, measure and disclose climate-related risks. India is also a member of the Network for Greening the Financial System, where central banks share best practices.\n\nThere are challenges. Green projects often have long payback periods and new technologies, which banks find risky. Reliable data on emissions is scarce, and there is a danger of 'greenwashing', where projects are labelled green without real benefits. Developing economies also need affordable finance from richer countries.\n\nThe way forward includes a clear green taxonomy, blended finance that mixes public and private money, better climate risk data, and support for small firms and farmers to adapt.\n\nIn conclusion, finance can either speed up or slow down the green transition. Banks and the RBI must ensure that money flows towards a future that is both prosperous and sustainable.",
+          "points": [
+            "Context: climate damage; net zero by 2070; huge investment need",
+            "Banks: green lending, green deposits and bonds; sovereign green bonds (2023)",
+            "RBI: climate risk to financial stability; disclosure and risk management; NGFS membership",
+            "Challenges: long payback, data gaps, greenwashing, cost of finance",
+            "Way forward: green taxonomy, blended finance, better data, adaptation support",
+            "Conclusion: finance must flow to a sustainable future"
+          ]
+        },
+        {
+          "id": "rga-essay-writing-t05",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250–300 words on 'Bridging the Credit Gap for MSMEs'.",
+          "word_limit": 300,
+          "minutes": 20,
+          "marks": 10,
+          "model_answer": "Micro, small and medium enterprises are the backbone of the Indian economy. They make a large contribution to manufacturing, exports and, above all, employment. Yet many of them struggle to get timely and affordable credit, which limits their growth.\n\nThe credit gap has clear causes. Many small firms keep few formal records and have little collateral to offer. Banks find it costly to assess and monitor many small loans. Delayed payments from large buyers lock up working capital, so even profitable firms face a cash crunch.\n\nSeveral steps have helped. The Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) covers part of the bank's loss on eligible loans given without collateral. Priority sector lending norms direct bank credit to micro and small enterprises. The Trade Receivables Discounting System (TReDS) lets firms sell their unpaid bills to financiers and get cash quickly.\n\nDigital data is changing the picture further. GST returns, e-invoices and digital payment records give lenders a real-time view of a firm's business. With the account aggregator framework, a firm can share this data securely with its consent, so loans can be approved on the basis of cash flows rather than property.\n\nChallenges remain. Many micro firms are still outside the GST net and the digital economy. Some lenders remain cautious after past defaults, and borrowers often lack the financial skills to prepare a business plan.\n\nThe way forward is to expand cash-flow-based lending, enforce timely payment by large buyers, widen the use of TReDS and train entrepreneurs in basic finance. When credit reaches small firms, it creates jobs where they are needed most.",
+          "points": [
+            "Importance of MSMEs: manufacturing, exports, employment",
+            "Causes of the credit gap: weak records, no collateral, high cost of small loans, delayed payments",
+            "Measures: CGTMSE, priority sector lending, TReDS",
+            "Digital data: GST, e-invoices, account aggregators, cash-flow-based lending",
+            "Challenges: informality, lender caution, low financial skills",
+            "Way forward and link to job creation"
+          ]
+        },
+        {
+          "id": "rga-essay-writing-t06",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250–300 words on 'Regulating Fintech: Balancing Innovation and Stability'.",
+          "word_limit": 300,
+          "minutes": 20,
+          "marks": 10,
+          "model_answer": "Fintech companies have changed the way Indians pay, borrow and invest. A loan can be approved on a phone in minutes, and payments are made with a scan. This innovation brings great benefits, but it also creates new risks that regulators must manage without killing creativity.\n\nThe benefits are clear. Fintech lowers costs, reaches customers whom banks found too small to serve, and uses data to judge creditworthiness. Partnerships between banks and fintech firms combine the trust and balance sheets of banks with the speed and technology of start-ups. UPI shows how public digital infrastructure and private apps can together transform an industry.\n\nThe risks are equally real. Some digital lending apps charged hidden fees, used harsh recovery methods and misused borrowers' personal data. Rapid credit growth through apps can lead to over-indebtedness, especially among young and first-time borrowers. A failure at a large fintech or technology provider could also disrupt the wider financial system.\n\nThe RBI has responded in a balanced way. Its regulatory sandbox, launched in 2019, allows new products to be tested under supervision. Its digital lending guidelines of 2022 require loans to be disbursed and repaid through regulated entities' accounts, with clear disclosure of costs and a cooling-off period. The principle is 'same activity, same risk, same regulation'.\n\nGoing forward, regulation should be activity-based and proportionate, with stronger data protection and consumer grievance systems. Self-regulatory organisations in the fintech sector can help set industry standards, and regulators must keep their own technical skills up to date.\n\nIn conclusion, the goal is not to choose between innovation and stability but to achieve both. Smart regulation can make fintech a source of trust rather than a source of risk.",
+          "points": [
+            "Fintech's impact on payments, lending and investing",
+            "Benefits: low cost, reach, data-based credit, bank–fintech partnerships, UPI model",
+            "Risks: predatory lending apps, data misuse, over-indebtedness, systemic risk",
+            "RBI response: regulatory sandbox (2019), digital lending guidelines (2022), same activity same regulation",
+            "Way forward: proportionate rules, data protection, grievance redressal, SROs",
+            "Conclusion: innovation and stability together"
+          ]
+        },
+        {
+          "id": "rga-essay-writing-t07",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250–300 words on 'Fiscal-Monetary Coordination for Macroeconomic Stability'.",
+          "word_limit": 300,
+          "minutes": 20,
+          "marks": 10,
+          "model_answer": "A country's economy is steered by two hands. Fiscal policy, run by the government, decides taxes, spending and borrowing. Monetary policy, run by the central bank, manages interest rates and liquidity. When the two hands work in harmony, the economy grows steadily; when they pull in different directions, the result can be inflation, high interest rates or instability.\n\nCoordination matters because each policy affects the other. Large government deficits increase demand and borrowing, which can push up inflation and interest rates, forcing the central bank to keep rates higher. Equally, the RBI's rate decisions change the cost of government borrowing. As the government's debt manager, the RBI also has to raise money for the government at reasonable cost without disturbing markets.\n\nIndia has built rules to support this balance. The Fiscal Responsibility and Budget Management (FRBM) Act sets targets for deficits and debt. Since 2006, the RBI does not buy government securities directly in primary auctions, which ended the automatic financing of deficits. Flexible inflation targeting since 2016 gave monetary policy a clear goal.\n\nThe pandemic showed how coordination works in a crisis. The government provided relief and credit guarantees, while the RBI cut rates and supplied liquidity. Together they helped the economy recover. However, the higher debt left behind must now be brought down gradually.\n\nThe way forward is a credible path for reducing the deficit and debt, better quality of spending with more capital investment, and regular consultation between the finance ministry and the RBI that respects the central bank's independence.\n\nIn conclusion, fiscal and monetary policy are partners, not rivals. Their coordination is the key to stable prices, sustainable debt and strong growth.",
+          "points": [
+            "Define fiscal policy (government) and monetary policy (RBI)",
+            "Interlinkages: deficits, inflation, interest rates; RBI as debt manager",
+            "Institutional rules: FRBM Act, end of automatic monetisation (2006), inflation targeting (2016)",
+            "Pandemic example of coordination, and the debt it left behind",
+            "Way forward: credible consolidation, quality spending, consultation with respect for independence",
+            "Conclusion: partners, not rivals"
+          ]
+        },
+        {
+          "id": "rga-essay-writing-t08",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250–300 words on 'Bad Loans in Indian Banks: Lessons Learnt'.",
+          "word_limit": 300,
+          "minutes": 20,
+          "marks": 10,
+          "model_answer": "A bank lends the savings of ordinary depositors. When borrowers fail to repay, the loan becomes a non-performing asset (NPA), and the bank's ability to lend and its depositors' confidence both suffer. In the last decade, India went through a severe bad-loan crisis and then a strong recovery, and both hold important lessons.\n\nThe crisis had its roots in the lending boom of the 2000s. Banks lent heavily to infrastructure, steel and power projects. When projects were delayed by approvals, land problems and falling demand, many loans went bad. For years, some stressed loans were restructured rather than recognised as bad, so the true size of the problem stayed hidden.\n\nThe turning point came with the Asset Quality Review of 2015–16, which made banks recognise bad loans honestly. The Insolvency and Bankruptcy Code of 2016 created a time-bound process to resolve stressed companies and shifted power from defaulting promoters to creditors. The government recapitalised public sector banks, and the RBI's prompt corrective action framework restricted weak banks until they recovered.\n\nThe results have been impressive. Gross NPA ratios, which were in double digits around 2018, have fallen to multi-year lows, and bank profits and capital have improved. Banks are now in a much better position to support growth.\n\nYet the lessons must not be forgotten. Rapid growth in unsecured retail loans, concentration in a few sectors and weak governance can create new stress. Resolution under IBC often takes longer than the law intends.\n\nThe way forward is prudent credit appraisal, early recognition of stress, strong governance and faster insolvency resolution. Healthy balance sheets are built in good times, not in bad ones.",
+          "points": [
+            "Define NPA and why it matters for depositors and lending",
+            "Causes: infrastructure lending boom, project delays, hidden stress through restructuring",
+            "Clean-up: Asset Quality Review, IBC 2016, recapitalisation, prompt corrective action",
+            "Outcome: NPAs from double digits (around 2018) to multi-year lows; stronger banks",
+            "New risks: unsecured retail credit, concentration, governance, IBC delays",
+            "Way forward: prudent appraisal, early recognition, faster resolution"
+          ]
+        },
+        {
+          "id": "rga-essay-writing-t09",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250–300 words on 'Cyber Security in Banking: Protecting Trust in a Digital Age'.",
+          "word_limit": 300,
+          "minutes": 20,
+          "marks": 10,
+          "model_answer": "Banking has moved from the branch to the phone. Customers now open accounts, transfer money and take loans without visiting a bank. This convenience depends on one thing: trust that money and data are safe. Cyber security has therefore become as important to banks as capital and liquidity.\n\nThe threats are growing in number and sophistication. Customers face phishing messages, fake customer-care numbers, fraudulent payment requests and so-called 'digital arrest' scams. Banks themselves face ransomware attacks, data breaches and risks from third-party technology providers. A successful attack can cause financial losses, disrupt services and damage the reputation of the whole system.\n\nRegulators have strengthened defences. The RBI requires banks to have board-approved cyber security policies, report incidents quickly and manage risks from outsourced IT services. CERT-In coordinates the national response to cyber incidents. Rules limiting the liability of customers who report unauthorised transactions promptly also encourage people to report fraud quickly.\n\nYet technology alone cannot solve the problem, because most frauds exploit human trust rather than system weaknesses. Many customers, especially first-time digital users and the elderly, do not know that a bank never asks for an OTP or PIN. Smaller banks and cooperative banks may also lack the skills and budget to defend themselves.\n\nThe way forward includes stronger authentication, real-time fraud detection using transaction data, shared intelligence among banks, and investment in cyber skills. Above all, regular and simple awareness campaigns in local languages are needed.\n\nIn conclusion, cyber security is a shared responsibility of regulators, banks and customers. A safe digital banking system will be built as much by informed users as by strong firewalls.",
+          "points": [
+            "Context: shift to digital banking; trust depends on security",
+            "Threats to customers (phishing, fake helplines, digital arrest scams) and banks (ransomware, breaches, third parties)",
+            "Regulatory measures: RBI cyber security framework, incident reporting, IT outsourcing rules, CERT-In, limited customer liability",
+            "Human factor and weaker smaller banks",
+            "Way forward: authentication, fraud analytics, information sharing, skills, awareness",
+            "Conclusion: shared responsibility"
+          ]
+        },
+        {
+          "id": "rga-essay-writing-t10",
+          "kind": "essay",
+          "prompt": "Write an essay in about 250–300 words on 'India's Growth Outlook: Drivers and Headwinds'.",
+          "word_limit": 300,
+          "minutes": 20,
+          "marks": 10,
+          "model_answer": "India has been one of the fastest-growing major economies in the world in recent years. With a young population and a large domestic market, it aims to become a developed nation by 2047. Whether it can sustain high growth depends on how it builds on its strengths and manages the risks ahead.\n\nSeveral drivers support the outlook. Strong public investment in roads, railways, ports and power has improved infrastructure and attracted private investment. Digital public infrastructure such as Aadhaar and UPI has cut transaction costs and widened access to finance. Bank and corporate balance sheets are healthier than a decade ago, so credit can support new investment.\n\nStructural reforms also help. GST has created a more unified national market, the Insolvency and Bankruptcy Code has improved the credit culture, and production-linked incentive schemes aim to build manufacturing capacity. India's services exports, especially in information technology and global capability centres, remain a strong source of foreign exchange.\n\nThere are headwinds, however. Global growth is uncertain, and trade tensions can hurt exports. Weather shocks can raise food prices and reduce rural incomes. Private consumption has been uneven, and creating enough good-quality jobs for young people remains the biggest challenge. Government debt, though declining, is still high.\n\nThe way forward is to keep investment strong while bringing down the fiscal deficit, invest in education, skills and health, make it easier to do business, and raise the participation of women in the workforce. Price stability, maintained by the RBI, will protect purchasing power.\n\nOn balance, India's growth prospects are bright but not automatic. Turning potential into prosperity will require steady reforms and inclusive growth that creates jobs for millions.",
+          "points": [
+            "Context: among the fastest-growing major economies; Viksit Bharat 2047 goal",
+            "Drivers: public capex, digital public infrastructure, healthy bank and corporate balance sheets",
+            "Reforms: GST, IBC, PLI schemes; services exports",
+            "Headwinds: global uncertainty, trade tensions, weather shocks, uneven consumption, jobs, debt",
+            "Way forward: investment with fiscal prudence, human capital, ease of doing business, women's participation, price stability",
+            "Balanced verdict"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rga-precis-writing",
+      "title": "Précis Writing for Paper II",
+      "tagline": "Cut a passage to one third: keep every main idea, in your own words, with a title.",
+      "position": 2,
+      "estimated_minutes": 35,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "A précis is a short, clear summary of a passage in your own words. In RBI Grade A Paper II, one of the three tasks (10 marks) is a précis. You get a passage of a few hundred words and must reduce it to about one third of its length, usually with a suitable title.",
+          "The précis must keep every main idea of the original, in the same order and with the same tone, but drop examples, repetitions, illustrations and decorative language. It must not add anything new: no opinions of your own, no extra facts, no 'I think'.",
+          "The examiner checks four things: did you capture all the key ideas, did you use your own words rather than copying sentences, is it within the word limit, and is the language correct and connected. A précis that reads like a smooth mini-passage scores far better than a list of copied lines.",
+          "Because Paper II gives about 15 minutes to the précis, you need a quick routine: read, mark, note, draft, trim. With practice, a 330-word passage can be turned into a 110-word précis comfortably within the time."
+        ],
+        "real_life": "Think of a bank officer who reads a 10-page circular and must brief the branch manager in two minutes. The manager does not want every example or every footnote, only what has changed, why, and what the branch must do. A précis is that two-minute briefing in writing.",
+        "key_concepts": [
+          {
+            "title": "One third, roughly",
+            "body": "Count (or estimate) the words in the passage and aim for about one third. A 330-word passage needs a précis of about 110 words. Stay within the limit given in the question; being 5–10 words under is fine, going over is not."
+          },
+          {
+            "title": "Main ideas only",
+            "body": "Each paragraph of the passage usually has one main idea, often in its first or last sentence. Keep those ideas; drop examples, statistics given only as illustration, quotations, rhetorical questions and repeated points."
+          },
+          {
+            "title": "Your own words",
+            "body": "Rewrite the ideas in simple language. Replace long phrases with single words (for example, 'people who put money in banks' → 'depositors'). Copying full sentences from the passage loses marks."
+          },
+          {
+            "title": "Objective and in the third person",
+            "body": "Write in the same tone as the author, usually in the third person and in the past or present tense consistently. Never add your own view, a conclusion the author did not reach, or a new example."
+          },
+          {
+            "title": "A title that captures the theme",
+            "body": "The title should be short (2–6 words) and express the central idea, not just the subject. 'Credit for Small Firms' is fine; 'Digital Data Can Close the MSME Credit Gap' is better if that is the passage's point."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "The 5-step routine: R-M-N-D-T",
+            "trick": "Read the passage once for the gist (2 min), Mark the key sentence in each paragraph (2 min), Note the ideas in 4–6 short phrases (2 min), Draft the précis from your notes without looking at the passage (6 min), Trim and check the word count and grammar (2–3 min).",
+            "example": "Notes for a passage on bank runs: 'banks borrow short, lend long → profitable normally → panic → even sound bank fails → liquidity rules + deposit insurance'."
+          },
+          {
+            "title": "Word-saving swaps",
+            "trick": "Turn phrases into single words: 'at this point in time' → 'now'; 'a large number of' → 'many'; 'in spite of the fact that' → 'although'; 'people who live in villages' → 'rural people'; 'make a decision' → 'decide'.",
+            "example": "'In spite of the fact that a large number of people now have accounts' (13 words) → 'Although many people now have accounts' (6 words)."
+          },
+          {
+            "title": "Generalise lists",
+            "trick": "Replace a list of examples with one umbrella word.",
+            "example": "'Floods, droughts, heatwaves and cyclones' → 'extreme weather'. 'Roads, railways, ports and power plants' → 'infrastructure'."
+          },
+          {
+            "title": "Title last",
+            "trick": "Write the title after the précis, when you know the central idea clearly. Check that it reflects the author's main point, not a side example.",
+            "example": "For a passage arguing that cash still matters in a digital age: title 'Why Cash Still Counts' rather than 'UPI'."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Argument passage",
+            "how_to_spot": "The author takes a position: 'X is necessary', 'Y has failed', with reasons and a conclusion.",
+            "approach": "Keep the claim, each supporting reason in one line, any counter-point the author addresses, and the conclusion. Drop examples."
+          },
+          {
+            "name": "Problem–solution passage",
+            "how_to_spot": "Describes a problem, its causes or effects, and remedies.",
+            "approach": "One sentence each for problem, causes, effects and solutions, in the same order as the passage."
+          },
+          {
+            "name": "Explanatory passage",
+            "how_to_spot": "Explains how something works: a policy tool, a market, a scheme.",
+            "approach": "Keep the definition, the mechanism in 2–3 steps, and the significance. Drop technical details used only as illustration."
+          }
+        ],
+        "common_mistakes": [
+          "Copying sentences from the passage instead of rewriting them.",
+          "Adding your own opinion or a conclusion the author did not reach.",
+          "Keeping vivid examples and dropping the main idea they were meant to illustrate.",
+          "Going over the word limit, or writing so little that key ideas are missed.",
+          "Writing a list of disconnected points; a précis should read as one connected paragraph.",
+          "Forgetting the title, or giving a title that names only a minor detail."
+        ],
+        "speed_tips": [
+          "Estimate the word count by counting the words in 3 lines, taking the average, and multiplying by the number of lines.",
+          "Draft from your notes, not from the passage; this automatically makes the wording your own.",
+          "Write the précis as one paragraph (or two for a long passage) and keep 2 minutes to trim extra words.",
+          "Practise one précis a day for the next two weeks; speed comes from the routine, not from talent."
+        ],
+        "remember": [
+          "Length: about one third of the passage; never exceed the given limit.",
+          "Keep all main ideas, in the original order; drop examples and repetition.",
+          "Use your own words; no copied sentences.",
+          "No new ideas, no personal opinion, same tone as the author.",
+          "Routine: Read, Mark, Note, Draft, Trim.",
+          "Give a short title that captures the central idea."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Write a précis of the following passage in about 60 words and give it a suitable title.\n\n\"Every time a person keeps money in a savings account, that money does not sit idle in the bank's vault. The bank lends most of it to farmers who need seeds, to traders who need stock, and to families who want to build homes. In this way, the small savings of millions of people are pooled and turned into investment that creates jobs and income. This is why economists often call banks the bridge between savers and borrowers. However, the bridge holds only as long as depositors trust it. If they fear that their money is unsafe, they withdraw it, and the bank can no longer lend. That is why the regulation of banks and the protection of depositors matter so much for the whole economy.\"",
+          "steps": [
+            "Word count: the passage has about 135 words, so the précis should be about 45–60 words.",
+            "Main ideas: (1) deposits are lent out; (2) pooled savings become investment, jobs and income; (3) banks link savers and borrowers; (4) this depends on depositors' trust; (5) hence regulation and depositor protection matter.",
+            "Drop the examples (seeds, stock, homes) and replace them with an umbrella word such as 'borrowers'.",
+            "Draft in your own words, then add a title that states the central idea."
+          ],
+          "answer": "Title: Banks: A Bridge Built on Trust\n\nBanks lend most of the money deposited with them, turning the pooled savings of many people into investment that generates jobs and income. They thus link savers with borrowers. This link, however, depends on depositors' confidence: if people fear for their money and withdraw it, lending stops. Sound regulation and depositor protection are therefore vital for the economy. (58 words)",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Write a précis of the following passage in about 70 words and give it a suitable title.\n\n\"For a long time, small shopkeepers in India did not have any formal credit history. They ran their businesses in cash, kept accounts in handwritten ledgers, and rarely filed detailed tax returns. When they approached a bank for a loan, the bank had no reliable way to judge whether they would repay, so it either asked for property as collateral or refused the loan altogether. Many shopkeepers then turned to local moneylenders, who charged very high interest. The spread of digital payments is slowly changing this. Every QR-code payment a shop receives leaves a record of its daily sales. With the owner's consent, lenders can now study these records and offer small loans based on actual cash flows rather than property. This can bring lakhs of small businesses into the formal credit system, provided their data is handled responsibly.\"",
+          "steps": [
+            "Word count: about 150 words, so the target is about 50–70 words.",
+            "Main ideas: (1) small shopkeepers lacked a credit history because they worked in cash; (2) banks demanded collateral or refused, pushing them to costly moneylenders; (3) digital payments create sales records; (4) with consent, lenders can lend on cash flow; (5) this can formalise credit if data is handled responsibly.",
+            "Swap long phrases: 'kept accounts in handwritten ledgers, rarely filed returns' → 'kept few formal records'.",
+            "Keep the condition at the end ('provided … responsibly'); it is part of the author's view."
+          ],
+          "answer": "Title: Digital Payments Open the Door to Credit\n\nSmall shopkeepers, dealing in cash and keeping few formal records, long lacked a credit history. Banks therefore demanded collateral or refused loans, leaving them dependent on costly moneylenders. Digital payments now generate a record of daily sales which, with the owner's consent, lets lenders lend on the basis of cash flows. This could bring many small businesses into formal credit, if their data is used responsibly. (66 words)",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Write a précis of the following passage in about 65 words and give it a suitable title.\n\n\"Many people believe that a rise in the central bank's policy rate immediately makes every loan more expensive. In reality, the effect travels through a chain. First, the central bank changes the rate at which it lends to banks. Banks then adjust the rates they pay on deposits and charge on loans, but they may do so slowly, especially if most of their loans are linked to older benchmarks. Households and firms respond only when their own borrowing costs change: a family may postpone buying a car, and a company may delay building a new factory. Only after these decisions add up does overall demand slow and inflation ease. Because each link takes time, economists estimate that the full effect of a policy change on inflation may take several quarters to appear.\"",
+          "steps": [
+            "Word count: about 145 words, so the target is about 50–65 words.",
+            "Main ideas: (1) a rate change does not affect loans instantly; it works through a chain; (2) central bank → bank lending and deposit rates (can be slow); (3) households and firms change spending; (4) demand slows and inflation eases; (5) the full effect takes several quarters.",
+            "Drop the car and factory examples; say 'spending and investment decisions'.",
+            "Explanatory passage: keep the mechanism in order."
+          ],
+          "answer": "Title: How Monetary Policy Reaches the Economy\n\nA change in the policy rate does not instantly alter all borrowing costs; it works through a chain. Banks adjust their deposit and lending rates, sometimes slowly. Households and firms then revise their spending and investment plans, and only when these changes add up do demand and inflation fall. Since each step takes time, the full impact on inflation may take several quarters. (63 words)",
+          "difficulty": "medium"
+        }
+      ],
+      "tasks": [
+        {
+          "id": "rga-precis-writing-t01",
+          "kind": "precis",
+          "prompt": "Write a précis of the following passage in about 110 words (about one third of its length) and give it a suitable title.",
+          "passage": "For most of the twentieth century, a family that wanted to save had few choices. It could keep cash at home, buy gold or open a fixed deposit at the nearest bank branch. Bank deposits were safe and familiar, and for generations they formed the bulk of household financial savings in India. Shares and mutual funds were seen as the preserve of wealthy city dwellers who understood the stock market. A typical saver's portfolio might have consisted of a passbook, a few fixed deposit receipts and perhaps a small gold chain kept for a daughter's wedding.\n\nThat picture has changed quickly. Cheap smartphones, simple online account opening and the ability to invest small amounts every month have brought millions of new investors into mutual funds and equities. Many of them are young and live in smaller towns. For the economy, this shift has real advantages. Money invested in shares and bonds flows directly to companies that need long-term capital, which reduces their dependence on bank loans and deepens the financial market.\n\nBut the shift also changes who bears the risk. A fixed deposit promises a set return; a mutual fund does not. When markets fall, as they periodically do, investors who expected only gains may panic and sell at a loss. Some new investors also follow tips from social media and trade frequently in risky products such as derivatives, where most small traders lose money. Stories of friends who doubled their money in a few weeks only add to the temptation. Banks, meanwhile, may find it harder to raise cheap deposits, which can push up their cost of funds and the rates they charge borrowers.\n\nThe answer is not to discourage investment in markets, which can build wealth over the long term, but to make sure it is well informed. Investor education, clear disclosure of risks and firm action against misleading advice are essential. A nation of savers is becoming a nation of investors; it must also become a nation of informed investors.",
+          "word_limit": 110,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Title: From Savers to Informed Investors\n\nIndian households long kept their savings mainly in bank deposits, regarding markets as the domain of the rich. Easy digital access and small monthly investments have now drawn many young, small-town savers into mutual funds and shares. This channels long-term capital to companies and deepens markets. However, investors now carry the risk: market falls can trigger panic selling, and some speculate in risky products on unreliable advice. Banks may also face costlier deposits. The solution is not to discourage market investment but to ensure it is informed, through education, clear risk disclosure and action against misleading advice.",
+          "points": [
+            "Past: savings mainly in bank deposits; markets seen as for the rich",
+            "Change: digital access and small regular investments bring young, small-town investors to markets",
+            "Benefit: long-term capital for companies, deeper markets",
+            "Risks: investors bear market risk, panic selling, speculation on social-media tips; banks' deposits become costlier",
+            "Solution: informed investing through education, disclosure, action against misleading advice",
+            "Suitable title, own words, no new opinions"
+          ]
+        },
+        {
+          "id": "rga-precis-writing-t02",
+          "kind": "precis",
+          "prompt": "Write a précis of the following passage in about 110 words (about one third of its length) and give it a suitable title.",
+          "passage": "India is growing older, though more slowly than many other countries. Improvements in health care have raised life expectancy, while families are having fewer children. Within the next two decades, the share of people above sixty is expected to rise sharply. This demographic change will alter the economy in ways that policymakers can no longer ignore. A country that was once worried mainly about feeding and educating its children must now also plan for the care of its grandparents.\n\nThe most immediate concern is income security in old age. A large majority of Indian workers are in the informal sector, without a pension or provident fund. In the past, elderly parents depended on their children, often living in joint families. As families become smaller and young people migrate to cities or abroad, this traditional support is weakening. Many elderly people, especially women who have outlived their husbands, face their later years with little savings and rising medical expenses.\n\nHealth care is the second challenge. Older people suffer more from chronic illnesses such as diabetes and heart disease, which require long and costly treatment. Without insurance, a single hospital stay can wipe out a family's savings. The country's health system, which has traditionally focused on infectious diseases and maternal care, will need to adapt to these new demands. Long-term care for people who can no longer look after themselves is another need that families are poorly prepared to meet.\n\nThere is, however, an opportunity hidden in this challenge. India still has a large working-age population, and if it can provide these workers with productive jobs, their savings can be channelled into pension funds that finance long-term investment. Schemes that offer a guaranteed minimum pension for informal workers, wider health insurance coverage and incentives for voluntary saving can help. The years before the population ages significantly are a window that must not be wasted. Preparing for an older India must begin while the country is still young.",
+          "word_limit": 110,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Title: Preparing Now for an Older India\n\nWith longer lives and smaller families, India's elderly population will rise sharply in coming decades. Most workers, being informal, lack pensions, and traditional family support is weakening as households shrink and the young migrate; many elderly, particularly widows, face poverty and medical costs. Health systems, built around infectious disease and maternal care, must also adapt to costly chronic illnesses and long-term care. Yet the large working-age population is an opportunity: productive jobs, pension savings that fund investment, minimum pensions, health insurance and saving incentives can help. India must use its remaining demographic window to prepare.",
+          "points": [
+            "Cause of ageing: longer life expectancy, fewer children; elderly share to rise sharply",
+            "Income insecurity: informal workers lack pensions; family support weakening; widows vulnerable",
+            "Health: chronic illness, high costs, system must adapt",
+            "Opportunity: working-age population, jobs, pension savings for investment",
+            "Measures: minimum pensions, health insurance, saving incentives",
+            "Conclusion: act during the demographic window; title"
+          ]
+        },
+        {
+          "id": "rga-precis-writing-t03",
+          "kind": "precis",
+          "prompt": "Write a précis of the following passage in about 110 words (about one third of its length) and give it a suitable title.",
+          "passage": "Few things matter more to an ordinary family than the price of food. When vegetables, pulses or edible oils become expensive, poorer households, which spend a large part of their income on food, are hit the hardest. Food inflation in India has often been volatile, rising sharply in some months and falling in others, and this volatility complicates the task of the central bank. A family that budgets carefully for the month can find its plans upset within a week when the price of tomatoes or onions doubles.\n\nThe main causes lie on the supply side. Indian agriculture still depends heavily on the monsoon, and extreme weather, which is becoming more frequent, can destroy crops within days. A heatwave during the flowering season or a burst of unseasonal rain just before harvest is enough to cut output sharply. A large share of fruit and vegetable output is lost because of poor storage, weak cold chains and long chains of middlemen between the farm and the consumer. Global factors also play a role: India imports a considerable part of its edible oils and pulses, so international price movements quickly reach Indian kitchens.\n\nMonetary policy has limited power over such shocks. Raising interest rates cannot make it rain or build a cold storage facility. The central bank therefore usually looks through temporary food price spikes. However, if high food prices persist, workers begin to demand higher wages and firms raise prices, and inflation spreads to the rest of the economy. At that point the central bank has to tighten policy, even at some cost to growth.\n\nLasting stability in food prices therefore requires action beyond monetary policy. Investment in warehouses and cold chains, better market links for farmers, crop diversification towards pulses and oilseeds, and climate-resilient farming practices can reduce both the level and the volatility of food inflation. When the supply side is strong, the central bank can focus on keeping overall inflation stable with smaller and less painful interventions.",
+          "word_limit": 110,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Title: Taming Food Inflation at Its Source\n\nVolatile food prices hurt poor households most, since food takes a large part of their budgets, and complicate monetary policy. They stem mainly from supply problems: monsoon dependence and extreme weather, heavy post-harvest losses from poor storage and many intermediaries, and import dependence for edible oils and pulses. Interest rates cannot cure such shocks, so the central bank usually ignores short spikes, but must tighten if persistent food inflation feeds wages and general prices. Durable stability needs supply-side measures, such as storage, market access, crop diversification and climate-resilient farming, allowing the central bank to keep overall inflation stable through gentler action.",
+          "points": [
+            "Food inflation hurts the poor most; volatility complicates monetary policy",
+            "Supply causes: monsoon and extreme weather, storage losses, middlemen, import dependence",
+            "Monetary policy is limited: looks through temporary shocks",
+            "Persistent food inflation spreads to wages and prices, forcing tightening",
+            "Solution: supply-side investment and reforms; gentler monetary policy",
+            "Title capturing the supply-side theme"
+          ]
+        },
+        {
+          "id": "rga-precis-writing-t04",
+          "kind": "precis",
+          "prompt": "Write a précis of the following passage in about 105 words (about one third of its length) and give it a suitable title.",
+          "passage": "Cities are often described as engines of growth, and in India they already produce a large share of national output. Yet most Indian cities struggle to provide basic services. Roads are congested, drains overflow during the monsoon, and many households still lack reliable piped water. Residents of even the richest neighbourhoods often depend on private water tankers in summer and on generators when the power fails. The root of the problem is not only poor planning but also weak municipal finances.\n\nUrban local bodies in India raise very little revenue of their own. Property tax, their most important source, is poorly collected because property records are outdated and rates are revised rarely. User charges for water and waste management often do not cover even the cost of operation. As a result, most cities depend heavily on grants from state governments, which arrive late and come with conditions. Without predictable revenue, cities cannot plan long-term projects or borrow for them. In some cities, salaries of municipal staff are paid late because the treasury is empty.\n\nSome cities have shown that change is possible. By digitising property records, using satellite mapping to identify unassessed buildings and allowing online payment, a few municipalities have increased property tax collections significantly. A small number have also raised money through municipal bonds, which require them to publish audited accounts and improve their credit ratings. Such discipline in turn builds the trust of investors and citizens alike. Citizens, too, are more willing to pay when they can see where their money goes.\n\nFor cities to become true engines of growth, they need greater financial autonomy along with accountability. States should transfer funds to cities in a timely and predictable manner, as recommended by finance commissions. Cities, for their part, must improve tax collection, charge fair prices for services while protecting the poor, and maintain transparent accounts. A city that can manage its own money can plan its own future.",
+          "word_limit": 105,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Title: Strong Cities Need Strong Finances\n\nIndian cities generate much of national output but provide poor services, largely because their finances are weak. They raise little revenue: property tax is badly collected owing to outdated records, and user charges do not cover costs, leaving cities dependent on delayed, conditional state grants and unable to plan or borrow. Some cities have raised collections through digitised records, mapping and online payment, and issued municipal bonds that enforce transparency. Cities need greater financial autonomy with accountability: timely state transfers, better tax collection, fair pricing and transparent accounts.",
+          "points": [
+            "Cities drive growth but deliver poor services; weak finances are a root cause",
+            "Low own revenue: poor property tax collection, inadequate user charges",
+            "Dependence on delayed, conditional state grants; cannot plan or borrow",
+            "Successful reforms: digitised records, mapping, online payment, municipal bonds and transparency",
+            "Way forward: autonomy with accountability; timely transfers, better collection, fair pricing, transparent accounts",
+            "Title"
+          ]
+        },
+        {
+          "id": "rga-precis-writing-t05",
+          "kind": "precis",
+          "prompt": "Write a précis of the following passage in about 105 words (about one third of its length) and give it a suitable title.",
+          "passage": "Agriculture employs a large part of India's workforce, yet farming remains a risky and often unrewarding occupation. The average landholding is small and shrinking as land is divided across generations. A farmer with two acres has little bargaining power when buying seeds and fertiliser or selling the harvest, and a single failed season can push the family into debt. Middlemen who lend money before the harvest often insist on buying the crop at a price they set themselves.\n\nFarmer producer organisations, or FPOs, are an attempt to change this balance. An FPO is a company or cooperative owned by farmers themselves. By pooling their produce, members can sell in bulk directly to processors, retailers and exporters, cutting out several layers of middlemen. They can buy inputs at wholesale rates, share machinery that no individual could afford, and get advice on better farming practices. Some FPOs have moved into grading, packaging and processing, capturing a larger share of the final price. In some regions, groups of vegetable growers now supply supermarket chains directly, and dairy cooperatives have long shown what collective selling can achieve.\n\nHowever, many FPOs remain weak. They often lack working capital, because banks hesitate to lend to young organisations without assets or a track record. Many are run by farmers with little management experience, and they struggle to compete with established traders. Some exist mainly on paper, created to receive government support and then abandoned. Disputes among members over prices and payments can also weaken an organisation from within.\n\nStrengthening FPOs requires patient support. Credit guarantees and dedicated lending products can address the shortage of capital. Training in management, accounting and marketing, along with links to digital trading platforms, can improve their performance. Above all, FPOs must be owned and driven by their members rather than by outside agencies. If they succeed, small farmers can enjoy the bargaining power that only large farmers once had.",
+          "word_limit": 105,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Title: Collective Strength for Small Farmers\n\nSmall landholdings, shrinking with each generation, leave Indian farmers with little bargaining power and high risk, so one bad season can mean debt. Farmer producer organisations, owned by farmers, aim to remedy this by pooling produce for direct bulk sales, buying inputs cheaply, sharing machinery and advice, and sometimes processing produce for better prices. Many FPOs, however, lack working capital and managerial skill, struggle against established traders, suffer internal disputes, or exist only on paper. They need credit guarantees, suitable loans, training, digital market links and genuine member ownership to give small farmers real bargaining power.",
+          "points": [
+            "Problem: small landholdings, weak bargaining power, high risk",
+            "FPOs: farmer-owned; bulk selling, cheaper inputs, shared machinery, advice, processing",
+            "Weaknesses: lack of capital, poor management, competition, paper FPOs",
+            "Remedies: credit guarantees, lending products, training, digital platforms",
+            "Member ownership is essential; goal of bargaining power",
+            "Title"
+          ]
+        },
+        {
+          "id": "rga-precis-writing-t06",
+          "kind": "precis",
+          "prompt": "Write a précis of the following passage in about 110 words (about one third of its length) and give it a suitable title.",
+          "passage": "India is one of the world's largest recipients of remittances. Millions of Indians working in the Gulf, North America, Europe and elsewhere send money home every month. For many families, especially in states such as Kerala, these transfers pay for food, school fees, medical care and new houses. In some villages, the new houses built with money from abroad can be recognised at a glance. At the national level, remittances are a stable source of foreign exchange that helps to finance the country's trade deficit.\n\nYet sending money across borders has long been slow and expensive. A migrant worker may lose a noticeable part of a small transfer to fees and unfavourable exchange rates, and the money may take days to arrive. For a worker who sends home a few hundred dollars at a time, these costs add up to a significant loss over a year. Informal channels, which are sometimes cheaper, carry risks of fraud and are difficult for authorities to monitor, since they can be misused to move illicit money.\n\nTechnology is beginning to change this. India has linked its fast payment system with those of several other countries, allowing near-instant transfers at lower cost. Banks and licensed money transfer operators are competing more actively, and digital wallets make it easier for workers to send small amounts frequently. A worker can now send money from a phone during a lunch break rather than queueing at an exchange counter on a day off. Some central banks, including the Reserve Bank, are also exploring whether digital currencies can make cross-border payments cheaper still.\n\nThe benefits of cheaper remittances go beyond convenience. Every rupee saved in fees reaches a family that needs it. Lower costs also encourage migrants to use formal channels, which strengthens oversight and allows remittance income to be counted in a family's credit history. Continued cooperation between countries on payment links, common standards and anti-money laundering safeguards will be essential to make cross-border payments as easy as domestic ones.",
+          "word_limit": 110,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Title: Making Remittances Cheaper and Faster\n\nIndia receives huge remittances from its workers abroad, which support household spending and provide stable foreign exchange. Cross-border transfers, however, have been slow and costly, while cheaper informal channels risk fraud and illicit use. Technology is helping: India's fast payment system is being linked with other countries', competition among banks and transfer operators is rising, wallets ease small transfers, and central banks are exploring digital currencies. Cheaper remittances leave more money with families, draw migrants to formal channels and build credit histories, but require international cooperation on payment links, standards and safeguards.",
+          "points": [
+            "Importance: large remittances for families and foreign exchange",
+            "Problems: high cost, delays, risky informal channels",
+            "Technology: linking payment systems, competition, wallets, CBDC exploration",
+            "Benefits: more money for families, formal channels, oversight, credit history",
+            "Need for international cooperation and safeguards",
+            "Title"
+          ]
+        },
+        {
+          "id": "rga-precis-writing-t07",
+          "kind": "precis",
+          "prompt": "Write a précis of the following passage in about 105 words (about one third of its length) and give it a suitable title.",
+          "passage": "Women make up nearly half of India's population, but their share in the paid workforce has long been among the lowest of major economies. Even where women work, many are in unpaid family work or in low-paid, informal jobs. This represents not only a loss of income for families but also a large loss of potential output for the economy as a whole.\n\nThe reasons are many and deeply rooted. Social norms often expect women to take primary responsibility for housework and the care of children and elderly relatives, leaving little time for paid work. Concerns about safety while travelling and at the workplace discourage many families from allowing women to take jobs far from home. In many households, a woman's decision to take a job still depends on the approval of other family members. A shortage of suitable jobs near where women live, together with gaps in skills, limits their options further. Marriage and childbirth often mark the point at which women leave the workforce, sometimes permanently.\n\nFinancial inclusion can play a supporting role. When women have their own bank accounts and access to credit, they gain more control over household decisions and are better able to start small businesses. Self-help groups have shown how women, given access to finance and collective support, can build livelihoods and gain confidence. Digital payments and online marketplaces now allow some women to run businesses from home. A woman who runs a small tailoring or food business from home can now receive payments directly into her own account.\n\nBut finance alone is not enough. Affordable childcare, safe public transport, flexible working arrangements and equal pay are needed to make work possible and worthwhile. Skilling programmes must be linked to real jobs. Changing social attitudes, so that care work is shared within families, may be the hardest task of all. An economy that uses the talents of only half its people cannot reach its full potential.",
+          "word_limit": 105,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Title: Unlocking Women's Economic Potential\n\nWomen's participation in India's paid workforce is very low, and many working women are in unpaid or informal jobs, costing families income and the economy output. Causes include social norms assigning care work to women, safety concerns, scarce nearby jobs, skill gaps, and exits after marriage or childbirth. Financial inclusion helps by giving women control, credit and, through self-help groups and digital platforms, business opportunities. But childcare, safe transport, flexible work, equal pay, job-linked skilling and shared care responsibilities are also essential for the economy to realise its full potential.",
+          "points": [
+            "Low female workforce participation; unpaid and informal work; economic loss",
+            "Causes: care norms, safety, lack of nearby jobs, skills, marriage and childbirth",
+            "Role of financial inclusion: accounts, credit, SHGs, digital platforms",
+            "Finance is not enough: childcare, transport, flexibility, equal pay, skilling, attitudes",
+            "Conclusion: full potential needs women's talent",
+            "Title"
+          ]
+        },
+        {
+          "id": "rga-precis-writing-t08",
+          "kind": "precis",
+          "prompt": "Write a précis of the following passage in about 105 words (about one third of its length) and give it a suitable title.",
+          "passage": "Every few years, a new kind of financial product promises quick riches. In recent times, crypto assets have attracted millions of young investors around the world, drawn by stories of tokens whose prices rose many times over within months. Supporters argue that the technology behind them can make payments faster and remove the need for trusted intermediaries. Advertisements featuring celebrities and social-media influencers have added to the excitement.\n\nCentral banks and regulators have generally been cautious. Most crypto assets have no underlying cash flows and no issuer standing behind them, so their value depends entirely on what the next buyer is willing to pay. Prices can swing wildly, and several exchanges and lending platforms abroad have collapsed, wiping out the savings of ordinary users. Investors who bought near the peak of a boom have sometimes lost most of their money within weeks. Because transactions can be anonymous and cross borders easily, crypto assets can also be used for money laundering and to evade capital controls.\n\nThere is a further concern for developing economies. If crypto assets were widely used for payments, they could weaken the ability of the central bank to manage money supply and interest rates, and could make it easier for capital to leave the country during a crisis. Stablecoins, which are linked to a currency such as the US dollar, raise the possibility that a foreign currency could gradually replace the domestic one in everyday transactions.\n\nAt the same time, regulators recognise that the underlying technology may have useful applications, such as faster settlement of securities and more efficient trade finance. Many countries are therefore trying to separate the technology from the speculative assets, encouraging the former while closely regulating, taxing or restricting the latter. Global coordination is essential, because crypto markets operate across borders. For ordinary investors, the lesson is simple: an asset that promises high returns with no clear source of value deserves great caution.",
+          "word_limit": 105,
+          "minutes": 15,
+          "marks": 10,
+          "model_answer": "Title: Crypto Assets: Promise and Peril\n\nCrypto assets have drawn many young investors with tales of soaring prices, and supporters praise their technology for faster, intermediary-free payments. Regulators remain wary: most have no intrinsic value or issuer, prices are volatile, foreign platforms have collapsed, and anonymity aids money laundering and capital flight. Widespread use could weaken monetary control in developing economies, and dollar-linked stablecoins might displace domestic currency. Recognising the technology's potential uses, countries seek to promote it while regulating speculative assets, which requires global coordination. Investors should be wary of high returns lacking a clear source of value.",
+          "points": [
+            "Attraction of crypto and claimed technological benefits",
+            "Regulatory concerns: no intrinsic value, volatility, platform failures, money laundering",
+            "Macro risks: weaker monetary control, capital flight, stablecoins replacing domestic currency",
+            "Separate useful technology from speculative assets; global coordination",
+            "Lesson for investors: caution",
+            "Title"
+          ]
+        }
+      ]
+    }
+  ]
+}

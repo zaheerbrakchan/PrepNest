@@ -25,7 +25,7 @@ export default async function WritePage({ searchParams }: { searchParams: Promis
   );
   if (!rows.length) notFound();
   const minutes = Math.min(Math.max(Number(sp.minutes) || rows.reduce((n, t) => n + t.minutes, 0), 5), 60);
-  const back = rows[0].chapter_id ? { href: `/chapters/${rows[0].chapter_id}`, label: "Back to the topic" } : { href: "/mocks", label: "Mains mock tests" };
+  const back = rows[0].chapter_id ? { href: `/chapters/${rows[0].chapter_id}`, label: "Back to the topic" } : { href: "/mocks", label: "Mock tests" };
   return (
     <AppShell user={user} active={rows[0].mock_no ? "mocks" : "learn"}>
       <Link href={back.href} className="pn-back">

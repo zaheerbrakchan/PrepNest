@@ -1,0 +1,3396 @@
+{
+  "subject": {
+    "slug": "rga-quant",
+    "name": "Quantitative Aptitude & DI",
+    "description": "Data interpretation sets, number series, quadratic equations, approximation and arithmetic for RBI Grade A Phase I.",
+    "icon": "01",
+    "color": "peach",
+    "position": 32,
+    "track": "rbi"
+  },
+  "topics": [
+    {
+      "slug": "rga-simplification-approximation",
+      "title": "Simplification & Approximation",
+      "tagline": "Turn scary-looking calculations into quick, easy marks.",
+      "position": 1,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Simplification questions give you a long calculation like 25% of 480 + 15 × 8 = ? and ask you to find the value of '?'. Nothing new is being tested here: only addition, subtraction, multiplication, division, percentages, fractions, squares and roots. The real test is: can you do it fast and without silly mistakes?",
+          "The golden rule is BODMAS — the order in which you must solve: Brackets first, then Of (like '25% of'), then Division and Multiplication (left to right), and last Addition and Subtraction (left to right). If you follow the order, the answer is always the same.",
+          "Approximation questions look similar but use ugly decimals like 39.98% of 649.9. You are NOT expected to calculate exactly. Round every number to the nearest easy number (39.98 → 40, 649.9 → 650), solve, and pick the option closest to your answer. The options are usually far apart, so rounding is safe.",
+          "In the bank PO prelims, you can expect around 5 questions from this area. They are the fastest marks in the Quant section if you memorise squares, cubes and the fraction–percentage table."
+        ],
+        "real_life": "Think of a shopkeeper adding up a bill in his head: ₹49.50 + ₹99 + ₹150.25 — he quickly says 'about ₹300'. That is approximation. When he gives you exact change, he follows the right order of steps — that is simplification.",
+        "key_concepts": [
+          {
+            "title": "BODMAS order",
+            "body": "Brackets → Of → Division / Multiplication (left to right) → Addition / Subtraction (left to right). Division and multiplication have equal power; do whichever comes first from the left.",
+            "example": "18 + 24 ÷ 6 × 3 − 5 = 18 + 4 × 3 − 5 = 18 + 12 − 5 = 25"
+          },
+          {
+            "title": "'Of' means multiply",
+            "body": "'40% of 650' means 40/100 × 650. 'Of' is solved before division and multiplication.",
+            "example": "3/8 of 640 = 640 ÷ 8 × 3 = 80 × 3 = 240"
+          },
+          {
+            "title": "Squares and square roots",
+            "body": "A square is a number multiplied by itself (13² = 169). A square root goes backwards (√169 = 13). Knowing squares up to 30 saves a lot of time.",
+            "example": "√729 = 27 because 27 × 27 = 729"
+          },
+          {
+            "title": "Cubes and cube roots",
+            "body": "A cube is a number multiplied three times (6³ = 216). Cube root goes backwards (∛216 = 6). Learn cubes up to 20.",
+            "example": "∛4913 = 17 because 17 × 17 × 17 = 4913"
+          },
+          {
+            "title": "Approximation",
+            "body": "Round each number to the nearest whole number or easy value, calculate, then choose the closest option. Round numbers like 24.03 → 24, 15.02 → 15, 1299.85 → 1300.",
+            "example": "24.03 × 15.02 ≈ 24 × 15 = 360"
+          },
+          {
+            "title": "Finding the missing '?'",
+            "body": "If '?' is in the middle of the equation, solve the side without '?' first, then move numbers across the '=' sign (plus becomes minus, multiply becomes divide).",
+            "example": "30 + ? = 45 → ? = 45 − 30 = 15"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Fraction–percentage table",
+            "trick": "Memorise: 50% = 1/2, 25% = 1/4, 20% = 1/5, 12.5% = 1/8, 10% = 1/10, 33.33% = 1/3, 16.67% = 1/6, 37.5% = 3/8, 62.5% = 5/8, 75% = 3/4, 87.5% = 7/8. Then a percentage becomes a simple division.",
+            "example": "37.5% of 256 = 3/8 × 256 = 32 × 3 = 96"
+          },
+          {
+            "title": "Square of numbers ending in 5",
+            "trick": "For a number ending in 5, multiply the first part by (itself + 1) and write 25 at the end.",
+            "example": "35² → 3 × 4 = 12, write 25 → 1225"
+          },
+          {
+            "title": "Difference of squares",
+            "trick": "a² − b² = (a + b)(a − b). Much faster than squaring both.",
+            "example": "18² − 12² = (18 + 12)(18 − 12) = 30 × 6 = 180"
+          },
+          {
+            "title": "Swap the percentage",
+            "trick": "x% of y = y% of x. Pick the easier one.",
+            "example": "16% of 25 = 25% of 16 = 4"
+          },
+          {
+            "title": "Unit digit check",
+            "trick": "When options are close, look only at the last digit of your calculation to pick the right option without full working.",
+            "example": "13² + 27 → last digits 9 + 7 = 16 → answer ends in 6 → 196"
+          },
+          {
+            "title": "Round in opposite directions",
+            "trick": "In approximation, if you round one number up and another down in a multiplication, the errors partly cancel and your answer stays closer.",
+            "example": "24.9 × 16.1 ≈ 25 × 16 = 400 (exact ≈ 400.9)"
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Pure simplification (find ?)",
+            "how_to_spot": "Exact whole numbers or simple fractions, ends with '= ?'.",
+            "approach": "Apply BODMAS step by step. Convert percentages to fractions using the table. Use unit digit to eliminate options."
+          },
+          {
+            "name": "'?' in the middle",
+            "how_to_spot": "The '?' sits inside the expression, e.g. √? + 66 = 84 or ? × 12 = 360.",
+            "approach": "Calculate everything that does not contain '?', then move terms to the other side to isolate '?'."
+          },
+          {
+            "name": "Approximation (≈)",
+            "how_to_spot": "Decimals like 39.98, 649.9 and the sign '≈' or the words 'approximate value'.",
+            "approach": "Round every number to the nearest whole or easy number, calculate, choose the nearest option."
+          },
+          {
+            "name": "Squares, cubes and roots",
+            "how_to_spot": "√, ∛, ², ³ symbols in the question.",
+            "approach": "Recall from memory (squares to 30, cubes to 20). Never multiply long-hand if you can recall."
+          }
+        ],
+        "common_mistakes": [
+          "Doing addition before division: 18 + 24 ÷ 6 is 18 + 4 = 22, NOT 42 ÷ 6 = 7.",
+          "Forgetting that division and multiplication go left to right: 144 ÷ 12 × 5 = 12 × 5 = 60, not 144 ÷ 60.",
+          "In approximation, rounding too roughly (like 649.9 → 600) and then choosing the wrong option.",
+          "Mixing up √ (square root) and ² (square).",
+          "Sign errors when moving a number across '=' — a plus becomes a minus on the other side."
+        ],
+        "speed_tips": [
+          "Memorise squares up to 30 and cubes up to 20 — this one habit can save 2–3 minutes in the exam.",
+          "Look at the options before calculating; if they are far apart, round boldly.",
+          "Use the unit digit to eliminate options quickly.",
+          "Do not spend more than 40 seconds on one simplification question."
+        ],
+        "remember": [
+          "BODMAS: Brackets → Of → ÷ × → + −",
+          "a² − b² = (a + b)(a − b)",
+          "(a + b)² = a² + 2ab + b²",
+          "x% of y = y% of x",
+          "12.5% = 1/8, 37.5% = 3/8, 62.5% = 5/8, 87.5% = 7/8",
+          "16.67% = 1/6, 33.33% = 1/3, 66.67% = 2/3",
+          "Squares: 11²=121 … 20²=400, 25²=625, 30²=900",
+          "Cubes: 11³=1331, 12³=1728, 13³=2197, 15³=3375, 17³=4913"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "18 + 24 ÷ 6 × 3 − 5 = ?",
+          "steps": [
+            "Division first (it comes first from the left): 24 ÷ 6 = 4",
+            "Then multiplication: 4 × 3 = 12",
+            "Now the expression is 18 + 12 − 5",
+            "Left to right: 18 + 12 = 30, then 30 − 5 = 25"
+          ],
+          "answer": "25",
+          "options": [
+            "25",
+            "37",
+            "43",
+            "28",
+            "31"
+          ],
+          "correct": "A",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "62.5% of 320 + 3/4 of 96 = ?",
+          "steps": [
+            "62.5% = 5/8, so 5/8 × 320 = 40 × 5 = 200",
+            "3/4 of 96 = 96 ÷ 4 × 3 = 24 × 3 = 72",
+            "Add: 200 + 72 = 272"
+          ],
+          "answer": "272",
+          "options": [
+            "248",
+            "272",
+            "264",
+            "282",
+            "296"
+          ],
+          "correct": "B",
+          "shortcut": "Use the fraction table: 62.5% = 5/8.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "24.95% of 799.8 + 14.02 × 9.98 ≈ ?",
+          "steps": [
+            "Round: 24.95% → 25%, 799.8 → 800, 14.02 → 14, 9.98 → 10",
+            "25% of 800 = 800 ÷ 4 = 200",
+            "14 × 10 = 140",
+            "Add: 200 + 140 = 340 (exact value is about 339.5, so 340 is right)"
+          ],
+          "answer": "≈ 340",
+          "options": [
+            "≈ 300",
+            "≈ 320",
+            "≈ 340",
+            "≈ 360",
+            "≈ 380"
+          ],
+          "correct": "C",
+          "shortcut": "25% means divide by 4.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "√? + 15² = 17 × 15 − 12. Find ?",
+          "steps": [
+            "Right side: 17 × 15 = 255, then 255 − 12 = 243",
+            "15² = 225",
+            "So √? + 225 = 243 → √? = 243 − 225 = 18",
+            "Square both sides: ? = 18 × 18 = 324"
+          ],
+          "answer": "324",
+          "options": [
+            "18",
+            "289",
+            "256",
+            "324",
+            "361"
+          ],
+          "correct": "D",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-qa-simplification-approximation-01",
+          "prompt": "25% of 480 + 15 × 8 = ?",
+          "options": [
+            "220",
+            "240",
+            "260",
+            "230",
+            "250"
+          ],
+          "answer": "B",
+          "explanation": "25% of 480 is 120 and 15 × 8 is 120, so the total is 240.",
+          "steps": [
+            "25% = 1/4, so 480 ÷ 4 = 120",
+            "15 × 8 = 120",
+            "120 + 120 = 240"
+          ],
+          "shortcut": "25% = divide by 4.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-02",
+          "prompt": "144 ÷ 12 × 5 − 18 = ?",
+          "options": [
+            "38",
+            "40",
+            "44",
+            "42",
+            "46"
+          ],
+          "answer": "D",
+          "explanation": "Division and multiplication go left to right: 12 × 5 = 60, then 60 − 18 = 42.",
+          "steps": [
+            "144 ÷ 12 = 12",
+            "12 × 5 = 60",
+            "60 − 18 = 42"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-03",
+          "prompt": "√729 + 13² = ?",
+          "options": [
+            "196",
+            "186",
+            "206",
+            "176",
+            "216"
+          ],
+          "answer": "A",
+          "explanation": "√729 = 27 and 13² = 169; 27 + 169 = 196.",
+          "steps": [
+            "√729 = 27 (because 27 × 27 = 729)",
+            "13² = 169",
+            "27 + 169 = 196"
+          ],
+          "shortcut": "Unit digits: 7 + 9 = 16 → answer ends in 6.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-04",
+          "prompt": "3/8 of 640 − 2/5 of 350 = ?",
+          "options": [
+            "90",
+            "110",
+            "100",
+            "120",
+            "80"
+          ],
+          "answer": "C",
+          "explanation": "3/8 of 640 = 240 and 2/5 of 350 = 140; 240 − 140 = 100.",
+          "steps": [
+            "640 ÷ 8 = 80, 80 × 3 = 240",
+            "350 ÷ 5 = 70, 70 × 2 = 140",
+            "240 − 140 = 100"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-05",
+          "prompt": "(18² − 12²) ÷ 6 + ? = 45",
+          "options": [
+            "10",
+            "12",
+            "18",
+            "20",
+            "15"
+          ],
+          "answer": "E",
+          "explanation": "18² − 12² = 180, 180 ÷ 6 = 30, so ? = 45 − 30 = 15.",
+          "steps": [
+            "18² − 12² = (18 + 12)(18 − 12) = 30 × 6 = 180",
+            "180 ÷ 6 = 30",
+            "30 + ? = 45 → ? = 15"
+          ],
+          "shortcut": "a² − b² = (a + b)(a − b).",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-06",
+          "prompt": "37.5% of 256 + 12.5% of 488 = ?",
+          "options": [
+            "147",
+            "157",
+            "167",
+            "152",
+            "162"
+          ],
+          "answer": "B",
+          "explanation": "37.5% = 3/8 and 12.5% = 1/8: 96 + 61 = 157.",
+          "steps": [
+            "37.5% of 256 = 3/8 × 256 = 32 × 3 = 96",
+            "12.5% of 488 = 488 ÷ 8 = 61",
+            "96 + 61 = 157"
+          ],
+          "shortcut": "Fraction table: 37.5% = 3/8, 12.5% = 1/8.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-07",
+          "prompt": "39.98% of 649.9 + 24.03 × 15.02 ≈ ?",
+          "options": [
+            "600",
+            "640",
+            "580",
+            "620",
+            "660"
+          ],
+          "answer": "D",
+          "explanation": "Round to 40% of 650 = 260 and 24 × 15 = 360; total ≈ 620.",
+          "steps": [
+            "Round: 39.98% → 40%, 649.9 → 650, 24.03 → 24, 15.02 → 15",
+            "40% of 650 = 650 × 4 ÷ 10 = 260",
+            "24 × 15 = 360",
+            "260 + 360 = 620"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-08",
+          "prompt": "1299.85 ÷ 25.01 + 17.98² ≈ ?",
+          "options": [
+            "356",
+            "366",
+            "386",
+            "376",
+            "396"
+          ],
+          "answer": "D",
+          "explanation": "1300 ÷ 25 = 52 and 18² = 324; 52 + 324 = 376.",
+          "steps": [
+            "Round: 1299.85 → 1300, 25.01 → 25, 17.98 → 18",
+            "1300 ÷ 25 = 52",
+            "18² = 324",
+            "52 + 324 = 376"
+          ],
+          "shortcut": "Dividing by 25 = multiply by 4 and divide by 100: 1300 × 4 = 5200 → 52.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-09",
+          "prompt": "√? + 16.5% of 400 = 28 × 3",
+          "options": [
+            "256",
+            "289",
+            "324",
+            "361",
+            "400"
+          ],
+          "answer": "C",
+          "explanation": "16.5% of 400 = 66 and 28 × 3 = 84, so √? = 18 and ? = 324.",
+          "steps": [
+            "16.5% of 400 = 16.5 × 4 = 66",
+            "28 × 3 = 84",
+            "√? = 84 − 66 = 18",
+            "? = 18² = 324"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-10",
+          "prompt": "(11.98)² + √1023.8 × 4.97 − 179.9 ÷ 6.02 ≈ ?",
+          "options": [
+            "254",
+            "264",
+            "284",
+            "294",
+            "274"
+          ],
+          "answer": "E",
+          "explanation": "≈ 144 + 32 × 5 − 30 = 144 + 160 − 30 = 274.",
+          "steps": [
+            "Round: 11.98 → 12, √1023.8 → √1024 = 32, 4.97 → 5, 179.9 → 180, 6.02 → 6",
+            "BODMAS: 12² = 144, 32 × 5 = 160, 180 ÷ 6 = 30",
+            "144 + 160 − 30 = 274"
+          ],
+          "shortcut": "Remember 32² = 1024.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-11",
+          "prompt": "15% of 240 + 1/3 of 150 = ?",
+          "options": [
+            "76",
+            "82",
+            "90",
+            "86",
+            "96"
+          ],
+          "answer": "D",
+          "explanation": "15% of 240 = 36 and 1/3 of 150 = 50; 36 + 50 = 86.",
+          "steps": [
+            "10% of 240 = 24, 5% = 12 → 15% = 36",
+            "150 ÷ 3 = 50",
+            "36 + 50 = 86"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-12",
+          "prompt": "22² − 15² + ∛2197 = ?",
+          "options": [
+            "272",
+            "262",
+            "268",
+            "278",
+            "282"
+          ],
+          "answer": "A",
+          "explanation": "22² − 15² = 37 × 7 = 259 and ∛2197 = 13; 259 + 13 = 272.",
+          "steps": [
+            "22² − 15² = (22 + 15)(22 − 15) = 37 × 7 = 259",
+            "∛2197 = 13 (13 × 13 × 13 = 2197)",
+            "259 + 13 = 272"
+          ],
+          "shortcut": "a² − b² = (a + b)(a − b).",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-13",
+          "prompt": "44.98% of 1199.8 − 17.03² + 23.97 × 6.98 ≈ ?",
+          "options": [
+            "399",
+            "409",
+            "429",
+            "419",
+            "439"
+          ],
+          "answer": "D",
+          "explanation": "≈ 45% of 1200 − 17² + 24 × 7 = 540 − 289 + 168 = 419.",
+          "steps": [
+            "Round: 44.98% → 45%, 1199.8 → 1200, 17.03 → 17, 23.97 → 24, 6.98 → 7",
+            "45% of 1200 = 540",
+            "17² = 289 and 24 × 7 = 168",
+            "540 − 289 + 168 = 419"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-14",
+          "prompt": "(?)² + 14 × 23 = 33² − 7 × 13",
+          "options": [
+            "22",
+            "24",
+            "28",
+            "30",
+            "26"
+          ],
+          "answer": "E",
+          "explanation": "33² − 91 = 998 and 14 × 23 = 322, so (?)² = 676 and ? = 26.",
+          "steps": [
+            "Right side: 33² = 1089, 7 × 13 = 91 → 1089 − 91 = 998",
+            "14 × 23 = 322",
+            "(?)² = 998 − 322 = 676",
+            "? = √676 = 26"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-simplification-approximation-15",
+          "prompt": "√3135.8 × 4.02 + 63.97% of 1250.2 − 7.99³ ≈ ?",
+          "options": [
+            "482",
+            "498",
+            "512",
+            "528",
+            "544"
+          ],
+          "answer": "C",
+          "explanation": "≈ 56 × 4 + 64% of 1250 − 8³ = 224 + 800 − 512 = 512.",
+          "steps": [
+            "Round: √3135.8 → √3136 = 56, 4.02 → 4, 63.97% → 64%, 1250.2 → 1250, 7.99 → 8",
+            "56 × 4 = 224",
+            "64% of 1250 = 16/25 × 1250 = 800",
+            "8³ = 512",
+            "224 + 800 − 512 = 512"
+          ],
+          "shortcut": "Remember 56² = 3136 and 64% = 16/25.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-number-series",
+      "title": "Number Series",
+      "tagline": "Spot the hidden pattern and the next number falls into place.",
+      "position": 2,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "A number series is a list of numbers that follow a secret rule, like 5, 11, 23, 47, 95, ? Your job is to find the rule and then either fill the missing number or find the one number that breaks the rule (the 'wrong number').",
+          "The rule is usually simple: add something, multiply by something, or a mix of both. Sometimes the amount added keeps changing in its own pattern (like +2, +4, +6, +8).",
+          "The best starting move is always the same: write the differences between neighbouring numbers. If the differences don't show a pattern, check whether each number is roughly double, triple, etc. of the previous one (multiplication).",
+          "In bank PO prelims you usually get 5 series questions together. With practice, each takes 30–40 seconds — so this is a high-scoring topic."
+        ],
+        "real_life": "Think of your monthly savings: you save ₹100 in January, ₹200 in February, ₹300 in March... You can easily guess April will be ₹400. A number series is the same — just find the 'saving habit' (the rule) and continue it.",
+        "key_concepts": [
+          {
+            "title": "Difference series",
+            "body": "Subtract each number from the next. The differences may be constant (+5, +5), increasing evenly (+2, +4, +6), or squares/cubes (+1, +4, +9).",
+            "example": "120, 113, 99, 78, 50 → differences −7, −14, −21, −28 → next −35"
+          },
+          {
+            "title": "Multiplication / division series",
+            "body": "Each term is the previous term × (or ÷) a number. The multiplier may be fixed (×2) or changing (×1, ×2, ×3...).",
+            "example": "1440, 720, 240, 60, 12 → ÷2, ÷3, ÷4, ÷5 → next ÷6 = 2"
+          },
+          {
+            "title": "Mixed series (× then +)",
+            "body": "Very common in bank exams: multiply and then add or subtract. E.g. ×2 + 1, or ×1+1, ×2+2, ×3+3.",
+            "example": "5, 11, 23, 47 → each is ×2 + 1"
+          },
+          {
+            "title": "Squares and cubes series",
+            "body": "Terms are close to perfect squares or cubes: n² ± something or n³ ± something.",
+            "example": "3, 8, 15, 24, 35 → 2²−1, 3²−1, 4²−1, 5²−1, 6²−1"
+          },
+          {
+            "title": "Wrong number series",
+            "body": "The series follows one rule, but one number is wrong. Find the rule from the majority of the numbers, then check each term.",
+            "example": "6, 13, 27, 55, 110, 223 → rule ×2 + 1 → 55 × 2 + 1 = 111, not 110"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Look at how fast it grows",
+            "trick": "Slow growth (small jumps) → addition/difference pattern. Fast growth (roughly doubling or more) → multiplication pattern.",
+            "example": "4, 6, 12, 30, 90 grows fast → check ratios: ×1.5, ×2, ×2.5, ×3"
+          },
+          {
+            "title": "Two-level differences",
+            "trick": "If the first differences are not constant, take differences of the differences.",
+            "example": "3, 5, 10, 20, 37, 63 → diffs 2, 5, 10, 17, 26 → diffs again 3, 5, 7, 9 (odd numbers)"
+          },
+          {
+            "title": "Know your squares, cubes and primes",
+            "trick": "Differences like 1, 4, 9, 16 (squares), 1, 8, 27 (cubes), or 2, 3, 5, 7, 11 (primes) are very common.",
+            "example": "Differences 2, 5, 10, 17, 26 are 1²+1, 2²+1, 3²+1, 4²+1, 5²+1"
+          },
+          {
+            "title": "Check near-doubles",
+            "trick": "If each term is about twice the previous, check ×2 + 1, ×2 − 1, ×2 + 2 etc.",
+            "example": "4, 9, 19, 39, 79 → ×2 + 1 → next 159"
+          },
+          {
+            "title": "Wrong number: test from the start and from the end",
+            "trick": "Find the rule using the first 3 terms, then check the rest. If the start looks broken, test the rule from the last terms instead.",
+            "example": "In 2, 3, 8, 27, 114, 565, the rule ×1+1, ×2+2, ×3+3 works till 27 but 27 × 4 + 4 = 112, not 114."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Missing number (find ?)",
+            "how_to_spot": "A series ending in '?' or with '?' in the middle.",
+            "approach": "1) Write the differences. 2) If no pattern, check ratios. 3) Try mixed ×/+ rules. 4) Apply the rule to get '?'."
+          },
+          {
+            "name": "Wrong number",
+            "how_to_spot": "'Find the wrong number in the series' — no '?', options are numbers from the series.",
+            "approach": "Find the rule that fits most numbers, then check each term one by one. The term that breaks the rule is the answer."
+          },
+          {
+            "name": "Alternate / mixed rule",
+            "how_to_spot": "Rule seems to change every step, e.g. ×1.5, ×2, ×2.5.",
+            "approach": "Write the operation between every pair; look for a pattern in the operations themselves."
+          }
+        ],
+        "common_mistakes": [
+          "Stopping after checking only differences — many series are multiplication-based.",
+          "Calculation slips with big numbers (like 565 × 6). Write it down quickly.",
+          "In wrong-number questions, picking the term after the wrong one — check where the rule first breaks.",
+          "Forgetting that the series may be decreasing (subtraction or division)."
+        ],
+        "speed_tips": [
+          "Spend at most 10 seconds on differences; if nothing appears, switch to ratios.",
+          "Memorise squares to 30, cubes to 15 and primes to 50.",
+          "If one question is stuck after 45 seconds, move on and come back — 5 questions share the same time pool."
+        ],
+        "remember": [
+          "First step: write differences",
+          "Fast growth → think multiplication",
+          "Common mixed rules: ×2+1, ×2−1, ×n+n, ×n−n",
+          "Squares: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100",
+          "Cubes: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000",
+          "Primes: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "4, 9, 19, 39, 79, ?",
+          "steps": [
+            "Differences: 5, 10, 20, 40 — each difference doubles",
+            "Or see it directly: 4 × 2 + 1 = 9, 9 × 2 + 1 = 19, 19 × 2 + 1 = 39",
+            "Rule: ×2 + 1",
+            "Next: 79 × 2 + 1 = 159"
+          ],
+          "answer": "159",
+          "options": [
+            "158",
+            "160",
+            "149",
+            "169",
+            "159"
+          ],
+          "correct": "E",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "11, 13, 17, 19, 23, ?",
+          "steps": [
+            "Differences: 2, 4, 2, 4 — not a clean rule",
+            "Notice all numbers are prime numbers in order: 11, 13, 17, 19, 23",
+            "The next prime after 23 is 29"
+          ],
+          "answer": "29",
+          "options": [
+            "29",
+            "25",
+            "27",
+            "31",
+            "28"
+          ],
+          "correct": "A",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "1, 2, 6, 24, 120, ?",
+          "steps": [
+            "Growth is fast → check ratios",
+            "2 ÷ 1 = 2, 6 ÷ 2 = 3, 24 ÷ 6 = 4, 120 ÷ 24 = 5",
+            "Rule: ×2, ×3, ×4, ×5, so next is ×6",
+            "120 × 6 = 720"
+          ],
+          "answer": "720",
+          "options": [
+            "600",
+            "720",
+            "840",
+            "625",
+            "144"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Find the wrong number: 5, 7, 11, 19, 36, 67",
+          "steps": [
+            "Differences: 2, 4, 8, 17, 31 — should be doubling: 2, 4, 8, 16, 32",
+            "So the correct series is 5, 7, 11, 19, 35, 67",
+            "Check: 19 + 16 = 35, and 35 + 32 = 67 ✓",
+            "36 breaks the rule; it should be 35"
+          ],
+          "answer": "36",
+          "options": [
+            "5",
+            "11",
+            "36",
+            "19",
+            "67"
+          ],
+          "correct": "C",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-qa-number-series-01",
+          "prompt": "5, 11, 23, 47, 95, ?",
+          "options": [
+            "189",
+            "190",
+            "193",
+            "191",
+            "195"
+          ],
+          "answer": "D",
+          "explanation": "Each term is (previous × 2) + 1, so 95 × 2 + 1 = 191.",
+          "steps": [
+            "5 × 2 + 1 = 11",
+            "11 × 2 + 1 = 23, 23 × 2 + 1 = 47, 47 × 2 + 1 = 95",
+            "95 × 2 + 1 = 191"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-number-series-02",
+          "prompt": "3, 8, 15, 24, 35, ?",
+          "options": [
+            "46",
+            "48",
+            "47",
+            "49",
+            "50"
+          ],
+          "answer": "B",
+          "explanation": "Terms are n² − 1: 2²−1, 3²−1, … so next is 7² − 1 = 48.",
+          "steps": [
+            "Differences: 5, 7, 9, 11 → next difference 13",
+            "35 + 13 = 48",
+            "(Also: 4−1, 9−1, 16−1, 25−1, 36−1, 49−1)"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-number-series-03",
+          "prompt": "7, 14, 28, 56, 112, ?",
+          "options": [
+            "224",
+            "168",
+            "196",
+            "236",
+            "256"
+          ],
+          "answer": "A",
+          "explanation": "Each term is doubled: 112 × 2 = 224.",
+          "steps": [
+            "14 ÷ 7 = 2, 28 ÷ 14 = 2 … rule ×2",
+            "112 × 2 = 224"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-number-series-04",
+          "prompt": "120, 113, 99, 78, 50, ?",
+          "options": [
+            "10",
+            "20",
+            "12",
+            "18",
+            "15"
+          ],
+          "answer": "E",
+          "explanation": "Differences are −7, −14, −21, −28, so next is −35: 50 − 35 = 15.",
+          "steps": [
+            "120 − 113 = 7, 113 − 99 = 14, 99 − 78 = 21, 78 − 50 = 28",
+            "Differences are multiples of 7 → next is 35",
+            "50 − 35 = 15"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-number-series-05",
+          "prompt": "4, 6, 12, 30, 90, ?",
+          "options": [
+            "270",
+            "300",
+            "315",
+            "330",
+            "360"
+          ],
+          "answer": "C",
+          "explanation": "Multipliers increase by 0.5: ×1.5, ×2, ×2.5, ×3, ×3.5 → 90 × 3.5 = 315.",
+          "steps": [
+            "4 × 1.5 = 6, 6 × 2 = 12, 12 × 2.5 = 30, 30 × 3 = 90",
+            "Next multiplier is 3.5",
+            "90 × 3.5 = 315"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-number-series-06",
+          "prompt": "2, 10, 30, 68, 130, ?",
+          "options": [
+            "210",
+            "222",
+            "216",
+            "226",
+            "232"
+          ],
+          "answer": "B",
+          "explanation": "Each term is n³ + n: 6³ + 6 = 216 + 6 = 222.",
+          "steps": [
+            "1³+1 = 2, 2³+2 = 10, 3³+3 = 30, 4³+4 = 68, 5³+5 = 130",
+            "Next: 6³ + 6 = 216 + 6 = 222"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-number-series-07",
+          "prompt": "1440, 720, 240, 60, 12, ?",
+          "options": [
+            "1",
+            "3",
+            "4",
+            "2",
+            "6"
+          ],
+          "answer": "D",
+          "explanation": "Divided by 2, 3, 4, 5, then 6: 12 ÷ 6 = 2.",
+          "steps": [
+            "1440 ÷ 2 = 720, 720 ÷ 3 = 240, 240 ÷ 4 = 60, 60 ÷ 5 = 12",
+            "Next: 12 ÷ 6 = 2"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-number-series-08",
+          "prompt": "Find the wrong number in the series: 6, 13, 27, 55, 110, 223",
+          "options": [
+            "13",
+            "27",
+            "55",
+            "110",
+            "223"
+          ],
+          "answer": "D",
+          "explanation": "Rule is ×2 + 1. After 55 should come 55 × 2 + 1 = 111, not 110.",
+          "steps": [
+            "6 × 2 + 1 = 13 ✓, 13 × 2 + 1 = 27 ✓, 27 × 2 + 1 = 55 ✓",
+            "55 × 2 + 1 = 111 ✗ (given 110)",
+            "111 × 2 + 1 = 223 ✓ — confirms 110 is wrong"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-number-series-09",
+          "prompt": "Find the wrong number in the series: 2, 3, 8, 27, 114, 565, 3396",
+          "options": [
+            "8",
+            "27",
+            "114",
+            "565",
+            "3396"
+          ],
+          "answer": "C",
+          "explanation": "Rule is ×1+1, ×2+2, ×3+3, ×4+4 … 27 × 4 + 4 = 112, not 114.",
+          "steps": [
+            "2 × 1 + 1 = 3 ✓, 3 × 2 + 2 = 8 ✓, 8 × 3 + 3 = 27 ✓",
+            "27 × 4 + 4 = 112 ✗ (given 114)",
+            "Check: 112 × 5 + 5 = 565 ✓, 565 × 6 + 6 = 3396 ✓",
+            "So 114 is wrong"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-number-series-10",
+          "prompt": "3, 5, 10, 20, 37, 63, ?",
+          "options": [
+            "96",
+            "98",
+            "102",
+            "100",
+            "104"
+          ],
+          "answer": "D",
+          "explanation": "Differences are n² + 1: 2, 5, 10, 17, 26, next 37 → 63 + 37 = 100.",
+          "steps": [
+            "Differences: 2, 5, 10, 17, 26",
+            "These are 1²+1, 2²+1, 3²+1, 4²+1, 5²+1",
+            "Next difference: 6² + 1 = 37",
+            "63 + 37 = 100"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-number-series-11",
+          "prompt": "9, 17, 33, 65, 129, ?",
+          "options": [
+            "255",
+            "258",
+            "257",
+            "259",
+            "261"
+          ],
+          "answer": "C",
+          "explanation": "Each term is (previous × 2) − 1: 129 × 2 − 1 = 257.",
+          "steps": [
+            "9 × 2 − 1 = 17, 17 × 2 − 1 = 33, 33 × 2 − 1 = 65, 65 × 2 − 1 = 129",
+            "129 × 2 − 1 = 257"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-number-series-12",
+          "prompt": "6, 7, 15, 42, 106, ?",
+          "options": [
+            "221",
+            "227",
+            "235",
+            "231",
+            "241"
+          ],
+          "answer": "D",
+          "explanation": "Differences are cubes 1, 8, 27, 64, so next is +125: 106 + 125 = 231.",
+          "steps": [
+            "Differences: 1, 8, 27, 64",
+            "These are 1³, 2³, 3³, 4³",
+            "Next difference: 5³ = 125",
+            "106 + 125 = 231"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-number-series-13",
+          "prompt": "2, 3, 10, 39, 172, ?",
+          "options": [
+            "865",
+            "885",
+            "875",
+            "895",
+            "905"
+          ],
+          "answer": "B",
+          "explanation": "Rule is ×n + n²: 172 × 5 + 25 = 885.",
+          "steps": [
+            "2 × 1 + 1 = 3",
+            "3 × 2 + 4 = 10",
+            "10 × 3 + 9 = 39",
+            "39 × 4 + 16 = 172",
+            "172 × 5 + 25 = 860 + 25 = 885"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-number-series-14",
+          "prompt": "Find the wrong number in the series: 15, 16, 20, 30, 45, 70, 106",
+          "options": [
+            "16",
+            "20",
+            "30",
+            "45",
+            "70"
+          ],
+          "answer": "C",
+          "explanation": "Differences should be squares 1, 4, 9, 16, 25, 36. So 20 + 9 = 29, not 30.",
+          "steps": [
+            "Expected differences: 1², 2², 3², 4², 5², 6² = 1, 4, 9, 16, 25, 36",
+            "15 + 1 = 16 ✓, 16 + 4 = 20 ✓",
+            "20 + 9 = 29 ✗ (given 30)",
+            "Check the rest: 29 + 16 = 45 ✓, 45 + 25 = 70 ✓, 70 + 36 = 106 ✓",
+            "So 30 is wrong"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-number-series-15",
+          "prompt": "17, 9, 10, 16.5, 35, ?",
+          "options": [
+            "85",
+            "87.5",
+            "92.5",
+            "95",
+            "90"
+          ],
+          "answer": "E",
+          "explanation": "Rule is ×0.5 + 0.5, ×1 + 1, ×1.5 + 1.5, ×2 + 2, so next is ×2.5 + 2.5: 35 × 2.5 + 2.5 = 90.",
+          "steps": [
+            "17 × 0.5 + 0.5 = 9",
+            "9 × 1 + 1 = 10",
+            "10 × 1.5 + 1.5 = 16.5",
+            "16.5 × 2 + 2 = 35",
+            "35 × 2.5 + 2.5 = 87.5 + 2.5 = 90"
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-quadratic-equations",
+      "title": "Quadratic Equations",
+      "tagline": "Solve two small equations, then compare — a quick 5 marks.",
+      "position": 3,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "A quadratic equation is an equation where the highest power is 2, like x² − 7x + 12 = 0. Every such equation has two answers (called roots). For example, x² − 7x + 12 = 0 is true when x = 3 or x = 4.",
+          "In bank exams you get two equations — one in x and one in y. You find both values of x and both values of y, and then compare them to choose: x > y, x ≥ y, x < y, x ≤ y, or 'x = y or relationship cannot be established'.",
+          "You do not need the big formula most of the time. The fastest method is factorisation: split the middle number into two parts whose product equals (first number × last number). We will learn a super-fast sign trick too.",
+          "Usually 5 questions come from this topic in prelims. Once you practise 20–30 questions, each takes under 30 seconds."
+        ],
+        "real_life": "Imagine two friends each have two possible bus timings. Ravi can leave at 3 or 4 o'clock, Sana at 1 or 2 o'clock. Whatever happens, Ravi always leaves later — that is 'x > y'. If Sana could leave at 2 or 5, sometimes she is earlier and sometimes later — the relationship 'cannot be established'.",
+        "key_concepts": [
+          {
+            "title": "Standard form",
+            "body": "ax² + bx + c = 0, where a, b, c are numbers. Example: in 2x² − 7x + 3 = 0, a = 2, b = −7, c = 3.",
+            "example": "x² − 7x + 12 = 0 → a = 1, b = −7, c = 12"
+          },
+          {
+            "title": "Factorisation (splitting the middle term)",
+            "body": "Find two numbers whose product is a × c and whose sum is b. Split the middle term and group.",
+            "example": "x² − 7x + 12: product 12, sum −7 → −3 and −4 → (x − 3)(x − 4) = 0 → x = 3, 4"
+          },
+          {
+            "title": "Roots change sign",
+            "body": "If the factors are (x − 3)(x − 4), the roots are +3 and +4 — the sign flips. In 2x² − 7x + 3 = (2x − 1)(x − 3), the roots are 1/2 and 3.",
+            "example": "(x + 2)(x + 3) = 0 → x = −2, −3"
+          },
+          {
+            "title": "How to compare",
+            "body": "Put all four values on a number line. If every x is bigger than every y → x > y. If the smallest x equals the biggest y and the rest are bigger → x ≥ y. Same idea for <, ≤. If they overlap/mix → relationship cannot be established.",
+            "example": "x = 4, 5 and y = 3, 4 → smallest x (4) = largest y (4) → x ≥ y"
+          },
+          {
+            "title": "Equations like x² = 16",
+            "body": "x² = 16 gives x = +4 AND x = −4. Don't forget the negative root!",
+            "example": "x² = 16 → x = ±4"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Sign trick for the roots",
+            "trick": "Look at the signs of b and c. (+, +) → both roots negative. (−, +) → both roots positive. (+, −) or (−, −) → one positive, one negative (the root that is bigger in size has the opposite sign to b).",
+            "example": "x² + 5x + 6 = 0 → signs (+, +) → roots −2, −3. y² − 5y + 6 = 0 → (−, +) → roots 2, 3 → x < y instantly."
+          },
+          {
+            "title": "Quick factor finding",
+            "trick": "Multiply a × c. List factor pairs of that product and pick the pair that adds to b.",
+            "example": "2x² − 7x + 3: a × c = 6 → pairs (1, 6), (2, 3) → 1 + 6 = 7 → roots: 6/2 = 3 and 1/2 = 0.5"
+          },
+          {
+            "title": "Roots = (pair ÷ a) with signs flipped",
+            "trick": "After finding the pair (p, q) with p + q = b and p × q = a × c, the roots are −p/a and −q/a.",
+            "example": "6x² − 13x + 6: a × c = 36 → pair −4, −9 (sum −13) → roots 4/6 = 2/3 and 9/6 = 3/2"
+          },
+          {
+            "title": "Perfect square check",
+            "trick": "If b² = 4ac, both roots are equal: x = −b/(2a).",
+            "example": "4y² − 4y + 1 = 0 → 16 = 16 → y = 4/8 = 1/2 (only one value)"
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Both equations standard (ax² + bx + c = 0)",
+            "how_to_spot": "Two quadratic equations, labelled I and II.",
+            "approach": "Use the sign trick first — often it alone gives the answer (all x negative, all y positive). Otherwise factorise both and compare on a number line."
+          },
+          {
+            "name": "One equation is x² = k or linear",
+            "how_to_spot": "Something like x² = 16 or 2y = 10.",
+            "approach": "x² = k gives ±√k (two values with opposite signs). A linear equation gives only one value. Then compare."
+          },
+          {
+            "name": "Common root case",
+            "how_to_spot": "One x value equals one y value.",
+            "approach": "If the other x is bigger → x ≥ y; if smaller → x ≤ y; if values are mixed → cannot be established."
+          }
+        ],
+        "common_mistakes": [
+          "Forgetting to flip the sign: (x − 3) = 0 gives x = +3, not −3.",
+          "Forgetting the negative root for x² = 16.",
+          "Choosing x > y when one x equals one y — that should be x ≥ y.",
+          "Forgetting to divide by 'a' when a ≠ 1 (e.g. 2x² …).",
+          "Comparing only one pair of roots instead of all four combinations."
+        ],
+        "speed_tips": [
+          "Always try the sign trick first — it can solve the question in 5 seconds.",
+          "Write roots in a tiny table: x: 3, 4 | y: 1, 2. Then compare the smallest x with the largest y.",
+          "Practise factor pairs of numbers up to 100 — this is where the time goes."
+        ],
+        "remember": [
+          "ax² + bx + c = 0: sum of roots = −b/a, product of roots = c/a",
+          "Roots = [−b ± √(b² − 4ac)] / 2a (backup formula)",
+          "Signs (+, +) → both roots negative; (−, +) → both positive",
+          "c negative → one root positive, one negative",
+          "x² = k → x = +√k and −√k",
+          "Equal values involved → use ≥ or ≤"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "I. x² − 5x + 6 = 0   II. y² − 3y + 2 = 0. Compare x and y.",
+          "steps": [
+            "x² − 5x + 6: product 6, sum −5 → −2, −3 → (x − 2)(x − 3) = 0 → x = 2, 3",
+            "y² − 3y + 2: product 2, sum −3 → −1, −2 → y = 1, 2",
+            "Compare: smallest x = 2, largest y = 2 → equal; all other x values are bigger",
+            "So x ≥ y"
+          ],
+          "answer": "x ≥ y",
+          "options": [
+            "x > y",
+            "x < y",
+            "x ≥ y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "correct": "C",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "I. x² + x − 6 = 0   II. y² − 4y + 3 = 0. Compare x and y.",
+          "steps": [
+            "x² + x − 6: product −6, sum +1 → +3, −2 → (x + 3)(x − 2) = 0 → x = −3, 2",
+            "y² − 4y + 3: → (y − 1)(y − 3) = 0 → y = 1, 3",
+            "x = 2 is bigger than y = 1 but smaller than y = 3, and x = −3 is smaller than both",
+            "Mixed result → relationship cannot be established"
+          ],
+          "answer": "x = y or relationship cannot be established",
+          "options": [
+            "x > y",
+            "x < y",
+            "x ≥ y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "correct": "E",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "I. 2x² − 9x + 10 = 0   II. 3y² − 5y + 2 = 0. Compare x and y.",
+          "steps": [
+            "2x² − 9x + 10: a × c = 20, need sum −9 → −4, −5 → roots 4/2 = 2 and 5/2 = 2.5",
+            "3y² − 5y + 2: a × c = 6, need sum −5 → −2, −3 → roots 2/3 ≈ 0.67 and 3/3 = 1",
+            "Smallest x (2) is bigger than largest y (1)",
+            "So x > y"
+          ],
+          "answer": "x > y",
+          "options": [
+            "x > y",
+            "x < y",
+            "x ≥ y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "correct": "A",
+          "shortcut": "Roots = pair ÷ a with sign flipped.",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-qa-quadratic-equations-01",
+          "prompt": "I. x² − 7x + 12 = 0\nII. y² − 3y + 2 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "A",
+          "explanation": "x = 3, 4 and y = 1, 2; every x is bigger than every y.",
+          "steps": [
+            "x² − 7x + 12 = (x − 3)(x − 4) → x = 3, 4",
+            "y² − 3y + 2 = (y − 1)(y − 2) → y = 1, 2",
+            "Smallest x (3) > largest y (2) → x > y"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-02",
+          "prompt": "I. x² + 5x + 6 = 0\nII. y² − 5y + 6 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "C",
+          "explanation": "x = −2, −3 (both negative), y = 2, 3 (both positive), so x < y.",
+          "steps": [
+            "x² + 5x + 6 = (x + 2)(x + 3) → x = −2, −3",
+            "y² − 5y + 6 = (y − 2)(y − 3) → y = 2, 3",
+            "Every x is negative, every y is positive → x < y"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-03",
+          "prompt": "I. x² = 16\nII. y² − 9y + 20 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "D",
+          "explanation": "x = −4, 4 and y = 4, 5; the largest x equals the smallest y, so x ≤ y.",
+          "steps": [
+            "x² = 16 → x = +4 or −4",
+            "y² − 9y + 20 = (y − 4)(y − 5) → y = 4, 5",
+            "Largest x (4) = smallest y (4); all other x are smaller → x ≤ y"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-04",
+          "prompt": "I. x² − 9x + 20 = 0\nII. y² − 7y + 12 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "B",
+          "explanation": "x = 4, 5 and y = 3, 4; smallest x equals largest y, so x ≥ y.",
+          "steps": [
+            "x² − 9x + 20 = (x − 4)(x − 5) → x = 4, 5",
+            "y² − 7y + 12 = (y − 3)(y − 4) → y = 3, 4",
+            "Smallest x (4) = largest y (4), rest bigger → x ≥ y"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-05",
+          "prompt": "I. 2x² − 7x + 3 = 0\nII. 2y² − 9y + 10 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "E",
+          "explanation": "x = 0.5, 3 and y = 2, 2.5 — x is sometimes smaller, sometimes bigger.",
+          "steps": [
+            "2x² − 7x + 3 = (2x − 1)(x − 3) → x = 0.5, 3",
+            "2y² − 9y + 10 = (y − 2)(2y − 5) → y = 2, 2.5",
+            "x = 0.5 < y but x = 3 > y → relationship cannot be established"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-06",
+          "prompt": "I. x² + 11x + 30 = 0\nII. y² + 7y + 12 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "C",
+          "explanation": "x = −5, −6 and y = −3, −4; every x is smaller.",
+          "steps": [
+            "x² + 11x + 30 = (x + 5)(x + 6) → x = −5, −6",
+            "y² + 7y + 12 = (y + 3)(y + 4) → y = −3, −4",
+            "Largest x (−5) < smallest y (−4) → x < y"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-07",
+          "prompt": "I. 3x² − 10x + 8 = 0\nII. 2y² − 7y + 6 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "E",
+          "explanation": "x = 4/3, 2 and y = 1.5, 2 — the values mix, so no fixed relation.",
+          "steps": [
+            "3x² − 10x + 8: a × c = 24, pair −4, −6 → x = 4/3 ≈ 1.33 and 6/3 = 2",
+            "2y² − 7y + 6: a × c = 12, pair −3, −4 → y = 3/2 = 1.5 and 4/2 = 2",
+            "x = 1.33 < 1.5 but x = 2 > 1.5 → cannot be established"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-08",
+          "prompt": "I. x² − 2x − 15 = 0\nII. y² + 8y + 15 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "B",
+          "explanation": "x = 5, −3 and y = −3, −5; smallest x equals largest y, so x ≥ y.",
+          "steps": [
+            "x² − 2x − 15 = (x − 5)(x + 3) → x = 5, −3",
+            "y² + 8y + 15 = (y + 3)(y + 5) → y = −3, −5",
+            "Smallest x (−3) = largest y (−3), rest bigger → x ≥ y"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-09",
+          "prompt": "I. 6x² − 13x + 6 = 0\nII. 4y² − 4y + 1 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "A",
+          "explanation": "x = 2/3, 3/2 and y = 1/2 only; both x values are bigger.",
+          "steps": [
+            "6x² − 13x + 6: a × c = 36, pair −4, −9 → x = 4/6 = 0.67 and 9/6 = 1.5",
+            "4y² − 4y + 1 = (2y − 1)² → y = 0.5 (both roots equal)",
+            "Smallest x (0.67) > y (0.5) → x > y"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-10",
+          "prompt": "I. 2x² + 11x + 12 = 0\nII. 3y² + 7y + 4 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "C",
+          "explanation": "x = −1.5, −4 and y = −1, −1.33; every x is smaller.",
+          "steps": [
+            "2x² + 11x + 12: a × c = 24, pair 3, 8 → x = −3/2 = −1.5 and −8/2 = −4",
+            "3y² + 7y + 4: a × c = 12, pair 3, 4 → y = −3/3 = −1 and −4/3 ≈ −1.33",
+            "Largest x (−1.5) < smallest y (−1.33) → x < y"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-11",
+          "prompt": "I. x² − 11x + 28 = 0\nII. y² − 15y + 56 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "D",
+          "explanation": "x = 4, 7 and y = 7, 8; the largest x equals the smallest y, so x ≤ y.",
+          "steps": [
+            "x² − 11x + 28 = (x − 4)(x − 7) → x = 4, 7",
+            "y² − 15y + 56 = (y − 7)(y − 8) → y = 7, 8",
+            "Largest x (7) = smallest y (7); the other x is smaller → x ≤ y"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-12",
+          "prompt": "I. x² + 3x − 28 = 0\nII. y² − 6y + 8 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "E",
+          "explanation": "x = 4, −7 and y = 2, 4; x = 4 is bigger than y = 2 but x = −7 is smaller than both.",
+          "steps": [
+            "x² + 3x − 28 = (x + 7)(x − 4) → x = 4, −7",
+            "y² − 6y + 8 = (y − 2)(y − 4) → y = 2, 4",
+            "x = 4 > y = 2, but x = −7 < y → relationship cannot be established"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-13",
+          "prompt": "I. 12x² − 7x + 1 = 0\nII. 20y² − 9y + 1 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "B",
+          "explanation": "x = 1/3, 1/4 and y = 1/4, 1/5; the smallest x equals the largest y, so x ≥ y.",
+          "steps": [
+            "12x² − 7x + 1: a × c = 12, pair −3, −4 → x = 3/12 = 1/4 and 4/12 = 1/3",
+            "20y² − 9y + 1: a × c = 20, pair −4, −5 → y = 4/20 = 1/5 and 5/20 = 1/4",
+            "Smallest x (1/4) = largest y (1/4); the other x is bigger → x ≥ y"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-14",
+          "prompt": "I. 3x² + 19x + 28 = 0\nII. 5y² + 17y + 14 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "C",
+          "explanation": "x = −7/3, −4 and y = −1.4, −2; every x is smaller than every y.",
+          "steps": [
+            "3x² + 19x + 28: a × c = 84, pair 7, 12 → x = −7/3 ≈ −2.33 and −12/3 = −4",
+            "5y² + 17y + 14: a × c = 70, pair 7, 10 → y = −7/5 = −1.4 and −10/5 = −2",
+            "Largest x (−2.33) < smallest y (−2) → x < y"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-quadratic-equations-15",
+          "prompt": "I. 2x² − 13x + 21 = 0\nII. 4y² − 11y + 6 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "answer": "A",
+          "explanation": "x = 3, 3.5 and y = 0.75, 2; every x is bigger.",
+          "steps": [
+            "2x² − 13x + 21: a × c = 42, pair −6, −7 → x = 6/2 = 3 and 7/2 = 3.5",
+            "4y² − 11y + 6: a × c = 24, pair −3, −8 → y = 3/4 = 0.75 and 8/4 = 2",
+            "Smallest x (3) > largest y (2) → x > y"
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-percentage",
+      "title": "Percentage",
+      "tagline": "The language of discounts, marks and growth — master it once, use it everywhere.",
+      "position": 4,
+      "estimated_minutes": 25,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "'Per cent' simply means 'out of 100'. When we say 35%, we mean 35 out of every 100. So 35% of 640 means: if 640 were split into 100 equal parts, take 35 of those parts.",
+          "To find a percentage of a number, multiply: 35% of 640 = 35/100 × 640 = 224. To find what percentage one number is of another, divide and multiply by 100: 72 out of 90 = 72/90 × 100 = 80%.",
+          "Percentage is the backbone of many other topics — profit & loss, simple and compound interest, data interpretation. If percentage becomes easy for you, half of Quant becomes easy.",
+          "The biggest time-saver is to think of percentages as fractions (25% = 1/4, 12.5% = 1/8) and to use 'multiplying factors': a 20% increase means multiply by 1.2, a 10% decrease means multiply by 0.9."
+        ],
+        "real_life": "When a shop says '20% off on a ₹500 shirt', you save 20 rupees on every ₹100 — that is ₹100 saved on ₹500, so you pay ₹400. That's percentage in everyday life.",
+        "key_concepts": [
+          {
+            "title": "x% of a number",
+            "body": "Multiply the number by x and divide by 100.",
+            "example": "35% of 640 = 35 × 640 ÷ 100 = 224"
+          },
+          {
+            "title": "What percent is A of B?",
+            "body": "(A ÷ B) × 100. 'Of' number goes in the bottom.",
+            "example": "72 out of 90 → 72 ÷ 90 × 100 = 80%"
+          },
+          {
+            "title": "Increase and decrease",
+            "body": "Increase by r% → multiply by (100 + r)/100. Decrease by r% → multiply by (100 − r)/100.",
+            "example": "₹800 reduced by 15% → 800 × 0.85 = ₹680"
+          },
+          {
+            "title": "Finding the original number",
+            "body": "If after a change the value is known, divide by the multiplying factor.",
+            "example": "After a 20% increase a number is 360 → original = 360 ÷ 1.2 = 300"
+          },
+          {
+            "title": "Percentage change base",
+            "body": "Percentage change is always calculated on the ORIGINAL (old) value: change ÷ original × 100.",
+            "example": "₹50 → ₹60: change 10, % change = 10/50 × 100 = 20%"
+          },
+          {
+            "title": "Percentage points vs percent",
+            "body": "If interest goes from 10% to 12%, it rose by 2 percentage points, but by 20 percent (2/10 × 100).",
+            "example": "Pass rate 40% → 50%: +10 points, +25%"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Fraction table",
+            "trick": "10% = 1/10, 20% = 1/5, 25% = 1/4, 12.5% = 1/8, 33.33% = 1/3, 16.67% = 1/6, 11.11% = 1/9, 9.09% = 1/11, 14.28% = 1/7.",
+            "example": "16.67% of 360 = 360 ÷ 6 = 60"
+          },
+          {
+            "title": "Successive percentage change",
+            "trick": "Two changes a% and b% together = a + b + (a × b)/100. Use minus sign for decreases.",
+            "example": "+20% then −10%: 20 − 10 + (20 × −10)/100 = 10 − 2 = +8%"
+          },
+          {
+            "title": "'A is r% more than B' → B is less by",
+            "trick": "B is less than A by r/(100 + r) × 100 %.",
+            "example": "A is 25% more than B → B is 25/125 × 100 = 20% less than A"
+          },
+          {
+            "title": "Price up, consumption down (same spending)",
+            "trick": "If price rises by r%, consumption must fall by r/(100 + r) × 100 % to keep spending the same.",
+            "example": "Price up 25% → cut consumption by 25/125 × 100 = 20%"
+          },
+          {
+            "title": "Use 10% and 1% blocks",
+            "trick": "10% = move decimal one place left; 1% = two places. Build any percentage from these.",
+            "example": "35% of 640 = 3 × 64 + 0.5 × 64 = 192 + 32 = 224"
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Direct percentage calculation",
+            "how_to_spot": "'Find x% of y' or 'what percent of'.",
+            "approach": "Use fractions or 10%/1% blocks. Write the answer in one line."
+          },
+          {
+            "name": "Successive change",
+            "how_to_spot": "Two or more changes in a row (salary up then down, population growth over years).",
+            "approach": "Use a + b + ab/100, or multiply the factors (1.2 × 0.9 = 1.08)."
+          },
+          {
+            "name": "Exam pass/fail marks",
+            "how_to_spot": "'Needs x% to pass, got y marks and failed by z marks'.",
+            "approach": "Pass marks = y + z. Then pass marks = x% of maximum → maximum = pass marks ÷ x%."
+          },
+          {
+            "name": "Election / votes",
+            "how_to_spot": "Votes, invalid votes, winner won by some margin.",
+            "approach": "Find valid votes as a % of total; margin = (winner % − loser %) of valid votes. Set up one equation."
+          },
+          {
+            "name": "Price–consumption–expenditure",
+            "how_to_spot": "Price of an item changes; consumption or spending asked.",
+            "approach": "Expenditure = price × consumption. Multiply the factors."
+          }
+        ],
+        "common_mistakes": [
+          "Calculating the percentage change on the new value instead of the old value.",
+          "Thinking +20% then −20% gives back the same number (it actually gives a 4% loss).",
+          "Finding the original number by subtracting the percentage of the NEW value (360 − 20% of 360 is wrong; use 360 ÷ 1.2).",
+          "Mixing up 'percent' and 'percentage points'."
+        ],
+        "speed_tips": [
+          "Memorise fraction equivalents from 1/2 to 1/12 — they appear in almost every Quant question.",
+          "Use multiplying factors (1.1, 0.85, 1.25) instead of step-by-step calculations.",
+          "For successive change, the a + b + ab/100 formula is faster than calculating twice."
+        ],
+        "remember": [
+          "x% of y = x × y / 100",
+          "% change = (change ÷ original) × 100",
+          "Successive change: a + b + ab/100",
+          "A is r% more than B → B is r/(100 + r) × 100 % less than A",
+          "Price up r% → reduce consumption by r/(100 + r) × 100 %",
+          "Increase r% → × (1 + r/100); decrease r% → × (1 − r/100)"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Find 15% of 360.",
+          "steps": [
+            "10% of 360 = 36",
+            "5% is half of 10% = 18",
+            "15% = 36 + 18 = 54"
+          ],
+          "answer": "54",
+          "options": [
+            "36",
+            "45",
+            "48",
+            "54",
+            "60"
+          ],
+          "correct": "D",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "60 is what percent of 75?",
+          "steps": [
+            "Divide: 60 ÷ 75 = 0.8",
+            "Multiply by 100: 0.8 × 100 = 80%"
+          ],
+          "answer": "80%",
+          "options": [
+            "75%",
+            "125%",
+            "60%",
+            "85%",
+            "80%"
+          ],
+          "correct": "E",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A price increases by 10% and then by another 20%. What is the total percentage increase?",
+          "steps": [
+            "Use a + b + ab/100 with a = 10, b = 20",
+            "10 + 20 + (10 × 20)/100 = 30 + 2 = 32",
+            "Check with ₹100: 100 → 110 → 132, so 32% increase"
+          ],
+          "answer": "32%",
+          "options": [
+            "32%",
+            "30%",
+            "28%",
+            "35%",
+            "22%"
+          ],
+          "correct": "A",
+          "shortcut": "a + b + ab/100",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "The price of petrol rises by 20%. By what percent must a family cut its petrol use so that spending stays the same?",
+          "steps": [
+            "Formula: r/(100 + r) × 100 with r = 20",
+            "20/120 × 100 = 16.67%",
+            "Check: price ₹100 → ₹120. Old use 120 litres costs ₹12,000; new use 100 litres × ₹120 = ₹12,000. Cut = 20/120 = 16.67%"
+          ],
+          "answer": "16.67% (that is 1/6)",
+          "options": [
+            "20%",
+            "16.67%",
+            "25%",
+            "12.5%",
+            "18%"
+          ],
+          "correct": "B",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-qa-percentage-01",
+          "prompt": "What is 35% of 640?",
+          "options": [
+            "214",
+            "224",
+            "234",
+            "244",
+            "204"
+          ],
+          "answer": "B",
+          "explanation": "35% of 640 = 0.35 × 640 = 224.",
+          "steps": [
+            "10% of 640 = 64, so 30% = 192",
+            "5% = 32",
+            "35% = 192 + 32 = 224"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-percentage-02",
+          "prompt": "When a number is increased by 20%, it becomes 360. What is the number?",
+          "options": [
+            "280",
+            "288",
+            "320",
+            "340",
+            "300"
+          ],
+          "answer": "E",
+          "explanation": "Original × 1.2 = 360, so original = 360 ÷ 1.2 = 300.",
+          "steps": [
+            "20% increase means new = original × 1.2",
+            "Original = 360 ÷ 1.2 = 300",
+            "Check: 300 + 20% of 300 = 300 + 60 = 360 ✓"
+          ],
+          "shortcut": "Don't subtract 20% of 360 — that gives 288 (wrong).",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-percentage-03",
+          "prompt": "Rahul scored 72 marks out of 90. What is his percentage?",
+          "options": [
+            "72%",
+            "75%",
+            "80%",
+            "85%",
+            "90%"
+          ],
+          "answer": "C",
+          "explanation": "72 ÷ 90 × 100 = 80%.",
+          "steps": [
+            "72 ÷ 90 = 0.8",
+            "0.8 × 100 = 80%"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-percentage-04",
+          "prompt": "The price of a shirt is ₹800. It is reduced by 15%. What is the new price?",
+          "options": [
+            "₹650",
+            "₹680",
+            "₹660",
+            "₹700",
+            "₹720"
+          ],
+          "answer": "B",
+          "explanation": "15% of 800 = 120, so new price = 800 − 120 = ₹680.",
+          "steps": [
+            "10% of 800 = 80, 5% = 40, so 15% = 120",
+            "800 − 120 = ₹680"
+          ],
+          "shortcut": "800 × 0.85 = 680",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-percentage-05",
+          "prompt": "A man's salary is increased by 20% and then decreased by 10%. What is the net change in his salary?",
+          "options": [
+            "10% increase",
+            "12% increase",
+            "8% increase",
+            "2% decrease",
+            "8% decrease"
+          ],
+          "answer": "C",
+          "explanation": "20 − 10 + (20 × −10)/100 = 10 − 2 = 8% increase.",
+          "steps": [
+            "Use a + b + ab/100 with a = +20, b = −10",
+            "20 + (−10) + (20 × −10)/100 = 10 − 2 = 8",
+            "Positive → 8% increase",
+            "Check with ₹100: 100 → 120 → 108"
+          ],
+          "shortcut": "1.2 × 0.9 = 1.08",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-percentage-06",
+          "prompt": "A's income is 25% more than B's income. By what percent is B's income less than A's?",
+          "options": [
+            "15%",
+            "25%",
+            "22.5%",
+            "20%",
+            "30%"
+          ],
+          "answer": "D",
+          "explanation": "r/(100 + r) × 100 = 25/125 × 100 = 20%.",
+          "steps": [
+            "Let B = 100, then A = 125",
+            "B is less than A by 25",
+            "25 out of A's 125 → 25/125 × 100 = 20%"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-percentage-07",
+          "prompt": "The population of a town is 25,000. It increases by 10% every year. What will it be after 2 years?",
+          "options": [
+            "30,000",
+            "30,500",
+            "30,250",
+            "29,750",
+            "31,000"
+          ],
+          "answer": "C",
+          "explanation": "25,000 × 1.1 × 1.1 = 30,250.",
+          "steps": [
+            "After year 1: 25,000 + 10% = 27,500",
+            "After year 2: 27,500 + 10% (2,750) = 30,250"
+          ],
+          "shortcut": "10% twice = 10 + 10 + 1 = 21% → 25,000 × 1.21 = 30,250",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-percentage-08",
+          "prompt": "In an exam a student needs 40% marks to pass. He got 178 marks and failed by 22 marks. What are the maximum marks?",
+          "options": [
+            "450",
+            "500",
+            "480",
+            "520",
+            "550"
+          ],
+          "answer": "B",
+          "explanation": "Pass marks = 178 + 22 = 200 = 40% of maximum, so maximum = 500.",
+          "steps": [
+            "Pass marks = 178 + 22 = 200",
+            "40% of maximum = 200",
+            "Maximum = 200 ÷ 0.4 = 500"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-percentage-09",
+          "prompt": "In an election between two candidates, 20% of the votes cast were invalid. The winner got 60% of the valid votes and won by 1,600 votes. How many votes were cast in total?",
+          "options": [
+            "8,000",
+            "9,000",
+            "12,000",
+            "10,000",
+            "12,500"
+          ],
+          "answer": "D",
+          "explanation": "Margin = (60% − 40%) of valid votes = 20% of 80% of total = 16% of total = 1,600 → total = 10,000.",
+          "steps": [
+            "Let total votes = T. Valid votes = 80% of T = 0.8T",
+            "Winner 60%, loser 40% of valid → margin = 20% of valid",
+            "Margin = 0.2 × 0.8T = 0.16T",
+            "0.16T = 1,600 → T = 1,600 ÷ 0.16 = 10,000"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-percentage-10",
+          "prompt": "The price of rice goes up by 25%, and a family reduces its rice consumption by 10%. What happens to the family's spending on rice?",
+          "options": [
+            "15% increase",
+            "10% increase",
+            "12.5% decrease",
+            "15% decrease",
+            "12.5% increase"
+          ],
+          "answer": "E",
+          "explanation": "Spending = price × consumption → 1.25 × 0.9 = 1.125, a 12.5% increase.",
+          "steps": [
+            "Spending = price × quantity",
+            "New price factor = 1.25, new quantity factor = 0.90",
+            "1.25 × 0.90 = 1.125",
+            "So spending rises by 12.5%",
+            "Formula check: 25 − 10 + (25 × −10)/100 = 15 − 2.5 = 12.5"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-percentage-11",
+          "prompt": "45% of a number is 270. What is 60% of the same number?",
+          "options": [
+            "320",
+            "340",
+            "380",
+            "360",
+            "400"
+          ],
+          "answer": "D",
+          "explanation": "The number is 270 ÷ 0.45 = 600, and 60% of 600 = 360.",
+          "steps": [
+            "45% of N = 270 → N = 270 ÷ 0.45 = 600",
+            "60% of 600 = 360"
+          ],
+          "shortcut": "270 × 60/45 = 270 × 4/3 = 360",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-percentage-12",
+          "prompt": "Asha's salary is 20% less than Bilal's salary of ₹45,000. Asha spends 75% of her salary. How much does she save?",
+          "options": [
+            "₹8,000",
+            "₹9,000",
+            "₹8,500",
+            "₹9,500",
+            "₹11,250"
+          ],
+          "answer": "B",
+          "explanation": "Asha earns 80% of 45,000 = ₹36,000 and saves 25% of it = ₹9,000.",
+          "steps": [
+            "Asha's salary = 45,000 × 0.8 = ₹36,000",
+            "She spends 75%, so she saves 25%",
+            "25% of 36,000 = ₹9,000"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-percentage-13",
+          "prompt": "Karan spends 30% of their income on rent, 25% of the remaining on food and 20% of what is then left on travel. They save the remaining ₹16,800. What is Karan's income?",
+          "options": [
+            "₹40,000",
+            "₹36,000",
+            "₹38,000",
+            "₹42,000",
+            "₹45,000"
+          ],
+          "answer": "A",
+          "explanation": "Saving = 0.7 × 0.75 × 0.8 = 0.42 of income, so income = 16,800 ÷ 0.42 = ₹40,000.",
+          "steps": [
+            "After rent: 70% of income is left",
+            "After food: 75% of that → 0.7 × 0.75 = 0.525",
+            "After travel: 80% of that → 0.525 × 0.8 = 0.42",
+            "0.42 × income = 16,800 → income = ₹40,000"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-percentage-14",
+          "prompt": "In a school, 60% of the students are boys. 25% of the boys and 40% of the girls chose science. If 248 students chose science, how many students are there in the school?",
+          "options": [
+            "720",
+            "760",
+            "840",
+            "800",
+            "880"
+          ],
+          "answer": "D",
+          "explanation": "Science students = 15% (boys) + 16% (girls) = 31% of total = 248, so total = 800.",
+          "steps": [
+            "Boys = 60%, girls = 40% of total",
+            "Boys in science = 25% of 60% = 15% of total",
+            "Girls in science = 40% of 40% = 16% of total",
+            "31% of total = 248 → total = 248 ÷ 0.31 = 800"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-percentage-15",
+          "prompt": "Arun's marks are 25% more than Bina's, and Bina's marks are 20% less than Chetan's. If Chetan scored 360, what is the total of Arun's and Bina's marks?",
+          "options": [
+            "620",
+            "636",
+            "656",
+            "672",
+            "648"
+          ],
+          "answer": "E",
+          "explanation": "Bina = 80% of 360 = 288, Arun = 125% of 288 = 360; total = 648.",
+          "steps": [
+            "Bina = 360 × 0.8 = 288",
+            "Arun = 288 × 1.25 = 360",
+            "Total = 360 + 288 = 648"
+          ],
+          "shortcut": "1.25 × 0.8 = 1 → Arun scored the same as Chetan.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-ratio-proportion",
+      "title": "Ratio & Proportion",
+      "tagline": "Share, compare and split things fairly — including business profits.",
+      "position": 5,
+      "estimated_minutes": 25,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "A ratio compares two quantities of the same kind. If a class has 7 boys for every 5 girls, the ratio of boys to girls is 7 : 5. It doesn't mean there are exactly 7 boys — there could be 14 and 10, or 70 and 50. The ratio only tells the 'pattern'.",
+          "The trick that solves almost every ratio question: treat the ratio as 'parts'. 7 : 5 means 7k boys and 5k girls, where k is some number. If you know any one real value, you can find k and then everything else.",
+          "Proportion means two ratios are equal, like 4 : 6 = 10 : 15. Partnership is ratio applied to business: profit is shared in the ratio of (money invested × time invested).",
+          "In bank prelims, ratio usually appears in 1–2 direct questions and also hides inside word problems, ages, mixtures and data interpretation."
+        ],
+        "real_life": "When you make tea for 2 people you might use 1 cup of milk and 1 cup of water — a 1 : 1 ratio. For 6 people you keep the same taste by using 3 cups and 3 cups. That 'keeping the same taste while scaling' is exactly what ratio and proportion are about.",
+        "key_concepts": [
+          {
+            "title": "Ratio as parts",
+            "body": "a : b means the quantities are ak and bk. Total = (a + b)k.",
+            "example": "Split ₹1,200 in 3 : 5 → 8 parts = 1,200 → 1 part = 150 → shares ₹450 and ₹750"
+          },
+          {
+            "title": "Combining ratios (A : B : C)",
+            "body": "If A : B and B : C are given, make B the same in both by multiplying, then join.",
+            "example": "A : B = 2 : 3, B : C = 4 : 5 → make B = 12: 8 : 12 and 12 : 15 → A : B : C = 8 : 12 : 15"
+          },
+          {
+            "title": "Proportion",
+            "body": "a : b = c : d means a × d = b × c (product of extremes = product of means). d is called the fourth proportional.",
+            "example": "4 : 6 = 10 : d → 4d = 60 → d = 15"
+          },
+          {
+            "title": "Mean proportional",
+            "body": "The mean proportional of a and b is √(a × b).",
+            "example": "Mean proportional of 9 and 16 = √144 = 12"
+          },
+          {
+            "title": "Partnership",
+            "body": "Profit is shared in the ratio of (investment × time). If time is the same for all, just use the investments.",
+            "example": "A ₹30,000 for 12 months, B ₹40,000 for 8 months → 3,60,000 : 3,20,000 = 9 : 8"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "One part value",
+            "trick": "Total ÷ total parts = value of one part. Multiply by each person's parts.",
+            "example": "₹900 in 4 : 5 → 900 ÷ 9 = 100 → ₹400 and ₹500"
+          },
+          {
+            "title": "Adding the same number to both terms",
+            "trick": "For (ak + x)/(bk + x) = c/d, cross-multiply and solve for k — or test options quickly.",
+            "example": "3 : 4, add 6 → 4 : 5: test 18 and 24 → 24/30 = 4/5 ✓"
+          },
+          {
+            "title": "Cancel common zeros",
+            "trick": "In partnership, cancel thousands and common factors before multiplying.",
+            "example": "40,000 : 60,000 → 4 : 6 → 2 : 3"
+          },
+          {
+            "title": "Use the difference in parts",
+            "trick": "If the difference between two shares is given, divide it by the difference in parts.",
+            "example": "Ratio 5 : 3, difference ₹400 → 2 parts = 400 → 1 part = 200"
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Dividing an amount",
+            "how_to_spot": "'Divide ₹X among A, B, C in the ratio …'",
+            "approach": "Add the parts, find one part, multiply."
+          },
+          {
+            "name": "Changing ratio (add/subtract)",
+            "how_to_spot": "'If x is added to each, the ratio becomes …'",
+            "approach": "Write terms as ak and bk, form the equation, cross-multiply, solve for k."
+          },
+          {
+            "name": "Partnership",
+            "how_to_spot": "Investments with months, profit to share.",
+            "approach": "Multiply each investment by its months, simplify the ratio, then split the profit."
+          },
+          {
+            "name": "Coins / mixtures in a ratio",
+            "how_to_spot": "Coins of ₹1, 50p, 25p in a ratio and total value given.",
+            "approach": "Convert ratio of number of coins into ratio of values, then use parts."
+          }
+        ],
+        "common_mistakes": [
+          "Using the ratio numbers as actual quantities (7 : 5 does not mean 7 boys).",
+          "In partnership, forgetting to multiply by time when people invest for different months.",
+          "In combining ratios, not making the middle term equal first.",
+          "In coin questions, mixing up the ratio of number of coins with the ratio of their values."
+        ],
+        "speed_tips": [
+          "Simplify ratios first (40,000 : 60,000 → 2 : 3).",
+          "For 'two numbers' questions, testing options is often faster than algebra.",
+          "Always find 'one part' first — every other value follows."
+        ],
+        "remember": [
+          "a : b → quantities ak and bk",
+          "Share of A = (A's parts ÷ total parts) × total",
+          "a : b = c : d ⇔ ad = bc",
+          "Mean proportional of a, b = √(ab)",
+          "Partnership profit ratio = investment × time",
+          "A : B = a : b and B : C = c : d → A : B : C = ac : bc : bd"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Divide ₹900 between Asha and Bilal in the ratio 4 : 5.",
+          "steps": [
+            "Total parts = 4 + 5 = 9",
+            "One part = 900 ÷ 9 = ₹100",
+            "Asha = 4 × 100 = ₹400, Bilal = 5 × 100 = ₹500"
+          ],
+          "answer": "Asha ₹400, Bilal ₹500",
+          "options": [
+            "Asha ₹500, Bilal ₹400",
+            "Asha ₹360, Bilal ₹540",
+            "Asha ₹400, Bilal ₹500",
+            "Asha ₹450, Bilal ₹450",
+            "Asha ₹420, Bilal ₹480"
+          ],
+          "correct": "C",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "If A : B = 3 : 4 and B : C = 6 : 7, find A : B : C.",
+          "steps": [
+            "B is 4 in the first ratio and 6 in the second — make both 12 (LCM)",
+            "A : B = 3 : 4 = 9 : 12 (multiply by 3)",
+            "B : C = 6 : 7 = 12 : 14 (multiply by 2)",
+            "A : B : C = 9 : 12 : 14"
+          ],
+          "answer": "9 : 12 : 14",
+          "options": [
+            "3 : 4 : 7",
+            "18 : 24 : 21",
+            "3 : 6 : 7",
+            "9 : 12 : 14",
+            "9 : 12 : 7"
+          ],
+          "correct": "D",
+          "shortcut": "A : B : C = (3 × 6) : (4 × 6) : (4 × 7) = 18 : 24 : 28 = 9 : 12 : 14",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A invests ₹50,000 for 12 months and B invests ₹75,000 for 8 months. Total profit is ₹22,000. Find each share.",
+          "steps": [
+            "A: 50,000 × 12 = 6,00,000",
+            "B: 75,000 × 8 = 6,00,000",
+            "Ratio = 1 : 1",
+            "Each gets 22,000 ÷ 2 = ₹11,000"
+          ],
+          "answer": "₹11,000 each",
+          "options": [
+            "A ₹8,800, B ₹13,200",
+            "A ₹13,200, B ₹8,800",
+            "A ₹12,000, B ₹10,000",
+            "A ₹10,000, B ₹12,000",
+            "₹11,000 each"
+          ],
+          "correct": "E",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Two numbers are in the ratio 5 : 7. If 9 is subtracted from each, the ratio becomes 2 : 3. Find the numbers.",
+          "steps": [
+            "Let the numbers be 5k and 7k",
+            "(5k − 9)/(7k − 9) = 2/3",
+            "Cross-multiply: 3(5k − 9) = 2(7k − 9) → 15k − 27 = 14k − 18",
+            "k = 9 → numbers are 45 and 63",
+            "Check: 36 : 54 = 2 : 3 ✓"
+          ],
+          "answer": "45 and 63",
+          "options": [
+            "45 and 63",
+            "36 and 54",
+            "50 and 70",
+            "40 and 56",
+            "54 and 72"
+          ],
+          "correct": "A",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-qa-ratio-proportion-01",
+          "prompt": "₹1,200 is divided between A and B in the ratio 3 : 5. What is B's share?",
+          "options": [
+            "₹450",
+            "₹600",
+            "₹750",
+            "₹700",
+            "₹800"
+          ],
+          "answer": "C",
+          "explanation": "8 parts = ₹1,200, so 1 part = ₹150 and B gets 5 × 150 = ₹750.",
+          "steps": [
+            "Total parts = 3 + 5 = 8",
+            "1 part = 1,200 ÷ 8 = 150",
+            "B = 5 × 150 = ₹750"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-02",
+          "prompt": "If A : B = 2 : 3 and B : C = 4 : 5, find A : B : C.",
+          "options": [
+            "2:3:5",
+            "8:12:10",
+            "8:12:15",
+            "6:9:10",
+            "8:15:12"
+          ],
+          "answer": "C",
+          "explanation": "Make B equal (12): A : B = 8 : 12 and B : C = 12 : 15 → 8 : 12 : 15.",
+          "steps": [
+            "LCM of 3 and 4 = 12",
+            "A : B = 2 : 3 = 8 : 12",
+            "B : C = 4 : 5 = 12 : 15",
+            "A : B : C = 8 : 12 : 15"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-03",
+          "prompt": "Find the fourth proportional to 4, 6 and 10.",
+          "options": [
+            "12",
+            "14",
+            "16",
+            "15",
+            "18"
+          ],
+          "answer": "D",
+          "explanation": "4 : 6 = 10 : x → 4x = 60 → x = 15.",
+          "steps": [
+            "4 : 6 = 10 : x",
+            "4 × x = 6 × 10 = 60",
+            "x = 15"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-04",
+          "prompt": "Find the mean proportional between 9 and 16.",
+          "options": [
+            "12",
+            "10",
+            "12.5",
+            "13",
+            "14"
+          ],
+          "answer": "A",
+          "explanation": "Mean proportional = √(9 × 16) = √144 = 12.",
+          "steps": [
+            "Mean proportional = √(a × b)",
+            "9 × 16 = 144",
+            "√144 = 12"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-05",
+          "prompt": "The ratio of boys to girls in a class is 7 : 5. If there are 84 boys, how many students are there in total?",
+          "options": [
+            "132",
+            "140",
+            "150",
+            "156",
+            "144"
+          ],
+          "answer": "E",
+          "explanation": "7 parts = 84 → 1 part = 12 → total 12 parts = 144.",
+          "steps": [
+            "7 parts = 84 → 1 part = 12",
+            "Girls = 5 × 12 = 60",
+            "Total = 84 + 60 = 144"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-06",
+          "prompt": "Two numbers are in the ratio 3 : 4. If 6 is added to each, the ratio becomes 4 : 5. Find the numbers.",
+          "options": [
+            "12 and 16",
+            "15 and 20",
+            "21 and 28",
+            "18 and 24",
+            "24 and 32"
+          ],
+          "answer": "D",
+          "explanation": "(3k + 6)/(4k + 6) = 4/5 gives k = 6, so the numbers are 18 and 24.",
+          "steps": [
+            "Let numbers be 3k and 4k",
+            "5(3k + 6) = 4(4k + 6) → 15k + 30 = 16k + 24",
+            "k = 6 → numbers 18 and 24",
+            "Check: 24 : 30 = 4 : 5 ✓"
+          ],
+          "shortcut": "Test options: only 18 + 6 = 24 and 24 + 6 = 30 gives 4 : 5.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-07",
+          "prompt": "A and B start a business with ₹40,000 and ₹60,000 respectively for one year. The total profit is ₹25,000. What is A's share?",
+          "options": [
+            "₹8,000",
+            "₹10,000",
+            "₹12,000",
+            "₹12,500",
+            "₹15,000"
+          ],
+          "answer": "B",
+          "explanation": "Ratio 40,000 : 60,000 = 2 : 3, so A gets 2/5 × 25,000 = ₹10,000.",
+          "steps": [
+            "Same time, so ratio = 40,000 : 60,000 = 2 : 3",
+            "Total parts = 5 → 1 part = 25,000 ÷ 5 = 5,000",
+            "A = 2 × 5,000 = ₹10,000"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-08",
+          "prompt": "A bag contains ₹1, 50-paise and 25-paise coins in the ratio 1 : 2 : 4. The total value is ₹60. How many 50-paise coins are there?",
+          "options": [
+            "20",
+            "30",
+            "60",
+            "40",
+            "80"
+          ],
+          "answer": "D",
+          "explanation": "Values per set: 1 + 1 + 1 = ₹3, so there are 20 sets and 2 × 20 = 40 fifty-paise coins.",
+          "steps": [
+            "Let coins be k, 2k, 4k",
+            "Value: k × 1 + 2k × 0.5 + 4k × 0.25 = k + k + k = 3k",
+            "3k = 60 → k = 20",
+            "50-paise coins = 2k = 40"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-09",
+          "prompt": "A starts a business with ₹30,000. After 4 months, B joins with ₹40,000. At the end of the year the profit is ₹34,000. What is B's share?",
+          "options": [
+            "₹14,000",
+            "₹15,000",
+            "₹17,000",
+            "₹18,000",
+            "₹16,000"
+          ],
+          "answer": "E",
+          "explanation": "A: 30,000 × 12, B: 40,000 × 8 → 9 : 8, so B gets 8/17 × 34,000 = ₹16,000.",
+          "steps": [
+            "A invests for 12 months: 30,000 × 12 = 3,60,000",
+            "B invests for 12 − 4 = 8 months: 40,000 × 8 = 3,20,000",
+            "Ratio = 360 : 320 = 9 : 8",
+            "1 part = 34,000 ÷ 17 = 2,000 → B = 8 × 2,000 = ₹16,000"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-10",
+          "prompt": "The salaries of A and B are in the ratio 4 : 5. If each gets an increment of ₹5,000, the ratio becomes 9 : 11. What is A's original salary?",
+          "options": [
+            "₹32,000",
+            "₹40,000",
+            "₹36,000",
+            "₹44,000",
+            "₹48,000"
+          ],
+          "answer": "B",
+          "explanation": "(4k + 5,000)/(5k + 5,000) = 9/11 gives k = 10,000, so A = ₹40,000.",
+          "steps": [
+            "Let salaries be 4k and 5k",
+            "11(4k + 5,000) = 9(5k + 5,000)",
+            "44k + 55,000 = 45k + 45,000 → k = 10,000",
+            "A = 4 × 10,000 = ₹40,000",
+            "Check: 45,000 : 55,000 = 9 : 11 ✓"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-11",
+          "prompt": "Two numbers are in the ratio 3 : 7. If the larger number is 84, what is the smaller number?",
+          "options": [
+            "32",
+            "40",
+            "36",
+            "42",
+            "48"
+          ],
+          "answer": "C",
+          "explanation": "7 parts = 84 → 1 part = 12 → smaller = 3 × 12 = 36.",
+          "steps": [
+            "7 parts = 84",
+            "1 part = 84 ÷ 7 = 12",
+            "Smaller = 3 × 12 = 36"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-12",
+          "prompt": "₹11,800 is divided among A, B and C such that A : B = 3 : 4 and B : C = 5 : 6. What is C's share?",
+          "options": [
+            "₹4,000",
+            "₹4,400",
+            "₹5,200",
+            "₹5,600",
+            "₹4,800"
+          ],
+          "answer": "E",
+          "explanation": "A : B : C = 15 : 20 : 24 (59 parts), 1 part = ₹200, so C = 24 × 200 = ₹4,800.",
+          "steps": [
+            "Make B equal: A : B = 15 : 20, B : C = 20 : 24",
+            "A : B : C = 15 : 20 : 24 → total 59 parts",
+            "1 part = 11,800 ÷ 59 = 200",
+            "C = 24 × 200 = ₹4,800"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-13",
+          "prompt": "A, B and C start a business. A invests ₹20,000 and withdraws half of it after 6 months. B invests ₹30,000 for the whole year. C joins with ₹40,000 for only the last 3 months. Out of a yearly profit of ₹55,000, what is B's share?",
+          "options": [
+            "₹25,000",
+            "₹30,000",
+            "₹27,500",
+            "₹32,000",
+            "₹33,000"
+          ],
+          "answer": "B",
+          "explanation": "A : B : C = 1,80,000 : 3,60,000 : 1,20,000 = 3 : 6 : 2, so B gets 6/11 × 55,000 = ₹30,000.",
+          "steps": [
+            "A: 20,000 × 6 + 10,000 × 6 = 1,80,000",
+            "B: 30,000 × 12 = 3,60,000",
+            "C: 40,000 × 3 = 1,20,000",
+            "Ratio = 180 : 360 : 120 = 3 : 6 : 2 (11 parts)",
+            "1 part = 55,000 ÷ 11 = 5,000 → B = 6 × 5,000 = ₹30,000"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-14",
+          "prompt": "A 40-litre mixture contains milk and water in the ratio 5 : 3. How many litres of water must be added to make the ratio 1 : 1?",
+          "options": [
+            "8 litres",
+            "12 litres",
+            "10 litres",
+            "15 litres",
+            "5 litres"
+          ],
+          "answer": "C",
+          "explanation": "Milk = 25 L, water = 15 L. For 1 : 1, water must be 25 L, so add 10 L.",
+          "steps": [
+            "Milk = 5/8 × 40 = 25 L",
+            "Water = 3/8 × 40 = 15 L",
+            "For 1 : 1, water must equal milk = 25 L",
+            "Water to add = 25 − 15 = 10 L"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-ratio-proportion-15",
+          "prompt": "The present ages of Meera and Nikhil are in the ratio 5 : 7. Six years ago, the ratio was 7 : 11. What will Nikhil's age be after 5 years?",
+          "options": [
+            "28 years",
+            "31 years",
+            "35 years",
+            "33 years",
+            "38 years"
+          ],
+          "answer": "D",
+          "explanation": "(5k − 6)/(7k − 6) = 7/11 gives k = 4, so Nikhil is 28 now and will be 33.",
+          "steps": [
+            "Let ages be 5k and 7k",
+            "11(5k − 6) = 7(7k − 6) → 55k − 66 = 49k − 42",
+            "6k = 24 → k = 4",
+            "Nikhil now = 7 × 4 = 28 → after 5 years = 33",
+            "Check: 6 years ago 14 : 22 = 7 : 11 ✓"
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-average",
+      "title": "Average",
+      "tagline": "Find the 'fair share' value — one of the easiest topics to score in.",
+      "position": 6,
+      "estimated_minutes": 20,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Average is the 'fair share' value. If 5 friends have ₹12, ₹18, ₹25, ₹30 and ₹35, and they put it all together (₹120) and share equally, each gets ₹24. That ₹24 is the average.",
+          "Formula: Average = Sum of all values ÷ Number of values. Turned around: Sum = Average × Number. This second form is the secret behind most exam questions — whenever someone joins, leaves, or a mistake is corrected, work with the SUM.",
+          "Typical exam stories: a new student joins a class, a teacher's age is included, a batsman scores in a new innings, or a number was written wrongly. In each case, find the old sum, find the new sum, and the difference tells you the answer.",
+          "Average questions are usually short and direct in prelims (1–2 questions) and also appear inside data interpretation."
+        ],
+        "real_life": "Your phone shows 'average daily screen time: 3 hours'. Some days you used 5 hours, some days 1 hour — but if the total week were spread equally, it would be 3 hours each day. That's an average.",
+        "key_concepts": [
+          {
+            "title": "Basic formula",
+            "body": "Average = Sum ÷ Count, and Sum = Average × Count.",
+            "example": "Average of 12, 18, 25, 30, 35 = 120 ÷ 5 = 24"
+          },
+          {
+            "title": "Someone joins or leaves",
+            "body": "New sum = old sum ± the person's value. New average = new sum ÷ new count.",
+            "example": "8 students average 65 (sum 520). A student with 92 joins → 612 ÷ 9 = 68"
+          },
+          {
+            "title": "Wrong value corrected",
+            "body": "Correct sum = wrong sum − wrong value + right value.",
+            "example": "Average 68 of 40 students, 84 misread as 48 → sum increases by 36 → average increases by 36/40 = 0.9"
+          },
+          {
+            "title": "Consecutive numbers",
+            "body": "For numbers in equal steps (consecutive, consecutive odd, etc.), the average is the middle number.",
+            "example": "5 consecutive odd numbers with average 27 → 23, 25, 27, 29, 31"
+          },
+          {
+            "title": "Average speed",
+            "body": "For equal distances at speeds a and b, average speed = 2ab/(a + b). It is NOT (a + b)/2.",
+            "example": "40 km/h going, 60 km/h returning → 2 × 40 × 60 / 100 = 48 km/h"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Deviation method",
+            "trick": "Assume an easy average, add up how much each value is above/below it, and adjust.",
+            "example": "Average of 48, 52, 55, 45 → assume 50: deviations −2, +2, +5, −5 = 0 → average 50"
+          },
+          {
+            "title": "New person's value",
+            "trick": "New value = new average + (old count × change in average).",
+            "example": "30 students avg 14, teacher joins, avg becomes 15 → teacher = 15 + 30 × 1 = 45"
+          },
+          {
+            "title": "Batsman's new innings",
+            "trick": "If the average rises by d after scoring S in the n-th innings: new average = S − (n − 1) × d.",
+            "example": "Scores 85 in 17th innings, average rises by 3 → new average = 85 − 16 × 3 = 37"
+          },
+          {
+            "title": "Middle term for overlapping groups",
+            "trick": "If the first m and last m of (2m − 1) values are given, the middle value = (sum of first m + sum of last m) − total sum.",
+            "example": "11 results avg 50, first 6 avg 49, last 6 avg 52 → 294 + 312 − 550 = 56"
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Direct average",
+            "how_to_spot": "List of numbers, 'find the average'.",
+            "approach": "Add and divide, or use the deviation method."
+          },
+          {
+            "name": "Join / leave / replace",
+            "how_to_spot": "A person/teacher joins or leaves and the average changes.",
+            "approach": "Old sum = avg × count, new sum = new avg × new count, difference = the person's value."
+          },
+          {
+            "name": "Wrong entry corrected",
+            "how_to_spot": "'A number was wrongly read/written as …'",
+            "approach": "Find the difference (right − wrong), divide by count, add to the old average."
+          },
+          {
+            "name": "Batsman / innings",
+            "how_to_spot": "Runs in a new innings change the average.",
+            "approach": "Use the shortcut S − (n − 1) × d, or form one equation."
+          }
+        ],
+        "common_mistakes": [
+          "Forgetting to change the count when someone joins (dividing by 8 instead of 9).",
+          "Taking the simple mean of two speeds instead of 2ab/(a + b).",
+          "Mixing grams and kilograms (400 g = 0.4 kg).",
+          "In corrections, subtracting in the wrong direction (if a bigger number was read as smaller, the average goes UP)."
+        ],
+        "speed_tips": [
+          "Always think in terms of SUM — almost every tricky average question becomes one subtraction.",
+          "Memorise the batsman and 'new person' shortcuts; they turn 1-minute questions into 15-second ones.",
+          "For consecutive numbers, go straight to the middle term."
+        ],
+        "remember": [
+          "Average = Sum ÷ Count",
+          "Sum = Average × Count",
+          "Average of first n natural numbers = (n + 1)/2",
+          "Average speed (equal distances) = 2ab/(a + b)",
+          "New value = new avg + old count × change",
+          "Correct average = old avg + (right − wrong)/count"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Find the average of 15, 20, 25, 30 and 35.",
+          "steps": [
+            "Sum = 15 + 20 + 25 + 30 + 35 = 125",
+            "Count = 5",
+            "Average = 125 ÷ 5 = 25"
+          ],
+          "answer": "25",
+          "options": [
+            "20",
+            "25",
+            "30",
+            "125",
+            "24"
+          ],
+          "correct": "B",
+          "shortcut": "Equal steps → middle number is the average: 25.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "The average of 10 numbers is 20. Later it was found that 38 was written as 18 by mistake. Find the correct average.",
+          "steps": [
+            "Wrong sum = 10 × 20 = 200",
+            "Correct sum = 200 − 18 + 38 = 220",
+            "Correct average = 220 ÷ 10 = 22"
+          ],
+          "answer": "22",
+          "options": [
+            "20",
+            "24",
+            "22",
+            "18",
+            "21"
+          ],
+          "correct": "C",
+          "shortcut": "Difference 20 ÷ 10 = 2 → 20 + 2 = 22",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "The average age of 4 family members is 25 years. When the grandmother joins, the average becomes 30 years. How old is the grandmother?",
+          "steps": [
+            "Old sum = 4 × 25 = 100",
+            "New sum = 5 × 30 = 150",
+            "Grandmother = 150 − 100 = 50 years"
+          ],
+          "answer": "50 years",
+          "options": [
+            "30 years",
+            "45 years",
+            "55 years",
+            "50 years",
+            "25 years"
+          ],
+          "correct": "D",
+          "shortcut": "30 + 4 × 5 = 50",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A batsman scores 120 runs in his 21st innings, and his average increases by 4. What is his new average?",
+          "steps": [
+            "Let old average = a. Old total = 20a",
+            "New total = 20a + 120 = 21(a + 4) = 21a + 84",
+            "So a = 120 − 84 = 36",
+            "New average = 36 + 4 = 40"
+          ],
+          "answer": "40",
+          "options": [
+            "36",
+            "44",
+            "38",
+            "42",
+            "40"
+          ],
+          "correct": "E",
+          "shortcut": "New average = 120 − 20 × 4 = 40",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-qa-average-01",
+          "prompt": "Find the average of 12, 18, 25, 30 and 35.",
+          "options": [
+            "22",
+            "23",
+            "25",
+            "24",
+            "26"
+          ],
+          "answer": "D",
+          "explanation": "Sum = 120, count = 5, so average = 24.",
+          "steps": [
+            "12 + 18 + 25 + 30 + 35 = 120",
+            "120 ÷ 5 = 24"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-average-02",
+          "prompt": "What is the average of the first 10 natural numbers?",
+          "options": [
+            "5",
+            "5.5",
+            "6",
+            "6.5",
+            "10"
+          ],
+          "answer": "B",
+          "explanation": "Average of first n natural numbers = (n + 1)/2 = 11/2 = 5.5.",
+          "steps": [
+            "1 + 2 + … + 10 = 55",
+            "55 ÷ 10 = 5.5"
+          ],
+          "shortcut": "(n + 1)/2",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-average-03",
+          "prompt": "The average marks of 8 students is 65. A 9th student who scored 92 joins. What is the new average?",
+          "options": [
+            "66",
+            "67",
+            "69",
+            "70",
+            "68"
+          ],
+          "answer": "E",
+          "explanation": "New sum = 520 + 92 = 612, and 612 ÷ 9 = 68.",
+          "steps": [
+            "Old sum = 8 × 65 = 520",
+            "New sum = 520 + 92 = 612",
+            "New average = 612 ÷ 9 = 68"
+          ],
+          "shortcut": "Extra over average = 92 − 65 = 27, shared by 9 → +3 → 68",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-average-04",
+          "prompt": "The average age of 30 students is 14 years. When the teacher's age is included, the average becomes 15 years. What is the teacher's age?",
+          "options": [
+            "45 years",
+            "40 years",
+            "42 years",
+            "46 years",
+            "48 years"
+          ],
+          "answer": "A",
+          "explanation": "31 × 15 − 30 × 14 = 465 − 420 = 45 years.",
+          "steps": [
+            "Students' sum = 30 × 14 = 420",
+            "New sum with teacher = 31 × 15 = 465",
+            "Teacher = 465 − 420 = 45 years"
+          ],
+          "shortcut": "15 + 30 × 1 = 45",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-average-05",
+          "prompt": "The average of 11 results is 50. The average of the first 6 is 49 and the average of the last 6 is 52. Find the 6th result.",
+          "options": [
+            "50",
+            "52",
+            "56",
+            "54",
+            "58"
+          ],
+          "answer": "C",
+          "explanation": "The 6th result is counted twice: 294 + 312 − 550 = 56.",
+          "steps": [
+            "Sum of all 11 = 11 × 50 = 550",
+            "First 6 = 6 × 49 = 294, last 6 = 6 × 52 = 312",
+            "294 + 312 = 606 counts the 6th result twice",
+            "6th result = 606 − 550 = 56"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-average-06",
+          "prompt": "A batsman scores 85 runs in his 17th innings and thereby increases his average by 3. What is his average after the 17th innings?",
+          "options": [
+            "34",
+            "35",
+            "36",
+            "37",
+            "38"
+          ],
+          "answer": "D",
+          "explanation": "New average = 85 − 16 × 3 = 37.",
+          "steps": [
+            "Let average after 16 innings = a",
+            "16a + 85 = 17(a + 3) = 17a + 51",
+            "a = 85 − 51 = 34",
+            "New average = 34 + 3 = 37"
+          ],
+          "shortcut": "S − (n − 1) × d = 85 − 48 = 37",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-average-07",
+          "prompt": "The average of 5 consecutive odd numbers is 27. What is the largest of these numbers?",
+          "options": [
+            "29",
+            "33",
+            "31",
+            "35",
+            "27"
+          ],
+          "answer": "C",
+          "explanation": "The middle number is 27, so the numbers are 23, 25, 27, 29, 31.",
+          "steps": [
+            "For consecutive numbers, average = middle number = 27",
+            "Numbers: 23, 25, 27, 29, 31",
+            "Largest = 31"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-average-08",
+          "prompt": "A car goes from city A to city B at 40 km/h and returns at 60 km/h. What is its average speed for the whole journey?",
+          "options": [
+            "50 km/h",
+            "45 km/h",
+            "48 km/h",
+            "52 km/h",
+            "55 km/h"
+          ],
+          "answer": "C",
+          "explanation": "For equal distances, average speed = 2ab/(a + b) = 2 × 40 × 60/100 = 48 km/h.",
+          "steps": [
+            "Distance is the same both ways, so use 2ab/(a + b)",
+            "2 × 40 × 60 = 4,800",
+            "4,800 ÷ (40 + 60) = 48 km/h",
+            "Check with 120 km: 3 h + 2 h = 5 h for 240 km → 48 km/h"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-average-09",
+          "prompt": "The average weight of 24 students is 35 kg. When the teacher's weight is included, the average increases by 400 g. What is the teacher's weight?",
+          "options": [
+            "42 kg",
+            "44 kg",
+            "47 kg",
+            "45 kg",
+            "49 kg"
+          ],
+          "answer": "D",
+          "explanation": "Teacher = new average + 24 × 0.4 = 35.4 + 9.6 = 45 kg.",
+          "steps": [
+            "400 g = 0.4 kg, so new average = 35.4 kg",
+            "Old sum = 24 × 35 = 840 kg",
+            "New sum = 25 × 35.4 = 885 kg",
+            "Teacher = 885 − 840 = 45 kg"
+          ],
+          "shortcut": "35.4 + 24 × 0.4 = 45",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-average-10",
+          "prompt": "The average marks of 40 students was calculated as 68. Later it was found that one student's mark of 84 had been wrongly entered as 48. What is the correct average?",
+          "options": [
+            "68.6",
+            "68.9",
+            "69.2",
+            "69.6",
+            "67.1"
+          ],
+          "answer": "B",
+          "explanation": "The sum was 36 less than it should be, so the average rises by 36/40 = 0.9 → 68.9.",
+          "steps": [
+            "Wrong sum = 40 × 68 = 2,720",
+            "Correct sum = 2,720 − 48 + 84 = 2,756",
+            "Correct average = 2,756 ÷ 40 = 68.9"
+          ],
+          "shortcut": "(84 − 48)/40 = 0.9 → 68 + 0.9",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-average-11",
+          "prompt": "The average of 7 numbers is 18. The average of the first 4 numbers is 15. What is the average of the last 3 numbers?",
+          "options": [
+            "20",
+            "21",
+            "23",
+            "22",
+            "24"
+          ],
+          "answer": "D",
+          "explanation": "Total 126 − first four 60 = 66, and 66 ÷ 3 = 22.",
+          "steps": [
+            "Sum of 7 numbers = 7 × 18 = 126",
+            "Sum of first 4 = 4 × 15 = 60",
+            "Sum of last 3 = 126 − 60 = 66",
+            "Average = 66 ÷ 3 = 22"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-average-12",
+          "prompt": "The average of 5 consecutive even numbers is 36. What is the product of the smallest and the largest number?",
+          "options": [
+            "1,216",
+            "1,280",
+            "1,320",
+            "1,360",
+            "1,240"
+          ],
+          "answer": "B",
+          "explanation": "The numbers are 32, 34, 36, 38, 40, so 32 × 40 = 1,280.",
+          "steps": [
+            "Middle number = average = 36",
+            "Numbers: 32, 34, 36, 38, 40",
+            "32 × 40 = 1,280"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-average-13",
+          "prompt": "The average age of a group of 10 people decreases by 3 years when one person aged 45 is replaced by a new person. What is the age of the new person?",
+          "options": [
+            "12 years",
+            "18 years",
+            "15 years",
+            "20 years",
+            "25 years"
+          ],
+          "answer": "C",
+          "explanation": "The total fell by 10 × 3 = 30, so the new person is 45 − 30 = 15 years old.",
+          "steps": [
+            "Average falls by 3 for 10 people → total falls by 30",
+            "New person = 45 − 30 = 15 years"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-average-14",
+          "prompt": "The average of three numbers is 50. The first number is twice the second, and the second is three times the third. What is the largest number?",
+          "options": [
+            "75",
+            "80",
+            "84",
+            "96",
+            "90"
+          ],
+          "answer": "E",
+          "explanation": "Third = t, second = 3t, first = 6t; 10t = 150 → t = 15, so the largest is 90.",
+          "steps": [
+            "Sum = 3 × 50 = 150",
+            "Let third = t → second = 3t → first = 2 × 3t = 6t",
+            "t + 3t + 6t = 10t = 150 → t = 15",
+            "Largest (first) = 6 × 15 = 90"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-average-15",
+          "prompt": "A bus covers three equal distances at 30 km/h, 40 km/h and 60 km/h. What is its average speed for the whole journey?",
+          "options": [
+            "40 km/h",
+            "42 km/h",
+            "43.33 km/h",
+            "45 km/h",
+            "38 km/h"
+          ],
+          "answer": "A",
+          "explanation": "Take each part as 120 km: times are 4 h, 3 h and 2 h, so 360 km ÷ 9 h = 40 km/h.",
+          "steps": [
+            "Take each distance as 120 km (LCM of 30, 40, 60)",
+            "Times: 120/30 = 4 h, 120/40 = 3 h, 120/60 = 2 h",
+            "Total = 360 km in 9 h",
+            "Average speed = 360 ÷ 9 = 40 km/h (not the simple mean 43.33)"
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-profit-loss",
+      "title": "Profit, Loss & Discount",
+      "tagline": "Think like a shopkeeper — buying, selling, marking up and giving discounts.",
+      "position": 7,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Every shop runs on three prices. Cost Price (CP) is what the shopkeeper paid. Selling Price (SP) is what you pay. Marked Price (MP), also called list price, is the price printed on the tag before any discount.",
+          "If SP is more than CP, the shopkeeper makes a profit. If SP is less than CP, he makes a loss. Profit % and Loss % are ALWAYS calculated on the cost price.",
+          "Discount is a reduction from the marked price, and discount % is ALWAYS calculated on the marked price. So the chain is: CP → (mark up) → MP → (discount) → SP.",
+          "This is one of the most asked arithmetic topics in bank exams (2–3 questions in prelims). It is really just percentage in a shop setting, so multiplying factors (1.2, 0.9) make it very fast."
+        ],
+        "real_life": "A mobile shop buys a phone for ₹10,000 (CP), prints ₹14,000 on the box (MP), and during a sale gives 25% off, selling it for ₹10,500 (SP). The shop still made ₹500 profit, which is 5% of the cost price.",
+        "key_concepts": [
+          {
+            "title": "Profit and loss",
+            "body": "Profit = SP − CP. Loss = CP − SP. Profit % = Profit ÷ CP × 100.",
+            "example": "CP ₹500, SP ₹600 → profit ₹100 → 100/500 × 100 = 20%"
+          },
+          {
+            "title": "SP from CP",
+            "body": "SP = CP × (100 + profit%)/100 or CP × (100 − loss%)/100.",
+            "example": "CP ₹1,200, loss 15% → SP = 1,200 × 0.85 = ₹1,020"
+          },
+          {
+            "title": "CP from SP",
+            "body": "CP = SP ÷ (multiplying factor).",
+            "example": "SP ₹1,320 at 10% profit → CP = 1,320 ÷ 1.1 = ₹1,200"
+          },
+          {
+            "title": "Discount",
+            "body": "Discount = MP − SP. Discount % = Discount ÷ MP × 100. SP = MP × (100 − d%)/100.",
+            "example": "MP ₹2,000, 20% discount → SP = ₹1,600"
+          },
+          {
+            "title": "Mark-up and discount together",
+            "body": "SP = CP × (1 + markup) × (1 − discount). Compare with CP to get profit/loss.",
+            "example": "Mark up 40%, discount 25% → 1.4 × 0.75 = 1.05 → 5% profit"
+          },
+          {
+            "title": "False weights",
+            "body": "If a seller gives less weight but charges for full weight, profit % = (true − false)/false × 100.",
+            "example": "Gives 800 g for 1 kg → 200/800 × 100 = 25% profit"
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Successive discounts",
+            "trick": "Two discounts a% and b% = a + b − ab/100 single discount.",
+            "example": "20% and 10% → 30 − 2 = 28%"
+          },
+          {
+            "title": "CP of x articles = SP of y articles",
+            "trick": "Profit % = (x − y)/y × 100.",
+            "example": "CP of 15 = SP of 12 → (15 − 12)/12 × 100 = 25%"
+          },
+          {
+            "title": "Same SP, same % gain and loss",
+            "trick": "If two items are sold at the same price, one at x% profit and one at x% loss, there is always a loss of x²/100 %.",
+            "example": "10% gain and 10% loss → loss of 100/100 = 1%"
+          },
+          {
+            "title": "Move from one profit % to another",
+            "trick": "New SP = old SP × (100 + new%)/(100 + old%). Use − for loss.",
+            "example": "₹720 at 10% loss; for 15% profit → 720 × 115/90 = ₹920"
+          },
+          {
+            "title": "Use ₹100 as CP",
+            "trick": "When no amount is given, assume CP = ₹100 — all percentages become simple rupee amounts.",
+            "example": "Mark up 50% → MP ₹150, discount 20% → SP ₹120 → 20% profit"
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Basic profit/loss %",
+            "how_to_spot": "CP and SP given, find profit or loss %.",
+            "approach": "Profit or loss ÷ CP × 100."
+          },
+          {
+            "name": "Mark-up with discount",
+            "how_to_spot": "'Marks the price x% above cost and gives y% discount'.",
+            "approach": "Multiply factors: (1 + x/100)(1 − y/100). Above 1 → profit, below 1 → loss."
+          },
+          {
+            "name": "Successive discounts",
+            "how_to_spot": "Two or three discounts one after another.",
+            "approach": "a + b − ab/100, or multiply (0.8 × 0.9 = 0.72 → 28% off)."
+          },
+          {
+            "name": "Change in SP to get a new profit",
+            "how_to_spot": "'Sold at ₹x with y% loss. At what price should it be sold to gain z%?'",
+            "approach": "Find CP = SP ÷ factor, then multiply by new factor (or use the direct ratio shortcut)."
+          },
+          {
+            "name": "Dishonest dealer / articles",
+            "how_to_spot": "False weights, or 'CP of x articles = SP of y articles'.",
+            "approach": "Profit % = (difference ÷ smaller/actual given quantity) × 100."
+          }
+        ],
+        "common_mistakes": [
+          "Calculating profit % on SP instead of CP.",
+          "Calculating discount % on CP instead of MP.",
+          "Adding successive discounts directly (20% + 10% ≠ 30%).",
+          "Assuming equal profit and loss % on the same SP cancel out — it is always a small loss.",
+          "In the dishonest-dealer question, dividing by 1000 g instead of the false weight."
+        ],
+        "speed_tips": [
+          "Convert everything to multiplying factors: 15% loss = × 0.85, 25% markup = × 1.25.",
+          "Assume CP = ₹100 when no actual amounts are given.",
+          "Learn the x²/100 % loss shortcut — it appears often."
+        ],
+        "remember": [
+          "Profit % = (SP − CP)/CP × 100",
+          "SP = CP × (100 ± p%)/100",
+          "Discount % = (MP − SP)/MP × 100",
+          "Successive discounts a%, b% = a + b − ab/100",
+          "Same SP, x% gain and x% loss → loss = x²/100 %",
+          "False weight profit % = (true − false)/false × 100",
+          "CP of x = SP of y → profit % = (x − y)/y × 100"
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "A bag is bought for ₹400 and sold for ₹460. Find the profit percent.",
+          "steps": [
+            "Profit = 460 − 400 = ₹60",
+            "Profit % = 60 ÷ 400 × 100 = 15%"
+          ],
+          "answer": "15%",
+          "options": [
+            "15%",
+            "13.04%",
+            "60%",
+            "12%",
+            "18%"
+          ],
+          "correct": "A",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A jacket has a marked price of ₹2,500 and is sold at a 12% discount. If the cost price is ₹2,000, find the profit percent.",
+          "steps": [
+            "Discount = 12% of 2,500 = ₹300",
+            "SP = 2,500 − 300 = ₹2,200",
+            "Profit = 2,200 − 2,000 = ₹200",
+            "Profit % = 200 ÷ 2,000 × 100 = 10%"
+          ],
+          "answer": "10%",
+          "options": [
+            "12%",
+            "10%",
+            "2%",
+            "8%",
+            "25%"
+          ],
+          "correct": "B",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Find the single discount equal to two successive discounts of 15% and 10%.",
+          "steps": [
+            "Use a + b − ab/100 with a = 15, b = 10",
+            "15 + 10 − (15 × 10)/100 = 25 − 1.5 = 23.5%",
+            "Check: ₹100 → ₹85 → ₹76.50, so total discount ₹23.50 = 23.5%"
+          ],
+          "answer": "23.5%",
+          "options": [
+            "25%",
+            "22.5%",
+            "23.5%",
+            "24%",
+            "26.5%"
+          ],
+          "correct": "C",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A shopkeeper marks an item 50% above its cost price of ₹600 and then gives a 20% discount. Find the selling price and profit percent.",
+          "steps": [
+            "MP = 600 × 1.5 = ₹900",
+            "SP = 900 × 0.8 = ₹720",
+            "Profit = 720 − 600 = ₹120",
+            "Profit % = 120 ÷ 600 × 100 = 20%"
+          ],
+          "answer": "SP ₹720, profit 20%",
+          "options": [
+            "SP ₹900, profit 50%",
+            "SP ₹720, profit 30%",
+            "SP ₹780, profit 30%",
+            "SP ₹720, profit 20%",
+            "SP ₹660, profit 10%"
+          ],
+          "correct": "D",
+          "shortcut": "1.5 × 0.8 = 1.2 → 20% profit",
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-qa-profit-loss-01",
+          "prompt": "An article is bought for ₹500 and sold for ₹600. What is the profit percent?",
+          "options": [
+            "15%",
+            "16.67%",
+            "10%",
+            "25%",
+            "20%"
+          ],
+          "answer": "E",
+          "explanation": "Profit ₹100 on a CP of ₹500 = 20%.",
+          "steps": [
+            "Profit = 600 − 500 = ₹100",
+            "Profit % = 100 ÷ 500 × 100 = 20%"
+          ],
+          "shortcut": "16.67% would be the profit on SP — a common trap.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-profit-loss-02",
+          "prompt": "A TV bought for ₹1,200 is sold at a loss of 15%. What is the selling price?",
+          "options": [
+            "₹960",
+            "₹1,000",
+            "₹1,020",
+            "₹1,080",
+            "₹1,050"
+          ],
+          "answer": "C",
+          "explanation": "SP = 1,200 × 0.85 = ₹1,020.",
+          "steps": [
+            "Loss = 15% of 1,200 = ₹180",
+            "SP = 1,200 − 180 = ₹1,020"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-profit-loss-03",
+          "prompt": "The marked price of a watch is ₹2,000. A discount of 20% is given. What is the selling price?",
+          "options": [
+            "₹1,600",
+            "₹1,500",
+            "₹1,650",
+            "₹1,700",
+            "₹1,800"
+          ],
+          "answer": "A",
+          "explanation": "20% of 2,000 = 400, so SP = ₹1,600.",
+          "steps": [
+            "Discount = 20% of 2,000 = ₹400",
+            "SP = 2,000 − 400 = ₹1,600"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-profit-loss-04",
+          "prompt": "By selling an article for ₹1,320, a shopkeeper gains 10%. What is the cost price?",
+          "options": [
+            "₹1,100",
+            "₹1,188",
+            "₹1,250",
+            "₹1,200",
+            "₹1,300"
+          ],
+          "answer": "D",
+          "explanation": "CP = 1,320 ÷ 1.1 = ₹1,200.",
+          "steps": [
+            "SP = CP × 1.1",
+            "CP = 1,320 ÷ 1.1 = ₹1,200",
+            "Check: 10% of 1,200 = 120 → 1,200 + 120 = 1,320 ✓"
+          ],
+          "shortcut": "Don't subtract 10% of 1,320 — that gives ₹1,188 (wrong).",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-profit-loss-05",
+          "prompt": "What single discount is equal to two successive discounts of 20% and 10%?",
+          "options": [
+            "30%",
+            "28%",
+            "25%",
+            "27%",
+            "32%"
+          ],
+          "answer": "B",
+          "explanation": "20 + 10 − (20 × 10)/100 = 30 − 2 = 28%.",
+          "steps": [
+            "Use a + b − ab/100",
+            "20 + 10 − 200/100 = 30 − 2 = 28%",
+            "Check: ₹100 → ₹80 → ₹72 → 28% off"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-profit-loss-06",
+          "prompt": "A shopkeeper marks his goods 40% above the cost price and gives a discount of 25%. What is his profit or loss percent?",
+          "options": [
+            "10% profit",
+            "15% profit",
+            "5% loss",
+            "5% profit",
+            "2% loss"
+          ],
+          "answer": "D",
+          "explanation": "1.40 × 0.75 = 1.05, so there is a 5% profit.",
+          "steps": [
+            "Let CP = ₹100",
+            "MP = ₹140",
+            "SP = 140 × 0.75 = ₹105",
+            "Profit = ₹5 on ₹100 → 5% profit"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-profit-loss-07",
+          "prompt": "The cost price of 15 pens is equal to the selling price of 12 pens. What is the profit percent?",
+          "options": [
+            "20%",
+            "30%",
+            "25%",
+            "15%",
+            "33.33%"
+          ],
+          "answer": "C",
+          "explanation": "Profit % = (15 − 12)/12 × 100 = 25%.",
+          "steps": [
+            "Let CP of 1 pen = ₹1 → CP of 15 pens = ₹15",
+            "SP of 12 pens = ₹15 → SP of 1 pen = 15/12 = ₹1.25",
+            "Profit per pen = ₹0.25 on ₹1 → 25%"
+          ],
+          "shortcut": "(x − y)/y × 100",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-profit-loss-08",
+          "prompt": "By selling a chair for ₹720, a man loses 10%. At what price should he sell it to gain 15%?",
+          "options": [
+            "₹880",
+            "₹900",
+            "₹940",
+            "₹960",
+            "₹920"
+          ],
+          "answer": "E",
+          "explanation": "CP = 720 ÷ 0.9 = 800; SP for 15% gain = 800 × 1.15 = ₹920.",
+          "steps": [
+            "CP = 720 ÷ 0.9 = ₹800",
+            "For 15% gain: SP = 800 × 1.15 = ₹920"
+          ],
+          "shortcut": "720 × 115/90 = 920",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-profit-loss-09",
+          "prompt": "A dishonest shopkeeper claims to sell rice at cost price but uses a weight of 800 g instead of 1 kg. What is his profit percent?",
+          "options": [
+            "20%",
+            "22.5%",
+            "30%",
+            "25%",
+            "18%"
+          ],
+          "answer": "D",
+          "explanation": "He gains 200 g on every 800 g he gives: 200/800 × 100 = 25%.",
+          "steps": [
+            "He charges for 1,000 g but gives 800 g",
+            "Gain = 200 g",
+            "Profit % = 200 ÷ 800 × 100 = 25% (divide by what he actually gives)"
+          ],
+          "shortcut": "(true − false)/false × 100",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-profit-loss-10",
+          "prompt": "A man sells two mobile phones for ₹9,900 each. On one he gains 10% and on the other he loses 10%. What is his overall profit or loss percent?",
+          "options": [
+            "No profit no loss",
+            "1% profit",
+            "1% loss",
+            "2% loss",
+            "0.5% loss"
+          ],
+          "answer": "C",
+          "explanation": "Same SP with equal gain and loss % always gives a loss of x²/100 = 1%.",
+          "steps": [
+            "CP of first = 9,900 ÷ 1.1 = ₹9,000",
+            "CP of second = 9,900 ÷ 0.9 = ₹11,000",
+            "Total CP = ₹20,000, total SP = ₹19,800",
+            "Loss = ₹200 → 200/20,000 × 100 = 1% loss"
+          ],
+          "shortcut": "x²/100 = 10²/100 = 1% loss",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-profit-loss-11",
+          "prompt": "An article costs ₹750. It is sold at a profit of 12%. What is the selling price?",
+          "options": [
+            "₹820",
+            "₹840",
+            "₹830",
+            "₹850",
+            "₹860"
+          ],
+          "answer": "B",
+          "explanation": "12% of 750 = 90, so SP = ₹840.",
+          "steps": [
+            "10% of 750 = 75, 2% = 15 → 12% = 90",
+            "SP = 750 + 90 = ₹840"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-qa-profit-loss-12",
+          "prompt": "A sofa has a marked price of ₹4,800. Two successive discounts of 10% and 5% are given. What is the selling price?",
+          "options": [
+            "₹4,080",
+            "₹4,120",
+            "₹4,140",
+            "₹4,104",
+            "₹4,200"
+          ],
+          "answer": "D",
+          "explanation": "4,800 × 0.9 × 0.95 = ₹4,104.",
+          "steps": [
+            "After 10% discount: 4,800 × 0.9 = ₹4,320",
+            "After 5% discount: 4,320 − 216 = ₹4,104"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-qa-profit-loss-13",
+          "prompt": "A trader marks goods 30% above cost price and gives a 10% discount. The trader also uses a 900 g weight in place of 1 kg. What is the overall profit percent?",
+          "options": [
+            "17%",
+            "25%",
+            "30%",
+            "27%",
+            "33%"
+          ],
+          "answer": "C",
+          "explanation": "The trader charges 1.3 × 0.9 = 1.17 for goods costing 0.9, so profit = 0.27/0.9 = 30%.",
+          "steps": [
+            "Let CP of 1 kg = ₹100 → MP = ₹130 → SP after discount = ₹117",
+            "The customer gets only 900 g, which costs the trader ₹90",
+            "Profit = 117 − 90 = ₹27 on ₹90",
+            "Profit % = 27 ÷ 90 × 100 = 30%"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-profit-loss-14",
+          "prompt": "The profit earned by selling an article for ₹1,920 is equal to the loss incurred by selling it for ₹1,280. At what price should it be sold to make a 25% profit?",
+          "options": [
+            "₹1,900",
+            "₹1,950",
+            "₹2,050",
+            "₹2,000",
+            "₹2,100"
+          ],
+          "answer": "D",
+          "explanation": "CP is exactly midway: (1,920 + 1,280)/2 = ₹1,600, and 1,600 × 1.25 = ₹2,000.",
+          "steps": [
+            "1,920 − CP = CP − 1,280",
+            "2 × CP = 3,200 → CP = ₹1,600",
+            "SP for 25% profit = 1,600 × 1.25 = ₹2,000"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-qa-profit-loss-15",
+          "prompt": "A shopkeeper gives a 20% discount on the marked price and still makes a 20% profit. If the cost price is ₹1,200, what is the marked price?",
+          "options": [
+            "₹1,800",
+            "₹1,680",
+            "₹1,750",
+            "₹1,860",
+            "₹1,920"
+          ],
+          "answer": "A",
+          "explanation": "SP = 1,200 × 1.2 = ₹1,440, and MP = 1,440 ÷ 0.8 = ₹1,800.",
+          "steps": [
+            "SP = CP × 1.2 = 1,200 × 1.2 = ₹1,440",
+            "SP = MP × 0.8 → MP = 1,440 ÷ 0.8 = ₹1,800"
+          ],
+          "shortcut": "MP = CP × 1.2/0.8 = CP × 1.5",
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

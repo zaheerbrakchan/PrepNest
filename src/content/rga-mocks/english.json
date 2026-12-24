@@ -1,0 +1,1256 @@
+{
+  "section": "english",
+  "mocks": [
+    {
+      "mock": 1,
+      "questions": [
+        {
+          "id": "rga-m1-e-01",
+          "topic": "rga-reading-comprehension",
+          "passage": "When a central bank promises to keep inflation low, the promise itself becomes a tool of policy. Workers who expect prices to rise sharply ask for bigger wage increases; firms that expect costs to climb raise their own prices in advance; lenders demand higher interest to protect the real value of their money. In this way, expectations of inflation can produce the very inflation that people fear. A central bank that is believed, by contrast, can steady prices with smaller and less painful changes in interest rates, because households and firms adjust their behaviour before the bank has to act forcefully.\n\nThis is the logic behind inflation targeting, the framework that many economies, including India since 2016, have adopted. The government sets a numerical target, and the central bank is held accountable for meeting it within a tolerance band. If inflation stays outside the band for a sustained period, the bank must explain in writing why it failed and what it plans to do. The arrangement is meant to replace vague goals with a clear yardstick, so that the public can judge performance rather than merely trust it.\n\nCritics argue that such a framework makes the central bank indifferent to growth and jobs. The charge is overstated. A flexible target allows the bank to look through temporary shocks, such as a spike in vegetable prices after untimely rain, as long as these do not spill over into general price expectations. Raising interest rates to fight a supply shock of this kind would hurt borrowers without bringing tomatoes to the market any faster. What the framework forbids is not attention to growth but the temptation to buy a little extra growth today at the cost of persistently higher inflation tomorrow.\n\nCredibility, however, is not granted by law; it is earned over years and can be lost in months. It depends on consistent communication, on decisions that match words, and on a visible distance from short-term political pressure. It also depends on fiscal discipline. If the government borrows heavily year after year, markets may begin to suspect that the central bank will eventually be pressed to keep rates low or to finance the deficit, and inflation expectations can drift upward regardless of what the bank says. Monetary policy can anchor expectations only when it is not asked to carry the whole burden of macroeconomic stability alone.",
+          "prompt": "Which of the following best expresses the central idea of the passage?",
+          "options": [
+            "Inflation targeting forces central banks to ignore economic growth and employment.",
+            "Interest rates should be raised whenever vegetable prices rise after poor weather.",
+            "A believed central bank can control inflation at a lower cost by anchoring expectations, but that credibility rests on consistent conduct and fiscal support.",
+            "Inflation is caused mainly by workers demanding higher wages.",
+            "A law that sets an inflation target is enough to make a central bank credible."
+          ],
+          "answer": "C",
+          "explanation": "The passage opens with how expectations drive inflation, explains inflation targeting as a way to anchor them, and ends by saying credibility is earned and needs fiscal discipline. Only the first option covers all of this.",
+          "steps": [
+            "Main-idea questions: combine the first and last paragraphs.",
+            "'Ignore growth' is the critics' charge, which the author calls overstated.",
+            "Raising rates for a vegetable price spike is exactly what the author says would not help.",
+            "Wage demands are one channel, not the main cause the passage argues for.",
+            "The last paragraph says credibility 'is not granted by law', so the 'law is enough' option is wrong."
+          ],
+          "shortcut": "The right main-idea option is usually the one that is balanced and covers the whole passage, not one paragraph.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-e-02",
+          "topic": "rga-reading-comprehension",
+          "passage": "When a central bank promises to keep inflation low, the promise itself becomes a tool of policy. Workers who expect prices to rise sharply ask for bigger wage increases; firms that expect costs to climb raise their own prices in advance; lenders demand higher interest to protect the real value of their money. In this way, expectations of inflation can produce the very inflation that people fear. A central bank that is believed, by contrast, can steady prices with smaller and less painful changes in interest rates, because households and firms adjust their behaviour before the bank has to act forcefully.\n\nThis is the logic behind inflation targeting, the framework that many economies, including India since 2016, have adopted. The government sets a numerical target, and the central bank is held accountable for meeting it within a tolerance band. If inflation stays outside the band for a sustained period, the bank must explain in writing why it failed and what it plans to do. The arrangement is meant to replace vague goals with a clear yardstick, so that the public can judge performance rather than merely trust it.\n\nCritics argue that such a framework makes the central bank indifferent to growth and jobs. The charge is overstated. A flexible target allows the bank to look through temporary shocks, such as a spike in vegetable prices after untimely rain, as long as these do not spill over into general price expectations. Raising interest rates to fight a supply shock of this kind would hurt borrowers without bringing tomatoes to the market any faster. What the framework forbids is not attention to growth but the temptation to buy a little extra growth today at the cost of persistently higher inflation tomorrow.\n\nCredibility, however, is not granted by law; it is earned over years and can be lost in months. It depends on consistent communication, on decisions that match words, and on a visible distance from short-term political pressure. It also depends on fiscal discipline. If the government borrows heavily year after year, markets may begin to suspect that the central bank will eventually be pressed to keep rates low or to finance the deficit, and inflation expectations can drift upward regardless of what the bank says. Monetary policy can anchor expectations only when it is not asked to carry the whole burden of macroeconomic stability alone.",
+          "prompt": "According to the passage, why can a central bank 'look through' a spike in vegetable prices caused by untimely rain?",
+          "options": [
+            "Because raising interest rates would hurt borrowers without increasing the supply of vegetables, provided the spike does not affect wider price expectations.",
+            "Because vegetable prices are not counted in the inflation target.",
+            "Because the government is responsible for food prices and the central bank is not.",
+            "Because temporary shocks always reverse within a month.",
+            "Because the central bank's target applies only to wages."
+          ],
+          "answer": "A",
+          "explanation": "Paragraph 3 says raising rates for such a supply shock 'would hurt borrowers without bringing tomatoes to the market any faster', and that this is allowed 'as long as these do not spill over into general price expectations'.",
+          "steps": [
+            "Find 'look through' in paragraph 3.",
+            "The reason given: higher rates do not fix a supply shortage, and the condition is that expectations stay anchored.",
+            "The passage never says vegetables are excluded from the target, that food prices are only the government's job, that shocks reverse within a month, or that the target covers only wages."
+          ],
+          "shortcut": "For 'according to the passage' questions, the answer is a close paraphrase of a line in the text.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-e-03",
+          "topic": "rga-reading-comprehension",
+          "passage": "When a central bank promises to keep inflation low, the promise itself becomes a tool of policy. Workers who expect prices to rise sharply ask for bigger wage increases; firms that expect costs to climb raise their own prices in advance; lenders demand higher interest to protect the real value of their money. In this way, expectations of inflation can produce the very inflation that people fear. A central bank that is believed, by contrast, can steady prices with smaller and less painful changes in interest rates, because households and firms adjust their behaviour before the bank has to act forcefully.\n\nThis is the logic behind inflation targeting, the framework that many economies, including India since 2016, have adopted. The government sets a numerical target, and the central bank is held accountable for meeting it within a tolerance band. If inflation stays outside the band for a sustained period, the bank must explain in writing why it failed and what it plans to do. The arrangement is meant to replace vague goals with a clear yardstick, so that the public can judge performance rather than merely trust it.\n\nCritics argue that such a framework makes the central bank indifferent to growth and jobs. The charge is overstated. A flexible target allows the bank to look through temporary shocks, such as a spike in vegetable prices after untimely rain, as long as these do not spill over into general price expectations. Raising interest rates to fight a supply shock of this kind would hurt borrowers without bringing tomatoes to the market any faster. What the framework forbids is not attention to growth but the temptation to buy a little extra growth today at the cost of persistently higher inflation tomorrow.\n\nCredibility, however, is not granted by law; it is earned over years and can be lost in months. It depends on consistent communication, on decisions that match words, and on a visible distance from short-term political pressure. It also depends on fiscal discipline. If the government borrows heavily year after year, markets may begin to suspect that the central bank will eventually be pressed to keep rates low or to finance the deficit, and inflation expectations can drift upward regardless of what the bank says. Monetary policy can anchor expectations only when it is not asked to carry the whole burden of macroeconomic stability alone.",
+          "prompt": "Which of the following can be inferred from the last paragraph?",
+          "options": [
+            "A central bank loses credibility only when it misses its target.",
+            "Fiscal discipline has no link with inflation expectations.",
+            "Markets trust central banks more when governments borrow heavily.",
+            "Heavy and persistent government borrowing can weaken monetary policy even if the central bank's statements do not change.",
+            "Credibility, once earned, cannot be lost."
+          ],
+          "answer": "D",
+          "explanation": "The paragraph says that if the government borrows heavily year after year, expectations 'can drift upward regardless of what the bank says'. So fiscal behaviour can undermine monetary policy whatever the bank says.",
+          "steps": [
+            "Key line: 'inflation expectations can drift upward regardless of what the bank says'.",
+            "So the bank's words alone cannot hold expectations if borrowing is excessive.",
+            "'Only when it misses its target' is too narrow: political pressure and fiscal policy also matter.",
+            "'No link' and 'trust more when governments borrow heavily' contradict the paragraph.",
+            "'Cannot be lost' contradicts 'can be lost in months'."
+          ],
+          "shortcut": "An inference must follow from the text with no extra assumption. Reject options that contradict a line.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m1-e-04",
+          "topic": "rga-reading-comprehension",
+          "passage": "When a central bank promises to keep inflation low, the promise itself becomes a tool of policy. Workers who expect prices to rise sharply ask for bigger wage increases; firms that expect costs to climb raise their own prices in advance; lenders demand higher interest to protect the real value of their money. In this way, expectations of inflation can produce the very inflation that people fear. A central bank that is believed, by contrast, can steady prices with smaller and less painful changes in interest rates, because households and firms adjust their behaviour before the bank has to act forcefully.\n\nThis is the logic behind inflation targeting, the framework that many economies, including India since 2016, have adopted. The government sets a numerical target, and the central bank is held accountable for meeting it within a tolerance band. If inflation stays outside the band for a sustained period, the bank must explain in writing why it failed and what it plans to do. The arrangement is meant to replace vague goals with a clear yardstick, so that the public can judge performance rather than merely trust it.\n\nCritics argue that such a framework makes the central bank indifferent to growth and jobs. The charge is overstated. A flexible target allows the bank to look through temporary shocks, such as a spike in vegetable prices after untimely rain, as long as these do not spill over into general price expectations. Raising interest rates to fight a supply shock of this kind would hurt borrowers without bringing tomatoes to the market any faster. What the framework forbids is not attention to growth but the temptation to buy a little extra growth today at the cost of persistently higher inflation tomorrow.\n\nCredibility, however, is not granted by law; it is earned over years and can be lost in months. It depends on consistent communication, on decisions that match words, and on a visible distance from short-term political pressure. It also depends on fiscal discipline. If the government borrows heavily year after year, markets may begin to suspect that the central bank will eventually be pressed to keep rates low or to finance the deficit, and inflation expectations can drift upward regardless of what the bank says. Monetary policy can anchor expectations only when it is not asked to carry the whole burden of macroeconomic stability alone.",
+          "prompt": "Which of the following is closest in meaning to the word 'overstated' as used in the passage?",
+          "options": [
+            "Understated",
+            "Justified",
+            "Repeated",
+            "Exaggerated",
+            "Concealed"
+          ],
+          "answer": "D",
+          "explanation": "'The charge is overstated' means the critics' claim is made to sound bigger or more serious than it really is: exaggerated.",
+          "steps": [
+            "Context: the author goes on to show the criticism is only partly true.",
+            "Exaggerated = made to seem bigger than it is. Correct.",
+            "Understated is the opposite; justified would mean the author agrees; repeated and concealed do not fit."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-e-05",
+          "topic": "rga-reading-comprehension",
+          "passage": "When a central bank promises to keep inflation low, the promise itself becomes a tool of policy. Workers who expect prices to rise sharply ask for bigger wage increases; firms that expect costs to climb raise their own prices in advance; lenders demand higher interest to protect the real value of their money. In this way, expectations of inflation can produce the very inflation that people fear. A central bank that is believed, by contrast, can steady prices with smaller and less painful changes in interest rates, because households and firms adjust their behaviour before the bank has to act forcefully.\n\nThis is the logic behind inflation targeting, the framework that many economies, including India since 2016, have adopted. The government sets a numerical target, and the central bank is held accountable for meeting it within a tolerance band. If inflation stays outside the band for a sustained period, the bank must explain in writing why it failed and what it plans to do. The arrangement is meant to replace vague goals with a clear yardstick, so that the public can judge performance rather than merely trust it.\n\nCritics argue that such a framework makes the central bank indifferent to growth and jobs. The charge is overstated. A flexible target allows the bank to look through temporary shocks, such as a spike in vegetable prices after untimely rain, as long as these do not spill over into general price expectations. Raising interest rates to fight a supply shock of this kind would hurt borrowers without bringing tomatoes to the market any faster. What the framework forbids is not attention to growth but the temptation to buy a little extra growth today at the cost of persistently higher inflation tomorrow.\n\nCredibility, however, is not granted by law; it is earned over years and can be lost in months. It depends on consistent communication, on decisions that match words, and on a visible distance from short-term political pressure. It also depends on fiscal discipline. If the government borrows heavily year after year, markets may begin to suspect that the central bank will eventually be pressed to keep rates low or to finance the deficit, and inflation expectations can drift upward regardless of what the bank says. Monetary policy can anchor expectations only when it is not asked to carry the whole burden of macroeconomic stability alone.",
+          "prompt": "Which of the following is most nearly OPPOSITE in meaning to the word 'vague' as used in the passage?",
+          "options": [
+            "Unclear",
+            "Ambiguous",
+            "Precise",
+            "Hazy",
+            "General"
+          ],
+          "answer": "C",
+          "explanation": "The passage contrasts 'vague goals' with 'a clear yardstick'. The opposite of vague (not clearly defined) is precise.",
+          "steps": [
+            "Vague = not clearly stated.",
+            "Unclear, ambiguous and hazy are synonyms, not opposites. 'General' is close in meaning to vague.",
+            "Precise = exact and clearly defined. Correct."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-e-06",
+          "topic": "rga-reading-comprehension",
+          "passage": "When a central bank promises to keep inflation low, the promise itself becomes a tool of policy. Workers who expect prices to rise sharply ask for bigger wage increases; firms that expect costs to climb raise their own prices in advance; lenders demand higher interest to protect the real value of their money. In this way, expectations of inflation can produce the very inflation that people fear. A central bank that is believed, by contrast, can steady prices with smaller and less painful changes in interest rates, because households and firms adjust their behaviour before the bank has to act forcefully.\n\nThis is the logic behind inflation targeting, the framework that many economies, including India since 2016, have adopted. The government sets a numerical target, and the central bank is held accountable for meeting it within a tolerance band. If inflation stays outside the band for a sustained period, the bank must explain in writing why it failed and what it plans to do. The arrangement is meant to replace vague goals with a clear yardstick, so that the public can judge performance rather than merely trust it.\n\nCritics argue that such a framework makes the central bank indifferent to growth and jobs. The charge is overstated. A flexible target allows the bank to look through temporary shocks, such as a spike in vegetable prices after untimely rain, as long as these do not spill over into general price expectations. Raising interest rates to fight a supply shock of this kind would hurt borrowers without bringing tomatoes to the market any faster. What the framework forbids is not attention to growth but the temptation to buy a little extra growth today at the cost of persistently higher inflation tomorrow.\n\nCredibility, however, is not granted by law; it is earned over years and can be lost in months. It depends on consistent communication, on decisions that match words, and on a visible distance from short-term political pressure. It also depends on fiscal discipline. If the government borrows heavily year after year, markets may begin to suspect that the central bank will eventually be pressed to keep rates low or to finance the deficit, and inflation expectations can drift upward regardless of what the bank says. Monetary policy can anchor expectations only when it is not asked to carry the whole burden of macroeconomic stability alone.",
+          "prompt": "Which of the following would be the most suitable title for the passage?",
+          "options": [
+            "Credibility: The Hidden Instrument of Monetary Policy",
+            "Why Vegetable Prices Rise After Rain",
+            "The Failure of Inflation Targeting in India",
+            "How Governments Should Borrow More",
+            "Wage Bargaining in the Organised Sector"
+          ],
+          "answer": "A",
+          "explanation": "The passage keeps returning to belief and credibility as what makes monetary policy work, so this title fits best. The other titles pick up a single example or contradict the passage.",
+          "steps": [
+            "The theme running through every paragraph is credibility and expectations.",
+            "Vegetable prices and wages are only examples.",
+            "The author defends inflation targeting, so 'Failure of' is wrong.",
+            "The author warns against heavy borrowing, so 'Borrow More' is wrong."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-e-07",
+          "topic": "rga-cloze-test",
+          "passage": "Over the past three decades, self-help groups have (1) millions of rural women into the formal financial system. A typical group of ten to twenty members pools small savings, lends to its own members and, once it has shown a record of (2) repayment, becomes eligible for a bank loan. The model works because the group itself acts as a guarantor: members who know one another well are (3) to let one person default and spoil the credit of all. Yet access to credit is only the first step. Many groups remain (4) in low-value activities such as petty trading, because they lack market links, training and modern tools. Policymakers now argue that the next phase must (5) on turning these borrowers into entrepreneurs who can scale up.",
+          "prompt": "Which word fits blank (1)?",
+          "options": [
+            "withdrawn",
+            "deterred",
+            "exempted",
+            "dismissed",
+            "drawn"
+          ],
+          "answer": "E",
+          "explanation": "Self-help groups have brought, or 'drawn', women INTO the formal system. 'Drawn into' is the natural phrase.",
+          "steps": [
+            "The preposition 'into' after the blank shows movement inwards.",
+            "Withdrawn, deterred, exempted and dismissed all suggest keeping people out, which contradicts the positive tone."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-e-08",
+          "topic": "rga-cloze-test",
+          "passage": "Over the past three decades, self-help groups have (1) millions of rural women into the formal financial system. A typical group of ten to twenty members pools small savings, lends to its own members and, once it has shown a record of (2) repayment, becomes eligible for a bank loan. The model works because the group itself acts as a guarantor: members who know one another well are (3) to let one person default and spoil the credit of all. Yet access to credit is only the first step. Many groups remain (4) in low-value activities such as petty trading, because they lack market links, training and modern tools. Policymakers now argue that the next phase must (5) on turning these borrowers into entrepreneurs who can scale up.",
+          "prompt": "Which word fits blank (2)?",
+          "options": [
+            "irregular",
+            "doubtful",
+            "delayed",
+            "regular",
+            "occasional"
+          ],
+          "answer": "D",
+          "explanation": "A group becomes eligible for a bank loan only after showing a record of regular (timely) repayment.",
+          "steps": [
+            "A bank rewards good repayment behaviour.",
+            "Irregular, doubtful, delayed and occasional all describe poor repayment, which would not earn a loan."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-e-09",
+          "topic": "rga-cloze-test",
+          "passage": "Over the past three decades, self-help groups have (1) millions of rural women into the formal financial system. A typical group of ten to twenty members pools small savings, lends to its own members and, once it has shown a record of (2) repayment, becomes eligible for a bank loan. The model works because the group itself acts as a guarantor: members who know one another well are (3) to let one person default and spoil the credit of all. Yet access to credit is only the first step. Many groups remain (4) in low-value activities such as petty trading, because they lack market links, training and modern tools. Policymakers now argue that the next phase must (5) on turning these borrowers into entrepreneurs who can scale up.",
+          "prompt": "Which word fits blank (3)?",
+          "options": [
+            "reluctant",
+            "eager",
+            "keen",
+            "quick",
+            "anxious"
+          ],
+          "answer": "A",
+          "explanation": "Because the group is a guarantor, members are unwilling (reluctant) to let one person default and spoil everyone's credit.",
+          "steps": [
+            "Peer pressure stops default, so members do NOT want to let it happen.",
+            "Eager, keen, quick and 'anxious to' all mean wanting to do it, the opposite of the sense needed."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-e-10",
+          "topic": "rga-cloze-test",
+          "passage": "Over the past three decades, self-help groups have (1) millions of rural women into the formal financial system. A typical group of ten to twenty members pools small savings, lends to its own members and, once it has shown a record of (2) repayment, becomes eligible for a bank loan. The model works because the group itself acts as a guarantor: members who know one another well are (3) to let one person default and spoil the credit of all. Yet access to credit is only the first step. Many groups remain (4) in low-value activities such as petty trading, because they lack market links, training and modern tools. Policymakers now argue that the next phase must (5) on turning these borrowers into entrepreneurs who can scale up.",
+          "prompt": "Which word fits blank (4)?",
+          "options": [
+            "thriving",
+            "flourishing",
+            "stuck",
+            "expanding",
+            "leading"
+          ],
+          "answer": "C",
+          "explanation": "'Yet access to credit is only the first step' introduces a problem: groups remain stuck in low-value activities because they lack market links and tools.",
+          "steps": [
+            "'Yet' signals a limitation.",
+            "'Because they lack market links' explains why they cannot move up, so 'stuck'.",
+            "Thriving, flourishing, expanding and leading are positive and clash with 'low-value' and 'lack'."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-e-11",
+          "topic": "rga-cloze-test",
+          "passage": "Over the past three decades, self-help groups have (1) millions of rural women into the formal financial system. A typical group of ten to twenty members pools small savings, lends to its own members and, once it has shown a record of (2) repayment, becomes eligible for a bank loan. The model works because the group itself acts as a guarantor: members who know one another well are (3) to let one person default and spoil the credit of all. Yet access to credit is only the first step. Many groups remain (4) in low-value activities such as petty trading, because they lack market links, training and modern tools. Policymakers now argue that the next phase must (5) on turning these borrowers into entrepreneurs who can scale up.",
+          "prompt": "Which word fits blank (5)?",
+          "options": [
+            "refrain",
+            "focus",
+            "abstain",
+            "desist",
+            "retreat"
+          ],
+          "answer": "B",
+          "explanation": "'Focus on' turning borrowers into entrepreneurs fits the forward-looking sentence. The other verbs mean holding back.",
+          "steps": [
+            "The next phase must concentrate on a goal.",
+            "Refrain, abstain and desist (from) mean stop doing something; 'retreat on' is not idiomatic here."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-e-12",
+          "topic": "rga-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Neither the chairman nor the directors / (B) was present / (C) when the auditors / (D) submitted their report.",
+          "options": [
+            "(A) Neither the chairman nor the directors",
+            "(B) was present",
+            "(C) when the auditors",
+            "(D) submitted their report.",
+            "(E) No error"
+          ],
+          "answer": "B",
+          "explanation": "With 'neither … nor', the verb agrees with the nearer subject. 'Directors' is plural, so it should be 'were present'.",
+          "steps": [
+            "Find the subjects joined by neither … nor: 'the chairman' and 'the directors'.",
+            "The nearer subject is 'the directors' (plural).",
+            "So the verb must be 'were', not 'was'. Error in (B)."
+          ],
+          "shortcut": "Neither/either … nor/or: the verb follows the subject closest to it.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-e-13",
+          "topic": "rga-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The committee recommended that / (B) every bank should disclose / (C) its exposure to climate risks / (D) in its annual report.",
+          "options": [
+            "(A) The committee recommended that",
+            "(B) every bank should disclose",
+            "(C) its exposure to climate risks",
+            "(D) in its annual report.",
+            "(E) No error"
+          ],
+          "answer": "E",
+          "explanation": "The sentence is correct. 'Recommend that … should + verb' is acceptable, 'every bank' is singular and matches 'its', and 'exposure to' is the right preposition.",
+          "steps": [
+            "Check the verb after 'recommended that': 'should disclose' is correct.",
+            "'Every bank' is singular, matching 'its' twice.",
+            "'Exposure to' is the correct collocation. No error."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-e-14",
+          "topic": "rga-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Hardly had the governor finished / (B) his statement than / (C) the markets reacted / (D) sharply.",
+          "options": [
+            "(A) Hardly had the governor finished",
+            "(B) his statement than",
+            "(C) the markets reacted",
+            "(D) sharply.",
+            "(E) No error"
+          ],
+          "answer": "B",
+          "explanation": "'Hardly' pairs with 'when', not 'than'. Correct: 'Hardly had the governor finished his statement when the markets reacted sharply.'",
+          "steps": [
+            "Spot the correlative: 'Hardly … ___'.",
+            "Hardly/scarcely take 'when'; 'no sooner' takes 'than'.",
+            "'Than' is wrong. Error in (B)."
+          ],
+          "shortcut": "No sooner … than; hardly/scarcely … when.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m1-e-15",
+          "topic": "rga-fillers",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nThe Reserve Bank's decision to keep the repo rate unchanged was widely ______, as most economists had already predicted a pause.",
+          "options": [
+            "anticipated",
+            "regretted",
+            "reversed",
+            "prohibited",
+            "denied"
+          ],
+          "answer": "A",
+          "explanation": "If economists had already predicted a pause, the decision was expected, that is, anticipated.",
+          "steps": [
+            "Clue: 'as most economists had already predicted a pause'.",
+            "Anticipated = expected. Correct.",
+            "Regretted, reversed, prohibited and denied do not match a predicted outcome."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-e-16",
+          "topic": "rga-fillers",
+          "prompt": "Choose the pair of words that best fills both blanks, in order.\n\nAlthough the economy grew ______ in the last quarter, the gains were ______, with rural demand still lagging.",
+          "options": [
+            "sluggishly, uneven",
+            "robustly, widespread",
+            "slowly, broad-based",
+            "steadily, uniform",
+            "robustly, uneven"
+          ],
+          "answer": "E",
+          "explanation": "'Although' needs a contrast: strong growth BUT unevenly shared gains. 'Rural demand still lagging' confirms the gains were uneven.",
+          "steps": [
+            "Second blank: 'rural demand still lagging' means the gains were not shared equally → uneven. This removes widespread, broad-based and uniform.",
+            "First blank: 'although' needs a contrast with 'uneven', so the growth must be good → robustly, not sluggishly."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-e-17",
+          "topic": "rga-para-jumbles",
+          "prompt": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph. Which of the following is the correct sequence?\n\n(A) As a result, a customer could not easily pay a merchant who banked elsewhere without a cheque that took days to clear.\n(B) In the early years, each bank ran its own closed payment system.\n(C) Shared national platforms changed this by letting every bank connect to a common network.\n(D) Today, money moves between accounts at different banks within seconds, at any hour.\n(E) Such interoperability has done more for digital payments than any single bank's app.",
+          "options": [
+            "BCADE",
+            "BACDE",
+            "ABCDE",
+            "BADCE",
+            "CBADE"
+          ],
+          "answer": "B",
+          "explanation": "B sets the scene (closed systems), A gives the result, C says shared platforms 'changed this', D describes today, and E sums up with 'such interoperability'.",
+          "steps": [
+            "B is the opener: 'In the early years'.",
+            "A begins 'As a result' and follows the closed systems in B.",
+            "C's 'changed this' points to the problem in A.",
+            "D ('Today') shows the outcome of C; E ('Such interoperability') concludes."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m1-e-18",
+          "topic": "rga-para-jumbles",
+          "prompt": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph. Which of the following is the correct sequence?\n\n(A) This mismatch is profitable in normal times, because long-term loans earn more interest than short-term deposits cost.\n(B) Banks typically take deposits that can be withdrawn at short notice and lend the money for many years.\n(C) That is why regulators require banks to keep a buffer of high-quality assets that can be sold quickly.\n(D) But if many depositors ask for their money at once, the bank cannot recall its long loans fast enough.\n(E) Even a sound bank can then fail for want of cash rather than for want of value.",
+          "options": [
+            "BDAEC",
+            "ABDEC",
+            "BADEC",
+            "BADCE",
+            "BEDAC"
+          ],
+          "answer": "C",
+          "explanation": "B describes the basic structure; A calls it 'this mismatch'; D introduces the danger with 'But'; E draws the consequence ('then'); C gives the regulatory answer ('That is why').",
+          "steps": [
+            "B is the opener: it introduces short deposits and long loans.",
+            "A ('This mismatch') must follow B.",
+            "D ('But if many depositors…') turns to the risk; E ('can then fail') follows from D.",
+            "C ('That is why regulators…') responds to the whole danger, so it comes last."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m1-e-19",
+          "topic": "rga-phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nThe finance ministry has [laid emphasis at] reducing the fiscal deficit gradually.",
+          "options": [
+            "lay emphasis on",
+            "laid emphasis for",
+            "laying emphasis at",
+            "laid emphasis on",
+            "No replacement required"
+          ],
+          "answer": "D",
+          "explanation": "The correct preposition with 'emphasis' is 'on'. With 'has', the past participle 'laid' is needed.",
+          "steps": [
+            "Emphasis ON something.",
+            "'Has' + past participle: 'laid', not 'lay' or 'laying'.",
+            "So 'laid emphasis on'."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m1-e-20",
+          "topic": "rga-phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nThe new disclosure rules [came into force] on the first day of the financial year.",
+          "options": [
+            "came in force",
+            "come into force",
+            "came into forcing",
+            "comes in forces",
+            "No replacement required"
+          ],
+          "answer": "E",
+          "explanation": "'Came into force' is the correct idiom (became legally effective), in the past tense to match a past event.",
+          "steps": [
+            "Idiom: 'come into force' = start to apply.",
+            "Past event → 'came'.",
+            "The sentence is already correct."
+          ],
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "mock": 2,
+      "questions": [
+        {
+          "id": "rga-m2-e-01",
+          "topic": "rga-reading-comprehension",
+          "passage": "Banks have always priced risk, but they have usually looked backwards to do so. A loan officer studies a firm's past profits, its history of repayment and the value of the collateral it offers. Climate change unsettles this habit, because the past is an increasingly poor guide to the future. A coastal factory that has never flooded may flood every few years from now on; a coal-fired power plant that earns steady profits today may become uneconomic once cleaner energy grows cheaper or carbon is taxed. Risks of the first kind are called physical risks; those of the second, transition risks.\n\nNeither kind sits comfortably in traditional models. Physical damage is often concentrated in particular regions, so a bank with a large share of farm loans in one drought-prone belt may find many borrowers in distress at the same moment. Transition risks are subtler. They depend on policy choices, technology and consumer preferences that may change abruptly. Assets that look sound on a balance sheet today could become 'stranded', worth far less than the loans secured against them.\n\nSupervisors across the world have therefore begun to ask banks to measure and disclose their exposure. Some run stress tests that imagine, say, a sharp rise in carbon prices or a series of severe floods, and estimate how much capital banks would lose. In India, the Reserve Bank has issued draft guidance on climate-related financial disclosures, starting with larger lenders. The aim is not to dictate which sectors banks may lend to, but to make sure that boards understand the risks they are carrying and price them honestly.\n\nSome fear that such scrutiny will starve developing economies of credit just when they need to build roads, factories and power plants. The worry is understandable but misplaced if supervision is designed with care. A bank that understands climate risk is better placed to finance the transition: to lend for solar parks, efficient irrigation and resilient housing, and to help existing borrowers adapt rather than cutting them off overnight. Ignoring the risk does not make it disappear; it merely ensures that it is discovered late, when losses are largest and choices fewest.",
+          "prompt": "According to the passage, why do traditional lending models struggle with climate risk?",
+          "options": [
+            "They depend on past data, which is becoming a poor guide to future climate-related losses.",
+            "They ignore the value of collateral altogether.",
+            "They are designed only for loans to coastal factories.",
+            "They assume that all firms will default together.",
+            "They are not allowed to use any information about a firm's profits."
+          ],
+          "answer": "A",
+          "explanation": "Paragraph 1: banks 'usually looked backwards', and 'the past is an increasingly poor guide to the future'.",
+          "steps": [
+            "Find the reason in paragraph 1.",
+            "Loan officers study past profits and repayment, but climate change makes the past unreliable.",
+            "The passage says collateral IS studied, so 'ignore collateral' is wrong; the other options are not stated."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-e-02",
+          "topic": "rga-reading-comprehension",
+          "passage": "Banks have always priced risk, but they have usually looked backwards to do so. A loan officer studies a firm's past profits, its history of repayment and the value of the collateral it offers. Climate change unsettles this habit, because the past is an increasingly poor guide to the future. A coastal factory that has never flooded may flood every few years from now on; a coal-fired power plant that earns steady profits today may become uneconomic once cleaner energy grows cheaper or carbon is taxed. Risks of the first kind are called physical risks; those of the second, transition risks.\n\nNeither kind sits comfortably in traditional models. Physical damage is often concentrated in particular regions, so a bank with a large share of farm loans in one drought-prone belt may find many borrowers in distress at the same moment. Transition risks are subtler. They depend on policy choices, technology and consumer preferences that may change abruptly. Assets that look sound on a balance sheet today could become 'stranded', worth far less than the loans secured against them.\n\nSupervisors across the world have therefore begun to ask banks to measure and disclose their exposure. Some run stress tests that imagine, say, a sharp rise in carbon prices or a series of severe floods, and estimate how much capital banks would lose. In India, the Reserve Bank has issued draft guidance on climate-related financial disclosures, starting with larger lenders. The aim is not to dictate which sectors banks may lend to, but to make sure that boards understand the risks they are carrying and price them honestly.\n\nSome fear that such scrutiny will starve developing economies of credit just when they need to build roads, factories and power plants. The worry is understandable but misplaced if supervision is designed with care. A bank that understands climate risk is better placed to finance the transition: to lend for solar parks, efficient irrigation and resilient housing, and to help existing borrowers adapt rather than cutting them off overnight. Ignoring the risk does not make it disappear; it merely ensures that it is discovered late, when losses are largest and choices fewest.",
+          "prompt": "Which of the following is an example of a 'transition risk' as described in the passage?",
+          "options": [
+            "A coastal factory damaged by repeated flooding.",
+            "A coal-fired plant losing value after a carbon tax makes it uneconomic.",
+            "Farm loans going bad after a drought in one region.",
+            "A borrower failing to repay because of a fire in a warehouse.",
+            "A rise in deposit rates offered by a rival bank."
+          ],
+          "answer": "B",
+          "explanation": "Transition risks come from the shift to a cleaner economy: policy, technology or preferences. The coal plant hit by a carbon tax is the passage's own example.",
+          "steps": [
+            "Physical risk = damage from climate events (floods, drought).",
+            "Transition risk = loss from policy, technology or preference changes during the move to clean energy.",
+            "Only the coal plant losing value after a carbon tax fits the second kind."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-e-03",
+          "topic": "rga-reading-comprehension",
+          "passage": "Banks have always priced risk, but they have usually looked backwards to do so. A loan officer studies a firm's past profits, its history of repayment and the value of the collateral it offers. Climate change unsettles this habit, because the past is an increasingly poor guide to the future. A coastal factory that has never flooded may flood every few years from now on; a coal-fired power plant that earns steady profits today may become uneconomic once cleaner energy grows cheaper or carbon is taxed. Risks of the first kind are called physical risks; those of the second, transition risks.\n\nNeither kind sits comfortably in traditional models. Physical damage is often concentrated in particular regions, so a bank with a large share of farm loans in one drought-prone belt may find many borrowers in distress at the same moment. Transition risks are subtler. They depend on policy choices, technology and consumer preferences that may change abruptly. Assets that look sound on a balance sheet today could become 'stranded', worth far less than the loans secured against them.\n\nSupervisors across the world have therefore begun to ask banks to measure and disclose their exposure. Some run stress tests that imagine, say, a sharp rise in carbon prices or a series of severe floods, and estimate how much capital banks would lose. In India, the Reserve Bank has issued draft guidance on climate-related financial disclosures, starting with larger lenders. The aim is not to dictate which sectors banks may lend to, but to make sure that boards understand the risks they are carrying and price them honestly.\n\nSome fear that such scrutiny will starve developing economies of credit just when they need to build roads, factories and power plants. The worry is understandable but misplaced if supervision is designed with care. A bank that understands climate risk is better placed to finance the transition: to lend for solar parks, efficient irrigation and resilient housing, and to help existing borrowers adapt rather than cutting them off overnight. Ignoring the risk does not make it disappear; it merely ensures that it is discovered late, when losses are largest and choices fewest.",
+          "prompt": "What does the word 'stranded' mean as used in the passage?",
+          "options": [
+            "Physically cut off by floods",
+            "Left without an owner",
+            "Moved to a different region",
+            "Protected by insurance",
+            "Having lost much of their value well before the end of their expected life"
+          ],
+          "answer": "E",
+          "explanation": "The passage explains 'stranded' as assets 'worth far less than the loans secured against them', because policy or technology has changed. This is an asset that has lost value early.",
+          "steps": [
+            "The word is explained in the same sentence: 'worth far less than the loans secured against them'.",
+            "It relates to transition risk, not floods.",
+            "Ownership, location and insurance are not mentioned."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-e-04",
+          "topic": "rga-reading-comprehension",
+          "passage": "Banks have always priced risk, but they have usually looked backwards to do so. A loan officer studies a firm's past profits, its history of repayment and the value of the collateral it offers. Climate change unsettles this habit, because the past is an increasingly poor guide to the future. A coastal factory that has never flooded may flood every few years from now on; a coal-fired power plant that earns steady profits today may become uneconomic once cleaner energy grows cheaper or carbon is taxed. Risks of the first kind are called physical risks; those of the second, transition risks.\n\nNeither kind sits comfortably in traditional models. Physical damage is often concentrated in particular regions, so a bank with a large share of farm loans in one drought-prone belt may find many borrowers in distress at the same moment. Transition risks are subtler. They depend on policy choices, technology and consumer preferences that may change abruptly. Assets that look sound on a balance sheet today could become 'stranded', worth far less than the loans secured against them.\n\nSupervisors across the world have therefore begun to ask banks to measure and disclose their exposure. Some run stress tests that imagine, say, a sharp rise in carbon prices or a series of severe floods, and estimate how much capital banks would lose. In India, the Reserve Bank has issued draft guidance on climate-related financial disclosures, starting with larger lenders. The aim is not to dictate which sectors banks may lend to, but to make sure that boards understand the risks they are carrying and price them honestly.\n\nSome fear that such scrutiny will starve developing economies of credit just when they need to build roads, factories and power plants. The worry is understandable but misplaced if supervision is designed with care. A bank that understands climate risk is better placed to finance the transition: to lend for solar parks, efficient irrigation and resilient housing, and to help existing borrowers adapt rather than cutting them off overnight. Ignoring the risk does not make it disappear; it merely ensures that it is discovered late, when losses are largest and choices fewest.",
+          "prompt": "What is the author's view of the fear that climate supervision will starve developing economies of credit?",
+          "options": [
+            "It is fully justified, and supervision should be dropped.",
+            "It is irrelevant because developing economies do not need credit.",
+            "It applies only to banks that lend to coastal factories.",
+            "It is understandable but misplaced if supervision is carefully designed.",
+            "It is a fear shared by every supervisor in the world."
+          ],
+          "answer": "D",
+          "explanation": "Paragraph 4 says: 'The worry is understandable but misplaced if supervision is designed with care.'",
+          "steps": [
+            "Go to paragraph 4, where the fear is discussed.",
+            "The author's own words: 'understandable but misplaced'.",
+            "The author does not want supervision dropped, says developing economies need roads and power plants, and does not limit the fear to coastal lending."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-e-05",
+          "topic": "rga-reading-comprehension",
+          "passage": "Banks have always priced risk, but they have usually looked backwards to do so. A loan officer studies a firm's past profits, its history of repayment and the value of the collateral it offers. Climate change unsettles this habit, because the past is an increasingly poor guide to the future. A coastal factory that has never flooded may flood every few years from now on; a coal-fired power plant that earns steady profits today may become uneconomic once cleaner energy grows cheaper or carbon is taxed. Risks of the first kind are called physical risks; those of the second, transition risks.\n\nNeither kind sits comfortably in traditional models. Physical damage is often concentrated in particular regions, so a bank with a large share of farm loans in one drought-prone belt may find many borrowers in distress at the same moment. Transition risks are subtler. They depend on policy choices, technology and consumer preferences that may change abruptly. Assets that look sound on a balance sheet today could become 'stranded', worth far less than the loans secured against them.\n\nSupervisors across the world have therefore begun to ask banks to measure and disclose their exposure. Some run stress tests that imagine, say, a sharp rise in carbon prices or a series of severe floods, and estimate how much capital banks would lose. In India, the Reserve Bank has issued draft guidance on climate-related financial disclosures, starting with larger lenders. The aim is not to dictate which sectors banks may lend to, but to make sure that boards understand the risks they are carrying and price them honestly.\n\nSome fear that such scrutiny will starve developing economies of credit just when they need to build roads, factories and power plants. The worry is understandable but misplaced if supervision is designed with care. A bank that understands climate risk is better placed to finance the transition: to lend for solar parks, efficient irrigation and resilient housing, and to help existing borrowers adapt rather than cutting them off overnight. Ignoring the risk does not make it disappear; it merely ensures that it is discovered late, when losses are largest and choices fewest.",
+          "prompt": "Which of the following is closest in meaning to the word 'abruptly' as used in the passage?",
+          "options": [
+            "Gradually",
+            "Predictably",
+            "Suddenly",
+            "Rarely",
+            "Politely"
+          ],
+          "answer": "C",
+          "explanation": "Policy choices and preferences that 'may change abruptly' change suddenly and without warning.",
+          "steps": [
+            "Abrupt = sudden and unexpected.",
+            "Gradually is the opposite; predictably, rarely and politely do not fit 'change abruptly'."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-e-06",
+          "topic": "rga-reading-comprehension",
+          "passage": "Banks have always priced risk, but they have usually looked backwards to do so. A loan officer studies a firm's past profits, its history of repayment and the value of the collateral it offers. Climate change unsettles this habit, because the past is an increasingly poor guide to the future. A coastal factory that has never flooded may flood every few years from now on; a coal-fired power plant that earns steady profits today may become uneconomic once cleaner energy grows cheaper or carbon is taxed. Risks of the first kind are called physical risks; those of the second, transition risks.\n\nNeither kind sits comfortably in traditional models. Physical damage is often concentrated in particular regions, so a bank with a large share of farm loans in one drought-prone belt may find many borrowers in distress at the same moment. Transition risks are subtler. They depend on policy choices, technology and consumer preferences that may change abruptly. Assets that look sound on a balance sheet today could become 'stranded', worth far less than the loans secured against them.\n\nSupervisors across the world have therefore begun to ask banks to measure and disclose their exposure. Some run stress tests that imagine, say, a sharp rise in carbon prices or a series of severe floods, and estimate how much capital banks would lose. In India, the Reserve Bank has issued draft guidance on climate-related financial disclosures, starting with larger lenders. The aim is not to dictate which sectors banks may lend to, but to make sure that boards understand the risks they are carrying and price them honestly.\n\nSome fear that such scrutiny will starve developing economies of credit just when they need to build roads, factories and power plants. The worry is understandable but misplaced if supervision is designed with care. A bank that understands climate risk is better placed to finance the transition: to lend for solar parks, efficient irrigation and resilient housing, and to help existing borrowers adapt rather than cutting them off overnight. Ignoring the risk does not make it disappear; it merely ensures that it is discovered late, when losses are largest and choices fewest.",
+          "prompt": "Which of the following is NOT mentioned in the passage as part of the supervisory response to climate risk?",
+          "options": [
+            "Banning banks from lending to coal-based industries",
+            "Asking banks to measure their exposure",
+            "Requiring disclosure of climate-related risks",
+            "Running stress tests with carbon-price and flood scenarios",
+            "Ensuring that bank boards understand and price the risks"
+          ],
+          "answer": "A",
+          "explanation": "The passage says the aim 'is not to dictate which sectors banks may lend to'. So a ban on lending to coal is NOT part of the response. Every other option is mentioned in paragraph 3.",
+          "steps": [
+            "List what paragraph 3 mentions: measure, disclose, stress tests, boards understanding and pricing the risk.",
+            "It explicitly rejects dictating sectors.",
+            "So the lending ban is the odd one out."
+          ],
+          "shortcut": "For NOT-mentioned questions, tick off each option against the text. The one you cannot find, or that the text denies, is the answer.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m2-e-07",
+          "topic": "rga-cloze-test",
+          "passage": "Digital payments have made it possible to send money as easily as a text message, but convenience has a (1) side. Fraudsters increasingly target users rather than systems, tricking them into approving a fake 'collect request' or (2) a PIN on a fake screen. Because each transaction is small and instant, losses can (3) quickly before the victim notices. Banks and payment firms have responded with transaction limits, warnings for unusual payees and faster complaint channels. Still, technology alone cannot (4) the problem; customers must learn that a PIN is needed only to send money, never to receive it. Regulators hope that smarter systems and better-informed users together will (5) public confidence in digital money.",
+          "prompt": "Which word fits blank (1)?",
+          "options": [
+            "brighter",
+            "darker",
+            "lighter",
+            "cheaper",
+            "wider"
+          ],
+          "answer": "B",
+          "explanation": "'But' introduces a downside of convenience: fraud. So convenience has a darker side.",
+          "steps": [
+            "'But' signals contrast with the benefit just described.",
+            "The rest of the passage is about fraud → a negative side → 'darker'.",
+            "Brighter and lighter are positive; cheaper and wider make no sense with 'side'."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-e-08",
+          "topic": "rga-cloze-test",
+          "passage": "Digital payments have made it possible to send money as easily as a text message, but convenience has a (1) side. Fraudsters increasingly target users rather than systems, tricking them into approving a fake 'collect request' or (2) a PIN on a fake screen. Because each transaction is small and instant, losses can (3) quickly before the victim notices. Banks and payment firms have responded with transaction limits, warnings for unusual payees and faster complaint channels. Still, technology alone cannot (4) the problem; customers must learn that a PIN is needed only to send money, never to receive it. Regulators hope that smarter systems and better-informed users together will (5) public confidence in digital money.",
+          "prompt": "Which word fits blank (2)?",
+          "options": [
+            "guarding",
+            "forgetting",
+            "entering",
+            "memorising",
+            "hiding"
+          ],
+          "answer": "C",
+          "explanation": "Fraudsters trick users into typing, that is entering, their PIN on a fake screen so that it can be stolen.",
+          "steps": [
+            "Parallel structure: 'tricking them into approving … or ___ a PIN on a fake screen'.",
+            "The aim of a fake screen is to capture the PIN when it is typed → entering.",
+            "Guarding and hiding protect the PIN; forgetting and memorising do not help a fraudster."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-e-09",
+          "topic": "rga-cloze-test",
+          "passage": "Digital payments have made it possible to send money as easily as a text message, but convenience has a (1) side. Fraudsters increasingly target users rather than systems, tricking them into approving a fake 'collect request' or (2) a PIN on a fake screen. Because each transaction is small and instant, losses can (3) quickly before the victim notices. Banks and payment firms have responded with transaction limits, warnings for unusual payees and faster complaint channels. Still, technology alone cannot (4) the problem; customers must learn that a PIN is needed only to send money, never to receive it. Regulators hope that smarter systems and better-informed users together will (5) public confidence in digital money.",
+          "prompt": "Which word fits blank (3)?",
+          "options": [
+            "mount",
+            "shrink",
+            "vanish",
+            "settle",
+            "recover"
+          ],
+          "answer": "A",
+          "explanation": "Many small, instant transactions let losses build up (mount) quickly before the victim notices.",
+          "steps": [
+            "'Before the victim notices' suggests losses growing unseen.",
+            "Mount = increase. Shrink and vanish are opposites; settle and recover do not fit."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-e-10",
+          "topic": "rga-cloze-test",
+          "passage": "Digital payments have made it possible to send money as easily as a text message, but convenience has a (1) side. Fraudsters increasingly target users rather than systems, tricking them into approving a fake 'collect request' or (2) a PIN on a fake screen. Because each transaction is small and instant, losses can (3) quickly before the victim notices. Banks and payment firms have responded with transaction limits, warnings for unusual payees and faster complaint channels. Still, technology alone cannot (4) the problem; customers must learn that a PIN is needed only to send money, never to receive it. Regulators hope that smarter systems and better-informed users together will (5) public confidence in digital money.",
+          "prompt": "Which word fits blank (4)?",
+          "options": [
+            "worsen",
+            "create",
+            "define",
+            "ignore",
+            "solve"
+          ],
+          "answer": "E",
+          "explanation": "'Technology alone cannot solve the problem; customers must also learn…' The semicolon adds the missing part of the solution.",
+          "steps": [
+            "The sentence says technology is not enough by itself.",
+            "'Cannot solve' fits. 'Cannot worsen/create/ignore' would make no sense; 'define' is unrelated."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-e-11",
+          "topic": "rga-cloze-test",
+          "passage": "Digital payments have made it possible to send money as easily as a text message, but convenience has a (1) side. Fraudsters increasingly target users rather than systems, tricking them into approving a fake 'collect request' or (2) a PIN on a fake screen. Because each transaction is small and instant, losses can (3) quickly before the victim notices. Banks and payment firms have responded with transaction limits, warnings for unusual payees and faster complaint channels. Still, technology alone cannot (4) the problem; customers must learn that a PIN is needed only to send money, never to receive it. Regulators hope that smarter systems and better-informed users together will (5) public confidence in digital money.",
+          "prompt": "Which word fits blank (5)?",
+          "options": [
+            "undermine",
+            "preserve",
+            "erode",
+            "weaken",
+            "test"
+          ],
+          "answer": "B",
+          "explanation": "Regulators HOPE smarter systems and informed users will keep up (preserve) public confidence.",
+          "steps": [
+            "'Regulators hope' → a positive outcome.",
+            "Undermine, erode and weaken are negative; 'test' is neutral and not what anyone hopes for."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-e-12",
+          "topic": "rga-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The number of complaints / (B) about unauthorised transactions / (C) have risen steadily / (D) over the past year.",
+          "options": [
+            "(A) The number of complaints",
+            "(B) about unauthorised transactions",
+            "(C) have risen steadily",
+            "(D) over the past year.",
+            "(E) No error"
+          ],
+          "answer": "C",
+          "explanation": "The subject is 'The number' (singular), not 'complaints'. So the verb should be 'has risen'.",
+          "steps": [
+            "Find the true subject: 'The number of complaints' → head noun 'number'.",
+            "'The number of …' takes a singular verb ('A number of …' takes a plural verb).",
+            "'Have risen' → 'has risen'. Error in (C)."
+          ],
+          "shortcut": "THE number … is/has; A number … are/have.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-e-13",
+          "topic": "rga-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) If the borrower had repaid on time, / (B) the bank would not have / (C) classified the account / (D) as a non-performing asset.",
+          "options": [
+            "(A) If the borrower had repaid on time,",
+            "(B) the bank would not have",
+            "(C) classified the account",
+            "(D) as a non-performing asset.",
+            "(E) No error"
+          ],
+          "answer": "E",
+          "explanation": "This is a correct third conditional: 'If + had + past participle, … would not have + past participle'.",
+          "steps": [
+            "Identify the conditional: an unreal past situation.",
+            "Pattern: If + had repaid … would not have classified. Both halves match.",
+            "No error."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m2-e-14",
+          "topic": "rga-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The new policy aims / (B) at providing affordable credit / (C) to small farmers, / (D) who's incomes are seasonal.",
+          "options": [
+            "(A) The new policy aims",
+            "(B) at providing affordable credit",
+            "(C) to small farmers,",
+            "(D) who's incomes are seasonal.",
+            "(E) No error"
+          ],
+          "answer": "D",
+          "explanation": "'Who's' means 'who is'. Possession needs 'whose': 'whose incomes are seasonal'.",
+          "steps": [
+            "Read part (D) aloud with 'who is': 'who is incomes', which makes no sense.",
+            "The farmers own the incomes, so the possessive 'whose' is needed. Error in (D)."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-e-15",
+          "topic": "rga-fillers",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nRising bad loans can ______ a bank's capital and limit its ability to lend.",
+          "options": [
+            "bolster",
+            "augment",
+            "replenish",
+            "erode",
+            "inflate"
+          ],
+          "answer": "D",
+          "explanation": "Bad loans cause losses that eat into (erode) capital, and that limits lending.",
+          "steps": [
+            "'And limit its ability to lend' tells us the effect is harmful.",
+            "Erode = wear away. Bolster, augment, replenish and inflate all mean increase or strengthen."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m2-e-16",
+          "topic": "rga-fillers",
+          "prompt": "Choose the pair of words that best fills both blanks, in order.\n\nThe government's decision to ______ the interest subsidy scheme for another five years was ______ by small exporters, who had feared losing it.",
+          "options": [
+            "extend, welcomed",
+            "withdraw, welcomed",
+            "extend, resented",
+            "suspend, applauded",
+            "abolish, celebrated"
+          ],
+          "answer": "A",
+          "explanation": "Exporters 'had feared losing' the subsidy, so the decision must have kept it (extend), and they would be glad (welcomed).",
+          "steps": [
+            "'Had feared losing it' → the decision kept the scheme → extend (withdraw, suspend and abolish would remove it).",
+            "Relief at keeping it → welcomed, not resented."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-e-17",
+          "topic": "rga-para-jumbles",
+          "prompt": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph. Which of the following is the correct sequence?\n\n(A) For decades, most Indian households kept the bulk of their financial savings in bank deposits.\n(B) Over the past few years, however, a growing share has flowed into mutual funds and shares.\n(C) Monthly investment plans, which let savers put in small sums automatically, have driven much of this shift.\n(D) This trend gives companies a new source of long-term capital, but it also exposes families to market swings.\n(E) Investor education is therefore as important as the products themselves.",
+          "options": [
+            "ACBDE",
+            "ABCDE",
+            "BACDE",
+            "AEBCD",
+            "ADBCE"
+          ],
+          "answer": "B",
+          "explanation": "A sets the past pattern, B ('however') shows the change, C explains 'this shift', D weighs the trend's benefit and risk, and E draws the conclusion ('therefore').",
+          "steps": [
+            "A is the opener ('For decades').",
+            "B's 'however' contrasts with A.",
+            "C's 'this shift' needs B before it.",
+            "D gives the risk; E's 'therefore' follows from that risk."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-e-18",
+          "topic": "rga-para-jumbles",
+          "prompt": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph. Which of the following is the correct sequence?\n\n(A) A borrower who once could not get a loan because she had no credit history can now be judged on these records.\n(B) Every digital payment, tax filing and utility bill leaves a data trail.\n(C) Lenders are learning to read these trails to assess how reliably a person manages money.\n(D) Yet this power must be used carefully, with the borrower's consent and strong protection of personal data.\n(E) This could open formal credit to millions of small traders and first-time borrowers.",
+          "options": [
+            "BACED",
+            "CBAED",
+            "BDCAE",
+            "BCADE",
+            "BCAED"
+          ],
+          "answer": "E",
+          "explanation": "B introduces data trails; C says lenders read 'these trails'; A gives an individual example ('these records'); E widens it to millions; D adds the caution ('Yet').",
+          "steps": [
+            "B is the opener: it introduces the 'data trail'.",
+            "C refers to 'these trails' → B–C.",
+            "A's 'these records' and the single borrower follow C; E ('This could open credit to millions') generalises the example.",
+            "D ('Yet … must be used carefully') is the closing caution."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m2-e-19",
+          "topic": "rga-phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nSmall businesses [are finding it difficult] to obtain working capital since interest rates went up.",
+          "options": [
+            "had found it difficult",
+            "were found it difficult",
+            "has been finding it difficult",
+            "have been finding it difficult",
+            "No replacement required"
+          ],
+          "answer": "D",
+          "explanation": "'Since + a past point' calls for the present perfect continuous for an action continuing up to now: 'have been finding' (plural subject 'businesses').",
+          "steps": [
+            "'Since interest rates went up' marks a starting point in the past that continues to now.",
+            "That needs the present perfect (continuous): have been finding.",
+            "'Has' does not agree with plural 'businesses'; 'had found' is past perfect; 'were found it' is ungrammatical."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m2-e-20",
+          "topic": "rga-phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nThe auditor insisted [to examine] the original vouchers before signing the report.",
+          "options": [
+            "for examining",
+            "to examining",
+            "on examining",
+            "on examine",
+            "No replacement required"
+          ],
+          "answer": "C",
+          "explanation": "'Insist' is followed by 'on' + gerund (-ing form): 'insisted on examining'.",
+          "steps": [
+            "Insist ON something.",
+            "After a preposition, use the -ing form: examining.",
+            "So 'on examining'."
+          ],
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "mock": 3,
+      "questions": [
+        {
+          "id": "rga-m3-e-01",
+          "topic": "rga-reading-comprehension",
+          "passage": "The delivery rider who brings dinner to the door in twenty minutes is part of one of the fastest-growing segments of the labour market. Platform work, meaning driving, delivery, home services and freelance digital tasks arranged through apps, offers something that many young people value: the freedom to choose when and how much to work. For a student, a homemaker returning to work or someone between jobs, the ability to log in for a few hours and earn immediately can be a lifeline.\n\nThat flexibility, however, comes with a price that is often hidden. Most platform workers are classified not as employees but as independent partners. They therefore fall outside the protections that come with a regular job: minimum wages, paid leave, health insurance and pensions. Their earnings can swing sharply when a platform changes its incentive structure, and a worker whose rating dips may find their account 'deactivated' with little explanation and no clear means of appeal. The risks of illness, accidents and old age are borne almost entirely by the individual.\n\nGovernments have begun to respond. India's labour codes recognise gig and platform workers as a distinct category and provide for social security schemes funded partly by contributions from the platforms. Some states have gone further, passing laws that require platforms to register workers and contribute a small share of each transaction to a welfare fund. The details will matter: a scheme that is costly to join, or that workers cannot carry from one platform to another, will help few of them.\n\nThe deeper challenge is to protect workers without destroying what makes platform work attractive. If every rider must be treated as a full-time employee, platforms may cut the number of workers or raise prices sharply, and the very people who depend on flexible earnings could lose them. A middle path offers a better balance: portable benefits linked to the worker rather than the employer, transparent rules for pay and deactivation, and a simple way to raise grievances. The goal should be work that is flexible by choice, not insecure by default.",
+          "prompt": "What is the primary purpose of the passage?",
+          "options": [
+            "To argue that platform work should be banned",
+            "To praise delivery companies for their speed",
+            "To show that platform workers earn more than regular employees",
+            "To examine the benefits and risks of platform work and suggest a balanced way to protect workers",
+            "To explain how ratings are calculated on delivery apps"
+          ],
+          "answer": "D",
+          "explanation": "The passage describes the appeal of platform work, its hidden costs, government responses, and ends with a 'middle path'. That is a balanced examination with a suggestion.",
+          "steps": [
+            "Paragraph 1: benefits. Paragraph 2: risks. Paragraph 3: policy response. Paragraph 4: a balanced solution.",
+            "The author never calls for a ban, never compares earnings, and mentions ratings only in passing."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-e-02",
+          "topic": "rga-reading-comprehension",
+          "passage": "The delivery rider who brings dinner to the door in twenty minutes is part of one of the fastest-growing segments of the labour market. Platform work, meaning driving, delivery, home services and freelance digital tasks arranged through apps, offers something that many young people value: the freedom to choose when and how much to work. For a student, a homemaker returning to work or someone between jobs, the ability to log in for a few hours and earn immediately can be a lifeline.\n\nThat flexibility, however, comes with a price that is often hidden. Most platform workers are classified not as employees but as independent partners. They therefore fall outside the protections that come with a regular job: minimum wages, paid leave, health insurance and pensions. Their earnings can swing sharply when a platform changes its incentive structure, and a worker whose rating dips may find their account 'deactivated' with little explanation and no clear means of appeal. The risks of illness, accidents and old age are borne almost entirely by the individual.\n\nGovernments have begun to respond. India's labour codes recognise gig and platform workers as a distinct category and provide for social security schemes funded partly by contributions from the platforms. Some states have gone further, passing laws that require platforms to register workers and contribute a small share of each transaction to a welfare fund. The details will matter: a scheme that is costly to join, or that workers cannot carry from one platform to another, will help few of them.\n\nThe deeper challenge is to protect workers without destroying what makes platform work attractive. If every rider must be treated as a full-time employee, platforms may cut the number of workers or raise prices sharply, and the very people who depend on flexible earnings could lose them. A middle path offers a better balance: portable benefits linked to the worker rather than the employer, transparent rules for pay and deactivation, and a simple way to raise grievances. The goal should be work that is flexible by choice, not insecure by default.",
+          "prompt": "According to the passage, why do most platform workers lack benefits such as paid leave and pensions?",
+          "options": [
+            "They are classified as independent partners rather than employees.",
+            "They choose to work fewer than four hours a day.",
+            "They refuse to register with the platforms.",
+            "Their ratings are too low to qualify.",
+            "The law forbids platforms from paying any benefits."
+          ],
+          "answer": "A",
+          "explanation": "Paragraph 2: they are 'classified not as employees but as independent partners' and 'therefore fall outside the protections' of a regular job.",
+          "steps": [
+            "Look for 'therefore' in paragraph 2; it gives the cause.",
+            "Cause: classification as independent partners.",
+            "The other options are not stated."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-e-03",
+          "topic": "rga-reading-comprehension",
+          "passage": "The delivery rider who brings dinner to the door in twenty minutes is part of one of the fastest-growing segments of the labour market. Platform work, meaning driving, delivery, home services and freelance digital tasks arranged through apps, offers something that many young people value: the freedom to choose when and how much to work. For a student, a homemaker returning to work or someone between jobs, the ability to log in for a few hours and earn immediately can be a lifeline.\n\nThat flexibility, however, comes with a price that is often hidden. Most platform workers are classified not as employees but as independent partners. They therefore fall outside the protections that come with a regular job: minimum wages, paid leave, health insurance and pensions. Their earnings can swing sharply when a platform changes its incentive structure, and a worker whose rating dips may find their account 'deactivated' with little explanation and no clear means of appeal. The risks of illness, accidents and old age are borne almost entirely by the individual.\n\nGovernments have begun to respond. India's labour codes recognise gig and platform workers as a distinct category and provide for social security schemes funded partly by contributions from the platforms. Some states have gone further, passing laws that require platforms to register workers and contribute a small share of each transaction to a welfare fund. The details will matter: a scheme that is costly to join, or that workers cannot carry from one platform to another, will help few of them.\n\nThe deeper challenge is to protect workers without destroying what makes platform work attractive. If every rider must be treated as a full-time employee, platforms may cut the number of workers or raise prices sharply, and the very people who depend on flexible earnings could lose them. A middle path offers a better balance: portable benefits linked to the worker rather than the employer, transparent rules for pay and deactivation, and a simple way to raise grievances. The goal should be work that is flexible by choice, not insecure by default.",
+          "prompt": "With which of the following statements would the author most likely agree?",
+          "options": [
+            "Every gig worker should be made a full-time employee immediately.",
+            "Flexible work has no value for students or homemakers.",
+            "Benefits that workers can carry from one platform to another are more useful than benefits tied to a single platform.",
+            "State welfare laws have already solved the problems of gig workers.",
+            "Platforms should be free to deactivate workers without giving reasons."
+          ],
+          "answer": "C",
+          "explanation": "The author warns that a scheme workers 'cannot carry from one platform to another, will help few of them', and recommends 'portable benefits linked to the worker'.",
+          "steps": [
+            "Paragraphs 3 and 4 favour portability.",
+            "Making everyone full-time is the risk the author warns against.",
+            "Paragraph 1 calls flexible work a 'lifeline' for students and homemakers.",
+            "'The details will matter' shows the problems are not yet solved; the author wants transparent deactivation rules."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m3-e-04",
+          "topic": "rga-reading-comprehension",
+          "passage": "The delivery rider who brings dinner to the door in twenty minutes is part of one of the fastest-growing segments of the labour market. Platform work, meaning driving, delivery, home services and freelance digital tasks arranged through apps, offers something that many young people value: the freedom to choose when and how much to work. For a student, a homemaker returning to work or someone between jobs, the ability to log in for a few hours and earn immediately can be a lifeline.\n\nThat flexibility, however, comes with a price that is often hidden. Most platform workers are classified not as employees but as independent partners. They therefore fall outside the protections that come with a regular job: minimum wages, paid leave, health insurance and pensions. Their earnings can swing sharply when a platform changes its incentive structure, and a worker whose rating dips may find their account 'deactivated' with little explanation and no clear means of appeal. The risks of illness, accidents and old age are borne almost entirely by the individual.\n\nGovernments have begun to respond. India's labour codes recognise gig and platform workers as a distinct category and provide for social security schemes funded partly by contributions from the platforms. Some states have gone further, passing laws that require platforms to register workers and contribute a small share of each transaction to a welfare fund. The details will matter: a scheme that is costly to join, or that workers cannot carry from one platform to another, will help few of them.\n\nThe deeper challenge is to protect workers without destroying what makes platform work attractive. If every rider must be treated as a full-time employee, platforms may cut the number of workers or raise prices sharply, and the very people who depend on flexible earnings could lose them. A middle path offers a better balance: portable benefits linked to the worker rather than the employer, transparent rules for pay and deactivation, and a simple way to raise grievances. The goal should be work that is flexible by choice, not insecure by default.",
+          "prompt": "Which of the following is closest in meaning to 'lifeline' as used in the passage?",
+          "options": [
+            "A vital source of support",
+            "A long-term contract",
+            "A health insurance policy",
+            "A risky gamble",
+            "A legal obligation"
+          ],
+          "answer": "A",
+          "explanation": "For a student or someone between jobs, quick earnings can be 'a lifeline', something they depend on to get by.",
+          "steps": [
+            "A lifeline literally is a rope thrown to someone in water.",
+            "Figuratively: something that gives essential help in a hard time.",
+            "The other options do not fit the sentence."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-e-05",
+          "topic": "rga-reading-comprehension",
+          "passage": "The delivery rider who brings dinner to the door in twenty minutes is part of one of the fastest-growing segments of the labour market. Platform work, meaning driving, delivery, home services and freelance digital tasks arranged through apps, offers something that many young people value: the freedom to choose when and how much to work. For a student, a homemaker returning to work or someone between jobs, the ability to log in for a few hours and earn immediately can be a lifeline.\n\nThat flexibility, however, comes with a price that is often hidden. Most platform workers are classified not as employees but as independent partners. They therefore fall outside the protections that come with a regular job: minimum wages, paid leave, health insurance and pensions. Their earnings can swing sharply when a platform changes its incentive structure, and a worker whose rating dips may find their account 'deactivated' with little explanation and no clear means of appeal. The risks of illness, accidents and old age are borne almost entirely by the individual.\n\nGovernments have begun to respond. India's labour codes recognise gig and platform workers as a distinct category and provide for social security schemes funded partly by contributions from the platforms. Some states have gone further, passing laws that require platforms to register workers and contribute a small share of each transaction to a welfare fund. The details will matter: a scheme that is costly to join, or that workers cannot carry from one platform to another, will help few of them.\n\nThe deeper challenge is to protect workers without destroying what makes platform work attractive. If every rider must be treated as a full-time employee, platforms may cut the number of workers or raise prices sharply, and the very people who depend on flexible earnings could lose them. A middle path offers a better balance: portable benefits linked to the worker rather than the employer, transparent rules for pay and deactivation, and a simple way to raise grievances. The goal should be work that is flexible by choice, not insecure by default.",
+          "prompt": "Which of the following is most nearly OPPOSITE in meaning to 'transparent' as used in the passage?",
+          "options": [
+            "Clear",
+            "Opaque",
+            "Open",
+            "Fair",
+            "Simple"
+          ],
+          "answer": "B",
+          "explanation": "'Transparent rules' are open and easy to understand. The opposite is opaque: hidden or unclear.",
+          "steps": [
+            "Transparent = open, easily understood.",
+            "Clear, open and simple are synonyms; fair is related but not opposite.",
+            "Opaque = not able to be seen through or understood. Correct."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-e-06",
+          "topic": "rga-reading-comprehension",
+          "passage": "The delivery rider who brings dinner to the door in twenty minutes is part of one of the fastest-growing segments of the labour market. Platform work, meaning driving, delivery, home services and freelance digital tasks arranged through apps, offers something that many young people value: the freedom to choose when and how much to work. For a student, a homemaker returning to work or someone between jobs, the ability to log in for a few hours and earn immediately can be a lifeline.\n\nThat flexibility, however, comes with a price that is often hidden. Most platform workers are classified not as employees but as independent partners. They therefore fall outside the protections that come with a regular job: minimum wages, paid leave, health insurance and pensions. Their earnings can swing sharply when a platform changes its incentive structure, and a worker whose rating dips may find their account 'deactivated' with little explanation and no clear means of appeal. The risks of illness, accidents and old age are borne almost entirely by the individual.\n\nGovernments have begun to respond. India's labour codes recognise gig and platform workers as a distinct category and provide for social security schemes funded partly by contributions from the platforms. Some states have gone further, passing laws that require platforms to register workers and contribute a small share of each transaction to a welfare fund. The details will matter: a scheme that is costly to join, or that workers cannot carry from one platform to another, will help few of them.\n\nThe deeper challenge is to protect workers without destroying what makes platform work attractive. If every rider must be treated as a full-time employee, platforms may cut the number of workers or raise prices sharply, and the very people who depend on flexible earnings could lose them. A middle path offers a better balance: portable benefits linked to the worker rather than the employer, transparent rules for pay and deactivation, and a simple way to raise grievances. The goal should be work that is flexible by choice, not insecure by default.",
+          "prompt": "According to the author, what could happen if every rider had to be treated as a full-time employee?",
+          "options": [
+            "All riders would immediately earn higher incomes.",
+            "Platforms would stop using ratings.",
+            "Governments would no longer need welfare funds.",
+            "Platforms might cut the number of workers or raise prices, hurting those who rely on flexible earnings.",
+            "Customers would get faster deliveries."
+          ],
+          "answer": "D",
+          "explanation": "Paragraph 4: 'platforms may cut the number of workers or raise prices sharply, and the very people who depend on flexible earnings could lose them.'",
+          "steps": [
+            "Find 'If every rider must be treated as a full-time employee' in paragraph 4.",
+            "The stated result is fewer jobs or higher prices, harming flexible workers.",
+            "None of the other options is stated."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-e-07",
+          "topic": "rga-cloze-test",
+          "passage": "Micro, small and medium enterprises employ more people than any other part of Indian industry, yet they have long found it hard to borrow. Banks are (1) of lending to firms that keep few formal accounts and can offer little collateral. As a result, many small firms (2) on informal lenders who charge far higher rates. Credit guarantee schemes try to (3) this gap by promising to cover part of the bank's loss if a guaranteed loan goes bad. Digital records such as tax returns and electronic invoices are also making it easier to judge a firm's true (4). If these tools are used well, small enterprises could finally get the credit they need to grow, (5) jobs along the way.",
+          "prompt": "Which word fits blank (1)?",
+          "options": [
+            "fond",
+            "proud",
+            "capable",
+            "wary",
+            "tired"
+          ],
+          "answer": "D",
+          "explanation": "Banks are 'wary of' (cautious about) lending to firms with few accounts and little collateral. That explains why such firms find it hard to borrow.",
+          "steps": [
+            "The first sentence says small firms find it hard to borrow, so banks are hesitant.",
+            "'Wary of' = cautious about. Correct.",
+            "'Fond of' and 'proud of' are positive; 'capable of' and 'tired of' do not explain the reluctance."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-e-08",
+          "topic": "rga-cloze-test",
+          "passage": "Micro, small and medium enterprises employ more people than any other part of Indian industry, yet they have long found it hard to borrow. Banks are (1) of lending to firms that keep few formal accounts and can offer little collateral. As a result, many small firms (2) on informal lenders who charge far higher rates. Credit guarantee schemes try to (3) this gap by promising to cover part of the bank's loss if a guaranteed loan goes bad. Digital records such as tax returns and electronic invoices are also making it easier to judge a firm's true (4). If these tools are used well, small enterprises could finally get the credit they need to grow, (5) jobs along the way.",
+          "prompt": "Which word fits blank (2)?",
+          "options": [
+            "insist",
+            "depend",
+            "frown",
+            "comment",
+            "retire"
+          ],
+          "answer": "B",
+          "explanation": "Unable to borrow from banks, small firms depend on (rely on) informal lenders.",
+          "steps": [
+            "'As a result' → firms turn to another source of money.",
+            "'Depend on' fits. Insist on, frown on, comment on and retire on change the meaning."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-e-09",
+          "topic": "rga-cloze-test",
+          "passage": "Micro, small and medium enterprises employ more people than any other part of Indian industry, yet they have long found it hard to borrow. Banks are (1) of lending to firms that keep few formal accounts and can offer little collateral. As a result, many small firms (2) on informal lenders who charge far higher rates. Credit guarantee schemes try to (3) this gap by promising to cover part of the bank's loss if a guaranteed loan goes bad. Digital records such as tax returns and electronic invoices are also making it easier to judge a firm's true (4). If these tools are used well, small enterprises could finally get the credit they need to grow, (5) jobs along the way.",
+          "prompt": "Which word fits blank (3)?",
+          "options": [
+            "bridge",
+            "widen",
+            "deepen",
+            "ignore",
+            "create"
+          ],
+          "answer": "A",
+          "explanation": "Guarantee schemes reduce the bank's risk, helping to close (bridge) the credit gap.",
+          "steps": [
+            "The scheme covers part of the bank's loss, which encourages lending.",
+            "So it narrows the gap → bridge. Widen, deepen and create make it worse; ignore does nothing."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-e-10",
+          "topic": "rga-cloze-test",
+          "passage": "Micro, small and medium enterprises employ more people than any other part of Indian industry, yet they have long found it hard to borrow. Banks are (1) of lending to firms that keep few formal accounts and can offer little collateral. As a result, many small firms (2) on informal lenders who charge far higher rates. Credit guarantee schemes try to (3) this gap by promising to cover part of the bank's loss if a guaranteed loan goes bad. Digital records such as tax returns and electronic invoices are also making it easier to judge a firm's true (4). If these tools are used well, small enterprises could finally get the credit they need to grow, (5) jobs along the way.",
+          "prompt": "Which word fits blank (4)?",
+          "options": [
+            "popularity",
+            "ownership",
+            "appearance",
+            "seniority",
+            "creditworthiness"
+          ],
+          "answer": "E",
+          "explanation": "Tax returns and e-invoices show actual sales and payments, which helps a bank judge whether a firm can repay: its creditworthiness.",
+          "steps": [
+            "The passage is about lending decisions.",
+            "Lenders judge ability to repay = creditworthiness.",
+            "Popularity, ownership, appearance and seniority are not what a lender learns from invoices."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-e-11",
+          "topic": "rga-cloze-test",
+          "passage": "Micro, small and medium enterprises employ more people than any other part of Indian industry, yet they have long found it hard to borrow. Banks are (1) of lending to firms that keep few formal accounts and can offer little collateral. As a result, many small firms (2) on informal lenders who charge far higher rates. Credit guarantee schemes try to (3) this gap by promising to cover part of the bank's loss if a guaranteed loan goes bad. Digital records such as tax returns and electronic invoices are also making it easier to judge a firm's true (4). If these tools are used well, small enterprises could finally get the credit they need to grow, (5) jobs along the way.",
+          "prompt": "Which word fits blank (5)?",
+          "options": [
+            "destroying",
+            "cutting",
+            "creating",
+            "shedding",
+            "losing"
+          ],
+          "answer": "C",
+          "explanation": "As firms grow with credit, they create jobs. The hopeful tone ('finally get the credit they need to grow') needs a positive verb.",
+          "steps": [
+            "Growth of small firms → more employment.",
+            "Destroying, cutting, shedding and losing jobs are negative and contradict the tone."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-e-12",
+          "topic": "rga-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) One of the main reasons / (B) for the slowdown in exports / (C) are the weak demand / (D) in major markets.",
+          "options": [
+            "(A) One of the main reasons",
+            "(B) for the slowdown in exports",
+            "(C) are the weak demand",
+            "(D) in major markets.",
+            "(E) No error"
+          ],
+          "answer": "C",
+          "explanation": "The subject is 'One' (singular), so the verb should be 'is': 'One of the main reasons … is the weak demand'.",
+          "steps": [
+            "Head of the subject: 'One' of the main reasons.",
+            "'One' is singular → 'is'.",
+            "'Are' is wrong. Error in (C)."
+          ],
+          "shortcut": "'One of the + plural noun' takes a singular verb.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-e-13",
+          "topic": "rga-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The Reserve Bank has asked banks / (B) to ensure that customers / (C) are informed about / (D) any change in service charges.",
+          "options": [
+            "(A) The Reserve Bank has asked banks",
+            "(B) to ensure that customers",
+            "(C) are informed about",
+            "(D) any change in service charges.",
+            "(E) No error"
+          ],
+          "answer": "E",
+          "explanation": "The sentence is correct: 'ask + object + to-infinitive', 'ensure that' + clause, plural 'customers are informed', and 'change in charges'.",
+          "steps": [
+            "'Asked banks to ensure' is the correct pattern.",
+            "'Customers are informed about' agrees in number.",
+            "'Change in' is the right preposition. No error."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-e-14",
+          "topic": "rga-error-spotting",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The committee will submit its report / (B) after it will review / (C) the comments received / (D) from the public.",
+          "options": [
+            "(A) The committee will submit its report",
+            "(B) after it will review",
+            "(C) the comments received",
+            "(D) from the public.",
+            "(E) No error"
+          ],
+          "answer": "B",
+          "explanation": "In a time clause (after, before, when, until) about the future, use the present tense, not 'will': 'after it reviews' or 'after it has reviewed'.",
+          "steps": [
+            "The main clause already has 'will submit'.",
+            "Time clauses starting with 'after' take the simple present or present perfect for future meaning.",
+            "'After it will review' → 'after it reviews / has reviewed'. Error in (B)."
+          ],
+          "shortcut": "No 'will' after when, after, before, until, as soon as when the sentence is about the future.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-m3-e-15",
+          "topic": "rga-fillers",
+          "prompt": "Choose the word or phrase that best fills the blank.\n\nTo ______ the impact of high food prices on poor families, the government expanded the free grain distribution programme.",
+          "options": [
+            "aggravate",
+            "amplify",
+            "celebrate",
+            "measure",
+            "cushion"
+          ],
+          "answer": "E",
+          "explanation": "Expanding free grain softens (cushions) the blow of high prices on the poor.",
+          "steps": [
+            "The action (more free grain) helps the poor.",
+            "Cushion = reduce the harm. Aggravate and amplify make it worse; celebrate is absurd; measuring is not the purpose of handing out grain."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-e-16",
+          "topic": "rga-fillers",
+          "prompt": "Choose the pair of words that best fills both blanks, in order.\n\nThe governor said the central bank would remain ______ and act ______ if inflation risks resurfaced.",
+          "options": [
+            "complacent, decisively",
+            "vigilant, hesitantly",
+            "vigilant, decisively",
+            "indifferent, promptly",
+            "careless, swiftly"
+          ],
+          "answer": "C",
+          "explanation": "A central bank watching for inflation remains vigilant (watchful) and would act decisively (firmly) if risks return.",
+          "steps": [
+            "First blank: guarding against risks → vigilant. Complacent, indifferent and careless contradict a warning.",
+            "Second blank: 'act ___ if risks resurfaced' → firm action → decisively, not hesitantly."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-e-17",
+          "topic": "rga-para-jumbles",
+          "prompt": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph. Which of the following is the correct sequence?\n\n(A) When rates fall, those borrowers see their monthly instalments shrink and have more to spend.\n(B) The policy repo rate is the rate at which the central bank lends to banks for short periods.\n(C) Banks pass changes in this rate on to the loans they give to homes and businesses.\n(D) This chain from the central bank to the household is known as monetary transmission.\n(E) If banks are slow to adjust their lending rates, however, the chain weakens.",
+          "options": [
+            "BCADE",
+            "BACDE",
+            "CBADE",
+            "BCDAE",
+            "BDCAE"
+          ],
+          "answer": "A",
+          "explanation": "B defines the repo rate; C says banks pass on 'this rate'; A shows the effect on 'those borrowers'; D names the whole chain; E adds a qualification ('however').",
+          "steps": [
+            "B is the opener: a definition.",
+            "C's 'this rate' refers to B.",
+            "A's 'those borrowers' are the homes and businesses in C.",
+            "D's 'This chain … to the household' needs A first; E qualifies the chain."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-e-18",
+          "topic": "rga-para-jumbles",
+          "prompt": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph. Which of the following is the correct sequence?\n\n(A) Fraudsters have learnt to copy these signals, sending messages that look exactly like genuine bank alerts.\n(B) People tend to trust a message that carries a familiar logo and an urgent tone.\n(C) Customers should therefore verify any such request through the bank's official app or helpline before acting on it.\n(D) A few seconds of checking can save years of savings.\n(E) Some even disguise their caller ID so that a call appears to come from the bank's own number.",
+          "options": [
+            "BEACD",
+            "BAECD",
+            "ABECD",
+            "BACED",
+            "BAEDC"
+          ],
+          "answer": "B",
+          "explanation": "B states the human tendency; A says fraudsters copy 'these signals'; E adds 'Some even…'; C gives the advice ('therefore'); D closes with the punchline.",
+          "steps": [
+            "B is the opener: it introduces the signals (logo, urgent tone).",
+            "A's 'these signals' refers to B.",
+            "E's 'Some even' refers to the fraudsters in A.",
+            "C's 'therefore' gives the advice; D's 'a few seconds of checking' refers to C."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-m3-e-19",
+          "topic": "rga-phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nThe bank [is looking forward to receive] the board's approval for the merger.",
+          "options": [
+            "is looking forward for receiving",
+            "looks forward to receive",
+            "is looking forward receiving",
+            "is looking forward to receiving",
+            "No replacement required"
+          ],
+          "answer": "D",
+          "explanation": "In 'look forward to', 'to' is a preposition, so it takes the -ing form: 'looking forward to receiving'.",
+          "steps": [
+            "'Look forward to' + noun or gerund.",
+            "So 'receive' → 'receiving'.",
+            "'Forward for' and dropping 'to' are wrong."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-m3-e-20",
+          "topic": "rga-phrase-replacement",
+          "prompt": "Which of the following should replace the phrase given in [brackets] to make the sentence grammatically and contextually correct? If the sentence is correct as it is, choose 'No replacement required'.\n\nNo sooner [had the results been announced] than the bank's share price jumped.",
+          "options": [
+            "has the results been announced",
+            "the results had been announced",
+            "had the results announced",
+            "were the results being announced",
+            "No replacement required"
+          ],
+          "answer": "E",
+          "explanation": "'No sooner' at the start needs inversion with the past perfect: 'No sooner had the results been announced than …'. The sentence is already correct.",
+          "steps": [
+            "'No sooner' at the start → inverted word order (had + subject).",
+            "Results are announced by someone → passive 'had been announced'.",
+            "The given phrase is correct as it is."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

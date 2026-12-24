@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "check": "eslint && tsc --noEmit && node scripts/validate-content.mjs && node scripts/validate-pyq.mjs && node scripts/validate-mocks.mjs prelims && node scripts/validate-mocks.mjs mains && node scripts/validate-mocks.mjs ladakh"
+    "check": "eslint && tsc --noEmit && node scripts/validate-content.mjs && node scripts/validate-pyq.mjs && node scripts/validate-extra.mjs && node scripts/validate-mocks.mjs prelims && node scripts/validate-mocks.mjs mains && node scripts/validate-mocks.mjs ladakh && node scripts/validate-mocks.mjs rbi"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",

@@ -37,7 +37,8 @@ export async function mockUnlock(userId: string, role: string, exam: ExamKey = "
     [userId, exam],
   );
   const { total, done } = rows[0] as { total: number; done: number };
-  return { total, done, unlocked: role === "admin" || (total > 0 && done >= total), syllabusDone: total > 0 && done >= total };
+  const open = Boolean(EXAMS[exam].openMocks);
+  return { total, done, unlocked: role === "admin" || open || (total > 0 && done >= total), syllabusDone: total > 0 && done >= total, open };
 }
 
 export async function listMocks(userId: string, exam: ExamKey = "prelims") {
@@ -70,11 +71,11 @@ function options(raw: (string | Option)[]): Option[] {
 export async function startMockAttempt(
   userId: string,
   paper: MockPaper,
-  meta: { title: string; kind: "mock" | "ai_mock"; exam: ExamKey; mockId?: string | null; sourceType: string },
+  meta: { title: string; kind: "mock" | "ai_mock" | "section"; exam: ExamKey; mockId?: string | null; sourceType: string; only?: string; bank?: boolean },
 ) {
   const sections: { key: string; name: string; minutes: number; marks: number; count: number; from: number; to: number }[] = [];
   const items: Record<string, unknown>[] = [];
-  for (const def of EXAMS[meta.exam].sections) {
+  for (const def of EXAMS[meta.exam].sections.filter((d) => !meta.only || d.key === meta.only)) {
     const questions = paper.sections.find((s) => s.key === def.key)?.questions ?? [];
     if (!questions.length) throw new Error(`The paper has no ${def.name} questions.`);
     const from = items.length + 1;
@@ -103,7 +104,7 @@ export async function startMockAttempt(
   }
   // A combined paper (Ladakh Paper-I) has one timer for everything: one open "section" holding all questions,
   // with the real sections kept as "parts" for navigation and the section-wise score.
-  const combined = EXAMS[meta.exam].combinedMinutes;
+  const combined = meta.only ? undefined : EXAMS[meta.exam].combinedMinutes;
   const timed = combined
     ? [{ key: "all", name: EXAMS[meta.exam].name, minutes: combined, marks: sections.reduce((n, s) => n + s.marks, 0), count: items.length, from: 1, to: items.length }]
     : sections;
@@ -112,7 +113,9 @@ export async function startMockAttempt(
     exam: meta.exam,
     sections: timed,
     ...(combined ? { parts: sections } : {}),
-    negative_fraction: NEGATIVE_FRACTION,
+    ...(meta.only ? { section_test: meta.only } : {}),
+    ...(meta.bank ? { bank: true } : {}),
+    negative_fraction: EXAMS[meta.exam].negative ?? NEGATIVE_FRACTION,
     question_count: items.length,
     max_marks: sections.reduce((n, s) => n + s.marks, 0),
     time_limit_minutes: timed.reduce((n, s) => n + s.minutes, 0),
@@ -178,7 +181,7 @@ type BankRow = {
 };
 
 /** Verified questions from the bank (ones this learner has not seen first). Sets are taken whole, passage by passage. */
-async function bankPick(userId: string, topic: string, count: number, set: boolean, used: Set<string>): Promise<MockQuestion[]> {
+async function bankPick(userId: string, topic: string, count: number, set: boolean, used: Set<string>, fallback = true): Promise<MockQuestion[]> {
   const { rows } = await db.query(
     `select q.id,q.prompt,q.passage,q.options,q.correct_answer answer,q.explanation,q.solution_steps steps,q.shortcut,q.difficulty,q.diagram,q.figure,q.source_type,coalesce(h.seen,0) seen
      from prepnest.questions q join prepnest.chapters c on c.id=q.chapter_id
@@ -204,7 +207,62 @@ async function bankPick(userId: string, topic: string, count: number, set: boole
     }
   }
   picked.forEach((r) => used.add(r.id));
-  return picked.map((r) => ({ ...r, topic, question_id: r.id }));
+  const out: MockQuestion[] = picked.map((r) => ({ ...r, topic, question_id: r.id }));
+  // Some topics only have passage sets (or only single questions): fill the slot from the other kind.
+  if (fallback && out.length < count) out.push(...(await bankPick(userId, topic, count - out.length, !set, used, false)));
+  return out;
+}
+
+/**
+ * A new paper built only from the checked question bank (topic questions and extra practice questions),
+ * laid out by the exam blueprint, questions this learner has not seen first. Works without the tutor.
+ * With `only`, builds a single timed section (a section test).
+ */
+async function buildBankPaper(userId: string, exam: ExamKey, only?: string): Promise<MockPaper> {
+  const plan: Record<string, Slot[]> = exam === "prelims" ? expandBlueprint() : EXAMS[exam].blueprint;
+  const used = new Set<string>();
+  const paper: MockPaper = { sections: [] };
+  for (const def of EXAMS[exam].sections) {
+    if (only && def.key !== only) continue;
+    const questions: MockQuestion[] = [];
+    for (const slot of plan[def.key] ?? []) questions.push(...(await bankPick(userId, slot.topic, slot.count, Boolean(slot.set), used)));
+    if (questions.length < def.questions * 0.8) throw new Error(`Not enough ${def.name} questions in the bank yet to build a paper.`);
+    paper.sections.push({ key: def.key, questions });
+  }
+  return paper;
+}
+
+/** Starts a bank-built full mock, or a section test when `section` is given. */
+export async function startBankMock(userId: string, exam: ExamKey, section?: string) {
+  const def = section ? EXAMS[exam].sections.find((d) => d.key === section) : undefined;
+  if (section && !def) throw new Error("Unknown section");
+  if (section && EXAMS[exam].combinedMinutes) throw new Error("This paper has one timer for all sections, so there are no section tests.");
+  const { rows } = await db.query(
+    `select count(*)::int n from prepnest.quiz_attempts where user_id=$1 and mock_id is null and coalesce(settings->>'exam','prelims')=$2
+       and settings->>'bank'='true' and ${section ? "kind='section' and settings->>'section_test'=$3" : "kind='mock' and $3::text is null"}`,
+    [userId, exam, section ?? null],
+  );
+  const n = rows[0].n + 1;
+  const paper = await buildBankPaper(userId, exam, section);
+  const attempt = await startMockAttempt(userId, paper, {
+    title: def ? `${def.name} · Section test ${n}` : `Practice ${EXAMS[exam].name} Mock ${n}`,
+    kind: section ? "section" : "mock",
+    exam,
+    sourceType: "mock",
+    only: section,
+    bank: true,
+  });
+  return attempt;
+}
+
+/** The learner's recent bank-built mocks and section tests. */
+export async function listBankPapers(userId: string, exam: ExamKey) {
+  const { rows } = await db.query(
+    `select id,title,kind,status,score::float,(settings->>'max_marks')::float max,submitted_at from prepnest.quiz_attempts
+     where user_id=$1 and settings->>'bank'='true' and coalesce(settings->>'exam','prelims')=$2 order by started_at desc limit 8`,
+    [userId, exam],
+  );
+  return rows as { id: string; title: string; kind: string; status: string; score: number | null; max: number | null; submitted_at: string | null }[];
 }
 
 /**
@@ -281,7 +339,7 @@ export async function startAiMock(userId: string, exam: ExamKey = "prelims") {
   const { paper, fromBank } = await buildAiPaper(userId, exam);
   const n = rows[0].ever + 1;
   const attempt = await startMockAttempt(userId, paper, {
-    title: `Fresh ${exam === "mains" ? "Mains " : exam === "ladakh" ? "Paper-I " : ""}Mock Test ${n}`,
+    title: `Fresh ${exam === "prelims" ? "" : `${EXAMS[exam].name} `}Mock Test ${n}`,
     kind: "ai_mock",
     exam,
     sourceType: "ai_generated",

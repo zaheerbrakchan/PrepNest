@@ -267,7 +267,93 @@ export const LADAKH_BLUEPRINT: Record<LadakhKey, Slot[]> = {
  */
 export const LADAKH_BANK_ONLY = [...LADAKH_BLUEPRINT.awareness.map((s) => s.topic), "lsb-non-verbal-reasoning"];
 
-export type ExamKey = "prelims" | "mains" | "ladakh";
+// ───────────────────────── RBI Grade A (General), Phase I Paper I ─────────────────────────
+// Advt RBISB/DA/03/2026-27, Officers in Grade 'A' (DR) (General), Panel Year 2026, 40 posts. Phase I on 18 January 2027.
+// As summarised by Testbook and Adda247 (the official PDF could not be read): Paper I is objective, 170 questions /
+// 170 marks in 135 minutes, each section separately timed, one third of the marks lost per wrong answer.
+// Paper II (descriptive English: two essays and a precis, 30 marks, 45 minutes) is practised in the descriptive subject.
+// 5 options per question, as in RBI's other officer exams (the notices summarised do not say).
+
+export type RbiKey = "reasoning" | "quant" | "english" | "awareness";
+
+export const RBI_SECTIONS: { key: RbiKey; name: string; questions: number; marks: number; minutes: number }[] = [
+  { key: "reasoning", name: "Reasoning", questions: 50, marks: 50, minutes: 45 },
+  { key: "quant", name: "Quantitative Aptitude & DI", questions: 50, marks: 50, minutes: 45 },
+  { key: "english", name: "English Language", questions: 20, marks: 20, minutes: 15 },
+  { key: "awareness", name: "General Awareness", questions: 50, marks: 50, minutes: 30 },
+];
+
+export const RBI_BLUEPRINT: Record<RbiKey, Slot[]> = {
+  reasoning: [
+    { topic: "rga-advanced-puzzles", count: 5, set: true },
+    { topic: "rga-advanced-puzzles", count: 5, set: true },
+    { topic: "rga-puzzles", count: 5, set: true },
+    { topic: "rga-advanced-seating", count: 5, set: true },
+    { topic: "rga-syllogism", count: 4 },
+    { topic: "rga-inequality", count: 4 },
+    { topic: "rga-coding-decoding", count: 3 },
+    { topic: "rga-blood-relations", count: 3 },
+    { topic: "rga-direction-distance", count: 3 },
+    { topic: "rga-data-sufficiency", count: 3 },
+    { topic: "rga-order-ranking", count: 2 },
+    { topic: "rga-alphanumeric-series", count: 3 },
+    { topic: "rga-critical-reasoning", count: 3 },
+    { topic: "rga-miscellaneous-reasoning", count: 2 },
+  ],
+  quant: [
+    { topic: "rga-table-di", count: 5, set: true },
+    { topic: "rga-bar-line-di", count: 5, set: true },
+    { topic: "rga-pie-di", count: 5, set: true },
+    { topic: "rga-caselet-di", count: 5, set: true },
+    { topic: "rga-number-series", count: 5 },
+    { topic: "rga-quadratic-equations", count: 5 },
+    { topic: "rga-simplification-approximation", count: 5 },
+    { topic: "rga-percentage", count: 2 },
+    { topic: "rga-profit-loss", count: 2 },
+    { topic: "rga-interest", count: 2 },
+    { topic: "rga-time-work", count: 2 },
+    { topic: "rga-time-speed-distance", count: 2 },
+    { topic: "rga-ratio-proportion", count: 1 },
+    { topic: "rga-mixture-alligation", count: 1 },
+    { topic: "rga-ages", count: 1 },
+    { topic: "rga-probability", count: 1 },
+    { topic: "rga-data-sufficiency-quant", count: 1 },
+  ],
+  english: [
+    { topic: "rga-reading-comprehension", count: 6, set: true },
+    { topic: "rga-cloze-test", count: 5, set: true },
+    { topic: "rga-error-spotting", count: 3 },
+    { topic: "rga-fillers", count: 2 },
+    { topic: "rga-para-jumbles", count: 2 },
+    { topic: "rga-phrase-replacement", count: 2 },
+  ],
+  awareness: [
+    { topic: "rga-current-affairs-2026", count: 7 },
+    { topic: "rga-rbi-organisation", count: 4 },
+    { topic: "rga-rbi-monetary-policy", count: 2 },
+    { topic: "rga-mpc-2026", count: 3 },
+    { topic: "rga-rbi-regulation-2026", count: 4 },
+    { topic: "rga-budget-survey", count: 4 },
+    { topic: "rga-schemes-2026", count: 4 },
+    { topic: "rga-reports-indices", count: 3 },
+    { topic: "rga-banking-basics", count: 2 },
+    { topic: "rga-banking-terms", count: 1 },
+    { topic: "rga-financial-institutions", count: 2 },
+    { topic: "rga-digital-payments", count: 2 },
+    { topic: "rga-financial-inclusion-schemes", count: 1 },
+    { topic: "rga-indian-economy", count: 2 },
+    { topic: "rga-financial-markets", count: 2 },
+    { topic: "rga-international-organisations", count: 2 },
+    { topic: "rga-banking-laws", count: 2 },
+    { topic: "rga-static-gk", count: 2 },
+    { topic: "rga-science-tech", count: 1 },
+  ],
+};
+
+/** Facts must be right: awareness questions in generated RBI mocks come from the checked bank. */
+export const RBI_BANK_ONLY = RBI_BLUEPRINT.awareness.map((s) => s.topic);
+
+export type ExamKey = "prelims" | "mains" | "ladakh" | "rbi";
 export type ExamSection = { key: string; name: string; questions: number; marks: number; minutes: number };
 
 /**
@@ -276,12 +362,56 @@ export type ExamSection = { key: string; name: string; questions: number; marks:
  */
 export const EXAMS: Record<
   ExamKey,
-  { name: string; sections: ExamSection[]; blueprint: Record<string, Slot[]>; bankOnly: string[]; dir: string; options: number; combinedMinutes?: number }
+  {
+    name: string;
+    sections: ExamSection[];
+    blueprint: Record<string, Slot[]>;
+    bankOnly: string[];
+    dir: string;
+    options: number;
+    combinedMinutes?: number;
+    /** Share of a question's marks lost for a wrong answer (default NEGATIVE_FRACTION). */
+    negative?: number;
+    /** Mocks open straight away instead of after every topic is completed (an exam that is very close). */
+    openMocks?: boolean;
+    /** The descriptive paper that goes with the objective one, if any. */
+    paper2?: { label: string; questions: number; marks: number; minutes: number };
+    /** How the paper is called in sentences: "a full prelims paper", "a full Phase I paper". */
+    word: string;
+    /** Where the pattern comes from. */
+    source: string;
+    /** Announced exam days (YYYY-MM-DD), for the countdown. A learner's own day is on their admit card. */
+    examDates?: string[];
+  }
 > = {
-  prelims: { name: "Prelims", sections: MOCK_SECTIONS, blueprint: BLUEPRINT, bankOnly: BANK_ONLY_SETS, dir: "mocks", options: 5 },
-  mains: { name: "Mains", sections: MAINS_SECTIONS, blueprint: MAINS_BLUEPRINT, bankOnly: MAINS_BANK_ONLY, dir: "mains-mocks", options: 5 },
+  prelims: {
+    name: "Prelims",
+    word: "prelims",
+    source: "official notification",
+    sections: MOCK_SECTIONS,
+    blueprint: BLUEPRINT,
+    bankOnly: BANK_ONLY_SETS,
+    dir: "mocks",
+    options: 5,
+    // J&K Bank notice JKB/HR/Rectt/2026-546 (24 Dec 2026): prelims on 31 Dec 2026 and 4–5 Jan 2027, so mocks open now.
+    openMocks: true,
+    examDates: ["2026-12-31", "2027-01-04", "2027-01-05"],
+  },
+  mains: {
+    name: "Mains",
+    word: "mains",
+    source: "official notification",
+    sections: MAINS_SECTIONS,
+    blueprint: MAINS_BLUEPRINT,
+    bankOnly: MAINS_BANK_ONLY,
+    dir: "mains-mocks",
+    options: 5,
+    paper2: { label: "Essay + comprehension", ...DESCRIPTIVE },
+  },
   ladakh: {
     name: "Paper-I",
+    word: "Paper-I",
+    source: "LSSSSB/2026/01, as reported",
     sections: LADAKH_SECTIONS,
     blueprint: LADAKH_BLUEPRINT,
     bankOnly: LADAKH_BANK_ONLY,
@@ -289,15 +419,30 @@ export const EXAMS: Record<
     options: 4,
     combinedMinutes: LADAKH_MINUTES,
   },
+  rbi: {
+    name: "Phase I",
+    word: "Phase I",
+    source: "RBISB/DA/03/2026-27, as reported",
+    sections: RBI_SECTIONS,
+    blueprint: RBI_BLUEPRINT,
+    bankOnly: RBI_BANK_ONLY,
+    dir: "rga-mocks",
+    options: 5,
+    negative: 1 / 3,
+    openMocks: true,
+    examDates: ["2027-01-18"],
+    paper2: { label: "Two essays + précis (Paper II)", questions: 3, marks: 30, minutes: 45 },
+  },
 };
 
-export const examKey = (v: unknown): ExamKey => (v === "mains" ? "mains" : v === "ladakh" ? "ladakh" : "prelims");
+export const examKey = (v: unknown): ExamKey => (v === "mains" || v === "ladakh" || v === "rbi" ? v : "prelims");
 
 /** The exams a learner can prepare for, and the tracks (switch tabs) each one has. */
 export const EXAM_FAMILIES = [
   { key: "jkbank", name: "J&K Bank PO", short: "J&K Bank PO", tracks: ["prelims", "mains"] as ExamKey[] },
   { key: "ladakh", name: "Ladakh SSB Graduate Level", short: "Ladakh SSB", tracks: ["ladakh"] as ExamKey[] },
+  { key: "rbi", name: "RBI Grade A (General)", short: "RBI Grade A", tracks: ["rbi"] as ExamKey[] },
 ] as const;
 export type FamilyKey = (typeof EXAM_FAMILIES)[number]["key"];
-export const familyOf = (exam: ExamKey): FamilyKey => (exam === "ladakh" ? "ladakh" : "jkbank");
-export const familyKey = (v: unknown): FamilyKey => (v === "ladakh" ? "ladakh" : "jkbank");
+export const familyOf = (exam: ExamKey): FamilyKey => (exam === "ladakh" ? "ladakh" : exam === "rbi" ? "rbi" : "jkbank");
+export const familyKey = (v: unknown): FamilyKey => (v === "ladakh" || v === "rbi" ? v : "jkbank");

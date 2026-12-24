@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Check, Send, Sparkles, Timer } from "lucide-react";
 
+const KIND_LABEL: Record<string, string> = { essay: "Essay", comprehension: "Comprehension", letter: "Letter", precis: "Précis" };
 type Task = { id: string; kind: string; prompt: string; passage: string | null; word_limit: number; marks: number };
 type Feedback = {
   score: number;
@@ -87,7 +88,7 @@ export function WritingTest({ title, tasks, minutes, aiEnabled }: { title: strin
         {results.map((r, i) => (
           <section key={tasks[i].id} className="pn-card pn-write-result">
             <h2>
-              {tasks[i].kind === "comprehension" ? "Comprehension" : tasks[i].kind === "letter" ? "Letter" : "Essay"}
+              {KIND_LABEL[tasks[i].kind] ?? "Essay"}
               {r.feedback ? ` · ${r.feedback.score} / ${r.marks}` : ""}
             </h2>
             <p className="pn-small pn-muted">
@@ -167,7 +168,7 @@ export function WritingTest({ title, tasks, minutes, aiEnabled }: { title: strin
             <div className="pn-tabs">
               {tasks.map((t, i) => (
                 <button type="button" key={t.id} className={current === i ? "on" : ""} onClick={() => setCurrent(i)}>
-                  {countWords(answers[i]) > 0 && <Check size={13} />} {t.kind === "comprehension" ? "Comprehension" : t.kind === "letter" ? "Letter" : "Essay"} ({t.marks})
+                  {countWords(answers[i]) > 0 && <Check size={13} />} {KIND_LABEL[t.kind] ?? "Essay"} ({t.marks})
                 </button>
               ))}
             </div>
@@ -187,7 +188,7 @@ export function WritingTest({ title, tasks, minutes, aiEnabled }: { title: strin
           className="pn-write-box"
           value={answers[current]}
           onChange={(e) => setAnswers((a) => a.map((x, i) => (i === current ? e.target.value : x)))}
-          placeholder={task.kind === "comprehension" ? "Answer in your own words…" : "Plan for 2–3 minutes, then write: introduction, 2–3 body paragraphs, conclusion…"}
+          placeholder={task.kind === "precis" ? "Write the précis in your own words, about one third of the passage…" : task.kind === "comprehension" ? "Answer in your own words…" : "Plan for 2–3 minutes, then write: introduction, 2–3 body paragraphs, conclusion…"}
           spellCheck={false}
         />
         <div className="pn-write-foot">

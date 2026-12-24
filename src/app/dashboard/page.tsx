@@ -11,6 +11,7 @@ import { EXAMS } from "@/lib/mock-plan";
 import { mistakes, reviewTopics } from "@/lib/review";
 import { AppShell } from "@/components/app-shell";
 import { Ring } from "@/components/ring";
+import { ExamSprint } from "@/components/exam-sprint";
 export const instant = false;
 
 function greeting() {
@@ -33,7 +34,7 @@ export default async function DashboardPage() {
     reviewTopics(user.id, exam),
   ]);
   const paper = EXAMS[exam].sections;
-  const examWord = exam === "ladakh" ? "Paper-I" : EXAMS[exam].name.toLowerCase();
+  const examWord = EXAMS[exam].word;
   const first = (user.display_name || "there").split(" ")[0];
   const overall = o.totalTopics ? Math.round((100 * o.completedTopics) / o.totalTopics) : 0;
   const next = o.nextTopics[0];
@@ -47,7 +48,7 @@ export default async function DashboardPage() {
   const stage = !lock.syllabusDone ? 0 : rev.ready ? 2 : 1;
   const journey = [
     { icon: BookOpen, title: "Learn every topic", detail: `${o.completedTopics}/${o.totalTopics} topics done`, href: "/subjects" },
-    { icon: FileCheck2, title: "Take full mock tests", detail: lock.syllabusDone ? `${rev.mocksTaken} taken` : "Opens after the syllabus", href: "/mocks" },
+    { icon: FileCheck2, title: "Take full mock tests", detail: lock.syllabusDone || lock.open ? `${rev.mocksTaken} taken` : "Opens after the syllabus", href: "/mocks" },
     { icon: RotateCcw, title: "Revise weak topics", detail: rev.ready ? `${rev.weak.length} topics to fix` : `After ${REVISION_AFTER_MOCKS} mocks`, href: "/revision" },
   ];
   const nextBadge = o.badges.find((b) => !b.earned);
@@ -100,6 +101,7 @@ export default async function DashboardPage() {
       <div className="pn-dash">
         {/* Main column: what to do now */}
         <div className="pn-dash-col">
+          <ExamSprint userId={user.id} exam={exam} />
           <section className="pn-continue">
             {next ? (
               <>
@@ -253,16 +255,18 @@ export default async function DashboardPage() {
           <section className="pn-card">
             <div className="pn-card-head">
               <h2>Mock tests</h2>
-              {lock.syllabusDone ? <span className="pn-pill pn-pill-green">Open</span> : <span className="pn-pill"><Lock size={12} /> Locked</span>}
+              {lock.syllabusDone || lock.open ? <span className="pn-pill pn-pill-green">Open</span> : <span className="pn-pill"><Lock size={12} /> Locked</span>}
             </div>
             <div className="pn-paper-chips">
               <span><b>{paper.length}</b> sections</span>
               <span><b>{totalQs}</b> questions</span>
               <span><b>{totalMin}</b> min</span>
-              {exam === "mains" && <span><b>+30</b> min writing</span>}
+              {EXAMS[exam].paper2 && <span><b>+{EXAMS[exam].paper2!.minutes}</b> min writing</span>}
             </div>
-            {lock.syllabusDone ? (
-              <p className="pn-muted pn-small">You&apos;ve finished the syllabus. Take a full mock like the real exam.</p>
+            {lock.syllabusDone || lock.open ? (
+              <p className="pn-muted pn-small">
+                {lock.syllabusDone ? "You've finished the syllabus. Take a full mock like the real exam." : "The exam is close, so the mock tests are open now. One paper a day, then read the solutions of what you missed."}
+              </p>
             ) : (
               <>
                 <div className="pn-unlock">

@@ -1,7 +1,7 @@
 // Validates previous-year question files. Usage: node scripts/validate-pyq.mjs [src/content/pyq/x.json ...]
 // With no arguments, checks every file in src/content/pyq.
 import { readFileSync, readdirSync, existsSync } from "node:fs";
-const { DiagramSchema, diagramTypesFor, FIGURE_TOPICS } = await import("../src/lib/diagram.ts");
+const { DiagramSchema, diagramTypesFor, figureTypesFor } = await import("../src/lib/diagram.ts");
 
 const root = new URL("../src/content/", import.meta.url);
 const pyqDir = new URL("pyq/", root);
@@ -78,7 +78,7 @@ for (const file of files) {
         else if (!DiagramSchema.safeParse(q.diagram).success) fail(w, "invalid diagram");
       }
       if (q.figure !== undefined) {
-        const allowed = FIGURE_TOPICS[slug] ?? [];
+        const allowed = figureTypesFor(slug);
         if (!allowed.includes(q.figure?.type)) fail(w, allowed.length ? `figure must be ${allowed.join("/")}` : "no figures in this topic");
         else {
           const r = DiagramSchema.safeParse(q.figure);

@@ -1,14 +1,15 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { ArrowRight, Lock, PenLine, Sparkles } from "lucide-react";
+import { ArrowRight, Layers, Lock, PenLine, Sparkles, Timer } from "lucide-react";
 import { db, ensureSchema } from "@/lib/db";
 import { sessionUser } from "@/lib/local-auth";
 import { aiEnabled } from "@/lib/ai";
-import { AI_MOCK_KEEP_DAYS, listMocks, mockUnlock } from "@/lib/mock";
-import { DESCRIPTIVE, EXAMS, MIN_AGGREGATE } from "@/lib/mock-plan";
+import { AI_MOCK_KEEP_DAYS, listBankPapers, listMocks, mockUnlock } from "@/lib/mock";
+import { EXAMS, MIN_AGGREGATE, NEGATIVE_FRACTION } from "@/lib/mock-plan";
 import { currentExam, examTitle } from "@/lib/exam";
 import { AppShell } from "@/components/app-shell";
 import { MockStart } from "@/components/mock-start";
+import { StartButton } from "@/components/start-button";
 export const instant = false;
 
 export default async function MocksPage() {
@@ -17,22 +18,25 @@ export default async function MocksPage() {
   if (!user) redirect("/login");
   const exam = await currentExam();
   const MOCK_SECTIONS = EXAMS[exam].sections;
-  const [lock, { mocks, aiMocks }, { rows: papers }] = await Promise.all([
+  const [lock, { mocks, aiMocks }, { rows: papers }, bankPapers] = await Promise.all([
     mockUnlock(user.id, user.role, exam),
     listMocks(user.id, exam),
-    exam === "mains"
+    EXAMS[exam].paper2
       ? db.query(
           `select t.mock_no,array_agg(t.id order by t.position) ids,sum(t.minutes)::int minutes,
              (select max(w.created_at) from prepnest.writing_attempts w where w.user_id=$1 and w.task_id=any(array_agg(t.id))) last_at
-           from prepnest.writing_tasks t where t.mock_no is not null group by t.mock_no order by t.mock_no`,
-          [user.id],
+           from prepnest.writing_tasks t where t.mock_no is not null and t.exam=$2 group by t.mock_no order by t.mock_no`,
+          [user.id, exam],
         )
       : Promise.resolve({ rows: [] as { mock_no: number; ids: string[]; minutes: number; last_at: string | null }[] }),
+    listBankPapers(user.id, exam),
   ]);
   const totalMarks = MOCK_SECTIONS.reduce((n, s) => n + s.marks, 0);
   const totalQs = MOCK_SECTIONS.reduce((n, s) => n + s.questions, 0);
   const combined = EXAMS[exam].combinedMinutes;
-  const examWord = exam === "ladakh" ? "Paper-I" : EXAMS[exam].name.toLowerCase();
+  const examWord = EXAMS[exam].word;
+  const paper2 = EXAMS[exam].paper2;
+  const negative = EXAMS[exam].negative ?? NEGATIVE_FRACTION;
   const totalMin = combined ?? MOCK_SECTIONS.reduce((n, s) => n + s.minutes, 0);
 
   return (
@@ -43,7 +47,7 @@ export default async function MocksPage() {
           <h1>Mock tests</h1>
           <p className="pn-sub">
             A full {examWord} paper exactly like the real exam: {totalQs} questions, {totalMarks} marks, {totalMin} minutes
-            {exam === "mains" ? `, plus a ${DESCRIPTIVE.minutes}-minute descriptive paper` : ""}.
+            {paper2 ? `, plus a ${paper2.minutes}-minute descriptive paper` : ""}.
           </p>
         </div>
       </header>
@@ -66,11 +70,11 @@ export default async function MocksPage() {
           </div>
         </section>
       ) : (
-        !lock.syllabusDone && <p className="pn-note">Admin preview: learners see these once they complete all {lock.total} topics.</p>
+        !lock.syllabusDone && !lock.open && <p className="pn-note">Admin preview: learners see these once they complete all {lock.total} topics.</p>
       )}
 
       <section className="pn-card">
-        <h2>Exam pattern ({exam === "ladakh" ? "LSSSSB/2026/01, as reported" : "official notification"})</h2>
+        <h2>Exam pattern ({EXAMS[exam].source})</h2>
         <table className="pn-table">
           <thead>
             <tr>
@@ -90,17 +94,17 @@ export default async function MocksPage() {
               </tr>
             ))}
             <tr className="pn-table-total">
-              <td>{exam === "mains" ? "Objective total" : "Total"}</td>
+              <td>{paper2 ? "Objective total" : "Total"}</td>
               <td>{totalQs}</td>
               <td>{totalMarks}</td>
               <td>{totalMin} min</td>
             </tr>
-            {exam === "mains" && (
+            {paper2 && (
               <tr>
-                <td>Descriptive (Essay &amp; Comprehension)</td>
-                <td>{DESCRIPTIVE.questions}</td>
-                <td>{DESCRIPTIVE.marks}</td>
-                <td>{DESCRIPTIVE.minutes} min</td>
+                <td>Descriptive ({paper2.label})</td>
+                <td>{paper2.questions}</td>
+                <td>{paper2.marks}</td>
+                <td>{paper2.minutes} min</td>
               </tr>
             )}
           </tbody>
@@ -111,9 +115,13 @@ export default async function MocksPage() {
           ) : (
             <li>Each section has its own timer. When it ends you move to the next section and can&apos;t go back.</li>
           )}
-          <li>A wrong answer loses ¼ of that question&apos;s marks. A blank answer loses nothing.</li>
+          <li>A wrong answer loses {negative === 1 / 3 ? "⅓" : "¼"} of that question&apos;s marks. A blank answer loses nothing.</li>
           {exam === "ladakh" ? (
             <li>Qualifying marks: 35% for UR, 30% for EWS and 25% for other categories. For non-technical posts, merit is based on Paper-I marks.</li>
+          ) : exam === "rbi" ? (
+            <li>
+              Paper I has a cut-off in every section and overall. Paper I and Paper II marks both count for the merit list; then come group activities and an interview (40 marks). Phase I is on 18 January 2027.
+            </li>
           ) : exam === "prelims" ? (
             <li>
               You must clear every section, and score at least {MIN_AGGREGATE.general}% overall ({MIN_AGGREGATE.reserved}% for reserved categories).
@@ -152,7 +160,54 @@ export default async function MocksPage() {
         <p className="pn-muted">The mock papers are being prepared.</p>
       )}
 
-      {exam === "mains" && papers.length > 0 && (
+      <section className="pn-card pn-bank-mocks">
+        <div className="pn-card-head">
+          <h2>
+            <Layers size={18} /> More practice papers
+          </h2>
+        </div>
+        <p className="pn-muted">
+          A new paper put together from the question bank in the exact exam pattern, with questions you haven&apos;t seen first. Take as many as you like.
+        </p>
+        <div className="pn-row-tight pn-wrap">
+          {lock.unlocked ? (
+            <StartButton endpoint="/api/mock/start" body={{ bank: true, exam }} busyLabel="Building your paper…">
+              New full {examWord} paper <ArrowRight size={15} />
+            </StartButton>
+          ) : (
+            <span className="pn-muted pn-small">Opens with the mock tests</span>
+          )}
+        </div>
+        {!combined && lock.unlocked && (
+          <>
+            <h3 className="pn-bank-sub">
+              <Timer size={16} /> Section tests
+            </h3>
+            <p className="pn-muted pn-small">One section on its own timer, as in the real paper. Good for building speed in your weakest section.</p>
+            <div className="pn-row-tight pn-wrap">
+              {MOCK_SECTIONS.map((s) => (
+                <StartButton key={s.key} endpoint="/api/mock/start" body={{ bank: true, exam, section: s.key }} className="pn-btn pn-btn-soft" busyLabel="Building…">
+                  {s.name} · {s.questions} Qs · {s.minutes} min
+                </StartButton>
+              ))}
+            </div>
+          </>
+        )}
+        {bankPapers.length > 0 && (
+          <ul className="pn-attempts">
+            {bankPapers.map((a) => (
+              <li key={a.id}>
+                <Link href={a.status === "in_progress" ? `/quiz/${a.id}` : `/history/${a.id}`}>
+                  <span>{a.title}</span>
+                  <b>{a.status === "in_progress" ? "Resume" : `${Number(a.score ?? 0).toFixed(2)} / ${a.max ?? totalMarks}`}</b>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+
+      {paper2 && papers.length > 0 && (
         <>
           <h2 className="pn-section-title">Descriptive papers</h2>
           <div className="pn-mock-grid">
@@ -162,14 +217,14 @@ export default async function MocksPage() {
                   <PenLine size={16} /> Descriptive paper {p.mock_no}
                 </h3>
                 <p className="pn-muted pn-small">
-                  Essay + comprehension · {p.minutes} minutes · {DESCRIPTIVE.marks} marks{p.last_at ? " · written before" : ""}
+                  {paper2.label} · {p.minutes} minutes · {paper2.marks} marks{p.last_at ? " · written before" : ""}
                 </p>
                 {lock.unlocked ? (
                   <Link href={`/write?tasks=${p.ids.join(",")}&minutes=${p.minutes}`} className="pn-btn pn-btn-primary">
                     {p.last_at ? "Write again" : "Start writing"} <ArrowRight size={15} />
                   </Link>
                 ) : (
-                  <span className="pn-muted pn-small">Opens with the mains mocks</span>
+                  <span className="pn-muted pn-small">Opens with the mock tests</span>
                 )}
               </article>
             ))}

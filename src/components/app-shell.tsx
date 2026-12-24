@@ -5,6 +5,7 @@ import { BookOpen, Clock3, FileCheck2, LayoutDashboard, ShieldCheck, Target, Tro
 import type { LocalUser } from "@/lib/local-auth";
 import { SignOutButton } from "@/components/sign-out-button";
 import { ExamSwitch } from "@/components/exam-switch";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { currentExam, examMenu, examTitle } from "@/lib/exam";
 
 const NAV = [
@@ -53,6 +54,7 @@ export async function AppShell({ user, active, children }: { user: LocalUser; ac
       </aside>
       <main className="pn-main">
         <div className="pn-topbar">
+          <ThemeToggle />
           <ExamSwitch exam={exam} families={examMenu()} />
         </div>
         {children}

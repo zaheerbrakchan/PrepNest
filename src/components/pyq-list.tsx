@@ -133,7 +133,7 @@ export function PyqList({ chapterId, chapterTitle, questions, tasks, onAllAnswer
                 <span className="pn-tag pyq">{t.exam_label}</span>
                 <b>{t.prompt.length > 160 ? `${t.prompt.slice(0, 160)}…` : t.prompt}</b>
                 <small>
-                  {t.kind === "comprehension" ? "Comprehension" : t.kind === "letter" ? "Letter" : "Essay"} · {t.word_limit} words · {t.minutes} min · {t.marks} marks
+                  {t.kind === "comprehension" ? "Comprehension" : t.kind === "letter" ? "Letter" : t.kind === "precis" ? "Précis" : "Essay"} · {t.word_limit} words · {t.minutes} min · {t.marks} marks
                   {t.tries ? ` · written ${t.tries}×${t.best !== null ? `, best ${t.best}/${t.marks}` : ""}` : ""}
                 </small>
               </span>

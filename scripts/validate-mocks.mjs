@@ -1,9 +1,9 @@
-// Validates the default mock papers. Usage: node scripts/validate-mocks.mjs [prelims|mains|ladakh]
+// Validates the default mock papers. Usage: node scripts/validate-mocks.mjs [prelims|mains|ladakh|rbi]
 // Checks every paper against the official structure and the blueprint in src/lib/mock-plan.ts.
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 const { EXAMS, ENGLISH_MISC, ARITHMETIC } = await import("../src/lib/mock-plan.ts");
-const { DiagramSchema, diagramTypesFor, FIGURE_TOPICS } = await import("../src/lib/diagram.ts");
-const exam = EXAMS[["mains", "ladakh"].includes(process.argv[2]) ? process.argv[2] : "prelims"];
+const { DiagramSchema, diagramTypesFor, figureTypesFor } = await import("../src/lib/diagram.ts");
+const exam = EXAMS[["mains", "ladakh", "rbi"].includes(process.argv[2]) ? process.argv[2] : "prelims"];
 const N = exam.options;
 const LET = ["A", "B", "C", "D", "E"].slice(0, N);
 const MOCK_SECTIONS = exam.sections;
@@ -92,7 +92,7 @@ for (const def of MOCK_SECTIONS) {
       if (!Array.isArray(q.steps) || !q.steps.length) fail(qw, "steps missing");
       if (!["easy", "medium", "hard"].includes(q.difficulty)) fail(qw, "difficulty must be easy/medium/hard");
       if (q.figure !== undefined) {
-        const allowedF = FIGURE_TOPICS[q.topic] ?? [];
+        const allowedF = figureTypesFor(q.topic);
         if (!allowedF.includes(q.figure?.type)) fail(qw, `figure not allowed in ${q.topic}`);
         else if (!DiagramSchema.safeParse(q.figure).success) fail(qw, "invalid figure");
       }

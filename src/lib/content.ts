@@ -140,7 +140,7 @@ export async function seedContent(db: Pool) {
             [chapterId, JSON.stringify(questions)],
           );
         }
-        if (t.tasks?.length) await upsertTasks(client, t.tasks.map((k, i) => ({ ...k, chapter_id: chapterId, mock_no: null, position: i + 1 })));
+        if (t.tasks?.length) await upsertTasks(client, t.tasks.map((k, i) => ({ ...k, chapter_id: chapterId, mock_no: null, position: i + 1 })), s.track ?? "prelims");
       }
     }
     await client.query(
@@ -159,15 +159,16 @@ export async function seedContent(db: Pool) {
 
 type MockFile = { section: string; mocks: { mock: number; questions?: Record<string, unknown>[]; tasks?: WritingTask[] }[] };
 
-async function upsertTasks(client: PoolClient, tasks: (WritingTask & { chapter_id: string | null; mock_no: number | null; position: number })[]) {
+/** Writing tasks; `exam` keeps each exam's descriptive mock papers apart (J&K Mains, RBI Paper II). */
+async function upsertTasks(client: PoolClient, tasks: (WritingTask & { chapter_id: string | null; mock_no: number | null; position: number })[], exam = "mains") {
   await client.query(
-    `insert into prepnest.writing_tasks(seed_key,chapter_id,mock_no,position,kind,prompt,passage,word_limit,minutes,marks,model_answer,points,exam_label)
-     select x.id,x.chapter_id,x.mock_no,x.position,x.kind,x.prompt,x.passage,x.word_limit,x.minutes,x.marks,x.model_answer,x.points,x.exam_label
+    `insert into prepnest.writing_tasks(seed_key,chapter_id,mock_no,position,kind,prompt,passage,word_limit,minutes,marks,model_answer,points,exam_label,exam)
+     select x.id,x.chapter_id,x.mock_no,x.position,x.kind,x.prompt,x.passage,x.word_limit,x.minutes,x.marks,x.model_answer,x.points,x.exam_label,$2
      from jsonb_to_recordset($1::jsonb) as x(id text,chapter_id uuid,mock_no int,position int,kind text,prompt text,passage text,word_limit int,minutes int,marks int,model_answer text,points jsonb,exam_label text)
      on conflict(seed_key) do update set chapter_id=excluded.chapter_id,mock_no=excluded.mock_no,position=excluded.position,kind=excluded.kind,prompt=excluded.prompt,
        passage=excluded.passage,word_limit=excluded.word_limit,minutes=excluded.minutes,marks=excluded.marks,model_answer=excluded.model_answer,points=excluded.points,
-       exam_label=excluded.exam_label`,
-    [JSON.stringify(tasks)],
+       exam_label=excluded.exam_label,exam=excluded.exam`,
+    [JSON.stringify(tasks), exam],
   );
 }
 
@@ -189,6 +190,7 @@ const MOCK_SETS = [
   { exam: "prelims", dir: "mocks", sections: ["english", "quant", "reasoning"], prefix: "jkb-po-prelims", title: "Mock Test" },
   { exam: "mains", dir: "mains-mocks", sections: ["reasoning-mains", "awareness", "english-mains", "data-analysis"], prefix: "jkb-po-mains", title: "Mains Mock" },
   { exam: "ladakh", dir: "ladakh-mocks", sections: ["reasoning", "awareness", "quant", "english"], prefix: "lsssb-paper1", title: "Paper-I Mock" },
+  { exam: "rbi", dir: "rga-mocks", sections: ["reasoning", "quant", "english", "awareness"], prefix: "rbi-grade-a-phase1", title: "Phase I Mock" },
 ];
 
 /**
@@ -236,7 +238,7 @@ export async function seedMocks(db: Pool) {
         count++;
       }
       for (const m of descriptive?.mocks ?? []) {
-        if (m.tasks?.length) await upsertTasks(client, m.tasks.map((k, i) => ({ ...k, chapter_id: null, mock_no: m.mock, position: i + 1 })));
+        if (m.tasks?.length) await upsertTasks(client, m.tasks.map((k, i) => ({ ...k, chapter_id: null, mock_no: m.mock, position: i + 1 })), set.exam);
       }
     }
     await client.query(
@@ -325,6 +327,72 @@ export async function seedPyq(db: Pool) {
     );
     await client.query("commit");
     console.log(`[prepnest] Previous-year questions loaded: ${questions.length} questions, ${tasks.length} writing tasks.`);
+  } catch (e) {
+    await client.query("rollback").catch(() => {});
+    throw e;
+  } finally {
+    client.release();
+  }
+}
+
+type ExtraFile = { questions?: Record<string, ContentQuestion[]> };
+
+/**
+ * Extra practice questions (src/content/extra/*.json), attached to topics by slug. Stored with source_type 'extra':
+ * they join the topic's practice sets and the bank-built mocks, so learners meet fresh questions for longer.
+ * Re-loaded only when the files change.
+ */
+export async function seedExtra(db: Pool) {
+  const dir = path.join(process.cwd(), "src", "content", "extra");
+  if (!existsSync(dir)) return;
+  const names = readdirSync(dir).filter((n) => n.endsWith(".json")).sort();
+  const hash = createHash("sha256");
+  const files = names.map((n) => {
+    const raw = readFileSync(path.join(dir, n), "utf8");
+    hash.update(n).update(raw);
+    return JSON.parse(raw) as ExtraFile;
+  });
+  const digest = hash.digest("hex");
+  const client = await db.connect();
+  try {
+    await client.query("begin");
+    await client.query("select pg_advisory_xact_lock(hashtext('prepnest-extra-seed'))");
+    const { rows: meta } = await client.query("select value from prepnest.app_meta where key='extra_hash'");
+    if (meta[0]?.value === digest) {
+      await client.query("commit");
+      return;
+    }
+    const { rows: chapters } = await client.query("select id,slug from prepnest.chapters");
+    const chapterOf = new Map(chapters.map((c) => [c.slug as string, c.id as string]));
+    const questions: Record<string, unknown>[] = [];
+    for (const f of files)
+      for (const [slug, list] of Object.entries(f.questions ?? {})) {
+        const chapterId = chapterOf.get(slug);
+        if (!chapterId) continue;
+        for (const q of list)
+          questions.push({
+            chapter_id: chapterId, prompt: q.prompt, passage: q.passage ?? null, options: q.options.map((text, i) => ({ id: LETTERS[i], text })), correct_answer: q.answer,
+            explanation: q.explanation, solution_steps: q.steps, shortcut: q.shortcut ?? null, difficulty: q.difficulty, seed_key: `extra/${q.id}`, diagram: q.diagram ?? null, figure: q.figure ?? null,
+          });
+      }
+    if (questions.length)
+      await client.query(
+        `insert into prepnest.questions(chapter_id,prompt,passage,options,correct_answer,explanation,solution_steps,shortcut,difficulty,source_type,seed_key,diagram,figure)
+         select x.chapter_id,x.prompt,x.passage,x.options,x.correct_answer,x.explanation,x.solution_steps,x.shortcut,x.difficulty,'extra',x.seed_key,x.diagram,x.figure
+         from jsonb_to_recordset($1::jsonb) as x(chapter_id uuid,prompt text,passage text,options jsonb,correct_answer text,explanation text,solution_steps jsonb,shortcut text,difficulty text,seed_key text,diagram jsonb,figure jsonb)
+         on conflict(seed_key) do update set chapter_id=excluded.chapter_id,prompt=excluded.prompt,passage=excluded.passage,options=excluded.options,correct_answer=excluded.correct_answer,
+           explanation=excluded.explanation,solution_steps=excluded.solution_steps,shortcut=excluded.shortcut,difficulty=excluded.difficulty,source_type='extra',diagram=excluded.diagram,
+           figure=excluded.figure,published=true`,
+        [JSON.stringify(questions)],
+      );
+    // Questions removed from the files are unpublished (past attempts keep their own copy).
+    await client.query("update prepnest.questions set published=false where source_type='extra' and not (seed_key=any($1::text[]))", [questions.map((q) => q.seed_key)]);
+    await client.query(
+      "insert into prepnest.app_meta(key,value) values('extra_hash',$1) on conflict(key) do update set value=excluded.value,updated_at=now()",
+      [digest],
+    );
+    await client.query("commit");
+    console.log(`[prepnest] Extra practice questions loaded: ${questions.length}.`);
   } catch (e) {
     await client.query("rollback").catch(() => {});
     throw e;

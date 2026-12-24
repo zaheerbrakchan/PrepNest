@@ -1,0 +1,1836 @@
+{
+  "subject": {
+    "slug": "rga-awareness",
+    "name": "General Awareness",
+    "description": "RBI, monetary policy, banking, economy, Budget, schemes and 2026 current affairs: the 50-question, 30-minute test.",
+    "icon": "landmark",
+    "color": "sky",
+    "position": 34,
+    "track": "rbi"
+  },
+  "topics": [
+    {
+      "slug": "rga-rbi-organisation",
+      "title": "RBI: History, Structure & Functions",
+      "tagline": "How the RBI was born, who runs it in December 2026, its Central Board, subsidiaries, functions and famous committees.",
+      "position": 11,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "The Reserve Bank of India (RBI) is India's central bank. The idea came from the Hilton Young Commission (Royal Commission on Indian Currency and Finance, 1926). The RBI Act was passed in 1934, and the RBI started work on 1 April 1935. Its central office was first in Calcutta (Kolkata) and moved permanently to Mumbai in 1937.",
+          "The RBI began as a private shareholders' bank with a paid-up capital of ₹5 crore. It was nationalised on 1 January 1949, so today it is fully owned by the Government of India.",
+          "The RBI is governed by a Central Board of Directors. The Governor and up to four Deputy Governors are appointed by the Central Government under Section 8 of the RBI Act. Sanjay Malhotra became the 26th Governor on 11 December 2024. As of December 2026 the Deputy Governors are Swaminathan J, Poonam Gupta, S.C. Murmu and Rohit Jain (who took over from T. Rabi Sankar in May 2026).",
+          "The RBI wears many hats: it runs monetary policy, is the sole issuer of bank notes, is banker to the governments and to banks, regulates and supervises banks and NBFCs, manages foreign exchange, and regulates payment systems. It also has a developmental job — spreading financial inclusion and literacy.",
+          "Some of this work is done through wholly owned subsidiaries: DICGC (deposit insurance), Bharatiya Reserve Bank Note Mudran (note printing), ReBIT (IT and cyber security), Reserve Bank Innovation Hub (fintech) and IFTAS (financial technology infrastructure)."
+        ],
+        "real_life": "Think of the RBI as the head of a large joint family's money matters. It prints the family's cash (currency), keeps the accounts of the elders (government), lends to family members in trouble (lender of last resort), sets the house rules every member must follow (regulation), and decides whether money should be easy or tight this season (monetary policy).",
+        "key_concepts": [
+          {
+            "title": "History timeline",
+            "body": "Hilton Young Commission 1926 → RBI Act 1934 → RBI starts 1 April 1935 (central office Kolkata) → central office moves to Mumbai 1937 → nationalised 1 January 1949 under the RBI (Transfer to Public Ownership) Act, 1948. First Governor: Sir Osborne Smith. First Indian Governor: C.D. Deshmukh. The RBI emblem shows a tiger and a palm tree.",
+            "example": "Q: \"In which year did RBI's central office move to Mumbai?\" → 1937."
+          },
+          {
+            "title": "Central Board of Directors",
+            "body": "Under Section 8 of the RBI Act the Central Board has: (a) the Governor and up to four Deputy Governors; (b) four directors nominated by the Centre, one from each of the four Local Boards (Mumbai, Kolkata, Chennai, New Delhi); (c) ten directors nominated by the Centre; (d) two Government officials. The Board must meet at least six times a year and at least once every quarter. The Governor and Deputy Governors hold office for up to five years and can be re-appointed.",
+            "example": "Maximum strength: 1 + 4 + 4 + 10 + 2 = 21 directors."
+          },
+          {
+            "title": "Top management in December 2026",
+            "body": "Governor: Sanjay Malhotra (26th Governor, from 11 December 2024, three-year term). Deputy Governors: Swaminathan J (first appointed June 2023; re-appointed for two years from 26 June 2026), Poonam Gupta (in charge of monetary policy and a member of the MPC), S.C. Murmu (promoted in October 2025) and Rohit Jain (three-year term from 3 May 2026, succeeding T. Rabi Sankar).",
+            "example": "The Deputy Governor in charge of monetary policy sits on the MPC — that is Poonam Gupta."
+          },
+          {
+            "title": "Functions",
+            "body": "Monetary authority (repo rate through the MPC). Issuer of currency (Section 22: sole right to issue bank notes). Banker to the Central and State Governments and manager of public debt. Banker to banks and lender of last resort. Regulator and supervisor of banks, NBFCs and urban co-operative banks. Manager of foreign exchange under FEMA, 1999 and custodian of forex reserves. Regulator of payment systems under the Payment and Settlement Systems Act, 2007.",
+            "example": "A bank facing a sudden run on deposits turns to the RBI as lender of last resort."
+          },
+          {
+            "title": "Subsidiaries and partner bodies",
+            "body": "Wholly owned subsidiaries: Deposit Insurance and Credit Guarantee Corporation (DICGC); Bharatiya Reserve Bank Note Mudran Pvt Ltd (BRBNMPL, presses at Mysuru and Salboni); Reserve Bank Information Technology Pvt Ltd (ReBIT); Reserve Bank Innovation Hub (RBIH, Bengaluru); Indian Financial Technology & Allied Services (IFTAS). The National Centre for Financial Education (NCFE) is promoted jointly by RBI, SEBI, IRDAI and PFRDA. The Government (not RBI) owns the Security Printing and Minting Corporation (SPMCIL), whose note presses are at Nashik and Dewas.",
+            "example": "Note printing at Mysuru → BRBNMPL (RBI); at Nashik → SPMCIL (Government)."
+          },
+          {
+            "title": "Currency and the RBI balance sheet",
+            "body": "The RBI issues all bank notes; the ₹1 note and all coins are issued by the Government of India (the ₹1 note carries the Finance Secretary's signature), and the RBI only distributes coins. Since 1957 the RBI follows the Minimum Reserve System: it must hold assets of at least ₹200 crore, of which at least ₹115 crore in gold. Its accounting year runs April–March (since 2020-21). For 2025-26 the Central Board approved, on 22 May 2026, a record surplus transfer of ₹2,86,588 crore (about ₹2.87 lakh crore) to the Government, up from ₹2.69 lakh crore for 2024-25.",
+            "example": "₹2,000 note → signed by the RBI Governor; ₹1 note → signed by the Finance Secretary."
+          },
+          {
+            "title": "Committees to remember",
+            "body": "Urjit Patel Committee (2014): flexible inflation targeting with CPI. Bimal Jalan Committee (2019): RBI's Economic Capital Framework (how much surplus to transfer). Nachiket Mor Committee (2013): payments banks and financial services for low-income households. Narasimham Committees (1991, 1998): banking sector reforms. Tarapore Committees (1997, 2006): capital account convertibility. Y.H. Malegam Committee (2011): microfinance institutions. Nandan Nilekani Committee (2019): deepening digital payments.",
+            "example": "\"Which committee led to the MPC and the 4% target?\" → Urjit Patel."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Year chain 26-34-35-37-49",
+            "trick": "Commission 1926 → Act 1934 → Start 1935 → Mumbai 1937 → Nationalised 1949.",
+            "example": "Nationalisation came 14 years after the start (1935 → 1949)."
+          },
+          {
+            "title": "Board = 1 + 4 + 4 + 10 + 2",
+            "trick": "Governor 1, Deputy Governors up to 4, Local Board directors 4, Government nominees 10, Government officials 2 — total 21.",
+            "example": "How many Local Boards? 4 (Mumbai, Kolkata, Chennai, New Delhi)."
+          },
+          {
+            "title": "Subsidiaries: \"D-B-R-R-I\"",
+            "trick": "DICGC, BRBNMPL, ReBIT, RBIH, IFTAS — all wholly owned by RBI.",
+            "example": "Is SPMCIL an RBI subsidiary? No — it belongs to the Government."
+          },
+          {
+            "title": "Who signs the note",
+            "trick": "₹1 note = Finance Secretary (Government). Every other note = RBI Governor. Coins = Government.",
+            "example": "A ₹10 note carries the Governor's signature."
+          },
+          {
+            "title": "Committee pairs",
+            "trick": "Patel → Policy (inflation target); Jalan → Jar of reserves (surplus); Mor → More banks (payments banks); Tarapore → Transfer of capital (convertibility); Malegam → Microfinance.",
+            "example": "Economic Capital Framework → Bimal Jalan."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "History and year facts",
+            "how_to_spot": "Asks a year, a commission or the first Governor.",
+            "approach": "Use the chain 1926-1934-1935-1937-1949; Osborne Smith first Governor; C.D. Deshmukh first Indian Governor."
+          },
+          {
+            "name": "Current office-holders",
+            "how_to_spot": "Asks who is Governor or Deputy Governor \"as of\" a date.",
+            "approach": "Governor Sanjay Malhotra; DGs Swaminathan J, Poonam Gupta, S.C. Murmu, Rohit Jain. T. Rabi Sankar and M. Rajeshwar Rao are former DGs."
+          },
+          {
+            "name": "Structure and subsidiaries",
+            "how_to_spot": "Asks about the Central Board, Local Boards or an RBI subsidiary.",
+            "approach": "Recall 1 + 4 + 4 + 10 + 2 and the D-B-R-R-I list; check whether the body is RBI-owned or Government-owned."
+          },
+          {
+            "name": "Committee matching",
+            "how_to_spot": "Pairs of committees and subjects; \"which pair is incorrectly matched\".",
+            "approach": "Use the committee pairs; one pair usually swaps a well-known name with the wrong subject."
+          }
+        ],
+        "common_mistakes": [
+          "Saying RBI was nationalised in 1969 — 1969 was the nationalisation of 14 commercial banks; RBI was nationalised on 1 January 1949.",
+          "Calling T. Rabi Sankar a current Deputy Governor — Rohit Jain replaced him in May 2026.",
+          "Thinking the RBI issues coins — coins and the ₹1 note are issued by the Government; RBI only distributes coins.",
+          "Treating SPMCIL (Nashik, Dewas) as an RBI subsidiary — it is Government-owned; BRBNMPL (Mysuru, Salboni) is the RBI's.",
+          "Mixing the Bimal Jalan Committee (surplus transfer) with the Urjit Patel Committee (inflation targeting)."
+        ],
+        "speed_tips": [
+          "For year questions, write 26-34-35-37-49 on rough paper first.",
+          "For \"as of December 2026\" questions, cross out names of former office-holders (Shaktikanta Das, T. Rabi Sankar, M. Rajeshwar Rao, Michael Patra).",
+          "In matching questions, check the odd committee first — one wrong pair is enough to decide."
+        ],
+        "remember": [
+          "Hilton Young Commission 1926; RBI Act 1934; RBI started 1 April 1935; Mumbai from 1937; nationalised 1 January 1949.",
+          "First Governor Sir Osborne Smith; first Indian Governor C.D. Deshmukh; Sanjay Malhotra is the 26th Governor (from 11 December 2024).",
+          "Deputy Governors (December 2026): Swaminathan J, Poonam Gupta, S.C. Murmu, Rohit Jain.",
+          "Governor and DGs appointed by the Centre under Section 8; up to 5-year terms; Board meets at least 6 times a year.",
+          "Central Board: 1 + 4 + 4 + 10 + 2 = 21; four Local Boards.",
+          "Subsidiaries: DICGC, BRBNMPL, ReBIT, RBIH (Bengaluru), IFTAS.",
+          "Section 22: sole right to issue notes; Minimum Reserve System ₹200 crore (₹115 crore gold).",
+          "Surplus transfer for 2025-26: ₹2,86,588 crore, approved 22 May 2026 (record).",
+          "Committees: Urjit Patel 2014 (inflation targeting), Bimal Jalan 2019 (capital framework), Nachiket Mor 2013 (payments banks)."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Arrange in order: RBI nationalised, Hilton Young Commission, RBI starts work, RBI Act passed.",
+          "answer": "Hilton Young Commission (1926) → RBI Act (1934) → RBI starts (1935) → RBI nationalised (1949).",
+          "options": [
+            "RBI Act → Hilton Young Commission → RBI starts work → RBI nationalised",
+            "Hilton Young Commission → RBI starts work → RBI Act → RBI nationalised",
+            "Hilton Young Commission → RBI Act → RBI starts work → RBI nationalised",
+            "RBI starts work → RBI Act → Hilton Young Commission → RBI nationalised",
+            "Hilton Young Commission → RBI Act → RBI nationalised → RBI starts work"
+          ],
+          "correct": "C",
+          "steps": [
+            "Hilton Young Commission recommended a central bank in 1926.",
+            "The RBI Act was passed in 1934.",
+            "RBI started on 1 April 1935.",
+            "It was nationalised on 1 January 1949."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A small bank suddenly faces huge withdrawals and has run out of cash, though its loans are sound. Which RBI role helps it?",
+          "answer": "Lender of last resort — the RBI can give it emergency liquidity.",
+          "options": [
+            "Lender of last resort",
+            "Issuer of currency",
+            "Manager of public debt",
+            "Custodian of foreign exchange reserves",
+            "Regulator of payment systems"
+          ],
+          "correct": "A",
+          "steps": [
+            "The problem is a shortage of cash, not bad loans.",
+            "A central bank lends to a solvent bank in an emergency.",
+            "That role is called lender of last resort."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "What is the maximum number of directors on the RBI's Central Board, and how is it made up?",
+          "answer": "21: the Governor, up to 4 Deputy Governors, 4 Local Board directors, 10 Government nominees and 2 Government officials.",
+          "options": [
+            "15 — Governor, 4 DGs and 10 Government nominees",
+            "21 — Governor, 4 DGs, 10 Local Board directors, 4 Government nominees and 2 officials",
+            "18 — Governor, 4 DGs, 4 Local Board directors and 9 Government nominees",
+            "21 — Governor, up to 4 DGs, 4 from Local Boards, 10 Government nominees, 2 Government officials",
+            "25 — Governor, 4 DGs, 4 Local Board directors, 14 Government nominees and 2 officials"
+          ],
+          "correct": "D",
+          "steps": [
+            "Official directors: Governor (1) + Deputy Governors (up to 4) = 5.",
+            "Nominated: 4 (one per Local Board) + 10 others = 14.",
+            "Government officials: 2.",
+            "Total: 5 + 14 + 2 = 21."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Match the job with the RBI subsidiary: (i) insuring bank deposits, (ii) printing bank notes, (iii) IT and cyber-security support to RBI.",
+          "answer": "(i) DICGC, (ii) BRBNMPL, (iii) ReBIT.",
+          "options": [
+            "(i) DICGC, (ii) SPMCIL, (iii) RBIH",
+            "(i) NCFE, (ii) BRBNMPL, (iii) IFTAS",
+            "(i) DICGC, (ii) ReBIT, (iii) BRBNMPL",
+            "(i) NABARD, (ii) BRBNMPL, (iii) ReBIT",
+            "(i) DICGC, (ii) BRBNMPL, (iii) ReBIT"
+          ],
+          "correct": "E",
+          "steps": [
+            "Deposit insurance is DICGC's job.",
+            "Bharatiya Reserve Bank Note Mudran prints notes for RBI; SPMCIL is Government-owned.",
+            "Reserve Bank Information Technology (ReBIT) handles IT and cyber security."
+          ],
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-rbi-organisation-01",
+          "prompt": "The Reserve Bank of India was set up on the recommendation of which body?",
+          "options": [
+            "Narasimham Committee",
+            "Hilton Young Commission",
+            "Simon Commission",
+            "Gorwala Committee",
+            "Chakravarty Committee"
+          ],
+          "answer": "B",
+          "explanation": "The Hilton Young Commission (Royal Commission on Indian Currency and Finance, 1926) recommended a central bank. The RBI Act followed in 1934.",
+          "steps": [
+            "The Hilton Young Commission (Royal Commission on Indian Currency and Finance, 1926) recommended a central bank.",
+            "The RBI Act followed in 1934."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-rbi-organisation-02",
+          "prompt": "On which date was the Reserve Bank of India nationalised?",
+          "options": [
+            "1 April 1935",
+            "19 July 1969",
+            "15 August 1947",
+            "1 January 1949",
+            "1 July 1955"
+          ],
+          "answer": "D",
+          "explanation": "The RBI started as a shareholders' bank on 1 April 1935 and was nationalised on 1 January 1949.",
+          "steps": [
+            "The RBI started as a shareholders' bank on 1 April 1935 and was nationalised on 1 January 1949."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-rbi-organisation-03",
+          "prompt": "Who is the Governor of the Reserve Bank of India as of December 2026?",
+          "options": [
+            "Sanjay Malhotra",
+            "Shaktikanta Das",
+            "T. Rabi Sankar",
+            "Poonam Gupta",
+            "Urjit Patel"
+          ],
+          "answer": "A",
+          "explanation": "Sanjay Malhotra took charge as the 26th RBI Governor on 11 December 2024 for three years, and he chaired the MPC meeting of 2–4 December 2026.",
+          "steps": [
+            "Sanjay Malhotra took charge as the 26th RBI Governor on 11 December 2024 for three years, and he chaired the MPC meeting of 2–4 December 2026."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-rbi-organisation-04",
+          "prompt": "Which RBI subsidiary prints currency notes for the RBI?",
+          "options": [
+            "Reserve Bank Information Technology Pvt Ltd (ReBIT)",
+            "Security Printing and Minting Corporation of India Ltd (SPMCIL)",
+            "Reserve Bank Innovation Hub (RBIH)",
+            "Indian Financial Technology & Allied Services (IFTAS)",
+            "Bharatiya Reserve Bank Note Mudran Pvt Ltd (BRBNMPL)"
+          ],
+          "answer": "E",
+          "explanation": "BRBNMPL, a wholly owned RBI subsidiary with presses at Mysuru and Salboni, prints notes. SPMCIL also prints notes but is owned by the Government, not RBI.",
+          "steps": [
+            "BRBNMPL, a wholly owned RBI subsidiary with presses at Mysuru and Salboni, prints notes.",
+            "SPMCIL also prints notes but is owned by the Government, not RBI."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-rbi-organisation-05",
+          "prompt": "Which section of the RBI Act, 1934 gives the RBI the sole right to issue bank notes in India?",
+          "options": [
+            "Section 22",
+            "Section 7",
+            "Section 42",
+            "Section 24",
+            "Section 45ZB"
+          ],
+          "answer": "A",
+          "explanation": "Section 22 gives RBI the sole right to issue bank notes. Section 42 is about CRR and Section 45ZB about the MPC.",
+          "steps": [
+            "Section 22 gives RBI the sole right to issue bank notes.",
+            "Section 42 is about CRR and Section 45ZB about the MPC."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-rbi-organisation-06",
+          "prompt": "Who among the following is NOT a Deputy Governor of the RBI as of December 2026?",
+          "options": [
+            "Swaminathan J",
+            "Poonam Gupta",
+            "T. Rabi Sankar",
+            "S.C. Murmu",
+            "Rohit Jain"
+          ],
+          "answer": "C",
+          "explanation": "Rohit Jain became Deputy Governor for three years from 3 May 2026, succeeding T. Rabi Sankar. Swaminathan J was re-appointed from 26 June 2026, and Poonam Gupta and S.C. Murmu continue.",
+          "steps": [
+            "Rohit Jain became Deputy Governor for three years from 3 May 2026, succeeding T. Rabi Sankar.",
+            "Swaminathan J was re-appointed from 26 June 2026, and Poonam Gupta and S.C. Murmu continue."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-rbi-organisation-07",
+          "prompt": "Who issues the ₹1 currency note in India?",
+          "options": [
+            "The RBI, with the Governor's signature",
+            "The Government of India, with the Finance Secretary's signature",
+            "The RBI, with a Deputy Governor's signature",
+            "SBI on behalf of the Government",
+            "The Security Printing and Minting Corporation, with its Chairman's signature"
+          ],
+          "answer": "B",
+          "explanation": "The ₹1 note and all coins are issued by the Government of India; the ₹1 note carries the Finance Secretary's signature. All other notes are issued by RBI and signed by the Governor.",
+          "steps": [
+            "The ₹1 note and all coins are issued by the Government of India; the ₹1 note carries the Finance Secretary's signature.",
+            "All other notes are issued by RBI and signed by the Governor."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-rbi-organisation-08",
+          "prompt": "Under the Minimum Reserve System followed since 1957, the RBI must hold assets of at least:",
+          "options": [
+            "₹115 crore, of which at least ₹85 crore in gold",
+            "₹500 crore, all in gold",
+            "₹200 crore, all in foreign securities",
+            "₹200 crore, of which at least ₹115 crore in gold",
+            "₹1,000 crore, of which ₹200 crore in gold"
+          ],
+          "answer": "D",
+          "explanation": "Since 1957 the RBI must keep gold and foreign assets of at least ₹200 crore, of which at least ₹115 crore must be gold.",
+          "steps": [
+            "Since 1957 the RBI must keep gold and foreign assets of at least ₹200 crore, of which at least ₹115 crore must be gold."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-rbi-organisation-09",
+          "prompt": "Where is the Reserve Bank Innovation Hub (RBIH), set up to promote fintech innovation, located?",
+          "options": [
+            "Bengaluru",
+            "Mumbai",
+            "Hyderabad",
+            "Gandhinagar",
+            "Chennai"
+          ],
+          "answer": "A",
+          "explanation": "The Reserve Bank Innovation Hub is a wholly owned RBI subsidiary based in Bengaluru that supports fintech innovation.",
+          "steps": [
+            "The Reserve Bank Innovation Hub is a wholly owned RBI subsidiary based in Bengaluru that supports fintech innovation."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-rbi-organisation-10",
+          "prompt": "Which committee (2014) recommended flexible inflation targeting in India with CPI as the main measure?",
+          "options": [
+            "Bimal Jalan Committee",
+            "Nachiket Mor Committee",
+            "Tarapore Committee",
+            "Y.H. Malegam Committee",
+            "Urjit Patel Committee"
+          ],
+          "answer": "E",
+          "explanation": "The Urjit Patel Committee (2014) proposed CPI-based flexible inflation targeting, which led to the 4% target and the MPC in 2016.",
+          "steps": [
+            "The Urjit Patel Committee (2014) proposed CPI-based flexible inflation targeting, which led to the 4% target and the MPC in 2016."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-rbi-organisation-11",
+          "prompt": "Consider the following statements about the RBI's Central Board:\nI. It includes the Governor and not more than four Deputy Governors.\nII. Four of its directors are nominated by the Centre, one from each of the four Local Boards.\nIII. It must meet at least twelve times a year.\nWhich of the statements is/are correct?",
+          "options": [
+            "Only I",
+            "Only II and III",
+            "Only I and II",
+            "I, II and III",
+            "Only I and III"
+          ],
+          "answer": "C",
+          "explanation": "Section 8 provides for the Governor, up to four Deputy Governors and four directors from the four Local Boards. The Board must meet at least six times a year (and once a quarter), not twelve, so III is false.",
+          "steps": [
+            "Section 8 provides for the Governor, up to four Deputy Governors and four directors from the four Local Boards.",
+            "The Board must meet at least six times a year (and once a quarter), not twelve, so III is false."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-rbi-organisation-12",
+          "prompt": "For the accounting year 2025-26, how much surplus did the RBI's Central Board approve for transfer to the Central Government on 22 May 2026?",
+          "options": [
+            "About ₹2.11 lakh crore",
+            "About ₹2.87 lakh crore (₹2,86,588 crore)",
+            "About ₹2.69 lakh crore",
+            "About ₹3.16 lakh crore",
+            "About ₹1.76 lakh crore"
+          ],
+          "answer": "B",
+          "explanation": "On 22 May 2026 the Central Board approved a record ₹2,86,588 crore for 2025-26. ₹2.69 lakh crore was the transfer for 2024-25, and ₹2.11 lakh crore for 2023-24.",
+          "steps": [
+            "On 22 May 2026 the Central Board approved a record ₹2,86,588 crore for 2025-26.",
+            "₹2.69 lakh crore was the transfer for 2024-25, and ₹2.11 lakh crore for 2023-24."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-rbi-organisation-13",
+          "prompt": "Which of the following pairs is INCORRECTLY matched?",
+          "options": [
+            "Bimal Jalan Committee – Economic Capital Framework of RBI",
+            "Nachiket Mor Committee – Payments banks",
+            "Tarapore Committee – Capital account convertibility",
+            "Narasimham Committee – Banking sector reforms",
+            "Y.H. Malegam Committee – Inflation targeting"
+          ],
+          "answer": "E",
+          "explanation": "The Malegam Committee (2011) studied microfinance institutions. Inflation targeting came from the Urjit Patel Committee; the other pairs are correct.",
+          "steps": [
+            "The Malegam Committee (2011) studied microfinance institutions.",
+            "Inflation targeting came from the Urjit Patel Committee; the other pairs are correct."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-rbi-organisation-14",
+          "prompt": "In which year did the RBI's central office move permanently from Calcutta to Mumbai?",
+          "options": [
+            "1935",
+            "1947",
+            "1949",
+            "1937",
+            "1951"
+          ],
+          "answer": "D",
+          "explanation": "The RBI began in Calcutta in 1935 and its central office was shifted permanently to Mumbai in 1937.",
+          "steps": [
+            "The RBI began in Calcutta in 1935 and its central office was shifted permanently to Mumbai in 1937."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-rbi-organisation-15",
+          "prompt": "Under which section of the RBI Act, 1934 does the Central Government appoint the Governor and Deputy Governors of the RBI?",
+          "options": [
+            "Section 7",
+            "Section 17",
+            "Section 8",
+            "Section 45ZA",
+            "Section 26"
+          ],
+          "answer": "C",
+          "explanation": "Section 8 sets the composition of the Central Board, including the Governor and up to four Deputy Governors appointed by the Centre. Section 7 lets the Centre give directions to RBI, and 45ZA is about the inflation target.",
+          "steps": [
+            "Section 8 sets the composition of the Central Board, including the Governor and up to four Deputy Governors appointed by the Centre.",
+            "Section 7 lets the Centre give directions to RBI, and 45ZA is about the inflation target."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-mpc-2026",
+      "title": "Monetary Policy in 2026",
+      "tagline": "The MPC law, the 4% target renewed for 2026–31, all six 2026 meetings, and the rate-corridor arithmetic.",
+      "position": 12,
+      "estimated_minutes": 35,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "The Monetary Policy Committee (MPC) decides the policy repo rate. It was created when the Finance Act, 2016 amended the RBI Act: Section 45ZA lets the Central Government, in consultation with the RBI, set an inflation target every five years, and Section 45ZB sets up the MPC.",
+          "The target is 4% CPI (Combined) inflation, with a tolerance band of 2% to 6%. It was first set for 2016–21 and kept for 2021–26. By a gazette notification of 25 March 2026, the Department of Economic Affairs kept the same 4% ± 2% target for 1 April 2026 to 31 March 2031.",
+          "The 2026 story in one line: hold, hold, hold, hold, hike, hike. The repo rate began 2026 at 5.25% (after a cut on 5 December 2025; 125 bps of cuts since February 2025). The MPC held it at 5.25% with a neutral stance in February, April, June and August. As inflation climbed, it raised the rate by 25 bps to 5.50% in October and switched to a \"calibrated tightening\" stance, then by 50 bps to 6.00% on 4 December 2026.",
+          "Around the repo rate sits a corridor. The Standing Deposit Facility (SDF) rate is the floor at repo − 25 bps; the Marginal Standing Facility (MSF) rate and the Bank Rate are the ceiling at repo + 25 bps. After 4 December 2026: SDF 5.75%, repo 6.00%, MSF and Bank Rate 6.25%. The CRR is 3% (after a 100 bps cut announced on 6 June 2025 and done in four steps by end-November 2025) and the SLR is 18%."
+        ],
+        "real_life": "Think of the repo rate as the price of a ticket to borrow from the RBI. In early 2026 the RBI kept the price steady to support growth. When prices in the shops started rising fast in the second half of the year, it raised the ticket price twice, so that borrowing and spending would cool down and inflation would come back towards 4%.",
+        "key_concepts": [
+          {
+            "title": "MPC: who sits on it",
+            "body": "Six members. Three from RBI: the Governor (chairperson), the Deputy Governor in charge of monetary policy, and one officer nominated by the Central Board. Three external members appointed by the Centre for four years, not eligible for re-appointment. In December 2026: Sanjay Malhotra, Poonam Gupta and Executive Director Indranil Bhattacharyya (RBI); Nagesh Kumar, Saugata Bhattacharya and Ram Singh (external). Quorum 4; majority vote; Governor has a casting vote; at least four meetings a year; minutes published on the 14th day after the meeting.",
+            "example": "December 2026 meeting = the 64th MPC meeting."
+          },
+          {
+            "title": "Accountability",
+            "body": "If average CPI inflation stays above 6% or below 2% for three consecutive quarters, the RBI has failed the target. It must then report to the Government the reasons, the remedial steps and the time needed to return to target. The RBI also publishes a Monetary Policy Report every six months.",
+            "example": "October 2026 CPI of 6.1% was one month above 6% — not yet a \"failure\", which needs three quarters."
+          },
+          {
+            "title": "The six meetings of 2026",
+            "body": "59th, 4–6 Feb: repo 5.25% unchanged, neutral (unanimous on rate; Ram Singh wanted an accommodative stance). 60th, 6–8 Apr: 5.25% unchanged, neutral, unanimous. 61st, 3–5 Jun: 5.25% unchanged, neutral, unanimous. 62nd, 3–5 Aug: 5.25% unchanged, neutral, unanimous. 63rd, 5–7 Oct: +25 bps to 5.50%, stance changed to calibrated tightening (Nagesh Kumar and Ram Singh preferred neutral). 64th, 2–4 Dec: +50 bps to 6.00%, calibrated tightening kept (5–1 vote; Nagesh Kumar voted for 25 bps; Ram Singh preferred a neutral stance).",
+            "example": "Next meeting: 3–5 February 2027."
+          },
+          {
+            "title": "Projections for 2026-27",
+            "body": "Real GDP growth / CPI inflation for 2026-27, as projected at each meeting: April 6.9% / 4.6%; June 6.6% / 5.1%; August 6.7% / 5.0%; October 7.1% / 5.2%; December 7.5% / 5.3%. February gave no full-year number because the new GDP and CPI series (CPI base 2024 = 100) were due first; it put 2025-26 growth at 7.4% and 2025-26 CPI at 2.1%. In December, CPI was projected at 6.3% for Q3 and 6.1% for Q4 of 2026-27.",
+            "example": "Inflation projection rose steadily after April; growth was revised up from August."
+          },
+          {
+            "title": "Why rates went up",
+            "body": "The West Asia conflict pushed up energy and input costs from mid-2026. CPI inflation rose to 4.8% in August 2026, 5.5% in September and 6.1% in October — above the 6% upper tolerance level for the first time in two years. Core inflation also rose (4.5% in October). The MPC raised rates by a cumulative 75 bps (October + December) to keep inflation expectations anchored.",
+            "example": "Repo: 5.25% → 5.50% (Oct) → 6.00% (Dec)."
+          },
+          {
+            "title": "Corridor arithmetic",
+            "body": "SDF = repo − 0.25; MSF = Bank Rate = repo + 0.25; corridor width = MSF − SDF = 50 bps. 1 bp = 0.01 percentage point. Change in interest on a loan = amount × change in rate.",
+            "example": "Repo 6.00% → SDF 5.75%, MSF 6.25%. A ₹50 lakh floating loan linked to repo: +50 bps → +₹25,000 interest a year."
+          },
+          {
+            "title": "Stance words",
+            "body": "Accommodative: ready to cut or keep rates low. Neutral: free to move either way. Withdrawal of accommodation: slowly taking back easy money. Calibrated tightening: rate cuts are off the table and hikes can come, meeting by meeting.",
+            "example": "October 2026 shift: neutral → calibrated tightening."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "2026 in six letters: H-H-H-H-U-U",
+            "trick": "Hold (Feb), Hold (Apr), Hold (Jun), Hold (Aug), Up 25 (Oct), Up 50 (Dec).",
+            "example": "Repo held 4 times, raised 2 times in 2026."
+          },
+          {
+            "title": "± 25 rule",
+            "trick": "SDF = repo − 25 bps; MSF = Bank Rate = repo + 25 bps.",
+            "example": "Repo 5.50% → SDF 5.25%, MSF 5.75%."
+          },
+          {
+            "title": "Sections 45ZA and 45ZB",
+            "trick": "ZA = Aim (target set by Government). ZB = Body (the MPC).",
+            "example": "\"MPC constituted under?\" → Section 45ZB."
+          },
+          {
+            "title": "4-6-2-3",
+            "trick": "Target 4, upper limit 6, lower limit 2, failure after 3 quarters.",
+            "example": "CPI 6.2%, 6.5%, 6.3% for three quarters → failure."
+          },
+          {
+            "title": "Projection ladder (GDP / CPI)",
+            "trick": "Apr 6.9/4.6 → Jun 6.6/5.1 → Aug 6.7/5.0 → Oct 7.1/5.2 → Dec 7.5/5.3.",
+            "example": "December 2026 GDP projection for 2026-27 → 7.5%."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Latest rate facts",
+            "how_to_spot": "Asks the repo, SDF, MSF or Bank Rate \"at present\" or after a dated policy.",
+            "approach": "After 4 December 2026: repo 6.00%, SDF 5.75%, MSF = Bank Rate 6.25%, CRR 3%, SLR 18%."
+          },
+          {
+            "name": "Meeting-wise decisions",
+            "how_to_spot": "Names a 2026 month and asks the decision, stance or vote.",
+            "approach": "Feb–Aug: hold at 5.25%, neutral. Oct: +25 to 5.50%, calibrated tightening. Dec: +50 to 6.00%, 5–1 vote."
+          },
+          {
+            "name": "Legal framework",
+            "how_to_spot": "Mentions sections, target, members, quorum, minutes.",
+            "approach": "45ZA target; 45ZB MPC; 6 members, quorum 4, Governor casting vote; external members 4 years; minutes on 14th day; target 4% ± 2% for 2026–31."
+          },
+          {
+            "name": "Arithmetic",
+            "how_to_spot": "Gives a repo rate and asks the corridor, or gives a loan and a rate change.",
+            "approach": "Apply ± 25 bps; convert bps to % (100 bps = 1%); multiply amount × change."
+          }
+        ],
+        "common_mistakes": [
+          "Writing the repo rate as 5.25% or 5.50% for December 2026 — after the 4 December 2026 hike it is 6.00%.",
+          "Thinking the 4% target was changed in 2026 — it was retained, with the same 2%–6% band, for 2026–31.",
+          "Taking the October 2026 stance as \"withdrawal of accommodation\" — the MPC moved from neutral to \"calibrated tightening\".",
+          "Calling one month above 6% a failure — failure needs average inflation outside the band for three consecutive quarters.",
+          "Using the old 4% CRR — CRR has been 3% since the last of the 2025 cuts."
+        ],
+        "speed_tips": [
+          "Memorise only three numbers for the present: repo 6.00, SDF 5.75, MSF 6.25 — the rest follows.",
+          "For meeting questions, remember \"four holds then two hikes\" and the hike sizes 25 then 50.",
+          "For projections, the December numbers (GDP 7.5%, CPI 5.3%) are the ones most likely to be asked."
+        ],
+        "remember": [
+          "Sections: 45ZA (target), 45ZB (MPC). Target 4% ± 2%, retained on 25 March 2026 for April 2026 – March 2031.",
+          "MPC (Dec 2026): Malhotra (chair), Poonam Gupta, Indranil Bhattacharyya; external Nagesh Kumar, Saugata Bhattacharya, Ram Singh.",
+          "Feb, Apr, Jun, Aug 2026: repo held at 5.25%, neutral.",
+          "5–7 Oct 2026: +25 bps → 5.50%; stance → calibrated tightening.",
+          "2–4 Dec 2026: +50 bps → 6.00%; SDF 5.75%, MSF/Bank Rate 6.25%; vote 5–1 (Nagesh Kumar for 25 bps).",
+          "2026-27 projections in Dec 2026: GDP 7.5%, CPI 5.3%.",
+          "October 2026 CPI 6.1% — first breach of 6% in two years.",
+          "CRR 3% (100 bps cut announced 6 June 2025); SLR 18%.",
+          "Next MPC meeting: 3–5 February 2027."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "After the policy of 4 December 2026 the repo rate is 6.00%. Find the SDF rate, the MSF rate and the width of the corridor.",
+          "answer": "SDF 5.75%, MSF 6.25%; the corridor is 50 bps wide.",
+          "options": [
+            "SDF 5.50%, MSF 6.50%, width 100 bps",
+            "SDF 5.75%, MSF 6.25%, width 50 bps",
+            "SDF 5.75%, MSF 6.50%, width 75 bps",
+            "SDF 6.25%, MSF 5.75%, width 50 bps",
+            "SDF 5.90%, MSF 6.10%, width 20 bps"
+          ],
+          "correct": "B",
+          "steps": [
+            "SDF = repo − 0.25 = 6.00 − 0.25 = 5.75%.",
+            "MSF = repo + 0.25 = 6.25% (Bank Rate is the same).",
+            "Width = 6.25 − 5.75 = 0.50% = 50 bps."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "The repo rate was 5.25% at the start of 2026. By how much did it change during 2026, and in which steps?",
+          "answer": "Up by 75 bps: +25 bps in October (to 5.50%) and +50 bps in December (to 6.00%).",
+          "options": [
+            "Up 75 bps: +25 in October, +50 in December",
+            "Up 50 bps: +25 in June, +25 in December",
+            "Down 25 bps in February, then up 100 bps in December",
+            "Up 75 bps: +50 in October, +25 in December",
+            "Up 100 bps: +50 in August, +50 in December"
+          ],
+          "correct": "A",
+          "steps": [
+            "February, April, June and August: no change (5.25%).",
+            "October: 5.25 + 0.25 = 5.50%.",
+            "December: 5.50 + 0.50 = 6.00%.",
+            "Total: 6.00 − 5.25 = 0.75% = 75 bps."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A bank has NDTL of ₹2,000 crore. How much cash must it keep with RBI at the current CRR of 3%, and how much was freed when CRR came down from 4% to 3% in 2025?",
+          "answer": "₹60 crore must be kept; the 1-point cut freed ₹20 crore.",
+          "options": [
+            "₹80 crore kept; ₹20 crore freed",
+            "₹60 crore kept; ₹60 crore freed",
+            "₹6 crore kept; ₹2 crore freed",
+            "₹60 crore kept; ₹20 crore freed",
+            "₹600 crore kept; ₹200 crore freed"
+          ],
+          "correct": "D",
+          "steps": [
+            "CRR now = 2,000 × 3 ÷ 100 = ₹60 crore.",
+            "Earlier at 4% = ₹80 crore.",
+            "Freed = 80 − 60 = ₹20 crore (or 2,000 × 1 ÷ 100)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Suppose average CPI inflation is 6.2%, 6.4% and 6.1% in three back-to-back quarters. What does the law say, and what must RBI do?",
+          "answer": "It is a failure to meet the target; RBI must report to the Government the reasons, remedial actions and the time needed to return to target.",
+          "options": [
+            "No failure — only annual inflation counts",
+            "Failure — the Governor must resign automatically",
+            "No failure — the band is 2% to 8% from 2026",
+            "Failure — the Finance Minister takes over the MPC",
+            "Failure — RBI must send a report with reasons, remedies and a timeline"
+          ],
+          "correct": "E",
+          "steps": [
+            "The band is 2%–6% (retained for 2026–31).",
+            "All three quarters are above 6% and they are consecutive.",
+            "So the target is missed; RBI must report the reasons, the steps it will take and the expected time to come back."
+          ],
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-mpc-2026-01",
+          "prompt": "In its policy of 4 December 2026, the MPC set the policy repo rate at:",
+          "options": [
+            "5.25%",
+            "5.50%",
+            "6.00%",
+            "6.25%",
+            "5.75%"
+          ],
+          "answer": "C",
+          "explanation": "At its meeting of 2–4 December 2026 the MPC raised the repo rate by 50 bps, from 5.50% to 6.00%.",
+          "steps": [
+            "At its meeting of 2–4 December 2026 the MPC raised the repo rate by 50 bps, from 5.50% to 6.00%."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-mpc-2026-02",
+          "prompt": "In March 2026 the Government fixed the inflation target for April 2026 to March 2031 at:",
+          "options": [
+            "4% CPI inflation with a band of 2% to 6%",
+            "3% CPI inflation with a band of 1% to 5%",
+            "4% WPI inflation with a band of 2% to 6%",
+            "5% CPI inflation with a band of 3% to 7%",
+            "4% CPI inflation with a band of 3% to 5%"
+          ],
+          "answer": "A",
+          "explanation": "A gazette notification of 25 March 2026 under Section 45ZA kept the 4% CPI target with 6% upper and 2% lower tolerance levels for 2026–31.",
+          "steps": [
+            "A gazette notification of 25 March 2026 under Section 45ZA kept the 4% CPI target with 6% upper and 2% lower tolerance levels for 2026–31."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-mpc-2026-03",
+          "prompt": "In October 2026, the MPC changed its policy stance from neutral to:",
+          "options": [
+            "Accommodative",
+            "Withdrawal of accommodation",
+            "Calibrated easing",
+            "Dovish neutral",
+            "Calibrated tightening"
+          ],
+          "answer": "E",
+          "explanation": "At its meeting of 5–7 October 2026 the MPC raised the repo rate to 5.50% and changed its stance to calibrated tightening.",
+          "steps": [
+            "At its meeting of 5–7 October 2026 the MPC raised the repo rate to 5.50% and changed its stance to calibrated tightening."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-mpc-2026-04",
+          "prompt": "After the MPC decision of 4 December 2026, what is the Standing Deposit Facility (SDF) rate?",
+          "options": [
+            "5.25%",
+            "5.75%",
+            "6.00%",
+            "6.25%",
+            "5.50%"
+          ],
+          "answer": "B",
+          "explanation": "With repo at 6.00%, the SDF rate is 25 bps lower at 5.75%. The MSF rate and the Bank Rate are 6.25%.",
+          "steps": [
+            "With repo at 6.00%, the SDF rate is 25 bps lower at 5.75%.",
+            "The MSF rate and the Bank Rate are 6.25%."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-mpc-2026-05",
+          "prompt": "Who chaired the MPC meetings held in 2026?",
+          "options": [
+            "Sanjay Malhotra, RBI Governor",
+            "Poonam Gupta, Deputy Governor",
+            "Nirmala Sitharaman, Finance Minister",
+            "Nagesh Kumar, external member",
+            "Swaminathan J, Deputy Governor"
+          ],
+          "answer": "A",
+          "explanation": "The RBI Governor is the ex-officio chairperson of the MPC, and Governor Sanjay Malhotra chaired all six meetings of 2026.",
+          "steps": [
+            "The RBI Governor is the ex-officio chairperson of the MPC, and Governor Sanjay Malhotra chaired all six meetings of 2026."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-mpc-2026-06",
+          "prompt": "At how many of the six MPC meetings held in 2026 was the repo rate left unchanged?",
+          "options": [
+            "2",
+            "3",
+            "5",
+            "4",
+            "6"
+          ],
+          "answer": "D",
+          "explanation": "The repo rate stayed at 5.25% in February, April, June and August 2026. It was raised in October (to 5.50%) and December (to 6.00%).",
+          "steps": [
+            "The repo rate stayed at 5.25% in February, April, June and August 2026.",
+            "It was raised in October (to 5.50%) and December (to 6.00%)."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-mpc-2026-07",
+          "prompt": "What was the policy repo rate at the start of 2026, after the MPC decision of 5 December 2025?",
+          "options": [
+            "5.50%",
+            "5.25%",
+            "6.00%",
+            "6.50%",
+            "5.00%"
+          ],
+          "answer": "B",
+          "explanation": "The MPC cut the repo rate by 25 bps to 5.25% on 5 December 2025, taking the total cuts since February 2025 to 125 bps. It stayed there until October 2026.",
+          "steps": [
+            "The MPC cut the repo rate by 25 bps to 5.25% on 5 December 2025, taking the total cuts since February 2025 to 125 bps.",
+            "It stayed there until October 2026."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-mpc-2026-08",
+          "prompt": "In its December 2026 policy, what real GDP growth did the RBI project for 2026-27?",
+          "options": [
+            "6.6%",
+            "6.9%",
+            "7.1%",
+            "8.0%",
+            "7.5%"
+          ],
+          "answer": "E",
+          "explanation": "In the policy of 4 December 2026, the GDP growth projection for 2026-27 was raised to 7.5% from 7.1% in October.",
+          "steps": [
+            "In the policy of 4 December 2026, the GDP growth projection for 2026-27 was raised to 7.5% from 7.1% in October."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-mpc-2026-09",
+          "prompt": "The Monetary Policy Committee is constituted under which section of the RBI Act, 1934?",
+          "options": [
+            "Section 45ZA",
+            "Section 42",
+            "Section 45ZB",
+            "Section 45ZN",
+            "Section 7"
+          ],
+          "answer": "C",
+          "explanation": "Section 45ZB constitutes the MPC. Section 45ZA lets the Government set the inflation target, and Section 45ZN covers the report when the target is missed.",
+          "steps": [
+            "Section 45ZB constitutes the MPC.",
+            "Section 45ZA lets the Government set the inflation target, and Section 45ZN covers the report when the target is missed."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-mpc-2026-10",
+          "prompt": "Which month's CPI inflation of 6.1%, released before the December 2026 policy, breached the RBI's upper tolerance limit for the first time in two years?",
+          "options": [
+            "June 2026",
+            "July 2026",
+            "August 2026",
+            "October 2026",
+            "September 2026"
+          ],
+          "answer": "D",
+          "explanation": "Headline CPI rose from 5.5% in September to 6.1% in October 2026, above the 6% upper tolerance level for the first time in two years.",
+          "steps": [
+            "Headline CPI rose from 5.5% in September to 6.1% in October 2026, above the 6% upper tolerance level for the first time in two years."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-mpc-2026-11",
+          "prompt": "If the MPC raises the repo rate by 25 bps from its level after the 4 December 2026 policy, keeping the corridor unchanged, what would the SDF and MSF rates be?",
+          "options": [
+            "SDF 6.00%, MSF 6.50%",
+            "SDF 5.75%, MSF 6.25%",
+            "SDF 6.25%, MSF 6.75%",
+            "SDF 6.00%, MSF 6.25%",
+            "SDF 5.75%, MSF 6.50%"
+          ],
+          "answer": "A",
+          "explanation": "Repo would be 6.00 + 0.25 = 6.25%. SDF = 6.25 − 0.25 = 6.00% and MSF = 6.25 + 0.25 = 6.50%.",
+          "steps": [
+            "Repo would be 6.00 + 0.25 = 6.25%.",
+            "SDF = 6.25 − 0.25 = 6.00% and MSF = 6.25 + 0.25 = 6.50%."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-mpc-2026-12",
+          "prompt": "What was the total increase in the policy repo rate during 2026?",
+          "options": [
+            "25 basis points",
+            "50 basis points",
+            "75 basis points",
+            "100 basis points",
+            "125 basis points"
+          ],
+          "answer": "C",
+          "explanation": "The repo rate rose from 5.25% to 5.50% in October 2026 (+25 bps) and to 6.00% in December 2026 (+50 bps), a total of 75 bps.",
+          "steps": [
+            "The repo rate rose from 5.25% to 5.50% in October 2026 (+25 bps) and to 6.00% in December 2026 (+50 bps), a total of 75 bps."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-mpc-2026-13",
+          "prompt": "At the MPC meeting of 2–4 December 2026, which member voted to raise the repo rate by 25 bps instead of the 50 bps chosen by the majority?",
+          "options": [
+            "Prof. Ram Singh",
+            "Shri Saugata Bhattacharya",
+            "Dr. Poonam Gupta",
+            "Shri Indranil Bhattacharyya",
+            "Dr. Nagesh Kumar"
+          ],
+          "answer": "E",
+          "explanation": "Five members voted for a 50 bps hike and Dr. Nagesh Kumar voted for 25 bps. Prof. Ram Singh backed 50 bps but preferred a neutral stance.",
+          "steps": [
+            "Five members voted for a 50 bps hike and Dr. Nagesh Kumar voted for 25 bps.",
+            "Prof. Ram Singh backed 50 bps but preferred a neutral stance."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-mpc-2026-14",
+          "prompt": "Consider the following statements:\nI. The inflation target is notified by the Central Government in consultation with the RBI.\nII. External members of the MPC are appointed for four years and can be re-appointed.\nIII. The minutes of an MPC meeting are published on the 14th day after the meeting.\nWhich of the statements is/are correct?",
+          "options": [
+            "Only I",
+            "Only II",
+            "Only I and II",
+            "Only I and III",
+            "I, II and III"
+          ],
+          "answer": "D",
+          "explanation": "The Centre notifies the target in consultation with RBI (Section 45ZA), and minutes come out on the 14th day. External members serve four years but are not eligible for re-appointment, so II is false.",
+          "steps": [
+            "The Centre notifies the target in consultation with RBI (Section 45ZA), and minutes come out on the 14th day.",
+            "External members serve four years but are not eligible for re-appointment, so II is false."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-mpc-2026-15",
+          "prompt": "Which sequence correctly shows the RBI's CPI inflation projection for 2026-27 at the April, June, August, October and December 2026 policies?",
+          "options": [
+            "4.0% → 4.6% → 5.1% → 5.2% → 5.3%",
+            "4.6% → 5.1% → 5.0% → 5.2% → 5.3%",
+            "4.6% → 5.0% → 5.1% → 5.3% → 5.2%",
+            "4.6% → 5.1% → 5.0% → 5.3% → 6.1%",
+            "5.1% → 4.6% → 5.0% → 5.2% → 5.3%"
+          ],
+          "answer": "B",
+          "explanation": "The CPI projection for 2026-27 was 4.6% in April, 5.1% in June, 5.0% in August, 5.2% in October and 5.3% in December 2026.",
+          "steps": [
+            "The CPI projection for 2026-27 was 4.6% in April, 5.1% in June, 5.0% in August, 5.2% in October and 5.3% in December 2026."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-rbi-regulation-2026",
+      "title": "RBI Regulations & Initiatives 2025–26",
+      "tagline": "The new rule book, customer protection, deposit insurance, gold loans, cheque clearing and other RBI steps of 2025–26.",
+      "position": 13,
+      "estimated_minutes": 30,
+      "importance": "high",
+      "lesson": {
+        "what_is_it": [
+          "Besides setting interest rates, the RBI writes and updates the rule book for banks, NBFCs and payment companies. RBI Grade A Phase I asks about the latest of these steps: what changed, from when, and for whom.",
+          "The biggest clean-up came on 28 November 2025: the RBI folded more than 9,000 old circulars and guidelines into 244 function-wise Master Directions, organised by type of regulated entity, to make rules easier to find and follow.",
+          "Customer protection got stronger. Revised directions on customer liability for fraudulent electronic banking transactions were issued on 24 June 2026 and apply from 1 January 2027. DICGC moved to a risk-based deposit insurance premium from 1 April 2026. The Banking Laws (Amendment) Act, 2025 allows up to four nominees for a bank account.",
+          "Lending rules were eased or made clearer: small finance banks' priority sector target was cut from 75% to 60% (from 2025-26), gold loan rules gave small borrowers up to 85% of the gold's value, and the CRR was cut to 3%. Cheque clearing became same-day with continuous clearing from 4 October 2025.",
+          "On 4 December 2026 the RBI announced more steps: the Account Aggregator framework will cover joint deposit accounts and accounts of legal entities, a Single Access Route for foreign portfolio investment in corporate debt, and permission for banks to raise money through general-purpose bonds issued in India."
+        ],
+        "real_life": "Imagine a school that had 9,000 separate notices pinned on its walls over the years. Students could never find the right rule. One day the principal collects them into a few neat rulebooks, one for each class. That is what the RBI did with its circulars in November 2025. Then it added new rules to protect students (customers) from bullies (fraudsters).",
+        "key_concepts": [
+          {
+            "title": "Consolidated Master Directions (28 November 2025)",
+            "body": "More than 9,000 circulars administered by the Department of Regulation were consolidated into 244 function-wise Master Directions for 11 types of regulated entities (commercial banks, small finance banks, payments banks, RRBs, co-operative banks, NBFCs and others). This included new Master Directions on digital banking channels. Obsolete circulars were repealed.",
+            "example": "A bank now checks one Master Direction on a subject instead of dozens of old circulars."
+          },
+          {
+            "title": "Customer liability in digital frauds (24 June 2026)",
+            "body": "The RBI issued amendment directions for seven types of banks — commercial, small finance, payments, local area, regional rural, urban co-operative and rural co-operative banks — effective 1 January 2027. A \"fraudulent electronic banking transaction\" now also covers a transaction the customer approves under coercion or duress from a third party, and one done with credentials obtained by fraud. Banks can be held at fault if they do not offer 24×7 channels to report fraud.",
+            "example": "A customer tricked into approving a payment while being threatened on a call is covered under the new definition."
+          },
+          {
+            "title": "Deposit insurance and nominees",
+            "body": "DICGC cover stays at ₹5 lakh per depositor per bank. From 1 April 2026, DICGC replaced the flat premium of 12 paise per ₹100 of assessable deposits with a risk-based premium, so stronger banks pay less. The Banking Laws (Amendment) Act, 2025 (notified 15 April 2025) allows up to four nominees for deposits, either together (shares fixed in advance) or one after another — in force from 1 November 2025 — and raised the \"substantial interest\" limit in a bank from ₹5 lakh to ₹2 crore (in force 1 August 2025).",
+            "example": "Four nominees named together: e.g. 40%, 30%, 20%, 10%."
+          },
+          {
+            "title": "Lending rules",
+            "body": "Small finance banks: priority sector target cut from 75% to 60% of ANBC/CEOBE (notified 20 June 2025, from 2025-26). Gold loans: final directions of June 2025 set the loan-to-value cap at 85% for loans up to ₹2.5 lakh, 80% for ₹2.5–5 lakh and 75% above ₹5 lakh; lenders had to comply by 1 April 2026. CRR: cut by 100 bps from 4% to 3% (announced 6 June 2025, in four 25-bps steps from September to November 2025), releasing liquidity for lending.",
+            "example": "Gold worth ₹2 lakh → loan up to ₹1.7 lakh (85%)."
+          },
+          {
+            "title": "Payments and cheques",
+            "body": "Cheque Truncation System: Phase 1 of continuous clearing and settlement on realisation started on 4 October 2025 — cheques are scanned and settled in hourly cycles during the day instead of in batches the next day. Phase 2 (a 3-hour confirmation window, due 3 January 2026) was postponed until further notice by a circular of 24 December 2025.",
+            "example": "Cheque deposited in the morning can be credited the same day under Phase 1."
+          },
+          {
+            "title": "December 2026 measures",
+            "body": "Announced with the policy of 4 December 2026: Account Aggregator framework to include joint deposit accounts and accounts held by legal entities; a structured grievance process for foreign-exchange and cross-border queries, built on the FinQuery model; a Single Access Route for fresh FPI investment in eligible corporate debt, replacing the General and Voluntary Retention Routes (through the Non-resident Investment in Debt Instruments Directions, 2026); NRIs and OCIs allowed to invest in all FPI-eligible corporate debt without limits; FDI records filed with RBI since June 2000 to be accessible electronically from 1 January 2027; and banks allowed to raise funds through general-purpose bonds issued in India, subject to conditions.",
+            "example": "Single Access Route = one route for FPIs in corporate bonds."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "9,000 → 244",
+            "trick": "More than 9,000 circulars became 244 Master Directions on 28 November 2025.",
+            "example": "\"How many Master Directions?\" → 244."
+          },
+          {
+            "title": "Dates of 2026–27 rules",
+            "trick": "1 April 2026: DICGC risk-based premium and gold loan compliance. 24 June 2026: fraud-liability directions issued. 1 January 2027: they take effect.",
+            "example": "Fraud directions are effective from 1 January 2027, not June 2026."
+          },
+          {
+            "title": "Gold loan 85-80-75",
+            "trick": "Up to ₹2.5 lakh → 85%; ₹2.5–5 lakh → 80%; above ₹5 lakh → 75%.",
+            "example": "₹4 lakh loan → LTV cap 80%."
+          },
+          {
+            "title": "Numbers from the 2025 Banking Laws Act",
+            "trick": "4 nominees; ₹2 crore substantial interest (was ₹5 lakh).",
+            "example": "Maximum nominees for a deposit → 4."
+          },
+          {
+            "title": "SFB 75 → 60",
+            "trick": "Small finance banks' priority sector target dropped by 15 points to 60% from 2025-26.",
+            "example": "ANBC ₹1,000 crore → PSL ₹600 crore (earlier ₹750 crore)."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Number facts",
+            "how_to_spot": "Asks a count, a percentage or a limit (Master Directions, nominees, LTV, PSL, CRR).",
+            "approach": "Use: 244 MDs; 4 nominees; LTV 85/80/75; SFB PSL 60%; CRR 3%; DICGC ₹5 lakh."
+          },
+          {
+            "name": "Effective dates",
+            "how_to_spot": "\"With effect from\" or \"from which date\".",
+            "approach": "4 Oct 2025 CTS Phase 1; 1 Nov 2025 nominees; 1 Apr 2026 risk-based premium; 1 Jan 2027 fraud-liability rules."
+          },
+          {
+            "name": "Statement questions on new rules",
+            "how_to_spot": "I/II/III statements about a framework.",
+            "approach": "Check scope (which banks), the date and the key change; a wrong date or a narrowed scope is the usual trap."
+          },
+          {
+            "name": "Small calculations",
+            "how_to_spot": "Gold value, ANBC or assessable deposits given.",
+            "approach": "Multiply by the rule: LTV %, PSL %, or 12 paise per ₹100 (= 0.12%) for the old flat premium."
+          }
+        ],
+        "common_mistakes": [
+          "Saying the revised fraud-liability rules apply from June 2026 — they were issued on 24 June 2026 and apply from 1 January 2027.",
+          "Thinking the deposit insurance cover was raised in 2026 — the cover is still ₹5 lakh; what changed is how banks are charged the premium.",
+          "Applying 85% LTV to every gold loan — it is only for loans up to ₹2.5 lakh.",
+          "Thinking Phase 2 of continuous cheque clearing started in January 2026 — it was postponed until further notice.",
+          "Writing 238 Master Directions — that was the draft count; 244 were issued."
+        ],
+        "speed_tips": [
+          "Keep a one-line date list: 4 Oct 2025 → 1 Nov 2025 → 28 Nov 2025 → 1 Apr 2026 → 24 Jun 2026 → 4 Dec 2026 → 1 Jan 2027.",
+          "In calculation questions, first find which slab or rule applies, then multiply.",
+          "If an option says a rule applies only to commercial banks, be suspicious — most 2026 directions were issued for every type of bank."
+        ],
+        "remember": [
+          "28 Nov 2025: 9,000+ circulars → 244 Master Directions.",
+          "Fraud-liability directions: issued 24 June 2026, effective 1 January 2027; cover coercion/duress cases; for 7 types of banks.",
+          "DICGC: cover ₹5 lakh; risk-based premium from 1 April 2026 (earlier flat 12 paise per ₹100).",
+          "Banking Laws (Amendment) Act 2025: up to 4 nominees (1 Nov 2025); substantial interest ₹2 crore (1 Aug 2025).",
+          "SFB priority sector target 60% from 2025-26 (was 75%).",
+          "Gold loan LTV: 85% (≤ ₹2.5 lakh), 80% (₹2.5–5 lakh), 75% (> ₹5 lakh); comply by 1 April 2026.",
+          "CRR 3% after 100 bps cut (announced 6 June 2025).",
+          "CTS continuous clearing Phase 1 from 4 Oct 2025; Phase 2 postponed (24 Dec 2025).",
+          "4 Dec 2026: AA framework for joint and legal-entity accounts; Single Access Route for FPI debt; general-purpose bonds for banks."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Rekha pledges gold jewellery worth ₹2,00,000 for a gold loan, and the total loan including interest will stay within ₹2.5 lakh. What is the most she can borrow under the RBI rules that apply from 1 April 2026?",
+          "answer": "₹1,70,000, because the LTV cap is 85% for loans up to ₹2.5 lakh.",
+          "options": [
+            "₹1,50,000",
+            "₹1,70,000",
+            "₹1,60,000",
+            "₹2,00,000",
+            "₹1,80,000"
+          ],
+          "correct": "B",
+          "steps": [
+            "The loan is within ₹2.5 lakh, so the LTV cap is 85%.",
+            "85% of ₹2,00,000 = ₹1,70,000."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Under the old flat DICGC premium of 12 paise per ₹100 of assessable deposits, how much yearly premium would a bank with assessable deposits of ₹10,000 crore pay? What changed from 1 April 2026?",
+          "answer": "₹12 crore a year; from 1 April 2026 the premium depends on the bank's risk rating, so safer banks pay less.",
+          "options": [
+            "₹1.2 crore; now depositors pay the premium",
+            "₹120 crore; now the premium is zero for public sector banks",
+            "₹12 crore; now the premium depends on the bank's risk profile",
+            "₹12 crore; now the cover has been raised to ₹10 lakh",
+            "₹1,200 crore; now all banks pay 12 paise"
+          ],
+          "correct": "C",
+          "steps": [
+            "12 paise per ₹100 = 0.12%.",
+            "0.12% of ₹10,000 crore = ₹12 crore.",
+            "From 1 April 2026 DICGC uses a risk-based premium; the cover stays ₹5 lakh."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A small finance bank has ANBC of ₹1,000 crore. How much must it lend to priority sectors in 2025-26, and how much lending capacity did the 2025 change free up?",
+          "answer": "₹600 crore (60%); it frees ₹150 crore compared with the old 75% (₹750 crore).",
+          "options": [
+            "₹600 crore; ₹150 crore freed",
+            "₹750 crore; nothing freed",
+            "₹400 crore; ₹350 crore freed",
+            "₹600 crore; ₹60 crore freed",
+            "₹550 crore; ₹200 crore freed"
+          ],
+          "correct": "A",
+          "steps": [
+            "New target = 60% of 1,000 = ₹600 crore.",
+            "Old target = 75% of 1,000 = ₹750 crore.",
+            "Freed = 750 − 600 = ₹150 crore."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Under the Banking Laws (Amendment) Act, 2025, how many nominees can a depositor name, and in what ways?",
+          "answer": "Up to four, either simultaneously (each gets a fixed share) or successively (the next one takes over only if the earlier one is not alive).",
+          "options": [
+            "Only one, as before",
+            "Up to two, only jointly",
+            "Up to four, but only successively",
+            "Up to four, simultaneously with fixed shares or successively",
+            "Any number, but shares must be equal"
+          ],
+          "correct": "D",
+          "steps": [
+            "The Act allows up to four nominees for deposits, in force from 1 November 2025.",
+            "Simultaneous: all four get the percentage shares stated.",
+            "Successive: the next in order gets the money only if the one before is not alive."
+          ],
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-rbi-regulation-2026-01",
+          "prompt": "In November 2025 the RBI consolidated more than 9,000 circulars into how many function-wise Master Directions?",
+          "options": [
+            "100",
+            "185",
+            "9,000",
+            "244",
+            "64"
+          ],
+          "answer": "D",
+          "explanation": "On 28 November 2025 the RBI issued 244 function-wise Master Directions, replacing more than 9,000 circulars and guidelines.",
+          "steps": [
+            "On 28 November 2025 the RBI issued 244 function-wise Master Directions, replacing more than 9,000 circulars and guidelines."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-02",
+          "prompt": "The RBI's revised directions on customer liability in fraudulent electronic banking transactions, issued on 24 June 2026, come into effect from:",
+          "options": [
+            "24 June 2026",
+            "1 January 2027",
+            "1 July 2026",
+            "1 October 2026",
+            "1 April 2027"
+          ],
+          "answer": "B",
+          "explanation": "The amendment directions issued on 24 June 2026 for all types of banks come into effect from 1 January 2027.",
+          "steps": [
+            "The amendment directions issued on 24 June 2026 for all types of banks come into effect from 1 January 2027."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-03",
+          "prompt": "Under the Banking Laws (Amendment) Act, 2025, a bank depositor can now name up to how many nominees?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "6",
+            "4"
+          ],
+          "answer": "E",
+          "explanation": "The Act allows up to four nominees for deposits, simultaneously or successively; these provisions came into force on 1 November 2025.",
+          "steps": [
+            "The Act allows up to four nominees for deposits, simultaneously or successively; these provisions came into force on 1 November 2025."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-04",
+          "prompt": "From 2025-26, what share of their adjusted net bank credit must small finance banks lend to the priority sector?",
+          "options": [
+            "60%",
+            "40%",
+            "75%",
+            "50%",
+            "80%"
+          ],
+          "answer": "A",
+          "explanation": "On 20 June 2025 the RBI cut the priority sector lending target for small finance banks from 75% to 60%, effective from 2025-26.",
+          "steps": [
+            "On 20 June 2025 the RBI cut the priority sector lending target for small finance banks from 75% to 60%, effective from 2025-26."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-05",
+          "prompt": "From which date did DICGC start charging banks a risk-based deposit insurance premium instead of a flat rate?",
+          "options": [
+            "1 April 2025",
+            "1 January 2026",
+            "1 April 2026",
+            "1 October 2026",
+            "1 April 2027"
+          ],
+          "answer": "C",
+          "explanation": "DICGC implemented the risk-based premium framework with effect from 1 April 2026. The deposit insurance cover remains ₹5 lakh per depositor per bank.",
+          "steps": [
+            "DICGC implemented the risk-based premium framework with effect from 1 April 2026.",
+            "The deposit insurance cover remains ₹5 lakh per depositor per bank."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-06",
+          "prompt": "Under the RBI's gold loan directions applicable from 1 April 2026, what is the maximum loan-to-value ratio for a gold loan of up to ₹2.5 lakh?",
+          "options": [
+            "75%",
+            "80%",
+            "85%",
+            "90%",
+            "70%"
+          ],
+          "answer": "C",
+          "explanation": "For loans up to ₹2.5 lakh the LTV cap is 85%; it is 80% for ₹2.5–5 lakh and 75% above ₹5 lakh.",
+          "steps": [
+            "For loans up to ₹2.5 lakh the LTV cap is 85%; it is 80% for ₹2.5–5 lakh and 75% above ₹5 lakh."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-07",
+          "prompt": "Phase 1 of continuous clearing and settlement on realisation in the Cheque Truncation System was implemented on:",
+          "options": [
+            "4 October 2025",
+            "1 April 2025",
+            "3 January 2026",
+            "1 November 2025",
+            "15 August 2025"
+          ],
+          "answer": "A",
+          "explanation": "Phase 1 started on 4 October 2025, with cheques settled in hourly cycles during the day. Phase 2, due on 3 January 2026, was postponed.",
+          "steps": [
+            "Phase 1 started on 4 October 2025, with cheques settled in hourly cycles during the day.",
+            "Phase 2, due on 3 January 2026, was postponed."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-08",
+          "prompt": "The Banking Laws (Amendment) Act, 2025 raised the threshold for 'substantial interest' in a bank to:",
+          "options": [
+            "₹5 lakh",
+            "₹50 lakh",
+            "₹1 crore",
+            "₹10 crore",
+            "₹2 crore"
+          ],
+          "answer": "E",
+          "explanation": "The limit for substantial interest was raised from ₹5 lakh, unchanged since 1968, to ₹2 crore, with effect from 1 August 2025.",
+          "steps": [
+            "The limit for substantial interest was raised from ₹5 lakh, unchanged since 1968, to ₹2 crore, with effect from 1 August 2025."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-09",
+          "prompt": "The 100 basis point cut in the Cash Reserve Ratio announced on 6 June 2025 brought the CRR down to:",
+          "options": [
+            "4%",
+            "3%",
+            "3.5%",
+            "2%",
+            "4.5%"
+          ],
+          "answer": "B",
+          "explanation": "The RBI cut CRR from 4% to 3% in four equal 25-bps steps between September and November 2025.",
+          "steps": [
+            "The RBI cut CRR from 4% to 3% in four equal 25-bps steps between September and November 2025."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-10",
+          "prompt": "On 4 December 2026 the RBI introduced a 'Single Access Route' for:",
+          "options": [
+            "Retail investors buying government securities",
+            "Banks borrowing from the RBI under repo",
+            "NRIs opening bank accounts in India",
+            "Fresh investment by foreign portfolio investors in eligible corporate debt securities",
+            "Fintech companies applying for payment licences"
+          ],
+          "answer": "D",
+          "explanation": "The Single Access Route replaces the General and Voluntary Retention Routes for fresh FPI investment in eligible corporate debt, under the Non-resident Investment in Debt Instruments Directions, 2026.",
+          "steps": [
+            "The Single Access Route replaces the General and Voluntary Retention Routes for fresh FPI investment in eligible corporate debt, under the Non-resident Investment in Debt Instruments Directions, 2026."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-11",
+          "prompt": "Consider the following statements about the RBI's revised customer-liability directions of 24 June 2026:\nI. A transaction approved by the customer under coercion or duress from a third party can be treated as fraudulent.\nII. They come into effect from 1 January 2027.\nIII. They apply only to scheduled commercial banks and not to co-operative banks.\nWhich of the statements is/are correct?",
+          "options": [
+            "Only I and II",
+            "Only I",
+            "Only II and III",
+            "I, II and III",
+            "Only III"
+          ],
+          "answer": "A",
+          "explanation": "The directions widen the meaning of fraud to include approvals given under coercion and take effect on 1 January 2027. They were issued for seven types of banks, including urban and rural co-operative banks, so III is false.",
+          "steps": [
+            "The directions widen the meaning of fraud to include approvals given under coercion and take effect on 1 January 2027.",
+            "They were issued for seven types of banks, including urban and rural co-operative banks, so III is false."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-12",
+          "prompt": "Before the risk-based framework, what flat deposit insurance premium did every insured bank pay to DICGC?",
+          "options": [
+            "5 paise per ₹100 of assessable deposits per year",
+            "12 paise per ₹1,000 of deposits per year",
+            "₹1 per ₹100 of deposits per year",
+            "50 paise per ₹100 of insured deposits per year",
+            "12 paise per ₹100 of assessable deposits per year"
+          ],
+          "answer": "E",
+          "explanation": "Under the flat system every insured bank paid 12 paise per ₹100 of assessable deposits a year. From 1 April 2026 the premium depends on each bank's risk profile.",
+          "steps": [
+            "Under the flat system every insured bank paid 12 paise per ₹100 of assessable deposits a year.",
+            "From 1 April 2026 the premium depends on each bank's risk profile."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-13",
+          "prompt": "Which of the following correctly matches gold loan size with the maximum loan-to-value ratio under the RBI's gold loan directions?",
+          "options": [
+            "Up to ₹2.5 lakh – 75%; ₹2.5 lakh to ₹5 lakh – 80%; above ₹5 lakh – 85%",
+            "Up to ₹2.5 lakh – 85%; ₹2.5 lakh to ₹5 lakh – 80%; above ₹5 lakh – 75%",
+            "All gold loans – 75%",
+            "Up to ₹2.5 lakh – 90%; ₹2.5 lakh to ₹5 lakh – 85%; above ₹5 lakh – 80%",
+            "Up to ₹5 lakh – 85%; above ₹5 lakh – 80%"
+          ],
+          "answer": "B",
+          "explanation": "Smaller loans get the higher cap: 85% up to ₹2.5 lakh, 80% for ₹2.5–5 lakh and 75% above ₹5 lakh. Lenders had to comply by 1 April 2026.",
+          "steps": [
+            "Smaller loans get the higher cap: 85% up to ₹2.5 lakh, 80% for ₹2.5–5 lakh and 75% above ₹5 lakh.",
+            "Lenders had to comply by 1 April 2026."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-14",
+          "prompt": "In December 2026 the RBI decided to extend the Account Aggregator framework to include:",
+          "options": [
+            "Only accounts of non-resident Indians",
+            "Insurance policies of public sector insurers only",
+            "Cryptocurrency wallets",
+            "Joint deposit accounts and accounts held by legal entities",
+            "Accounts of minors below 10 years only"
+          ],
+          "answer": "D",
+          "explanation": "Among the additional measures of 4 December 2026, the RBI said the Account Aggregator framework will cover joint deposit accounts and accounts held by legal entities.",
+          "steps": [
+            "Among the additional measures of 4 December 2026, the RBI said the Account Aggregator framework will cover joint deposit accounts and accounts held by legal entities."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-rbi-regulation-2026-15",
+          "prompt": "What did the RBI decide about Phase 2 of continuous cheque clearing, which was due to start on 3 January 2026?",
+          "options": [
+            "It started Phase 2 on 3 January 2026 as planned",
+            "It cancelled the Cheque Truncation System altogether",
+            "It postponed Phase 2 until further notice, by a circular of 24 December 2025",
+            "It moved Phase 2 to 1 April 2026",
+            "It made Phase 2 optional for public sector banks only"
+          ],
+          "answer": "C",
+          "explanation": "By a circular dated 24 December 2025 the RBI postponed Phase 2 until further notice to give banks more time, and revised the session timings of Phase 1.",
+          "steps": [
+            "By a circular dated 24 December 2025 the RBI postponed Phase 2 until further notice to give banks more time, and revised the session timings of Phase 1."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-reports-indices",
+      "title": "Reports, Indices & Organisations",
+      "tagline": "Who publishes which report, India's 2026 ranks in key indices, and who heads the big economic organisations.",
+      "position": 14,
+      "estimated_minutes": 25,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Exams love three kinds of pairs: a report and its publisher, an index and India's rank, an organisation and its headquarters or head. Learn them as pairs and most questions take seconds.",
+          "RBI reports: Annual Report; Financial Stability Report (twice a year, June and December); Monetary Policy Report (twice a year, with the April and October policies); Report on Trend and Progress of Banking in India; Report on Currency and Finance. The Economic Survey is prepared by the Department of Economic Affairs, Ministry of Finance, under the Chief Economic Adviser.",
+          "Global reports: the IMF publishes the World Economic Outlook and the Global Financial Stability Report; the World Bank publishes Global Economic Prospects and the World Development Report; the WEF publishes the Global Gender Gap Report and the Global Risks Report; UNDP publishes the Human Development Report; WIPO publishes the Global Innovation Index; the UN SDSN publishes the Sustainable Development Report.",
+          "India's 2026 ranks: Global Innovation Index 2026 — 38th; Human Development Report 2026 — 127th with HDI 0.700, entering the \"high human development\" group for the first time; Global Gender Gap Index 2026 — 131st; SDG Index 2026 — 94th, its best ever.",
+          "Heads as of December 2026: IMF — Kristalina Georgieva; World Bank — Ajay Banga; WTO — Ngozi Okonjo-Iweala; ADB — Masato Kanda (second term from 24 November 2026); AIIB — Zou Jiayi (from 16 January 2026); FATF — Giles Thomson (President from 1 July 2026). India chaired BRICS in 2026 and hosted the 18th summit in New Delhi on 12–13 September 2026."
+        ],
+        "real_life": "Report cards come from different teachers: the class teacher writes one, the sports teacher another, the music teacher a third. A student who mixes them up looks careless. Countries also get report cards — on growth from the IMF, on innovation from WIPO, on gender from the WEF — so always ask \"which teacher wrote this one?\"",
+        "key_concepts": [
+          {
+            "title": "RBI and Government reports",
+            "body": "Financial Stability Report (FSR): RBI, half-yearly (June, December), on risks to banks and the financial system. Monetary Policy Report: RBI, every six months, required by law. Annual Report: RBI's accounts and working, released after the Central Board approves the surplus. Report on Trend and Progress of Banking in India: RBI, yearly, under Section 36(2) of the BR Act. Economic Survey: Ministry of Finance, tabled in Parliament just before the Union Budget.",
+            "example": "\"Gross NPA of banks, stress test results\" → FSR."
+          },
+          {
+            "title": "IMF, World Bank and WEF reports",
+            "body": "IMF: World Economic Outlook (April and October, with updates in January and July), Global Financial Stability Report, Fiscal Monitor. World Bank: Global Economic Prospects (January and June), World Development Report, Business Ready (B-READY) which replaced Doing Business. WEF: Global Gender Gap Report, Global Risks Report, Travel & Tourism Development Index. In its October 2026 World Economic Outlook, the IMF kept India the fastest-growing major economy, with growth of about 7%.",
+            "example": "World Economic Outlook → IMF, not World Bank."
+          },
+          {
+            "title": "UN and other index publishers",
+            "body": "Human Development Report — UNDP. Global Innovation Index — WIPO. Sustainable Development Report (SDG Index) — UN Sustainable Development Solutions Network (SDSN). World Investment Report — UNCTAD. Global Hunger Index — Concern Worldwide and Welthungerhilfe. World Press Freedom Index — Reporters Without Borders (RSF). World Happiness Report — Wellbeing Research Centre (Oxford) with Gallup and SDSN.",
+            "example": "Global Hunger Index is NOT published by FAO."
+          },
+          {
+            "title": "India's ranks in 2026",
+            "body": "Global Innovation Index 2026 (WIPO): 38th, same as 2025; 1st among lower-middle-income economies; Switzerland topped for the 16th year in a row. Human Development Report 2026 (UNDP, released 1 December 2026): 127th, HDI 0.700 — India moved into the \"high human development\" group for the first time (it was 130th with HDI 0.685 in the 2025 report). Global Gender Gap Index 2026 (WEF): 131st, unchanged; Iceland 1st for the 17th year. SDG Index 2026 (SDSN): 94th, up from 99th in 2025 — India's best ever.",
+            "example": "HDI 0.700 is the cut-off for \"high\" human development."
+          },
+          {
+            "title": "Heads of organisations (December 2026)",
+            "body": "IMF Managing Director: Kristalina Georgieva (second term from 1 October 2024); First Deputy MD: Dan Katz. World Bank President: Ajay Banga (from June 2023). WTO Director-General: Ngozi Okonjo-Iweala (second term from 1 September 2025). ADB President: Masato Kanda, re-elected for a second five-year term from 24 November 2026. AIIB President: Zou Jiayi, from 16 January 2026, succeeding founding President Jin Liqun. FATF President: Giles Thomson of the UK (1 July 2026 – June 2028); India's Vivek Aggarwal is Vice-President for July 2026 – June 2027.",
+            "example": "AIIB: Jin Liqun was the President until 15 January 2026."
+          },
+          {
+            "title": "Headquarters and groupings",
+            "body": "Washington, D.C.: IMF, World Bank. Geneva: WTO, WIPO, UNCTAD, WEF (Cologny). Basel: BIS. Manila: ADB. Beijing: AIIB. Shanghai: NDB. Paris: OECD, FATF. New York: UNDP. BRICS: India held the chair in 2026 (its fourth time) and hosted the 18th summit at Bharat Mandapam, New Delhi on 12–13 September 2026, which adopted the New Delhi Declaration; China chairs BRICS in 2027.",
+            "example": "Theme of BRICS 2026: Building for Resilience, Innovation, Cooperation and Sustainability."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Publisher by first letter",
+            "trick": "WEO → IMF (W for \"World money doctor\"); GEP → World Bank; GGG → WEF (Gender → Forum); HDR → UNDP; GII → WIPO (Innovation → Intellectual property).",
+            "example": "Global Innovation Index → WIPO."
+          },
+          {
+            "title": "India 2026 ranks: 38-127-131-94",
+            "trick": "Innovation 38, Human Development 127, Gender Gap 131, SDG 94.",
+            "example": "HDR 2026 rank → 127th."
+          },
+          {
+            "title": "RBI's twice-a-year reports",
+            "trick": "FSR (June, December) and Monetary Policy Report (April, October) — both half-yearly.",
+            "example": "How often is the FSR released? Twice a year."
+          },
+          {
+            "title": "New faces of 2026",
+            "trick": "AIIB → Zou Jiayi (Jan 2026). FATF → Giles Thomson (Jul 2026). ADB → Masato Kanda again (Nov 2026).",
+            "example": "Who succeeded Jin Liqun? Zou Jiayi."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Report → publisher",
+            "how_to_spot": "\"Which organisation releases…\".",
+            "approach": "Match with the publisher list; watch the IMF/World Bank and WEF/UNDP swaps."
+          },
+          {
+            "name": "India's rank",
+            "how_to_spot": "\"India's rank in … 2026\".",
+            "approach": "Use 38 (GII), 127 (HDR), 131 (Gender Gap), 94 (SDG). Note the year of the edition."
+          },
+          {
+            "name": "Head or headquarters",
+            "how_to_spot": "\"Who heads…\" or \"headquartered at…\".",
+            "approach": "Use the December 2026 list and the HQ map; Beijing = AIIB, Shanghai = NDB."
+          },
+          {
+            "name": "Statement questions",
+            "how_to_spot": "I/II/III on a report or summit.",
+            "approach": "Check rank, category, year and host; one detail is usually changed."
+          }
+        ],
+        "common_mistakes": [
+          "Saying the World Bank publishes the World Economic Outlook — it is the IMF; the World Bank publishes Global Economic Prospects.",
+          "Writing India's HDR rank as 130th for 2026 — that was the 2025 report; the 2026 report puts India at 127th.",
+          "Naming Jin Liqun as AIIB President in December 2026 — Zou Jiayi took over on 16 January 2026.",
+          "Thinking the FSR is yearly — the RBI publishes it twice a year.",
+          "Mixing the Global Gender Gap Report (WEF) with the Gender Inequality Index (part of UNDP's HDR)."
+        ],
+        "speed_tips": [
+          "Write the four ranks 38-127-131-94 on rough paper at the start of the GA section.",
+          "In \"head of organisation\" questions, look first for a name that changed in 2026 — it is often the trap or the answer."
+        ],
+        "remember": [
+          "RBI: FSR (June, December), Monetary Policy Report (April, October), Annual Report, Trend and Progress report.",
+          "IMF: WEO, GFSR. World Bank: GEP, WDR, B-READY. WEF: Gender Gap, Global Risks.",
+          "UNDP: HDR. WIPO: GII. SDSN: SDG Index. UNCTAD: World Investment Report.",
+          "India 2026: GII 38th; HDR 127th (HDI 0.700, \"high\" group for the first time); Gender Gap 131st; SDG Index 94th.",
+          "Heads: IMF Georgieva; World Bank Banga; WTO Okonjo-Iweala; ADB Kanda; AIIB Zou Jiayi; FATF Giles Thomson.",
+          "BRICS 2026: India chair; 18th summit, New Delhi, 12–13 Sept 2026; New Delhi Declaration; China chairs in 2027."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Match the report with its publisher: (i) World Economic Outlook, (ii) Global Economic Prospects, (iii) Financial Stability Report.",
+          "answer": "(i) IMF, (ii) World Bank, (iii) RBI.",
+          "options": [
+            "(i) IMF, (ii) World Bank, (iii) RBI",
+            "(i) World Bank, (ii) IMF, (iii) RBI",
+            "(i) IMF, (ii) WEF, (iii) SEBI",
+            "(i) WEF, (ii) World Bank, (iii) IMF",
+            "(i) IMF, (ii) World Bank, (iii) Ministry of Finance"
+          ],
+          "correct": "A",
+          "steps": [
+            "The World Economic Outlook is the IMF's flagship report.",
+            "Global Economic Prospects comes from the World Bank.",
+            "The Financial Stability Report is published by the RBI twice a year."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "In the Human Development Report 2026, India's HDI was 0.700. What rank did India get, and why was this value important?",
+          "answer": "127th; 0.700 is the cut-off for the \"high human development\" group, so India entered that group for the first time.",
+          "options": [
+            "130th; India stayed in the \"medium\" group",
+            "127th; India entered the \"very high\" group",
+            "127th; India entered the \"high human development\" group for the first time",
+            "94th; India entered the \"high\" group",
+            "131st; India fell to the \"low\" group"
+          ],
+          "correct": "C",
+          "steps": [
+            "The HDR 2026 was released on 1 December 2026.",
+            "India ranked 127th with an HDI of 0.700.",
+            "An HDI of 0.700 or more counts as \"high\", so this was a first for India."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Which organisations got a new head (or a new term for the head) in 2026?",
+          "answer": "AIIB (Zou Jiayi from 16 January), FATF (Giles Thomson from 1 July) and ADB (Masato Kanda's second term from 24 November).",
+          "options": [
+            "IMF, World Bank and WTO",
+            "AIIB, IMF and WTO",
+            "World Bank, FATF and NDB",
+            "ADB, IMF and World Bank",
+            "AIIB, FATF and ADB"
+          ],
+          "correct": "E",
+          "steps": [
+            "AIIB: Zou Jiayi succeeded Jin Liqun on 16 January 2026.",
+            "FATF: Giles Thomson began his presidency on 1 July 2026.",
+            "ADB: Masato Kanda began a second five-year term on 24 November 2026.",
+            "IMF, World Bank and WTO heads did not change in 2026."
+          ],
+          "difficulty": "medium"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-reports-indices-01",
+          "prompt": "The World Economic Outlook is published by:",
+          "options": [
+            "World Bank",
+            "World Economic Forum",
+            "International Monetary Fund",
+            "World Trade Organization",
+            "OECD"
+          ],
+          "answer": "C",
+          "explanation": "The World Economic Outlook is the IMF's flagship report, released in April and October. The World Bank's equivalent is Global Economic Prospects.",
+          "steps": [
+            "The World Economic Outlook is the IMF's flagship report, released in April and October.",
+            "The World Bank's equivalent is Global Economic Prospects."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-reports-indices-02",
+          "prompt": "The Financial Stability Report (FSR) in India is published by:",
+          "options": [
+            "Ministry of Finance",
+            "SEBI",
+            "NITI Aayog",
+            "IMF",
+            "Reserve Bank of India"
+          ],
+          "answer": "E",
+          "explanation": "The RBI publishes the Financial Stability Report twice a year, in June and December.",
+          "steps": [
+            "The RBI publishes the Financial Stability Report twice a year, in June and December."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-reports-indices-03",
+          "prompt": "What was India's rank in WIPO's Global Innovation Index 2026?",
+          "options": [
+            "38th",
+            "39th",
+            "40th",
+            "48th",
+            "35th"
+          ],
+          "answer": "A",
+          "explanation": "India ranked 38th of 139 economies in the Global Innovation Index 2026, the same as in 2025, and first among lower-middle-income economies.",
+          "steps": [
+            "India ranked 38th of 139 economies in the Global Innovation Index 2026, the same as in 2025, and first among lower-middle-income economies."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-reports-indices-04",
+          "prompt": "The Global Gender Gap Report is published by:",
+          "options": [
+            "UNDP",
+            "UN Women",
+            "World Bank",
+            "World Economic Forum",
+            "IMF"
+          ],
+          "answer": "D",
+          "explanation": "The Global Gender Gap Report comes from the World Economic Forum. UNDP's HDR has a separate Gender Inequality Index.",
+          "steps": [
+            "The Global Gender Gap Report comes from the World Economic Forum.",
+            "UNDP's HDR has a separate Gender Inequality Index."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-reports-indices-05",
+          "prompt": "Who became President of the Asian Infrastructure Investment Bank (AIIB) in January 2026?",
+          "options": [
+            "Jin Liqun",
+            "Zou Jiayi",
+            "Masato Kanda",
+            "Dilma Rousseff",
+            "Ajay Banga"
+          ],
+          "answer": "B",
+          "explanation": "Zou Jiayi, a former Vice Minister of Finance of China, took office as AIIB President on 16 January 2026, succeeding founding President Jin Liqun.",
+          "steps": [
+            "Zou Jiayi, a former Vice Minister of Finance of China, took office as AIIB President on 16 January 2026, succeeding founding President Jin Liqun."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-reports-indices-06",
+          "prompt": "In UNDP's Human Development Report 2026, released on 1 December 2026, India's rank was:",
+          "options": [
+            "130th",
+            "127th",
+            "132nd",
+            "134th",
+            "120th"
+          ],
+          "answer": "B",
+          "explanation": "India ranked 127th with an HDI of 0.700 and entered the high human development group for the first time. It was 130th in the 2025 report.",
+          "steps": [
+            "India ranked 127th with an HDI of 0.700 and entered the high human development group for the first time.",
+            "It was 130th in the 2025 report."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-reports-indices-07",
+          "prompt": "What was India's rank in the Sustainable Development Report (SDG Index) 2026?",
+          "options": [
+            "99th",
+            "109th",
+            "112th",
+            "85th",
+            "94th"
+          ],
+          "answer": "E",
+          "explanation": "India ranked 94th in the SDG Index 2026, up from 99th in 2025 and its best position so far.",
+          "steps": [
+            "India ranked 94th in the SDG Index 2026, up from 99th in 2025 and its best position so far."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-reports-indices-08",
+          "prompt": "Who became President of the Financial Action Task Force (FATF) on 1 July 2026?",
+          "options": [
+            "Elisa de Anda Madrazo",
+            "T. Raja Kumar",
+            "Giles Thomson",
+            "Vivek Aggarwal",
+            "Marcus Pleyer"
+          ],
+          "answer": "C",
+          "explanation": "Giles Thomson of the UK began his FATF presidency on 1 July 2026 for 2026–2028, succeeding Elisa de Anda Madrazo of Mexico.",
+          "steps": [
+            "Giles Thomson of the UK began his FATF presidency on 1 July 2026 for 2026–2028, succeeding Elisa de Anda Madrazo of Mexico."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-reports-indices-09",
+          "prompt": "The 18th BRICS Summit, which adopted the New Delhi Declaration, was held in:",
+          "options": [
+            "New Delhi, September 2026",
+            "Rio de Janeiro, July 2026",
+            "Kazan, October 2026",
+            "Beijing, September 2026",
+            "Johannesburg, August 2026"
+          ],
+          "answer": "A",
+          "explanation": "India, as BRICS chair for 2026, hosted the 18th summit at Bharat Mandapam, New Delhi on 12–13 September 2026.",
+          "steps": [
+            "India, as BRICS chair for 2026, hosted the 18th summit at Bharat Mandapam, New Delhi on 12–13 September 2026."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-reports-indices-10",
+          "prompt": "The report 'Global Economic Prospects' is published by:",
+          "options": [
+            "IMF",
+            "World Economic Forum",
+            "UNCTAD",
+            "World Bank",
+            "Asian Development Bank"
+          ],
+          "answer": "D",
+          "explanation": "Global Economic Prospects is the World Bank's twice-yearly report (January and June) on world growth.",
+          "steps": [
+            "Global Economic Prospects is the World Bank's twice-yearly report (January and June) on world growth."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-reports-indices-11",
+          "prompt": "Consider the following statements about the Human Development Report 2026:\nI. India's HDI value was 0.700.\nII. India entered the high human development category for the first time.\nIII. India ranked above Sri Lanka.\nWhich of the statements is/are correct?",
+          "options": [
+            "Only I and II",
+            "Only I",
+            "Only II and III",
+            "I, II and III",
+            "Only III"
+          ],
+          "answer": "A",
+          "explanation": "India's HDI reached 0.700, taking it into the high human development group for the first time at rank 127. Sri Lanka ranks well above India, so III is false.",
+          "steps": [
+            "India's HDI reached 0.700, taking it into the high human development group for the first time at rank 127.",
+            "Sri Lanka ranks well above India, so III is false."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-reports-indices-12",
+          "prompt": "Which of the following pairs of organisation and head (as of December 2026) is INCORRECT?",
+          "options": [
+            "IMF – Kristalina Georgieva",
+            "World Bank – Ajay Banga",
+            "WTO – Ngozi Okonjo-Iweala",
+            "ADB – Masato Kanda",
+            "AIIB – Jin Liqun"
+          ],
+          "answer": "E",
+          "explanation": "Jin Liqun's term at AIIB ended on 15 January 2026 and Zou Jiayi took over. The other pairs are correct; Masato Kanda began a second ADB term on 24 November 2026.",
+          "steps": [
+            "Jin Liqun's term at AIIB ended on 15 January 2026 and Zou Jiayi took over.",
+            "The other pairs are correct; Masato Kanda began a second ADB term on 24 November 2026."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-reports-indices-13",
+          "prompt": "How often does the RBI publish its Monetary Policy Report?",
+          "options": [
+            "Once a month",
+            "Once a quarter",
+            "Once every six months",
+            "Once a year",
+            "After every MPC meeting"
+          ],
+          "answer": "C",
+          "explanation": "The RBI Act requires a Monetary Policy Report every six months; it comes with the April and October policies.",
+          "steps": [
+            "The RBI Act requires a Monetary Policy Report every six months; it comes with the April and October policies."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-reports-indices-14",
+          "prompt": "Which Indian official was appointed Vice-President of the FATF for July 2026 to June 2027?",
+          "options": [
+            "Ajay Seth",
+            "Vivek Aggarwal",
+            "Sanjay Malhotra",
+            "Swaminathan J",
+            "V. Anantha Nageswaran"
+          ],
+          "answer": "B",
+          "explanation": "The FATF Plenary appointed India's Vivek Aggarwal as Vice-President for July 2026 – June 2027, alongside incoming President Giles Thomson.",
+          "steps": [
+            "The FATF Plenary appointed India's Vivek Aggarwal as Vice-President for July 2026 – June 2027, alongside incoming President Giles Thomson."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-reports-indices-15",
+          "prompt": "Which statement about the Global Gender Gap Index 2026 is correct?",
+          "options": [
+            "India ranked 127th and Norway was first",
+            "India ranked 108th and Finland was first",
+            "India ranked 131st and Iceland lost the top spot to Finland",
+            "India ranked 131st, the same as the year before, and Iceland stayed first",
+            "India ranked 94th and Iceland stayed first"
+          ],
+          "answer": "D",
+          "explanation": "In the WEF's Global Gender Gap Index 2026 India stayed at 131st, and Iceland kept the top rank for the 17th year in a row.",
+          "steps": [
+            "In the WEF's Global Gender Gap Index 2026 India stayed at 131st, and Iceland kept the top rank for the 17th year in a row."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

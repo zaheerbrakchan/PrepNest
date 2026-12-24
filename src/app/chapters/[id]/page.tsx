@@ -91,7 +91,7 @@ export default async function ChapterPage({ params, searchParams }: { params: Pr
           color: chapter.color,
           track: chapter.track,
           next: nextRows[0] ? { href: `/chapters/${nextRows[0].id}`, title: nextRows[0].title } : null,
-        notesHref: chapter.subject_kind === "descriptive" ? null : `/revision/notes?subject=${chapter.subject_slug}#${chapter.slug}`,
+        notesHref: chapter.subject_kind === "descriptive" ? null : `/revision/notes?subject=${chapter.subject_slug}&topic=${chapter.slug}`,
         }}
         lesson={cleanLesson(chapter.lesson as Lesson, chapter.slug)}
         examples={examples.map((e) => ({ ...e, diagram: diagramFor(chapter.slug, e.diagram) }))}

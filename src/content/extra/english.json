@@ -1,0 +1,905 @@
+{
+  "questions": {
+    "reading-comprehension": [
+      {
+        "id": "ext-rc-01",
+        "passage": "In many Indian villages, the nearest public library is a bus ride away, and for a child whose family cannot spare the fare, it might as well be in another country. Over the past decade, however, a quiet movement has begun to change this. Small groups of teachers, retired officials and young graduates have started community libraries in spare rooms, temple courtyards and even old shipping containers. Most of them begin with a few hundred donated books and a single volunteer who keeps the door open in the evenings.\n\nThe results have surprised even the founders. Children who once had only their school textbooks now borrow storybooks, comics and simple science books. Teachers report that regular visitors read more fluently and speak more confidently in class. Parents, many of whom never finished school themselves, often come along to read newspapers or to ask for help in filling up forms. In this way, the library slowly becomes more than a store of books; it becomes a meeting place where the whole community learns.\n\nRunning such a library, though, is far from easy. Donations tend to arrive in a rush when a project is new and then dry up. Books written in English or for city readers often sit untouched because they have little to do with village life. Volunteers move away for jobs, and without someone to manage it, a library can close within months. The most successful projects have therefore learnt a few lessons. They stock books in the local language, invite children to choose new titles, and train older students to take charge so that the library does not depend on a single person.\n\nSome state governments have now begun to support these efforts by offering small grants and space in panchayat buildings. Supporters welcome the help but warn that the spirit of the movement must not be lost. A library works best, they argue, when the community feels that it belongs to them and not to an office far away. If that sense of ownership can be kept alive, these modest rooms full of books may do more for rural education than many expensive schemes.",
+        "prompt": "Which of the following best expresses the main idea of the passage?",
+        "options": [
+          "Village children do not like reading books in English.",
+          "State governments should take over all community libraries.",
+          "Community libraries are helping village children and families learn, but they need local relevance and community ownership to last.",
+          "Community libraries have failed because donations always stop.",
+          "Retired officials are the only people who can run a village library."
+        ],
+        "answer": "C",
+        "explanation": "The passage describes the benefits of community libraries (paras 1–2), the problems in running them (para 3) and the need for community ownership (para 4) — only this option covers all of it. 'Failed' is contradicted by the success stories.",
+        "steps": [
+          "Para 1: volunteers start libraries in villages.",
+          "Para 2: children and parents benefit.",
+          "Para 3: problems — donations stop, unsuitable books, volunteers leave — and lessons learnt.",
+          "Para 4: government help is welcome, but community ownership must stay.",
+          "Only the option that mentions both benefits and the need for local ownership covers every paragraph."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rc-02",
+        "passage": "In many Indian villages, the nearest public library is a bus ride away, and for a child whose family cannot spare the fare, it might as well be in another country. Over the past decade, however, a quiet movement has begun to change this. Small groups of teachers, retired officials and young graduates have started community libraries in spare rooms, temple courtyards and even old shipping containers. Most of them begin with a few hundred donated books and a single volunteer who keeps the door open in the evenings.\n\nThe results have surprised even the founders. Children who once had only their school textbooks now borrow storybooks, comics and simple science books. Teachers report that regular visitors read more fluently and speak more confidently in class. Parents, many of whom never finished school themselves, often come along to read newspapers or to ask for help in filling up forms. In this way, the library slowly becomes more than a store of books; it becomes a meeting place where the whole community learns.\n\nRunning such a library, though, is far from easy. Donations tend to arrive in a rush when a project is new and then dry up. Books written in English or for city readers often sit untouched because they have little to do with village life. Volunteers move away for jobs, and without someone to manage it, a library can close within months. The most successful projects have therefore learnt a few lessons. They stock books in the local language, invite children to choose new titles, and train older students to take charge so that the library does not depend on a single person.\n\nSome state governments have now begun to support these efforts by offering small grants and space in panchayat buildings. Supporters welcome the help but warn that the spirit of the movement must not be lost. A library works best, they argue, when the community feels that it belongs to them and not to an office far away. If that sense of ownership can be kept alive, these modest rooms full of books may do more for rural education than many expensive schemes.",
+        "prompt": "According to the passage, why do some books in these libraries remain unread?",
+        "options": [
+          "They are written in English or for city readers and have little to do with village life.",
+          "The libraries are open only in the evenings.",
+          "Children are not allowed to borrow them.",
+          "They are too expensive to be lent out.",
+          "Teachers have told children not to read them."
+        ],
+        "answer": "A",
+        "explanation": "Para 3 says directly: 'Books written in English or for city readers often sit untouched because they have little to do with village life.' Evening opening hours are mentioned, but not as the reason books go unread.",
+        "steps": [
+          "Find the phrase 'sit untouched' in para 3 — it means 'remain unread'.",
+          "The reason given right after it: 'because they have little to do with village life'.",
+          "The other options are either not mentioned or not linked to unread books."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rc-03",
+        "passage": "In many Indian villages, the nearest public library is a bus ride away, and for a child whose family cannot spare the fare, it might as well be in another country. Over the past decade, however, a quiet movement has begun to change this. Small groups of teachers, retired officials and young graduates have started community libraries in spare rooms, temple courtyards and even old shipping containers. Most of them begin with a few hundred donated books and a single volunteer who keeps the door open in the evenings.\n\nThe results have surprised even the founders. Children who once had only their school textbooks now borrow storybooks, comics and simple science books. Teachers report that regular visitors read more fluently and speak more confidently in class. Parents, many of whom never finished school themselves, often come along to read newspapers or to ask for help in filling up forms. In this way, the library slowly becomes more than a store of books; it becomes a meeting place where the whole community learns.\n\nRunning such a library, though, is far from easy. Donations tend to arrive in a rush when a project is new and then dry up. Books written in English or for city readers often sit untouched because they have little to do with village life. Volunteers move away for jobs, and without someone to manage it, a library can close within months. The most successful projects have therefore learnt a few lessons. They stock books in the local language, invite children to choose new titles, and train older students to take charge so that the library does not depend on a single person.\n\nSome state governments have now begun to support these efforts by offering small grants and space in panchayat buildings. Supporters welcome the help but warn that the spirit of the movement must not be lost. A library works best, they argue, when the community feels that it belongs to them and not to an office far away. If that sense of ownership can be kept alive, these modest rooms full of books may do more for rural education than many expensive schemes.",
+        "prompt": "Which of the following is NOT mentioned in the passage as a benefit of community libraries?",
+        "options": [
+          "Children borrow storybooks, comics and simple science books.",
+          "Regular visitors read more fluently.",
+          "Regular visitors speak more confidently in class.",
+          "Parents get help in filling up forms.",
+          "Children score higher marks in board examinations."
+        ],
+        "answer": "E",
+        "explanation": "Para 2 mentions borrowing storybooks, reading more fluently, speaking more confidently and parents getting help with forms. Board examination marks are never mentioned.",
+        "steps": [
+          "Para 2 lists the benefits — tick each option against it.",
+          "Storybooks ✓, fluent reading ✓, confident speaking ✓, help with forms ✓.",
+          "Higher board marks — not in the passage, so this is the answer."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rc-04",
+        "passage": "In many Indian villages, the nearest public library is a bus ride away, and for a child whose family cannot spare the fare, it might as well be in another country. Over the past decade, however, a quiet movement has begun to change this. Small groups of teachers, retired officials and young graduates have started community libraries in spare rooms, temple courtyards and even old shipping containers. Most of them begin with a few hundred donated books and a single volunteer who keeps the door open in the evenings.\n\nThe results have surprised even the founders. Children who once had only their school textbooks now borrow storybooks, comics and simple science books. Teachers report that regular visitors read more fluently and speak more confidently in class. Parents, many of whom never finished school themselves, often come along to read newspapers or to ask for help in filling up forms. In this way, the library slowly becomes more than a store of books; it becomes a meeting place where the whole community learns.\n\nRunning such a library, though, is far from easy. Donations tend to arrive in a rush when a project is new and then dry up. Books written in English or for city readers often sit untouched because they have little to do with village life. Volunteers move away for jobs, and without someone to manage it, a library can close within months. The most successful projects have therefore learnt a few lessons. They stock books in the local language, invite children to choose new titles, and train older students to take charge so that the library does not depend on a single person.\n\nSome state governments have now begun to support these efforts by offering small grants and space in panchayat buildings. Supporters welcome the help but warn that the spirit of the movement must not be lost. A library works best, they argue, when the community feels that it belongs to them and not to an office far away. If that sense of ownership can be kept alive, these modest rooms full of books may do more for rural education than many expensive schemes.",
+        "prompt": "Which word is closest in meaning to 'modest' as used in the passage ('these modest rooms full of books')?",
+        "options": [
+          "shy",
+          "small and simple",
+          "proud",
+          "costly",
+          "crowded"
+        ],
+        "answer": "B",
+        "explanation": "The writer contrasts these small, plain rooms with 'many expensive schemes', so 'modest' here means small and simple. 'Shy' is a meaning of modest for people, not for rooms.",
+        "steps": [
+          "Read the full sentence: 'these modest rooms … may do more … than many expensive schemes'.",
+          "The contrast is between something plain and cheap and something expensive.",
+          "So modest = small and simple. 'Shy' describes people; 'costly' is the opposite idea."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rc-05",
+        "passage": "In many Indian villages, the nearest public library is a bus ride away, and for a child whose family cannot spare the fare, it might as well be in another country. Over the past decade, however, a quiet movement has begun to change this. Small groups of teachers, retired officials and young graduates have started community libraries in spare rooms, temple courtyards and even old shipping containers. Most of them begin with a few hundred donated books and a single volunteer who keeps the door open in the evenings.\n\nThe results have surprised even the founders. Children who once had only their school textbooks now borrow storybooks, comics and simple science books. Teachers report that regular visitors read more fluently and speak more confidently in class. Parents, many of whom never finished school themselves, often come along to read newspapers or to ask for help in filling up forms. In this way, the library slowly becomes more than a store of books; it becomes a meeting place where the whole community learns.\n\nRunning such a library, though, is far from easy. Donations tend to arrive in a rush when a project is new and then dry up. Books written in English or for city readers often sit untouched because they have little to do with village life. Volunteers move away for jobs, and without someone to manage it, a library can close within months. The most successful projects have therefore learnt a few lessons. They stock books in the local language, invite children to choose new titles, and train older students to take charge so that the library does not depend on a single person.\n\nSome state governments have now begun to support these efforts by offering small grants and space in panchayat buildings. Supporters welcome the help but warn that the spirit of the movement must not be lost. A library works best, they argue, when the community feels that it belongs to them and not to an office far away. If that sense of ownership can be kept alive, these modest rooms full of books may do more for rural education than many expensive schemes.",
+        "prompt": "Which of the following is most nearly OPPOSITE in meaning to 'dry up' as used in the passage ('Donations tend to arrive in a rush … and then dry up')?",
+        "options": [
+          "stop",
+          "decline",
+          "disappear",
+          "pour in",
+          "shrink"
+        ],
+        "answer": "D",
+        "explanation": "'Dry up' here means to stop coming. Its opposite is 'pour in' (arrive in large amounts). Stop, decline, disappear and shrink are all similar in meaning to 'dry up', not opposite.",
+        "steps": [
+          "Meaning in context: donations come in a rush and then stop — 'dry up' = stop coming.",
+          "We need the opposite: arrive in large numbers.",
+          "'Pour in' = arrive in large amounts ✓. The other four all mean stopping or reducing."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rc-06",
+        "passage": "In many Indian villages, the nearest public library is a bus ride away, and for a child whose family cannot spare the fare, it might as well be in another country. Over the past decade, however, a quiet movement has begun to change this. Small groups of teachers, retired officials and young graduates have started community libraries in spare rooms, temple courtyards and even old shipping containers. Most of them begin with a few hundred donated books and a single volunteer who keeps the door open in the evenings.\n\nThe results have surprised even the founders. Children who once had only their school textbooks now borrow storybooks, comics and simple science books. Teachers report that regular visitors read more fluently and speak more confidently in class. Parents, many of whom never finished school themselves, often come along to read newspapers or to ask for help in filling up forms. In this way, the library slowly becomes more than a store of books; it becomes a meeting place where the whole community learns.\n\nRunning such a library, though, is far from easy. Donations tend to arrive in a rush when a project is new and then dry up. Books written in English or for city readers often sit untouched because they have little to do with village life. Volunteers move away for jobs, and without someone to manage it, a library can close within months. The most successful projects have therefore learnt a few lessons. They stock books in the local language, invite children to choose new titles, and train older students to take charge so that the library does not depend on a single person.\n\nSome state governments have now begun to support these efforts by offering small grants and space in panchayat buildings. Supporters welcome the help but warn that the spirit of the movement must not be lost. A library works best, they argue, when the community feels that it belongs to them and not to an office far away. If that sense of ownership can be kept alive, these modest rooms full of books may do more for rural education than many expensive schemes.",
+        "prompt": "What can be inferred about why successful libraries train older students to take charge?",
+        "options": [
+          "So that the library keeps running even if a volunteer moves away.",
+          "Because older students are paid by the government to run libraries.",
+          "Because teachers refuse to work in libraries.",
+          "So that younger children are not allowed to choose books.",
+          "Because older students read faster than adults."
+        ],
+        "answer": "A",
+        "explanation": "The passage says volunteers move away and a library 'can close within months', and older students are trained 'so that the library does not depend on a single person'. So the aim is continuity. The other options add ideas the passage never gives.",
+        "steps": [
+          "Problem stated in para 3: volunteers leave and the library can close.",
+          "Solution: train older students 'so that the library does not depend on a single person'.",
+          "Join the two: more people in charge → library survives when one leaves."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rc-07",
+        "passage": "For millions of people in northern India, the Himalayan glaciers are not a distant wonder but a daily necessity. Meltwater from these slowly moving rivers of ice feeds streams that irrigate fields, run small hydropower plants and fill village water tanks through the dry months before the monsoon. In Ladakh and parts of Jammu and Kashmir, where rainfall is scarce, the timing of this melt can decide whether a family harvests one crop or none.\n\nScientists who have measured these glaciers for decades agree on the broad picture: most of them are losing ice, and the pace has quickened since the turn of the century. Warmer winters mean that less snow builds up to replace what melts each summer. Soot from vehicles, brick kilns and forest fires settles on the ice, darkening its surface so that it absorbs more sunlight and melts faster still.\n\nParadoxically, the immediate effect in some valleys has been more water, not less. As glaciers shrink, they release ice that has been stored for centuries, and rivers may run higher for a few decades. This apparent abundance is deceptive. Once a glacier has thinned beyond a certain point, the meltwater begins to decline, and communities that have expanded their farms on the strength of the extra flow may find themselves worse off than before. Rapid melting also creates new lakes behind loose walls of rock and debris, and if such a wall gives way, the resulting flood can sweep away bridges and villages downstream within minutes.\n\nNone of this means that mountain communities are helpless. In Ladakh, engineers and farmers have built 'ice stupas', cone-shaped towers of frozen water that store winter streams and release them slowly in spring, when fields need watering most. Better monitoring of glacial lakes, early-warning sirens and limits on construction in flood paths can save lives. Cleaner fuels in nearby towns would reduce the soot that speeds up melting.\n\nSuch local measures, however valuable, cannot by themselves halt a process driven by global warming. They can buy time and protect lives, but the long-term fate of the glaciers depends on decisions about emissions taken far from the mountains. For the people of the Himalaya, the message is sobering: adapt they must, but they cannot adapt their way out of a problem they did little to create.",
+        "prompt": "Which of the following is the most suitable title for the passage?",
+        "options": [
+          "Ice Stupas: Ladakh's Answer to Climate Change",
+          "Shrinking Ice, Uncertain Water: The Himalayan Glacier Challenge",
+          "Why Himalayan Rivers Will Always Have More Water",
+          "The Tourism Value of Himalayan Glaciers",
+          "Brick Kilns and Air Pollution in Indian Cities"
+        ],
+        "answer": "B",
+        "explanation": "The passage covers why glaciers matter, why they are shrinking, the risks this creates and what can and cannot be done — the first title covers all of this. 'Ice Stupas' is only one example from para 4, and the passage says local measures cannot solve the problem.",
+        "steps": [
+          "Note each paragraph's point: importance → causes of melting → false abundance and floods → local measures → limits of local measures.",
+          "A title must cover the whole passage, not one example.",
+          "'Ice Stupas' is too narrow; 'Always Have More Water' is contradicted; tourism and city pollution are not the topic."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rc-08",
+        "passage": "For millions of people in northern India, the Himalayan glaciers are not a distant wonder but a daily necessity. Meltwater from these slowly moving rivers of ice feeds streams that irrigate fields, run small hydropower plants and fill village water tanks through the dry months before the monsoon. In Ladakh and parts of Jammu and Kashmir, where rainfall is scarce, the timing of this melt can decide whether a family harvests one crop or none.\n\nScientists who have measured these glaciers for decades agree on the broad picture: most of them are losing ice, and the pace has quickened since the turn of the century. Warmer winters mean that less snow builds up to replace what melts each summer. Soot from vehicles, brick kilns and forest fires settles on the ice, darkening its surface so that it absorbs more sunlight and melts faster still.\n\nParadoxically, the immediate effect in some valleys has been more water, not less. As glaciers shrink, they release ice that has been stored for centuries, and rivers may run higher for a few decades. This apparent abundance is deceptive. Once a glacier has thinned beyond a certain point, the meltwater begins to decline, and communities that have expanded their farms on the strength of the extra flow may find themselves worse off than before. Rapid melting also creates new lakes behind loose walls of rock and debris, and if such a wall gives way, the resulting flood can sweep away bridges and villages downstream within minutes.\n\nNone of this means that mountain communities are helpless. In Ladakh, engineers and farmers have built 'ice stupas', cone-shaped towers of frozen water that store winter streams and release them slowly in spring, when fields need watering most. Better monitoring of glacial lakes, early-warning sirens and limits on construction in flood paths can save lives. Cleaner fuels in nearby towns would reduce the soot that speeds up melting.\n\nSuch local measures, however valuable, cannot by themselves halt a process driven by global warming. They can buy time and protect lives, but the long-term fate of the glaciers depends on decisions about emissions taken far from the mountains. For the people of the Himalaya, the message is sobering: adapt they must, but they cannot adapt their way out of a problem they did little to create.",
+        "prompt": "Why does the author describe the increase in river flow in some valleys as 'deceptive'?",
+        "options": [
+          "Because scientists have measured the flow wrongly for decades.",
+          "Because the extra water is too polluted by soot to be used.",
+          "Because the rivers are actually fed by monsoon rain, not glaciers.",
+          "Because farmers have hidden the real amount of water they use.",
+          "Because the extra water comes from stored ice that will run out, after which the flow will fall."
+        ],
+        "answer": "E",
+        "explanation": "The higher flow comes from glaciers releasing 'ice that has been stored for centuries'; once a glacier thins enough, 'the meltwater begins to decline'. So the abundance looks good but is temporary. Soot is mentioned as a cause of melting, not as a reason the water is unusable.",
+        "steps": [
+          "Find 'deceptive' in para 3 and read the sentences around it.",
+          "Before: rivers run higher because stored ice is being released.",
+          "After: beyond a point, meltwater declines and communities may be worse off.",
+          "So 'deceptive' = looks like a gain, but is temporary."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rc-09",
+        "passage": "For millions of people in northern India, the Himalayan glaciers are not a distant wonder but a daily necessity. Meltwater from these slowly moving rivers of ice feeds streams that irrigate fields, run small hydropower plants and fill village water tanks through the dry months before the monsoon. In Ladakh and parts of Jammu and Kashmir, where rainfall is scarce, the timing of this melt can decide whether a family harvests one crop or none.\n\nScientists who have measured these glaciers for decades agree on the broad picture: most of them are losing ice, and the pace has quickened since the turn of the century. Warmer winters mean that less snow builds up to replace what melts each summer. Soot from vehicles, brick kilns and forest fires settles on the ice, darkening its surface so that it absorbs more sunlight and melts faster still.\n\nParadoxically, the immediate effect in some valleys has been more water, not less. As glaciers shrink, they release ice that has been stored for centuries, and rivers may run higher for a few decades. This apparent abundance is deceptive. Once a glacier has thinned beyond a certain point, the meltwater begins to decline, and communities that have expanded their farms on the strength of the extra flow may find themselves worse off than before. Rapid melting also creates new lakes behind loose walls of rock and debris, and if such a wall gives way, the resulting flood can sweep away bridges and villages downstream within minutes.\n\nNone of this means that mountain communities are helpless. In Ladakh, engineers and farmers have built 'ice stupas', cone-shaped towers of frozen water that store winter streams and release them slowly in spring, when fields need watering most. Better monitoring of glacial lakes, early-warning sirens and limits on construction in flood paths can save lives. Cleaner fuels in nearby towns would reduce the soot that speeds up melting.\n\nSuch local measures, however valuable, cannot by themselves halt a process driven by global warming. They can buy time and protect lives, but the long-term fate of the glaciers depends on decisions about emissions taken far from the mountains. For the people of the Himalaya, the message is sobering: adapt they must, but they cannot adapt their way out of a problem they did little to create.",
+        "prompt": "Which of the following is true according to the passage?",
+        "options": [
+          "Most Himalayan glaciers have been gaining ice since 2000.",
+          "Ice stupas store summer rain and release it in winter.",
+          "Floods from glacial lakes usually give villages several days of warning.",
+          "Soot settling on glaciers makes them absorb more sunlight.",
+          "Local measures alone can stop the glaciers from melting."
+        ],
+        "answer": "D",
+        "explanation": "Para 2 says soot darkens the ice 'so that it absorbs more sunlight'. Ice stupas store winter streams and release them in spring (not summer rain into winter), floods strike 'within minutes', and local measures 'cannot by themselves halt' the melting.",
+        "steps": [
+          "Check each option against the passage.",
+          "Gaining ice ✗ (most are losing ice). Ice stupas ✗ (winter streams → spring).",
+          "Several days of warning ✗ ('within minutes'). Local measures alone ✗ (last paragraph).",
+          "Soot → darker surface → more sunlight absorbed ✓."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rc-10",
+        "passage": "For millions of people in northern India, the Himalayan glaciers are not a distant wonder but a daily necessity. Meltwater from these slowly moving rivers of ice feeds streams that irrigate fields, run small hydropower plants and fill village water tanks through the dry months before the monsoon. In Ladakh and parts of Jammu and Kashmir, where rainfall is scarce, the timing of this melt can decide whether a family harvests one crop or none.\n\nScientists who have measured these glaciers for decades agree on the broad picture: most of them are losing ice, and the pace has quickened since the turn of the century. Warmer winters mean that less snow builds up to replace what melts each summer. Soot from vehicles, brick kilns and forest fires settles on the ice, darkening its surface so that it absorbs more sunlight and melts faster still.\n\nParadoxically, the immediate effect in some valleys has been more water, not less. As glaciers shrink, they release ice that has been stored for centuries, and rivers may run higher for a few decades. This apparent abundance is deceptive. Once a glacier has thinned beyond a certain point, the meltwater begins to decline, and communities that have expanded their farms on the strength of the extra flow may find themselves worse off than before. Rapid melting also creates new lakes behind loose walls of rock and debris, and if such a wall gives way, the resulting flood can sweep away bridges and villages downstream within minutes.\n\nNone of this means that mountain communities are helpless. In Ladakh, engineers and farmers have built 'ice stupas', cone-shaped towers of frozen water that store winter streams and release them slowly in spring, when fields need watering most. Better monitoring of glacial lakes, early-warning sirens and limits on construction in flood paths can save lives. Cleaner fuels in nearby towns would reduce the soot that speeds up melting.\n\nSuch local measures, however valuable, cannot by themselves halt a process driven by global warming. They can buy time and protect lives, but the long-term fate of the glaciers depends on decisions about emissions taken far from the mountains. For the people of the Himalaya, the message is sobering: adapt they must, but they cannot adapt their way out of a problem they did little to create.",
+        "prompt": "Which word is closest in meaning to 'sobering' as used in the passage ('the message is sobering')?",
+        "options": [
+          "intoxicating",
+          "comforting",
+          "serious and thought-provoking",
+          "confusing",
+          "exaggerated"
+        ],
+        "answer": "C",
+        "explanation": "The message — communities must adapt but cannot escape the problem on their own — is grave and makes one think seriously, so 'sobering' means serious and thought-provoking. 'Comforting' is the opposite of the mood of the last paragraph.",
+        "steps": [
+          "Read what the message is: adapt they must, but adaptation alone cannot solve it.",
+          "That is a serious, worrying conclusion.",
+          "Sobering = making one serious and thoughtful. 'Intoxicating' is the opposite sense of 'sober'; 'comforting' does not match a worrying message."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rc-11",
+        "passage": "For millions of people in northern India, the Himalayan glaciers are not a distant wonder but a daily necessity. Meltwater from these slowly moving rivers of ice feeds streams that irrigate fields, run small hydropower plants and fill village water tanks through the dry months before the monsoon. In Ladakh and parts of Jammu and Kashmir, where rainfall is scarce, the timing of this melt can decide whether a family harvests one crop or none.\n\nScientists who have measured these glaciers for decades agree on the broad picture: most of them are losing ice, and the pace has quickened since the turn of the century. Warmer winters mean that less snow builds up to replace what melts each summer. Soot from vehicles, brick kilns and forest fires settles on the ice, darkening its surface so that it absorbs more sunlight and melts faster still.\n\nParadoxically, the immediate effect in some valleys has been more water, not less. As glaciers shrink, they release ice that has been stored for centuries, and rivers may run higher for a few decades. This apparent abundance is deceptive. Once a glacier has thinned beyond a certain point, the meltwater begins to decline, and communities that have expanded their farms on the strength of the extra flow may find themselves worse off than before. Rapid melting also creates new lakes behind loose walls of rock and debris, and if such a wall gives way, the resulting flood can sweep away bridges and villages downstream within minutes.\n\nNone of this means that mountain communities are helpless. In Ladakh, engineers and farmers have built 'ice stupas', cone-shaped towers of frozen water that store winter streams and release them slowly in spring, when fields need watering most. Better monitoring of glacial lakes, early-warning sirens and limits on construction in flood paths can save lives. Cleaner fuels in nearby towns would reduce the soot that speeds up melting.\n\nSuch local measures, however valuable, cannot by themselves halt a process driven by global warming. They can buy time and protect lives, but the long-term fate of the glaciers depends on decisions about emissions taken far from the mountains. For the people of the Himalaya, the message is sobering: adapt they must, but they cannot adapt their way out of a problem they did little to create.",
+        "prompt": "Which of the following is most nearly OPPOSITE in meaning to 'scarce' as used in the passage ('where rainfall is scarce')?",
+        "options": [
+          "plentiful",
+          "rare",
+          "insufficient",
+          "seasonal",
+          "uncertain"
+        ],
+        "answer": "A",
+        "explanation": "'Scarce' means in short supply; the opposite is 'plentiful'. 'Rare' and 'insufficient' are synonyms of scarce, while 'seasonal' and 'uncertain' are unrelated.",
+        "steps": [
+          "Meaning in context: Ladakh gets little rain — scarce = in short supply.",
+          "Opposite = available in large amounts.",
+          "Plentiful ✓. Rare and insufficient are synonyms (traps)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rc-12",
+        "passage": "For millions of people in northern India, the Himalayan glaciers are not a distant wonder but a daily necessity. Meltwater from these slowly moving rivers of ice feeds streams that irrigate fields, run small hydropower plants and fill village water tanks through the dry months before the monsoon. In Ladakh and parts of Jammu and Kashmir, where rainfall is scarce, the timing of this melt can decide whether a family harvests one crop or none.\n\nScientists who have measured these glaciers for decades agree on the broad picture: most of them are losing ice, and the pace has quickened since the turn of the century. Warmer winters mean that less snow builds up to replace what melts each summer. Soot from vehicles, brick kilns and forest fires settles on the ice, darkening its surface so that it absorbs more sunlight and melts faster still.\n\nParadoxically, the immediate effect in some valleys has been more water, not less. As glaciers shrink, they release ice that has been stored for centuries, and rivers may run higher for a few decades. This apparent abundance is deceptive. Once a glacier has thinned beyond a certain point, the meltwater begins to decline, and communities that have expanded their farms on the strength of the extra flow may find themselves worse off than before. Rapid melting also creates new lakes behind loose walls of rock and debris, and if such a wall gives way, the resulting flood can sweep away bridges and villages downstream within minutes.\n\nNone of this means that mountain communities are helpless. In Ladakh, engineers and farmers have built 'ice stupas', cone-shaped towers of frozen water that store winter streams and release them slowly in spring, when fields need watering most. Better monitoring of glacial lakes, early-warning sirens and limits on construction in flood paths can save lives. Cleaner fuels in nearby towns would reduce the soot that speeds up melting.\n\nSuch local measures, however valuable, cannot by themselves halt a process driven by global warming. They can buy time and protect lives, but the long-term fate of the glaciers depends on decisions about emissions taken far from the mountains. For the people of the Himalaya, the message is sobering: adapt they must, but they cannot adapt their way out of a problem they did little to create.",
+        "prompt": "The author's attitude towards the problem described in the passage can best be described as:",
+        "options": [
+          "alarmist and hopeless",
+          "concerned but realistic",
+          "indifferent",
+          "unreservedly optimistic",
+          "sarcastic"
+        ],
+        "answer": "B",
+        "explanation": "The author is worried about the glaciers but notes that communities 'are not helpless' and that local measures 'can buy time', while admitting they cannot solve the problem alone — concerned but realistic. 'Hopeless' is ruled out by 'None of this means that mountain communities are helpless'.",
+        "steps": [
+          "Paras 2–3 show concern about melting and floods.",
+          "Para 4 offers practical solutions — so not hopeless.",
+          "Para 5 admits their limits — so not blindly optimistic.",
+          "Concern + balance = concerned but realistic."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rc-13",
+        "passage": "A generation ago, the problem of information was scarcity: a student who wanted to learn about volcanoes had to find the right book in the right library. Today the problem is the opposite. A smartphone offers more articles, videos and opinions than anyone could consume in a lifetime, and the real contest is no longer for information but for attention.\n\nMuch of what we see online is chosen not by us but by recommendation algorithms, programs that study what we click, watch and share and then offer more of the same. Their designers did not set out to harm anyone. The aim was simply to keep users engaged, because engaged users see more advertisements. Yet this narrow goal has side effects. Content that provokes anger or fear tends to be shared more widely than calm, careful reporting, so feeds gradually tilt towards the sensational. A person who watches one video doubting a vaccine may soon be shown dozens, until a fringe view begins to look like common sense.\n\nCritics describe the result as an 'echo chamber', a space in which people hear only voices that agree with them. Some researchers believe the term is overused, pointing out that most people still come across a variety of views, even if they ignore many of them. What is less disputed is the effect on concentration. Constant notifications break attention into small fragments, and many users report finding it harder to read a long article or a book without reaching for their phone.\n\nThe answer, most experts agree, is not to abandon technology but to use it more deliberately. Some countries now require large platforms to explain how their recommendations work and to offer feeds that are not personalised. Schools are beginning to teach digital literacy: how to check a source, how to spot a manipulated image, how to notice when an app is designed to keep one scrolling. Individuals, too, can switch off non-essential alerts and set aside hours free of screens.\n\nTechnology has always shaped the way people think, from the printing press to the radio. What is different now is the speed and precision with which it can learn our habits. Whether that power serves us or exploits us will depend less on the machines than on the rules and habits we choose to build around them.",
+        "prompt": "Which of the following best expresses the central idea of the passage?",
+        "options": [
+          "Smartphones should be banned in schools because they reduce concentration.",
+          "Research has proved that echo chambers do not exist.",
+          "The printing press changed human thinking more than the internet has.",
+          "Algorithms built to hold our attention have harmful side effects, which can be managed through rules, education and personal habits.",
+          "Advertisers deliberately spread false information to make money."
+        ],
+        "answer": "D",
+        "explanation": "The passage explains how attention-seeking algorithms cause harm (sensational feeds, poor concentration) and says the answer is to use technology deliberately through regulation, digital literacy and personal habits. A school ban is never suggested, and the author says the answer is 'not to abandon technology'.",
+        "steps": [
+          "Para 1: the contest is now for attention.",
+          "Paras 2–3: algorithms cause side effects — sensational feeds, echo chambers, broken concentration.",
+          "Para 4: solutions — rules, digital literacy, personal habits.",
+          "Para 5: outcome depends on the rules and habits we build.",
+          "Only the first option combines the problem with the remedies."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rc-14",
+        "passage": "A generation ago, the problem of information was scarcity: a student who wanted to learn about volcanoes had to find the right book in the right library. Today the problem is the opposite. A smartphone offers more articles, videos and opinions than anyone could consume in a lifetime, and the real contest is no longer for information but for attention.\n\nMuch of what we see online is chosen not by us but by recommendation algorithms, programs that study what we click, watch and share and then offer more of the same. Their designers did not set out to harm anyone. The aim was simply to keep users engaged, because engaged users see more advertisements. Yet this narrow goal has side effects. Content that provokes anger or fear tends to be shared more widely than calm, careful reporting, so feeds gradually tilt towards the sensational. A person who watches one video doubting a vaccine may soon be shown dozens, until a fringe view begins to look like common sense.\n\nCritics describe the result as an 'echo chamber', a space in which people hear only voices that agree with them. Some researchers believe the term is overused, pointing out that most people still come across a variety of views, even if they ignore many of them. What is less disputed is the effect on concentration. Constant notifications break attention into small fragments, and many users report finding it harder to read a long article or a book without reaching for their phone.\n\nThe answer, most experts agree, is not to abandon technology but to use it more deliberately. Some countries now require large platforms to explain how their recommendations work and to offer feeds that are not personalised. Schools are beginning to teach digital literacy: how to check a source, how to spot a manipulated image, how to notice when an app is designed to keep one scrolling. Individuals, too, can switch off non-essential alerts and set aside hours free of screens.\n\nTechnology has always shaped the way people think, from the printing press to the radio. What is different now is the speed and precision with which it can learn our habits. Whether that power serves us or exploits us will depend less on the machines than on the rules and habits we choose to build around them.",
+        "prompt": "According to the passage, why do social media feeds gradually 'tilt towards the sensational'?",
+        "options": [
+          "Because designers deliberately wanted to spread fear among users.",
+          "Because governments require platforms to show exciting content.",
+          "Because algorithms promote what gets shared, and content provoking anger or fear is shared more than calm reporting.",
+          "Because careful reporting is no longer being produced.",
+          "Because users have asked for more sensational videos."
+        ],
+        "answer": "C",
+        "explanation": "Algorithms offer 'more of the same' to keep users engaged, and 'content that provokes anger or fear tends to be shared more widely' — so feeds drift towards it. The passage says designers 'did not set out to harm anyone', which rules out deliberate intent.",
+        "steps": [
+          "Algorithms aim to keep users engaged and show more of what is clicked and shared.",
+          "Angry or fearful content is shared more widely.",
+          "Result: such content is pushed more often → feeds tilt towards the sensational.",
+          "Designers' intent is explicitly denied, so 'deliberately' is wrong."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rc-15",
+        "passage": "A generation ago, the problem of information was scarcity: a student who wanted to learn about volcanoes had to find the right book in the right library. Today the problem is the opposite. A smartphone offers more articles, videos and opinions than anyone could consume in a lifetime, and the real contest is no longer for information but for attention.\n\nMuch of what we see online is chosen not by us but by recommendation algorithms, programs that study what we click, watch and share and then offer more of the same. Their designers did not set out to harm anyone. The aim was simply to keep users engaged, because engaged users see more advertisements. Yet this narrow goal has side effects. Content that provokes anger or fear tends to be shared more widely than calm, careful reporting, so feeds gradually tilt towards the sensational. A person who watches one video doubting a vaccine may soon be shown dozens, until a fringe view begins to look like common sense.\n\nCritics describe the result as an 'echo chamber', a space in which people hear only voices that agree with them. Some researchers believe the term is overused, pointing out that most people still come across a variety of views, even if they ignore many of them. What is less disputed is the effect on concentration. Constant notifications break attention into small fragments, and many users report finding it harder to read a long article or a book without reaching for their phone.\n\nThe answer, most experts agree, is not to abandon technology but to use it more deliberately. Some countries now require large platforms to explain how their recommendations work and to offer feeds that are not personalised. Schools are beginning to teach digital literacy: how to check a source, how to spot a manipulated image, how to notice when an app is designed to keep one scrolling. Individuals, too, can switch off non-essential alerts and set aside hours free of screens.\n\nTechnology has always shaped the way people think, from the printing press to the radio. What is different now is the speed and precision with which it can learn our habits. Whether that power serves us or exploits us will depend less on the machines than on the rules and habits we choose to build around them.",
+        "prompt": "Which of the following is NOT mentioned in the passage as a way to deal with the problem?",
+        "options": [
+          "Requiring platforms to explain how their recommendations work",
+          "Offering feeds that are not personalised",
+          "Teaching students how to check a source",
+          "Switching off non-essential alerts",
+          "Banning all advertising on social media platforms"
+        ],
+        "answer": "E",
+        "explanation": "Para 4 mentions explaining recommendations, non-personalised feeds, digital literacy (checking sources) and switching off alerts. Banning advertising is never proposed, even though advertising is mentioned as the reason platforms want engagement.",
+        "steps": [
+          "Para 4 lists the remedies — tick each option against it.",
+          "Explain recommendations ✓, non-personalised feeds ✓, check a source ✓, switch off alerts ✓.",
+          "Advertising appears only in para 2 as the motive, not as something to ban."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rc-16",
+        "passage": "A generation ago, the problem of information was scarcity: a student who wanted to learn about volcanoes had to find the right book in the right library. Today the problem is the opposite. A smartphone offers more articles, videos and opinions than anyone could consume in a lifetime, and the real contest is no longer for information but for attention.\n\nMuch of what we see online is chosen not by us but by recommendation algorithms, programs that study what we click, watch and share and then offer more of the same. Their designers did not set out to harm anyone. The aim was simply to keep users engaged, because engaged users see more advertisements. Yet this narrow goal has side effects. Content that provokes anger or fear tends to be shared more widely than calm, careful reporting, so feeds gradually tilt towards the sensational. A person who watches one video doubting a vaccine may soon be shown dozens, until a fringe view begins to look like common sense.\n\nCritics describe the result as an 'echo chamber', a space in which people hear only voices that agree with them. Some researchers believe the term is overused, pointing out that most people still come across a variety of views, even if they ignore many of them. What is less disputed is the effect on concentration. Constant notifications break attention into small fragments, and many users report finding it harder to read a long article or a book without reaching for their phone.\n\nThe answer, most experts agree, is not to abandon technology but to use it more deliberately. Some countries now require large platforms to explain how their recommendations work and to offer feeds that are not personalised. Schools are beginning to teach digital literacy: how to check a source, how to spot a manipulated image, how to notice when an app is designed to keep one scrolling. Individuals, too, can switch off non-essential alerts and set aside hours free of screens.\n\nTechnology has always shaped the way people think, from the printing press to the radio. What is different now is the speed and precision with which it can learn our habits. Whether that power serves us or exploits us will depend less on the machines than on the rules and habits we choose to build around them.",
+        "prompt": "Why does the author mention the printing press and the radio in the last paragraph?",
+        "options": [
+          "To show that technology shaping human thought is not new, though today's speed and precision are.",
+          "To argue that older technologies were more harmful than smartphones.",
+          "To suggest that people should return to reading printed books.",
+          "To prove that the radio caused echo chambers before the internet.",
+          "To praise inventors of the past over modern engineers."
+        ],
+        "answer": "A",
+        "explanation": "The author says technology 'has always shaped the way people think' and then adds 'What is different now is the speed and precision' — so the examples show the influence is old while its scale is new. Nothing compares which technology was more harmful.",
+        "steps": [
+          "Read the two sentences together: 'has always shaped…' + 'What is different now…'.",
+          "The examples establish continuity — influence is not new.",
+          "The next sentence marks the difference — speed and precision.",
+          "No comparison of harm, and no call to go back to books."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rc-17",
+        "passage": "A generation ago, the problem of information was scarcity: a student who wanted to learn about volcanoes had to find the right book in the right library. Today the problem is the opposite. A smartphone offers more articles, videos and opinions than anyone could consume in a lifetime, and the real contest is no longer for information but for attention.\n\nMuch of what we see online is chosen not by us but by recommendation algorithms, programs that study what we click, watch and share and then offer more of the same. Their designers did not set out to harm anyone. The aim was simply to keep users engaged, because engaged users see more advertisements. Yet this narrow goal has side effects. Content that provokes anger or fear tends to be shared more widely than calm, careful reporting, so feeds gradually tilt towards the sensational. A person who watches one video doubting a vaccine may soon be shown dozens, until a fringe view begins to look like common sense.\n\nCritics describe the result as an 'echo chamber', a space in which people hear only voices that agree with them. Some researchers believe the term is overused, pointing out that most people still come across a variety of views, even if they ignore many of them. What is less disputed is the effect on concentration. Constant notifications break attention into small fragments, and many users report finding it harder to read a long article or a book without reaching for their phone.\n\nThe answer, most experts agree, is not to abandon technology but to use it more deliberately. Some countries now require large platforms to explain how their recommendations work and to offer feeds that are not personalised. Schools are beginning to teach digital literacy: how to check a source, how to spot a manipulated image, how to notice when an app is designed to keep one scrolling. Individuals, too, can switch off non-essential alerts and set aside hours free of screens.\n\nTechnology has always shaped the way people think, from the printing press to the radio. What is different now is the speed and precision with which it can learn our habits. Whether that power serves us or exploits us will depend less on the machines than on the rules and habits we choose to build around them.",
+        "prompt": "Which word is closest in meaning to 'fringe' as used in the passage ('a fringe view begins to look like common sense')?",
+        "options": [
+          "popular",
+          "held by only a small minority",
+          "scientific",
+          "official",
+          "moderate"
+        ],
+        "answer": "B",
+        "explanation": "A 'fringe view' is one held by very few people, far from the mainstream; the passage contrasts it with 'common sense', which most people accept. 'Popular' is the opposite.",
+        "steps": [
+          "The sentence contrasts a 'fringe view' with 'common sense'.",
+          "Common sense = what most people believe; so fringe = what very few believe.",
+          "Popular and moderate are near-opposites; scientific and official do not fit."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rc-18",
+        "passage": "A generation ago, the problem of information was scarcity: a student who wanted to learn about volcanoes had to find the right book in the right library. Today the problem is the opposite. A smartphone offers more articles, videos and opinions than anyone could consume in a lifetime, and the real contest is no longer for information but for attention.\n\nMuch of what we see online is chosen not by us but by recommendation algorithms, programs that study what we click, watch and share and then offer more of the same. Their designers did not set out to harm anyone. The aim was simply to keep users engaged, because engaged users see more advertisements. Yet this narrow goal has side effects. Content that provokes anger or fear tends to be shared more widely than calm, careful reporting, so feeds gradually tilt towards the sensational. A person who watches one video doubting a vaccine may soon be shown dozens, until a fringe view begins to look like common sense.\n\nCritics describe the result as an 'echo chamber', a space in which people hear only voices that agree with them. Some researchers believe the term is overused, pointing out that most people still come across a variety of views, even if they ignore many of them. What is less disputed is the effect on concentration. Constant notifications break attention into small fragments, and many users report finding it harder to read a long article or a book without reaching for their phone.\n\nThe answer, most experts agree, is not to abandon technology but to use it more deliberately. Some countries now require large platforms to explain how their recommendations work and to offer feeds that are not personalised. Schools are beginning to teach digital literacy: how to check a source, how to spot a manipulated image, how to notice when an app is designed to keep one scrolling. Individuals, too, can switch off non-essential alerts and set aside hours free of screens.\n\nTechnology has always shaped the way people think, from the printing press to the radio. What is different now is the speed and precision with which it can learn our habits. Whether that power serves us or exploits us will depend less on the machines than on the rules and habits we choose to build around them.",
+        "prompt": "Which of the following is most nearly OPPOSITE in meaning to 'deliberately' as used in the passage ('to use it more deliberately')?",
+        "options": [
+          "carefully",
+          "intentionally",
+          "slowly",
+          "thoughtlessly",
+          "rarely"
+        ],
+        "answer": "D",
+        "explanation": "'Deliberately' here means with conscious thought and purpose, so its opposite is 'thoughtlessly'. 'Carefully' and 'intentionally' are synonyms; 'slowly' and 'rarely' describe speed and frequency, not purpose.",
+        "steps": [
+          "Context: instead of scrolling without thinking, use technology with conscious choice.",
+          "Deliberately = with thought and purpose.",
+          "Opposite = without thought → thoughtlessly. 'Carefully' and 'intentionally' are traps (synonyms)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rc-19",
+        "passage": "When a central bank announces that it will aim to keep inflation at four per cent, it is making a promise that sounds modest but carries considerable weight. Under a framework of inflation targeting, the bank's main instrument, the short-term interest rate, is set with one overriding objective: to steer price rises towards a publicly declared number. India adopted such a framework in 2016, entrusting a Monetary Policy Committee with the task of keeping consumer price inflation within a band of two to six per cent.\n\nThe logic behind the arrangement rests less on interest rates themselves than on expectations. If workers, firms and lenders believe that inflation will stay close to the target, they set wages, prices and loan rates accordingly, and the belief becomes partly self-fulfilling. A credible target, in other words, does some of the central bank's work for it. Conversely, a bank that repeatedly misses its target, or appears to bend to political pressure, finds that each subsequent rise in rates must be steeper to achieve the same effect.\n\nCritics raise several objections. In an economy where food accounts for a large share of household spending, inflation is often driven by poor monsoons or disrupted supply chains, shocks that interest rates can do little to correct. Raising rates in response may slow investment and employment without bringing down the price of onions. Others argue that a single-minded focus on prices tempts policymakers to neglect growth, particularly when the economy is already weak.\n\nDefenders reply that the framework is more flexible than its name suggests. The tolerance band exists precisely so that the committee can look through temporary supply shocks rather than react to every spike in vegetable prices. The committee is also free to give weight to growth when inflation is comfortably within range. What the framework rules out is not discretion but drift: the gradual acceptance of high inflation as normal, which in earlier decades eroded savings and hurt the poor most, since they have little protection against rising prices.\n\nThe experience of recent years suggests that the truth lies somewhere between these positions. Inflation targeting has not insulated India from global shocks, nor could any monetary arrangement do so. But by anchoring expectations, it has arguably made those shocks less persistent. Its success will ultimately depend on something no formula can guarantee: the willingness of institutions to defend their independence when the pressure to abandon a target is greatest.",
+        "prompt": "Which of the following best captures the central argument of the passage?",
+        "options": [
+          "Inflation targeting has failed in India because interest rates cannot control food prices.",
+          "India should replace inflation targeting with a target for economic growth.",
+          "Inflation targeting has made India immune to global economic shocks.",
+          "Poor monsoons are the only cause of inflation in India.",
+          "Inflation targeting works largely through credible expectations and, despite valid criticisms, has made shocks less persistent, though its success depends on institutional independence."
+        ],
+        "answer": "E",
+        "explanation": "The passage explains how the framework works (expectations), presents critics and defenders, and concludes that the truth lies between them while success depends on independence. 'Failed' ignores the defenders and the conclusion; 'immune' is contradicted by 'has not insulated India from global shocks'.",
+        "steps": [
+          "Para 1–2: what the framework is and why it works — expectations.",
+          "Para 3: criticisms (food shocks, neglect of growth).",
+          "Para 4: defence (flexibility, avoiding drift).",
+          "Para 5: balanced verdict + dependence on independence.",
+          "Only the first option includes the mechanism, the balance and the condition."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rc-20",
+        "passage": "When a central bank announces that it will aim to keep inflation at four per cent, it is making a promise that sounds modest but carries considerable weight. Under a framework of inflation targeting, the bank's main instrument, the short-term interest rate, is set with one overriding objective: to steer price rises towards a publicly declared number. India adopted such a framework in 2016, entrusting a Monetary Policy Committee with the task of keeping consumer price inflation within a band of two to six per cent.\n\nThe logic behind the arrangement rests less on interest rates themselves than on expectations. If workers, firms and lenders believe that inflation will stay close to the target, they set wages, prices and loan rates accordingly, and the belief becomes partly self-fulfilling. A credible target, in other words, does some of the central bank's work for it. Conversely, a bank that repeatedly misses its target, or appears to bend to political pressure, finds that each subsequent rise in rates must be steeper to achieve the same effect.\n\nCritics raise several objections. In an economy where food accounts for a large share of household spending, inflation is often driven by poor monsoons or disrupted supply chains, shocks that interest rates can do little to correct. Raising rates in response may slow investment and employment without bringing down the price of onions. Others argue that a single-minded focus on prices tempts policymakers to neglect growth, particularly when the economy is already weak.\n\nDefenders reply that the framework is more flexible than its name suggests. The tolerance band exists precisely so that the committee can look through temporary supply shocks rather than react to every spike in vegetable prices. The committee is also free to give weight to growth when inflation is comfortably within range. What the framework rules out is not discretion but drift: the gradual acceptance of high inflation as normal, which in earlier decades eroded savings and hurt the poor most, since they have little protection against rising prices.\n\nThe experience of recent years suggests that the truth lies somewhere between these positions. Inflation targeting has not insulated India from global shocks, nor could any monetary arrangement do so. But by anchoring expectations, it has arguably made those shocks less persistent. Its success will ultimately depend on something no formula can guarantee: the willingness of institutions to defend their independence when the pressure to abandon a target is greatest.",
+        "prompt": "What does the author mean by saying that 'a credible target … does some of the central bank's work for it'?",
+        "options": [
+          "A credible target allows the central bank to stop setting interest rates altogether.",
+          "When people trust the target, their own wage, price and loan decisions help keep inflation near it, so less rate action is needed.",
+          "Commercial banks take over the central bank's responsibilities once a target is announced.",
+          "The government shares the burden of controlling inflation with the central bank.",
+          "A credible target guarantees that inflation will always equal four per cent."
+        ],
+        "answer": "B",
+        "explanation": "The passage says that if people believe inflation will stay near target, 'they set wages, prices and loan rates accordingly, and the belief becomes partly self-fulfilling'. So expectations do part of the job, reducing how hard the bank must act. 'Stop setting rates altogether' goes too far — the word is 'some' of the work.",
+        "steps": [
+          "Read the sentence just before: belief → wages, prices, loan rates set accordingly → self-fulfilling.",
+          "So public behaviour itself pulls inflation towards the target.",
+          "The bank therefore needs smaller rate moves — 'some of the work'.",
+          "Extreme options ('altogether', 'always', 'guarantees') overstate the claim."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rc-21",
+        "passage": "When a central bank announces that it will aim to keep inflation at four per cent, it is making a promise that sounds modest but carries considerable weight. Under a framework of inflation targeting, the bank's main instrument, the short-term interest rate, is set with one overriding objective: to steer price rises towards a publicly declared number. India adopted such a framework in 2016, entrusting a Monetary Policy Committee with the task of keeping consumer price inflation within a band of two to six per cent.\n\nThe logic behind the arrangement rests less on interest rates themselves than on expectations. If workers, firms and lenders believe that inflation will stay close to the target, they set wages, prices and loan rates accordingly, and the belief becomes partly self-fulfilling. A credible target, in other words, does some of the central bank's work for it. Conversely, a bank that repeatedly misses its target, or appears to bend to political pressure, finds that each subsequent rise in rates must be steeper to achieve the same effect.\n\nCritics raise several objections. In an economy where food accounts for a large share of household spending, inflation is often driven by poor monsoons or disrupted supply chains, shocks that interest rates can do little to correct. Raising rates in response may slow investment and employment without bringing down the price of onions. Others argue that a single-minded focus on prices tempts policymakers to neglect growth, particularly when the economy is already weak.\n\nDefenders reply that the framework is more flexible than its name suggests. The tolerance band exists precisely so that the committee can look through temporary supply shocks rather than react to every spike in vegetable prices. The committee is also free to give weight to growth when inflation is comfortably within range. What the framework rules out is not discretion but drift: the gradual acceptance of high inflation as normal, which in earlier decades eroded savings and hurt the poor most, since they have little protection against rising prices.\n\nThe experience of recent years suggests that the truth lies somewhere between these positions. Inflation targeting has not insulated India from global shocks, nor could any monetary arrangement do so. But by anchoring expectations, it has arguably made those shocks less persistent. Its success will ultimately depend on something no formula can guarantee: the willingness of institutions to defend their independence when the pressure to abandon a target is greatest.",
+        "prompt": "According to the defenders of the framework, what does inflation targeting rule out?",
+        "options": [
+          "All use of judgement by the Monetary Policy Committee",
+          "Any attention to economic growth",
+          "A gradual acceptance of high inflation as normal",
+          "Responding to temporary supply shocks with patience",
+          "Changes in the short-term interest rate"
+        ],
+        "answer": "C",
+        "explanation": "The passage says: 'What the framework rules out is not discretion but drift: the gradual acceptance of high inflation as normal.' 'All use of judgement' is the closest trap, but judgement (discretion) is exactly what the passage says is NOT ruled out.",
+        "steps": [
+          "Locate 'rules out' in para 4.",
+          "'Not discretion but drift' — discretion (judgement) stays; drift goes.",
+          "Drift is defined right after the colon: gradual acceptance of high inflation as normal.",
+          "Growth can be weighed and supply shocks can be looked through, so those options are wrong."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rc-22",
+        "passage": "When a central bank announces that it will aim to keep inflation at four per cent, it is making a promise that sounds modest but carries considerable weight. Under a framework of inflation targeting, the bank's main instrument, the short-term interest rate, is set with one overriding objective: to steer price rises towards a publicly declared number. India adopted such a framework in 2016, entrusting a Monetary Policy Committee with the task of keeping consumer price inflation within a band of two to six per cent.\n\nThe logic behind the arrangement rests less on interest rates themselves than on expectations. If workers, firms and lenders believe that inflation will stay close to the target, they set wages, prices and loan rates accordingly, and the belief becomes partly self-fulfilling. A credible target, in other words, does some of the central bank's work for it. Conversely, a bank that repeatedly misses its target, or appears to bend to political pressure, finds that each subsequent rise in rates must be steeper to achieve the same effect.\n\nCritics raise several objections. In an economy where food accounts for a large share of household spending, inflation is often driven by poor monsoons or disrupted supply chains, shocks that interest rates can do little to correct. Raising rates in response may slow investment and employment without bringing down the price of onions. Others argue that a single-minded focus on prices tempts policymakers to neglect growth, particularly when the economy is already weak.\n\nDefenders reply that the framework is more flexible than its name suggests. The tolerance band exists precisely so that the committee can look through temporary supply shocks rather than react to every spike in vegetable prices. The committee is also free to give weight to growth when inflation is comfortably within range. What the framework rules out is not discretion but drift: the gradual acceptance of high inflation as normal, which in earlier decades eroded savings and hurt the poor most, since they have little protection against rising prices.\n\nThe experience of recent years suggests that the truth lies somewhere between these positions. Inflation targeting has not insulated India from global shocks, nor could any monetary arrangement do so. But by anchoring expectations, it has arguably made those shocks less persistent. Its success will ultimately depend on something no formula can guarantee: the willingness of institutions to defend their independence when the pressure to abandon a target is greatest.",
+        "prompt": "The author's stance towards inflation targeting can best be described as:",
+        "options": [
+          "balanced, acknowledging its limits while broadly recognising its value",
+          "dismissive of the critics' concerns",
+          "strongly opposed to the framework",
+          "neutral to the point of indifference",
+          "uncritically celebratory"
+        ],
+        "answer": "A",
+        "explanation": "The author gives the critics a fair hearing, says the truth 'lies somewhere between these positions', and credits the framework with making shocks 'arguably' less persistent — a balanced, broadly appreciative stance. 'Dismissive' fails because the author accepts that interest rates 'can do little' against food shocks.",
+        "steps": [
+          "Para 3 presents criticisms without mocking them → not dismissive.",
+          "Para 5: 'the truth lies somewhere between' → balanced.",
+          "'Arguably made those shocks less persistent' → some credit, carefully hedged.",
+          "Not indifferent (the author draws a conclusion) and not celebratory (limits admitted)."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rc-23",
+        "passage": "When a central bank announces that it will aim to keep inflation at four per cent, it is making a promise that sounds modest but carries considerable weight. Under a framework of inflation targeting, the bank's main instrument, the short-term interest rate, is set with one overriding objective: to steer price rises towards a publicly declared number. India adopted such a framework in 2016, entrusting a Monetary Policy Committee with the task of keeping consumer price inflation within a band of two to six per cent.\n\nThe logic behind the arrangement rests less on interest rates themselves than on expectations. If workers, firms and lenders believe that inflation will stay close to the target, they set wages, prices and loan rates accordingly, and the belief becomes partly self-fulfilling. A credible target, in other words, does some of the central bank's work for it. Conversely, a bank that repeatedly misses its target, or appears to bend to political pressure, finds that each subsequent rise in rates must be steeper to achieve the same effect.\n\nCritics raise several objections. In an economy where food accounts for a large share of household spending, inflation is often driven by poor monsoons or disrupted supply chains, shocks that interest rates can do little to correct. Raising rates in response may slow investment and employment without bringing down the price of onions. Others argue that a single-minded focus on prices tempts policymakers to neglect growth, particularly when the economy is already weak.\n\nDefenders reply that the framework is more flexible than its name suggests. The tolerance band exists precisely so that the committee can look through temporary supply shocks rather than react to every spike in vegetable prices. The committee is also free to give weight to growth when inflation is comfortably within range. What the framework rules out is not discretion but drift: the gradual acceptance of high inflation as normal, which in earlier decades eroded savings and hurt the poor most, since they have little protection against rising prices.\n\nThe experience of recent years suggests that the truth lies somewhere between these positions. Inflation targeting has not insulated India from global shocks, nor could any monetary arrangement do so. But by anchoring expectations, it has arguably made those shocks less persistent. Its success will ultimately depend on something no formula can guarantee: the willingness of institutions to defend their independence when the pressure to abandon a target is greatest.",
+        "prompt": "Which word is closest in meaning to 'eroded' as used in the passage ('which in earlier decades eroded savings')?",
+        "options": [
+          "protected",
+          "suddenly multiplied",
+          "exposed",
+          "gradually reduced",
+          "restored"
+        ],
+        "answer": "D",
+        "explanation": "High inflation over time lowers the real value of savings little by little, so 'eroded' means gradually reduced. 'Exposed' is a tempting physical association but does not describe what happened to savings.",
+        "steps": [
+          "Context: long periods of high inflation and their effect on savings.",
+          "Inflation lowers the purchasing power of money slowly.",
+          "Eroded = worn away gradually → gradually reduced. Protected and restored are opposites."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rc-24",
+        "passage": "When a central bank announces that it will aim to keep inflation at four per cent, it is making a promise that sounds modest but carries considerable weight. Under a framework of inflation targeting, the bank's main instrument, the short-term interest rate, is set with one overriding objective: to steer price rises towards a publicly declared number. India adopted such a framework in 2016, entrusting a Monetary Policy Committee with the task of keeping consumer price inflation within a band of two to six per cent.\n\nThe logic behind the arrangement rests less on interest rates themselves than on expectations. If workers, firms and lenders believe that inflation will stay close to the target, they set wages, prices and loan rates accordingly, and the belief becomes partly self-fulfilling. A credible target, in other words, does some of the central bank's work for it. Conversely, a bank that repeatedly misses its target, or appears to bend to political pressure, finds that each subsequent rise in rates must be steeper to achieve the same effect.\n\nCritics raise several objections. In an economy where food accounts for a large share of household spending, inflation is often driven by poor monsoons or disrupted supply chains, shocks that interest rates can do little to correct. Raising rates in response may slow investment and employment without bringing down the price of onions. Others argue that a single-minded focus on prices tempts policymakers to neglect growth, particularly when the economy is already weak.\n\nDefenders reply that the framework is more flexible than its name suggests. The tolerance band exists precisely so that the committee can look through temporary supply shocks rather than react to every spike in vegetable prices. The committee is also free to give weight to growth when inflation is comfortably within range. What the framework rules out is not discretion but drift: the gradual acceptance of high inflation as normal, which in earlier decades eroded savings and hurt the poor most, since they have little protection against rising prices.\n\nThe experience of recent years suggests that the truth lies somewhere between these positions. Inflation targeting has not insulated India from global shocks, nor could any monetary arrangement do so. But by anchoring expectations, it has arguably made those shocks less persistent. Its success will ultimately depend on something no formula can guarantee: the willingness of institutions to defend their independence when the pressure to abandon a target is greatest.",
+        "prompt": "Which of the following is most nearly OPPOSITE in meaning to 'persistent' as used in the passage ('made those shocks less persistent')?",
+        "options": [
+          "lasting",
+          "stubborn",
+          "short-lived",
+          "frequent",
+          "severe"
+        ],
+        "answer": "C",
+        "explanation": "'Persistent' here means continuing for a long time; its opposite is 'short-lived'. 'Lasting' and 'stubborn' are synonyms, while 'frequent' (how often) and 'severe' (how strong) describe different qualities.",
+        "steps": [
+          "Context: anchored expectations stop shocks from dragging on.",
+          "Persistent = lasting a long time.",
+          "Opposite = lasting a short time → short-lived. 'Frequent' is a trap — it is about how often, not how long."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "cloze-test": [
+      {
+        "id": "ext-cloze-01",
+        "passage": "Meera started working at a small firm in Jammu and, like many young earners, spent most of her salary within days. A colleague (16) her to open a recurring deposit, which would take a fixed sum from her account every month. At first the amount seemed too small to (17) any difference. After two years, however, she was surprised to see how much had (18) up. The deposit also earned interest, (19) her money grew even when she did nothing. Today Meera advises every new employee to save a part of their income before spending (20) rest.",
+        "prompt": "Which word fits blank (16)?",
+        "options": [
+          "advised",
+          "forbade",
+          "refused",
+          "doubted",
+          "blamed"
+        ],
+        "answer": "A",
+        "explanation": "The colleague gave Meera a useful suggestion, and she followed it — so 'advised her to open'. 'Forbade her to open' is grammatical but means the opposite of what happened.",
+        "steps": [
+          "Pattern: '___ her to open a recurring deposit'.",
+          "Meera later has savings, so she did open it — the colleague encouraged her.",
+          "Advised ✓. Forbade (did not allow) contradicts the story; refused/doubted/blamed don't take 'her to open'."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-cloze-02",
+        "passage": "Meera started working at a small firm in Jammu and, like many young earners, spent most of her salary within days. A colleague (16) her to open a recurring deposit, which would take a fixed sum from her account every month. At first the amount seemed too small to (17) any difference. After two years, however, she was surprised to see how much had (18) up. The deposit also earned interest, (19) her money grew even when she did nothing. Today Meera advises every new employee to save a part of their income before spending (20) rest.",
+        "prompt": "Which word fits blank (17)?",
+        "options": [
+          "do",
+          "take",
+          "make",
+          "give",
+          "have"
+        ],
+        "answer": "C",
+        "explanation": "The fixed expression is 'make a difference'. 'Do a difference' or 'take a difference' are not used in English.",
+        "steps": [
+          "Words after the blank: 'any difference'.",
+          "The natural collocation is 'make a difference'.",
+          "do/take/give/have + difference are not standard English."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-cloze-03",
+        "passage": "Meera started working at a small firm in Jammu and, like many young earners, spent most of her salary within days. A colleague (16) her to open a recurring deposit, which would take a fixed sum from her account every month. At first the amount seemed too small to (17) any difference. After two years, however, she was surprised to see how much had (18) up. The deposit also earned interest, (19) her money grew even when she did nothing. Today Meera advises every new employee to save a part of their income before spending (20) rest.",
+        "prompt": "Which word fits blank (18)?",
+        "options": [
+          "given",
+          "looked",
+          "broken",
+          "taken",
+          "added"
+        ],
+        "answer": "E",
+        "explanation": "'Add up' means to grow into a large total bit by bit — exactly what small monthly deposits do. 'Given up' (stopped) and 'broken up' (separated) don't fit savings growing.",
+        "steps": [
+          "The word after the blank is 'up' → a phrasal verb.",
+          "Meaning: small monthly amounts became a big total.",
+          "Add up = accumulate ✓. Give up, look up, break up, take up have other meanings."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-cloze-04",
+        "passage": "Meera started working at a small firm in Jammu and, like many young earners, spent most of her salary within days. A colleague (16) her to open a recurring deposit, which would take a fixed sum from her account every month. At first the amount seemed too small to (17) any difference. After two years, however, she was surprised to see how much had (18) up. The deposit also earned interest, (19) her money grew even when she did nothing. Today Meera advises every new employee to save a part of their income before spending (20) rest.",
+        "prompt": "Which word fits blank (19)?",
+        "options": [
+          "but",
+          "so",
+          "although",
+          "unless",
+          "because"
+        ],
+        "answer": "B",
+        "explanation": "Earning interest is the cause, and money growing is the result — cause → result needs 'so'. 'Because' would wrongly make the growth the cause of the interest.",
+        "steps": [
+          "Part 1: the deposit earned interest (cause).",
+          "Part 2: her money grew even when she did nothing (result).",
+          "Cause, result → 'so'. 'Because' reverses the logic; 'but/although' show contrast."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-cloze-05",
+        "passage": "Meera started working at a small firm in Jammu and, like many young earners, spent most of her salary within days. A colleague (16) her to open a recurring deposit, which would take a fixed sum from her account every month. At first the amount seemed too small to (17) any difference. After two years, however, she was surprised to see how much had (18) up. The deposit also earned interest, (19) her money grew even when she did nothing. Today Meera advises every new employee to save a part of their income before spending (20) rest.",
+        "prompt": "Which word fits blank (20)?",
+        "options": [
+          "a",
+          "an",
+          "their",
+          "the",
+          "some"
+        ],
+        "answer": "D",
+        "explanation": "'The rest' is the fixed phrase for what remains of a known amount (here, the income). 'A rest' means a break, and 'their rest' is not used in this sense.",
+        "steps": [
+          "Meaning: save a part first, then spend what is left.",
+          "'What is left' = 'the rest' (specific, so 'the').",
+          "'A rest' = a break; 'their rest/some rest' change the meaning."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-cloze-06",
+        "passage": "When prices rise faster than incomes, families are forced to cut back on what they buy. To (21) inflation, the Reserve Bank of India may raise the repo rate, the rate at which it lends to commercial banks. Banks, in turn, pass on the higher cost to borrowers, making loans for homes and cars more (22). As borrowing becomes costlier, people spend less and demand (23). This eases the pressure on prices. The tool, however, has its limits. If inflation is (24) by a poor harvest rather than by excess demand, a rate hike may hurt growth without bringing prices down. That is why the central bank must (25) every decision carefully.",
+        "prompt": "Which word fits blank (21)?",
+        "options": [
+          "boost",
+          "curb",
+          "ignore",
+          "spark",
+          "welcome"
+        ],
+        "answer": "B",
+        "explanation": "Raising the repo rate is meant to control rising prices, so the RBI does it 'to curb inflation'. 'Boost' and 'spark' mean increase — the opposite of the aim described.",
+        "steps": [
+          "The passage explains how a rate hike 'eases the pressure on prices'.",
+          "So the goal is to restrain inflation.",
+          "Curb = restrain ✓. Boost/spark = increase; ignore/welcome don't fit a policy against rising prices."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-cloze-07",
+        "passage": "When prices rise faster than incomes, families are forced to cut back on what they buy. To (21) inflation, the Reserve Bank of India may raise the repo rate, the rate at which it lends to commercial banks. Banks, in turn, pass on the higher cost to borrowers, making loans for homes and cars more (22). As borrowing becomes costlier, people spend less and demand (23). This eases the pressure on prices. The tool, however, has its limits. If inflation is (24) by a poor harvest rather than by excess demand, a rate hike may hurt growth without bringing prices down. That is why the central bank must (25) every decision carefully.",
+        "prompt": "Which word fits blank (22)?",
+        "options": [
+          "affordable",
+          "attractive",
+          "frequent",
+          "expensive",
+          "popular"
+        ],
+        "answer": "D",
+        "explanation": "Banks pass on 'the higher cost' to borrowers, so loans become more expensive; the next sentence confirms 'borrowing becomes costlier'. 'Affordable' is the exact opposite.",
+        "steps": [
+          "Clue before: banks pass on the higher cost.",
+          "Clue after: 'As borrowing becomes costlier…'.",
+          "Higher cost → more expensive ✓. Affordable/attractive/popular contradict this."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-cloze-08",
+        "passage": "When prices rise faster than incomes, families are forced to cut back on what they buy. To (21) inflation, the Reserve Bank of India may raise the repo rate, the rate at which it lends to commercial banks. Banks, in turn, pass on the higher cost to borrowers, making loans for homes and cars more (22). As borrowing becomes costlier, people spend less and demand (23). This eases the pressure on prices. The tool, however, has its limits. If inflation is (24) by a poor harvest rather than by excess demand, a rate hike may hurt growth without bringing prices down. That is why the central bank must (25) every decision carefully.",
+        "prompt": "Which word fits blank (23)?",
+        "options": [
+          "slows",
+          "rises",
+          "doubles",
+          "accelerates",
+          "multiplies"
+        ],
+        "answer": "A",
+        "explanation": "When people spend less, demand weakens — it 'slows', which is why pressure on prices eases. 'Rises', 'accelerates' and the rest would increase price pressure.",
+        "steps": [
+          "'People spend less and demand ___' — both halves must point the same way.",
+          "Spending less → demand falls/weakens.",
+          "Slows ✓. The other four all mean increase."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-cloze-09",
+        "passage": "When prices rise faster than incomes, families are forced to cut back on what they buy. To (21) inflation, the Reserve Bank of India may raise the repo rate, the rate at which it lends to commercial banks. Banks, in turn, pass on the higher cost to borrowers, making loans for homes and cars more (22). As borrowing becomes costlier, people spend less and demand (23). This eases the pressure on prices. The tool, however, has its limits. If inflation is (24) by a poor harvest rather than by excess demand, a rate hike may hurt growth without bringing prices down. That is why the central bank must (25) every decision carefully.",
+        "prompt": "Which word fits blank (24)?",
+        "options": [
+          "drove",
+          "driving",
+          "drives",
+          "drive",
+          "driven"
+        ],
+        "answer": "E",
+        "explanation": "'Inflation is ___ by a poor harvest' is a passive construction (is + past participle + by), so 'driven' is needed. 'Driving' would make inflation the one doing the driving.",
+        "steps": [
+          "Structure: 'is ___ by a poor harvest' → passive voice.",
+          "Passive = form of 'be' + past participle.",
+          "Past participle of drive = driven ✓. drove (past tense), driving, drives, drive don't follow 'is … by'."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-cloze-10",
+        "passage": "When prices rise faster than incomes, families are forced to cut back on what they buy. To (21) inflation, the Reserve Bank of India may raise the repo rate, the rate at which it lends to commercial banks. Banks, in turn, pass on the higher cost to borrowers, making loans for homes and cars more (22). As borrowing becomes costlier, people spend less and demand (23). This eases the pressure on prices. The tool, however, has its limits. If inflation is (24) by a poor harvest rather than by excess demand, a rate hike may hurt growth without bringing prices down. That is why the central bank must (25) every decision carefully.",
+        "prompt": "Which word fits blank (25)?",
+        "options": [
+          "hasten",
+          "conceal",
+          "weigh",
+          "reverse",
+          "abandon"
+        ],
+        "answer": "C",
+        "explanation": "Because a rate hike can help or hurt depending on the cause of inflation, the bank must consider every decision carefully — 'weigh every decision'. 'Hasten' (hurry) contradicts 'carefully'.",
+        "steps": [
+          "Previous sentence: a rate hike may hurt growth if inflation comes from a poor harvest.",
+          "So the bank must think about the pros and cons before acting.",
+          "Weigh = consider carefully ✓. Hasten clashes with 'carefully'; conceal/reverse/abandon don't follow the logic."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-cloze-11",
+        "passage": "Across rural India, self-help groups have given millions of women their first (26) to formal finance. Members save small amounts every week and lend to one another (27) emergencies. Once a group shows a record of regular repayment, banks are willing to lend it larger sums (28) any collateral. The money is often used to buy livestock, start a tailoring unit or (29) a small shop. Beyond income, members say the meetings have given them the confidence to speak in public and take part in village decisions. Experts, however, warn that easy credit can lead to over-borrowing if loans are not (30) to the borrower's ability to repay.",
+        "prompt": "Which word fits blank (26)?",
+        "options": [
+          "barrier",
+          "threat",
+          "burden",
+          "excuse",
+          "access"
+        ],
+        "answer": "E",
+        "explanation": "The rest of the passage shows women saving and getting loans through these groups, so the groups gave them their first 'access to formal finance'. 'Barrier' is the opposite of what the groups provide.",
+        "steps": [
+          "The passage is positive about self-help groups.",
+          "They help women save and borrow → they open a door to formal finance.",
+          "Access ✓. Barrier, threat, burden and excuse are all negative or meaningless here."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-cloze-12",
+        "passage": "Across rural India, self-help groups have given millions of women their first (26) to formal finance. Members save small amounts every week and lend to one another (27) emergencies. Once a group shows a record of regular repayment, banks are willing to lend it larger sums (28) any collateral. The money is often used to buy livestock, start a tailoring unit or (29) a small shop. Beyond income, members say the meetings have given them the confidence to speak in public and take part in village decisions. Experts, however, warn that easy credit can lead to over-borrowing if loans are not (30) to the borrower's ability to repay.",
+        "prompt": "Which word fits blank (27)?",
+        "options": [
+          "during",
+          "despite",
+          "unless",
+          "beside",
+          "since"
+        ],
+        "answer": "A",
+        "explanation": "Members lend to one another at the time of an emergency — 'during emergencies'. 'Despite emergencies' wrongly suggests that emergencies would normally stop the lending.",
+        "steps": [
+          "Meaning: members help one another when an emergency happens.",
+          "'At the time of' = during ✓.",
+          "Despite (contrast), unless (condition) and since (time/reason) don't fit; beside means next to."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-cloze-13",
+        "passage": "Across rural India, self-help groups have given millions of women their first (26) to formal finance. Members save small amounts every week and lend to one another (27) emergencies. Once a group shows a record of regular repayment, banks are willing to lend it larger sums (28) any collateral. The money is often used to buy livestock, start a tailoring unit or (29) a small shop. Beyond income, members say the meetings have given them the confidence to speak in public and take part in village decisions. Experts, however, warn that easy credit can lead to over-borrowing if loans are not (30) to the borrower's ability to repay.",
+        "prompt": "Which word fits blank (28)?",
+        "options": [
+          "with",
+          "against",
+          "without",
+          "beyond",
+          "under"
+        ],
+        "answer": "C",
+        "explanation": "The point is that a good repayment record replaces the need for security, so banks lend 'without any collateral'. 'Against collateral' is a real banking phrase, but 'against any collateral' would mean the loans are secured, which defeats the point of the record.",
+        "steps": [
+          "'Once a group shows a record of regular repayment' → the record is what earns the bank's trust.",
+          "So the bank does not need security → without collateral.",
+          "'Any' after the blank also signals a negative idea → 'without any'.",
+          "'Against' is the trap: it suits secured loans, not trust-based ones."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-cloze-14",
+        "passage": "Across rural India, self-help groups have given millions of women their first (26) to formal finance. Members save small amounts every week and lend to one another (27) emergencies. Once a group shows a record of regular repayment, banks are willing to lend it larger sums (28) any collateral. The money is often used to buy livestock, start a tailoring unit or (29) a small shop. Beyond income, members say the meetings have given them the confidence to speak in public and take part in village decisions. Experts, however, warn that easy credit can lead to over-borrowing if loans are not (30) to the borrower's ability to repay.",
+        "prompt": "Which word fits blank (29)?",
+        "options": [
+          "ran",
+          "running",
+          "runs",
+          "run",
+          "been run"
+        ],
+        "answer": "D",
+        "explanation": "The list is 'to buy livestock, start a tailoring unit or ___ a small shop'; parallel structure needs the same base form as 'buy' and 'start', so 'run'.",
+        "steps": [
+          "Find the list: (to) buy … , start … or ___ …",
+          "Items joined by 'or' must be in the same form — here the base form after 'to'.",
+          "Run ✓. ran/running/runs/been run break the parallel structure."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-cloze-15",
+        "passage": "Across rural India, self-help groups have given millions of women their first (26) to formal finance. Members save small amounts every week and lend to one another (27) emergencies. Once a group shows a record of regular repayment, banks are willing to lend it larger sums (28) any collateral. The money is often used to buy livestock, start a tailoring unit or (29) a small shop. Beyond income, members say the meetings have given them the confidence to speak in public and take part in village decisions. Experts, however, warn that easy credit can lead to over-borrowing if loans are not (30) to the borrower's ability to repay.",
+        "prompt": "Which word fits blank (30)?",
+        "options": [
+          "opposed",
+          "linked",
+          "lent",
+          "owed",
+          "charged"
+        ],
+        "answer": "B",
+        "explanation": "Over-borrowing happens when loan size is not tied to what the borrower can repay — 'loans are not linked to the borrower's ability to repay'. 'Lent to the borrower's ability' makes no sense, since money is lent to a person, not to an ability.",
+        "steps": [
+          "Warning: easy credit → over-borrowing.",
+          "Cause: loan amounts don't match what the borrower can repay.",
+          "Linked to = connected with ✓. 'Lent to … ability' and 'owed to … ability' are illogical; 'opposed to' and 'charged to' change the meaning."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-cloze-16",
+        "passage": "For much of the last decade, Indian banks struggled under a mountain of bad loans. Credit had been extended (31) during the boom years, often to large projects whose viability was never seriously examined. When growth slowed, many borrowers defaulted, and banks, wary of fresh losses, became (32) to lend even to sound businesses. The Insolvency and Bankruptcy Code, introduced in 2016, sought to (33) this cycle by giving creditors a time-bound process to recover dues or sell failing firms. Its early results were mixed, as legal challenges (34) resolution well beyond the intended deadlines. Nevertheless, the code altered the balance of power: promoters could no longer assume that default would go (35).",
+        "prompt": "Which word fits blank (31)?",
+        "options": [
+          "judiciously",
+          "sparingly",
+          "indiscriminately",
+          "reluctantly",
+          "cautiously"
+        ],
+        "answer": "C",
+        "explanation": "Loans went to projects 'whose viability was never seriously examined', which means credit was given without careful selection — 'indiscriminately'. 'Judiciously' and 'cautiously' mean the opposite.",
+        "steps": [
+          "Clue after the blank: viability 'never seriously examined'.",
+          "So lending was careless and without proper checks.",
+          "Indiscriminately = without careful choice ✓.",
+          "Judiciously, sparingly and cautiously all suggest care; reluctantly does not suit 'boom years'."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-cloze-17",
+        "passage": "For much of the last decade, Indian banks struggled under a mountain of bad loans. Credit had been extended (31) during the boom years, often to large projects whose viability was never seriously examined. When growth slowed, many borrowers defaulted, and banks, wary of fresh losses, became (32) to lend even to sound businesses. The Insolvency and Bankruptcy Code, introduced in 2016, sought to (33) this cycle by giving creditors a time-bound process to recover dues or sell failing firms. Its early results were mixed, as legal challenges (34) resolution well beyond the intended deadlines. Nevertheless, the code altered the balance of power: promoters could no longer assume that default would go (35).",
+        "prompt": "Which word fits blank (32)?",
+        "options": [
+          "eager",
+          "averse",
+          "prone",
+          "liable",
+          "reluctant"
+        ],
+        "answer": "E",
+        "explanation": "Banks were 'wary of fresh losses', so they were unwilling — 'reluctant to lend'. 'Averse' has the right meaning but takes 'to + -ing' ('averse to lending'), so 'averse to lend' is grammatically wrong.",
+        "steps": [
+          "Clue: 'wary of fresh losses' → unwilling to lend.",
+          "Eager is the opposite; prone/liable suggest a tendency, not unwillingness.",
+          "Between reluctant and averse, check grammar: 'reluctant to lend' ✓, 'averse to lending' (not 'to lend')."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-cloze-18",
+        "passage": "For much of the last decade, Indian banks struggled under a mountain of bad loans. Credit had been extended (31) during the boom years, often to large projects whose viability was never seriously examined. When growth slowed, many borrowers defaulted, and banks, wary of fresh losses, became (32) to lend even to sound businesses. The Insolvency and Bankruptcy Code, introduced in 2016, sought to (33) this cycle by giving creditors a time-bound process to recover dues or sell failing firms. Its early results were mixed, as legal challenges (34) resolution well beyond the intended deadlines. Nevertheless, the code altered the balance of power: promoters could no longer assume that default would go (35).",
+        "prompt": "Which word fits blank (33)?",
+        "options": [
+          "perpetuate",
+          "break",
+          "celebrate",
+          "reinforce",
+          "entrench"
+        ],
+        "answer": "B",
+        "explanation": "The code gave creditors a time-bound way to recover dues, aiming to end the cycle of bad loans and timid lending — 'break this cycle'. 'Perpetuate', 'reinforce' and 'entrench' would mean keeping the cycle going.",
+        "steps": [
+          "'This cycle' = bad loans → defaults → banks afraid to lend.",
+          "A law giving creditors a recovery process is meant to stop that cycle.",
+          "Break ✓. Perpetuate/reinforce/entrench = continue or strengthen it; celebrate makes no sense."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-cloze-19",
+        "passage": "For much of the last decade, Indian banks struggled under a mountain of bad loans. Credit had been extended (31) during the boom years, often to large projects whose viability was never seriously examined. When growth slowed, many borrowers defaulted, and banks, wary of fresh losses, became (32) to lend even to sound businesses. The Insolvency and Bankruptcy Code, introduced in 2016, sought to (33) this cycle by giving creditors a time-bound process to recover dues or sell failing firms. Its early results were mixed, as legal challenges (34) resolution well beyond the intended deadlines. Nevertheless, the code altered the balance of power: promoters could no longer assume that default would go (35).",
+        "prompt": "Which word fits blank (34)?",
+        "options": [
+          "prolonged",
+          "shortened",
+          "hastened",
+          "concluded",
+          "expedited"
+        ],
+        "answer": "A",
+        "explanation": "Legal challenges pushed resolution 'well beyond the intended deadlines', so they prolonged it. 'Hastened' and 'expedited' mean speeded up — the opposite of going beyond deadlines.",
+        "steps": [
+          "Clue: 'well beyond the intended deadlines' + 'early results were mixed'.",
+          "So the process took longer than planned.",
+          "Prolonged = made longer ✓. Shortened, hastened, expedited and concluded contradict the clue."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-cloze-20",
+        "passage": "For much of the last decade, Indian banks struggled under a mountain of bad loans. Credit had been extended (31) during the boom years, often to large projects whose viability was never seriously examined. When growth slowed, many borrowers defaulted, and banks, wary of fresh losses, became (32) to lend even to sound businesses. The Insolvency and Bankruptcy Code, introduced in 2016, sought to (33) this cycle by giving creditors a time-bound process to recover dues or sell failing firms. Its early results were mixed, as legal challenges (34) resolution well beyond the intended deadlines. Nevertheless, the code altered the balance of power: promoters could no longer assume that default would go (35).",
+        "prompt": "Which word fits blank (35)?",
+        "options": [
+          "unrewarded",
+          "unwelcome",
+          "unpaid",
+          "unpunished",
+          "unearned"
+        ],
+        "answer": "D",
+        "explanation": "'The balance of power' shifted towards creditors, so promoters could no longer assume that defaulting would have no consequences — that it would 'go unpunished'. 'Unrewarded' would imply default was once rewarded, which makes no sense here.",
+        "steps": [
+          "Earlier: banks had little power to recover dues from defaulters.",
+          "The code changed this — defaulters now face consequences (losing their firms).",
+          "'Go unpunished' = escape consequences ✓.",
+          "Unrewarded, unwelcome, unpaid and unearned do not express 'escaping consequences'."
+        ],
+        "difficulty": "hard"
+      }
+    ]
+  }
+}

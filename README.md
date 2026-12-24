@@ -1,14 +1,15 @@
 # PrepNest
 
-A private study app for two exams, with one admin and any number of learners:
+A private study app for three exams, with one admin and any number of learners:
 
 - **J&K Bank PO:** Prelims and Mains (IBPS PO pattern).
+- **RBI Grade A (General) Phase I** (exam on 18 January 2027): Paper I has 170 questions in 135 minutes, each section separately timed (Reasoning 50/45 min, Quant & DI 50/45, English 20/15, General Awareness 50/30), with ⅓ mark off per wrong answer. Paper II is two essays and a précis in 45 minutes. Its mock tests are open from the start.
 - **Ladakh SSB Graduate Level (LSSSSB) Paper-I:** the common paper for all posts. It has 100 questions, 90 minutes and four sections: reasoning, general awareness (including Ladakh), maths and English. It uses one timer and 4 options per question.
 
-Every learner can prepare for every exam. The menu at the top right ("Preparing for") picks J&K Bank PO Prelims, Mains or Ladakh SSB Paper-I, and the whole app (home, learn, mocks, revision, results) follows that choice.
+Every learner can prepare for every exam. The menu at the top right ("Preparing for") picks J&K Bank PO Prelims, Mains, RBI Grade A Phase I or Ladakh SSB Paper-I, and the whole app (home, learn, mocks, revision, results) follows that choice.
 
 - **Learn:** topic lessons (simple explanation, shortcuts, solved examples the learner answers first), timed practice with full solutions, previous-year exam questions for each topic, and diagrams where they help (Venn diagrams, seating, family trees, DI charts, geometry figures, non-verbal figure panels, history timelines).
-- **Mock tests:** full papers that follow the official pattern (3 prelims and 2 mains papers plus 2 descriptive papers; 3 Ladakh Paper-I papers on one 90-minute timer). They open once the syllabus for that exam is done.
+- **Mock tests:** full papers that follow the official pattern (3 prelims and 2 mains papers plus 2 descriptive papers; 3 Ladakh Paper-I papers on one 90-minute timer; 3 RBI Grade A Phase I papers plus 3 Paper II papers). They open once the syllabus for that exam is done, except RBI Grade A, whose exam is close.
 - **Revision (anytime, no schedule):** quick review (10 questions from practised topics, longest-unpractised first), a mistake notebook (wrong answers stay until answered right), and a printable formula & trick book (one card per topic). After 3 mocks, the app also finds the weak topics and builds revision sets.
 - **Accounts:** anyone can sign up as a learner. There is one admin, seeded on start.
 - **Privacy:** learners see only their own data. Only the admin sees users, progress and the leaderboard.
@@ -129,6 +130,7 @@ Deployment (one small server with the app, database and HTTPS, set up by one scr
   - Check edits with `npm run check`.
 - **Topic progress:** each topic has five steps (Understand, Shortcuts, Solved examples, Practice, Previous years). Learners can open any step in any order, but a step is ticked only when it is really done: lesson slides read to the end, every example solution seen, a practice set submitted, and every previous-year question answered (or taken as a timed test). The topic completes by itself when all its steps are done (`src/lib/topic-progress.ts`).
 - **Previous-year questions:** `src/content/pyq/*.json`, shown in each topic's "Previous years" step and kept out of normal practice and mocks. IBPS and SBI don't publish their papers, so these are memory-based (recalled by candidates after the exam), labelled with exam, year and stage, reworded, with every answer checked. `node scripts/validate-pyq.mjs` checks them.
+- **Extra practice questions:** `src/content/extra/*.json`, more questions for the topics a paper uses most (puzzles, RC, cloze …). They feed practice sets, the "More practice papers" mocks and section tests, so learners meet new questions for longer. `node scripts/validate-extra.mjs` checks them.
 - **Database:** everything is kept in its own `prepnest` schema, created and updated automatically on start. There are no manual migrations.
 - **OpenAI limits:**
   - `PREPNEST_AI_DAILY_LIMIT` (default 50) sets AI requests per learner in any 24 hours. Each tutor answer, fresh question set, fresh mock, coach reply or writing mark counts as one.

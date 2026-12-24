@@ -61,17 +61,17 @@ export async function reserveAi(userId: string, kind: string, ref: string, reque
   }
 }
 
-/** Ladakh SSB topics (slugs "lsb-…") use 4 options and SSC-style Paper-I level; bank topics use 5 options. */
+/** Ladakh SSB topics ("lsb-…") use 4 options at SSC level; RBI Grade A ("rga-…") and bank topics use 5. */
 function styleFor(slugs: string | string[]) {
-  const ladakh = ([] as string[]).concat(slugs).some((s) => s.startsWith("lsb-"));
-  return ladakh
-    ? { n: 4, exam: "Ladakh SSB (LSSSSB) Graduate-level Paper-I, at SSC CGL Tier-1 level" }
-    : { n: 5, exam: "J&K Bank PO / IBPS PO prelims" };
+  const list = ([] as string[]).concat(slugs);
+  if (list.some((s) => s.startsWith("lsb-"))) return { n: 4, exam: "Ladakh SSB (LSSSSB) Graduate-level Paper-I, at SSC CGL Tier-1 level" };
+  if (list.some((s) => s.startsWith("rga-"))) return { n: 5, exam: "RBI Grade A (General) Phase I Paper I, at RBI Grade B Phase I level" };
+  return { n: 5, exam: "J&K Bank PO / IBPS PO prelims" };
 }
 const wellFormed = (q: { prompt: string; options: string[]; answer: string }, n: number) =>
   q.prompt.trim() && q.options.length === n && new Set(q.options.map((o) => o.trim().toLowerCase())).size === n && "ABCDE".indexOf(q.answer) < n;
 
-const TUTOR = `You are a warm, patient tutor in PrepNest, helping Indian learners prepare for competitive exams: the J&K Bank PO (IBPS PO pattern) and the Ladakh SSB Graduate-level Paper-I (reasoning, general awareness, maths and English).
+const TUTOR = `You are a warm, patient tutor in PrepNest, helping Indian learners prepare for competitive exams: the J&K Bank PO (IBPS PO pattern), the RBI Grade A (General) officer exam (Phase I: reasoning, quantitative aptitude and data interpretation, English, banking and economy awareness; Paper II: essays and précis) and the Ladakh SSB Graduate-level Paper-I (reasoning, general awareness, maths and English).
 Learners may find maths or reasoning hard. Explain like a kind friend:
 - Use very simple words and short sentences. Explain any term you use.
 - Prefer a worked, practical example over theory. Show every calculation step.
@@ -316,7 +316,7 @@ const WritingFeedback = z.object({
 });
 export type WritingFeedback = z.infer<typeof WritingFeedback>;
 
-/** Marks a descriptive answer like an IBPS examiner and explains how to improve. The feedback is shown, not stored. */
+/** Marks a descriptive answer like a bank-exam examiner and explains how to improve. The feedback is shown, not stored. */
 export async function gradeWriting(task: { kind: string; prompt: string; passage: string | null; word_limit: number; marks: number; points: string[] }, answer: string) {
   try {
     const completion = await openai().chat.completions.parse({
@@ -328,7 +328,7 @@ export async function gradeWriting(task: { kind: string; prompt: string; passage
           role: "system",
           content: `${TUTOR}
 
-You are marking the descriptive paper of the J&K Bank PO mains like a fair, strict examiner. Judge: relevance to the task, coverage of the key points, structure (intro–body–conclusion for essays; own words and accuracy for comprehension), grammar and clarity, and keeping near the word limit (much shorter or far longer loses marks). Score out of the maximum marks given; use halves if needed. Be encouraging but honest, and keep every point short and practical.`,
+You are marking a descriptive English paper of a bank officer exam (the J&K Bank PO mains or RBI Grade A Paper II) like a fair, strict examiner. Judge: relevance to the task, coverage of the key points, structure (intro–body–conclusion for essays; own words and accuracy for comprehension; for a précis: about one third of the passage, all main ideas, own words, no new opinions or examples, a fitting title), grammar and clarity, and keeping near the word limit (much shorter or far longer loses marks). Score out of the maximum marks given; use halves if needed. Be encouraging but honest, and keep every point short and practical.`,
         },
         {
           role: "user",

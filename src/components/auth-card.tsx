@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowRight, LockKeyhole, Mail, Sparkles, User } from "lucide-react";
+import { ArrowRight, BookOpen, FileCheck2, LockKeyhole, Mail, ShieldCheck, Target, User } from "lucide-react";
 
 type Mode = "login" | "signup";
 
@@ -48,40 +48,15 @@ export function AuthCard({ initial, allowSignup }: { initial: Mode; allowSignup:
   }
 
   return (
-    <main className="login-layout">
-      <section className="login-story">
-        <Link href="/" className="brand">
-          <span className="brand-mark">p</span> prepnest
+    <main className="pn-auth pn-auth-split">
+      <section className="pn-auth-panel">
+        <Link href="/" className="pn-auth-logo pn-auth-panel-logo">
+          <span className="pn-auth-mark">P</span>
+          <span>PrepNest</span>
         </Link>
-        <div className="story-content">
-          <div className="eyebrow">
-            <Sparkles size={15} /> J&amp;K BANK PO · LADAKH SSB
-          </div>
-          <h1>
-            Small steps.
-            <br />
-            <em>Strong results.</em>
-          </h1>
-          <p>Learn topic by topic, practise with full solutions, take full mock tests and see exactly where to improve.</p>
-          <div className="story-note">
-            <span className="note-icon">✳</span>
-            <span>
-              <b>Your progress is private</b>
-              <small>Only you see your scores and history.</small>
-            </span>
-          </div>
-        </div>
-        <span className="story-footer">A little progress, every day.</span>
-      </section>
-      <section className="login-panel">
-        <div className="login-form-wrap">
-          <div className="mobile-brand">
-            <Link href="/" className="brand">
-              <span className="brand-mark">p</span> prepnest
-            </Link>
-          </div>
+        <div className="pn-auth-card">
           {allowSignup && (
-            <div className="auth-tabs" role="tablist">
+            <div className="pn-auth-tabs" role="tablist">
               <button type="button" role="tab" aria-selected={!signup} className={!signup ? "on" : ""} onClick={() => switchTo("login")}>
                 Sign in
               </button>
@@ -90,29 +65,37 @@ export function AuthCard({ initial, allowSignup }: { initial: Mode; allowSignup:
               </button>
             </div>
           )}
-          <span className="form-kicker">{signup ? "JOIN FREE" : "WELCOME BACK"}</span>
+          <p className="pn-kicker">{signup ? "Join free" : "Welcome back"}</p>
           <h2>{signup ? "Start your preparation." : "Let’s get back to it."}</h2>
-          <p className="form-subtitle">{signup ? "Create your account. It takes a minute." : "Sign in to continue your preparation."}</p>
-          <form onSubmit={submit} className="login-form">
+          <p className="pn-auth-sub">{signup ? "Create your account. It takes a minute." : "Sign in to continue your preparation."}</p>
+          <form onSubmit={submit} className="pn-auth-form">
             {signup && (
               <label>
                 Your name
-                <div className="input-wrap">
+                <span className="pn-auth-input">
                   <User size={17} />
-                  <input autoComplete="name" required minLength={2} maxLength={60} placeholder="e.g. Asha" value={name} onChange={(e) => setName(e.target.value)} />
-                </div>
+                  <input
+                    autoComplete="name"
+                    required
+                    minLength={2}
+                    maxLength={60}
+                    placeholder="e.g. Asha"
+                    value={name}
+                    onChange={(e) => setName(e.target.value)}
+                  />
+                </span>
               </label>
             )}
             <label>
               Email address
-              <div className="input-wrap">
+              <span className="pn-auth-input">
                 <Mail size={17} />
                 <input type="email" autoComplete="email" required placeholder="you@example.com" value={email} onChange={(e) => setEmail(e.target.value)} />
-              </div>
+              </span>
             </label>
             <label>
               Password
-              <div className="input-wrap">
+              <span className="pn-auth-input">
                 <LockKeyhole size={17} />
                 <input
                   type="password"
@@ -124,45 +107,54 @@ export function AuthCard({ initial, allowSignup }: { initial: Mode; allowSignup:
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                 />
-              </div>
+              </span>
             </label>
             {signup && (
               <label>
                 Password again
-                <div className="input-wrap">
+                <span className="pn-auth-input">
                   <LockKeyhole size={17} />
-                  <input type="password" autoComplete="new-password" required minLength={8} maxLength={72} placeholder="Type it once more" value={again} onChange={(e) => setAgain(e.target.value)} />
-                </div>
+                  <input
+                    type="password"
+                    autoComplete="new-password"
+                    required
+                    minLength={8}
+                    maxLength={72}
+                    placeholder="Type it once more"
+                    value={again}
+                    onChange={(e) => setAgain(e.target.value)}
+                  />
+                </span>
               </label>
             )}
             {error && (
-              <div role="alert" className="form-error">
+              <div role="alert" className="pn-auth-error">
                 {error}
               </div>
             )}
-            <button disabled={busy} className="primary-button">
+            <button disabled={busy} className="pn-btn pn-btn-primary pn-auth-submit">
               {busy ? (signup ? "Creating your account…" : "Signing in…") : signup ? "Create account" : "Sign in"}
               <ArrowRight size={17} />
             </button>
           </form>
-          <p className="login-help">
+          <p className="pn-auth-help">
             {signup ? (
               <>
                 Already have an account?{" "}
-                <button type="button" className="text-link auth-link" onClick={() => switchTo("login")}>
+                <button type="button" className="pn-auth-link" onClick={() => switchTo("login")}>
                   Sign in
                 </button>
               </>
             ) : (
               <>
-                <Link href="/reset-password" className="text-link reset-link">
+                <Link href="/reset-password" className="pn-auth-link">
                   Forgot your password?
                 </Link>
                 {allowSignup && (
                   <>
                     <br />
                     New here?{" "}
-                    <button type="button" className="text-link auth-link" onClick={() => switchTo("signup")}>
+                    <button type="button" className="pn-auth-link" onClick={() => switchTo("signup")}>
                       Create an account
                     </button>
                   </>
@@ -170,8 +162,46 @@ export function AuthCard({ initial, allowSignup }: { initial: Mode; allowSignup:
               </>
             )}
           </p>
-          <p className="privacy-note">Your preparation history is private to your account.</p>
         </div>
+        <p className="pn-auth-note">
+          <ShieldCheck size={14} /> Your progress is private to your account.
+        </p>
+      </section>
+
+      <section className="pn-auth-story">
+        <Link href="/" className="pn-auth-logo pn-auth-story-logo">
+          <span className="pn-auth-mark">P</span>
+          <span>PrepNest</span>
+        </Link>
+        <div className="pn-auth-story-body">
+          <h1>
+            Small steps.
+            <br />
+            <span>Strong results.</span>
+          </h1>
+          <p className="pn-auth-lead">Learn topic by topic, practise with full solutions, take full mock tests and see exactly where to improve.</p>
+          <ul className="pn-auth-points">
+            <li>
+              <span>
+                <BookOpen size={16} />
+              </span>{" "}
+              Short lessons, shortcuts and solved examples
+            </li>
+            <li>
+              <span>
+                <FileCheck2 size={16} />
+              </span>{" "}
+              Full mock tests in the real exam pattern
+            </li>
+            <li>
+              <span>
+                <Target size={16} />
+              </span>{" "}
+              A revision plan built from your own mistakes
+            </li>
+          </ul>
+        </div>
+        <span className="pn-auth-foot">A little progress, every day.</span>
       </section>
     </main>
   );

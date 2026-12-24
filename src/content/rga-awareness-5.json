@@ -1,0 +1,912 @@
+{
+  "subject": {
+    "slug": "rga-awareness",
+    "name": "General Awareness",
+    "description": "RBI, monetary policy, banking, economy, Budget, schemes and 2026 current affairs: the 50-question, 30-minute test.",
+    "icon": "landmark",
+    "color": "sky",
+    "position": 34,
+    "track": "rbi"
+  },
+  "topics": [
+    {
+      "slug": "rga-static-gk",
+      "title": "Static GK: Banks, Places, Days & Currencies",
+      "tagline": "The fixed facts RBI General Awareness still asks: bank headquarters and taglines, national parks, dams, important days, currencies and capitals.",
+      "position": 18,
+      "estimated_minutes": 30,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Static GK means facts that do not change from year to year: where a bank is headquartered, which river a dam is on, which animal a national park protects, which day is celebrated when, and which country uses which currency.",
+          "In RBI Grade A, General Awareness is mostly banking, economy and current affairs, but 2–5 questions usually come from static facts, very often with a banking flavour: bank headquarters and taglines, foundation days of RBI, NABARD and SBI, and the currencies of India's neighbours.",
+          "Static GK is the cheapest marks in the paper: no calculation, no reasoning, just recall in a few seconds. Learn the facts as pairs (bank → city, park → state → animal, dam → river) and revise them a few times before the exam."
+        ],
+        "real_life": "A good bank officer knows the map of the system without looking it up: which bank is from which city, which day the RBI was set up, what money a visitor from Nepal or Bangladesh carries. Static GK is that mental map.",
+        "key_concepts": [
+          {
+            "title": "Bank headquarters",
+            "body": "Mumbai: SBI, Bank of India, Union Bank of India, Central Bank of India, IDBI Bank, Axis Bank, Kotak Mahindra Bank, NABARD, EXIM Bank. New Delhi: Punjab National Bank, Punjab & Sind Bank, National Housing Bank. Chennai: Indian Bank, Indian Overseas Bank. Kolkata: UCO Bank. Bengaluru: Canara Bank. Pune: Bank of Maharashtra. Vadodara: Bank of Baroda. Lucknow: SIDBI. Srinagar: J&K Bank. Aluva (Kerala): Federal Bank. Thrissur: South Indian Bank. Mangaluru: Karnataka Bank.",
+            "example": "SIDBI → Lucknow, not Mumbai."
+          },
+          {
+            "title": "Bank taglines and foundation days",
+            "body": "SBI: \"The Banker to Every Indian\". PNB: \"The Name You Can Bank Upon\". Canara Bank: \"Together We Can\". UCO Bank: \"Honours Your Trust\". Central Bank of India: \"Central to You Since 1911\". Foundation days: RBI started work on 1 April 1935; SBI was formed on 1 July 1955 (from the Imperial Bank of India); NABARD was set up on 12 July 1982; SIDBI on 2 April 1990.",
+            "example": "1 July is SBI's foundation day (and also National Doctors' Day and CA Day)."
+          },
+          {
+            "title": "National parks and their animals",
+            "body": "Jim Corbett (Uttarakhand): India's first national park, 1936, first named Hailey National Park; Project Tiger began here in 1973. Kaziranga (Assam): one-horned rhinoceros. Gir (Gujarat): the only home of the Asiatic lion. Sundarbans (West Bengal): mangroves and the Royal Bengal tiger. Keoladeo (Rajasthan): birds, a UNESCO site. Dachigam (J&K): hangul (Kashmir stag). Hemis (Ladakh): snow leopard; India's largest national park. Keibul Lamjao (Manipur): the floating national park on Loktak Lake, home of the sangai deer.",
+            "example": "Hangul → Dachigam; sangai → Keibul Lamjao."
+          },
+          {
+            "title": "Dams and rivers",
+            "body": "Tehri (Uttarakhand) on the Bhagirathi: India's tallest dam. Bhakra (Himachal Pradesh) on the Sutlej; its reservoir is Gobind Sagar. Hirakud (Odisha) on the Mahanadi: one of the longest earthen dams in the world. Sardar Sarovar (Gujarat) and Indira Sagar (Madhya Pradesh) on the Narmada. Nagarjuna Sagar on the Krishna (Telangana–Andhra Pradesh border). Mettur (Tamil Nadu) on the Kaveri. Salal and Baglihar (J&K) on the Chenab.",
+            "example": "Hirakud → Mahanadi → Odisha."
+          },
+          {
+            "title": "Important days",
+            "body": "12 Jan National Youth Day (Swami Vivekananda). 24 Jan National Girl Child Day. 25 Jan National Voters' Day. 28 Feb National Science Day (Raman effect, 1928). 15 Mar World Consumer Rights Day. 7 Apr World Health Day. 5 Jun World Environment Day. 21 Jun International Day of Yoga. 23 Aug National Space Day (Chandrayaan-3 landing). 29 Aug National Sports Day (Major Dhyan Chand). 16 Oct World Food Day. 31 Oct Rashtriya Ekta Diwas (Sardar Patel). 26 Nov Constitution Day. 23 Dec Kisan Diwas (Chaudhary Charan Singh).",
+            "example": "28 February → National Science Day."
+          },
+          {
+            "title": "Currencies and capitals",
+            "body": "Neighbours: Nepal – Nepalese rupee; Bhutan – ngultrum; Bangladesh – taka; Myanmar – kyat (capital Naypyidaw); Sri Lanka – Sri Lankan rupee; Pakistan – Pakistani rupee; China – renminbi (unit: yuan). Others: Japan – yen; Thailand – baht; Malaysia – ringgit; Vietnam – dong; Indonesia – rupiah; South Africa – rand; Brazil – real (capital Brasília); Russia – rouble; Saudi Arabia – riyal; UAE – dirham; Israel – shekel; Nigeria – naira (capital Abuja). Capitals often asked: Australia – Canberra; Canada – Ottawa; Turkey – Ankara; Kazakhstan – Astana.",
+            "example": "Bhutan → ngultrum (pegged to the Indian rupee)."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "The non-Mumbai banks",
+            "trick": "Learn the exceptions, assume Mumbai for the rest: PNB/P&SB/NHB Delhi, Indian & IOB Chennai, UCO Kolkata, Canara Bengaluru, BoM Pune, BoB Vadodara, SIDBI Lucknow.",
+            "example": "Which is NOT headquartered in Mumbai: SBI, BoI, Canara, Union? → Canara."
+          },
+          {
+            "title": "Animal → park",
+            "trick": "Rhino–Kaziranga, Lion–Gir, Hangul–Dachigam, Sangai–Keibul Lamjao, Snow leopard–Hemis, Birds–Keoladeo.",
+            "example": "Asiatic lion → Gir, Gujarat."
+          },
+          {
+            "title": "Dam → river by first letter",
+            "trick": "Pair them as H-M, B-S, T-B: Hirakud–Mahanadi, Bhakra–Sutlej, Tehri–Bhagirathi; then Mettur–Kaveri, and the two J&K dams Salal & Baglihar–Chenab.",
+            "example": "Baglihar → Chenab."
+          },
+          {
+            "title": "Banking foundation dates",
+            "trick": "RBI 1-4-1935, SBI 1-7-1955, NABARD 12-7-1982, SIDBI 2-4-1990. RBI and SIDBI: April; SBI and NABARD: July.",
+            "example": "NABARD set up → 12 July 1982."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Headquarters / tagline",
+            "how_to_spot": "\"Where is the headquarters of…\" or \"Which bank's tagline is…\".",
+            "approach": "Use the exceptions list; most PSU and big private banks are in Mumbai."
+          },
+          {
+            "name": "Park / dam / state matching",
+            "how_to_spot": "\"…is located in which state\" or \"built on which river\".",
+            "approach": "Recall the animal or the river first; the state follows."
+          },
+          {
+            "name": "Day / date",
+            "how_to_spot": "\"…is observed on\".",
+            "approach": "Link the day to its person or event (Raman effect, Dhyan Chand, Charan Singh)."
+          },
+          {
+            "name": "Odd one out / match the pairs",
+            "how_to_spot": "Four or five pairs, one wrong.",
+            "approach": "Check each pair quickly; the wrong one usually swaps two similar items (taka/kyat, Tehri/Bhakra)."
+          }
+        ],
+        "common_mistakes": [
+          "Placing SIDBI in Mumbai — it is headquartered in Lucknow.",
+          "Saying Bank of Baroda is in Mumbai — its headquarters is Vadodara (it has a corporate office in Mumbai).",
+          "Mixing Bhutan's ngultrum with Myanmar's kyat or Bangladesh's taka.",
+          "Writing Jim Corbett as Project Tiger's only reserve — it was the first, but Project Tiger began with nine reserves in 1973.",
+          "Confusing National Science Day (28 Feb) with National Technology Day (11 May)."
+        ],
+        "speed_tips": [
+          "Static questions should take under 10 seconds: answer them first in the GA section and save time for statement-based questions.",
+          "If you do not know a static fact, eliminate options from the wrong state or region and guess only when 2 options are left — wrong answers cost ⅓ mark."
+        ],
+        "remember": [
+          "Non-Mumbai banks: PNB, P&SB, NHB – Delhi; Indian Bank, IOB – Chennai; UCO – Kolkata; Canara – Bengaluru; BoM – Pune; BoB – Vadodara; SIDBI – Lucknow; J&K Bank – Srinagar.",
+          "RBI 1 Apr 1935; SBI 1 Jul 1955; NABARD 12 Jul 1982; SIDBI 2 Apr 1990.",
+          "Kaziranga rhino; Gir lion; Dachigam hangul; Hemis snow leopard (largest NP); Keibul Lamjao floating, sangai.",
+          "Tehri – Bhagirathi (tallest); Bhakra – Sutlej; Hirakud – Mahanadi; Sardar Sarovar – Narmada; Mettur – Kaveri; Salal, Baglihar – Chenab.",
+          "28 Feb Science Day; 23 Aug Space Day; 29 Aug Sports Day; 26 Nov Constitution Day; 23 Dec Kisan Diwas.",
+          "Ngultrum – Bhutan; taka – Bangladesh; kyat – Myanmar; ringgit – Malaysia; baht – Thailand; rand – South Africa; naira – Nigeria."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Which of these banks is headquartered in Bengaluru?",
+          "answer": "Canara Bank.",
+          "options": [
+            "Canara Bank",
+            "Union Bank of India",
+            "UCO Bank",
+            "Indian Bank",
+            "Bank of Maharashtra"
+          ],
+          "correct": "A",
+          "steps": [
+            "Canara Bank is headquartered in Bengaluru.",
+            "Indian Bank is in Chennai, Bank of Maharashtra in Pune, UCO Bank in Kolkata and Union Bank of India in Mumbai."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Match: (i) Hangul – ?, (ii) Sangai – ?, (iii) One-horned rhino – ?",
+          "answer": "(i) Dachigam, (ii) Keibul Lamjao, (iii) Kaziranga.",
+          "options": [
+            "(i) Hemis, (ii) Keibul Lamjao, (iii) Kaziranga",
+            "(i) Dachigam, (ii) Kaziranga, (iii) Keibul Lamjao",
+            "(i) Dachigam, (ii) Keibul Lamjao, (iii) Gir",
+            "(i) Keibul Lamjao, (ii) Dachigam, (iii) Kaziranga",
+            "(i) Dachigam, (ii) Keibul Lamjao, (iii) Kaziranga"
+          ],
+          "correct": "E",
+          "steps": [
+            "The hangul (Kashmir stag) lives in Dachigam, J&K.",
+            "The sangai deer lives on the floating park of Keibul Lamjao, Manipur.",
+            "Kaziranga, Assam, is famous for the one-horned rhinoceros."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "The Hirakud Dam is built on which river?",
+          "answer": "Mahanadi.",
+          "options": [
+            "Narmada",
+            "Sutlej",
+            "Godavari",
+            "Mahanadi",
+            "Krishna"
+          ],
+          "correct": "D",
+          "steps": [
+            "Hirakud Dam is in Sambalpur, Odisha.",
+            "It is built on the Mahanadi and is one of the longest earthen dams in the world."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Arrange in order of founding: NABARD, RBI, SIDBI, SBI.",
+          "answer": "RBI (1935) → SBI (1955) → NABARD (1982) → SIDBI (1990).",
+          "options": [
+            "SBI → RBI → SIDBI → NABARD",
+            "RBI → NABARD → SBI → SIDBI",
+            "RBI → SBI → SIDBI → NABARD",
+            "SBI → RBI → NABARD → SIDBI",
+            "RBI → SBI → NABARD → SIDBI"
+          ],
+          "correct": "E",
+          "steps": [
+            "RBI started work on 1 April 1935; SBI was formed on 1 July 1955.",
+            "NABARD came on 12 July 1982 and SIDBI on 2 April 1990."
+          ],
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-static-gk-01",
+          "prompt": "Where is the headquarters of Punjab National Bank?",
+          "options": [
+            "Chandigarh",
+            "Amritsar",
+            "Mumbai",
+            "New Delhi",
+            "Ludhiana"
+          ],
+          "answer": "D",
+          "explanation": "Punjab National Bank is headquartered in New Delhi.",
+          "steps": [
+            "Punjab National Bank is headquartered in New Delhi."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-static-gk-02",
+          "prompt": "The currency of Bhutan is:",
+          "options": [
+            "Kyat",
+            "Baht",
+            "Ngultrum",
+            "Rupiah",
+            "Taka"
+          ],
+          "answer": "C",
+          "explanation": "Bhutan's currency is the ngultrum, pegged to the Indian rupee. Taka is Bangladesh's, kyat Myanmar's, rupiah Indonesia's and baht Thailand's.",
+          "steps": [
+            "Bhutan's currency is the ngultrum, pegged to the Indian rupee.",
+            "Taka is Bangladesh's, kyat Myanmar's, rupiah Indonesia's and baht Thailand's."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-static-gk-03",
+          "prompt": "Gir National Park, the only natural home of the Asiatic lion, is in:",
+          "options": [
+            "Maharashtra",
+            "Rajasthan",
+            "Madhya Pradesh",
+            "Karnataka",
+            "Gujarat"
+          ],
+          "answer": "E",
+          "explanation": "Gir National Park is in Gujarat. It is the only natural habitat of the Asiatic lion.",
+          "steps": [
+            "Gir National Park is in Gujarat.",
+            "It is the only natural habitat of the Asiatic lion."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-static-gk-04",
+          "prompt": "National Science Day is observed on:",
+          "options": [
+            "28 February",
+            "11 May",
+            "5 June",
+            "1 July",
+            "14 November"
+          ],
+          "answer": "A",
+          "explanation": "National Science Day is on 28 February. It marks C.V. Raman's discovery of the Raman effect in 1928. 11 May is National Technology Day.",
+          "steps": [
+            "National Science Day is on 28 February.",
+            "It marks C.V. Raman's discovery of the Raman effect in 1928. 11 May is National Technology Day."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-static-gk-05",
+          "prompt": "\"The Banker to Every Indian\" is the tagline of:",
+          "options": [
+            "Bank of Baroda",
+            "Canara Bank",
+            "Indian Bank",
+            "Punjab National Bank",
+            "State Bank of India"
+          ],
+          "answer": "E",
+          "explanation": "\"The Banker to Every Indian\" is SBI's tagline. PNB's is \"The Name You Can Bank Upon\" and Canara Bank's is \"Together We Can\".",
+          "steps": [
+            "\"The Banker to Every Indian\" is SBI's tagline.",
+            "PNB's is \"The Name You Can Bank Upon\" and Canara Bank's is \"Together We Can\"."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-static-gk-06",
+          "prompt": "Which of the following is NOT headquartered in Mumbai?",
+          "options": [
+            "Bank of India",
+            "Small Industries Development Bank of India (SIDBI)",
+            "EXIM Bank",
+            "Central Bank of India",
+            "NABARD"
+          ],
+          "answer": "B",
+          "explanation": "SIDBI is headquartered in Lucknow. NABARD, EXIM Bank, Bank of India and Central Bank of India are all in Mumbai.",
+          "steps": [
+            "SIDBI is headquartered in Lucknow.",
+            "NABARD, EXIM Bank, Bank of India and Central Bank of India are all in Mumbai."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-static-gk-07",
+          "prompt": "The Tehri Dam, India's tallest dam, is built on which river?",
+          "options": [
+            "Alaknanda",
+            "Sutlej",
+            "Bhagirathi",
+            "Yamuna",
+            "Ganga at Haridwar"
+          ],
+          "answer": "C",
+          "explanation": "Tehri Dam is in Uttarakhand on the Bhagirathi river. It is the tallest dam in India.",
+          "steps": [
+            "Tehri Dam is in Uttarakhand on the Bhagirathi river.",
+            "It is the tallest dam in India."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-static-gk-08",
+          "prompt": "Hemis National Park, known for the snow leopard and India's largest national park, is in:",
+          "options": [
+            "Ladakh",
+            "Arunachal Pradesh",
+            "Sikkim",
+            "Himachal Pradesh",
+            "Uttarakhand"
+          ],
+          "answer": "A",
+          "explanation": "Hemis National Park is in Ladakh. It is India's largest national park and is famous for the snow leopard.",
+          "steps": [
+            "Hemis National Park is in Ladakh.",
+            "It is India's largest national park and is famous for the snow leopard."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-static-gk-09",
+          "prompt": "NABARD was established on:",
+          "options": [
+            "19 July 1969",
+            "2 April 1990",
+            "12 July 1982",
+            "1 July 1955",
+            "1 April 1935"
+          ],
+          "answer": "C",
+          "explanation": "NABARD was set up on 12 July 1982 on the recommendation of the CRAFICARD committee (B. Sivaraman). 1 April 1935 is the RBI, 1 July 1955 SBI, 2 April 1990 SIDBI, 19 July 1969 the first bank nationalisation.",
+          "steps": [
+            "NABARD was set up on 12 July 1982 on the recommendation of the CRAFICARD committee (B. Sivaraman).",
+            "1 April 1935 is the RBI, 1 July 1955 SBI, 2 April 1990 SIDBI, 19 July 1969 the first bank nationalisation."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-static-gk-10",
+          "prompt": "Which pair of country and currency is INCORRECTLY matched?",
+          "options": [
+            "Vietnam – Dong",
+            "Myanmar – Taka",
+            "Malaysia – Ringgit",
+            "Nigeria – Naira",
+            "South Africa – Rand"
+          ],
+          "answer": "B",
+          "explanation": "Myanmar's currency is the kyat; the taka belongs to Bangladesh. The other pairs are correct.",
+          "steps": [
+            "Myanmar's currency is the kyat; the taka belongs to Bangladesh.",
+            "The other pairs are correct."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-static-gk-11",
+          "prompt": "Consider the statements: I. Keibul Lamjao is a floating national park on Loktak Lake. II. It is the natural home of the sangai deer. III. It is in Mizoram. Which are correct?",
+          "options": [
+            "I only",
+            "I, II and III",
+            "I and III only",
+            "I and II only",
+            "II and III only"
+          ],
+          "answer": "D",
+          "explanation": "Keibul Lamjao floats on phumdis on Loktak Lake and protects the sangai (brow-antlered deer). It is in Manipur, not Mizoram, so statement III is wrong.",
+          "steps": [
+            "Keibul Lamjao floats on phumdis on Loktak Lake and protects the sangai (brow-antlered deer).",
+            "It is in Manipur, not Mizoram, so statement III is wrong."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-static-gk-12",
+          "prompt": "Match the dam with its river: (i) Bhakra (ii) Mettur (iii) Baglihar (iv) Hirakud",
+          "options": [
+            "(i) Ravi (ii) Kaveri (iii) Chenab (iv) Mahanadi",
+            "(i) Sutlej (ii) Krishna (iii) Jhelum (iv) Mahanadi",
+            "(i) Beas (ii) Kaveri (iii) Chenab (iv) Mahanadi",
+            "(i) Sutlej (ii) Kaveri (iii) Jhelum (iv) Godavari",
+            "(i) Sutlej (ii) Kaveri (iii) Chenab (iv) Mahanadi"
+          ],
+          "answer": "E",
+          "explanation": "Bhakra is on the Sutlej, Mettur on the Kaveri, Baglihar on the Chenab and Hirakud on the Mahanadi.",
+          "steps": [
+            "Bhakra is on the Sutlej, Mettur on the Kaveri, Baglihar on the Chenab and Hirakud on the Mahanadi."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-static-gk-13",
+          "prompt": "Which of the following bank–headquarters pairs is correct?",
+          "options": [
+            "South Indian Bank – Kochi",
+            "Bank of Maharashtra – Mumbai",
+            "Karnataka Bank – Bengaluru",
+            "Federal Bank – Aluva",
+            "UCO Bank – Chennai"
+          ],
+          "answer": "D",
+          "explanation": "Federal Bank is headquartered in Aluva, Kerala. Karnataka Bank is in Mangaluru, South Indian Bank in Thrissur, Bank of Maharashtra in Pune and UCO Bank in Kolkata.",
+          "steps": [
+            "Federal Bank is headquartered in Aluva, Kerala.",
+            "Karnataka Bank is in Mangaluru, South Indian Bank in Thrissur, Bank of Maharashtra in Pune and UCO Bank in Kolkata."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-static-gk-14",
+          "prompt": "Which day is matched with the person or event it honours INCORRECTLY?",
+          "options": [
+            "12 January – Swami Vivekananda",
+            "23 August – Chandrayaan-3 landing",
+            "23 December – Lal Bahadur Shastri",
+            "29 August – Major Dhyan Chand",
+            "31 October – Sardar Vallabhbhai Patel"
+          ],
+          "answer": "C",
+          "explanation": "23 December is Kisan Diwas, honouring former PM Chaudhary Charan Singh, not Lal Bahadur Shastri. The other days are correctly matched.",
+          "steps": [
+            "23 December is Kisan Diwas, honouring former PM Chaudhary Charan Singh, not Lal Bahadur Shastri.",
+            "The other days are correctly matched."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-static-gk-15",
+          "prompt": "India's first national park, set up in 1936 as Hailey National Park, is now called:",
+          "options": [
+            "Kaziranga National Park",
+            "Kanha National Park",
+            "Periyar National Park",
+            "Jim Corbett National Park",
+            "Bandipur National Park"
+          ],
+          "answer": "D",
+          "explanation": "Hailey National Park (1936) in Uttarakhand was renamed Jim Corbett National Park in 1956. Project Tiger was launched there in 1973.",
+          "steps": [
+            "Hailey National Park (1936) in Uttarakhand was renamed Jim Corbett National Park in 1956.",
+            "Project Tiger was launched there in 1973."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "slug": "rga-science-tech",
+      "title": "Science, Technology & Defence",
+      "tagline": "ISRO missions, India's technology missions, defence systems and the basic science facts that turn up in General Awareness.",
+      "position": 19,
+      "estimated_minutes": 30,
+      "importance": "medium",
+      "lesson": {
+        "what_is_it": [
+          "Banking exams ask a few questions on science and technology: India's space missions, government technology missions (AI, quantum, semiconductors), defence systems and some basic science (vitamins, units, discoveries).",
+          "For RBI, the most useful part is the tech that touches the economy and finance: the IndiaAI Mission, the National Quantum Mission, the India Semiconductor Mission and digital public infrastructure. Space and defence questions are usually about \"who, what, which first\".",
+          "As with static GK, learn the facts as pairs: mission → purpose → year; missile → type → maker."
+        ],
+        "real_life": "When a central bank thinks about the future of money, it has to understand technology: AI for supervision, quantum computing that could break today's encryption, satellites that help measure crop output. That is why science and tech appear in an RBI paper.",
+        "key_concepts": [
+          {
+            "title": "ISRO and its rockets",
+            "body": "ISRO was set up on 15 August 1969 under Vikram Sarabhai (father of India's space programme); headquarters Bengaluru. The launch site is the Satish Dhawan Space Centre, Sriharikota (Andhra Pradesh). Rockets: PSLV (workhorse, polar and sun-synchronous orbits), GSLV (geosynchronous, with a cryogenic upper stage), LVM3 (heaviest, used for Chandrayaan-3 and to be used for Gaganyaan), SSLV (small satellites).",
+            "example": "Chandrayaan-3 was launched on LVM3, not PSLV."
+          },
+          {
+            "title": "Big space missions",
+            "body": "Mangalyaan (Mars Orbiter Mission): launched November 2013, entered Mars orbit September 2014 — India was the first to succeed on its first attempt. Chandrayaan-3: lander Vikram and rover Pragyan landed near the Moon's south pole on 23 August 2023 (India the first near the south pole, fourth to soft-land); the point is named Shiv Shakti and 23 August is National Space Day. Aditya-L1: India's first solar mission, launched 2 September 2023, placed at the Sun–Earth Lagrange point L1 in January 2024. SpaDeX: India docked two satellites in space in January 2025, the fourth country to do so. NISAR: a joint NASA–ISRO radar satellite launched on GSLV in July 2025. Gaganyaan is India's human spaceflight programme.",
+            "example": "First Indian to visit the International Space Station: Group Captain Shubhanshu Shukla (Axiom-4, June 2025)."
+          },
+          {
+            "title": "Technology missions",
+            "body": "India Semiconductor Mission (2021): ₹76,000 crore programme for chips and displays. National Quantum Mission (approved April 2023): about ₹6,003 crore for quantum computing, communication and sensing. IndiaAI Mission (approved March 2024): about ₹10,372 crore for computing capacity, datasets and AI start-ups. Digital public infrastructure — Aadhaar, UPI, DigiLocker, ONDC — is India's \"India Stack\".",
+            "example": "National Quantum Mission is run by the Department of Science & Technology."
+          },
+          {
+            "title": "Defence systems",
+            "body": "DRDO (set up 1958, HQ New Delhi) develops India's weapons. Agni series: surface-to-surface ballistic missiles (Agni-V is intercontinental-range). Prithvi: short-range ballistic missile. BrahMos: supersonic cruise missile made jointly by India and Russia, named after the Brahmaputra and the Moskva. Akash: surface-to-air missile. Nag: anti-tank missile. Tejas: light combat aircraft built by HAL. INS Vikrant: India's first indigenous aircraft carrier, commissioned 2 September 2022. INS Arihant: India's first nuclear-powered ballistic missile submarine.",
+            "example": "BrahMos = Brahmaputra + Moskva."
+          },
+          {
+            "title": "Basic science facts",
+            "body": "Vitamin deficiencies: A – night blindness; B1 – beriberi; C – scurvy; D – rickets; K – poor blood clotting. SI units: pressure – pascal; energy – joule; power – watt; magnetic flux density – tesla; frequency – hertz. C.V. Raman discovered the Raman effect in 1928 and won the Nobel Prize in Physics in 1930 — the first Asian to win a science Nobel. Homi J. Bhabha: father of India's nuclear programme. A.P.J. Abdul Kalam: \"Missile Man of India\".",
+            "example": "Scurvy → vitamin C deficiency."
+          }
+        ],
+        "shortcuts": [
+          {
+            "title": "Space firsts",
+            "trick": "Mars first attempt (2014), Moon south pole (2023), Sun at L1 (2024), docking (2025, 4th country), Indian on ISS (2025, Shukla).",
+            "example": "Which mission put India at L1? → Aditya-L1."
+          },
+          {
+            "title": "Missile type by name",
+            "trick": "Agni/Prithvi = surface-to-surface ballistic; Akash = sky = surface-to-air; Nag = cobra = anti-tank; BrahMos = cruise.",
+            "example": "Akash is a surface-to-air missile."
+          },
+          {
+            "title": "Mission money",
+            "trick": "Semiconductor ₹76k cr (2021); AI ₹10.4k cr (2024); Quantum ₹6k cr (2023). Biggest → smallest: Semi, AI, Quantum.",
+            "example": "Which has the largest outlay? → India Semiconductor Mission."
+          },
+          {
+            "title": "Vitamins A-B-C-D",
+            "trick": "A – eyes (night blindness), B1 – beriberi, C – scurvy (gums), D – rickets (bones), K – clotting.",
+            "example": "Rickets → vitamin D."
+          }
+        ],
+        "question_patterns": [
+          {
+            "name": "Mission facts",
+            "how_to_spot": "\"Which mission…\", \"launched on which vehicle\", \"which point\".",
+            "approach": "Recall the mission card: purpose, rocket, year, first."
+          },
+          {
+            "name": "Missile / ship / aircraft type",
+            "how_to_spot": "\"…is a type of\" or \"developed by\".",
+            "approach": "Use the name trick; joint ventures (BrahMos) are a favourite."
+          },
+          {
+            "name": "Mission outlays and ministries",
+            "how_to_spot": "\"…approved with an outlay of\".",
+            "approach": "Remember the three numbers and the order: Semi > AI > Quantum."
+          },
+          {
+            "name": "Basic science",
+            "how_to_spot": "Units, vitamins, discoveries.",
+            "approach": "Direct recall; eliminate units of a different quantity."
+          }
+        ],
+        "common_mistakes": [
+          "Saying Chandrayaan-3 was launched on PSLV — it flew on LVM3.",
+          "Thinking India was the first to soft-land on the Moon — it was the fourth, but the first near the south pole.",
+          "Calling Akash a surface-to-surface missile — it is surface-to-air.",
+          "Mixing Vikram Sarabhai (space) with Homi Bhabha (nuclear).",
+          "Writing BrahMos as fully Indian — it is an India–Russia joint venture."
+        ],
+        "speed_tips": [
+          "Science questions are usually one-liners: answer in seconds or skip; don't guess between three options when wrong answers cost ⅓ mark.",
+          "For \"first\" questions, check the qualifier: first country, first attempt, first near the south pole, first Indian."
+        ],
+        "remember": [
+          "ISRO 1969, HQ Bengaluru, founder Vikram Sarabhai; launches from Sriharikota.",
+          "Mangalyaan 2014 (first attempt); Chandrayaan-3 23 Aug 2023 (south pole, Vikram + Pragyan, Shiv Shakti point); Aditya-L1 at L1 (Jan 2024).",
+          "SpaDeX docking Jan 2025 (4th country); NISAR (NASA–ISRO) July 2025; Shubhanshu Shukla first Indian on the ISS (June 2025).",
+          "Semiconductor Mission ₹76,000 cr; IndiaAI ₹10,372 cr; Quantum ₹6,003 cr.",
+          "Agni/Prithvi ballistic; BrahMos cruise (India–Russia); Akash SAM; Nag anti-tank; Tejas LCA (HAL); INS Vikrant first indigenous carrier (2022).",
+          "Vitamins: A night blindness, B1 beriberi, C scurvy, D rickets. Raman effect 1928, Nobel 1930."
+        ]
+      },
+      "examples": [
+        {
+          "prompt": "Chandrayaan-3's lander and rover were named:",
+          "answer": "Vikram and Pragyan.",
+          "options": [
+            "Vikram and Pragyan",
+            "Vikram and Shakti",
+            "Kalam and Vikram",
+            "Pragyan and Aryabhata",
+            "Bhaskara and Pragyan"
+          ],
+          "correct": "A",
+          "steps": [
+            "The lander is Vikram (after Vikram Sarabhai).",
+            "The rover is Pragyan; they landed near the lunar south pole on 23 August 2023."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Which of these is a surface-to-air missile?",
+          "answer": "Akash.",
+          "options": [
+            "Nag",
+            "Akash",
+            "Prithvi",
+            "Nirbhay",
+            "Agni-V"
+          ],
+          "correct": "B",
+          "steps": [
+            "Akash means sky: it is a surface-to-air missile.",
+            "Agni and Prithvi are surface-to-surface ballistic missiles, Nag is anti-tank and Nirbhay is a subsonic cruise missile."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Arrange the government tech missions by outlay, largest first: IndiaAI, National Quantum, India Semiconductor.",
+          "answer": "India Semiconductor (₹76,000 cr) → IndiaAI (₹10,372 cr) → National Quantum (₹6,003 cr).",
+          "options": [
+            "Semiconductor → Quantum → IndiaAI",
+            "IndiaAI → Semiconductor → Quantum",
+            "IndiaAI → Quantum → Semiconductor",
+            "Semiconductor → IndiaAI → Quantum",
+            "Quantum → IndiaAI → Semiconductor"
+          ],
+          "correct": "D",
+          "steps": [
+            "Semiconductor Mission: about ₹76,000 crore.",
+            "IndiaAI: about ₹10,372 crore; National Quantum Mission: about ₹6,003 crore."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Consider: I. Aditya-L1 studies the Sun from the L1 point. II. It was launched on LVM3. III. It is India's first dedicated solar mission. Which are correct?",
+          "answer": "I and III only.",
+          "options": [
+            "II and III only",
+            "I and III only",
+            "I and II only",
+            "I only",
+            "I, II and III"
+          ],
+          "correct": "B",
+          "steps": [
+            "Aditya-L1 is India's first solar mission and orbits the Sun–Earth L1 point.",
+            "It was launched on PSLV-C57 (2 September 2023), not LVM3, so II is wrong."
+          ],
+          "difficulty": "hard"
+        }
+      ],
+      "questions": [
+        {
+          "id": "rga-science-tech-01",
+          "prompt": "The headquarters of ISRO is in:",
+          "options": [
+            "Thiruvananthapuram",
+            "Ahmedabad",
+            "Hyderabad",
+            "Sriharikota",
+            "Bengaluru"
+          ],
+          "answer": "E",
+          "explanation": "ISRO is headquartered in Bengaluru. Sriharikota is the launch site; Thiruvananthapuram has the Vikram Sarabhai Space Centre.",
+          "steps": [
+            "ISRO is headquartered in Bengaluru.",
+            "Sriharikota is the launch site; Thiruvananthapuram has the Vikram Sarabhai Space Centre."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-science-tech-02",
+          "prompt": "Deficiency of vitamin C causes:",
+          "options": [
+            "Scurvy",
+            "Night blindness",
+            "Goitre",
+            "Beriberi",
+            "Rickets"
+          ],
+          "answer": "A",
+          "explanation": "Vitamin C deficiency causes scurvy. Rickets is vitamin D, beriberi vitamin B1, night blindness vitamin A, and goitre is iodine deficiency.",
+          "steps": [
+            "Vitamin C deficiency causes scurvy.",
+            "Rickets is vitamin D, beriberi vitamin B1, night blindness vitamin A, and goitre is iodine deficiency."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-science-tech-03",
+          "prompt": "BrahMos is a joint venture between India and:",
+          "options": [
+            "France",
+            "Israel",
+            "Russia",
+            "Japan",
+            "United States"
+          ],
+          "answer": "C",
+          "explanation": "BrahMos is made by an India–Russia joint venture. Its name joins the Brahmaputra and the Moskva rivers.",
+          "steps": [
+            "BrahMos is made by an India–Russia joint venture.",
+            "Its name joins the Brahmaputra and the Moskva rivers."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-science-tech-04",
+          "prompt": "Who is known as the father of the Indian space programme?",
+          "options": [
+            "Vikram Sarabhai",
+            "Satish Dhawan",
+            "C.V. Raman",
+            "Homi J. Bhabha",
+            "A.P.J. Abdul Kalam"
+          ],
+          "answer": "A",
+          "explanation": "Vikram Sarabhai founded ISRO in 1969 and is called the father of the Indian space programme. Homi Bhabha is linked with India's nuclear programme.",
+          "steps": [
+            "Vikram Sarabhai founded ISRO in 1969 and is called the father of the Indian space programme.",
+            "Homi Bhabha is linked with India's nuclear programme."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-science-tech-05",
+          "prompt": "The SI unit of pressure is:",
+          "options": [
+            "Tesla",
+            "Pascal",
+            "Watt",
+            "Newton",
+            "Joule"
+          ],
+          "answer": "B",
+          "explanation": "Pressure is measured in pascal (newton per square metre). Joule is energy, newton force, watt power, tesla magnetic flux density.",
+          "steps": [
+            "Pressure is measured in pascal (newton per square metre).",
+            "Joule is energy, newton force, watt power, tesla magnetic flux density."
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "id": "rga-science-tech-06",
+          "prompt": "Chandrayaan-3 was launched using which launch vehicle?",
+          "options": [
+            "LVM3",
+            "PSLV-XL",
+            "SSLV",
+            "GSLV Mk II",
+            "PSLV"
+          ],
+          "answer": "A",
+          "explanation": "Chandrayaan-3 was launched on LVM3 (earlier called GSLV Mk III) on 14 July 2023.",
+          "steps": [
+            "Chandrayaan-3 was launched on LVM3 (earlier called GSLV Mk III) on 14 July 2023."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-science-tech-07",
+          "prompt": "The first Indian astronaut to visit the International Space Station is:",
+          "options": [
+            "Kalpana Chawla",
+            "Sunita Williams",
+            "Rakesh Sharma",
+            "Prasanth Nair",
+            "Shubhanshu Shukla"
+          ],
+          "answer": "E",
+          "explanation": "Group Captain Shubhanshu Shukla reached the ISS on the Axiom-4 mission in June 2025. Rakesh Sharma flew to the Soviet Salyut-7 station in 1984, before the ISS existed.",
+          "steps": [
+            "Group Captain Shubhanshu Shukla reached the ISS on the Axiom-4 mission in June 2025.",
+            "Rakesh Sharma flew to the Soviet Salyut-7 station in 1984, before the ISS existed."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-science-tech-08",
+          "prompt": "INS Vikrant, commissioned in September 2022, is India's first:",
+          "options": [
+            "Indigenous frigate",
+            "Aircraft carrier of any kind",
+            "Indigenous aircraft carrier",
+            "Nuclear-powered submarine",
+            "Stealth destroyer"
+          ],
+          "answer": "C",
+          "explanation": "INS Vikrant is India's first indigenously built aircraft carrier. India operated aircraft carriers before (the earlier INS Vikrant, Viraat, Vikramaditya) but they were built abroad.",
+          "steps": [
+            "INS Vikrant is India's first indigenously built aircraft carrier.",
+            "India operated aircraft carriers before (the earlier INS Vikrant, Viraat, Vikramaditya) but they were built abroad."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-science-tech-09",
+          "prompt": "The National Quantum Mission, approved in April 2023, has an outlay of about:",
+          "options": [
+            "₹10,372 crore",
+            "₹6,003 crore",
+            "₹76,000 crore",
+            "₹25,000 crore",
+            "₹1,000 crore"
+          ],
+          "answer": "B",
+          "explanation": "The National Quantum Mission's outlay is about ₹6,003 crore (2023-24 to 2030-31). ₹10,372 crore is IndiaAI and ₹76,000 crore the Semiconductor Mission.",
+          "steps": [
+            "The National Quantum Mission's outlay is about ₹6,003 crore (2023-24 to 2030-31).",
+            "₹10,372 crore is IndiaAI and ₹76,000 crore the Semiconductor Mission."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-science-tech-10",
+          "prompt": "Which point did India's Aditya-L1 mission reach to observe the Sun?",
+          "options": [
+            "Earth–Moon Lagrange point L2",
+            "Low Earth orbit",
+            "Geostationary orbit",
+            "Sun–Earth Lagrange point L1",
+            "Sun–Earth Lagrange point L2"
+          ],
+          "answer": "D",
+          "explanation": "Aditya-L1 sits in a halo orbit around the Sun–Earth L1 point, about 1.5 million km from Earth. From L1 it can watch the Sun without eclipses.",
+          "steps": [
+            "Aditya-L1 sits in a halo orbit around the Sun–Earth L1 point, about 1.5 million km from Earth.",
+            "From L1 it can watch the Sun without eclipses."
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "id": "rga-science-tech-11",
+          "prompt": "Consider: I. Chandrayaan-3 made India the first country to land near the Moon's south pole. II. India was the first country ever to soft-land on the Moon. III. 23 August is observed as National Space Day. Which are correct?",
+          "options": [
+            "I and II only",
+            "III only",
+            "I and III only",
+            "II and III only",
+            "I, II and III"
+          ],
+          "answer": "C",
+          "explanation": "India was the first near the lunar south pole and 23 August is National Space Day. It was the fourth country to soft-land, after the USSR, the USA and China, so II is wrong.",
+          "steps": [
+            "India was the first near the lunar south pole and 23 August is National Space Day.",
+            "It was the fourth country to soft-land, after the USSR, the USA and China, so II is wrong."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-science-tech-12",
+          "prompt": "With the SpaDeX mission in January 2025, India became which country to dock two spacecraft in space?",
+          "options": [
+            "Second",
+            "Fourth",
+            "Fifth",
+            "First",
+            "Third"
+          ],
+          "answer": "B",
+          "explanation": "SpaDeX docked two small satellites in January 2025. India became the fourth country to do so, after the USA, Russia and China.",
+          "steps": [
+            "SpaDeX docked two small satellites in January 2025.",
+            "India became the fourth country to do so, after the USA, Russia and China."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-science-tech-13",
+          "prompt": "Match the missile with its type: (i) Prithvi (ii) Nag (iii) Akash (iv) BrahMos",
+          "options": [
+            "(i) Surface-to-surface ballistic (ii) Anti-tank (iii) Surface-to-air (iv) Supersonic cruise",
+            "(i) Surface-to-surface ballistic (ii) Anti-ship (iii) Surface-to-air (iv) Subsonic cruise",
+            "(i) Surface-to-air (ii) Anti-tank (iii) Surface-to-surface (iv) Supersonic cruise",
+            "(i) Cruise (ii) Anti-tank (iii) Surface-to-air (iv) Ballistic",
+            "(i) Surface-to-surface ballistic (ii) Surface-to-air (iii) Anti-tank (iv) Supersonic cruise"
+          ],
+          "answer": "A",
+          "explanation": "Prithvi is a short-range surface-to-surface ballistic missile; Nag is anti-tank. Akash is surface-to-air; BrahMos is a supersonic cruise missile.",
+          "steps": [
+            "Prithvi is a short-range surface-to-surface ballistic missile; Nag is anti-tank.",
+            "Akash is surface-to-air; BrahMos is a supersonic cruise missile."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-science-tech-14",
+          "prompt": "NISAR, launched in July 2025, is a joint Earth-observation satellite of ISRO and:",
+          "options": [
+            "Roscosmos",
+            "CNES",
+            "ESA",
+            "JAXA",
+            "NASA"
+          ],
+          "answer": "E",
+          "explanation": "NISAR (NASA–ISRO Synthetic Aperture Radar) was built jointly by NASA and ISRO. It was launched on GSLV-F16 from Sriharikota on 30 July 2025.",
+          "steps": [
+            "NISAR (NASA–ISRO Synthetic Aperture Radar) was built jointly by NASA and ISRO.",
+            "It was launched on GSLV-F16 from Sriharikota on 30 July 2025."
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "id": "rga-science-tech-15",
+          "prompt": "C.V. Raman won the Nobel Prize in Physics in which year for the Raman effect?",
+          "options": [
+            "1913",
+            "1930",
+            "1928",
+            "1954",
+            "1947"
+          ],
+          "answer": "B",
+          "explanation": "Raman discovered the effect on 28 February 1928 (now National Science Day). He received the Nobel Prize in Physics in 1930, the first Asian to win a science Nobel.",
+          "steps": [
+            "Raman discovered the effect on 28 February 1928 (now National Science Day).",
+            "He received the Nobel Prize in Physics in 1930, the first Asian to win a science Nobel."
+          ],
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

@@ -193,8 +193,9 @@ export function TopicLearn({ chapter, lesson, examples, progress, questionCount,
   const clearToast = useCallback(() => setToast(null), []);
   const required = progress.required;
   // Paper-I gives about 54 s a question; bank prelims about 35 s.
-  const ladakh = chapter.track === "ladakh";
-  const pace = ladakh ? [15, 12, 9] : [15, 10, 6];
+  // Seconds per question in the real paper: Ladakh Paper-I about 54, RBI Grade A Phase I about 48, bank prelims about 35.
+  const perQuestion = chapter.track === "ladakh" ? 54 : chapter.track === "rbi" ? 48 : 35;
+  const pace = perQuestion >= 50 ? [15, 12, 9] : perQuestion >= 45 ? [15, 12, 8] : [15, 10, 6];
   const left = steps.filter((s) => required.includes(s.key as never) && !sections.includes(s.key));
   const [aiBusy, setAiBusy] = useState(false);
   const [aiMsg, setAiMsg] = useState("");
@@ -401,7 +402,7 @@ export function TopicLearn({ chapter, lesson, examples, progress, questionCount,
                   <span>
                     <b>{t.prompt.length > 140 ? `${t.prompt.slice(0, 140)}…` : t.prompt}</b>
                     <small>
-                      {t.kind === "comprehension" ? "Comprehension" : t.kind === "letter" ? "Letter" : "Essay"} · {t.word_limit} words · {t.minutes} min · {t.marks} marks
+                      {t.kind === "comprehension" ? "Comprehension" : t.kind === "letter" ? "Letter" : t.kind === "precis" ? "Précis" : "Essay"} · {t.word_limit} words · {t.minutes} min · {t.marks} marks
                       {t.tries ? ` · written ${t.tries}×${t.best !== null ? `, best ${t.best}/${t.marks}` : ""}` : ""}
                     </small>
                   </span>
@@ -419,7 +420,7 @@ export function TopicLearn({ chapter, lesson, examples, progress, questionCount,
           <div className="pn-card pn-practice-hub">
             <h2>Ready to practise? 🚀</h2>
             <p className="pn-muted">
-              Start slow to build accuracy, then shorten the timer to build speed. In the real exam you get about {ladakh ? "54" : "35"} seconds per question.
+              Start slow to build accuracy, then shorten the timer to build speed. In the real exam you get about {perQuestion} seconds per question.
             </p>
             <div className="pn-modes">
               <button type="button" disabled={busy} className="pn-mode" onClick={() => void quickStart(15, "Learning pace")}>
