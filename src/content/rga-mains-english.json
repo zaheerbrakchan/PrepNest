@@ -54,28 +54,39 @@
         "shortcuts": [
           {
             "title": "Read the question stems first",
-            "trick": "Glance at the 5 stems (not options) before reading. You will know which ideas to watch for.",
+            "trick": "Glance at the five question stems (not the options) before reading. Note the key terms they mention.",
+            "why": "Mains passages are long. Knowing the questions first tells your mind which ideas to hold on to and which lines to read slowly.",
             "example": "A stem asking about 'transition risk' tells you to slow down when that term appears."
           },
           {
             "title": "One-line summary per paragraph",
-            "trick": "After each paragraph, think one line: 'P1: problem', 'P2: benefits', 'P3: risk'. This map answers main-idea and structure questions fast.",
+            "trick": "After each paragraph, think one short line: 'P1: problem', 'P2: benefits', 'P3: risk'. Together they form a map of the passage.",
+            "why": "Main-idea, structure and purpose questions are about how paragraphs connect. A map answers them without rereading the whole passage.",
             "example": "P1 boom, P2 benefits, P3 shared shocks, P4 multiple loans, P5 regulators, P6 speed ≠ quality."
           },
           {
-            "title": "Watch signal words",
-            "trick": "'Yet', 'however', 'but', 'ironically', 'worse' mark the turns where questions are set.",
-            "example": "'Ironically, the faster the world acts…' — expect a question on why it is ironic."
+            "title": "Watch the turning words",
+            "trick": "Mark yet, however, but, ironically, worse, in practice. Read the sentence after each turn very carefully.",
+            "why": "The author's real view usually comes after a turn ('Some say X. However, Y'). Examiners set questions exactly at these turns.",
+            "example": "'On paper the reform was a success. In practice, some lenders blunted its effect' — the author's point is the second half."
           },
           {
             "title": "Kill extreme options",
-            "trick": "Options with 'always', 'only', 'completely', 'must ban' are usually wrong in balanced editorials.",
+            "trick": "Options with always, only, completely, must ban, never are usually wrong in balanced editorials.",
+            "why": "Editorials weigh both sides and use careful words like 'may' and 'often'. An extreme option claims more than the author is willing to say.",
             "example": "'Retail loans are always safer than corporate loans' — extreme → reject."
           },
           {
             "title": "NOT-type questions: tick and eliminate",
-            "trick": "For 'which is NOT mentioned / NOT true', find each option in the passage. The one you cannot find is the answer.",
-            "example": "Four concerns found in paras 3–4; 'cost of building models' found nowhere → answer."
+            "trick": "For 'which is NOT mentioned / NOT true', find each option in the passage and tick it. The one you cannot find (or that the passage contradicts) is the answer.",
+            "why": "Four options are copied or paraphrased from the passage, so checking them is mechanical and safer than guessing what is missing.",
+            "example": "Four concerns found in paras 3-4; 'cost of building models' found nowhere → answer."
+          },
+          {
+            "title": "Strengthen / weaken: attack the link",
+            "trick": "Find the claim and its reason. To weaken, choose the fact that breaks the link between them; to strengthen, choose the fact that makes the link more certain.",
+            "why": "An argument is only as strong as the link between its evidence and its conclusion. Facts that merely repeat the claim do nothing.",
+            "example": "Claim: insured depositors stop checking banks, so banks take more risk. Strengthener: banks with mostly insured deposits held riskier loans than banks with uninsured deposits."
           }
         ],
         "question_patterns": [
@@ -168,6 +179,48 @@
           "difficulty": "medium"
         },
         {
+          "prompt": "According to the passage, why are deposit insurance limits usually set below the savings of the wealthiest depositors?",
+          "passage": "Deposit insurance was designed to stop bank runs. If small savers know that their money is protected up to a limit, they have little reason to queue outside a bank at the first rumour of trouble. In this, the scheme has largely succeeded. But protection has a cost that is less visible. A depositor who is fully insured has no reason to ask whether the bank is lending wisely; she will simply choose whichever bank offers the highest rate. Banks, knowing this, may take bigger risks in order to pay that rate. Economists call this moral hazard, and it explains why insurance limits are usually set below the savings of the wealthiest depositors: those with the most at stake are left with a reason to keep watch.",
+          "options": [
+            "To reduce the cost of the insurance scheme for the government",
+            "So that large depositors still have a reason to watch how banks lend",
+            "Because wealthy depositors never withdraw their money in a crisis",
+            "To force wealthy savers to move their money out of banks",
+            "Because small savers keep most of the money in the banking system"
+          ],
+          "correct": "B",
+          "answer": "B — so that large depositors keep a reason to monitor banks.",
+          "steps": [
+            "Scan for 'limits' — last sentence: '…limits are usually set below the savings of the wealthiest depositors: those with the most at stake are left with a reason to keep watch.'",
+            "The colon explains the reason: big depositors who are not fully protected will keep an eye on the bank.",
+            "Why A is tempting: saving cost sounds sensible, but the passage never mentions cost — it is outside knowledge.",
+            "C, D and E are not stated, and C even contradicts the idea of bank runs."
+          ],
+          "shortcut": "A colon (:) after a claim often introduces its reason — read right after it.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Which of the following is closest in meaning to 'tempered' as used in the passage?",
+          "passage": "The spread of microfinance was once hailed as a silver bullet against poverty. Two decades of evidence have tempered that enthusiasm. Small loans do help many households smooth their spending and survive emergencies, but studies across several countries have found only modest effects on average incomes. This does not make microfinance a failure; it makes it a tool, useful for some purposes and not for others.",
+          "options": [
+            "Hardened",
+            "Angered",
+            "Moderated",
+            "Increased",
+            "Confirmed"
+          ],
+          "correct": "C",
+          "answer": "C — moderated (made less strong).",
+          "steps": [
+            "Context: microfinance was once seen as a 'silver bullet'; evidence then showed only 'modest effects'.",
+            "So the evidence made the enthusiasm smaller → 'moderated'.",
+            "Why A is the trap: 'tempered steel' means hardened steel — a real meaning of the word, but not the one used here.",
+            "B comes from 'bad-tempered' (a different sense). D and E go in the wrong direction."
+          ],
+          "shortcut": "Replace the word with each option; reject meanings that come from a different use of the word (tempered steel, bad temper).",
+          "difficulty": "medium"
+        },
+        {
           "prompt": "Argument in a passage: 'Branch closures will not hurt rural customers because nearly all of them now use mobile banking.' Which statement would WEAKEN it?",
           "steps": [
             "Find the reason: 'nearly all rural customers use mobile banking'.",
@@ -184,6 +237,27 @@
           ],
           "correct": "E",
           "shortcut": "Weaken = break the link between the reason and the conclusion.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Which of the following, if true, would most STRENGTHEN the author's claim about moral hazard?",
+          "passage": "Deposit insurance was designed to stop bank runs. If small savers know that their money is protected up to a limit, they have little reason to queue outside a bank at the first rumour of trouble. In this, the scheme has largely succeeded. But protection has a cost that is less visible. A depositor who is fully insured has no reason to ask whether the bank is lending wisely; she will simply choose whichever bank offers the highest rate. Banks, knowing this, may take bigger risks in order to pay that rate. Economists call this moral hazard, and it explains why insurance limits are usually set below the savings of the wealthiest depositors: those with the most at stake are left with a reason to keep watch.",
+          "options": [
+            "Bank runs have become rare since deposit insurance was introduced.",
+            "Wealthy depositors keep most of their savings in gold.",
+            "Most depositors do not know the exact limit of their insurance cover.",
+            "Some banks offer free locker facilities to attract depositors.",
+            "Banks funded mostly by insured deposits were found to offer higher rates and hold riskier loans than banks funded mostly by uninsured deposits."
+          ],
+          "correct": "E",
+          "answer": "E — insured-deposit banks pay higher rates and take more risk.",
+          "steps": [
+            "Claim: insured depositors stop checking banks → banks take bigger risks to pay high rates.",
+            "To strengthen, we need evidence that insurance really leads to more risk-taking. E shows exactly that: more insured deposits → higher rates AND riskier loans.",
+            "Why A is the trap: it is true according to the passage, but it supports the SUCCESS of insurance (no runs), not the moral-hazard claim.",
+            "C slightly weakens the idea (if depositors do not know they are insured, they may still watch). B and D are irrelevant."
+          ],
+          "shortcut": "A strengthener must touch BOTH ends of the argument (cause and effect), not just repeat a fact from the passage.",
           "difficulty": "hard"
         }
       ],
@@ -543,28 +617,39 @@
         "shortcuts": [
           {
             "title": "Find the relation first",
-            "trick": "Ask: are the two ideas opposite (contrast), linked as cause → effect, a condition, or an addition? This removes most options at once.",
+            "trick": "Ask: are the two ideas opposite (contrast), cause → effect, a condition, a purpose, or an addition? Strike connectors of the wrong family.",
+            "why": "Each connector belongs to one family of meaning. Once you know the family, most options are gone before you test grammar.",
             "example": "'Profits rose; share price fell' → opposite → although / however / nevertheless."
           },
           {
             "title": "Clause vs noun check",
-            "trick": "Although/because + subject + verb. Despite/because of + noun or -ing. Swap the structure if needed.",
+            "trick": "Although / because / even though + subject + verb. Despite / in spite of / because of / owing to + noun or -ing. Never 'despite of' or 'despite it rained'.",
+            "why": "Some connectors are conjunctions (they join full clauses) and some are prepositions (they take a noun). Using the wrong type breaks the grammar even if the meaning is right.",
             "example": "'Despite the rain' ✔, 'Despite it rained' ✘, 'Although it rained' ✔."
           },
           {
             "title": "Negative openers invert",
-            "trick": "Not only, Hardly, Scarcely, No sooner, Never, Seldom at the start → helping verb comes before the subject.",
+            "trick": "Not only, Hardly, Scarcely, No sooner, Never, Seldom, Little at the start → helping verb comes before the subject (did he, had the bank).",
+            "why": "Putting a negative word first adds emphasis, and English marks that emphasis by flipping the order, like a question.",
             "example": "'Not only did he pay…' not 'Not only he paid…'."
           },
           {
             "title": "Fixed pairs",
-            "trick": "No sooner–than; Hardly/Scarcely–when; Not only–but also; Either–or; Neither–nor; Both–and.",
+            "trick": "No sooner–than; Hardly/Scarcely–when; Not only–but also; Either–or; Neither–nor; Both–and; So/Such–that.",
+            "why": "These are two-part frames. The second word is decided by the first, so it can be checked instantly.",
             "example": "'Hardly had I sat down when the phone rang.'"
           },
           {
             "title": "Restructuring is allowed",
-            "trick": "In 'which can be used' questions, a connector is valid if ANY correct restructuring keeps the meaning. Judge by meaning, not by whether it fits word-for-word.",
+            "trick": "In 'which can be used' questions, a connector is valid if ANY correct restructuring keeps the meaning. Judge by meaning and logic, not by whether it fits word-for-word.",
+            "why": "The question asks whether the connector's MEANING matches the link between the sentences; grammar can be adjusted around it.",
             "example": "'Despite reporting record sales, the company cut jobs' — despite works after restructuring."
+          },
+          {
+            "title": "Purpose vs result",
+            "trick": "So that / in order to = purpose (why someone does something). So / therefore / as a result = result (what happened because of it).",
+            "why": "Purpose looks forward to an aim; result looks back at a cause. Mixing them changes what the sentence says.",
+            "example": "'The branch stayed open on Saturday so that staff could clear the backlog' (purpose)."
           }
         ],
         "question_patterns": [
@@ -629,6 +714,26 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "Choose the connector that best fills the blank: 'The branch will remain open on Saturday ______ the staff can clear the backlog of loan applications.'",
+          "options": [
+            "so that",
+            "even though",
+            "unless",
+            "whereas",
+            "in case"
+          ],
+          "correct": "A",
+          "answer": "A — so that",
+          "steps": [
+            "Relation: why will the branch stay open? To clear the backlog → purpose.",
+            "Purpose connector + clause → 'so that'.",
+            "Why E is tempting: 'in case' sounds close, but it means 'as a precaution if something happens', not an aim.",
+            "B and D show contrast; C ('unless') would mean the branch opens only if the staff cannot clear the backlog — the opposite logic."
+          ],
+          "shortcut": "Ask 'why does someone do it?' → purpose → so that / in order to.",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "Combine with 'Despite': 'Interest rates were high. Car sales grew.'",
           "steps": [
             "'Despite' needs a noun phrase, not a clause.",
@@ -681,6 +786,26 @@
           ],
           "correct": "A",
           "shortcut": "No sooner → than; Hardly/Scarcely → when.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Sentence 1: The loan was offered at a very low interest rate. Sentence 2: Few farmers applied for it. Which of the connectors can begin or join a single sentence combining both without changing the meaning? (I) Even though (II) Notwithstanding (III) Because",
+          "options": [
+            "Only I",
+            "Only II",
+            "Only III",
+            "Only I and II",
+            "All of these"
+          ],
+          "correct": "D",
+          "answer": "D — Only I and II",
+          "steps": [
+            "Relation: cheap loan, yet few applied → contrast (an unexpected result).",
+            "(I) 'Even though the loan was cheap, few farmers applied' ✔.",
+            "(II) 'Notwithstanding its low interest rate, few farmers applied' ✔ — notwithstanding = despite, followed by a noun phrase.",
+            "(III) 'Because' shows cause; a low rate does not cause few applications ✘. Why B is tempting: 'notwithstanding' is formal and students doubt it, but it is a valid contrast word."
+          ],
+          "shortcut": "Contrast family: although, even though, though, despite, in spite of, notwithstanding, nevertheless.",
           "difficulty": "hard"
         }
       ],
@@ -1039,23 +1164,33 @@
         "shortcuts": [
           {
             "title": "Read the full sentence first",
-            "trick": "The error in the brackets is usually caused by a word OUTSIDE them (the subject, a time word, the other half of a pair).",
+            "trick": "The error inside the brackets is usually caused by a word OUTSIDE them: the subject, a time word, or the other half of a pair.",
+            "why": "Grammar rules connect words across the sentence. You cannot judge the bracket without seeing what it must agree or pair with.",
             "example": "'… would have chosen' outside the brackets tells you the bracket needs 'had known'."
           },
           {
             "title": "Remove what changes meaning",
-            "trick": "Even a grammatical option is wrong if it changes the intended meaning.",
-            "example": "'The penalty could have been waived' needs a past condition, not a present one."
+            "trick": "Even a grammatical option is wrong if it changes the intended meaning or time.",
+            "why": "The task is to correct the sentence, not to write a different one. An option with a new meaning fails even if its grammar is perfect.",
+            "example": "'The penalty could have been waived' needs a past condition ('Had the borrower informed'), not a present one ('If the borrower informs')."
           },
           {
             "title": "Compare options to each other",
-            "trick": "Options often differ in one word. Find that difference and test only it.",
-            "example": "'that of any other bank' vs 'that of any bank' — test 'other'."
+            "trick": "Options often differ by one word. Find that difference and test only it.",
+            "why": "Examiners build options by changing one element at a time, so the difference shows you exactly which rule is being tested.",
+            "example": "'that of any other bank' vs 'that of any bank' — test 'other' (a thing cannot be compared with itself)."
+          },
+          {
+            "title": "Cut extra words and wrong partners",
+            "trick": "Watch for repeated meanings (return back, discuss about, comprise of, revert back) and wrong partners (comply to → comply with; senior than → senior to; not by X but due to Y → but by Y).",
+            "why": "These are the most common phrase-replacement traps because they are common in everyday speech, so they 'sound' right.",
+            "example": "'The committee [comprises of] five members' → 'comprises' (comprise already means 'consists of')."
           },
           {
             "title": "Trust 'No replacement'",
-            "trick": "If the original obeys every rule you can think of, choose it. Exams include it as the answer in about 20% of questions.",
-            "example": "'The number of transactions has increased' — fully correct."
+            "trick": "If the original obeys every rule you can check, choose it. Exams include it as the answer in about 20% of questions.",
+            "why": "Some sentences use formal but correct structures (subjunctive, inversion) that look unusual. Unusual is not the same as wrong.",
+            "example": "'The officer insisted that every document [be verified]' — correct subjunctive."
           }
         ],
         "question_patterns": [
@@ -1121,6 +1256,26 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "Replace the bracketed part: 'The committee will discuss [about the proposal] at tomorrow's meeting.'",
+          "options": [
+            "on the proposal",
+            "over the proposal",
+            "the proposal",
+            "regarding about the proposal",
+            "No replacement required"
+          ],
+          "correct": "C",
+          "answer": "C — the proposal",
+          "steps": [
+            "'Discuss' already means 'talk about', so it takes a direct object with no preposition.",
+            "Correct: 'will discuss the proposal'.",
+            "Why A/B are tempting: 'discussion on/about' is correct for the NOUN, so the verb feels like it needs one too.",
+            "D repeats the idea twice. E keeps the error."
+          ],
+          "shortcut": "discuss, reach, attack, enter, comprise → no preposition after the verb.",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "Replace the bracketed part: 'He is junior [than his colleague] in service.'",
           "steps": [
             "'junior' is a Latin comparative.",
@@ -1135,6 +1290,26 @@
             "than his colleague's"
           ],
           "correct": "D",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Replace the bracketed part: 'Hardly had the auditors left the branch [than the manager called] an urgent meeting.'",
+          "options": [
+            "when the manager called",
+            "then the manager called",
+            "than the manager had called",
+            "that the manager called",
+            "No replacement required"
+          ],
+          "correct": "A",
+          "answer": "A — when the manager called",
+          "steps": [
+            "Opener outside the bracket: 'Hardly had…'. The fixed partner of Hardly / Scarcely is 'when'.",
+            "So the bracket must begin with 'when': 'when the manager called'.",
+            "Why C is tempting: it changes the tense but keeps 'than', which is the actual error.",
+            "'Than' belongs only to 'No sooner…than'."
+          ],
+          "shortcut": "Hardly/Scarcely → when; No sooner → than. The opener outside the bracket decides.",
           "difficulty": "medium"
         },
         {
@@ -1153,6 +1328,26 @@
           ],
           "correct": "E",
           "shortcut": "An -ing opening phrase must describe the subject right after the comma.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Replace the bracketed part: '[Not only the bank reduced] its processing fees, but it also extended its working hours.'",
+          "options": [
+            "Not only the bank had reduced",
+            "Not only did the bank reduce",
+            "Not only did the bank reduced",
+            "Not only does the bank reduce",
+            "No replacement required"
+          ],
+          "correct": "B",
+          "answer": "B — Not only did the bank reduce",
+          "steps": [
+            "'Not only' at the start of a sentence is a negative opener, so it needs inversion: helping verb + subject + base verb → 'did the bank reduce'.",
+            "Tense check: the second half says 'extended' (past), so the helping verb must be past too → 'did'.",
+            "Why C is the trap: it has the inversion, but 'did … reduced' uses two past forms; after 'did' the verb must be the base form 'reduce'.",
+            "A has no inversion. D uses 'does' (present), which clashes with 'extended'. E keeps the error."
+          ],
+          "shortcut": "Not only / Never / Seldom / Hardly at the start → did/does/had + subject + verb, like a question.",
           "difficulty": "hard"
         }
       ],
@@ -1483,22 +1678,32 @@
         "shortcuts": [
           {
             "title": "Read the sentence after the blank",
-            "trick": "Words like 'this', 'them', 'such' after the blank tell you exactly what the blank must contain.",
+            "trick": "Words like 'this', 'them', 'such', 'by then' after the blank tell you exactly what the blank must contain.",
+            "why": "A pointer word must point to something in the sentence before it, so it defines what the missing sentence has to say.",
             "example": "'For them, a note is simplest' → the blank must name people who use cash."
           },
           {
             "title": "Build the chain",
-            "trick": "For odd-out, try to put the sentences in order. The one that will not fit anywhere in the chain is odd.",
+            "trick": "For odd-out, try to put the sentences in order using pronouns and connectors. The sentence that will not fit anywhere in the chain is the odd one.",
+            "why": "Four sentences were written as one paragraph, so they link to each other. The odd one was added from outside and has no link.",
             "example": "A → C → D → E links by 'as a result', 'this gap', 'however'; B fits nowhere."
           },
           {
+            "title": "Same keyword is not the same topic",
+            "trick": "Name the paragraph's exact topic in a few words (e.g. 'how credit-card debt traps users'). An option that shares a keyword but talks about a different aspect is the odd one.",
+            "why": "Examiners make the odd sentence share a word (credit card, monsoon, bank) so it looks connected. Only the exact topic shows that it is not.",
+            "example": "Paragraph on credit-card debt traps + 'Card companies earn fees from shops on every transaction' → same keyword, different topic → odd."
+          },
+          {
             "title": "Reject new topics in conclusions",
-            "trick": "A closing sentence must sum up, not open a new subject or make a claim the paragraph did not support.",
+            "trick": "A closing sentence must sum up or follow from the paragraph. It must not open a new subject or make a claim the paragraph did not support.",
+            "why": "A conclusion is built from the paragraph's own facts. A new claim cannot be a conclusion because nothing before it leads there.",
             "example": "'Deposit rates in India are the highest in the world' — unsupported → reject."
           },
           {
-            "title": "Check contradictions",
-            "trick": "An option that contradicts an earlier sentence is wrong even if it sounds smart.",
+            "title": "Check contradictions and extremes",
+            "trick": "Reject any option that contradicts an earlier sentence or turns a 'some/many' into 'all/soon disappear'.",
+            "why": "A paragraph does not argue against itself, and a careful writer does not jump from a trend to a certainty.",
             "example": "'Seniors therefore prefer mobile banking' contradicts 'seniors are uncomfortable with apps'."
           }
         ],
@@ -1558,6 +1763,26 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "Find the odd sentence: (A) Rooftop solar panels let households produce their own electricity. (B) Any extra power they produce can be sold back to the grid. (C) Cricket is the most popular sport in the country. (D) Together, this can sharply lower a family's monthly electricity bill. (E) Many governments offer subsidies to make the panels affordable.",
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)",
+            "(E)"
+          ],
+          "correct": "C",
+          "answer": "C — the cricket sentence",
+          "steps": [
+            "Topic: rooftop solar for homes.",
+            "Chain: A (produce own power) → B (sell extra) → D ('Together, this' lowers bills) → E (subsidies help buy panels).",
+            "C has no link to electricity or solar panels at all.",
+            "Easy odd-outs have a completely different topic; check that every other sentence links first."
+          ],
+          "shortcut": "Name the topic in 3-4 words; drop the sentence that does not mention it.",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "Find the odd sentence:",
           "steps": [
             "Theme: closing rural branches — reasons and criticism.",
@@ -1577,6 +1802,26 @@
           "difficulty": "medium"
         },
         {
+          "prompt": "Find the odd sentence: (A) Credit cards allow customers to buy now and pay later. (B) If the full bill is paid by the due date, no interest is charged. (C) But if only the minimum amount is paid, interest on the rest can exceed 35% a year. (D) Card companies also earn a fee from shops on every transaction. (E) Many young users therefore fall into a debt trap without realising it.",
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)",
+            "(E)"
+          ],
+          "correct": "D",
+          "answer": "D — fees from shops",
+          "steps": [
+            "Exact topic: how a card user can fall into a debt trap.",
+            "Chain: A (pay later) → B (no interest if paid in full) → C ('But' minimum payment → high interest) → E ('therefore' debt trap).",
+            "D is about the card company's income from shops — same keyword 'card', different topic. It also breaks the 'therefore' link between C and E.",
+            "Why E might look odd: it is a conclusion, but it follows directly from C, so it belongs."
+          ],
+          "shortcut": "Shared keyword ≠ shared topic. Check which aspect each sentence talks about.",
+          "difficulty": "medium"
+        },
+        {
           "prompt": "Complete: 'Many people ignore their credit score until they need a loan. ______ By then, fixing it can take months.'",
           "steps": [
             "After the blank: 'By then' — at the time they apply for a loan.",
@@ -1592,6 +1837,26 @@
             "Most people check their score every month."
           ],
           "correct": "B",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Choose the sentence that best completes the paragraph: 'Rising temperatures are shifting the areas where certain crops grow best. Apple orchards, for instance, are slowly moving to higher altitudes in the hills. ______'",
+          "options": [
+            "Apples are a rich source of fibre and vitamins.",
+            "Apples will therefore disappear from the country within a few years.",
+            "Temperatures in most hill states have fallen over the last decade.",
+            "Farmers at lower altitudes are switching to crops, such as vegetables, that suit the warmer climate.",
+            "Rice is grown mainly in the plains."
+          ],
+          "correct": "D",
+          "answer": "D — farmers lower down are switching to crops suited to warmth.",
+          "steps": [
+            "The paragraph: warming → crops shift → apples move UP. A good next sentence continues this cause-effect idea.",
+            "D explains what happens in the areas apples are leaving — a natural continuation.",
+            "Why B is tempting: it sounds like a conclusion, but 'disappear within a few years' is an extreme claim the paragraph does not support (apples are moving, not vanishing).",
+            "C contradicts 'rising temperatures'. A and E are off-topic."
+          ],
+          "shortcut": "The completing sentence must continue the same cause-effect and must not exaggerate it.",
           "difficulty": "hard"
         }
       ],
@@ -1925,18 +2190,27 @@
         "shortcuts": [
           {
             "title": "Lock the easiest pair first",
-            "trick": "One starter usually has an obvious fixed-pair partner. Fix it and remove options that disagree.",
+            "trick": "One starter usually has an obvious fixed-pair partner (No sooner → than, So … that, If … would). Fix it and strike every option that disagrees.",
+            "why": "Fixed pairs have only one correct partner, so they give a certain match without any meaning judgement.",
             "example": "'No sooner had …' must take the 'than' ending — strike every option that does not."
           },
           {
             "title": "Use option elimination",
-            "trick": "You rarely need all three matches; two sure matches usually leave one option.",
+            "trick": "You rarely need all three matches. Two sure matches usually leave only one option.",
+            "why": "The options are fixed combinations. Once two pairs are known, the third is decided automatically.",
             "example": "Sure of A-F and B-D? Only one option has both."
           },
           {
             "title": "Watch near-twins in Column II",
             "trick": "If two endings differ by one word (was/were, than/when, that of/–), one is a trap. Decide using the rule.",
+            "why": "Examiners add a near-copy ending to test exactly one rule. Spotting the difference tells you what the question is testing.",
             "example": "'has been transferred' vs 'have been transferred' after 'The manager, as well as the cashiers'."
+          },
+          {
+            "title": "Read each joined sentence for meaning",
+            "trick": "After matching on grammar, read every full sentence once. It must make sense, not just be grammatical.",
+            "why": "Some wrong combinations are grammatically fine but meaningless ('Each of the officers has doubled'). Meaning is the final check.",
+            "example": "'The number of applicants has doubled this year' ✔ vs 'The number of applicants has received a letter' ✘ (meaning)."
           }
         ],
         "question_patterns": [
@@ -1990,6 +2264,26 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "Column I: (A) Unless you apply today, (B) The number of applicants (C) Each of the officers\nColumn II: (D) has received a letter of appointment. (E) you will miss the deadline. (F) has doubled this year.",
+          "options": [
+            "A-E, B-D, C-F",
+            "A-D, B-F, C-E",
+            "A-E, B-F, C-D",
+            "A-F, B-E, C-D",
+            "A-D, B-E, C-F"
+          ],
+          "correct": "C",
+          "answer": "C — A-E, B-F, C-D",
+          "steps": [
+            "A: 'Unless you apply today' is a condition clause; it needs a main clause with 'will' → E.",
+            "B: 'The number of applicants' (a count, singular) → 'has doubled this year' (F). A number can double; it cannot receive a letter.",
+            "C: 'Each of the officers' (singular) → 'has received a letter' (D).",
+            "Why A is tempting: B-D is grammatical (singular 'has'), but the meaning fails. Always read the full sentence."
+          ],
+          "shortcut": "Grammar narrows it; meaning settles it.",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "Column I: (A) No sooner had he left (B) Hardly had he left (C) Not only did he leave\nColumn II: (D) when it began to rain. (E) but he also took the keys. (F) than it began to rain.",
           "steps": [
             "No sooner … than → A-F.",
@@ -2009,6 +2303,26 @@
           "difficulty": "medium"
         },
         {
+          "prompt": "Column I: (A) So heavy was the rain (B) The manager insisted that the report (C) Had we left ten minutes earlier,\nColumn II: (D) that the match was called off. (E) be submitted by noon. (F) we would have caught the train.",
+          "options": [
+            "A-D, B-F, C-E",
+            "A-E, B-D, C-F",
+            "A-F, B-E, C-D",
+            "A-D, B-E, C-F",
+            "A-E, B-F, C-D"
+          ],
+          "correct": "D",
+          "answer": "D — A-D, B-E, C-F",
+          "steps": [
+            "A: 'So heavy was the rain' needs its partner 'that…' → D.",
+            "B: 'insisted that' + base verb (subjunctive) → 'be submitted' (E).",
+            "C: 'Had we left' = 'If we had left' (type 3) → 'would have caught' (F).",
+            "Each pair is a fixed structure, so all three are certain."
+          ],
+          "shortcut": "so…that, insist that + base verb, had + V3 → would have + V3.",
+          "difficulty": "medium"
+        },
+        {
           "prompt": "Column I: (A) The cost of living in cities is higher (B) It is time we (C) The RBI insisted that every bank\nColumn II: (D) than villages. (E) than that in villages. (F) left for the meeting. (G) follow the new norms.",
           "steps": [
             "A compares cost with cost → 'than that in villages' (E); D is a trap.",
@@ -2025,6 +2339,26 @@
             "A-G, B-F, C-E"
           ],
           "correct": "B",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Column I: (A) Little did he realise (B) The summary, along with the charts, (C) Scarcely had the meeting started\nColumn II: (D) that the deal had already been cancelled. (E) when the fire alarm rang. (F) than the fire alarm rang. (G) has been sent to the board.",
+          "options": [
+            "A-D, B-G, C-F",
+            "A-G, B-D, C-E",
+            "A-D, B-E, C-G",
+            "A-E, B-G, C-D",
+            "A-D, B-G, C-E"
+          ],
+          "correct": "E",
+          "answer": "E — A-D, B-G, C-E",
+          "steps": [
+            "C: 'Scarcely had…' → 'when' (E), not 'than' (F). This near-twin is the trap.",
+            "B: subject 'The summary' (singular) — 'along with the charts' does not make it plural → 'has been sent' (G).",
+            "A: 'Little did he realise' + 'that the deal had been cancelled' (D).",
+            "Why A is the trap: it has A-D and B-G right but uses 'than' with Scarcely."
+          ],
+          "shortcut": "When Column II has twins (when/than), decide that pair first — it is the question's real test.",
           "difficulty": "hard"
         }
       ],
@@ -2358,22 +2692,32 @@
         "shortcuts": [
           {
             "title": "Hardest blank first",
-            "trick": "In three-blank questions, test the most unusual sentence first; it usually eliminates 3–4 options.",
+            "trick": "In three-blank or double-filler questions, test the most unusual sentence first; it usually eliminates 3-4 options.",
+            "why": "Common words fit many blanks; the unusual sentence accepts only one or two words, so it filters fastest.",
             "example": "'The alarm will ___' → only sound/ring survive."
           },
           {
             "title": "Grammar before meaning",
-            "trick": "In double fillers, strike options with wrong tense or voice before thinking about meaning.",
-            "example": "'was abandon' ✘, 'policy is expecting' ✘."
+            "trick": "In double fillers, strike options with the wrong tense, voice or word form before thinking about meaning.",
+            "why": "Form errors are certain and quick to spot; meaning needs thought. Doing grammar first shrinks the list cheaply.",
+            "example": "'The project was abandon' ✘, 'the policy is expecting to benefit' ✘."
           },
           {
             "title": "Say the phrase aloud in your head",
-            "trick": "Collocations 'sound' right when correct: 'in charge of', 'come into effect'.",
+            "trick": "Collocations 'sound' right when correct: in charge of, come into effect, pass a verdict, take out of context.",
+            "why": "Fixed phrases are learnt by ear. When one word is wrong, the phrase sounds broken even before you know the rule.",
             "example": "'come into affect' sounds off → effect."
           },
           {
+            "title": "Check the part of speech each sentence needs",
+            "trick": "In 'used incorrectly' questions, ask whether each sentence needs a noun, verb or adjective, then check that the word can be that part of speech with that meaning.",
+            "why": "Many errors use a look-alike word in the wrong role: affect (verb) for effect (noun), compliment (praise) for complement (complete).",
+            "example": "'The two colours compliment each other' → the meaning is 'complete each other' → complement."
+          },
+          {
             "title": "'All are correct' is real",
-            "trick": "If every sentence uses a genuine meaning of the word, choose it confidently.",
+            "trick": "If every sentence uses a genuine meaning of the word, choose 'All are correct' confidently.",
+            "why": "These questions test whether you know a word's less common meanings. Rare but genuine uses are not errors.",
             "example": "bear the cost / cannot bear / bears fruit / bear with → all correct."
           }
         ],
@@ -2433,6 +2777,26 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "In which sentence is the word 'compliment' used INCORRECTLY? If all are correct, choose 'All are correct'.",
+          "options": [
+            "She paid me a compliment on my speech.",
+            "The free tea came with the compliments of the hotel.",
+            "The two colours compliment each other perfectly.",
+            "He complimented the staff on their quick service.",
+            "All are correct"
+          ],
+          "correct": "C",
+          "answer": "C — should be 'complement' (complete / go well with)",
+          "steps": [
+            "Compliment (with i) = praise or a free courtesy. Complement (with e) = something that completes or suits another thing.",
+            "A, D: praise ✔. B: 'with the compliments of' = given free as a courtesy ✔.",
+            "C: colours do not praise each other; they go well together → 'complement'.",
+            "Why E is tempting: B uses a less common meaning, so students suspect it; but it is correct."
+          ],
+          "shortcut": "complEment completes; complIment — 'I like it' (praise).",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "Fill both blanks: 'The scheme was ______ to ______ farmers from moneylenders.'",
           "steps": [
             "'was + past participle' → designed.",
@@ -2448,6 +2812,26 @@
             "design, freeing"
           ],
           "correct": "A",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Fill both blanks: 'The company decided to ______ its old leave policy and ______ a new one that suits remote workers.'",
+          "options": [
+            "scrap, adapt",
+            "retain, adopt",
+            "scrap, adopt",
+            "scraps, adopting",
+            "retain, abandon"
+          ],
+          "correct": "C",
+          "answer": "C — scrap, adopt",
+          "steps": [
+            "Grammar: 'decided to ___ … and ___' → both blanks need base verbs. D (scraps, adopting) fails.",
+            "Meaning: old policy out, new policy in → first blank negative (scrap), second blank 'take up' (adopt).",
+            "Why A is the trap: 'adapt' means 'change to fit'. You adapt an existing policy; you adopt a new one.",
+            "B and E fail the logic: you would not 'retain' the old policy and also take a new one replacing it."
+          ],
+          "shortcut": "adopt = take up as your own; adapt = change to fit.",
           "difficulty": "medium"
         },
         {
@@ -2468,6 +2852,26 @@
           ],
           "correct": "A",
           "shortcut": "Test the hardest blank first.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Choose the ONE word that fits all three blanks: (i) The court will ______ its verdict tomorrow. (ii) Could you please ______ me the file on your desk? (iii) Only candidates who ______ the written test will be called for the interview.",
+          "options": [
+            "deliver",
+            "give",
+            "clear",
+            "pass",
+            "hand"
+          ],
+          "correct": "D",
+          "answer": "D — pass",
+          "steps": [
+            "Start with the hardest blank: (i) 'pass a verdict' is a fixed phrase (deliver also works here).",
+            "(ii) 'pass me the file' ✔ (give and hand also work).",
+            "(iii) 'pass the written test' ✔ (clear also works).",
+            "Only 'pass' fits all three. Why A is tempting: 'deliver a verdict' is correct, but 'deliver the written test' is not."
+          ],
+          "shortcut": "Each sentence knocks out different options; the survivor of all three wins.",
           "difficulty": "hard"
         }
       ],

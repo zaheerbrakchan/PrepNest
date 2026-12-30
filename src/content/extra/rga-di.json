@@ -1,0 +1,2092 @@
+{
+  "questions": {
+    "rga-table-di": [
+      {
+        "id": "ext-rga-di-t1-01",
+        "prompt": "What is the total revenue (in ₹ crore) of all five companies in 2024?",
+        "options": [
+          "1,563",
+          "1,593",
+          "1,613",
+          "1,573",
+          "1,653"
+        ],
+        "answer": "B",
+        "explanation": "Total = ₹1,593 crore.",
+        "steps": [
+          "2024 column: 300 + 352 + 225 + 380 + 336",
+          "(300 + 380) + (352 + 336) + 225 = 680 + 688 + 225 = 1,593"
+        ],
+        "shortcut": "Pair numbers to make round totals first.",
+        "difficulty": "easy",
+        "passage": "The table shows the revenue (in ₹ crore) of five companies A, B, C, D and E in three years. Study it and answer the question.",
+        "figure": {
+          "type": "grid",
+          "title": "Revenue of five companies (₹ crore)",
+          "headers": [
+            "Company",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "rows": [
+            [
+              "A",
+              "240",
+              "300",
+              "360"
+            ],
+            [
+              "B",
+              "328",
+              "352",
+              "400"
+            ],
+            [
+              "C",
+              "180",
+              "225",
+              "279"
+            ],
+            [
+              "D",
+              "400",
+              "380",
+              "456"
+            ],
+            [
+              "E",
+              "280",
+              "336",
+              "308"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-di-t1-02",
+        "prompt": "Which company had the highest percentage growth in revenue from 2024 to 2025?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "answer": "C",
+        "explanation": "C grew by 54 on a base of 225, which is 24% — more than A and D (20% each).",
+        "steps": [
+          "A: 60/300 = 20%; B: 48/352 ≈ 13.6%; C: 54/225 = 24%",
+          "D: 76/380 = 20%; E fell (336 → 308)",
+          "Highest: C (24%)"
+        ],
+        "shortcut": "Growth = increase ÷ old value; a big increase on a big base can still be a small %.",
+        "difficulty": "medium",
+        "passage": "The table shows the revenue (in ₹ crore) of five companies A, B, C, D and E in three years. Study it and answer the question.",
+        "figure": {
+          "type": "grid",
+          "title": "Revenue of five companies (₹ crore)",
+          "headers": [
+            "Company",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "rows": [
+            [
+              "A",
+              "240",
+              "300",
+              "360"
+            ],
+            [
+              "B",
+              "328",
+              "352",
+              "400"
+            ],
+            [
+              "C",
+              "180",
+              "225",
+              "279"
+            ],
+            [
+              "D",
+              "400",
+              "380",
+              "456"
+            ],
+            [
+              "E",
+              "280",
+              "336",
+              "308"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-di-t1-03",
+        "prompt": "What is the average yearly revenue (in ₹ crore) of company B over the three years?",
+        "options": [
+          "352",
+          "364",
+          "356",
+          "360",
+          "368"
+        ],
+        "answer": "D",
+        "explanation": "Average = 1,080 ÷ 3 = ₹360 crore.",
+        "steps": [
+          "Take 360 as base: 328 → −32, 352 → −8, 400 → +40",
+          "Sum of differences = 0 → average = 360"
+        ],
+        "shortcut": "Average by deviation: differences add to 0, so the base is the average.",
+        "difficulty": "easy",
+        "passage": "The table shows the revenue (in ₹ crore) of five companies A, B, C, D and E in three years. Study it and answer the question.",
+        "figure": {
+          "type": "grid",
+          "title": "Revenue of five companies (₹ crore)",
+          "headers": [
+            "Company",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "rows": [
+            [
+              "A",
+              "240",
+              "300",
+              "360"
+            ],
+            [
+              "B",
+              "328",
+              "352",
+              "400"
+            ],
+            [
+              "C",
+              "180",
+              "225",
+              "279"
+            ],
+            [
+              "D",
+              "400",
+              "380",
+              "456"
+            ],
+            [
+              "E",
+              "280",
+              "336",
+              "308"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-di-t1-04",
+        "prompt": "The revenue of company E in 2023 is what percent of the revenue of company D in 2023?",
+        "options": [
+          "70%",
+          "75%",
+          "65%",
+          "80%",
+          "60%"
+        ],
+        "answer": "A",
+        "explanation": "280/400 = 7/10 = 70%.",
+        "steps": [
+          "E (2023) = 280, D (2023) = 400",
+          "280 ÷ 400 × 100 = 70%"
+        ],
+        "shortcut": "Cancel to a simple fraction: 280/400 = 7/10.",
+        "difficulty": "easy",
+        "passage": "The table shows the revenue (in ₹ crore) of five companies A, B, C, D and E in three years. Study it and answer the question.",
+        "figure": {
+          "type": "grid",
+          "title": "Revenue of five companies (₹ crore)",
+          "headers": [
+            "Company",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "rows": [
+            [
+              "A",
+              "240",
+              "300",
+              "360"
+            ],
+            [
+              "B",
+              "328",
+              "352",
+              "400"
+            ],
+            [
+              "C",
+              "180",
+              "225",
+              "279"
+            ],
+            [
+              "D",
+              "400",
+              "380",
+              "456"
+            ],
+            [
+              "E",
+              "280",
+              "336",
+              "308"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-di-t1-05",
+        "prompt": "What is the ratio of the total revenue of company A over the three years to that of company C over the three years?",
+        "options": [
+          "19 : 25",
+          "5 : 4",
+          "23 : 19",
+          "25 : 21",
+          "25 : 19"
+        ],
+        "answer": "E",
+        "explanation": "Ratio = 900 : 684 = 25 : 19.",
+        "steps": [
+          "A = 240 + 300 + 360 = 900",
+          "C = 180 + 225 + 279 = 684",
+          "900 : 684 → divide by 36 → 25 : 19"
+        ],
+        "shortcut": "Divide both by a common factor in steps (÷ 4, then ÷ 9).",
+        "difficulty": "medium",
+        "passage": "The table shows the revenue (in ₹ crore) of five companies A, B, C, D and E in three years. Study it and answer the question.",
+        "figure": {
+          "type": "grid",
+          "title": "Revenue of five companies (₹ crore)",
+          "headers": [
+            "Company",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "rows": [
+            [
+              "A",
+              "240",
+              "300",
+              "360"
+            ],
+            [
+              "B",
+              "328",
+              "352",
+              "400"
+            ],
+            [
+              "C",
+              "180",
+              "225",
+              "279"
+            ],
+            [
+              "D",
+              "400",
+              "380",
+              "456"
+            ],
+            [
+              "E",
+              "280",
+              "336",
+              "308"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-di-t2-01",
+        "prompt": "How many candidates were selected from city R?",
+        "options": [
+          "540",
+          "405",
+          "675",
+          "720",
+          "450"
+        ],
+        "answer": "A",
+        "explanation": "540 candidates were selected from R.",
+        "steps": [
+          "Appeared = 75% of 3,600 = 2,700",
+          "Selected = 20% of 2,700 = 540"
+        ],
+        "shortcut": "Chain the percentages: applicants → appeared → selected.",
+        "difficulty": "easy",
+        "passage": "The table shows, for a recruitment drive in five cities, the number of applicants, the percentage of applicants who appeared in the test, and the percentage of those who appeared who were selected.",
+        "figure": {
+          "type": "grid",
+          "title": "Recruitment drive in five cities",
+          "headers": [
+            "City",
+            "Applicants",
+            "Appeared (% of applicants)",
+            "Selected (% of appeared)"
+          ],
+          "rows": [
+            [
+              "P",
+              "4,000",
+              "80%",
+              "15%"
+            ],
+            [
+              "Q",
+              "5,000",
+              "72%",
+              "10%"
+            ],
+            [
+              "R",
+              "3,600",
+              "75%",
+              "20%"
+            ],
+            [
+              "S",
+              "4,500",
+              "60%",
+              "12%"
+            ],
+            [
+              "T",
+              "6,000",
+              "85%",
+              "8%"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-di-t2-02",
+        "prompt": "How many candidates appeared in the test in all five cities together?",
+        "options": [
+          "17,900",
+          "16,700",
+          "18,100",
+          "17,300",
+          "17,500"
+        ],
+        "answer": "D",
+        "explanation": "3,200 + 3,600 + 2,700 + 2,700 + 5,100 = 17,300.",
+        "steps": [
+          "Appeared: P 3,200; Q 3,600; R 2,700; S 2,700; T 5,100",
+          "Total = 17,300"
+        ],
+        "shortcut": "80% of 4,000 = 3,200, 72% of 5,000 = 3,600 … then add.",
+        "difficulty": "easy",
+        "passage": "The table shows, for a recruitment drive in five cities, the number of applicants, the percentage of applicants who appeared in the test, and the percentage of those who appeared who were selected.",
+        "figure": {
+          "type": "grid",
+          "title": "Recruitment drive in five cities",
+          "headers": [
+            "City",
+            "Applicants",
+            "Appeared (% of applicants)",
+            "Selected (% of appeared)"
+          ],
+          "rows": [
+            [
+              "P",
+              "4,000",
+              "80%",
+              "15%"
+            ],
+            [
+              "Q",
+              "5,000",
+              "72%",
+              "10%"
+            ],
+            [
+              "R",
+              "3,600",
+              "75%",
+              "20%"
+            ],
+            [
+              "S",
+              "4,500",
+              "60%",
+              "12%"
+            ],
+            [
+              "T",
+              "6,000",
+              "85%",
+              "8%"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-di-t2-03",
+        "prompt": "In which city was the number of selected candidates the highest as a percentage of applicants?",
+        "options": [
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T"
+        ],
+        "answer": "C",
+        "explanation": "R: 75% × 20% = 15% of applicants were selected — the highest.",
+        "steps": [
+          "Selected % of applicants = appeared % × selected % ÷ 100",
+          "P 0.8 × 15 = 12%; Q 0.72 × 10 = 7.2%; R 0.75 × 20 = 15%",
+          "S 0.6 × 12 = 7.2%; T 0.85 × 8 = 6.8% → R"
+        ],
+        "shortcut": "Multiply the two percentages directly; the number of applicants is not needed.",
+        "difficulty": "medium",
+        "passage": "The table shows, for a recruitment drive in five cities, the number of applicants, the percentage of applicants who appeared in the test, and the percentage of those who appeared who were selected.",
+        "figure": {
+          "type": "grid",
+          "title": "Recruitment drive in five cities",
+          "headers": [
+            "City",
+            "Applicants",
+            "Appeared (% of applicants)",
+            "Selected (% of appeared)"
+          ],
+          "rows": [
+            [
+              "P",
+              "4,000",
+              "80%",
+              "15%"
+            ],
+            [
+              "Q",
+              "5,000",
+              "72%",
+              "10%"
+            ],
+            [
+              "R",
+              "3,600",
+              "75%",
+              "20%"
+            ],
+            [
+              "S",
+              "4,500",
+              "60%",
+              "12%"
+            ],
+            [
+              "T",
+              "6,000",
+              "85%",
+              "8%"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-di-t2-04",
+        "prompt": "The number of applicants who did NOT appear in city S is what percent more than the number in city R?",
+        "options": [
+          "100%",
+          "50%",
+          "200%",
+          "80%",
+          "125%"
+        ],
+        "answer": "A",
+        "explanation": "1,800 is double 900, so it is 100% more.",
+        "steps": [
+          "S: 40% of 4,500 = 1,800 did not appear",
+          "R: 25% of 3,600 = 900 did not appear",
+          "(1,800 − 900) ÷ 900 × 100 = 100%"
+        ],
+        "shortcut": "'% more' = difference ÷ base (the city after 'than').",
+        "difficulty": "medium",
+        "passage": "The table shows, for a recruitment drive in five cities, the number of applicants, the percentage of applicants who appeared in the test, and the percentage of those who appeared who were selected.",
+        "figure": {
+          "type": "grid",
+          "title": "Recruitment drive in five cities",
+          "headers": [
+            "City",
+            "Applicants",
+            "Appeared (% of applicants)",
+            "Selected (% of appeared)"
+          ],
+          "rows": [
+            [
+              "P",
+              "4,000",
+              "80%",
+              "15%"
+            ],
+            [
+              "Q",
+              "5,000",
+              "72%",
+              "10%"
+            ],
+            [
+              "R",
+              "3,600",
+              "75%",
+              "20%"
+            ],
+            [
+              "S",
+              "4,500",
+              "60%",
+              "12%"
+            ],
+            [
+              "T",
+              "6,000",
+              "85%",
+              "8%"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-di-t2-05",
+        "prompt": "What is the ratio of candidates selected in cities P and Q together to those selected in cities S and T together?",
+        "options": [
+          "61 : 70",
+          "35 : 34",
+          "70 : 59",
+          "10 : 9",
+          "70 : 61"
+        ],
+        "answer": "E",
+        "explanation": "Ratio = 840 : 732 = 70 : 61.",
+        "steps": [
+          "P + Q = 480 + 360 = 840",
+          "S + T = 324 + 408 = 732",
+          "840 : 732 → ÷ 12 → 70 : 61"
+        ],
+        "shortcut": "Find each selected number once and reuse it.",
+        "difficulty": "hard",
+        "passage": "The table shows, for a recruitment drive in five cities, the number of applicants, the percentage of applicants who appeared in the test, and the percentage of those who appeared who were selected.",
+        "figure": {
+          "type": "grid",
+          "title": "Recruitment drive in five cities",
+          "headers": [
+            "City",
+            "Applicants",
+            "Appeared (% of applicants)",
+            "Selected (% of appeared)"
+          ],
+          "rows": [
+            [
+              "P",
+              "4,000",
+              "80%",
+              "15%"
+            ],
+            [
+              "Q",
+              "5,000",
+              "72%",
+              "10%"
+            ],
+            [
+              "R",
+              "3,600",
+              "75%",
+              "20%"
+            ],
+            [
+              "S",
+              "4,500",
+              "60%",
+              "12%"
+            ],
+            [
+              "T",
+              "6,000",
+              "85%",
+              "8%"
+            ]
+          ]
+        }
+      }
+    ],
+    "rga-bar-line-di": [
+      {
+        "id": "ext-rga-di-b1-01",
+        "prompt": "In which year were the sales the highest as a percentage of production?",
+        "options": [
+          "2020",
+          "2021",
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "answer": "B",
+        "explanation": "In 2021, 54 of 60 thousand units were sold = 90%.",
+        "steps": [
+          "Sales ÷ production: 2020 80%, 2021 90%, 2022 83.3%",
+          "2023 87.5%, 2024 86.7%, 2025 85%",
+          "Highest: 2021"
+        ],
+        "shortcut": "Cross-multiply close pairs instead of dividing: 54/60 vs 70/80 → 54 × 80 = 4,320 > 60 × 70 = 4,200.",
+        "difficulty": "medium",
+        "passage": "The bar graph shows the production and sales (in thousand units) of a company from 2020 to 2025.",
+        "figure": {
+          "type": "bar",
+          "title": "Production and sales (thousand units)",
+          "categories": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "series": [
+            {
+              "name": "Production",
+              "values": [
+                50,
+                60,
+                72,
+                80,
+                90,
+                100
+              ]
+            },
+            {
+              "name": "Sales",
+              "values": [
+                40,
+                54,
+                60,
+                70,
+                78,
+                85
+              ]
+            }
+          ],
+          "unit": "thousand units"
+        }
+      },
+      {
+        "id": "ext-rga-di-b1-02",
+        "prompt": "How many units (in thousand) remained unsold over the six years in total?",
+        "options": [
+          "65",
+          "55",
+          "75",
+          "60",
+          "70"
+        ],
+        "answer": "A",
+        "explanation": "Total production 452 − total sales 387 = 65 thousand.",
+        "steps": [
+          "Yearly gaps: 10, 6, 12, 10, 12, 15",
+          "Sum = 65 thousand"
+        ],
+        "shortcut": "Add the gaps directly instead of adding both full rows.",
+        "difficulty": "easy",
+        "passage": "The bar graph shows the production and sales (in thousand units) of a company from 2020 to 2025.",
+        "figure": {
+          "type": "bar",
+          "title": "Production and sales (thousand units)",
+          "categories": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "series": [
+            {
+              "name": "Production",
+              "values": [
+                50,
+                60,
+                72,
+                80,
+                90,
+                100
+              ]
+            },
+            {
+              "name": "Sales",
+              "values": [
+                40,
+                54,
+                60,
+                70,
+                78,
+                85
+              ]
+            }
+          ],
+          "unit": "thousand units"
+        }
+      },
+      {
+        "id": "ext-rga-di-b1-03",
+        "prompt": "What is the approximate percentage increase in production from 2022 to 2023?",
+        "options": [
+          "12.5%",
+          "10%",
+          "8%",
+          "13.3%",
+          "11.1%"
+        ],
+        "answer": "E",
+        "explanation": "8 ÷ 72 = 1/9 ≈ 11.1%.",
+        "steps": [
+          "Increase = 80 − 72 = 8",
+          "8/72 = 1/9 ≈ 11.1%"
+        ],
+        "shortcut": "1/9 = 11.11% from the fraction table.",
+        "difficulty": "easy",
+        "passage": "The bar graph shows the production and sales (in thousand units) of a company from 2020 to 2025.",
+        "figure": {
+          "type": "bar",
+          "title": "Production and sales (thousand units)",
+          "categories": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "series": [
+            {
+              "name": "Production",
+              "values": [
+                50,
+                60,
+                72,
+                80,
+                90,
+                100
+              ]
+            },
+            {
+              "name": "Sales",
+              "values": [
+                40,
+                54,
+                60,
+                70,
+                78,
+                85
+              ]
+            }
+          ],
+          "unit": "thousand units"
+        }
+      },
+      {
+        "id": "ext-rga-di-b1-04",
+        "prompt": "What were the average yearly sales (in thousand units) over the six years?",
+        "options": [
+          "63.5",
+          "65",
+          "64.5",
+          "66.5",
+          "62"
+        ],
+        "answer": "C",
+        "explanation": "Average = 387 ÷ 6 = 64.5 thousand units.",
+        "steps": [
+          "Sales total = 40 + 54 + 60 + 70 + 78 + 85 = 387",
+          "387 ÷ 6 = 64.5"
+        ],
+        "shortcut": "Deviation from 60: −20, −6, 0, +10, +18, +25 = 27 → 27 ÷ 6 = 4.5 → 64.5.",
+        "difficulty": "medium",
+        "passage": "The bar graph shows the production and sales (in thousand units) of a company from 2020 to 2025.",
+        "figure": {
+          "type": "bar",
+          "title": "Production and sales (thousand units)",
+          "categories": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "series": [
+            {
+              "name": "Production",
+              "values": [
+                50,
+                60,
+                72,
+                80,
+                90,
+                100
+              ]
+            },
+            {
+              "name": "Sales",
+              "values": [
+                40,
+                54,
+                60,
+                70,
+                78,
+                85
+              ]
+            }
+          ],
+          "unit": "thousand units"
+        }
+      },
+      {
+        "id": "ext-rga-di-b1-05",
+        "prompt": "In how many years was production MORE than the average yearly production of the six years?",
+        "options": [
+          "2",
+          "4",
+          "1",
+          "3",
+          "5"
+        ],
+        "answer": "D",
+        "explanation": "Only 80, 90 and 100 are above 75.3.",
+        "steps": [
+          "Average production = 452 ÷ 6 ≈ 75.3",
+          "Years above it: 2023 (80), 2024 (90), 2025 (100)",
+          "3 years"
+        ],
+        "shortcut": "Find the average once, then count values strictly greater.",
+        "difficulty": "medium",
+        "passage": "The bar graph shows the production and sales (in thousand units) of a company from 2020 to 2025.",
+        "figure": {
+          "type": "bar",
+          "title": "Production and sales (thousand units)",
+          "categories": [
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "series": [
+            {
+              "name": "Production",
+              "values": [
+                50,
+                60,
+                72,
+                80,
+                90,
+                100
+              ]
+            },
+            {
+              "name": "Sales",
+              "values": [
+                40,
+                54,
+                60,
+                70,
+                78,
+                85
+              ]
+            }
+          ],
+          "unit": "thousand units"
+        }
+      },
+      {
+        "id": "ext-rga-di-l1-01",
+        "prompt": "In which month did shop X show the highest percentage growth in profit over the previous month?",
+        "options": [
+          "February",
+          "March",
+          "May",
+          "June",
+          "April"
+        ],
+        "answer": "C",
+        "explanation": "From April (24) to May (36), profit grew by 12 on 24 = 50%.",
+        "steps": [
+          "Feb 5/20 = 25%; Mar 5/25 = 20%; Apr fell",
+          "May 12/24 = 50%; Jun 9/36 = 25%",
+          "Highest: May"
+        ],
+        "shortcut": "A fall month (April) can never be the answer; skip it.",
+        "difficulty": "medium",
+        "passage": "The line graph shows the monthly profit (in ₹ lakh) of two shops X and Y from January to June.",
+        "figure": {
+          "type": "line",
+          "title": "Monthly profit of shops X and Y (₹ lakh)",
+          "categories": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun"
+          ],
+          "series": [
+            {
+              "name": "X",
+              "values": [
+                20,
+                25,
+                30,
+                24,
+                36,
+                45
+              ]
+            },
+            {
+              "name": "Y",
+              "values": [
+                15,
+                18,
+                27,
+                30,
+                32,
+                40
+              ]
+            }
+          ],
+          "unit": "₹ lakh"
+        }
+      },
+      {
+        "id": "ext-rga-di-l1-02",
+        "prompt": "What is the total profit (in ₹ lakh) of shop Y from January to June?",
+        "options": [
+          "156",
+          "168",
+          "152",
+          "172",
+          "162"
+        ],
+        "answer": "E",
+        "explanation": "Total = ₹162 lakh.",
+        "steps": [
+          "(15 + 27) + (18 + 32) + (30 + 40)",
+          "= 42 + 50 + 70 = 162"
+        ],
+        "shortcut": "Pair into round numbers.",
+        "difficulty": "easy",
+        "passage": "The line graph shows the monthly profit (in ₹ lakh) of two shops X and Y from January to June.",
+        "figure": {
+          "type": "line",
+          "title": "Monthly profit of shops X and Y (₹ lakh)",
+          "categories": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun"
+          ],
+          "series": [
+            {
+              "name": "X",
+              "values": [
+                20,
+                25,
+                30,
+                24,
+                36,
+                45
+              ]
+            },
+            {
+              "name": "Y",
+              "values": [
+                15,
+                18,
+                27,
+                30,
+                32,
+                40
+              ]
+            }
+          ],
+          "unit": "₹ lakh"
+        }
+      },
+      {
+        "id": "ext-rga-di-l1-03",
+        "prompt": "In which month was the difference between the profits of X and Y the largest?",
+        "options": [
+          "January",
+          "February",
+          "April",
+          "June",
+          "March"
+        ],
+        "answer": "B",
+        "explanation": "February: 25 − 18 = 7, the biggest gap.",
+        "steps": [
+          "Gaps: Jan 5, Feb 7, Mar 3, Apr 6 (Y ahead), May 4, Jun 5",
+          "Largest: February (7)"
+        ],
+        "shortcut": "Write the gaps once above the months; ignore which line is on top.",
+        "difficulty": "easy",
+        "passage": "The line graph shows the monthly profit (in ₹ lakh) of two shops X and Y from January to June.",
+        "figure": {
+          "type": "line",
+          "title": "Monthly profit of shops X and Y (₹ lakh)",
+          "categories": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun"
+          ],
+          "series": [
+            {
+              "name": "X",
+              "values": [
+                20,
+                25,
+                30,
+                24,
+                36,
+                45
+              ]
+            },
+            {
+              "name": "Y",
+              "values": [
+                15,
+                18,
+                27,
+                30,
+                32,
+                40
+              ]
+            }
+          ],
+          "unit": "₹ lakh"
+        }
+      },
+      {
+        "id": "ext-rga-di-l1-04",
+        "prompt": "What is the ratio of the total profit of X to the total profit of Y over the six months?",
+        "options": [
+          "10 : 9",
+          "9 : 10",
+          "6 : 5",
+          "11 : 9",
+          "5 : 4"
+        ],
+        "answer": "A",
+        "explanation": "180 : 162, divide by 18 → 10 : 9.",
+        "steps": [
+          "X: 20 + 25 + 30 + 24 + 36 + 45 = 180",
+          "Y: 162",
+          "180 : 162 = 10 : 9"
+        ],
+        "shortcut": "Divide by the HCF (18) in one go.",
+        "difficulty": "medium",
+        "passage": "The line graph shows the monthly profit (in ₹ lakh) of two shops X and Y from January to June.",
+        "figure": {
+          "type": "line",
+          "title": "Monthly profit of shops X and Y (₹ lakh)",
+          "categories": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun"
+          ],
+          "series": [
+            {
+              "name": "X",
+              "values": [
+                20,
+                25,
+                30,
+                24,
+                36,
+                45
+              ]
+            },
+            {
+              "name": "Y",
+              "values": [
+                15,
+                18,
+                27,
+                30,
+                32,
+                40
+              ]
+            }
+          ],
+          "unit": "₹ lakh"
+        }
+      },
+      {
+        "id": "ext-rga-di-l1-05",
+        "prompt": "Shop Y's profit in March is what percent more than its profit in January?",
+        "options": [
+          "44%",
+          "12%",
+          "180%",
+          "80%",
+          "75%"
+        ],
+        "answer": "D",
+        "explanation": "12/15 = 4/5 = 80% more.",
+        "steps": [
+          "Increase = 27 − 15 = 12",
+          "12 ÷ 15 × 100 = 80%"
+        ],
+        "shortcut": "'% more' = difference ÷ base; 27/15 = 180% is the trap.",
+        "difficulty": "easy",
+        "passage": "The line graph shows the monthly profit (in ₹ lakh) of two shops X and Y from January to June.",
+        "figure": {
+          "type": "line",
+          "title": "Monthly profit of shops X and Y (₹ lakh)",
+          "categories": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun"
+          ],
+          "series": [
+            {
+              "name": "X",
+              "values": [
+                20,
+                25,
+                30,
+                24,
+                36,
+                45
+              ]
+            },
+            {
+              "name": "Y",
+              "values": [
+                15,
+                18,
+                27,
+                30,
+                32,
+                40
+              ]
+            }
+          ],
+          "unit": "₹ lakh"
+        }
+      }
+    ],
+    "rga-pie-di": [
+      {
+        "id": "ext-rga-di-p1-01",
+        "prompt": "How much money (in ₹ crore) is spent on Agriculture?",
+        "options": [
+          "1,800",
+          "1,500",
+          "2,160",
+          "1,200",
+          "1,440"
+        ],
+        "answer": "A",
+        "explanation": "Agriculture = ₹1,800 crore.",
+        "steps": [
+          "15% of 12,000",
+          "= ₹1,800 crore"
+        ],
+        "shortcut": "10% = 1,200 and 5% = 600 → 1,800.",
+        "difficulty": "easy",
+        "passage": "The pie chart shows the percentage distribution of a state's yearly budget of ₹12,000 crore across six heads.",
+        "figure": {
+          "type": "pie",
+          "title": "State budget by head (%)",
+          "slices": [
+            {
+              "label": "Education",
+              "value": 18
+            },
+            {
+              "label": "Health",
+              "value": 12
+            },
+            {
+              "label": "Infrastructure",
+              "value": 25
+            },
+            {
+              "label": "Agriculture",
+              "value": 15
+            },
+            {
+              "label": "Police",
+              "value": 10
+            },
+            {
+              "label": "Others",
+              "value": 20
+            }
+          ],
+          "unit": "%"
+        }
+      },
+      {
+        "id": "ext-rga-di-p1-02",
+        "prompt": "What is the central angle of the Education sector?",
+        "options": [
+          "54°",
+          "72°",
+          "64.8°",
+          "68.4°",
+          "61.2°"
+        ],
+        "answer": "C",
+        "explanation": "Education = 64.8°.",
+        "steps": [
+          "Angle = % × 3.6",
+          "18 × 3.6 = 64.8°"
+        ],
+        "shortcut": "% × 3.6 = degrees.",
+        "difficulty": "easy",
+        "passage": "The pie chart shows the percentage distribution of a state's yearly budget of ₹12,000 crore across six heads.",
+        "figure": {
+          "type": "pie",
+          "title": "State budget by head (%)",
+          "slices": [
+            {
+              "label": "Education",
+              "value": 18
+            },
+            {
+              "label": "Health",
+              "value": 12
+            },
+            {
+              "label": "Infrastructure",
+              "value": 25
+            },
+            {
+              "label": "Agriculture",
+              "value": 15
+            },
+            {
+              "label": "Police",
+              "value": 10
+            },
+            {
+              "label": "Others",
+              "value": 20
+            }
+          ],
+          "unit": "%"
+        }
+      },
+      {
+        "id": "ext-rga-di-p1-03",
+        "prompt": "By how much (in ₹ crore) does the spending on Infrastructure exceed the spending on Health?",
+        "options": [
+          "1,440",
+          "1,680",
+          "1,320",
+          "1,560",
+          "1,500"
+        ],
+        "answer": "D",
+        "explanation": "Infrastructure exceeds Health by ₹1,560 crore.",
+        "steps": [
+          "Difference in % = 25 − 12 = 13%",
+          "13% of 12,000 = ₹1,560 crore"
+        ],
+        "shortcut": "Subtract the % first, then multiply once.",
+        "difficulty": "easy",
+        "passage": "The pie chart shows the percentage distribution of a state's yearly budget of ₹12,000 crore across six heads.",
+        "figure": {
+          "type": "pie",
+          "title": "State budget by head (%)",
+          "slices": [
+            {
+              "label": "Education",
+              "value": 18
+            },
+            {
+              "label": "Health",
+              "value": 12
+            },
+            {
+              "label": "Infrastructure",
+              "value": 25
+            },
+            {
+              "label": "Agriculture",
+              "value": 15
+            },
+            {
+              "label": "Police",
+              "value": 10
+            },
+            {
+              "label": "Others",
+              "value": 20
+            }
+          ],
+          "unit": "%"
+        }
+      },
+      {
+        "id": "ext-rga-di-p1-04",
+        "prompt": "The combined spending on Health and Police is what percent of the spending on Infrastructure?",
+        "options": [
+          "84%",
+          "88%",
+          "92%",
+          "78%",
+          "80%"
+        ],
+        "answer": "B",
+        "explanation": "22/25 = 88%.",
+        "steps": [
+          "Health + Police = 12% + 10% = 22%",
+          "22 ÷ 25 × 100 = 88%"
+        ],
+        "shortcut": "Compare the percentages directly; the ₹12,000 crore total cancels.",
+        "difficulty": "medium",
+        "passage": "The pie chart shows the percentage distribution of a state's yearly budget of ₹12,000 crore across six heads.",
+        "figure": {
+          "type": "pie",
+          "title": "State budget by head (%)",
+          "slices": [
+            {
+              "label": "Education",
+              "value": 18
+            },
+            {
+              "label": "Health",
+              "value": 12
+            },
+            {
+              "label": "Infrastructure",
+              "value": 25
+            },
+            {
+              "label": "Agriculture",
+              "value": 15
+            },
+            {
+              "label": "Police",
+              "value": 10
+            },
+            {
+              "label": "Others",
+              "value": 20
+            }
+          ],
+          "unit": "%"
+        }
+      },
+      {
+        "id": "ext-rga-di-p1-05",
+        "prompt": "Next year the total budget rises by 15% and the share of Education becomes 20%. By how much (in ₹ crore) does Education spending increase?",
+        "options": [
+          "240",
+          "360",
+          "2,760",
+          "480",
+          "600"
+        ],
+        "answer": "E",
+        "explanation": "Education rises from ₹2,160 crore to ₹2,760 crore, an increase of ₹600 crore.",
+        "steps": [
+          "Old Education = 18% of 12,000 = 2,160",
+          "New total = 12,000 × 1.15 = 13,800 → new Education = 20% of 13,800 = 2,760",
+          "Increase = 2,760 − 2,160 = ₹600 crore"
+        ],
+        "shortcut": "Two pies, two totals: change % into values before subtracting.",
+        "difficulty": "hard",
+        "passage": "The pie chart shows the percentage distribution of a state's yearly budget of ₹12,000 crore across six heads.",
+        "figure": {
+          "type": "pie",
+          "title": "State budget by head (%)",
+          "slices": [
+            {
+              "label": "Education",
+              "value": 18
+            },
+            {
+              "label": "Health",
+              "value": 12
+            },
+            {
+              "label": "Infrastructure",
+              "value": 25
+            },
+            {
+              "label": "Agriculture",
+              "value": 15
+            },
+            {
+              "label": "Police",
+              "value": 10
+            },
+            {
+              "label": "Others",
+              "value": 20
+            }
+          ],
+          "unit": "%"
+        }
+      },
+      {
+        "id": "ext-rga-di-p2-01",
+        "prompt": "How many students study Science?",
+        "options": [
+          "1,800",
+          "2,160",
+          "2,400",
+          "1,440",
+          "2,016"
+        ],
+        "answer": "B",
+        "explanation": "2,160 students study Science.",
+        "steps": [
+          "1° = 7,200 ÷ 360 = 20 students",
+          "Science = 108 × 20 = 2,160"
+        ],
+        "shortcut": "Find the value of 1° once and reuse it.",
+        "difficulty": "easy",
+        "passage": "The pie chart shows the distribution (in degrees) of the 7,200 students of a university across five courses.",
+        "figure": {
+          "type": "pie",
+          "title": "Students by course (degrees)",
+          "slices": [
+            {
+              "label": "Commerce",
+              "value": 90
+            },
+            {
+              "label": "Science",
+              "value": 108
+            },
+            {
+              "label": "Arts",
+              "value": 72
+            },
+            {
+              "label": "Engineering",
+              "value": 54
+            },
+            {
+              "label": "Law",
+              "value": 36
+            }
+          ],
+          "unit": "°"
+        }
+      },
+      {
+        "id": "ext-rga-di-p2-02",
+        "prompt": "What percent of the students study Arts?",
+        "options": [
+          "20%",
+          "18%",
+          "25%",
+          "22%",
+          "15%"
+        ],
+        "answer": "A",
+        "explanation": "Arts = 20% of students.",
+        "steps": [
+          "% = angle ÷ 3.6",
+          "72 ÷ 3.6 = 20%"
+        ],
+        "shortcut": "36° = 10%, so 72° = 20%.",
+        "difficulty": "easy",
+        "passage": "The pie chart shows the distribution (in degrees) of the 7,200 students of a university across five courses.",
+        "figure": {
+          "type": "pie",
+          "title": "Students by course (degrees)",
+          "slices": [
+            {
+              "label": "Commerce",
+              "value": 90
+            },
+            {
+              "label": "Science",
+              "value": 108
+            },
+            {
+              "label": "Arts",
+              "value": 72
+            },
+            {
+              "label": "Engineering",
+              "value": 54
+            },
+            {
+              "label": "Law",
+              "value": 36
+            }
+          ],
+          "unit": "°"
+        }
+      },
+      {
+        "id": "ext-rga-di-p2-03",
+        "prompt": "What is the ratio of the students of Commerce and Law together to the students of Science and Engineering together?",
+        "options": [
+          "9 : 7",
+          "5 : 7",
+          "7 : 9",
+          "7 : 8",
+          "2 : 3"
+        ],
+        "answer": "C",
+        "explanation": "Ratio = 7 : 9.",
+        "steps": [
+          "Commerce + Law = 90 + 36 = 126°",
+          "Science + Engineering = 108 + 54 = 162°",
+          "126 : 162 → ÷ 18 → 7 : 9"
+        ],
+        "shortcut": "Use the angles directly; the 7,200 cancels.",
+        "difficulty": "medium",
+        "passage": "The pie chart shows the distribution (in degrees) of the 7,200 students of a university across five courses.",
+        "figure": {
+          "type": "pie",
+          "title": "Students by course (degrees)",
+          "slices": [
+            {
+              "label": "Commerce",
+              "value": 90
+            },
+            {
+              "label": "Science",
+              "value": 108
+            },
+            {
+              "label": "Arts",
+              "value": 72
+            },
+            {
+              "label": "Engineering",
+              "value": 54
+            },
+            {
+              "label": "Law",
+              "value": 36
+            }
+          ],
+          "unit": "°"
+        }
+      },
+      {
+        "id": "ext-rga-di-p2-04",
+        "prompt": "The number of Engineering students is what percent less than the number of Commerce students?",
+        "options": [
+          "36%",
+          "66.7%",
+          "60%",
+          "30%",
+          "40%"
+        ],
+        "answer": "E",
+        "explanation": "36 ÷ 90 = 2/5 = 40% less.",
+        "steps": [
+          "Compare angles: 54° vs 90°",
+          "(90 − 54) ÷ 90 × 100 = 40% less"
+        ],
+        "shortcut": "'% less than Commerce' → divide by Commerce (the base after 'than').",
+        "difficulty": "medium",
+        "passage": "The pie chart shows the distribution (in degrees) of the 7,200 students of a university across five courses.",
+        "figure": {
+          "type": "pie",
+          "title": "Students by course (degrees)",
+          "slices": [
+            {
+              "label": "Commerce",
+              "value": 90
+            },
+            {
+              "label": "Science",
+              "value": 108
+            },
+            {
+              "label": "Arts",
+              "value": 72
+            },
+            {
+              "label": "Engineering",
+              "value": 54
+            },
+            {
+              "label": "Law",
+              "value": 36
+            }
+          ],
+          "unit": "°"
+        }
+      },
+      {
+        "id": "ext-rga-di-p2-05",
+        "prompt": "25% of the Science students and 40% of the Arts students are girls. How many girls are there in Science and Arts together?",
+        "options": [
+          "1,080",
+          "1,152",
+          "1,224",
+          "1,116",
+          "936"
+        ],
+        "answer": "D",
+        "explanation": "540 + 576 = 1,116 girls.",
+        "steps": [
+          "Science = 2,160 → girls = 25% = 540",
+          "Arts = 72 × 20 = 1,440 → girls = 40% = 576",
+          "Total = 540 + 576 = 1,116"
+        ],
+        "shortcut": "Find each slice first, then take its own %.",
+        "difficulty": "hard",
+        "passage": "The pie chart shows the distribution (in degrees) of the 7,200 students of a university across five courses.",
+        "figure": {
+          "type": "pie",
+          "title": "Students by course (degrees)",
+          "slices": [
+            {
+              "label": "Commerce",
+              "value": 90
+            },
+            {
+              "label": "Science",
+              "value": 108
+            },
+            {
+              "label": "Arts",
+              "value": 72
+            },
+            {
+              "label": "Engineering",
+              "value": 54
+            },
+            {
+              "label": "Law",
+              "value": 36
+            }
+          ],
+          "unit": "°"
+        }
+      }
+    ],
+    "rga-caselet-di": [
+      {
+        "id": "ext-rga-di-c1-01",
+        "prompt": "How many employees work in Operations?",
+        "options": [
+          "800",
+          "640",
+          "864",
+          "720",
+          "960"
+        ],
+        "answer": "A",
+        "explanation": "Operations has 800 employees.",
+        "steps": [
+          "Sales = 40% of 2,400 = 960 → Operations + Accounts = 1,440",
+          "Operations : Accounts = 125 : 100 = 5 : 4",
+          "1,440 ÷ 9 = 160 → Operations = 800, Accounts = 640"
+        ],
+        "shortcut": "'25% more' → 5 : 4.",
+        "difficulty": "easy",
+        "passage": "A company has 2,400 employees in three departments: Sales, Operations and Accounts. Sales has 40% of all employees. Operations has 25% more employees than Accounts. In Sales, men and women are in the ratio 5 : 3. In Operations, 60% of the employees are men. In Accounts, there are 120 more women than men."
+      },
+      {
+        "id": "ext-rga-di-c1-02",
+        "prompt": "How many women work in the company in all?",
+        "options": [
+          "1,000",
+          "1,120",
+          "1,060",
+          "1,040",
+          "980"
+        ],
+        "answer": "C",
+        "explanation": "There are 1,060 women.",
+        "steps": [
+          "Sales women = 3/8 × 960 = 360",
+          "Operations women = 40% of 800 = 320",
+          "Accounts: men + women = 640, women − men = 120 → women 380, men 260",
+          "Total women = 360 + 320 + 380 = 1,060"
+        ],
+        "shortcut": "Sum and difference rule for Accounts: women = (640 + 120) ÷ 2.",
+        "difficulty": "medium",
+        "passage": "A company has 2,400 employees in three departments: Sales, Operations and Accounts. Sales has 40% of all employees. Operations has 25% more employees than Accounts. In Sales, men and women are in the ratio 5 : 3. In Operations, 60% of the employees are men. In Accounts, there are 120 more women than men."
+      },
+      {
+        "id": "ext-rga-di-c1-03",
+        "prompt": "The number of men in Accounts is approximately what percent of the number of men in Sales?",
+        "options": [
+          "39%",
+          "47%",
+          "54%",
+          "35%",
+          "43%"
+        ],
+        "answer": "E",
+        "explanation": "260/600 ≈ 43%.",
+        "steps": [
+          "Men in Accounts = 260; men in Sales = 5/8 × 960 = 600",
+          "260 ÷ 600 × 100 = 43.33% ≈ 43%"
+        ],
+        "shortcut": "260/600 = 13/30; 1/3 ≈ 33.3% and 1/30 ≈ 3.33% → 13/30 ≈ 43.3%.",
+        "difficulty": "medium",
+        "passage": "A company has 2,400 employees in three departments: Sales, Operations and Accounts. Sales has 40% of all employees. Operations has 25% more employees than Accounts. In Sales, men and women are in the ratio 5 : 3. In Operations, 60% of the employees are men. In Accounts, there are 120 more women than men."
+      },
+      {
+        "id": "ext-rga-di-c1-04",
+        "prompt": "What is the ratio of women in Sales to women in Accounts?",
+        "options": [
+          "19 : 18",
+          "18 : 19",
+          "9 : 8",
+          "8 : 9",
+          "6 : 7"
+        ],
+        "answer": "B",
+        "explanation": "Ratio = 18 : 19.",
+        "steps": [
+          "Women in Sales = 360; women in Accounts = 380",
+          "360 : 380 = 18 : 19"
+        ],
+        "shortcut": "Fill the table once; every question then reads from it.",
+        "difficulty": "easy",
+        "passage": "A company has 2,400 employees in three departments: Sales, Operations and Accounts. Sales has 40% of all employees. Operations has 25% more employees than Accounts. In Sales, men and women are in the ratio 5 : 3. In Operations, 60% of the employees are men. In Accounts, there are 120 more women than men."
+      },
+      {
+        "id": "ext-rga-di-c1-05",
+        "prompt": "If 10% of the men in Operations move to Sales, what will be the ratio of men to women in Sales?",
+        "options": [
+          "5 : 3",
+          "8 : 5",
+          "7 : 4",
+          "9 : 5",
+          "11 : 6"
+        ],
+        "answer": "D",
+        "explanation": "New ratio = 648 : 360 = 9 : 5.",
+        "steps": [
+          "10% of 480 men in Operations = 48 men move",
+          "Men in Sales = 600 + 48 = 648; women stay 360",
+          "648 : 360 = 9 : 5"
+        ],
+        "shortcut": "Only the men change; women in Sales stay 360.",
+        "difficulty": "hard",
+        "passage": "A company has 2,400 employees in three departments: Sales, Operations and Accounts. Sales has 40% of all employees. Operations has 25% more employees than Accounts. In Sales, men and women are in the ratio 5 : 3. In Operations, 60% of the employees are men. In Accounts, there are 120 more women than men."
+      }
+    ],
+    "rga-quantity-comparison": [
+      {
+        "id": "ext-rga-di-qc-01",
+        "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: 40% of 650\nQuantity II: 65% of 400",
+        "options": [
+          "Quantity I > Quantity II",
+          "Quantity I < Quantity II",
+          "Quantity I ≥ Quantity II",
+          "Quantity I ≤ Quantity II",
+          "Quantity I = Quantity II or relation cannot be established"
+        ],
+        "answer": "E",
+        "explanation": "Both quantities are 260, so Quantity I = Quantity II.",
+        "steps": [
+          "x% of y = y% of x: both are 40 × 650 ÷ 100 or 65 × 400 ÷ 100",
+          "Quantity I = 260; Quantity II = 260",
+          "Equal"
+        ],
+        "shortcut": "x% of y = y% of x.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-di-qc-02",
+        "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: Compound interest (in ₹) on ₹8,000 at 10% p.a. for 2 years, compounded yearly\nQuantity II: Simple interest (in ₹) on ₹8,000 at 11% p.a. for 2 years",
+        "options": [
+          "Quantity I > Quantity II",
+          "Quantity I < Quantity II",
+          "Quantity I ≥ Quantity II",
+          "Quantity I ≤ Quantity II",
+          "Quantity I = Quantity II or relation cannot be established"
+        ],
+        "answer": "B",
+        "explanation": "CI = ₹1,680 and SI = ₹1,760, so Quantity I < Quantity II.",
+        "steps": [
+          "CI rate for 2 years = 10 + 10 + 1 = 21% → 21% of 8,000 = ₹1,680",
+          "SI = 8,000 × 11 × 2 ÷ 100 = ₹1,760",
+          "1,680 < 1,760"
+        ],
+        "shortcut": "Compare the rates only (21% vs 22%) — the principal is the same.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-di-qc-03",
+        "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: Speed (in km/h) of a 180 m long train that crosses a 120 m long platform in 15 seconds\nQuantity II: 70 km/h",
+        "options": [
+          "Quantity I > Quantity II",
+          "Quantity I < Quantity II",
+          "Quantity I ≥ Quantity II",
+          "Quantity I ≤ Quantity II",
+          "Quantity I = Quantity II or relation cannot be established"
+        ],
+        "answer": "A",
+        "explanation": "The train runs at 72 km/h, which is more than 70 km/h.",
+        "steps": [
+          "Distance = 180 + 120 = 300 m",
+          "Speed = 300 ÷ 15 = 20 m/s = 20 × 18/5 = 72 km/h",
+          "72 > 70"
+        ],
+        "shortcut": "20 m/s = 72 km/h (learn it).",
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-di-qc-04",
+        "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: x, where x² − 9x + 20 = 0\nQuantity II: y, where y² − 13y + 42 = 0",
+        "options": [
+          "Quantity I > Quantity II",
+          "Quantity I < Quantity II",
+          "Quantity I ≥ Quantity II",
+          "Quantity I ≤ Quantity II",
+          "Quantity I = Quantity II or relation cannot be established"
+        ],
+        "answer": "B",
+        "explanation": "x is 4 or 5 and y is 6 or 7, so x < y always.",
+        "steps": [
+          "x² − 9x + 20 = (x − 4)(x − 5) → x = 4 or 5",
+          "y² − 13y + 42 = (y − 6)(y − 7) → y = 6 or 7",
+          "Every x is smaller than every y → Quantity I < Quantity II"
+        ],
+        "shortcut": "Find two numbers whose product is the constant and whose sum is the middle number.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-di-qc-05",
+        "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: x, where x² = 64\nQuantity II: 8",
+        "options": [
+          "Quantity I > Quantity II",
+          "Quantity I < Quantity II",
+          "Quantity I ≥ Quantity II",
+          "Quantity I ≤ Quantity II",
+          "Quantity I = Quantity II or relation cannot be established"
+        ],
+        "answer": "D",
+        "explanation": "x can be 8 or −8; both are ≤ 8.",
+        "steps": [
+          "x² = 64 → x = 8 or x = −8",
+          "8 = 8 and −8 < 8",
+          "Quantity I ≤ Quantity II"
+        ],
+        "shortcut": "A square root has two signs unless the question says positive.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-di-qc-06",
+        "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: Days taken by A (15 days alone) and B (10 days alone) working together\nQuantity II: 5.5 days",
+        "options": [
+          "Quantity I > Quantity II",
+          "Quantity I < Quantity II",
+          "Quantity I ≥ Quantity II",
+          "Quantity I ≤ Quantity II",
+          "Quantity I = Quantity II or relation cannot be established"
+        ],
+        "answer": "A",
+        "explanation": "Together they take 6 days, more than 5.5.",
+        "steps": [
+          "Work = LCM 30 units; A does 2, B does 3 per day → 5 per day",
+          "Days = 30 ÷ 5 = 6",
+          "6 > 5.5"
+        ],
+        "shortcut": "Take total work = LCM of the days.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-di-qc-07",
+        "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: Profit % when an article costing ₹800 is marked at ₹1,000 and sold at a 10% discount\nQuantity II: 12.5%",
+        "options": [
+          "Quantity I > Quantity II",
+          "Quantity I < Quantity II",
+          "Quantity I ≥ Quantity II",
+          "Quantity I ≤ Quantity II",
+          "Quantity I = Quantity II or relation cannot be established"
+        ],
+        "answer": "E",
+        "explanation": "Profit is exactly 12.5%, so the quantities are equal.",
+        "steps": [
+          "SP = 1,000 × 0.9 = ₹900",
+          "Profit = 100 on CP 800 → 100 ÷ 800 = 12.5%",
+          "Equal"
+        ],
+        "shortcut": "1/8 = 12.5%.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-di-qc-08",
+        "prompt": "Compare the two quantities and choose the correct option.\n\nQuantity I: A number between 20 and 40 that is divisible by both 4 and 6\nQuantity II: 24",
+        "options": [
+          "Quantity I > Quantity II",
+          "Quantity I < Quantity II",
+          "Quantity I ≥ Quantity II",
+          "Quantity I ≤ Quantity II",
+          "Quantity I = Quantity II or relation cannot be established"
+        ],
+        "answer": "C",
+        "explanation": "Quantity I is 24 or 36, never less than 24.",
+        "steps": [
+          "Divisible by both 4 and 6 → multiple of LCM 12",
+          "Between 20 and 40: 24 or 36",
+          "24 = 24 and 36 > 24 → Quantity I ≥ Quantity II"
+        ],
+        "shortcut": "When one value is equal and the other bigger, the answer is '≥'.",
+        "difficulty": "medium"
+      }
+    ],
+    "rga-data-sufficiency-quant": [
+      {
+        "id": "ext-rga-di-ds-01",
+        "prompt": "Each question below is followed by statements. Decide whether the data in the statements are sufficient to answer the question.\n\nWhat is the speed of the stream?\nI. A boat covers 24 km downstream in 2 hours.\nII. The same boat covers 24 km upstream in 3 hours.",
+        "options": [
+          "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "The data in both statements I and II together are not sufficient to answer the question.",
+          "The data in both statements I and II together are necessary to answer the question."
+        ],
+        "answer": "E",
+        "explanation": "Each statement gives one equation in two unknowns; both together fix the stream speed.",
+        "steps": [
+          "I alone: boat + stream = 12 — two unknowns ✘",
+          "II alone: boat − stream = 8 ✘",
+          "Together: stream = (12 − 8) ÷ 2 = 2 km/h ✔"
+        ],
+        "shortcut": "Two unknowns need two equations.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-di-ds-02",
+        "prompt": "Each question below is followed by statements. Decide whether the data in the statements are sufficient to answer the question.\n\nWhat is the sum of money?\nI. The simple interest on it for 4 years at 5% p.a. is ₹1,600.\nII. At simple interest, the sum doubles in 20 years.",
+        "options": [
+          "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "The data in both statements I and II together are not sufficient to answer the question.",
+          "The data in both statements I and II together are necessary to answer the question."
+        ],
+        "answer": "A",
+        "explanation": "Only statement I contains a rupee value, and it fixes the sum.",
+        "steps": [
+          "I: P × 5 × 4 ÷ 100 = 1,600 → P = ₹8,000 ✔",
+          "II: gives only the rate (5%), any sum doubles in 20 years ✘",
+          "I alone is sufficient"
+        ],
+        "shortcut": "A statement with only a rate or time can never give a rupee value.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-di-ds-03",
+        "prompt": "Each question below is followed by statements. Decide whether the data in the statements are sufficient to answer the question.\n\nWhat is the cost price of the article?\nI. It was sold at a profit of 20%.\nII. Its selling price was ₹240 more than its cost price.",
+        "options": [
+          "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "The data in both statements I and II together are not sufficient to answer the question.",
+          "The data in both statements I and II together are necessary to answer the question."
+        ],
+        "answer": "E",
+        "explanation": "The % and the rupee profit together fix the cost price.",
+        "steps": [
+          "I alone: only a percentage ✘",
+          "II alone: only the profit amount ✘",
+          "Together: 20% of CP = 240 → CP = ₹1,200 ✔"
+        ],
+        "shortcut": "Percent + one real value = sufficient.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-di-ds-04",
+        "prompt": "Each question below is followed by statements. Decide whether the data in the statements are sufficient to answer the question.\n\nHow many students are there in the class?\nI. The ratio of boys to girls is 3 : 2.\nII. There are 18 boys, and the number of girls is two-thirds of the number of boys.",
+        "options": [
+          "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "The data in both statements I and II together are not sufficient to answer the question.",
+          "The data in both statements I and II together are necessary to answer the question."
+        ],
+        "answer": "B",
+        "explanation": "Statement II gives both numbers; statement I gives no real value.",
+        "steps": [
+          "I alone: only a ratio ✘",
+          "II: girls = 2/3 × 18 = 12 → total 30 ✔",
+          "II alone is sufficient"
+        ],
+        "shortcut": "A ratio alone never gives a count.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-di-ds-05",
+        "prompt": "Each question below is followed by statements. Decide whether the data in the statements are sufficient to answer the question.\n\nWhat is the speed of the car?\nI. In the same time, the car covers 20% more distance than the bus.\nII. The bus is 15 km/h slower than the train.",
+        "options": [
+          "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "The data in both statements I and II together are not sufficient to answer the question.",
+          "The data in both statements I and II together are necessary to answer the question."
+        ],
+        "answer": "D",
+        "explanation": "There is no actual speed in either statement, so the car's speed cannot be found.",
+        "steps": [
+          "I: car = 1.2 × bus speed — bus speed unknown ✘",
+          "II: bus = train − 15 — train speed unknown ✘",
+          "Together: no actual speed anywhere ✘"
+        ],
+        "shortcut": "Check that at least one real value exists before testing 'together'.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-di-ds-06",
+        "prompt": "Each question below is followed by statements. Decide whether the data in the statements are sufficient to answer the question.\n\nWhat is the area of the square?\nI. Its diagonal is 10√2 cm.\nII. Its perimeter is 40 cm.",
+        "options": [
+          "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "The data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "The data in both statements I and II together are not sufficient to answer the question.",
+          "The data in both statements I and II together are necessary to answer the question."
+        ],
+        "answer": "C",
+        "explanation": "Each statement alone gives the side, so either is enough.",
+        "steps": [
+          "I: side = diagonal ÷ √2 = 10 cm → area 100 cm² ✔",
+          "II: side = 40 ÷ 4 = 10 cm → area 100 cm² ✔",
+          "Either alone is sufficient"
+        ],
+        "shortcut": "Test each statement alone first — do not jump to 'together'.",
+        "difficulty": "easy"
+      }
+    ]
+  }
+}

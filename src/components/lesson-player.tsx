@@ -7,7 +7,7 @@ export type QuickCheck = { prompt: string; options: { id: string; text: string }
 
 export type Slide =
   | { kind: "intro"; title: string; lead: string; more: string[]; analogy?: string }
-  | { kind: "idea"; badge: string; title: string; body: string; example?: string; exampleLabel?: string; diagram?: unknown }
+  | { kind: "idea"; badge: string; title: string; body: string; why?: string; example?: string; exampleLabel?: string; diagram?: unknown }
   | { kind: "check"; question: QuickCheck }
   | { kind: "list"; title: string; emoji: string; items: { title?: string; text: string }[] }
   | { kind: "done"; title: string; body: string };
@@ -108,6 +108,11 @@ function SlideView({ slide, onChecked, footer }: { slide: Slide; onChecked: () =
           <span className="lp-badge">{slide.badge}</span>
           <h2>{slide.title}</h2>
           <p className="lp-body">{slide.body}</p>
+          {slide.why && (
+            <p className="lp-why">
+              <b>Why it works:</b> {slide.why}
+            </p>
+          )}
           {slide.example && (
             <div className="lp-example">
               <span>{slide.exampleLabel ?? "Example"}</span>

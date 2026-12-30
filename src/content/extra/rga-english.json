@@ -1,0 +1,1757 @@
+{
+  "questions": {
+    "rga-reading-comprehension": [
+      {
+        "id": "ext-rga-eng-rc-01",
+        "passage": "For decades, the Indian household kept its savings in two places: the bank and the gold box. Fixed deposits promised safety, and gold promised protection in hard times. Over the past few years, however, a quieter shift has taken place. Monthly investments in mutual funds through systematic plans have grown steadily, and millions of first-time investors have opened trading accounts on their phones.\n\nOptimists see this as a sign of maturity. Money that flows into shares and bonds, they argue, finances companies directly and gives savers a chance to earn more than the rate of inflation. Over long periods, a diversified portfolio of shares has usually done better than a deposit, and a young saver with decades ahead can afford to ride out the bad years.\n\nThe worry is not the shift itself but the manner in which some of it is happening. Many new investors entered the market during a long rise in prices and have never seen a serious fall. Some treat trading apps like games, buying and selling within the same day in the hope of quick profits; studies have repeatedly found that most such frequent traders lose money. Others put their entire savings into a single fashionable sector because a friend or an online video recommended it.\n\nBanks, meanwhile, face a problem of their own. If deposits grow more slowly than loans, they must either pay more to attract savers or borrow from costlier sources, and either way their margins shrink.\n\nNone of this calls for turning the clock back. What it calls for is better financial education, honest advice and products that match a saver's age and needs. A market built on informed investors is a strength; one built on borrowed tips is a risk waiting to surface.",
+        "prompt": "Which of the following best expresses the central idea of the passage?",
+        "options": [
+          "Household savers should return to fixed deposits and gold, which are always safer.",
+          "The move of household savings into markets can be healthy, but it needs informed investors and suitable advice to avoid serious risks.",
+          "Banks are the main losers when savers invest in mutual funds.",
+          "Trading apps should be banned because most frequent traders lose money.",
+          "Young savers always earn more from shares than from deposits."
+        ],
+        "answer": "B",
+        "explanation": "The passage welcomes the shift (para 2), lists risks in how it is happening (para 3), notes a problem for banks (para 4) and ends by asking for education and advice, not a reversal (para 5). Only B covers all of this. A contradicts 'None of this calls for turning the clock back'; D and E are extreme; C is one paragraph only.",
+        "steps": [
+          "Map: P1 shift to markets, P2 benefits, P3 risky behaviour, P4 bank margins, P5 education and advice.",
+          "The main idea must hold for every paragraph: 'healthy shift + needs informed investors'.",
+          "Reject extremes (always, banned) and one-paragraph options."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-rc-02",
+        "passage": "For decades, the Indian household kept its savings in two places: the bank and the gold box. Fixed deposits promised safety, and gold promised protection in hard times. Over the past few years, however, a quieter shift has taken place. Monthly investments in mutual funds through systematic plans have grown steadily, and millions of first-time investors have opened trading accounts on their phones.\n\nOptimists see this as a sign of maturity. Money that flows into shares and bonds, they argue, finances companies directly and gives savers a chance to earn more than the rate of inflation. Over long periods, a diversified portfolio of shares has usually done better than a deposit, and a young saver with decades ahead can afford to ride out the bad years.\n\nThe worry is not the shift itself but the manner in which some of it is happening. Many new investors entered the market during a long rise in prices and have never seen a serious fall. Some treat trading apps like games, buying and selling within the same day in the hope of quick profits; studies have repeatedly found that most such frequent traders lose money. Others put their entire savings into a single fashionable sector because a friend or an online video recommended it.\n\nBanks, meanwhile, face a problem of their own. If deposits grow more slowly than loans, they must either pay more to attract savers or borrow from costlier sources, and either way their margins shrink.\n\nNone of this calls for turning the clock back. What it calls for is better financial education, honest advice and products that match a saver's age and needs. A market built on informed investors is a strength; one built on borrowed tips is a risk waiting to surface.",
+        "prompt": "According to the passage, why can a young saver 'afford to ride out the bad years'?",
+        "options": [
+          "Because young savers usually have more money than older savers",
+          "Because share prices never fall for long",
+          "Because banks protect young investors from losses",
+          "Because with decades ahead, long-run gains have time to make up for short-term falls",
+          "Because young people trade more often and react faster"
+        ],
+        "answer": "D",
+        "explanation": "The sentence links 'a young saver with decades ahead' to riding out bad years, after saying that over long periods shares have usually beaten deposits. The long time horizon lets good years make up for bad ones. B is extreme; E contradicts the warning about frequent traders.",
+        "steps": [
+          "Scan for 'ride out' — end of paragraph 2.",
+          "Read the same sentence: 'with decades ahead' and 'over long periods … done better'.",
+          "Choose the option that links long time with recovering from falls."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-rc-03",
+        "passage": "For decades, the Indian household kept its savings in two places: the bank and the gold box. Fixed deposits promised safety, and gold promised protection in hard times. Over the past few years, however, a quieter shift has taken place. Monthly investments in mutual funds through systematic plans have grown steadily, and millions of first-time investors have opened trading accounts on their phones.\n\nOptimists see this as a sign of maturity. Money that flows into shares and bonds, they argue, finances companies directly and gives savers a chance to earn more than the rate of inflation. Over long periods, a diversified portfolio of shares has usually done better than a deposit, and a young saver with decades ahead can afford to ride out the bad years.\n\nThe worry is not the shift itself but the manner in which some of it is happening. Many new investors entered the market during a long rise in prices and have never seen a serious fall. Some treat trading apps like games, buying and selling within the same day in the hope of quick profits; studies have repeatedly found that most such frequent traders lose money. Others put their entire savings into a single fashionable sector because a friend or an online video recommended it.\n\nBanks, meanwhile, face a problem of their own. If deposits grow more slowly than loans, they must either pay more to attract savers or borrow from costlier sources, and either way their margins shrink.\n\nNone of this calls for turning the clock back. What it calls for is better financial education, honest advice and products that match a saver's age and needs. A market built on informed investors is a strength; one built on borrowed tips is a risk waiting to surface.",
+        "prompt": "Which of the following is closest in meaning to 'surface' as used in the last sentence of the passage?",
+        "options": [
+          "Emerge",
+          "Cover",
+          "Polish",
+          "Sink",
+          "Flatten"
+        ],
+        "answer": "A",
+        "explanation": "'A risk waiting to surface' means a hidden risk that will come out into the open later. 'Emerge' carries this meaning. 'Cover', 'polish' and 'flatten' come from 'surface' as a noun (the top layer), and 'sink' is the opposite.",
+        "steps": [
+          "Here 'surface' is a verb: 'waiting to surface'.",
+          "A risk that is hidden now and appears later → emerge / come to light.",
+          "Reject meanings from the noun 'surface' (top layer)."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-rc-04",
+        "passage": "For decades, the Indian household kept its savings in two places: the bank and the gold box. Fixed deposits promised safety, and gold promised protection in hard times. Over the past few years, however, a quieter shift has taken place. Monthly investments in mutual funds through systematic plans have grown steadily, and millions of first-time investors have opened trading accounts on their phones.\n\nOptimists see this as a sign of maturity. Money that flows into shares and bonds, they argue, finances companies directly and gives savers a chance to earn more than the rate of inflation. Over long periods, a diversified portfolio of shares has usually done better than a deposit, and a young saver with decades ahead can afford to ride out the bad years.\n\nThe worry is not the shift itself but the manner in which some of it is happening. Many new investors entered the market during a long rise in prices and have never seen a serious fall. Some treat trading apps like games, buying and selling within the same day in the hope of quick profits; studies have repeatedly found that most such frequent traders lose money. Others put their entire savings into a single fashionable sector because a friend or an online video recommended it.\n\nBanks, meanwhile, face a problem of their own. If deposits grow more slowly than loans, they must either pay more to attract savers or borrow from costlier sources, and either way their margins shrink.\n\nNone of this calls for turning the clock back. What it calls for is better financial education, honest advice and products that match a saver's age and needs. A market built on informed investors is a strength; one built on borrowed tips is a risk waiting to surface.",
+        "prompt": "Which of the following is NOT mentioned in the passage as a concern?",
+        "options": [
+          "Many new investors have never experienced a serious market fall.",
+          "Some people buy and sell within the same day hoping for quick profits.",
+          "High taxes on mutual fund gains discourage long-term investing.",
+          "Some investors put all their savings into one fashionable sector.",
+          "Banks' margins shrink if deposits grow more slowly than loans."
+        ],
+        "answer": "C",
+        "explanation": "A, B and D are listed in paragraph 3 and E in paragraph 4. Taxes on mutual fund gains are not mentioned anywhere, so C is the answer.",
+        "steps": [
+          "Tick each option against the passage.",
+          "A, B, D → paragraph 3; E → paragraph 4.",
+          "C (taxes) is nowhere in the passage."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-rc-05",
+        "passage": "For decades, the Indian household kept its savings in two places: the bank and the gold box. Fixed deposits promised safety, and gold promised protection in hard times. Over the past few years, however, a quieter shift has taken place. Monthly investments in mutual funds through systematic plans have grown steadily, and millions of first-time investors have opened trading accounts on their phones.\n\nOptimists see this as a sign of maturity. Money that flows into shares and bonds, they argue, finances companies directly and gives savers a chance to earn more than the rate of inflation. Over long periods, a diversified portfolio of shares has usually done better than a deposit, and a young saver with decades ahead can afford to ride out the bad years.\n\nThe worry is not the shift itself but the manner in which some of it is happening. Many new investors entered the market during a long rise in prices and have never seen a serious fall. Some treat trading apps like games, buying and selling within the same day in the hope of quick profits; studies have repeatedly found that most such frequent traders lose money. Others put their entire savings into a single fashionable sector because a friend or an online video recommended it.\n\nBanks, meanwhile, face a problem of their own. If deposits grow more slowly than loans, they must either pay more to attract savers or borrow from costlier sources, and either way their margins shrink.\n\nNone of this calls for turning the clock back. What it calls for is better financial education, honest advice and products that match a saver's age and needs. A market built on informed investors is a strength; one built on borrowed tips is a risk waiting to surface.",
+        "prompt": "With which of the following would the author most likely agree?",
+        "options": [
+          "Savers should be pushed back towards fixed deposits.",
+          "Online videos are a reliable source of investment advice.",
+          "The shift to markets has no effect on banks.",
+          "Frequent trading is the best way for beginners to learn investing.",
+          "Investment advice should take a saver's age and needs into account."
+        ],
+        "answer": "E",
+        "explanation": "The last paragraph asks for 'products that match a saver's age and needs'. A contradicts 'None of this calls for turning the clock back'; B and D go against paragraph 3; C contradicts paragraph 4.",
+        "steps": [
+          "Author's view sits in the final paragraph.",
+          "Match: 'products that match a saver's age and needs' → E.",
+          "Check that the others contradict the passage."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-rc-06",
+        "passage": "Every summer, Indian cities grow hotter than the villages around them. Concrete and asphalt soak up the sun during the day and release the heat slowly at night, so that a city street may stay several degrees warmer than a nearby field long after sunset. Scientists call this the urban heat island effect, and it is no longer a small inconvenience. Hot nights stop the body from recovering after a hot day, and doctors link them to a rise in heat-related illness, particularly among older people and outdoor workers.\n\nThe causes are well understood, and so, surprisingly, are many of the cures. Trees cool a street both by shading it and by releasing water through their leaves. Roofs painted with reflective white coatings can be several degrees cooler than dark ones and lower the temperature in the rooms below. Some cities have begun to issue heat action plans that open cooling shelters, shift outdoor work to the early hours and warn residents before a heatwave.\n\nWhy, then, is progress so slow? Part of the answer lies in who pays and who benefits. A builder gains little from planting trees or choosing a cooler roof; the people who will live or work in the building gain much. Another part lies in measurement: unlike a flooded road, heat leaves no visible damage, so its costs are easy to overlook in a city budget.\n\nThe solution is unlikely to be a single grand project. It is more likely to be a thousand small decisions — a by-law requiring reflective roofs on new buildings, a footpath shaded rather than widened, a market given a canopy. Each costs little. Together, they could decide whether our cities remain livable as summers grow longer.",
+        "prompt": "According to the passage, why does a city street stay warmer than a nearby field after sunset?",
+        "options": [
+          "Because cities receive more sunlight than villages",
+          "Because vehicles produce heat only at night",
+          "Because concrete and asphalt store the day's heat and release it slowly at night",
+          "Because fields are always watered in the evening",
+          "Because city buildings block the wind from the villages"
+        ],
+        "answer": "C",
+        "explanation": "Paragraph 1 says concrete and asphalt 'soak up the sun during the day and release the heat slowly at night'. The other options are not stated.",
+        "steps": [
+          "Scan for 'after sunset' — paragraph 1.",
+          "Read the line before it: concrete and asphalt soak up and slowly release heat.",
+          "Choose the paraphrase of that line."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-rc-07",
+        "passage": "Every summer, Indian cities grow hotter than the villages around them. Concrete and asphalt soak up the sun during the day and release the heat slowly at night, so that a city street may stay several degrees warmer than a nearby field long after sunset. Scientists call this the urban heat island effect, and it is no longer a small inconvenience. Hot nights stop the body from recovering after a hot day, and doctors link them to a rise in heat-related illness, particularly among older people and outdoor workers.\n\nThe causes are well understood, and so, surprisingly, are many of the cures. Trees cool a street both by shading it and by releasing water through their leaves. Roofs painted with reflective white coatings can be several degrees cooler than dark ones and lower the temperature in the rooms below. Some cities have begun to issue heat action plans that open cooling shelters, shift outdoor work to the early hours and warn residents before a heatwave.\n\nWhy, then, is progress so slow? Part of the answer lies in who pays and who benefits. A builder gains little from planting trees or choosing a cooler roof; the people who will live or work in the building gain much. Another part lies in measurement: unlike a flooded road, heat leaves no visible damage, so its costs are easy to overlook in a city budget.\n\nThe solution is unlikely to be a single grand project. It is more likely to be a thousand small decisions — a by-law requiring reflective roofs on new buildings, a footpath shaded rather than widened, a market given a canopy. Each costs little. Together, they could decide whether our cities remain livable as summers grow longer.",
+        "prompt": "Why, according to the author, are the costs of heat 'easy to overlook in a city budget'?",
+        "options": [
+          "Because heat affects only older people",
+          "Because cooling measures are very expensive",
+          "Because builders do not pay taxes",
+          "Because heatwaves happen only once in many years",
+          "Because heat, unlike a flood, leaves no visible damage"
+        ],
+        "answer": "E",
+        "explanation": "Paragraph 3: 'unlike a flooded road, heat leaves no visible damage, so its costs are easy to overlook'. B contradicts 'Each costs little'; A is too narrow; C and D are not stated.",
+        "steps": [
+          "Find the quoted phrase in paragraph 3.",
+          "The reason is in the same sentence: 'heat leaves no visible damage'.",
+          "Reject options that contradict the passage (B) or are not in it."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-rc-08",
+        "passage": "Every summer, Indian cities grow hotter than the villages around them. Concrete and asphalt soak up the sun during the day and release the heat slowly at night, so that a city street may stay several degrees warmer than a nearby field long after sunset. Scientists call this the urban heat island effect, and it is no longer a small inconvenience. Hot nights stop the body from recovering after a hot day, and doctors link them to a rise in heat-related illness, particularly among older people and outdoor workers.\n\nThe causes are well understood, and so, surprisingly, are many of the cures. Trees cool a street both by shading it and by releasing water through their leaves. Roofs painted with reflective white coatings can be several degrees cooler than dark ones and lower the temperature in the rooms below. Some cities have begun to issue heat action plans that open cooling shelters, shift outdoor work to the early hours and warn residents before a heatwave.\n\nWhy, then, is progress so slow? Part of the answer lies in who pays and who benefits. A builder gains little from planting trees or choosing a cooler roof; the people who will live or work in the building gain much. Another part lies in measurement: unlike a flooded road, heat leaves no visible damage, so its costs are easy to overlook in a city budget.\n\nThe solution is unlikely to be a single grand project. It is more likely to be a thousand small decisions — a by-law requiring reflective roofs on new buildings, a footpath shaded rather than widened, a market given a canopy. Each costs little. Together, they could decide whether our cities remain livable as summers grow longer.",
+        "prompt": "What can be inferred from the author's point about 'who pays and who benefits'?",
+        "options": [
+          "Residents do not care about cooler buildings.",
+          "Without rules or incentives, builders have little reason to choose cooling features.",
+          "Trees are more expensive than reflective roofs.",
+          "Builders are deliberately trying to make cities hotter.",
+          "Only the government should construct buildings."
+        ],
+        "answer": "B",
+        "explanation": "The builder pays for trees or cool roofs but gains little, while residents gain. One small step: unless something changes the builder's incentive (such as the by-law mentioned later), builders will not choose these features. D wrongly assumes intention; A, C and E are not supported.",
+        "steps": [
+          "Text: builder gains little; residents gain much.",
+          "Small step: the person deciding has no reason to spend → needs a rule or incentive.",
+          "The last paragraph's 'by-law requiring reflective roofs' supports this."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-rc-09",
+        "passage": "Every summer, Indian cities grow hotter than the villages around them. Concrete and asphalt soak up the sun during the day and release the heat slowly at night, so that a city street may stay several degrees warmer than a nearby field long after sunset. Scientists call this the urban heat island effect, and it is no longer a small inconvenience. Hot nights stop the body from recovering after a hot day, and doctors link them to a rise in heat-related illness, particularly among older people and outdoor workers.\n\nThe causes are well understood, and so, surprisingly, are many of the cures. Trees cool a street both by shading it and by releasing water through their leaves. Roofs painted with reflective white coatings can be several degrees cooler than dark ones and lower the temperature in the rooms below. Some cities have begun to issue heat action plans that open cooling shelters, shift outdoor work to the early hours and warn residents before a heatwave.\n\nWhy, then, is progress so slow? Part of the answer lies in who pays and who benefits. A builder gains little from planting trees or choosing a cooler roof; the people who will live or work in the building gain much. Another part lies in measurement: unlike a flooded road, heat leaves no visible damage, so its costs are easy to overlook in a city budget.\n\nThe solution is unlikely to be a single grand project. It is more likely to be a thousand small decisions — a by-law requiring reflective roofs on new buildings, a footpath shaded rather than widened, a market given a canopy. Each costs little. Together, they could decide whether our cities remain livable as summers grow longer.",
+        "prompt": "The tone of the passage can best be described as:",
+        "options": [
+          "alarmed and hopeless",
+          "indifferent and detached",
+          "angry and accusing",
+          "concerned but constructive",
+          "humorous and light"
+        ],
+        "answer": "D",
+        "explanation": "The author treats heat as a serious health problem (concerned) but spends most of the passage on known cures and practical small steps (constructive). There is no hopelessness, anger or humour.",
+        "steps": [
+          "Problem described seriously → concerned.",
+          "Solutions listed and 'Each costs little' → constructive, not hopeless.",
+          "Pick the option with both parts."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-rc-10",
+        "passage": "Every summer, Indian cities grow hotter than the villages around them. Concrete and asphalt soak up the sun during the day and release the heat slowly at night, so that a city street may stay several degrees warmer than a nearby field long after sunset. Scientists call this the urban heat island effect, and it is no longer a small inconvenience. Hot nights stop the body from recovering after a hot day, and doctors link them to a rise in heat-related illness, particularly among older people and outdoor workers.\n\nThe causes are well understood, and so, surprisingly, are many of the cures. Trees cool a street both by shading it and by releasing water through their leaves. Roofs painted with reflective white coatings can be several degrees cooler than dark ones and lower the temperature in the rooms below. Some cities have begun to issue heat action plans that open cooling shelters, shift outdoor work to the early hours and warn residents before a heatwave.\n\nWhy, then, is progress so slow? Part of the answer lies in who pays and who benefits. A builder gains little from planting trees or choosing a cooler roof; the people who will live or work in the building gain much. Another part lies in measurement: unlike a flooded road, heat leaves no visible damage, so its costs are easy to overlook in a city budget.\n\nThe solution is unlikely to be a single grand project. It is more likely to be a thousand small decisions — a by-law requiring reflective roofs on new buildings, a footpath shaded rather than widened, a market given a canopy. Each costs little. Together, they could decide whether our cities remain livable as summers grow longer.",
+        "prompt": "Which of the following is NOT mentioned in the passage as a way to reduce urban heat?",
+        "options": [
+          "Building more flyovers to reduce traffic",
+          "Planting trees along streets",
+          "Painting roofs with reflective white coatings",
+          "Shifting outdoor work to the early hours",
+          "Opening cooling shelters during heatwaves"
+        ],
+        "answer": "A",
+        "explanation": "Trees, reflective roofs, shifting work hours and cooling shelters all appear in paragraph 2. Flyovers are never mentioned.",
+        "steps": [
+          "Tick each option in paragraph 2.",
+          "B, C, D, E found.",
+          "A is not in the passage."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-cloze-test": [
+      {
+        "id": "ext-rga-eng-cloze-01",
+        "passage": "Financial inclusion is often measured by the number of bank accounts opened, but an account is only the first step. Millions of accounts opened in recent years have remained (1), with little or no money passing through them. The reason is not hard to find. A labourer who earns in cash and lives far from a branch has little (2) to use an account that costs him a day's wages to reach. The arrival of banking correspondents — local agents who offer basic services in villages — has (3) this gap to some extent. Yet trust is built slowly. People will keep their savings in an account only if they are (4) that the money is safe and can be withdrawn whenever needed. True inclusion, therefore, depends less on targets and more on (5) service that people can rely on.",
+        "prompt": "Which word fits blank (1)?",
+        "options": [
+          "vibrant",
+          "crowded",
+          "dormant",
+          "profitable",
+          "active"
+        ],
+        "answer": "C",
+        "explanation": "The phrase after the blank — 'with little or no money passing through them' — describes inactive accounts. 'Dormant' means inactive. The other options suggest activity.",
+        "steps": [
+          "Read past the blank: 'little or no money passing through them'.",
+          "That describes accounts that are not used → dormant.",
+          "Vibrant, crowded, profitable and active all mean the opposite."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-cloze-02",
+        "passage": "Financial inclusion is often measured by the number of bank accounts opened, but an account is only the first step. Millions of accounts opened in recent years have remained (1), with little or no money passing through them. The reason is not hard to find. A labourer who earns in cash and lives far from a branch has little (2) to use an account that costs him a day's wages to reach. The arrival of banking correspondents — local agents who offer basic services in villages — has (3) this gap to some extent. Yet trust is built slowly. People will keep their savings in an account only if they are (4) that the money is safe and can be withdrawn whenever needed. True inclusion, therefore, depends less on targets and more on (5) service that people can rely on.",
+        "prompt": "Which word fits blank (2)?",
+        "options": [
+          "incentive",
+          "reluctance",
+          "obstacle",
+          "burden",
+          "penalty"
+        ],
+        "answer": "A",
+        "explanation": "Reaching the account costs a day's wages, so the labourer has little reason (incentive) to use it. 'Little reluctance' would mean he is happy to use it — the opposite. 'Little obstacle/burden/penalty' also reverses the meaning.",
+        "steps": [
+          "Logic: using the account is costly → he has little reason to use it.",
+          "'Little ___ to use' → incentive (reason, motivation).",
+          "Words like reluctance and obstacle would flip the meaning with 'little'."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-cloze-03",
+        "passage": "Financial inclusion is often measured by the number of bank accounts opened, but an account is only the first step. Millions of accounts opened in recent years have remained (1), with little or no money passing through them. The reason is not hard to find. A labourer who earns in cash and lives far from a branch has little (2) to use an account that costs him a day's wages to reach. The arrival of banking correspondents — local agents who offer basic services in villages — has (3) this gap to some extent. Yet trust is built slowly. People will keep their savings in an account only if they are (4) that the money is safe and can be withdrawn whenever needed. True inclusion, therefore, depends less on targets and more on (5) service that people can rely on.",
+        "prompt": "Which word fits blank (3)?",
+        "options": [
+          "widened",
+          "created",
+          "ignored",
+          "deepened",
+          "narrowed"
+        ],
+        "answer": "E",
+        "explanation": "Banking correspondents bring services to villages, which reduces the distance problem — so they 'narrowed this gap to some extent'. 'Yet trust is built slowly' then adds a remaining problem. Widened, created and deepened reverse the meaning.",
+        "steps": [
+          "Correspondents offer services locally → they help.",
+          "Helping reduces a gap → narrowed.",
+          "'to some extent' + 'Yet' confirms partial improvement."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-cloze-04",
+        "passage": "Financial inclusion is often measured by the number of bank accounts opened, but an account is only the first step. Millions of accounts opened in recent years have remained (1), with little or no money passing through them. The reason is not hard to find. A labourer who earns in cash and lives far from a branch has little (2) to use an account that costs him a day's wages to reach. The arrival of banking correspondents — local agents who offer basic services in villages — has (3) this gap to some extent. Yet trust is built slowly. People will keep their savings in an account only if they are (4) that the money is safe and can be withdrawn whenever needed. True inclusion, therefore, depends less on targets and more on (5) service that people can rely on.",
+        "prompt": "Which word fits blank (4)?",
+        "options": [
+          "doubtful",
+          "convinced",
+          "warned",
+          "unaware",
+          "suspicious"
+        ],
+        "answer": "B",
+        "explanation": "People will keep savings in an account only if they are sure the money is safe — 'convinced that'. Doubtful, unaware and suspicious are the opposite; 'warned that the money is safe' is illogical.",
+        "steps": [
+          "'only if they are ___ that the money is safe' → need a word meaning 'sure'.",
+          "convinced + that ✔.",
+          "Reject negative words."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-cloze-05",
+        "passage": "Financial inclusion is often measured by the number of bank accounts opened, but an account is only the first step. Millions of accounts opened in recent years have remained (1), with little or no money passing through them. The reason is not hard to find. A labourer who earns in cash and lives far from a branch has little (2) to use an account that costs him a day's wages to reach. The arrival of banking correspondents — local agents who offer basic services in villages — has (3) this gap to some extent. Yet trust is built slowly. People will keep their savings in an account only if they are (4) that the money is safe and can be withdrawn whenever needed. True inclusion, therefore, depends less on targets and more on (5) service that people can rely on.",
+        "prompt": "Which word fits blank (5)?",
+        "options": [
+          "occasional",
+          "expensive",
+          "distant",
+          "consistent",
+          "irregular"
+        ],
+        "answer": "D",
+        "explanation": "'Service that people can rely on' must be dependable — 'consistent'. Occasional, distant and irregular service cannot be relied on, and 'expensive' goes against the theme of reaching poor labourers.",
+        "steps": [
+          "Clue after the blank: 'that people can rely on'.",
+          "Reliable service = consistent service.",
+          "The other options are things that destroy trust."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-cloze-06",
+        "passage": "When the monsoon fails, the effects are felt far beyond the farm. Lower harvests (6) food prices, which in turn eat into the budgets of families who spend a large share of their income on food. Rural households, (7) incomes depend heavily on agriculture, cut back on purchases of clothes, two-wheelers and other goods. Companies that sell these products then see their sales (8). The central bank, too, keeps a close watch, because a sharp rise in food prices can make it harder to keep inflation (9) control. A good monsoon, by contrast, can lift spirits across the economy — which is why the first rainfall forecast of the year is (10) so eagerly.",
+        "prompt": "Which word fits blank (6)?",
+        "options": [
+          "bring down",
+          "push up",
+          "put off",
+          "take over",
+          "give in"
+        ],
+        "answer": "B",
+        "explanation": "Lower harvests mean less food supply, so prices rise; the next clause says these prices 'eat into the budgets' of families. 'Push up' = raise. 'Bring down' is the opposite; the others do not fit with prices.",
+        "steps": [
+          "Less supply → higher prices.",
+          "'which in turn eat into the budgets' confirms prices rise.",
+          "Phrasal verb for 'raise' → push up."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-cloze-07",
+        "passage": "When the monsoon fails, the effects are felt far beyond the farm. Lower harvests (6) food prices, which in turn eat into the budgets of families who spend a large share of their income on food. Rural households, (7) incomes depend heavily on agriculture, cut back on purchases of clothes, two-wheelers and other goods. Companies that sell these products then see their sales (8). The central bank, too, keeps a close watch, because a sharp rise in food prices can make it harder to keep inflation (9) control. A good monsoon, by contrast, can lift spirits across the economy — which is why the first rainfall forecast of the year is (10) so eagerly.",
+        "prompt": "Which word fits blank (7)?",
+        "options": [
+          "who",
+          "which",
+          "whom",
+          "whose",
+          "where"
+        ],
+        "answer": "D",
+        "explanation": "The incomes belong to the rural households, so a possessive relative pronoun is needed: 'Rural households, whose incomes depend…'. 'Who incomes' and 'which incomes' are not English.",
+        "steps": [
+          "The blank is followed directly by a noun ('incomes').",
+          "Relative word + noun showing ownership → whose.",
+          "Who/which/whom need a verb after them, not a noun."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-cloze-08",
+        "passage": "When the monsoon fails, the effects are felt far beyond the farm. Lower harvests (6) food prices, which in turn eat into the budgets of families who spend a large share of their income on food. Rural households, (7) incomes depend heavily on agriculture, cut back on purchases of clothes, two-wheelers and other goods. Companies that sell these products then see their sales (8). The central bank, too, keeps a close watch, because a sharp rise in food prices can make it harder to keep inflation (9) control. A good monsoon, by contrast, can lift spirits across the economy — which is why the first rainfall forecast of the year is (10) so eagerly.",
+        "prompt": "Which word fits blank (8)?",
+        "options": [
+          "slow",
+          "soar",
+          "slowly",
+          "slowness",
+          "boom"
+        ],
+        "answer": "A",
+        "explanation": "After 'see their sales ___', a bare verb is needed (see something happen). Meaning: households cut purchases, so sales slow. 'Soar' and 'boom' are grammatical but mean the opposite; 'slowly' (adverb) and 'slowness' (noun) are the wrong form.",
+        "steps": [
+          "Grammar: see + object + base verb → slow / soar / boom possible.",
+          "Meaning: households cut back → sales fall → slow.",
+          "Reject wrong forms and the wrong direction."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-cloze-09",
+        "passage": "When the monsoon fails, the effects are felt far beyond the farm. Lower harvests (6) food prices, which in turn eat into the budgets of families who spend a large share of their income on food. Rural households, (7) incomes depend heavily on agriculture, cut back on purchases of clothes, two-wheelers and other goods. Companies that sell these products then see their sales (8). The central bank, too, keeps a close watch, because a sharp rise in food prices can make it harder to keep inflation (9) control. A good monsoon, by contrast, can lift spirits across the economy — which is why the first rainfall forecast of the year is (10) so eagerly.",
+        "prompt": "Which word fits blank (9)?",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "over",
+          "under"
+        ],
+        "answer": "E",
+        "explanation": "The fixed phrase is 'keep something under control'. 'In control' describes a person who controls something, not the thing being controlled.",
+        "steps": [
+          "Read the words together: 'keep inflation ___ control'.",
+          "Fixed collocation: keep X under control.",
+          "Other prepositions do not form this phrase."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-cloze-10",
+        "passage": "When the monsoon fails, the effects are felt far beyond the farm. Lower harvests (6) food prices, which in turn eat into the budgets of families who spend a large share of their income on food. Rural households, (7) incomes depend heavily on agriculture, cut back on purchases of clothes, two-wheelers and other goods. Companies that sell these products then see their sales (8). The central bank, too, keeps a close watch, because a sharp rise in food prices can make it harder to keep inflation (9) control. A good monsoon, by contrast, can lift spirits across the economy — which is why the first rainfall forecast of the year is (10) so eagerly.",
+        "prompt": "Which word fits blank (10)?",
+        "options": [
+          "awaiting",
+          "await",
+          "awaited",
+          "waited",
+          "awaits"
+        ],
+        "answer": "C",
+        "explanation": "The forecast is the thing people wait for, so the passive is needed: 'is awaited'. 'Waited' would need 'for' ('is waited for'), so 'is waited so eagerly' is wrong. 'Is awaiting' would mean the forecast itself is waiting.",
+        "steps": [
+          "Subject 'the forecast' receives the action → passive: is + V3.",
+          "V3 of await → awaited.",
+          "'waited' needs 'for'; 'awaiting' is active."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-para-jumbles": [
+      {
+        "id": "ext-rga-eng-pj-01",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Put off by this delay, many of them turned to moneylenders who charge very high interest.\n(B) Small farmers often need credit at short notice, for seeds, fertiliser or a medical emergency.\n(C) The Kisan Credit Card was designed to solve this problem by giving farmers a ready line of credit.\n(D) Formal bank loans, however, used to involve long forms and repeated visits to a distant branch.\n(E) With such a card, a farmer can draw money when needed and repay after the harvest.",
+        "prompt": "Which of the following should be the FIRST sentence after rearrangement?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "answer": "B",
+        "explanation": "Correct order: B D A C E. (B) introduces small farmers and their need for credit and has no word pointing back. (A) has 'this delay' and 'them', (C) has 'this problem', (D) has 'however' and (E) has 'such a card', so none of them can open.",
+        "steps": [
+          "Opener test: no pronoun or connector pointing back.",
+          "Only (B) stands alone.",
+          "Full order: B-D-A-C-E."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-pj-02",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Put off by this delay, many of them turned to moneylenders who charge very high interest.\n(B) Small farmers often need credit at short notice, for seeds, fertiliser or a medical emergency.\n(C) The Kisan Credit Card was designed to solve this problem by giving farmers a ready line of credit.\n(D) Formal bank loans, however, used to involve long forms and repeated visits to a distant branch.\n(E) With such a card, a farmer can draw money when needed and repay after the harvest.",
+        "prompt": "Which of the following should be the SECOND sentence after rearrangement?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "answer": "D",
+        "explanation": "After farmers' need for quick credit (B), (D) gives the contrast with 'however': formal loans were slow. (A) cannot be second because 'this delay' refers to the slow process described in (D).",
+        "steps": [
+          "(D) 'however' turns against (B): they need quick credit, but formal loans were slow.",
+          "(A) 'this delay' needs (D) before it.",
+          "So B-D."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-pj-03",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Put off by this delay, many of them turned to moneylenders who charge very high interest.\n(B) Small farmers often need credit at short notice, for seeds, fertiliser or a medical emergency.\n(C) The Kisan Credit Card was designed to solve this problem by giving farmers a ready line of credit.\n(D) Formal bank loans, however, used to involve long forms and repeated visits to a distant branch.\n(E) With such a card, a farmer can draw money when needed and repay after the harvest.",
+        "prompt": "Which of the following should be the FOURTH sentence after rearrangement?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "answer": "C",
+        "explanation": "Order B D A C E. (C) 'this problem' refers to farmers being pushed to moneylenders in (A), and it introduces the card that (E) calls 'such a card'.",
+        "steps": [
+          "Chain: B → D (however) → A (this delay) → C (this problem) → E (such a card).",
+          "Fourth position = C."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-pj-04",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Put off by this delay, many of them turned to moneylenders who charge very high interest.\n(B) Small farmers often need credit at short notice, for seeds, fertiliser or a medical emergency.\n(C) The Kisan Credit Card was designed to solve this problem by giving farmers a ready line of credit.\n(D) Formal bank loans, however, used to involve long forms and repeated visits to a distant branch.\n(E) With such a card, a farmer can draw money when needed and repay after the harvest.",
+        "prompt": "Which of the following should be the LAST sentence after rearrangement?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "answer": "E",
+        "explanation": "(E) 'With such a card' refers back to the Kisan Credit Card in (C) and explains how it works for farmers, completing the paragraph.",
+        "steps": [
+          "'Such a card' must come after the card is introduced in (C).",
+          "Nothing points back to (E), so it ends the paragraph."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-pj-05",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) Put off by this delay, many of them turned to moneylenders who charge very high interest.\n(B) Small farmers often need credit at short notice, for seeds, fertiliser or a medical emergency.\n(C) The Kisan Credit Card was designed to solve this problem by giving farmers a ready line of credit.\n(D) Formal bank loans, however, used to involve long forms and repeated visits to a distant branch.\n(E) With such a card, a farmer can draw money when needed and repay after the harvest.",
+        "prompt": "Which of the following is the correct sequence of the sentences?",
+        "options": [
+          "BDACE",
+          "BADCE",
+          "DBACE",
+          "BDCAE",
+          "BCDAE"
+        ],
+        "answer": "A",
+        "explanation": "B (need for credit) → D (however, formal loans slow) → A (this delay → moneylenders) → C (card solves this problem) → E (how such a card works).",
+        "steps": [
+          "Mandatory pairs: D-A ('this delay'), C-E ('such a card').",
+          "B is the opener.",
+          "Only BDACE keeps both pairs with B first."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-pj-06",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) This is why regulators ask banks to keep a buffer of capital.\n(B) A bank lends out most of the money that customers deposit with it.\n(C) If many of these loans go bad at once, the bank may not be able to repay its depositors.\n(D) In good times, this works well: borrowers repay, and the bank earns interest.\n(E) Such a buffer absorbs losses and protects depositors even in a bad year.",
+        "prompt": "Which of the following should be the SECOND sentence after rearrangement?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "answer": "D",
+        "explanation": "Correct order: B D C A E. (D) 'In good times, this works well' — 'this' refers to the bank lending out deposits, described in (B).",
+        "steps": [
+          "Opener: (B) describes how a bank works and stands alone.",
+          "(D) 'this works well' points back to (B).",
+          "So (D) is second."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-pj-07",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) This is why regulators ask banks to keep a buffer of capital.\n(B) A bank lends out most of the money that customers deposit with it.\n(C) If many of these loans go bad at once, the bank may not be able to repay its depositors.\n(D) In good times, this works well: borrowers repay, and the bank earns interest.\n(E) Such a buffer absorbs losses and protects depositors even in a bad year.",
+        "prompt": "Which of the following should be the FOURTH sentence after rearrangement?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "answer": "A",
+        "explanation": "Order B D C A E. (C) describes the danger of many loans going bad; (A) 'This is why regulators ask banks to keep a buffer' responds to that danger, so it is fourth.",
+        "steps": [
+          "(C) gives the risk; (A) 'This is why' explains the rule that answers the risk → C-A.",
+          "B, D, C, A, E → fourth is A."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-pj-08",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) This is why regulators ask banks to keep a buffer of capital.\n(B) A bank lends out most of the money that customers deposit with it.\n(C) If many of these loans go bad at once, the bank may not be able to repay its depositors.\n(D) In good times, this works well: borrowers repay, and the bank earns interest.\n(E) Such a buffer absorbs losses and protects depositors even in a bad year.",
+        "prompt": "Which of the following should be the LAST sentence after rearrangement?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "answer": "E",
+        "explanation": "(E) 'Such a buffer' refers back to the buffer of capital in (A) and explains its purpose, which concludes the paragraph.",
+        "steps": [
+          "'Such a buffer' needs (A) before it.",
+          "It explains the benefit → closing sentence."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-pj-09",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) This is why regulators ask banks to keep a buffer of capital.\n(B) A bank lends out most of the money that customers deposit with it.\n(C) If many of these loans go bad at once, the bank may not be able to repay its depositors.\n(D) In good times, this works well: borrowers repay, and the bank earns interest.\n(E) Such a buffer absorbs losses and protects depositors even in a bad year.",
+        "prompt": "Which of the following pairs of sentences appear one right after the other (in this order) in the rearranged paragraph?",
+        "options": [
+          "B–C",
+          "D–A",
+          "C–A",
+          "E–A",
+          "B–E"
+        ],
+        "answer": "C",
+        "explanation": "In the order B D C A E, (C) is immediately followed by (A): the risk of bad loans, then 'This is why' regulators require a buffer.",
+        "steps": [
+          "Write the order: B-D-C-A-E.",
+          "Consecutive pairs: B-D, D-C, C-A, A-E.",
+          "Only C–A is among the options."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-pj-10",
+        "passage": "Rearrange the following five sentences (A), (B), (C), (D) and (E) in the proper sequence to form a meaningful paragraph, then answer the question.\n\n(A) This is why regulators ask banks to keep a buffer of capital.\n(B) A bank lends out most of the money that customers deposit with it.\n(C) If many of these loans go bad at once, the bank may not be able to repay its depositors.\n(D) In good times, this works well: borrowers repay, and the bank earns interest.\n(E) Such a buffer absorbs losses and protects depositors even in a bad year.",
+        "prompt": "Which of the following is the correct sequence of the sentences?",
+        "options": [
+          "BCDAE",
+          "BDCAE",
+          "DBCAE",
+          "BDACE",
+          "BCADE"
+        ],
+        "answer": "B",
+        "explanation": "B (bank lends deposits) → D (in good times this works) → C (if many of these loans go bad…) → A (this is why a buffer is required) → E (such a buffer protects depositors).",
+        "steps": [
+          "Pairs: B-D ('this works'), C-A ('This is why'), A-E ('Such a buffer').",
+          "Join: B-D + C-A-E → BDCAE."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-error-spotting": [
+      {
+        "id": "ext-rga-eng-es-01",
+        "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The chairman, along with / (B) his directors, / (C) were present / (D) at the annual meeting.",
+        "options": [
+          "The chairman, along with",
+          "his directors,",
+          "were present",
+          "at the annual meeting.",
+          "No error"
+        ],
+        "answer": "C",
+        "explanation": "The real subject is 'The chairman' (singular). 'Along with his directors' only adds information and does not make the subject plural, so the verb must be 'was present'.",
+        "steps": [
+          "Cover 'along with his directors'.",
+          "Read: 'The chairman were present' → wrong.",
+          "Correct: 'was present'. Error in (C)."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-es-02",
+        "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The audit committee / (B) comprises of / (C) seven members / (D) from different banks.",
+        "options": [
+          "The audit committee",
+          "comprises of",
+          "seven members",
+          "from different banks.",
+          "No error"
+        ],
+        "answer": "B",
+        "explanation": "'Comprise' already means 'consist of', so it never takes 'of'. Correct: 'comprises seven members' (or 'consists of seven members').",
+        "steps": [
+          "Trigger word: comprise.",
+          "comprise = consist of → adding 'of' repeats it.",
+          "Error in (B)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-es-03",
+        "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) In her free time, / (B) she likes reading novels, / (C) painting landscapes / (D) and to write poems.",
+        "options": [
+          "In her free time,",
+          "she likes reading novels,",
+          "painting landscapes",
+          "and to write poems.",
+          "No error"
+        ],
+        "answer": "D",
+        "explanation": "Items in a list must have the same form. 'Reading' and 'painting' are -ing forms, so the third item must be 'writing poems', not 'to write poems'.",
+        "steps": [
+          "Spot the list: reading…, painting…, and to write…",
+          "Two -ing forms + one 'to' form → unbalanced.",
+          "Correct: 'and writing poems'. Error in (D)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-es-04",
+        "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Please return back / (B) the signed form / (C) to the branch / (D) before Friday.",
+        "options": [
+          "Please return back",
+          "the signed form",
+          "to the branch",
+          "before Friday.",
+          "No error"
+        ],
+        "answer": "A",
+        "explanation": "'Return' already means 'give or go back', so 'back' repeats the meaning. Correct: 'Please return the signed form'.",
+        "steps": [
+          "Look for words that repeat a meaning.",
+          "return = go/give back → 'return back' is redundant.",
+          "Error in (A)."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-es-05",
+        "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Between you and I, / (B) the new policy / (C) is not / (D) very popular with the staff.",
+        "options": [
+          "Between you and I,",
+          "the new policy",
+          "is not",
+          "very popular with the staff.",
+          "No error"
+        ],
+        "answer": "A",
+        "explanation": "'Between' is a preposition, and a pronoun after a preposition takes the object form: 'between you and me'.",
+        "steps": [
+          "'Between' = preposition → object pronoun needed.",
+          "Object form of I = me.",
+          "Correct: 'Between you and me'. Error in (A)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-es-06",
+        "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Either the manager / (B) or his assistants / (C) is responsible / (D) for this error.",
+        "options": [
+          "Either the manager",
+          "or his assistants",
+          "is responsible",
+          "for this error.",
+          "No error"
+        ],
+        "answer": "C",
+        "explanation": "With either…or, the verb agrees with the subject closest to it. The nearer subject is 'his assistants' (plural), so the verb must be 'are responsible'.",
+        "steps": [
+          "Either X or Y → look at Y.",
+          "Y = 'his assistants' (plural).",
+          "Correct: 'are responsible'. Error in (C)."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-es-07",
+        "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) It was / (B) the most beautiful / (C) sight I had / (D) ever seen.",
+        "options": [
+          "It was",
+          "the most beautiful",
+          "sight I had",
+          "ever seen.",
+          "No error"
+        ],
+        "answer": "E",
+        "explanation": "'The most beautiful' correctly uses 'the' with a superlative. 'Had ever seen' is correct past perfect after the past 'was' (the seeing happened before that moment). There is no error.",
+        "steps": [
+          "Superlative 'the most' ✔.",
+          "Past 'was' + earlier experience 'had seen' ✔.",
+          "No rule broken → No error."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-es-08",
+        "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) The officers / (B) discussed about / (C) the new policy / (D) for nearly two hours.",
+        "options": [
+          "The officers",
+          "discussed about",
+          "the new policy",
+          "for nearly two hours.",
+          "No error"
+        ],
+        "answer": "B",
+        "explanation": "'Discuss' takes a direct object; it does not need 'about'. Correct: 'discussed the new policy'. (The noun takes 'about': 'a discussion about'.)",
+        "steps": [
+          "Trigger verb: discuss.",
+          "discuss + object, no preposition.",
+          "Error in (B)."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-es-09",
+        "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Of all the candidates, / (B) he is one of / (C) the most talented / (D) student in the batch.",
+        "options": [
+          "Of all the candidates,",
+          "he is one of",
+          "the most talented",
+          "student in the batch.",
+          "No error"
+        ],
+        "answer": "D",
+        "explanation": "'One of the …' is always followed by a plural noun, because he is one among many. Correct: 'one of the most talented students'.",
+        "steps": [
+          "Pattern: one of the + plural noun.",
+          "'student' is singular → should be 'students'.",
+          "Error in (D)."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-es-10",
+        "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Walk carefully / (B) lest you / (C) slip on the wet floor / (D) and hurt yourself.",
+        "options": [
+          "Walk carefully",
+          "lest you",
+          "slip on the wet floor",
+          "and hurt yourself.",
+          "No error"
+        ],
+        "answer": "E",
+        "explanation": "'Lest' is followed by 'should' or the base form of the verb: 'lest you slip' and 'lest you should slip' are both correct. The sentence has no error. (A common trap is 'lest you will slip' or 'lest you do not slip'.)",
+        "steps": [
+          "Lest = so that … not; it already contains 'not'.",
+          "After lest → base verb or should + base verb → 'slip' ✔.",
+          "Nothing else is wrong → No error."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-sentence-improvement": [
+      {
+        "id": "ext-rga-eng-si-01",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nEach of the students HAVE SUBMITTED the admission form.",
+        "options": [
+          "has submitted",
+          "have submit",
+          "are submitting",
+          "were submitted",
+          "No improvement needed"
+        ],
+        "answer": "A",
+        "explanation": "'Each of the students' is singular (each looks at one student at a time), so the verb must be singular: 'has submitted'.",
+        "steps": [
+          "Subject = 'Each' (singular).",
+          "Singular verb: has submitted.",
+          "Other options stay plural or change the meaning (were submitted = passive)."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-si-02",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nIf it rains tomorrow, we WOULD CANCEL the picnic.",
+        "options": [
+          "would have cancelled",
+          "will cancel",
+          "cancelled",
+          "had cancelled",
+          "No improvement needed"
+        ],
+        "answer": "B",
+        "explanation": "'If it rains tomorrow' is a real future condition (If + present), so the result takes 'will': 'we will cancel'. 'Would' belongs with If + past ('If it rained, we would cancel').",
+        "steps": [
+          "If + present (rains) → will + base verb.",
+          "Correct: will cancel.",
+          "'would' mismatches the 'if' half."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-si-03",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nHe prefers tea THAN COFFEE in the morning.",
+        "options": [
+          "than a coffee",
+          "rather coffee",
+          "to coffee",
+          "than to coffee",
+          "No improvement needed"
+        ],
+        "answer": "C",
+        "explanation": "'Prefer' takes 'to', not 'than': prefer X to Y. 'Prefer' already contains the idea of 'like more', so a second 'than' is not used.",
+        "steps": [
+          "Trigger: prefer.",
+          "Pattern: prefer X to Y.",
+          "Correct: 'prefers tea to coffee'."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-si-04",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nI HAVE SEEN HIM YESTERDAY at the bank.",
+        "options": [
+          "had seen him yesterday",
+          "have saw him yesterday",
+          "am seeing him yesterday",
+          "saw him yesterday",
+          "No improvement needed"
+        ],
+        "answer": "D",
+        "explanation": "'Yesterday' is a finished past time, so the simple past is needed: 'saw him yesterday'. The present perfect ('have seen') cannot be used with a finished time word.",
+        "steps": [
+          "Time word: yesterday → simple past.",
+          "saw ✔; have seen ✘ with yesterday.",
+          "'had seen' would need another past event to refer to."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-si-05",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nShe objected TO BE TREATED like a junior in the meeting.",
+        "options": [
+          "to being treated",
+          "to treat",
+          "for being treated",
+          "on being treated",
+          "No improvement needed"
+        ],
+        "answer": "A",
+        "explanation": "In 'object to', 'to' is a preposition, so it is followed by an -ing form: 'objected to being treated'.",
+        "steps": [
+          "'object to' → to = preposition.",
+          "Preposition + -ing → being treated.",
+          "Keep 'to'; do not change the preposition."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-si-06",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nIt is time we LEAVE for the station, or we will miss the train.",
+        "options": [
+          "will leave",
+          "left",
+          "are leaving",
+          "have left",
+          "No improvement needed"
+        ],
+        "answer": "B",
+        "explanation": "After 'It is time / It is high time + subject', the past form is used even though the meaning is present: 'It is time we left'.",
+        "steps": [
+          "Structure: It is time + subject + past.",
+          "leave → left.",
+          "This is the 'unreal past' used for wishes and suggestions."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-si-07",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nUNLESS YOU DO NOT APPLY before Friday, you will miss the chance.",
+        "options": [
+          "Until you do not apply",
+          "If you apply",
+          "Unless you apply",
+          "Unless you will apply",
+          "No improvement needed"
+        ],
+        "answer": "C",
+        "explanation": "'Unless' already means 'if not', so adding 'do not' makes a double negative. Correct: 'Unless you apply before Friday, you will miss the chance'. 'If you apply' reverses the meaning.",
+        "steps": [
+          "unless = if not → never add 'not'.",
+          "No 'will' in the condition half.",
+          "Correct: Unless you apply."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-si-08",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nThe bank, as well as its branches, ARE CLOSED on Sunday.",
+        "options": [
+          "were closed",
+          "have closed",
+          "are being closed",
+          "is closed",
+          "No improvement needed"
+        ],
+        "answer": "D",
+        "explanation": "The subject is 'The bank' (singular). 'As well as its branches' is extra information and does not change the number of the subject, so the verb is 'is closed'.",
+        "steps": [
+          "Cover 'as well as its branches'.",
+          "'The bank … is closed'.",
+          "Simple present for a regular fact."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-si-09",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nThe furniture in the new office IS ARRANGED neatly.",
+        "options": [
+          "are arranged",
+          "were arranged",
+          "have arranged",
+          "are arranging",
+          "No improvement needed"
+        ],
+        "answer": "E",
+        "explanation": "'Furniture' is an uncountable noun and takes a singular verb, so 'is arranged' is already correct. The trap is to treat furniture as plural because it means many items.",
+        "steps": [
+          "'Furniture' = uncountable → singular.",
+          "'is arranged' ✔ (passive, present).",
+          "No improvement needed."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-si-10",
+        "prompt": "Which of the following should replace the part in CAPITAL LETTERS to make the sentence grammatically correct? If the sentence is already correct, choose 'No improvement needed'.\n\nNeither the manager nor his assistants WERE AVAILABLE when I called.",
+        "options": [
+          "was available",
+          "is available",
+          "has been available",
+          "available",
+          "No improvement needed"
+        ],
+        "answer": "E",
+        "explanation": "With neither…nor, the verb agrees with the nearer subject: 'his assistants' (plural) → 'were available'. The sentence is already correct.",
+        "steps": [
+          "Neither X nor Y → verb agrees with Y.",
+          "Y = assistants (plural) → were ✔.",
+          "Past 'called' → past 'were' ✔. No improvement."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-fillers": [
+      {
+        "id": "ext-rga-eng-fill-01",
+        "prompt": "Choose the word or phrase that best fills the blank.\n\nThe auditor ______ several mistakes in the accounts and asked for a fresh statement.",
+        "options": [
+          "overlooked",
+          "pointed out",
+          "covered up",
+          "made up",
+          "praised"
+        ],
+        "answer": "B",
+        "explanation": "The auditor asked for a fresh statement, so he must have found and shown the mistakes — 'pointed out'. Overlooking or covering up mistakes would not lead to a fresh statement.",
+        "steps": [
+          "Result clue: 'asked for a fresh statement'.",
+          "So the mistakes were noticed and shown → pointed out.",
+          "Reject options that hide or ignore the mistakes."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-fill-02",
+        "prompt": "Choose the word or phrase that best fills the blank.\n\nShe has been working in this branch ______ 2019.",
+        "options": [
+          "since",
+          "for",
+          "from",
+          "by",
+          "during"
+        ],
+        "answer": "A",
+        "explanation": "'2019' is a point of time, and the verb is present perfect continuous. Point of time + perfect tense → 'since'. 'For' is used with a length of time (for five years).",
+        "steps": [
+          "2019 = point of time.",
+          "Perfect tense + point of time → since.",
+          "for + length of time; from needs 'from … to'."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-fill-03",
+        "prompt": "Choose the word or phrase that best fills the blank.\n\nThe minister's speech was full of ______ promises that nobody expected him to keep.",
+        "options": [
+          "solid",
+          "sincere",
+          "hollow",
+          "binding",
+          "firm"
+        ],
+        "answer": "C",
+        "explanation": "Promises that 'nobody expected him to keep' are empty — 'hollow'. All other options describe serious, reliable promises.",
+        "steps": [
+          "Clue: nobody expected him to keep them → negative.",
+          "Empty promise → hollow.",
+          "Strike all positive options."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-fill-04",
+        "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\n______ the heavy rain, the turnout at the polling booths was ______.",
+        "options": [
+          "Because of, high",
+          "Despite, low",
+          "Although, high",
+          "Despite, high",
+          "Due to, record"
+        ],
+        "answer": "D",
+        "explanation": "Heavy rain would normally keep voters away. 'Despite' shows the result went against that expectation, so turnout was high. 'Although' needs a full clause (Although it rained heavily). 'Because of / Due to' + high or record makes rain the cause of high turnout, which is illogical.",
+        "steps": [
+          "Grammar: 'the heavy rain' is a noun phrase → Despite/Because of/Due to (not Although).",
+          "Logic: rain lowers turnout; a surprise result needs contrast → Despite + high.",
+          "Despite + low has no contrast."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-fill-05",
+        "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\nThe new manager was ______ by nature and rarely ______ with the staff.",
+        "options": [
+          "friendly, mingled",
+          "cheerful, joked",
+          "generous, shared",
+          "talkative, spoke",
+          "reserved, mingled"
+        ],
+        "answer": "E",
+        "explanation": "'Rarely mingled' (seldom mixed socially) matches a person who is 'reserved' (quiet, keeps to himself). In the other options, a friendly, cheerful, generous or talkative person who rarely does the related action is a contradiction.",
+        "steps": [
+          "Both blanks must agree (no contrast word).",
+          "Rarely mixes with staff → reserved.",
+          "Other pairs contradict themselves."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-fill-06",
+        "prompt": "Choose the word or phrase that best fills the blank.\n\nThe company had to ______ its plans for expansion when the bank refused the loan.",
+        "options": [
+          "shelve",
+          "boost",
+          "speed up",
+          "announce",
+          "celebrate"
+        ],
+        "answer": "A",
+        "explanation": "Without the loan, the expansion could not go ahead, so the plans were put aside — 'shelve'. The other options suggest pushing ahead.",
+        "steps": [
+          "Cause: loan refused → no money.",
+          "Result: plans put on hold → shelve.",
+          "Reject positive actions."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-fill-07",
+        "prompt": "Choose the word or phrase that best fills the blank.\n\nHe is a man of ______; once he gives a promise, he never breaks it.",
+        "options": [
+          "few words",
+          "his word",
+          "letters",
+          "means",
+          "the world"
+        ],
+        "answer": "B",
+        "explanation": "'A man of his word' is an idiom for someone who keeps promises, which the second half confirms. 'A man of few words' means a quiet person; 'a man of letters' is a scholar; 'a man of means' is rich.",
+        "steps": [
+          "Second half explains the blank: he keeps promises.",
+          "Idiom: a man of his word.",
+          "Other phrases are real idioms with different meanings — traps."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-fill-08",
+        "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\nThough the witness seemed ______ at first, his story was later found to be ______.",
+        "options": [
+          "honest, true",
+          "nervous, false",
+          "credible, false",
+          "doubtful, false",
+          "believable, accurate"
+        ],
+        "answer": "C",
+        "explanation": "'Though' needs a contrast between first impression and later finding: he seemed credible, but the story was false. 'Honest, true' and 'believable, accurate' have no contrast; 'doubtful, false' agree with each other; 'nervous, false' does not form a contrast.",
+        "steps": [
+          "Signal: Though → opposite directions.",
+          "Seemed + (believable) vs found − (false) → credible, false.",
+          "Strike pairs that agree."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-fill-09",
+        "prompt": "Choose the word or phrase that best fills the blank.\n\nThe government plans to ______ a tax on sugary drinks to discourage their use.",
+        "options": [
+          "lift",
+          "waive",
+          "refund",
+          "levy",
+          "exempt"
+        ],
+        "answer": "D",
+        "explanation": "To discourage use, the government would add a tax. The collocation for imposing a tax is 'levy a tax'. Lift, waive, refund and exempt all remove or return tax.",
+        "steps": [
+          "Purpose: discourage use → add a tax.",
+          "Collocation: levy a tax.",
+          "Other options take tax away."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-fill-10",
+        "prompt": "Choose the pair of words that best fills both blanks in the given order.\n\nFar from ______ the crisis, the hasty decision only ______ it.",
+        "options": [
+          "resolving, solved",
+          "worsening, deepened",
+          "causing, created",
+          "ending, ended",
+          "resolving, deepened"
+        ],
+        "answer": "E",
+        "explanation": "'Far from X, it only Y' means the result was the opposite of X. The decision was meant to resolve the crisis but deepened it. The other pairs repeat the same direction, so there is no contrast.",
+        "steps": [
+          "Signal: Far from → expected vs actual are opposite.",
+          "'Hasty' suggests a bad result → second blank negative (deepened).",
+          "First blank positive → resolving."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-vocabulary": [
+      {
+        "id": "ext-rga-eng-voc-01",
+        "prompt": "Choose the word most SIMILAR in meaning to: CANDID",
+        "options": [
+          "Secretive",
+          "Frank",
+          "Rude",
+          "Cautious",
+          "Clever"
+        ],
+        "answer": "B",
+        "explanation": "Candid means honest and direct, saying what one really thinks — frank. 'Rude' is a trap: candid speech may be blunt, but candid is not negative. 'Secretive' is the opposite.",
+        "steps": [
+          "Sentence test: 'She gave a candid answer' = an honest, open answer.",
+          "Frank fits.",
+          "Rude has a negative feel that candid does not have."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-voc-02",
+        "prompt": "Choose the word most OPPOSITE in meaning to: AMICABLE",
+        "options": [
+          "Friendly",
+          "Cordial",
+          "Peaceful",
+          "Hostile",
+          "Polite"
+        ],
+        "answer": "D",
+        "explanation": "Amicable (from Latin 'amicus' = friend) means friendly and without quarrel. Friendly, cordial, peaceful and polite are synonyms — traps. The opposite is hostile.",
+        "steps": [
+          "Root: amic = friend → amicable = friendly.",
+          "Cut the synonyms: friendly, cordial, peaceful, polite.",
+          "Opposite = hostile."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-voc-03",
+        "prompt": "Choose the word most SIMILAR in meaning to: MITIGATE",
+        "options": [
+          "Alleviate",
+          "Aggravate",
+          "Ignore",
+          "Postpone",
+          "Measure"
+        ],
+        "answer": "A",
+        "explanation": "Mitigate means to make something bad less severe — alleviate. 'Aggravate' (make worse) is the opposite and looks similar, which makes it a trap.",
+        "steps": [
+          "Sentence: 'Steps to mitigate the effects of the flood' = reduce the harm.",
+          "Alleviate = lessen pain or trouble.",
+          "Aggravate is the opposite."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-voc-04",
+        "prompt": "Choose the word most OPPOSITE in meaning to: PROFOUND",
+        "options": [
+          "Deep",
+          "Serious",
+          "Intense",
+          "Thoughtful",
+          "Superficial"
+        ],
+        "answer": "E",
+        "explanation": "Profound means very deep (in thought or feeling). Deep, serious, intense and thoughtful are close in meaning. The opposite is superficial (on the surface only).",
+        "steps": [
+          "Profound = deep.",
+          "Cut the synonyms.",
+          "Opposite of deep = superficial."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-voc-05",
+        "prompt": "Choose the option that best expresses the meaning of the idiom: A DARK HORSE",
+        "options": [
+          "A dangerous person",
+          "A little-known competitor who wins or succeeds unexpectedly",
+          "A person with a dark past",
+          "A lazy worker",
+          "A secret enemy"
+        ],
+        "answer": "B",
+        "explanation": "In horse racing, a 'dark' horse was one nobody knew much about — until it won. So a dark horse is a little-known person who succeeds unexpectedly.",
+        "steps": [
+          "Picture: an unknown horse in a race that surprises everyone by winning.",
+          "Real life: an unexpected winner.",
+          "'Dark past' is a literal-word trap."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-voc-06",
+        "prompt": "Choose the option that best expresses the meaning of the idiom: TO TURN A BLIND EYE",
+        "options": [
+          "To lose one's eyesight",
+          "To look very closely",
+          "To deliberately ignore something wrong",
+          "To feel sorry for someone",
+          "To refuse to help"
+        ],
+        "answer": "C",
+        "explanation": "To turn a blind eye means to pretend not to see something wrong — to ignore it on purpose. 'To lose one's eyesight' is the literal trap.",
+        "steps": [
+          "Picture: turning the eye that cannot see towards something, so you 'don't see' it.",
+          "Meaning: ignore something deliberately.",
+          "Reject the literal meaning."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-voc-07",
+        "prompt": "Choose the ONE word for: a person who lends money at a very high rate of interest",
+        "options": [
+          "Miser",
+          "Debtor",
+          "Auditor",
+          "Usurer",
+          "Broker"
+        ],
+        "answer": "D",
+        "explanation": "'Usury' means lending money at excessive interest, so the lender is a usurer. A miser hoards money; a debtor owes money; an auditor checks accounts; a broker arranges deals.",
+        "steps": [
+          "Key idea: lending at very high interest = usury.",
+          "Person = usurer.",
+          "Other words are money-related traps with different meanings."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-voc-08",
+        "prompt": "Choose the word most SIMILAR in meaning to: PRUDENT",
+        "options": [
+          "Reckless",
+          "Generous",
+          "Proud",
+          "Timid",
+          "Sensible"
+        ],
+        "answer": "E",
+        "explanation": "Prudent means careful and wise, especially in planning for the future — sensible. 'Proud' looks similar but is unrelated; 'reckless' is the opposite.",
+        "steps": [
+          "Sentence: 'a prudent investor keeps an emergency fund' = sensible, careful.",
+          "Sensible fits.",
+          "Do not be pulled by the look-alike 'proud'."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-voc-09",
+        "prompt": "Choose the word most OPPOSITE in meaning to: SCRUPULOUS",
+        "options": [
+          "Unprincipled",
+          "Honest",
+          "Meticulous",
+          "Careful",
+          "Upright"
+        ],
+        "answer": "A",
+        "explanation": "Scrupulous means very careful to do what is right and honest. Honest, meticulous, careful and upright are synonyms. The opposite is unprincipled (without moral rules).",
+        "steps": [
+          "Scrupulous = careful about right and wrong.",
+          "Cut the synonyms.",
+          "Opposite = unprincipled."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-voc-10",
+        "prompt": "Choose the option that best expresses the meaning of the idiom: TO BITE THE BULLET",
+        "options": [
+          "To speak angrily",
+          "To start a fight",
+          "To face a painful situation bravely",
+          "To avoid a difficulty",
+          "To eat very quickly"
+        ],
+        "answer": "C",
+        "explanation": "The idiom comes from soldiers biting a bullet to bear pain during surgery without medicine. It means to accept and face something unpleasant with courage. 'To avoid a difficulty' is the opposite.",
+        "steps": [
+          "Picture: biting on something hard to bear pain.",
+          "Meaning: face something painful bravely.",
+          "Reject the literal (eating) and the opposite (avoiding)."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-word-swap": [
+      {
+        "id": "ext-rga-eng-ws-01",
+        "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nWe PARKED (A) the GARAGE (B) inside the CAR (C) and LOCKED (D) the door.",
+        "options": [
+          "A–D",
+          "B–C",
+          "A–B",
+          "C–D",
+          "No swap required"
+        ],
+        "answer": "B",
+        "explanation": "You park a car inside a garage, not a garage inside a car. Swap the two nouns B and C: 'We parked the car inside the garage and locked the door.'",
+        "steps": [
+          "Odd picture: a garage inside a car.",
+          "Both are nouns → swap B and C.",
+          "Reread: makes sense."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-ws-02",
+        "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nThe CASHIER (A) counted the NOTES (B) CAREFULLY (C) before HANDING (D) them to the customer.",
+        "options": [
+          "A–B",
+          "B–D",
+          "C–D",
+          "A–C",
+          "No swap required"
+        ],
+        "answer": "E",
+        "explanation": "Every word is in the right place: the cashier counted the notes carefully before handing them over. Any swap would create nonsense or break grammar.",
+        "steps": [
+          "Read the sentence: it is natural and logical.",
+          "Test options: all produce wrong grammar or meaning.",
+          "Choose 'No swap required'."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-ws-03",
+        "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nThe LOAN (A) applied for a FARMER (B) to buy a new TRACTOR (C) for his FIELDS (D).",
+        "options": [
+          "A–B",
+          "B–C",
+          "C–D",
+          "A–D",
+          "No swap required"
+        ],
+        "answer": "A",
+        "explanation": "A loan cannot apply for a farmer. Swap A and B: 'The farmer applied for a loan to buy a new tractor for his fields.'",
+        "steps": [
+          "Who applies? A person → the farmer.",
+          "Swap the doer and the thing applied for: A–B.",
+          "'his fields' now refers correctly to the farmer."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-ws-04",
+        "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nThe SUN (A) rises in the WEST (B) and sets in the EAST (C) every DAY (D).",
+        "options": [
+          "A–D",
+          "A–B",
+          "B–D",
+          "B–C",
+          "No swap required"
+        ],
+        "answer": "D",
+        "explanation": "The sun rises in the east and sets in the west. The sentence is grammatical but factually wrong, so the two direction words B and C must be swapped.",
+        "steps": [
+          "Grammar is fine, meaning is wrong.",
+          "Directions are reversed → swap B–C.",
+          "Check meaning, not just grammar."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-ws-05",
+        "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nThe FIRE (A) put out the FIREFIGHTERS (B) within an HOUR (C) of the CALL (D).",
+        "options": [
+          "C–D",
+          "B–C",
+          "A–B",
+          "A–D",
+          "No swap required"
+        ],
+        "answer": "C",
+        "explanation": "Firefighters put out a fire, not the other way round. Swap A and B: 'The firefighters put out the fire within an hour of the call.'",
+        "steps": [
+          "Who does the action 'put out'? Firefighters.",
+          "Doer and receiver are reversed → A–B.",
+          "C and D (time words) are already correct."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-ws-06",
+        "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nThe HEAVY (A) feather and the LIGHT (B) stone fell to the GROUND (C) at DIFFERENT (D) speeds.",
+        "options": [
+          "A–C",
+          "B–D",
+          "C–D",
+          "A–B",
+          "No swap required"
+        ],
+        "answer": "D",
+        "explanation": "A feather is light and a stone is heavy. The two adjectives A and B are swapped: 'The light feather and the heavy stone fell to the ground at different speeds.'",
+        "steps": [
+          "Odd picture: a heavy feather, a light stone.",
+          "Swap adjectives with adjectives → A–B.",
+          "C (noun) and D (adjective for speeds) stay."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-ws-07",
+        "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nHe SIGNED (A) the cheque after he had DEPOSITED (B) it in the BANK (C) near his OFFICE (D).",
+        "options": [
+          "A–B",
+          "B–C",
+          "C–D",
+          "A–C",
+          "No swap required"
+        ],
+        "answer": "A",
+        "explanation": "A cheque is signed first and deposited afterwards. 'After he had X' means X happened first, so the earlier action (signing) must sit in the 'had' clause. Swap the verbs A and B: 'He deposited the cheque after he had signed it in the bank near his office.'",
+        "steps": [
+          "'After he had X' → X happened first.",
+          "Signing must come before depositing → signed must be in the 'had' slot.",
+          "Swap the two verbs: A–B."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-ws-08",
+        "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nAround the HOUSE (A), the MOUSE (B) chased the CAT (C) until it HID (D) under the bed.",
+        "options": [
+          "A–B",
+          "B–C",
+          "C–D",
+          "A–C",
+          "No swap required"
+        ],
+        "answer": "B",
+        "explanation": "Cats chase mice. Swap B and C: 'Around the house, the cat chased the mouse until it hid under the bed.' Now 'it hid' sensibly refers to the mouse.",
+        "steps": [
+          "Odd picture: a mouse chasing a cat.",
+          "Swap the two animals: B–C.",
+          "Reread: 'it hid under the bed' = the mouse ✔."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-ws-09",
+        "prompt": "Some words in the sentence are in CAPITALS and labelled. Which words should be swapped (interchanged) to make the sentence correct and meaningful? If the sentence is already correct, choose 'No swap required'.\n\nThe BORROWER (A) was repaid by the LOAN (B) in twelve monthly INSTALMENTS (C).",
+        "options": [
+          "B–C",
+          "A–C",
+          "A–B",
+          "A–B and B–C",
+          "No swap required"
+        ],
+        "answer": "C",
+        "explanation": "The borrower repays the loan. In this passive sentence, the thing repaid comes first and the doer comes after 'by': 'The loan was repaid by the borrower in twelve monthly instalments.' Swap A–B.",
+        "steps": [
+          "Passive: subject = thing receiving the action; 'by' + doer.",
+          "Thing repaid = loan; doer = borrower.",
+          "Swap A and B."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-ws-10",
+        "prompt": "Rearrange the parts to form a correct, meaningful sentence.\nStart the sentence with 'Hardly'.\n(P) had the bank\n(Q) when customers began complaining\n(R) launched its new app",
+        "options": [
+          "RPQ",
+          "QPR",
+          "PQR",
+          "RQP",
+          "PRQ"
+        ],
+        "answer": "E",
+        "explanation": "'Hardly' at the start takes inversion (had + subject + V3) and its partner 'when'. So: Hardly + had the bank (P) + launched its new app (R) + when customers began complaining (Q) → PRQ.",
+        "steps": [
+          "Hardly → had + subject → P first.",
+          "Then the V3 + object → R.",
+          "The 'when' clause comes last → Q. Order: PRQ."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-misspelt-words": [
+      {
+        "id": "ext-rga-eng-ms-01",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nThe BUSINESS (A) was in a good POSITION (B) to EXPAND (C) its OPPERATIONS (D).",
+        "options": [
+          "business",
+          "position",
+          "expand",
+          "opperations",
+          "All correct"
+        ],
+        "answer": "D",
+        "explanation": "The correct spelling is 'operations' with a single p (op-er-a-tions).",
+        "steps": [
+          "Say it in parts: op-er-a-tion.",
+          "Only one p is heard and written.",
+          "D is misspelt."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-ms-02",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nHer ACHIEVMENT (A) in the EXAM (B) made her PARENTS (C) very PROUD (D).",
+        "options": [
+          "achievment",
+          "exam",
+          "parents",
+          "proud",
+          "All correct"
+        ],
+        "answer": "A",
+        "explanation": "Base word 'achieve' + ending '-ment' → 'achievement'. A consonant ending keeps the final e of the base word.",
+        "steps": [
+          "Base word: achieve (ie, no c before it).",
+          "Add -ment without dropping e → achievement.",
+          "A is misspelt."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-eng-ms-03",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nThe REFEREE (A) gave a FAIR (B) DECISION (C) in the FINAL (D) match.",
+        "options": [
+          "referee",
+          "fair",
+          "decision",
+          "final",
+          "All correct"
+        ],
+        "answer": "E",
+        "explanation": "All four words are spelt correctly and fit the sentence: referee (one f, double e at the end), fair (just, not 'fare' = ticket price), decision, final.",
+        "steps": [
+          "referee ✔, decision ✔, final ✔.",
+          "fair = just (correct here; 'fare' would be a ticket price).",
+          "All correct."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-ms-04",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nThe bank will not TOLERATE (A) any NEGLIGENCE (B) in the MAINTENENCE (C) of RECORDS (D).",
+        "options": [
+          "tolerate",
+          "negligence",
+          "maintenence",
+          "records",
+          "All correct"
+        ],
+        "answer": "C",
+        "explanation": "The correct spelling is 'maintenance' (main-te-nance). The verb 'maintain' changes to 'mainten-' in the noun, and the ending is '-ance'.",
+        "steps": [
+          "Say it: main-te-nance.",
+          "Ending is -ance, not -ence.",
+          "C is misspelt."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-ms-05",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nWe must ADOPT (A) new methods and ADAPT (B) to the CHANGING (C) NEEDS (D) of customers.",
+        "options": [
+          "adopt",
+          "adapt",
+          "changing",
+          "needs",
+          "All correct"
+        ],
+        "answer": "E",
+        "explanation": "Adopt = take up (adopt new methods) ✔. Adapt = change to fit (adapt to changing needs) ✔. 'Changing' correctly drops the e of 'change' before -ing. All correct.",
+        "steps": [
+          "adopt new methods = take them up ✔.",
+          "adapt to needs = adjust ✔.",
+          "change → changing ✔. All correct."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-ms-06",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nThe CONSCIENTIOUS (A) clerk kept a SEPERATE (B) FILE (C) for each CUSTOMER (D).",
+        "options": [
+          "conscientious",
+          "seperate",
+          "file",
+          "customer",
+          "All correct"
+        ],
+        "answer": "B",
+        "explanation": "The correct spelling is 'separate' — remember 'there is a rat in sep-A-RAT-e'. 'Conscientious', though long, is spelt correctly.",
+        "steps": [
+          "Memory hook: sep-a-rat-e.",
+          "'seperate' has e instead of a → wrong.",
+          "Do not be distracted by the hard-looking 'conscientious'."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-ms-07",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nThe PERSONEL (A) department has ISSUED (B) a new CIRCULAR (C) to all STAFF (D).",
+        "options": [
+          "personel",
+          "issued",
+          "circular",
+          "staff",
+          "All correct"
+        ],
+        "answer": "A",
+        "explanation": "'Personnel' (staff of an organisation) has double n and one l: per-son-nel. 'Personal' (private) is a different word. 'Personel' is neither.",
+        "steps": [
+          "Staff of an organisation = personnel (nn, single l).",
+          "'personel' misses one n.",
+          "A is misspelt."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-ms-08",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nI felt CONFIDENT (A) after his COMPLEMENT (B) on my PRESENTATION (C) at the CONFERENCE (D).",
+        "options": [
+          "confident",
+          "complement",
+          "presentation",
+          "conference",
+          "All correct"
+        ],
+        "answer": "B",
+        "explanation": "The meaning is praise, which is 'compliment' (with i). 'Complement' (with e) means something that completes another thing.",
+        "steps": [
+          "All are real words, so check meaning.",
+          "Praise on a presentation → compliment.",
+          "B is wrongly used."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-eng-ms-09",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nPlease keep the WARRANTY (A) card SAFE (B), as the GAURANTEE (C) is VALID (D) for two years.",
+        "options": [
+          "warranty",
+          "safe",
+          "gaurantee",
+          "valid",
+          "All correct"
+        ],
+        "answer": "C",
+        "explanation": "The correct spelling is 'guarantee' — g-u-a-r. The u comes right after the g (as in 'guard').",
+        "steps": [
+          "Link: guarantee and guard both start with 'gua'.",
+          "'gaurantee' swaps a and u.",
+          "C is misspelt."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-eng-ms-10",
+        "prompt": "Which highlighted word is misspelt or wrongly used? If all are correct, choose 'All correct'.\n\nOnly a few members have the right to VOTE (A) on this ISSUE (B); it is a RARE (C) PRIVILEDGE (D).",
+        "options": [
+          "vote",
+          "issue",
+          "rare",
+          "priviledge",
+          "All correct"
+        ],
+        "answer": "D",
+        "explanation": "The correct spelling is 'privilege' — there is no d. People add a d because of words like 'knowledge' and 'ledge'.",
+        "steps": [
+          "Spell it: priv-i-lege.",
+          "No d before the g.",
+          "D is misspelt."
+        ],
+        "difficulty": "easy"
+      }
+    ]
+  }
+}

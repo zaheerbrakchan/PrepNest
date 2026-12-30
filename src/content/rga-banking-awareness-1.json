@@ -65,27 +65,32 @@
         "shortcuts": [
           {
             "title": "Nationalisation numbers",
-            "trick": "1969 → 14 banks → ₹50 crore. 1980 → 6 banks → ₹200 crore. Remember '14 at 50, 6 at 200'.",
+            "trick": "'14 at 50, 6 at 200': 1969 → 14 banks with deposits of ₹50 crore or more; 1980 → 6 banks with deposits of ₹200 crore or more. The number of banks goes DOWN (14 → 6) while the deposit bar goes UP (50 → 200).",
+            "why": "In 1969 the government took over the big banks first; by 1980 banks had grown, so a higher bar (₹200 crore) was needed to pick only the large ones. Two numbers moving in opposite directions are easy to keep together.",
             "example": "Q: deposit limit for 1980 nationalisation? → ₹200 crore."
           },
           {
             "title": "RRB ownership 50-35-15",
-            "trick": "Centre takes half (50). Sponsor bank 'sponsors' most of the rest (35). State gets the smallest share (15).",
+            "trick": "50-35-15, falling in order: Centre 50% > Sponsor bank 35% > State 15% = 100%.",
+            "why": "RRBs (RRB Act, 1976) were made to take banking to villages with government money. The Centre pays most, the sponsor bank runs the RRB day to day so it holds the next share, and the State helps least.",
             "example": "Centre 50% + Sponsor 35% + State 15% = 100%."
           },
           {
             "title": "Bank history chain",
-            "trick": "Presidency banks → Imperial Bank (1921) → SBI (1955) → nationalisation (1969, 1980).",
+            "trick": "Chain of take-overs: 3 Presidency banks (Bengal, Bombay, Madras) → merged into Imperial Bank (1921) → taken over as SBI (1 July 1955) → 14 banks nationalised (1969) → 6 more (1980).",
+            "why": "Each step swallows the one before it, so you only need the order. SBI was formed on the advice of the All-India Rural Credit Survey Committee to spread credit to rural areas.",
             "example": "Imperial Bank of India became SBI in 1955."
           },
           {
             "title": "Payments bank = 'No loan, no credit card'",
-            "trick": "Payments banks take deposits (max ₹2 lakh) and move money. Anything that is lending — loans, credit cards — is not allowed.",
+            "trick": "Payments bank = 'Deposit and move, never lend': deposits up to ₹2 lakh per customer, debit cards, remittances, bill payments — but NO loans and NO credit cards.",
+            "why": "The idea (Nachiket Mor Committee) was a very safe bank for small savers and migrant workers. Because it cannot lend, the depositor's money is never at loan-default risk; it is parked mostly in government securities.",
             "example": "Can a payments bank issue a credit card? No."
           },
           {
             "title": "Cooperative ladder",
-            "trick": "S-D-P from top to bottom: State Cooperative Bank → District Central Cooperative Bank → PACS.",
+            "trick": "S-D-P, big area to small area: State Cooperative Bank (state) → District Central Cooperative Bank (district) → PACS (village).",
+            "why": "Short-term rural cooperative credit is a three-tier pyramid: one bank per state at the top, one per district in the middle, many village societies at the bottom. Read it like a map zooming in.",
             "example": "Village level = PACS."
           }
         ],
@@ -206,6 +211,26 @@
             "26 RRBs were merged, so the count fell from 43 to 28.",
             "Amalgamation changes the number of banks, not the 50:35:15 ownership pattern."
           ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Consider the following statements: I. In 1969, 14 banks with deposits of ₹50 crore or more were nationalised. II. In 1980, 6 banks with deposits of ₹200 crore or more were nationalised. III. The Imperial Bank of India became the State Bank of India in 1955. Which are correct?",
+          "options": [
+            "Only I and II",
+            "Only II and III",
+            "Only I and III",
+            "All of I, II and III",
+            "None of them"
+          ],
+          "correct": "D",
+          "answer": "All of I, II and III",
+          "steps": [
+            "Statement I: '14 at 50' — 14 banks, ₹50 crore bar, 1969. Correct.",
+            "Statement II: '6 at 200' — 6 banks, ₹200 crore bar, 1980. Correct.",
+            "Statement III: Imperial Bank (1921) became SBI on 1 July 1955. Correct.",
+            "All three are true, so options A, B, C (two only) and E (none) are out. Answer: D."
+          ],
+          "shortcut": "'14 at 50, 6 at 200' + 'Imperial → SBI 1955'.",
           "difficulty": "medium"
         }
       ],
@@ -529,27 +554,32 @@
         "shortcuts": [
           {
             "title": "CRR with RBI, SLR with self",
-            "trick": "C for 'Central bank' — CRR sits with RBI as cash. S for 'Self' — SLR stays with the bank in cash/gold/govt securities.",
+            "trick": "C = Central bank: CRR is kept as CASH WITH the RBI (earns no interest). S = Self: SLR is kept by the bank ITSELF in cash, gold or approved government securities.",
+            "why": "CRR exists so a slice of deposits is locked away with the RBI — it keeps banks safe and lets the RBI control how much money banks can lend (Section 42, RBI Act). SLR exists so banks always hold safe, easy-to-sell assets to pay depositors (Section 24, BR Act); it also creates steady demand for government bonds.",
             "example": "Gold can count for SLR, not for CRR."
           },
           {
             "title": "Tight vs loose",
-            "trick": "Up = tight (fight inflation): raise repo, CRR, SLR, or SELL bonds. Down = loose (boost growth): cut rates/ratios or BUY bonds.",
+            "trick": "Tight = take money away: raise repo / CRR / SLR, or SELL bonds (OMO sale). Loose = give money: cut rates and ratios, or BUY bonds (OMO purchase).",
+            "why": "When the RBI sells a bond, banks pay cash to the RBI, so money leaves the system; when it buys, it pays cash to banks. Less money and costlier loans cool prices (inflation); more money and cheaper loans support growth.",
             "example": "RBI sells government securities → money leaves banks → tightening."
           },
           {
             "title": "Corridor order",
-            "trick": "Floor SDF → middle Repo → ceiling MSF/Bank rate. 'S-R-M' like 'Small, Regular, Max'.",
+            "trick": "Floor → middle → ceiling = SDF → Repo → MSF (= Bank Rate). Remember 'S-R-M: Save, Regular, eMergency'.",
+            "why": "Banks Save surplus with the RBI at the SDF (lowest return), borrow normally at the Repo, and borrow in an eMergency at the MSF (a penalty rate, highest). Lending to the RBI must pay less than borrowing from it, just like a shop's buying price is lower than its selling price.",
             "example": "MSF is always the highest of the three."
           },
           {
             "title": "Basis points",
-            "trick": "1 basis point (bp) = 0.01%. 100 bps = 1%. 25 bps = 0.25%.",
+            "trick": "1 bp = 0.01 percentage point; 25 bps = 0.25; 50 bps = 0.50; 100 bps = 1 percentage point.",
+            "why": "'Basis point' is the base, smallest unit of an interest rate. Saying '25 basis points' avoids confusing decimals like 'a quarter of one per cent'.",
             "example": "Repo raised by 50 bps → up by 0.50 percentage points."
           },
           {
             "title": "CRR/SLR calculation",
-            "trick": "Amount = NDTL × rate ÷ 100. Change in amount = NDTL × change in rate ÷ 100.",
+            "trick": "Amount = NDTL × ratio ÷ 100; money freed or locked = NDTL × change in ratio ÷ 100.",
+            "why": "CRR and SLR are just percentages of NDTL (net demand and time liabilities, mainly deposits), so any amount is a simple percentage of NDTL. A cut frees money; a rise locks it up.",
             "example": "NDTL ₹2,000 crore, CRR cut by 0.5% → 2000 × 0.5 ÷ 100 = ₹10 crore freed."
           }
         ],
@@ -672,6 +702,26 @@
             "In a tie, the RBI Governor (chairperson) has a casting vote."
           ],
           "difficulty": "hard"
+        },
+        {
+          "prompt": "The RBI wants to take surplus money out of the banking system without changing the policy repo rate. Which action fits best?",
+          "options": [
+            "Cut the CRR by 50 bps",
+            "Buy government securities in the open market",
+            "Sell government securities through open market operations",
+            "Cut the MSF rate",
+            "Lower the SLR"
+          ],
+          "correct": "C",
+          "answer": "Sell government securities through open market operations",
+          "steps": [
+            "We need an action that REMOVES money but does not touch the repo rate.",
+            "A (CRR cut) and E (SLR cut) free money for banks — they add liquidity. Out.",
+            "B (buying bonds) pays cash to banks — adds liquidity. Out. D (MSF cut) makes borrowing cheaper — loosening. Out.",
+            "C: when the RBI sells bonds, banks pay cash to the RBI, so money leaves the system. Answer: C."
+          ],
+          "shortcut": "Sell = suck out money; Buy = boost money.",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -995,27 +1045,32 @@
         "shortcuts": [
           {
             "title": "90 days rule",
-            "trick": "SMA 0-1-2 cover 1–30, 31–60, 61–90 days. Day 91 onward = NPA.",
+            "trick": "Count in 30s: SMA-0 = 1–30 days, SMA-1 = 31–60, SMA-2 = 61–90; day 91 onwards = NPA.",
+            "why": "SMA means 'Special Mention Account' — an early warning before a loan goes bad. 90 days is one quarter, so three missed monthly instalments make the loan non-performing.",
             "example": "Overdue 70 days → SMA-2, not yet NPA."
           },
           {
             "title": "NPA ladder by time",
-            "trick": "0–12 months as NPA → Substandard; beyond 12 months → Doubtful; declared uncollectible → Loss.",
+            "trick": "Hope falls with time: NPA up to 12 months = Sub-standard; more than 12 months = Doubtful; cannot be recovered = Loss (100% provision).",
+            "why": "The longer a loan stays unpaid, the smaller the chance of getting the money back. The names follow the falling hope: 'a bit below standard' → 'doubtful' → 'lost'.",
             "example": "NPA since 18 months → Doubtful."
           },
           {
             "title": "India's capital rule = 9 + 2.5",
-            "trick": "Minimum CRAR 9% + capital conservation buffer 2.5% = 11.5% total.",
+            "trick": "India's capital rule = 9 + 2.5 = 11.5%: minimum CRAR 9% plus capital conservation buffer 2.5%.",
+            "why": "The global Basel III minimum is 8%; the RBI keeps one point more (9%) for extra safety. The 2.5% buffer is a cushion built in good times that a bank can use in bad times.",
             "example": "A bank at 10% CRAR meets the 9% minimum but not the buffer."
           },
           {
             "title": "PSL 40-18",
-            "trick": "Priority sector 40% overall; agriculture 18% of it (of ANBC).",
+            "trick": "PSL '40-18': 40% of ANBC (or CEOBE, whichever is higher) to priority sectors; 18% of ANBC to agriculture (inside the 40).",
+            "why": "Banks may otherwise ignore small borrowers like farmers and small firms. Agriculture gets the biggest fixed slice because a large share of Indians depend on farming. Quick check: ANBC × 0.40 and ANBC × 0.18.",
             "example": "ANBC ₹500 crore → PSL ₹200 crore; agriculture ₹90 crore."
           },
           {
             "title": "Loan pricing order",
-            "trick": "'Banks Bring More Efficiency': BPLR → Base rate (2010) → MCLR (2016) → EBLR (2019).",
+            "trick": "Order 'Banks Bring More Efficiency': BPLR → Base rate (2010) → MCLR (2016) → EBLR (2019).",
+            "why": "Each new system replaced the old one because banks were slow to pass RBI rate changes to borrowers. EBLR links loans to an outside benchmark such as the repo rate, so RBI moves reach borrowers fastest.",
             "example": "Which came just before EBLR? MCLR."
           }
         ],
@@ -1136,6 +1191,26 @@
             "CASA ratio = 600 ÷ 1500 × 100 = 40%."
           ],
           "difficulty": "hard"
+        },
+        {
+          "prompt": "A scheduled commercial bank's ANBC is ₹800 crore (higher than its CEOBE). What are its minimum priority sector lending and agriculture lending targets?",
+          "options": [
+            "₹320 crore and ₹80 crore",
+            "₹320 crore and ₹144 crore",
+            "₹144 crore and ₹320 crore",
+            "₹400 crore and ₹144 crore",
+            "₹360 crore and ₹144 crore"
+          ],
+          "correct": "B",
+          "answer": "₹320 crore and ₹144 crore",
+          "steps": [
+            "Priority sector = 40% of ANBC = 800 × 40 ÷ 100 = ₹320 crore. This removes D (₹400 crore) and E (₹360 crore).",
+            "Agriculture = 18% of ANBC = 800 × 18 ÷ 100 = ₹144 crore. This removes A (₹80 crore = 10%).",
+            "C has the two numbers swapped — the overall target must be larger than the agriculture part.",
+            "Answer: B."
+          ],
+          "shortcut": "PSL 40-18: multiply ANBC by 0.40 and 0.18.",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -1450,22 +1525,26 @@
         "shortcuts": [
           {
             "title": "HQ map",
-            "trick": "Mumbai: RBI, SEBI, NABARD, EXIM, NaBFID. Lucknow: SIDBI. Hyderabad: IRDAI. New Delhi: PFRDA, NHB. Gandhinagar: IFSCA.",
+            "trick": "Assume Mumbai (RBI, SEBI, NABARD, EXIM, NaBFID) and learn only the exceptions: SIDBI – Lucknow; IRDAI – Hyderabad; PFRDA and NHB – New Delhi; IFSCA – Gandhinagar (GIFT City).",
+            "why": "Mumbai is India's financial capital, so most money bodies sit there. Learning a short list of exceptions is faster than learning every name. IFSCA sits in GIFT City because it regulates the International Financial Services Centre there.",
             "example": "Which is in Lucknow? SIDBI."
           },
           {
             "title": "Year pairs",
-            "trick": "NABARD & EXIM: 1982 twins. NHB 1988, SEBI set up 1988 (statutory 1992). SIDBI 1990. IRDA Act 1999. PFRDA Act 2013. IFSCA 2020. NaBFID 2021.",
+            "trick": "Read it as three waves: 1980s development banks (NABARD & EXIM 1982, NHB 1988, SIDBI 1990) → 1990s market regulators (SEBI statutory 1992, IRDA Act 1999) → 2010s–2020s new needs (PFRDA Act 2013, IFSCA 2020, NaBFID 2021).",
+            "why": "First India built banks to lend to farms, exports, housing and small industry; after the 1991 reforms it needed regulators for markets and insurance; later came pensions, GIFT City and infrastructure finance. A story is easier to keep than a list of years.",
             "example": "EXIM Bank started in the same year as NABARD — 1982."
           },
           {
             "title": "DICGC sums",
-            "trick": "Add all deposits of one person in ONE bank in the SAME capacity; insured = smaller of that total and ₹5 lakh. Repeat for each bank / capacity and add.",
+            "trick": "Per depositor, per bank, per capacity: add one person's deposits in ONE bank in the SAME capacity, insured = smaller of the total and ₹5 lakh; repeat for each bank and add.",
+            "why": "DICGC (an RBI subsidiary) insures each bank separately, so the ₹5 lakh limit applies bank by bank. That is why spreading money across different banks raises total cover.",
             "example": "Bank X ₹6 lakh → ₹5 lakh; Bank Y ₹2 lakh → ₹2 lakh; total ₹7 lakh."
           },
           {
             "title": "Bureau vs rating agency",
-            "trick": "Bureau = individuals' loan history (CIBIL, Equifax, Experian, CRIF). Rating agency = rates companies' bonds (CRISIL, ICRA, CARE).",
+            "trick": "Bureau = People's past (CIBIL, Equifax, Experian, CRIF High Mark). Rating agency = Paper's risk (CRISIL, ICRA, CARE, India Ratings).",
+            "why": "A credit bureau keeps a report card of how a borrower repaid old loans (credit score). A rating agency gives a grade like AAA to a company's bonds so investors know the risk. People → bureau; bonds → rating agency.",
             "example": "Is CRISIL a credit bureau? No."
           }
         ],
@@ -1587,6 +1666,25 @@
             "Rating agencies like CRISIL rate companies' debt, not individuals."
           ],
           "difficulty": "medium"
+        },
+        {
+          "prompt": "Which pair of institution and headquarters is INCORRECT?",
+          "options": [
+            "SIDBI – Lucknow",
+            "IRDAI – Hyderabad",
+            "NABARD – Mumbai",
+            "PFRDA – Mumbai",
+            "IFSCA – Gandhinagar"
+          ],
+          "correct": "D",
+          "answer": "PFRDA – Mumbai",
+          "steps": [
+            "Use the exception list: SIDBI Lucknow (A correct), IRDAI Hyderabad (B correct), IFSCA Gandhinagar (E correct).",
+            "NABARD is in Mumbai, the default city (C correct).",
+            "PFRDA is one of the New Delhi exceptions, not Mumbai. So D is the wrong pair. Answer: D."
+          ],
+          "shortcut": "Mumbai by default; exceptions: SIDBI Lucknow, IRDAI Hyderabad, PFRDA/NHB Delhi, IFSCA Gandhinagar.",
+          "difficulty": "easy"
         }
       ],
       "questions": [
@@ -1904,27 +2002,32 @@
         "shortcuts": [
           {
             "title": "Who runs what",
-            "trick": "RBI runs the 'R' and 'N' of big transfers: RTGS and NEFT. NPCI runs everything retail: UPI, IMPS, RuPay, AePS, NACH, FASTag, BBPS, BHIM, NFS, CTS.",
+            "trick": "RBI runs the two big 'R-N' pipes: RTGS and NEFT. NPCI runs the retail rest: UPI, IMPS, RuPay, AePS, NACH, FASTag (NETC), BBPS, BHIM, NFS, CTS.",
+            "why": "RTGS and NEFT carry large inter-bank sums, so the central bank operates them itself. NPCI (2008) was set up by banks under RBI guidance only to run retail payments.",
             "example": "RTGS – NPCI is a WRONG pair."
           },
           {
             "title": "Gross vs net",
-            "trick": "RTGS = Gross = one by one, real time. NEFT = Net = batches.",
+            "trick": "G = Gross = one by one, real time (RTGS, minimum ₹2 lakh). N = Net = in half-hourly batches (NEFT, no minimum).",
+            "why": "'Gross' means each payment is settled in full by itself; 'Net' means many payments are grouped and only the differences are settled at the end of each batch.",
             "example": "Which settles in batches? NEFT."
           },
           {
             "title": "IFSC 4-0-6",
-            "trick": "4 letters bank + 0 + 6 branch = 11 characters. MICR = 9 digits.",
+            "trick": "IFSC = 4 + 0 + 6 = 11 characters (bank code + zero + branch code). MICR = 9 digits = city 3 + bank 3 + branch 3.",
+            "why": "The first four letters name the bank, the fifth character is kept as 0 for future use, and the last six name the branch. MICR splits neatly into three blocks of three.",
             "example": "Number of characters in IFSC → 11."
           },
           {
             "title": "PIN = money goes out",
-            "trick": "Entering a UPI PIN or sharing an OTP always approves a payment FROM you. Receiving money needs nothing.",
+            "trick": "PIN or OTP = money goes OUT. You never enter a UPI PIN or share an OTP to RECEIVE money.",
+            "why": "In UPI the PIN works like your signature on a cheque: you sign only when money leaves your account. A 'collect request' that asks for your PIN is a pull from your account.",
             "example": "'Enter PIN to receive ₹5,000' → fraud."
           },
           {
             "title": "3 days = zero liability",
-            "trick": "Third-party breach reported within 3 working days → zero liability; 4–7 working days → limited liability.",
+            "trick": "'3 – 7 – later': third-party breach reported within 3 working days → zero liability; 4–7 working days → limited liability; after 7 days → as per the bank's board policy.",
+            "why": "The rule rewards quick reporting. If neither you nor the bank caused the fraud and you tell the bank fast, the bank bears the loss; the longer you wait, the more of the loss can fall on you.",
             "example": "Reported on day 2 → customer loses nothing."
           }
         ],
@@ -2045,6 +2148,26 @@
             "It is run by NPCI."
           ],
           "difficulty": "medium"
+        },
+        {
+          "prompt": "A customer's debit card details were stolen in a data breach at a merchant (third-party breach). Neither the bank nor the customer was negligent. He reported it to his bank 2 working days after getting the bank's alert. What is his liability under the RBI's rules?",
+          "options": [
+            "Full loss",
+            "Limited liability up to a capped amount",
+            "As per the bank's board-approved policy",
+            "50% of the loss",
+            "Zero liability"
+          ],
+          "correct": "E",
+          "answer": "Zero liability",
+          "steps": [
+            "Fix the case: third-party breach, customer not at fault, reported in 2 working days.",
+            "The '3 – 7 – later' rule: within 3 working days → zero liability.",
+            "B (limited liability) applies to 4–7 working days; C applies after 7 days; A and D are not in the rules for this case.",
+            "Answer: E."
+          ],
+          "shortcut": "3 days = zero; 4–7 days = limited; later = board policy.",
+          "difficulty": "hard"
         }
       ],
       "questions": [

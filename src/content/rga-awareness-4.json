@@ -64,27 +64,32 @@
         "shortcuts": [
           {
             "title": "Deficit ladder",
-            "trick": "FD = borrowing need. Remove interest → Primary deficit. Revenue side only → Revenue deficit. RD minus capital-asset grants → Effective RD.",
+            "trick": "Peel one layer at a time: Fiscal deficit = total borrowing need → minus interest = Primary deficit → revenue side only = Revenue deficit → minus grants for capital assets = Effective revenue deficit.",
+            "why": "Interest is the cost of old borrowing, so removing it shows whether today's spending alone is in deficit. That is why a falling primary deficit is a sign of real fiscal improvement.",
             "example": "FD 4.3% with interest about 3% of GDP means the primary deficit is roughly 1.3% of GDP."
           },
           {
             "title": "2026-27 number chain: 4.3 – 1.5 – 12.2 – 55.6 – 50",
-            "trick": "Fiscal deficit 4.3%, revenue deficit 1.5%, capex ₹12.2 lakh crore, debt 55.6% of GDP, debt target 50±1% by 2030-31.",
+            "trick": "2026-27 number chain '4.3 – 1.5 – 12.2 – 55.6 – 50': fiscal deficit 4.3% of GDP, revenue deficit 1.5%, capex ₹12.2 lakh crore, debt 55.6% of GDP, debt target 50 ± 1% by 2030-31.",
+            "why": "Say it as a falling story: deficit 4.3 → debt 55.6 today → 50 by 2030-31. From 2026-27 the main anchor is the debt ratio, so the debt numbers are as important as the deficit.",
             "example": "If an option says capex ₹11.2 lakh crore for 2026-27, it is the 2025-26 RE figure: wrong."
           },
           {
             "title": "Survey range '6.8 to 7.2'",
-            "trick": "The Survey gives a range around 7: 7 − 0.2 = 6.8 and 7 + 0.2 = 7.2. Potential growth is also about 7.",
+            "trick": "Survey range '7 ± 0.2' = 6.8% to 7.2% growth for 2026-27; potential growth about 7%; 2025-26 growth about 7.4%.",
+            "why": "The Survey gives a band around India's potential growth of 7%, so the mid-point and the potential match. A band like 6.3–6.8% belongs to the older Survey.",
             "example": "Options like 6.3–6.8% belong to the previous Survey (2024-25), not 2025-26."
           },
           {
             "title": "Articles to remember: 112-110-114-265-266-280",
-            "trick": "112 Budget (AFS), 110 Money Bill, 114 Appropriation Bill, 265 no tax without law, 266 Consolidated Fund, 280 Finance Commission.",
+            "trick": "Article chain in order of the Budget's journey: 112 Budget (Annual Financial Statement) → 110 Money Bill → 114 Appropriation Bill → 265 no tax without law → 266 Consolidated Fund → 280 Finance Commission.",
+            "why": "First the Budget is presented (112), taxes are passed as Money Bills (110), spending is approved by the Appropriation Bill (114), every tax needs a law (265), money goes into the Consolidated Fund (266), and taxes are shared with states on the Finance Commission's advice (280).",
             "example": "Q: Which Article deals with the Finance Commission? → 280."
           },
           {
             "title": "STT: 'futures 2 → 5, options 10 → 15'",
-            "trick": "In basis points of value: futures 0.02% → 0.05%; options 0.1% → 0.15%.",
+            "trick": "STT 'futures 2 → 5, options 10 → 15' (in basis points of value): futures 0.02% → 0.05%; options 0.1% → 0.15%.",
+            "why": "Both rates went up: futures by 3 basis points (2 → 5), options by 5 (10 → 15). Options were already taxed more and still are, so options always carry the bigger number.",
             "example": "STT on futures in 2026-27 = 0.05%."
           }
         ],
@@ -204,6 +209,25 @@
             "III is true: the 41% vertical devolution was retained and accepted on 1 February 2026."
           ],
           "difficulty": "hard"
+        },
+        {
+          "prompt": "Which pair correctly gives the Union Budget 2026-27's fiscal deficit target for 2026-27 and the Centre's debt-to-GDP target for 2030-31?",
+          "options": [
+            "4.4% and 60%",
+            "4.5% and 50 ± 1%",
+            "4.3% and 55.6%",
+            "4.9% and 50 ± 1%",
+            "4.3% and 50 ± 1%"
+          ],
+          "correct": "E",
+          "answer": "4.3% and 50 ± 1%",
+          "steps": [
+            "Number chain: fiscal deficit 4.3% for 2026-27 → removes A (4.4% is 2025-26 RE), B and D.",
+            "55.6% is the debt level for 2026-27 BE, not the 2030-31 target → removes C.",
+            "Target for 2030-31 is about 50 ± 1% of GDP. Answer: E."
+          ],
+          "shortcut": "4.3 – 55.6 – 50: deficit, today's debt, target debt.",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -511,35 +535,46 @@
           },
           {
             "title": "Housing, energy and Budget 2026-27 missions",
-            "body": "PMAY-Urban 2.0 (approved August 2024): 1 crore urban houses. PM Surya Ghar Muft Bijli Yojana (February 2024): rooftop solar for 1 crore households, up to 300 units free a month. New in Budget 2026-27 (1 February 2026): Biopharma SHAKTI (₹10,000 crore over five years), India Semiconductor Mission 2.0, SME Growth Fund (₹10,000 crore), CCUS (₹20,000 crore), Infrastructure Risk Guarantee Fund. On 31 July 2026 the Cabinet approved 'Samudra Manthan', a National Offshore Exploration Scheme with ₹84,084 crore up to 2030-31.",
+            "body": "PMAY-Urban 2.0 (approved August 2024): 1 crore urban houses. PM Surya Ghar Muft Bijli Yojana (February 2024): rooftop solar for 1 crore households, up to 300 units free a month. New in Budget 2026-27 (1 February 2026): Biopharma SHAKTI (₹10,000 crore over five years), India Semiconductor Mission 2.0, SME Growth Fund (₹10,000 crore), CCUS (₹20,000 crore), Infrastructure Risk Guarantee Fund. On 31 July 2026 the Cabinet approved 'Samudra Manthan', a National Offshore Exploration Scheme with ₹84,084 crore up to 2030-31. On 9 December 2026 the Cabinet approved the National Policy for Heritage PPP (ticketed monuments to rise from 144 to 500 in phases; about ₹10,000 crore private investment over three years; about 80,000 direct jobs; government keeps conservation), Sagarmala 2.0 (₹8,872.85 crore over 10 years for ports and coastal development) and the continuation of DoNER central sector schemes for 2026-27 to 2030-31 (total ₹30,000 crore, of which ₹20,000 crore approved first).",
             "example": "PM Surya Ghar is a 2024 scheme, not a Budget 2026-27 announcement."
           }
         ],
         "shortcuts": [
           {
             "title": "PMJDY numbers '28-8-14' and '59-3.17'",
-            "trick": "Launched 28.8.2014. At 12 years: 59 crore accounts, ₹3.17 lakh crore deposits.",
+            "trick": "PMJDY '28-8-14' and '59-3.17': launched 28.8.2014; at 12 years (Aug 2026) about 59 crore accounts and ₹3.17 lakh crore deposits.",
+            "why": "Jan Dhan means 'people's money' — it gave every household a zero-balance bank account so that subsidies (DBT), insurance and pension could later be paid into it. 28-8-14 reads like a date code.",
             "example": "Q: PMJDY accounts at 12 years? → about 59.09 crore."
           },
           {
             "title": "Insurance premium '20 and 436'",
-            "trick": "Accident (PMSBY) is cheap: ₹20. Life (PMJJBY) costs more: ₹436. Both give ₹2 lakh.",
+            "trick": "Premiums '20 and 436': accident cover (PMSBY) ₹20 a year; life cover (PMJJBY) ₹436 a year; both pay ₹2 lakh.",
+            "why": "Accidental death is rare, so cover is cheap (₹20); death from any cause, including illness, is more likely, so life cover costs more (₹436). Same cover, different risk, different price.",
             "example": "Q: PMSBY premium? → ₹20 a year."
           },
           {
             "title": "Mudra ladder '50k – 5L – 10L – 20L'",
-            "trick": "Shishu up to ₹50,000; Kishore up to ₹5 lakh; Tarun up to ₹10 lakh; Tarun Plus up to ₹20 lakh.",
+            "trick": "Mudra ladder '50k – 5L – 10L – 20L': Shishu up to ₹50,000; Kishore up to ₹5 lakh; Tarun up to ₹10 lakh; Tarun Plus up to ₹20 lakh (only for those who repaid a Tarun loan).",
+            "why": "Shishu (baby), Kishore (teen), Tarun (young adult): the loan grows as the business grows. Tarun Plus rewards good repayers with a bigger limit.",
             "example": "A ₹7 lakh Mudra loan falls under Tarun."
           },
           {
             "title": "100 and 125",
-            "trick": "MGNREGA guaranteed 100 days; VB-G RAM G guarantees 125. PM Dhan-Dhaanya covers 100 districts.",
+            "trick": "'100 and 125': MGNREGA promised 100 days of work; the VB-G RAM G Act, 2025 promises 125. PM Dhan-Dhaanya covers 100 districts.",
+            "why": "The new law replaced MGNREGA and raised the guarantee by 25 days, so the old number (100) is the most common wrong option.",
             "example": "Q: Days of work under VB-G RAM G Act? → 125."
           },
           {
             "title": "PM-VBRY '99,446 – 3.5 crore – 15,000'",
-            "trick": "Outlay ₹99,446 crore, target over 3.5 crore jobs, first-job incentive up to ₹15,000.",
+            "trick": "PM-VBRY '99,446 – 3.5 crore – 15,000': outlay ₹99,446 crore, aim over 3.5 crore jobs, first-job incentive up to ₹15,000 (one month's EPF wage), run through EPFO.",
+            "why": "The incentive is paid through the provident fund system, so EPFO runs it — a new formal job means a new EPF account. Almost ₹1 lakh crore for 3.5 crore jobs.",
             "example": "Q: PM-VBRY is implemented through? → EPFO."
+          },
+          {
+            "title": "9 December 2026 Cabinet: 'Heritage – Harbour – Hills'",
+            "trick": "Heritage: National Policy for Heritage PPP (ticketed monuments 144 → 500 in phases, about ₹10,000 crore private investment over three years). Harbour: Sagarmala 2.0 (₹8,872.85 crore, 10 years). Hills: DoNER central sector schemes continued for 2026-27 to 2030-31 (₹30,000 crore; ₹20,000 crore approved first).",
+            "why": "Three H's from one Cabinet meeting. In the heritage policy private players build visitor facilities, but the government keeps control of conservation — a common trap in statements.",
+            "example": "Q: Under the Heritage PPP policy, ticketed monuments are to rise from 144 to? → 500."
           }
         ],
         "question_patterns": [
@@ -585,7 +620,8 @@
           "PM-VBRY: ₹99,446 crore, 1 August 2025–31 July 2027, over 3.5 crore jobs, EPFO.",
           "VB-G RAM G Act, 2025: replaces MGNREGA, 125 days, assent 21 December 2025.",
           "PM Dhan-Dhaanya Krishi Yojana: 100 districts, ₹24,000 crore a year, 6 years, approved 16 July 2025.",
-          "PM-KISAN: ₹6,000 a year; 24th instalment 30 October 2026 (Banaskantha); continuation to 2030-31 with ₹3.15 lakh crore."
+          "PM-KISAN: ₹6,000 a year; 24th instalment 30 October 2026 (Banaskantha); continuation to 2030-31 with ₹3.15 lakh crore.",
+          "9 Dec 2026 Cabinet: Heritage PPP (144 → 500 ticketed monuments, ~₹10,000 cr private investment); Sagarmala 2.0 ₹8,872.85 cr (10 yrs); DoNER schemes to 2030-31 (₹30,000 cr)."
         ]
       },
       "examples": [
@@ -659,6 +695,25 @@
             "III: false. PM Dhan-Dhaanya covers 100 districts."
           ],
           "difficulty": "hard"
+        },
+        {
+          "prompt": "On 9 December 2026 the Union Cabinet approved a National Policy for Heritage Public-Private Partnerships. What does it aim to do?",
+          "options": [
+            "Hand over conservation of all ASI monuments to private companies",
+            "Expand ticketed centrally protected monuments from 144 to 500 in phases and draw about ₹10,000 crore of private investment over three years",
+            "Make entry to all centrally protected monuments free",
+            "Sell 500 monuments to state governments",
+            "Create a ₹10,000 crore fund only for new museums"
+          ],
+          "correct": "B",
+          "answer": "Expand ticketed centrally protected monuments from 144 to 500 in phases and draw about ₹10,000 crore of private investment over three years",
+          "steps": [
+            "In the policy, private players build visitor facilities and services, but the government keeps conservation and regulation — so A is wrong.",
+            "C, D and E are not part of the policy.",
+            "B matches: 144 → 500 ticketed monuments, about ₹10,000 crore private investment in three years. Answer: B."
+          ],
+          "shortcut": "Heritage PPP = 144 → 500, ₹10,000 crore, government keeps conservation.",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -931,15 +986,15 @@
       "lesson": {
         "what_is_it": [
           "RBI Grade A Phase I asks current affairs from roughly the last six to eight months, with the heaviest weight on economy and banking. This topic collects confirmed items from June to December 2026, grouped by theme. Learn each item as 'what – where – when – who – number'.",
-          "Economy and banking: real GDP grew 7.9% in July–September 2026 (Q2 FY27, released 30 November 2026), after 7.8% in Q1. Retail inflation on the new CPI series (base year 2024) rose to 6.09% in October 2026, above the RBI's 6% upper tolerance limit, and 6.17% in November 2026. The MPC raised the repo rate by 25 bps in October 2026 to 5.50% and by 50 bps on 4 December 2026 to 6.00%. Gross GST collections for November 2026 were about ₹2.16 lakh crore, up 27.2%. On 14 October 2026 the Cabinet approved selling 60.72% of IDBI Bank to a Fairfax Financial subsidiary for ₹52,878 crore.",
-          "International: India hosted the 18th BRICS Summit in New Delhi on 12–13 September 2026; the SCO Summit was held in Bishkek (31 August–1 September 2026); the G7 Summit at Évian-les-Bains, France (June 2026); COP31 at Antalya, Türkiye (9–22 November 2026); and the G20 Summit at Doral, Miami, USA (14–15 December 2026). India and the EU signed their free trade agreement in Brussels on 16 December 2026. The UN could not agree on a new Secretary-General, so Catherine Pollard was appointed caretaker Secretary-General for 1 January–28 February 2027.",
-          "People, awards and sports: General Dhiraj Seth became the 31st Chief of the Army Staff on 30 June 2026. The 2026 Nobel Peace Prize went to Navi Pillay, Literature to Anne Carson, and Economics to Robert E. Hall and Michael Woodford. Spain won the FIFA World Cup 2026; India finished fourth at both the Glasgow Commonwealth Games (39 medals) and the Aichi-Nagoya Asian Games (85 medals)."
+          "Economy and banking: real GDP grew 7.9% in July–September 2026 (Q2 FY27, released 30 November 2026), after 7.8% in Q1. Retail inflation on the new CPI series (base year 2024) rose to 6.09% in October 2026, above the RBI's 6% upper tolerance limit, and 6.17% in November 2026; wholesale (WPI) inflation was 11.92% in November. The MPC raised the repo rate by 25 bps in October 2026 to 5.50% and by 50 bps on 4 December 2026 to 6.00%. Gross GST collections for November 2026 were about ₹2.16 lakh crore, up 27.2%. On 14 October 2026 the Cabinet approved selling 60.72% of IDBI Bank to a Fairfax Financial subsidiary for ₹52,878 crore. Banks' gross NPA ratio fell to 1.5% (end-September 2026).",
+          "International: India hosted the 18th BRICS Summit in New Delhi on 12–13 September 2026; the SCO Summit was held in Bishkek (31 August–1 September 2026); the G7 Summit at Évian-les-Bains, France (June 2026); COP31 at Antalya, Türkiye (9–22 November 2026); and the G20 Summit at Doral, Miami, USA (14–15 December 2026). Trade: India and Canada concluded CEPA talks in Ottawa (12 December 2026), India and the USA concluded an interim trade agreement (Miami, 15 December 2026), and India and the EU signed their free trade agreement in Brussels on 16 December 2026. The UN could not agree on a new Secretary-General, so on 23 December 2026 the General Assembly appointed Catherine Pollard caretaker Secretary-General for 1 January–28 February 2027 — the first woman to lead the UN, though only for an interim period.",
+          "People, awards and sports: General Dhiraj Seth became the 31st Chief of the Army Staff on 30 June 2026. The 2026 Nobel Peace Prize went to Navi Pillay, Literature to Anne Carson, and Economics to Robert E. Hall and Michael Woodford. India won the men's T20 World Cup (8 March 2026); Spain won the FIFA World Cup 2026; India finished fourth at both the Glasgow Commonwealth Games (39 medals) and the Aichi-Nagoya Asian Games (85 medals). Javokhir Sindarov (Uzbekistan) took the world chess title from D. Gukesh in December 2026."
         ],
         "real_life": "Think of current affairs as a news diary. Instead of reading every page again, you keep one line per event: 'Sept 12–13 – BRICS – New Delhi – 18th summit – next China'. Before the exam you revise only these lines, the way a shopkeeper checks a short stock list instead of counting every item on every shelf.",
         "key_concepts": [
           {
             "title": "Economy and data",
-            "body": "Q2 FY27 (July–September 2026) real GDP growth 7.9%, nominal 12.5%, manufacturing 9.3% (NSO, 30 November 2026); Q1 FY27 7.8%. CPI on the new series with base year 2024: 6.09% in October 2026 (food inflation 8.94%), 6.17% in November 2026. Gross GST collections November 2026: ₹2,16,548 crore, up 27.2% (released 1 December 2026); Maharashtra collected the most.",
+            "body": "Q2 FY27 (July–September 2026) real GDP growth 7.9%, nominal 12.5%, manufacturing 9.3% (NSO, 30 November 2026); Q1 FY27 7.8%. CPI on the new series with base year 2024: 6.09% in October 2026 (food inflation 8.94%), 6.17% in November 2026. Gross GST collections November 2026: ₹2,16,548 crore, up 27.2% (released 1 December 2026); Maharashtra collected the most. WPI inflation: 11.92% in November 2026 (12.29% in October), released 14 December 2026. Index of Industrial Production: 2.8% growth in November 2026 (October 13.2%); April–November 2026-27: 7.1%. RBI's Report on Trend and Progress of Banking in India 2025-26 (28 December 2026): gross NPA ratio of scheduled commercial banks 1.5% at end-September 2026, a multi-decadal low; CRAR 17.6%.",
             "example": "Q: Base year of India's new CPI series used in 2026? → 2024."
           },
           {
@@ -954,13 +1009,13 @@
           },
           {
             "title": "Trade and the UN",
-            "body": "India–EU FTA: talks concluded in New Delhi on 27 January 2026; agreement signed in Brussels on 16 December 2026 (not yet in force). India–New Zealand FTA signed in New Delhi on 27 April 2026. UN: António Guterres's term ends 31 December 2026. After 11 rounds of straw polls with no agreed successor, the Security Council unanimously recommended (21 December 2026) that the General Assembly appoint Catherine Pollard as caretaker Secretary-General for 1 January–28 February 2027.",
-            "example": "Q: Where was the India–EU FTA signed? → Brussels, 16 December 2026."
+            "body": "India–EU FTA: talks concluded in New Delhi on 27 January 2026; agreement signed in Brussels on 16 December 2026 (not yet in force). India–New Zealand FTA signed in New Delhi on 27 April 2026. India–Canada CEPA: PM Narendra Modi and PM Mark Carney announced the conclusion of negotiations in Ottawa on 12 December 2026; signing is planned for 2027. India–USA: negotiations on an Interim Trade Agreement — the first part of a wider Bilateral Trade Agreement — were concluded on 15 December 2026 on the sidelines of the G20 Summit in Miami (Piyush Goyal and US Trade Representative Jamieson Greer); aim of US$500 billion bilateral trade by 2030. UN: António Guterres's term ends 31 December 2026. After the Security Council could not agree on a successor and recommended a caretaker (21 December 2026), the General Assembly on 23 December 2026, by acclamation, appointed Catherine Pollard of Guyana as caretaker Secretary-General for 1 January–28 February 2027, with the full authority of the post; it does not make her a candidate for the full term.",
+            "example": "Q: Where were India–Canada CEPA talks concluded? → Ottawa, 12 December 2026."
           },
           {
             "title": "Appointments and national",
-            "body": "General Dhiraj Seth took over as the 31st Chief of the Army Staff on 30 June 2026 from General Upendra Dwivedi. International Day of Yoga 2026 (21 June): theme 'Yoga for Healthy Ageing', main national event in Kolkata.",
-            "example": "Q: Theme of International Day of Yoga 2026? → Yoga for Healthy Ageing."
+            "body": "General Dhiraj Seth took over as the 31st Chief of the Army Staff on 30 June 2026 from General Upendra Dwivedi. Banking: Anup Bagchi became MD & CEO of HDFC Bank on 27 October 2026 (three-year term), succeeding Sashidhar Jagdishan — the first outsider to head the bank; Anup Kumar Saha becomes MD & CEO of Kotak Mahindra Bank from 1 January 2027, succeeding Ashok Vaswani (RBI approval, October 2026). Defence: INS Amini, an anti-submarine warfare shallow water craft built by GRSE, was commissioned at Visakhapatnam on 18 December 2026. International Day of Yoga 2026 (21 June): theme 'Yoga for Healthy Ageing', main national event in Kolkata.",
+            "example": "Q: Who became MD & CEO of HDFC Bank on 27 October 2026? → Anup Bagchi."
           },
           {
             "title": "Awards",
@@ -969,35 +1024,46 @@
           },
           {
             "title": "Sports",
-            "body": "ICC Women's T20 World Cup 2026: Australia beat hosts England by 7 wickets at Lord's on 5 July 2026 (7th title; Beth Mooney player of the final). Wimbledon 2026: Jannik Sinner and Linda Nosková. FIFA World Cup 2026: Spain beat Argentina 1–0 after extra time on 19 July 2026 at MetLife Stadium, New Jersey (2nd title); Golden Ball Rodri, Golden Boot Kylian Mbappé. Commonwealth Games Glasgow (closed 2 August 2026): India 4th with 39 medals (13 gold, 17 silver, 9 bronze); next CWG 2030 in Ahmedabad. US Open 2026: Alexander Zverev and Elena Rybakina. Asian Games Aichi-Nagoya (19 September–4 October 2026): India 4th with 85 medals (21 gold, 27 silver, 37 bronze); China first.",
-            "example": "Q: India's medal count at the Asian Games 2026? → 85 (21 gold)."
+            "body": "ICC Men's T20 World Cup 2026: India beat New Zealand by 96 runs in the final at Ahmedabad on 8 March 2026 — the first team to win three T20 titles, to defend the title and to win at home (Jasprit Bumrah player of the final). ICC Women's T20 World Cup 2026: Australia beat hosts England by 7 wickets at Lord's on 5 July 2026. FIFA World Cup 2026: Spain beat Argentina 1–0 after extra time on 19 July 2026 (MetLife Stadium, New Jersey). Wimbledon 2026: Jannik Sinner and Linda Nosková; US Open 2026: Alexander Zverev and Elena Rybakina. CWG Glasgow: India 4th, 39 medals (13 gold); next CWG 2030 in Ahmedabad. Asian Games Aichi-Nagoya: India 4th, 85 medals (21 gold). Hockey: men's Asian Champions Trophy — India beat Japan 4–1 in Mohali (5 November 2026), 6th title, 3rd in a row; women's Asian Champions Trophy — India beat China 3–1 in Bhopal (28 November 2026), record 4th title. Chess: Javokhir Sindarov (Uzbekistan, 21) beat D. Gukesh 7.5–5.5 in Geneva, clinching the World Championship on 10 December 2026 — the 19th undisputed world champion.",
+            "example": "Q: Who won the World Chess Championship 2026? → Javokhir Sindarov (beat D. Gukesh)."
           }
         ],
         "shortcuts": [
           {
             "title": "Summit calendar 'G7 – SCO – BRICS – COP – G20'",
-            "trick": "June: G7 in France (Évian). Aug–Sept: SCO in Kyrgyzstan (Bishkek). Sept: BRICS in India (New Delhi). Nov: COP31 in Türkiye (Antalya). Dec: G20 in USA (Miami).",
+            "trick": "Summit calendar by month 'G7 – SCO – BRICS – COP – G20': June France (Évian) → Aug–Sept Kyrgyzstan (Bishkek) → Sept India (New Delhi) → Nov Türkiye (Antalya) → Dec USA (Miami).",
+            "why": "Learning summits in calendar order turns five separate facts into one journey. India's own summit (BRICS) sits in the middle, which makes the chain easy to anchor.",
             "example": "Q: Which summit did India host in 2026? → the 18th BRICS Summit."
           },
           {
             "title": "Next hosts: China – Pakistan – UK",
-            "trick": "BRICS 2027 → China; SCO 2027 → Pakistan; G20 2027 → UK.",
+            "trick": "Next hosts '2027 = China – Pakistan – UK': BRICS → China; SCO → Pakistan; G20 → UK.",
+            "why": "Chairs rotate: BRICS moves from India to China, the SCO chair passes to the next member (Pakistan), and the G20 moves from the USA to the UK.",
             "example": "Q: Who chairs BRICS in 2027? → China."
           },
           {
             "title": "Repo path 2026: 5.25 → 5.50 → 6.00",
-            "trick": "October +25 bps to 5.50%; December +50 bps to 6.00%. SDF = repo − 25 bps (5.75%); MSF = Bank Rate = repo + 25 bps (6.25%).",
+            "trick": "Repo path 2026 '5.25 → 5.50 → 6.00': +25 bps in October, +50 bps in December. SDF = repo − 0.25 (5.75%); MSF = Bank Rate = repo + 0.25 (6.25%).",
+            "why": "Inflation crossed 6% in October and November 2026, so rates went UP, not down. Any option saying 'cut' in late 2026 is wrong.",
             "example": "Q: MSF after the December 2026 policy? → 6.25%."
           },
           {
             "title": "India's medals '39 and 85, both fourth'",
-            "trick": "CWG Glasgow: 39 medals (13 gold). Asian Games Aichi-Nagoya: 85 medals (21 gold). India was fourth both times.",
+            "trick": "India's medals '39 and 85, both fourth': CWG Glasgow 39 medals (13 gold); Asian Games Aichi-Nagoya 85 medals (21 gold).",
+            "why": "The smaller event (CWG) has the smaller count; the bigger Asian Games has the bigger count; same position (4th) in both.",
             "example": "Q: India's gold medals at CWG 2026? → 13."
           },
           {
             "title": "Nobel 2026 'P-C-HW'",
-            "trick": "Peace → Pillay; literature → Carson; economics → Hall & Woodford.",
+            "trick": "Nobel 2026 'P-C-HW': Peace → Pillay; Literature → Carson (Anne); Economics → Hall & Woodford.",
+            "why": "Navi Pillay was UN High Commissioner for Human Rights, a natural fit for Peace; Anne Carson is a poet; Hall and Woodford are macroeconomists — each winner matches the field's profile.",
             "example": "Q: Nobel Peace 2026? → Navi Pillay."
+          },
+          {
+            "title": "December 2026 diary: 'Chess – Canada – Caretaker'",
+            "trick": "10 Dec: Sindarov beats Gukesh (Geneva). 12 Dec: India–Canada CEPA talks concluded (Ottawa). 15 Dec: India–US interim trade deal concluded (Miami). 16 Dec: India–EU FTA signed (Brussels). 23 Dec: Pollard appointed caretaker UN Secretary-General.",
+            "why": "Five December events in date order; the three you will meet most start with C (Chess, Canada, Caretaker). The trade events follow the PM's tour route: Canada → USA (G20) → Belgium (EU).",
+            "example": "Q: Where was the India–EU FTA signed? → Brussels, 16 December 2026."
           }
         ],
         "question_patterns": [
@@ -1025,9 +1091,10 @@
         "common_mistakes": [
           "Writing Istanbul for COP31: the venue was Antalya, Türkiye.",
           "Confusing the Booker Prize (M. John Harrison) with the International Booker Prize ('Taiwan Travelogue').",
-          "Thinking a new UN Secretary-General was chosen in 2026: only a caretaker, Catherine Pollard, was recommended (21 Dec 2026) for January–February 2027.",
-          "Saying the India–EU FTA was signed in January 2026: talks concluded on 27 January; it was signed on 16 December 2026 in Brussels.",
-          "Saying the RBI cut rates in late 2026: it raised the repo rate in October and December 2026."
+          "Thinking a new full-term UN Secretary-General was chosen in 2026: only a caretaker, Catherine Pollard, was appointed (23 Dec 2026) for January–February 2027.",
+          "Saying the India–EU FTA was signed in January 2026: talks concluded on 27 January; it was signed on 16 December 2026 in Brussels. The India–Canada CEPA was only concluded (not signed) in December 2026.",
+          "Saying the RBI cut rates in late 2026: it raised the repo rate in October and December 2026.",
+          "Calling D. Gukesh the current world chess champion: Javokhir Sindarov won the title in December 2026."
         ],
         "speed_tips": [
           "Revise the 'remember' list daily for the last week; current-affairs questions are pure recall and take under 15 seconds each.",
@@ -1035,16 +1102,16 @@
           "Do not spend time on a current-affairs item you have never seen; guess only if you can remove two options."
         ],
         "remember": [
-          "GDP Q2 FY27 (Jul–Sep 2026): 7.9% (released 30 Nov 2026); Q1: 7.8%.",
-          "CPI (base 2024): Oct 2026 6.09%, Nov 2026 6.17%: above the 6% upper limit.",
+          "GDP Q2 FY27 (Jul–Sep 2026): 7.9% (released 30 Nov 2026); Q1: 7.8%. IIP Nov 2026: 2.8%.",
+          "CPI (base 2024): Oct 2026 6.09%, Nov 2026 6.17% — above the 6% limit. WPI Nov 2026: 11.92%.",
           "MPC 4 Dec 2026: repo +50 bps to 6.00%; SDF 5.75%; MSF/Bank Rate 6.25%; stance calibrated tightening.",
-          "IDBI Bank: 60.72% to Fairfax subsidiary for ₹52,878 crore (Cabinet, 14 Oct 2026).",
-          "BRICS 18th: New Delhi, 12–13 Sep 2026; SCO: Bishkek, 31 Aug–1 Sep 2026; G7: Évian, June 2026.",
-          "COP31: Antalya, Türkiye, 9–22 Nov 2026; G20: Miami (Doral), 14–15 Dec 2026; UK next G20 president.",
-          "India–EU FTA signed Brussels 16 Dec 2026; India–NZ FTA signed 27 Apr 2026.",
-          "Gen Dhiraj Seth: 31st Army Chief (30 Jun 2026). Caretaker UN SG recommended (21 Dec 2026): Catherine Pollard (1 Jan–28 Feb 2027).",
-          "Nobel 2026: Peace Navi Pillay; Literature Anne Carson; Economics Robert E. Hall & Michael Woodford. Booker: M. John Harrison.",
-          "FIFA WC: Spain (19 Jul 2026). Women's T20 WC: Australia. CWG Glasgow: India 39 medals. Asian Games: India 85 medals (21 gold)."
+          "IDBI Bank: 60.72% to Fairfax subsidiary for ₹52,878 crore (Cabinet, 14 Oct 2026). Banks' GNPA 1.5% (Sept 2026).",
+          "BRICS 18th: New Delhi, 12–13 Sep 2026; SCO: Bishkek; G7: Évian; COP31: Antalya; G20: Miami (14–15 Dec), UK next.",
+          "Trade: India–EU FTA signed Brussels 16 Dec 2026; India–Canada CEPA concluded Ottawa 12 Dec; India–US interim deal concluded 15 Dec; India–NZ FTA signed 27 Apr 2026.",
+          "Caretaker UN SG: Catherine Pollard (Guyana), appointed by UNGA 23 Dec 2026, for 1 Jan–28 Feb 2027 — first woman to lead the UN.",
+          "Gen Dhiraj Seth: 31st Army Chief (30 Jun 2026). HDFC Bank MD & CEO: Anup Bagchi (27 Oct 2026). Kotak: Anup Kumar Saha (1 Jan 2027).",
+          "Nobel 2026: Peace Navi Pillay; Literature Anne Carson; Economics Hall & Woodford. Booker: M. John Harrison.",
+          "Men's T20 WC: India (8 Mar 2026). FIFA WC: Spain. Chess: Sindarov beat Gukesh (Dec 2026). Hockey ACT: men (Mohali) and women (Bhopal) both won by India."
         ]
       },
       "examples": [
@@ -1117,6 +1184,26 @@
             "III: false. The 2026 SCO Summit was in Bishkek, Kyrgyzstan; Pakistan will host in 2027."
           ],
           "difficulty": "hard"
+        },
+        {
+          "prompt": "Consider the following statements: I. Javokhir Sindarov of Uzbekistan beat D. Gukesh to win the World Chess Championship 2026 in Geneva. II. India and Canada announced the conclusion of CEPA negotiations in Ottawa on 12 December 2026. III. India's men's hockey team won the Asian Champions Trophy 2026 in Mohali by beating Japan 4–1. Which are correct?",
+          "options": [
+            "Only I",
+            "Only I and II",
+            "Only II and III",
+            "Only I and III",
+            "All of I, II and III"
+          ],
+          "correct": "E",
+          "answer": "All of I, II and III",
+          "steps": [
+            "I: Sindarov won 7.5–5.5 in Geneva, clinching the title on 10 December 2026. Correct.",
+            "II: Modi and Carney announced the conclusion of CEPA talks in Ottawa on 12 December 2026 (signing planned for 2027). Correct.",
+            "III: India beat Japan 4–1 in Mohali on 5 November 2026 for a 6th title. Correct.",
+            "All three are true, so every 'only' option is out. Answer: E."
+          ],
+          "shortcut": "December diary: Chess (10) – Canada (12) – Caretaker (23).",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -1343,7 +1430,7 @@
         },
         {
           "id": "rga-current-affairs-2026-14",
-          "prompt": "Because no successor to António Guterres was agreed, the UN Security Council on 21 December 2026 recommended a caretaker Secretary-General. Who, and for what period?",
+          "prompt": "Because the Security Council could not agree on a successor to António Guterres, the UN General Assembly on 23 December 2026 appointed a caretaker Secretary-General. Who, and for what period?",
           "options": [
             "Rebeca Grynspan, 1 January to 31 December 2027",
             "Michelle Bachelet, 1 January to 30 June 2027",
@@ -1352,9 +1439,10 @@
             "Catherine Pollard, 1 January to 28 February 2027"
           ],
           "answer": "E",
-          "explanation": "On 21 December 2026 the Security Council unanimously recommended Under-Secretary-General Catherine Pollard (Guyana) to the General Assembly as caretaker Secretary-General for 1 January–28 February 2027. She cannot be considered for the full post; selection continues.",
+          "explanation": "On 23 December 2026 the General Assembly, acting on the Security Council's recommendation of 21 December, appointed Under-Secretary-General Catherine Pollard (Guyana) by acclamation as caretaker Secretary-General for 1 January–28 February 2027. She is the first woman to lead the UN, though only for this interim period; she is not a candidate for the full term and selection continues.",
           "steps": [
-            "On 21 December 2026 the Security Council unanimously recommended Under-Secretary-General Catherine Pollard (Guyana) to the General Assembly as caretaker Secretary-General for 1 January–28 February 2027. She cannot be considered for the full post; selection continues."
+            "The Security Council recommended Catherine Pollard on 21 December 2026; the General Assembly appointed her on 23 December 2026.",
+            "Term: two months, 1 January to 28 February 2027. Options with other names or longer periods are wrong."
           ],
           "difficulty": "hard"
         },

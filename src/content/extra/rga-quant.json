@@ -1,0 +1,1882 @@
+{
+  "questions": {
+    "rga-simplification-approximation": [
+      {
+        "id": "ext-rga-q-simplification-approximation-01",
+        "prompt": "45% of 620 + 3/7 of 490 = ?",
+        "options": [
+          "489",
+          "479",
+          "499",
+          "469",
+          "509"
+        ],
+        "answer": "A",
+        "explanation": "45% of 620 = 279 and 3/7 of 490 = 210, so the total is 489.",
+        "steps": [
+          "45% of 620 = 10% (62) × 4.5 = 279",
+          "3/7 of 490 = 70 × 3 = 210",
+          "279 + 210 = 489"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-simplification-approximation-02",
+        "prompt": "72² − 28² = ?",
+        "options": [
+          "4,300",
+          "4,200",
+          "4,400",
+          "4,600",
+          "4,800"
+        ],
+        "answer": "C",
+        "explanation": "Difference of squares: 100 × 44 = 4400.",
+        "steps": [
+          "Use a² − b² = (a + b)(a − b)",
+          "(72 + 28)(72 − 28) = 100 × 44 = 4400"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-simplification-approximation-03",
+        "prompt": "85² ÷ 17 + 125 = ?",
+        "options": [
+          "540",
+          "560",
+          "575",
+          "525",
+          "550"
+        ],
+        "answer": "E",
+        "explanation": "85² ÷ 17 = 85 × 5 = 425, and 425 + 125 = 550.",
+        "steps": [
+          "85² = 8 × 9 = 72, then 25 → 7225",
+          "7225 ÷ 17 = 425 (since 85 = 5 × 17, 85² ÷ 17 = 85 × 5)",
+          "425 + 125 = 550"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-simplification-approximation-04",
+        "prompt": "16% of 375 + 375% of 16 = ?",
+        "options": [
+          "100",
+          "120",
+          "110",
+          "130",
+          "140"
+        ],
+        "answer": "B",
+        "explanation": "Both parts equal 60 (swap rule), so the total is 120.",
+        "steps": [
+          "x% of y = y% of x, so both parts are equal",
+          "16% of 375 = 375 × 16/100 = 60",
+          "Total = 60 + 60 = 120"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-simplification-approximation-05",
+        "prompt": "59.97% of 1250.1 + 19.99² ≈ ?",
+        "options": [
+          "≈ 1100",
+          "≈ 1200",
+          "≈ 1250",
+          "≈ 1150",
+          "≈ 1050"
+        ],
+        "answer": "D",
+        "explanation": "60% of 1250 = 750 and 20² = 400, so the answer is about 1150.",
+        "steps": [
+          "Round: 60% of 1250 and 20²",
+          "60% of 1250 = 750; 20² = 400",
+          "750 + 400 = 1150"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-simplification-approximation-06",
+        "prompt": "√4095.8 × 6.98 − 12.02 × 15.01 ≈ ?",
+        "options": [
+          "≈ 248",
+          "≈ 268",
+          "≈ 258",
+          "≈ 278",
+          "≈ 288"
+        ],
+        "answer": "B",
+        "explanation": "≈ 64 × 7 − 12 × 15 = 448 − 180 = 268.",
+        "steps": [
+          "64² = 4096, so √4095.8 ≈ 64; 6.98 ≈ 7; 12.02 ≈ 12; 15.01 ≈ 15",
+          "64 × 7 = 448; 12 × 15 = 180",
+          "448 − 180 = 268"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-simplification-approximation-07",
+        "prompt": "1/8 of 2/5 of 3/4 of 1600 = ?",
+        "options": [
+          "50",
+          "64",
+          "72",
+          "60",
+          "80"
+        ],
+        "answer": "D",
+        "explanation": "The fractions multiply to 3/80, and 3/80 of 1600 = 60.",
+        "steps": [
+          "Multiply the fractions first: 1/8 × 2/5 × 3/4 = 6/160 = 3/80",
+          "1600 × 3/80 = 20 × 3 = 60"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-simplification-approximation-08",
+        "prompt": "3.5 × 4.8 + 2.2 × 4.8 − 1.7 × 4.8 = ?",
+        "options": [
+          "19.2",
+          "18.6",
+          "19.6",
+          "20.4",
+          "17.8"
+        ],
+        "answer": "A",
+        "explanation": "Take 4.8 common: 4 × 4.8 = 19.2.",
+        "steps": [
+          "4.8 is common: (3.5 + 2.2 − 1.7) × 4.8",
+          "3.5 + 2.2 − 1.7 = 4",
+          "4 × 4.8 = 19.2"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-simplification-approximation-09",
+        "prompt": "999 × 47 = ?",
+        "options": [
+          "46,935",
+          "46,593",
+          "46,953",
+          "47,953",
+          "46,853"
+        ],
+        "answer": "C",
+        "explanation": "999 × 47 = 47000 − 47 = 46953.",
+        "steps": [
+          "999 = 1000 − 1",
+          "47 × 1000 − 47 = 47000 − 47 = 46953"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-number-series": [
+      {
+        "id": "ext-rga-q-number-series-01",
+        "prompt": "11, 23, 47, 95, 191, ?",
+        "options": [
+          "381",
+          "382",
+          "385",
+          "387",
+          "383"
+        ],
+        "answer": "E",
+        "explanation": "Rule is ×2 + 1, so 191 × 2 + 1 = 383.",
+        "steps": [
+          "Each term is about double the previous one",
+          "23 − 2 × 11 = 1, 47 − 2 × 23 = 1 → rule ×2 + 1",
+          "191 × 2 + 1 = 383"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-number-series-02",
+        "prompt": "4, 5, 12, 39, 160, ?",
+        "options": [
+          "800",
+          "810",
+          "805",
+          "795",
+          "815"
+        ],
+        "answer": "C",
+        "explanation": "Rule ×n + n: 160 × 5 + 5 = 805.",
+        "steps": [
+          "4 × 1 + 1 = 5, 5 × 2 + 2 = 12, 12 × 3 + 3 = 39, 39 × 4 + 4 = 160",
+          "Next: 160 × 5 + 5 = 805"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-number-series-03",
+        "prompt": "1, 9, 25, 49, 81, ?",
+        "options": [
+          "100",
+          "111",
+          "119",
+          "144",
+          "121"
+        ],
+        "answer": "E",
+        "explanation": "Squares of odd numbers: next is 11² = 121.",
+        "steps": [
+          "1 = 1², 9 = 3², 25 = 5², 49 = 7², 81 = 9²",
+          "Squares of odd numbers → next 11² = 121"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-number-series-04",
+        "prompt": "7, 10, 16, 25, 37, ?",
+        "options": [
+          "49",
+          "52",
+          "50",
+          "54",
+          "55"
+        ],
+        "answer": "B",
+        "explanation": "Differences go up by 3: next is +15, giving 52.",
+        "steps": [
+          "Differences: 3, 6, 9, 12 (table of 3)",
+          "Next difference 15 → 37 + 15 = 52"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-number-series-05",
+        "prompt": "3, 10, 29, 66, 127, ?",
+        "options": [
+          "216",
+          "214",
+          "220",
+          "218",
+          "225"
+        ],
+        "answer": "D",
+        "explanation": "Each term is n³ + 2, so the next is 6³ + 2 = 218.",
+        "steps": [
+          "3 = 1³ + 2, 10 = 2³ + 2, 29 = 3³ + 2, 66 = 4³ + 2, 127 = 5³ + 2",
+          "Next: 6³ + 2 = 216 + 2 = 218"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-number-series-06",
+        "prompt": "5040, 840, 168, 42, 14, ?",
+        "options": [
+          "7",
+          "6",
+          "5",
+          "3.5",
+          "8"
+        ],
+        "answer": "A",
+        "explanation": "Divided by 6, 5, 4, 3, then 2: 14 ÷ 2 = 7.",
+        "steps": [
+          "5040 ÷ 6 = 840, 840 ÷ 5 = 168, 168 ÷ 4 = 42, 42 ÷ 3 = 14",
+          "Next: 14 ÷ 2 = 7"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-number-series-07",
+        "prompt": "Find the wrong number in the series: 4, 7, 12, 19, 28, 40, 52",
+        "options": [
+          "7",
+          "12",
+          "19",
+          "40",
+          "52"
+        ],
+        "answer": "D",
+        "explanation": "With differences 3, 5, 7, 9, 11, 13 the 6th term should be 39, not 40.",
+        "steps": [
+          "Differences should be odd numbers 3, 5, 7, 9, 11, 13",
+          "4, 7, 12, 19, 28, 39, 52 → 28 + 11 = 39",
+          "So 40 is wrong; it should be 39"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-number-series-08",
+        "prompt": "8, 4, 6, 15, 52.5, ?",
+        "options": [
+          "236.25",
+          "210",
+          "230.5",
+          "240.25",
+          "225.75"
+        ],
+        "answer": "A",
+        "explanation": "Multipliers rise by 1 each time: 52.5 × 4.5 = 236.25.",
+        "steps": [
+          "Multipliers: ×0.5, ×1.5, ×2.5, ×3.5 (going up by 1)",
+          "Next: 52.5 × 4.5 = 236.25"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-q-number-series-09",
+        "prompt": "3, 8, 6, 16, 12, 32, ?",
+        "options": [
+          "18",
+          "20",
+          "24",
+          "28",
+          "64"
+        ],
+        "answer": "C",
+        "explanation": "Two series are mixed; the odd-place series doubles: 12 × 2 = 24.",
+        "steps": [
+          "Odd places: 3, 6, 12 (×2); even places: 8, 16, 32 (×2)",
+          "The 7th term is an odd place: 12 × 2 = 24"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "rga-quadratic-equations": [
+      {
+        "id": "ext-rga-q-quadratic-equations-01",
+        "prompt": "I. x² − 13x + 42 = 0   II. y² − 11y + 30 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "B",
+        "explanation": "x = 6, 7 and y = 5, 6; they touch at 6, so x ≥ y.",
+        "steps": [
+          "x: product 42, sum 13 → x = 6, 7",
+          "y: product 30, sum 11 → y = 5, 6",
+          "Smallest x (6) = largest y (6) → x ≥ y"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-quadratic-equations-02",
+        "prompt": "I. x² + 7x + 10 = 0   II. y² + 9y + 20 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "E",
+        "explanation": "x = −2, −5 and y = −4, −5 overlap, so the relationship cannot be established.",
+        "steps": [
+          "Both (+, +) → all roots negative",
+          "x = −2, −5; y = −4, −5",
+          "x = −2 is bigger than every y, but x = −5 is smaller than y = −4",
+          "Mixed → relationship cannot be established"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-quadratic-equations-03",
+        "prompt": "I. 2x² − 11x + 15 = 0   II. y² − 4y + 4 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "A",
+        "explanation": "x = 2.5, 3 and y = 2 only, so x > y.",
+        "steps": [
+          "x: a × c = 30, pair −5, −6 → x = 5/2, 3",
+          "y: b² = 4ac (16 = 16) → one root y = 2",
+          "Both x values are bigger than 2 → x > y"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-quadratic-equations-04",
+        "prompt": "I. x² = 81   II. y² − 18y + 81 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "D",
+        "explanation": "x = ±9 and y = 9, so x ≤ y.",
+        "steps": [
+          "x² = 81 → x = 9 or −9",
+          "y² − 18y + 81 = (y − 9)² → y = 9",
+          "x = 9 equals y, x = −9 is smaller → x ≤ y"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-quadratic-equations-05",
+        "prompt": "I. 5x² + 2x − 3 = 0   II. 4y² − 7y + 3 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "C",
+        "explanation": "x = −1, 0.6 and y = 0.75, 1, so x < y.",
+        "steps": [
+          "I: a − b + c = 5 − 2 − 3 = 0 → roots −1 and 3/5",
+          "II: a + b + c = 4 − 7 + 3 = 0 → roots 1 and 3/4",
+          "Largest x (0.6) < smallest y (0.75) → x < y"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-quadratic-equations-06",
+        "prompt": "I. 6x² + 5x + 1 = 0   II. 15y² + 8y + 1 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "D",
+        "explanation": "x = −1/2, −1/3 and y = −1/3, −1/5; they touch at −1/3, so x ≤ y.",
+        "steps": [
+          "x: a × c = 6, pair 2, 3 → x = −2/6, −3/6 = −1/3, −1/2",
+          "y: a × c = 15, pair 3, 5 → y = −3/15, −5/15 = −1/5, −1/3",
+          "Largest x (−1/3) = smallest y (−1/3) → x ≤ y"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-q-quadratic-equations-07",
+        "prompt": "I. x² − 6x − 16 = 0   II. y² + 5y + 6 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "B",
+        "explanation": "x = 8, −2 and y = −2, −3, so x ≥ y.",
+        "steps": [
+          "x: product −16, sum 6 → x = 8, −2",
+          "y: both negative → y = −2, −3",
+          "Smallest x (−2) = largest y (−2) → x ≥ y"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-quadratic-equations-08",
+        "prompt": "I. x² − 16x + 63 = 0   II. y² − 19y + 88 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "E",
+        "explanation": "x = 7, 9 and y = 8, 11 overlap, so the relationship cannot be established.",
+        "steps": [
+          "x: product 63, sum 16 → x = 7, 9",
+          "y: product 88, sum 19 → y = 8, 11",
+          "x = 9 is bigger than y = 8 but smaller than y = 11",
+          "Mixed → relationship cannot be established"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-quadratic-equations-09",
+        "prompt": "I. 3x² + 11x + 10 = 0   II. 2y² + 11y + 15 = 0",
+        "options": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y",
+          "x = y or relationship cannot be established"
+        ],
+        "answer": "A",
+        "explanation": "x = −1.67, −2 and y = −2.5, −3, so x > y.",
+        "steps": [
+          "x: a × c = 30, pair 5, 6 → x = −5/3, −2",
+          "y: a × c = 30, pair 5, 6 → y = −5/2, −3",
+          "Smallest x (−2) > largest y (−2.5) → x > y"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-percentage": [
+      {
+        "id": "ext-rga-q-percentage-01",
+        "prompt": "A number is increased by 30% and then decreased by 30%. What is the net change?",
+        "options": [
+          "No change",
+          "9% increase",
+          "6% decrease",
+          "3% decrease",
+          "9% decrease"
+        ],
+        "answer": "E",
+        "explanation": "30 − 30 − 9 = −9, a 9% decrease.",
+        "steps": [
+          "Use a + b + ab/100 with a = 30, b = −30",
+          "30 − 30 + (30 × −30)/100 = −9",
+          "So a 9% decrease"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-percentage-02",
+        "prompt": "A's salary is 20% less than B's salary. By what percent is B's salary more than A's?",
+        "options": [
+          "20%",
+          "25%",
+          "22%",
+          "30%",
+          "16.67%"
+        ],
+        "answer": "B",
+        "explanation": "r/(100 − r) × 100 = 20/80 × 100 = 25%.",
+        "steps": [
+          "Take B = 100, so A = 80",
+          "B is more by 20 on A's base of 80",
+          "20/80 × 100 = 25%"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-percentage-03",
+        "prompt": "37.5% of a number is 1,875. What is 62.5% of the same number?",
+        "options": [
+          "3,000",
+          "3,250",
+          "2,875",
+          "3,125",
+          "3,375"
+        ],
+        "answer": "D",
+        "explanation": "1/8 of the number is 625, so 5/8 is 3,125.",
+        "steps": [
+          "37.5% = 3/8 and 62.5% = 5/8",
+          "3/8 of the number = 1,875 → 1/8 = 625",
+          "5/8 = 625 × 5 = 3,125"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-percentage-04",
+        "prompt": "Due to a 20% fall in the price of sugar, a man can buy 5 kg more sugar for ₹600. What is the new price per kg?",
+        "options": [
+          "₹30 per kg",
+          "₹24 per kg",
+          "₹20 per kg",
+          "₹25 per kg",
+          "₹28 per kg"
+        ],
+        "answer": "B",
+        "explanation": "The saving of ₹120 buys 5 kg, so the new price is ₹24 per kg.",
+        "steps": [
+          "The 20% saving on ₹600 is ₹120",
+          "This ₹120 buys the extra 5 kg at the new price",
+          "New price = 120 ÷ 5 = ₹24 per kg"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-percentage-05",
+        "prompt": "The population of a village is 64,000. It decreases by 25% in one year and increases by 25% in the next year. What is the population at the end of two years?",
+        "options": [
+          "64,000",
+          "62,000",
+          "58,000",
+          "60,000",
+          "61,000"
+        ],
+        "answer": "D",
+        "explanation": "A 25% fall then a 25% rise gives a 6.25% net fall: 60,000.",
+        "steps": [
+          "Net change = −25 + 25 − 625/100 = −6.25%",
+          "64,000 × 0.75 = 48,000; 48,000 × 1.25 = 60,000"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-percentage-06",
+        "prompt": "A student who scores 35% fails by 24 marks. Another student who scores 47% gets 36 marks more than the pass mark. What are the maximum marks?",
+        "options": [
+          "500",
+          "400",
+          "450",
+          "550",
+          "600"
+        ],
+        "answer": "A",
+        "explanation": "12% of the maximum = 60 marks, so the maximum is 500.",
+        "steps": [
+          "The gap between the two students = 24 + 36 = 60 marks",
+          "This equals 47% − 35% = 12% of maximum",
+          "Maximum = 60 ÷ 0.12 = 500"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-percentage-07",
+        "prompt": "In an election, 10% of the voters on the list did not vote and 10% of the votes cast were invalid. The winner got 54% of the valid votes and won by 1,620 votes. How many voters were on the list?",
+        "options": [
+          "20,000",
+          "22,500",
+          "25,000",
+          "27,000",
+          "30,000"
+        ],
+        "answer": "C",
+        "explanation": "The margin is 6.48% of the list, so the list has 1,620 ÷ 0.0648 = 25,000 voters.",
+        "steps": [
+          "Valid votes = 90% of 90% = 81% of the list",
+          "Winning margin = 54% − 46% = 8% of valid = 8% of 81% = 6.48% of the list",
+          "List = 1,620 ÷ 0.0648 = 25,000"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-q-percentage-08",
+        "prompt": "After two successive increases of 10% and 20%, the price of an item is ₹3,960. What was the original price?",
+        "options": [
+          "₹2,800",
+          "₹3,100",
+          "₹3,200",
+          "₹2,900",
+          "₹3,000"
+        ],
+        "answer": "E",
+        "explanation": "Two increases make 32%, so the original is 3,960 ÷ 1.32 = ₹3,000.",
+        "steps": [
+          "Net increase = 10 + 20 + 2 = 32%",
+          "Original = 3,960 ÷ 1.32 = ₹3,000"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-ratio-proportion": [
+      {
+        "id": "ext-rga-q-ratio-proportion-01",
+        "prompt": "₹7,200 is divided among A, B and C in the ratio 2 : 3 : 4. What is C's share?",
+        "options": [
+          "₹2,400",
+          "₹2,800",
+          "₹3,200",
+          "₹3,600",
+          "₹1,600"
+        ],
+        "answer": "C",
+        "explanation": "1 part = ₹800, so C gets 4 × 800 = ₹3,200.",
+        "steps": [
+          "Total parts = 2 + 3 + 4 = 9",
+          "1 part = 7,200 ÷ 9 = 800",
+          "C = 4 × 800 = ₹3,200"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-ratio-proportion-02",
+        "prompt": "If A : B = 5 : 7 and B : C = 3 : 4, what is A : C?",
+        "options": [
+          "5 : 4",
+          "15 : 21",
+          "21 : 28",
+          "20 : 21",
+          "15 : 28"
+        ],
+        "answer": "E",
+        "explanation": "With B = 21, A = 15 and C = 28, so A : C = 15 : 28.",
+        "steps": [
+          "Make B equal: LCM of 7 and 3 = 21",
+          "A : B = 15 : 21 and B : C = 21 : 28",
+          "A : C = 15 : 28"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-ratio-proportion-03",
+        "prompt": "Two numbers are in the ratio 7 : 11 and their difference is 48. What is the larger number?",
+        "options": [
+          "120",
+          "132",
+          "144",
+          "84",
+          "110"
+        ],
+        "answer": "B",
+        "explanation": "4 parts = 48, so 1 part = 12 and the larger number is 132.",
+        "steps": [
+          "Difference in parts = 11 − 7 = 4",
+          "4 parts = 48 → 1 part = 12",
+          "Larger = 11 × 12 = 132"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-ratio-proportion-04",
+        "prompt": "Find the third proportional to 12 and 18.",
+        "options": [
+          "24",
+          "30",
+          "36",
+          "27",
+          "21"
+        ],
+        "answer": "D",
+        "explanation": "Third proportional = 18²/12 = 27.",
+        "steps": [
+          "12 : 18 = 18 : x",
+          "x = 18²/12 = 324/12 = 27"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-ratio-proportion-05",
+        "prompt": "The incomes of A and B are in the ratio 3 : 2 and their expenses are in the ratio 5 : 3. If each saves ₹2,000, what is A's income?",
+        "options": [
+          "₹12,000",
+          "₹10,000",
+          "₹9,000",
+          "₹15,000",
+          "₹8,000"
+        ],
+        "answer": "A",
+        "explanation": "x = 2y and the saving equals y = ₹2,000, so A's income is 3 × 4,000 = ₹12,000.",
+        "steps": [
+          "Incomes 3x, 2x; expenses 5y, 3y",
+          "3x − 5y = 2x − 3y → x = 2y",
+          "Saving = 2x − 3y = 4y − 3y = y = 2,000 → x = 4,000",
+          "A's income = 3 × 4,000 = ₹12,000"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-ratio-proportion-06",
+        "prompt": "A invests ₹36,000 for 12 months, B invests ₹48,000 for 6 months and C invests ₹24,000 for 9 months. Out of a total profit of ₹26,000, what is B's share?",
+        "options": [
+          "₹6,000",
+          "₹10,000",
+          "₹12,000",
+          "₹8,000",
+          "₹9,000"
+        ],
+        "answer": "D",
+        "explanation": "The ratio is 6 : 4 : 3, so B gets 4/13 of ₹26,000 = ₹8,000.",
+        "steps": [
+          "A : B : C = 36 × 12 : 48 × 6 : 24 × 9 = 432 : 288 : 216",
+          "Divide by 72: 6 : 4 : 3 (13 parts)",
+          "B = 4/13 × 26,000 = ₹8,000"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-ratio-proportion-07",
+        "prompt": "A box has ₹5, ₹2 and ₹1 coins in the ratio 2 : 3 : 5. The total value is ₹420. How many ₹2 coins are there?",
+        "options": [
+          "60",
+          "40",
+          "80",
+          "100",
+          "50"
+        ],
+        "answer": "A",
+        "explanation": "Each set is worth ₹21, there are 20 sets, so there are 60 ₹2 coins.",
+        "steps": [
+          "Value of one set (2 + 3 + 5 coins) = 2 × 5 + 3 × 2 + 5 × 1 = ₹21",
+          "Number of sets = 420 ÷ 21 = 20",
+          "₹2 coins = 3 × 20 = 60"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-ratio-proportion-08",
+        "prompt": "₹5,400 is divided between A and B so that A's share is 4/5 of B's share. What is B's share?",
+        "options": [
+          "₹2,400",
+          "₹2,700",
+          "₹3,000",
+          "₹3,200",
+          "₹3,600"
+        ],
+        "answer": "C",
+        "explanation": "A : B = 4 : 5, so B gets 5/9 of ₹5,400 = ₹3,000.",
+        "steps": [
+          "A = 4/5 of B → A : B = 4 : 5",
+          "1 part = 5,400 ÷ 9 = 600",
+          "B = 5 × 600 = ₹3,000"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-average": [
+      {
+        "id": "ext-rga-q-average-01",
+        "prompt": "What is the average of the first 25 odd numbers?",
+        "options": [
+          "24",
+          "26",
+          "49",
+          "50",
+          "25"
+        ],
+        "answer": "E",
+        "explanation": "Equal steps → average = (1 + 49) ÷ 2 = 25.",
+        "steps": [
+          "The first 25 odd numbers are 1, 3, …, 49 (equal steps)",
+          "Average = (first + last) ÷ 2 = (1 + 49) ÷ 2 = 25"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-average-02",
+        "prompt": "The average of 6 numbers is 42. Each number is multiplied by 3 and then 5 is added to it. What is the new average?",
+        "options": [
+          "126",
+          "131",
+          "129",
+          "136",
+          "141"
+        ],
+        "answer": "B",
+        "explanation": "The average follows the same steps: 42 × 3 + 5 = 131.",
+        "steps": [
+          "Multiplying every number by 3 multiplies the average by 3 → 126",
+          "Adding 5 to every number adds 5 to the average → 131"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-average-03",
+        "prompt": "The average weight of 16 students is 48 kg. Four more students with an average weight of 53 kg join them. What is the new average weight?",
+        "options": [
+          "50 kg",
+          "50.5 kg",
+          "48.5 kg",
+          "51 kg",
+          "49 kg"
+        ],
+        "answer": "E",
+        "explanation": "The 4 newcomers add 20 kg above the old average, which raises the average of 20 students by 1 kg to 49 kg.",
+        "steps": [
+          "Each of the 4 new students is 5 kg above 48 → extra 20 kg",
+          "Shared among 20 students: 20 ÷ 20 = 1 kg",
+          "New average = 48 + 1 = 49 kg"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-average-04",
+        "prompt": "The average of 9 numbers is 60. The average of the first 5 numbers is 56 and the average of the last 5 numbers is 62. What is the 5th number?",
+        "options": [
+          "48",
+          "50",
+          "52",
+          "54",
+          "58"
+        ],
+        "answer": "B",
+        "explanation": "Overlapping groups: 280 + 310 − 540 = 50.",
+        "steps": [
+          "The 5th number is in both groups",
+          "First 5 = 280, last 5 = 310, total = 540",
+          "5th number = 280 + 310 − 540 = 50"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-average-05",
+        "prompt": "A batsman's average after 24 innings is 45. How many runs must he score in the 25th innings to raise his average to 47?",
+        "options": [
+          "92",
+          "97",
+          "99",
+          "95",
+          "90"
+        ],
+        "answer": "D",
+        "explanation": "Needed = new average + 24 × 2 = 47 + 48 = 95.",
+        "steps": [
+          "He must score the new average 47 for the 25th innings itself",
+          "Plus 2 extra runs for each of the 24 earlier innings = 48",
+          "Runs needed = 47 + 48 = 95"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-average-06",
+        "prompt": "The average of 5 consecutive multiples of 4 is 64. What is the largest of these numbers?",
+        "options": [
+          "72",
+          "68",
+          "76",
+          "80",
+          "64"
+        ],
+        "answer": "A",
+        "explanation": "The middle multiple is 64, so the numbers are 56 to 72; the largest is 72.",
+        "steps": [
+          "Equal steps → the middle number is the average, 64",
+          "Numbers: 56, 60, 64, 68, 72",
+          "Largest = 72"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-average-07",
+        "prompt": "The average age of 12 workers decreases by 2 years when two workers aged 42 and 46 are replaced by two new workers. What is the average age of the two new workers?",
+        "options": [
+          "30 years",
+          "34 years",
+          "32 years",
+          "36 years",
+          "28 years"
+        ],
+        "answer": "C",
+        "explanation": "The total fell by 24, so the new pair totals 64, an average of 32 years.",
+        "steps": [
+          "Total age fell by 12 × 2 = 24 years",
+          "New pair's total = 42 + 46 − 24 = 64",
+          "Average of the new pair = 64 ÷ 2 = 32 years"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-average-08",
+        "prompt": "A car covers 150 km at 50 km/h and then 210 km at 70 km/h. What is its average speed for the whole journey?",
+        "options": [
+          "60 km/h",
+          "58 km/h",
+          "62 km/h",
+          "61.25 km/h",
+          "65 km/h"
+        ],
+        "answer": "A",
+        "explanation": "Average speed = total distance ÷ total time = 360 ÷ 6 = 60 km/h.",
+        "steps": [
+          "Time = 150 ÷ 50 = 3 h and 210 ÷ 70 = 3 h",
+          "Total distance 360 km, total time 6 h",
+          "Average speed = 360 ÷ 6 = 60 km/h"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-profit-loss": [
+      {
+        "id": "ext-rga-q-profit-loss-01",
+        "prompt": "An article costing ₹1,250 is sold at a gain of 16%. What is its selling price?",
+        "options": [
+          "₹1,400",
+          "₹1,475",
+          "₹1,450",
+          "₹1,425",
+          "₹1,500"
+        ],
+        "answer": "C",
+        "explanation": "Gain = ₹200, so SP = ₹1,450.",
+        "steps": [
+          "16% of 1,250 = 10% (125) + 6% (75) = 200",
+          "SP = 1,250 + 200 = ₹1,450"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-profit-loss-02",
+        "prompt": "A shopkeeper marks goods 25% above cost and allows a 12% discount. What is his profit percent?",
+        "options": [
+          "13%",
+          "12%",
+          "8%",
+          "9%",
+          "10%"
+        ],
+        "answer": "E",
+        "explanation": "25 − 12 − 3 = 10% profit.",
+        "steps": [
+          "Use m − d − md/100 with m = 25, d = 12",
+          "25 − 12 − 3 = 10"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-profit-loss-03",
+        "prompt": "A man sells two watches for ₹1,980 each. On one he gains 20% and on the other he loses 20%. What is his overall gain or loss in rupees?",
+        "options": [
+          "Loss of ₹150",
+          "Loss of ₹165",
+          "Loss of ₹160",
+          "Loss of ₹180",
+          "Loss of ₹200"
+        ],
+        "answer": "B",
+        "explanation": "Same SP with 20% gain and 20% loss gives a 4% loss on total CP ₹4,125, i.e. ₹165.",
+        "steps": [
+          "CP of first = 1,980 ÷ 1.2 = 1,650; CP of second = 1,980 ÷ 0.8 = 2,475",
+          "Total CP = 4,125, total SP = 3,960",
+          "Loss = 4,125 − 3,960 = ₹165"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-profit-loss-04",
+        "prompt": "A shopkeeper wants a 20% profit after giving a 25% discount. By what percent above the cost price should he mark the goods?",
+        "options": [
+          "45%",
+          "50%",
+          "55%",
+          "60%",
+          "65%"
+        ],
+        "answer": "D",
+        "explanation": "MP = 1.2 ÷ 0.75 = 1.6 times CP, so mark 60% above cost.",
+        "steps": [
+          "SP = 1.2 × CP and SP = 0.75 × MP",
+          "MP = 1.2/0.75 × CP = 1.6 × CP",
+          "Mark-up = 60%"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-profit-loss-05",
+        "prompt": "A vendor buys bananas at 12 for ₹10 and sells them at 10 for ₹12. What is his profit percent?",
+        "options": [
+          "20%",
+          "44%",
+          "40%",
+          "36%",
+          "48%"
+        ],
+        "answer": "B",
+        "explanation": "On 60 bananas CP is ₹50 and SP is ₹72, so the profit is 44%.",
+        "steps": [
+          "Take LCM 60 bananas: CP = 5 × ₹10 = ₹50, SP = 6 × ₹12 = ₹72",
+          "Profit = 22 on 50",
+          "22/50 × 100 = 44%"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-profit-loss-06",
+        "prompt": "A dishonest dealer sells goods at 10% above cost price and uses a 900 g weight in place of 1 kg. What is his overall profit percent?",
+        "options": [
+          "20%",
+          "21%",
+          "11%",
+          "22.22%",
+          "25%"
+        ],
+        "answer": "D",
+        "explanation": "He gets 1.1 for goods worth 0.9, so the profit is 0.2/0.9 = 22.22%.",
+        "steps": [
+          "For goods costing 0.9 (900 g) he collects 1.1",
+          "Profit = 0.2 on 0.9",
+          "0.2/0.9 × 100 = 22.22%"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-q-profit-loss-07",
+        "prompt": "A sells a bicycle to B at 20% profit, and B sells it to C at 10% loss. C pays ₹5,400. What did A pay for it?",
+        "options": [
+          "₹5,000",
+          "₹4,800",
+          "₹5,200",
+          "₹4,500",
+          "₹5,500"
+        ],
+        "answer": "A",
+        "explanation": "C pays 1.08 times A's cost, so A paid 5,400 ÷ 1.08 = ₹5,000.",
+        "steps": [
+          "Two changes: +20% and −10% → 1.2 × 0.9 = 1.08",
+          "A's CP = 5,400 ÷ 1.08 = ₹5,000"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-profit-loss-08",
+        "prompt": "A man loses 20% by selling an article for ₹960. At what price should he sell it to gain 15%?",
+        "options": [
+          "₹1,350",
+          "₹1,400",
+          "₹1,380",
+          "₹1,320",
+          "₹1,440"
+        ],
+        "answer": "C",
+        "explanation": "960 × 115/80 = ₹1,380.",
+        "steps": [
+          "New SP = old SP × (100 + 15)/(100 − 20)",
+          "960 × 115/80 = 12 × 115 = ₹1,380"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-interest": [
+      {
+        "id": "ext-rga-q-interest-01",
+        "prompt": "What is the simple interest on ₹12,500 at 9% per annum for 4 years?",
+        "options": [
+          "₹4,000",
+          "₹4,250",
+          "₹5,000",
+          "₹3,750",
+          "₹4,500"
+        ],
+        "answer": "E",
+        "explanation": "SI = 125 × 36 = ₹4,500.",
+        "steps": [
+          "SI = P × R × T ÷ 100",
+          "12,500 × 36 ÷ 100 = 125 × 36 = ₹4,500"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-interest-02",
+        "prompt": "What is the compound interest on ₹25,000 at 8% per annum for 2 years, compounded annually?",
+        "options": [
+          "₹4,000",
+          "₹4,080",
+          "₹4,160",
+          "₹4,200",
+          "₹4,240"
+        ],
+        "answer": "C",
+        "explanation": "CI = 16.64% of ₹25,000 = ₹4,160.",
+        "steps": [
+          "2 years at 8% → 8 + 8 + 0.64 = 16.64%",
+          "16.64% of 25,000 = 4,000 + 160 = ₹4,160"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-interest-03",
+        "prompt": "The difference between compound interest and simple interest on a sum for 2 years at 12% per annum is ₹216. What is the sum?",
+        "options": [
+          "₹12,000",
+          "₹18,000",
+          "₹16,000",
+          "₹14,400",
+          "₹15,000"
+        ],
+        "answer": "E",
+        "explanation": "0.0144P = 216, so P = ₹15,000.",
+        "steps": [
+          "CI − SI = P × (12/100)² = 0.0144P",
+          "P = 216 ÷ 0.0144 = ₹15,000"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-interest-04",
+        "prompt": "A sum of money at simple interest becomes 7/4 of itself in 6 years. What is the rate of interest per annum?",
+        "options": [
+          "10%",
+          "12.5%",
+          "12%",
+          "15%",
+          "11.5%"
+        ],
+        "answer": "B",
+        "explanation": "Interest is 75% of P in 6 years, so the rate is 12.5%.",
+        "steps": [
+          "Interest = 7/4 − 1 = 3/4 of P = 75% of P",
+          "75% in 6 years → 75 ÷ 6 = 12.5% per year"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-interest-05",
+        "prompt": "A sum at simple interest amounts to ₹9,440 in 3 years and ₹10,400 in 5 years. What is the rate of interest per annum?",
+        "options": [
+          "5%",
+          "7%",
+          "8%",
+          "6%",
+          "4.5%"
+        ],
+        "answer": "D",
+        "explanation": "Yearly SI ₹480 on ₹8,000 is 6%.",
+        "steps": [
+          "2 years' SI = 10,400 − 9,440 = 960 → 1 year = 480",
+          "P = 9,440 − 3 × 480 = 8,000",
+          "Rate = 480/8,000 × 100 = 6%"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-interest-06",
+        "prompt": "What is the compound interest on ₹40,000 at 12% per annum for 1 year, compounded half-yearly?",
+        "options": [
+          "₹4,944",
+          "₹4,800",
+          "₹4,896",
+          "₹5,000",
+          "₹4,920"
+        ],
+        "answer": "A",
+        "explanation": "CI = 12.36% of ₹40,000 = ₹4,944.",
+        "steps": [
+          "Half-yearly → 6% for 2 periods → 6 + 6 + 0.36 = 12.36%",
+          "12.36% of 40,000 = 4,800 + 144 = ₹4,944"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-interest-07",
+        "prompt": "At compound interest, a sum becomes 4 times itself in 6 years. In how many years will it become 64 times itself?",
+        "options": [
+          "12 years",
+          "24 years",
+          "16 years",
+          "18 years",
+          "30 years"
+        ],
+        "answer": "D",
+        "explanation": "64 = 4³, so it takes 3 blocks of 6 years = 18 years.",
+        "steps": [
+          "64 = 4 × 4 × 4 = 4³",
+          "Each ×4 takes 6 years, so 3 × 6 = 18 years"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-interest-08",
+        "prompt": "What is the difference between compound interest and simple interest on ₹16,000 for 3 years at 5% per annum?",
+        "options": [
+          "₹122",
+          "₹120",
+          "₹125",
+          "₹118",
+          "₹128"
+        ],
+        "answer": "A",
+        "explanation": "16,000 × (1/20)² × 3.05 = ₹122.",
+        "steps": [
+          "Difference = P × (R/100)² × (3 + R/100)",
+          "16,000 × 0.0025 × 3.05 = 40 × 3.05 = ₹122"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "rga-time-work": [
+      {
+        "id": "ext-rga-q-time-work-01",
+        "prompt": "A, B and C can finish a work in 12, 15 and 20 days respectively. In how many days can they finish it together?",
+        "options": [
+          "4 days",
+          "6 days",
+          "5 days",
+          "7 days",
+          "6.5 days"
+        ],
+        "answer": "C",
+        "explanation": "LCM 60 units at 12 units a day → 5 days.",
+        "steps": [
+          "Total work = LCM(12, 15, 20) = 60 units",
+          "A = 5, B = 4, C = 3 units/day → 12 units/day",
+          "Time = 60 ÷ 12 = 5 days"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-time-work-02",
+        "prompt": "A and B together can finish a work in 10 days. B alone can finish it in 15 days. In how many days can A alone finish it?",
+        "options": [
+          "25 days",
+          "20 days",
+          "35 days",
+          "40 days",
+          "30 days"
+        ],
+        "answer": "E",
+        "explanation": "A does 1 unit a day out of 30, so A alone takes 30 days.",
+        "steps": [
+          "Total work = LCM(10, 15) = 30 units",
+          "A + B = 3 units/day, B = 2 units/day → A = 1 unit/day",
+          "A alone = 30 ÷ 1 = 30 days"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-time-work-03",
+        "prompt": "A is three times as efficient as B and takes 40 days less than B to finish a work. In how many days can they finish it together?",
+        "options": [
+          "12 days",
+          "15 days",
+          "18 days",
+          "20 days",
+          "16 days"
+        ],
+        "answer": "B",
+        "explanation": "A takes 20 days and B 60 days, so together they take 60 ÷ 4 = 15 days.",
+        "steps": [
+          "If A takes t days, B takes 3t days; 3t − t = 40 → t = 20",
+          "A = 20 days, B = 60 days → work 60 units; A = 3, B = 1 per day",
+          "Together = 60 ÷ 4 = 15 days"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-time-work-04",
+        "prompt": "Pipes A and B can fill a tank in 6 hours and 8 hours. Pipe C can empty it in 12 hours. If all three are opened together on an empty tank, how long will it take to fill it?",
+        "options": [
+          "4 hours",
+          "5 hours",
+          "5.6 hours",
+          "6 hours",
+          "4.8 hours"
+        ],
+        "answer": "E",
+        "explanation": "Net filling is 5 of 24 units an hour, so 4.8 hours.",
+        "steps": [
+          "Tank = LCM(6, 8, 12) = 24 units",
+          "A = +4, B = +3, C = −2 → net 5 units/hour",
+          "Time = 24 ÷ 5 = 4.8 hours"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-time-work-05",
+        "prompt": "20 men can do a work in 15 days working 8 hours a day. In how many days can 24 men do the same work working 10 hours a day?",
+        "options": [
+          "12 days",
+          "10 days",
+          "8 days",
+          "9 days",
+          "15 days"
+        ],
+        "answer": "B",
+        "explanation": "2400 = 240D, so D = 10 days.",
+        "steps": [
+          "M₁D₁H₁ = M₂D₂H₂",
+          "20 × 15 × 8 = 24 × D × 10 → 2400 = 240D",
+          "D = 10 days"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-time-work-06",
+        "prompt": "A can do a work in 20 days. He works for 5 days and then B finishes the remaining work in 18 days. In how many days can B alone do the whole work?",
+        "options": [
+          "22 days",
+          "27 days",
+          "30 days",
+          "24 days",
+          "20 days"
+        ],
+        "answer": "D",
+        "explanation": "B does 3/4 of the work in 18 days, so the whole takes 24 days.",
+        "steps": [
+          "A's 5 days = 5/20 = 1/4 of the work",
+          "B does the remaining 3/4 in 18 days",
+          "B alone = 18 ÷ 3/4 = 24 days"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-time-work-07",
+        "prompt": "A and B can do a work in 24 and 36 days respectively. They start together, but A leaves 6 days before the work is finished. In how many days is the work finished?",
+        "options": [
+          "18 days",
+          "16 days",
+          "15 days",
+          "20 days",
+          "21 days"
+        ],
+        "answer": "A",
+        "explanation": "3(T − 6) + 2T = 72 gives T = 18 days.",
+        "steps": [
+          "Work = LCM(24, 36) = 72 units; A = 3, B = 2 units/day",
+          "If the work takes T days, B works T days and A works T − 6 days",
+          "3(T − 6) + 2T = 72 → 5T = 90 → T = 18 days"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-q-time-work-08",
+        "prompt": "6 men or 10 women can finish a work in 15 days. In how many days will 3 men and 5 women finish it?",
+        "options": [
+          "12 days",
+          "18 days",
+          "15 days",
+          "20 days",
+          "7.5 days"
+        ],
+        "answer": "C",
+        "explanation": "3 men equal 5 women, so the group equals 10 women, who take 15 days.",
+        "steps": [
+          "6 men = 10 women, so 3 men = 5 women",
+          "3 men + 5 women = 5 + 5 = 10 women",
+          "10 women take 15 days"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "rga-time-speed-distance": [
+      {
+        "id": "ext-rga-q-time-speed-distance-01",
+        "prompt": "A train 300 m long running at 72 km/h crosses a platform 200 m long. How long does it take?",
+        "options": [
+          "25 seconds",
+          "15 seconds",
+          "20 seconds",
+          "30 seconds",
+          "10 seconds"
+        ],
+        "answer": "A",
+        "explanation": "500 m at 20 m/s takes 25 seconds.",
+        "steps": [
+          "72 km/h = 20 m/s",
+          "Distance = 300 + 200 = 500 m",
+          "Time = 500 ÷ 20 = 25 seconds"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-time-speed-distance-02",
+        "prompt": "A car travels at 45 km/h for 2 hours and then at 60 km/h for 3 hours. What is its average speed for the whole journey?",
+        "options": [
+          "52.5 km/h",
+          "52 km/h",
+          "54 km/h",
+          "55 km/h",
+          "51 km/h"
+        ],
+        "answer": "C",
+        "explanation": "Times are not equal, so use total distance ÷ total time = 270 ÷ 5 = 54 km/h.",
+        "steps": [
+          "Distance = 45 × 2 + 60 × 3 = 90 + 180 = 270 km",
+          "Time = 5 hours",
+          "Average = 270 ÷ 5 = 54 km/h"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-time-speed-distance-03",
+        "prompt": "Two trains 150 m and 100 m long run in the same direction at 70 km/h and 52 km/h. How long does the faster train take to pass the slower one completely?",
+        "options": [
+          "40 seconds",
+          "45 seconds",
+          "55 seconds",
+          "60 seconds",
+          "50 seconds"
+        ],
+        "answer": "E",
+        "explanation": "250 m at a relative 5 m/s takes 50 seconds.",
+        "steps": [
+          "Same direction → relative speed = 70 − 52 = 18 km/h = 5 m/s",
+          "Distance = 150 + 100 = 250 m",
+          "Time = 250 ÷ 5 = 50 seconds"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-time-speed-distance-04",
+        "prompt": "A boat goes 24 km downstream in 2 hours and comes back upstream in 3 hours. What is the speed of the stream?",
+        "options": [
+          "4 km/h",
+          "2 km/h",
+          "3 km/h",
+          "2.5 km/h",
+          "1 km/h"
+        ],
+        "answer": "B",
+        "explanation": "Stream speed = (12 − 8) ÷ 2 = 2 km/h.",
+        "steps": [
+          "Downstream = 24 ÷ 2 = 12 km/h; upstream = 24 ÷ 3 = 8 km/h",
+          "Stream = (12 − 8) ÷ 2 = 2 km/h"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-time-speed-distance-05",
+        "prompt": "Walking at 7/8 of his usual speed, a man reaches his office 10 minutes late. What is his usual time to reach the office?",
+        "options": [
+          "60 minutes",
+          "80 minutes",
+          "75 minutes",
+          "70 minutes",
+          "56 minutes"
+        ],
+        "answer": "D",
+        "explanation": "The extra 1/7 of the usual time is 10 minutes, so the usual time is 70 minutes.",
+        "steps": [
+          "Speed × 7/8 → time × 8/7",
+          "Extra time = 1/7 of usual time = 10 minutes",
+          "Usual time = 70 minutes"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-time-speed-distance-06",
+        "prompt": "A thief is 200 m ahead of a policeman. The thief runs at 10 km/h and the policeman chases at 12 km/h. How long will the policeman take to catch the thief?",
+        "options": [
+          "5 minutes",
+          "6 minutes",
+          "8 minutes",
+          "10 minutes",
+          "12 minutes"
+        ],
+        "answer": "B",
+        "explanation": "The gap of 0.2 km closes at 2 km/h, which takes 0.1 h = 6 minutes.",
+        "steps": [
+          "Same direction → relative speed = 12 − 10 = 2 km/h",
+          "Gap = 200 m = 0.2 km",
+          "Time = 0.2 ÷ 2 = 0.1 h = 6 minutes"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-time-speed-distance-07",
+        "prompt": "Two people start at the same time from places A and B, 72 km apart, and walk towards each other at 4 km/h and 5 km/h. How far from A do they meet?",
+        "options": [
+          "36 km",
+          "40 km",
+          "30 km",
+          "32 km",
+          "28 km"
+        ],
+        "answer": "D",
+        "explanation": "They meet after 8 hours, so the one from A has walked 32 km.",
+        "steps": [
+          "They close the gap at 4 + 5 = 9 km/h → meet after 72 ÷ 9 = 8 h",
+          "The walker from A covers 4 × 8 = 32 km"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-time-speed-distance-08",
+        "prompt": "A train passes a pole in 15 seconds and a 100 m long bridge in 25 seconds. What is the speed of the train?",
+        "options": [
+          "36 km/h",
+          "30 km/h",
+          "40 km/h",
+          "45 km/h",
+          "54 km/h"
+        ],
+        "answer": "A",
+        "explanation": "The bridge takes 10 extra seconds, so the speed is 10 m/s = 36 km/h.",
+        "steps": [
+          "The extra 10 seconds are spent covering the 100 m bridge",
+          "Speed = 100 ÷ 10 = 10 m/s",
+          "10 × 18/5 = 36 km/h"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "rga-ages": [
+      {
+        "id": "ext-rga-q-ages-01",
+        "prompt": "The present ages of two sisters are in the ratio 3 : 4. After 6 years, the ratio will be 4 : 5. What is the elder sister's present age?",
+        "options": [
+          "18 years",
+          "30 years",
+          "24 years",
+          "28 years",
+          "32 years"
+        ],
+        "answer": "C",
+        "explanation": "1 part = 6 years, so the elder sister is 24.",
+        "steps": [
+          "Gap is 1 part in both ratios",
+          "Each sister gains 1 part in 6 years → 1 part = 6",
+          "Elder = 4 × 6 = 24 years"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-ages-02",
+        "prompt": "A is 6 years older than B. Five years ago, A's age was 1.5 times B's age. What is B's present age?",
+        "options": [
+          "15 years",
+          "18 years",
+          "20 years",
+          "12 years",
+          "17 years"
+        ],
+        "answer": "E",
+        "explanation": "The fixed gap of 6 = 0.5 × B's age five years ago, so B was 12 and is now 17.",
+        "steps": [
+          "Five years ago the gap was still 6 years",
+          "If B was b then, A was 1.5b, so 0.5b = 6 → b = 12",
+          "B now = 12 + 5 = 17 years"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-ages-03",
+        "prompt": "A father's age is 4 times his son's age. After 20 years, the father will be twice as old as his son. What is the father's present age?",
+        "options": [
+          "36 years",
+          "44 years",
+          "40 years",
+          "48 years",
+          "50 years"
+        ],
+        "answer": "C",
+        "explanation": "S = 10, so the father is 40.",
+        "steps": [
+          "Son = S, father = 4S",
+          "4S + 20 = 2(S + 20) → 2S = 20 → S = 10",
+          "Father = 40 years"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-ages-04",
+        "prompt": "The average age of 3 children is 12 years. When their mother's age is included, the average becomes 18 years. What is the mother's age?",
+        "options": [
+          "32 years",
+          "38 years",
+          "40 years",
+          "42 years",
+          "36 years"
+        ],
+        "answer": "E",
+        "explanation": "Mother = 18 + 3 × 6 = 36 years.",
+        "steps": [
+          "Mother = new average + 3 × rise = 18 + 3 × 6",
+          "= 18 + 18 = 36 years"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-ages-05",
+        "prompt": "The sum of the present ages of A and B is 60 years. Six years ago, A was twice as old as B. What is A's present age?",
+        "options": [
+          "36 years",
+          "38 years",
+          "40 years",
+          "34 years",
+          "42 years"
+        ],
+        "answer": "B",
+        "explanation": "Six years ago the sum was 48 split 2 : 1, so A was 32 and is now 38.",
+        "steps": [
+          "Six years ago the sum was 60 − 12 = 48",
+          "A : B was 2 : 1 then → B = 16, A = 32",
+          "A now = 32 + 6 = 38 years"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-ages-06",
+        "prompt": "The present ages of A, B and C are in the ratio 2 : 3 : 5. After 4 years, the sum of their ages will be 72 years. What is C's present age?",
+        "options": [
+          "25 years",
+          "35 years",
+          "36 years",
+          "30 years",
+          "20 years"
+        ],
+        "answer": "D",
+        "explanation": "The present sum is 60, so 1 part = 6 and C = 30.",
+        "steps": [
+          "Present sum = 72 − 3 × 4 = 60",
+          "10 parts = 60 → 1 part = 6",
+          "C = 5 × 6 = 30 years"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-ages-07",
+        "prompt": "Rani's age 10 years ago was one-third of what her age will be 10 years from now. What is Rani's present age?",
+        "options": [
+          "20 years",
+          "15 years",
+          "25 years",
+          "30 years",
+          "18 years"
+        ],
+        "answer": "A",
+        "explanation": "3(x − 10) = x + 10 gives x = 20.",
+        "steps": [
+          "x − 10 = (x + 10)/3",
+          "3x − 30 = x + 10 → 2x = 40",
+          "x = 20 years"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-ages-08",
+        "prompt": "The present ages of P and Q are in the ratio 5 : 3 and the difference between their ages is 14 years. What will be the ratio of their ages after 6 years?",
+        "options": [
+          "5 : 3",
+          "7 : 4",
+          "40 : 26",
+          "41 : 27",
+          "43 : 29"
+        ],
+        "answer": "D",
+        "explanation": "P = 35 and Q = 21 now, so after 6 years the ratio is 41 : 27.",
+        "steps": [
+          "2 parts = 14 → 1 part = 7 → P = 35, Q = 21",
+          "After 6 years: 41 and 27",
+          "Ratio = 41 : 27"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "rga-mixture-alligation": [
+      {
+        "id": "ext-rga-q-mixture-alligation-01",
+        "prompt": "In what ratio must rice costing ₹42 per kg be mixed with rice costing ₹54 per kg so that the mixture costs ₹50 per kg?",
+        "options": [
+          "1 : 2",
+          "2 : 1",
+          "2 : 3",
+          "3 : 2",
+          "1 : 3"
+        ],
+        "answer": "A",
+        "explanation": "Alligation gives 4 : 8 = 1 : 2.",
+        "steps": [
+          "Cheaper : dearer = (54 − 50) : (50 − 42)",
+          "= 4 : 8 = 1 : 2"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-mixture-alligation-02",
+        "prompt": "A 60-litre mixture contains milk and water in the ratio 7 : 5. How much water must be added to make the ratio 1 : 1?",
+        "options": [
+          "5 litres",
+          "12 litres",
+          "10 litres",
+          "15 litres",
+          "8 litres"
+        ],
+        "answer": "C",
+        "explanation": "Milk stays 35 L, so water must go from 25 L to 35 L: add 10 L.",
+        "steps": [
+          "Milk = 60 × 7/12 = 35 L; water = 25 L",
+          "Milk stays 35 L, so water must become 35 L",
+          "Add 35 − 25 = 10 litres"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-mixture-alligation-03",
+        "prompt": "Tea costing ₹160 per kg and tea costing ₹220 per kg are mixed in the ratio 2 : 1. The mixture is sold at ₹216 per kg. What is the profit percent?",
+        "options": [
+          "15%",
+          "18%",
+          "25%",
+          "22%",
+          "20%"
+        ],
+        "answer": "E",
+        "explanation": "The mixture costs ₹180 per kg, so selling at ₹216 gives 20% profit.",
+        "steps": [
+          "Cost of mixture = (2 × 160 + 1 × 220) ÷ 3 = 540 ÷ 3 = ₹180 per kg",
+          "Profit = 216 − 180 = 36 on 180",
+          "36/180 × 100 = 20%"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-mixture-alligation-04",
+        "prompt": "A vessel contains 120 litres of pure milk. 12 litres are taken out and replaced with water. This is done 3 times in all. How much milk is left?",
+        "options": [
+          "86.4 litres",
+          "87.48 litres",
+          "88.2 litres",
+          "90 litres",
+          "84 litres"
+        ],
+        "answer": "B",
+        "explanation": "120 × 0.9³ = 87.48 litres.",
+        "steps": [
+          "Each time 12/120 = 1/10 is removed → 0.9 stays",
+          "Milk left = 120 × 0.9 × 0.9 × 0.9 = 120 × 0.729",
+          "= 87.48 litres"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-mixture-alligation-05",
+        "prompt": "Alloy A has gold and copper in the ratio 3 : 2 and alloy B has them in the ratio 4 : 1. Equal weights of A and B are melted together. What is the ratio of gold to copper in the new alloy?",
+        "options": [
+          "7 : 5",
+          "3 : 1",
+          "12 : 5",
+          "4 : 3",
+          "7 : 3"
+        ],
+        "answer": "E",
+        "explanation": "The gold fractions 0.6 and 0.8 average to 0.7, so the ratio is 7 : 3.",
+        "steps": [
+          "Gold fraction: A = 3/5 = 0.6, B = 4/5 = 0.8",
+          "Equal weights → average = 0.7",
+          "Gold : copper = 0.7 : 0.3 = 7 : 3"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-mixture-alligation-06",
+        "prompt": "A milkman sells a mixture of milk and water at the cost price of milk and gains 33⅓%. What percent of the mixture is water?",
+        "options": [
+          "33.33%",
+          "25%",
+          "20%",
+          "30%",
+          "22.5%"
+        ],
+        "answer": "B",
+        "explanation": "Water : milk = 1 : 3, so water is 1/4 = 25% of the mixture.",
+        "steps": [
+          "Gain % = water ÷ milk × 100 → water : milk = 1/3 = 1 : 3",
+          "Water = 1 part out of 4",
+          "1/4 = 25%"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-q-mixture-alligation-07",
+        "prompt": "40 litres of a solution with 30% alcohol is mixed with 60 litres of a solution with 45% alcohol. What is the alcohol percentage of the mixture?",
+        "options": [
+          "37.5%",
+          "40%",
+          "36%",
+          "39%",
+          "42%"
+        ],
+        "answer": "D",
+        "explanation": "39 litres of alcohol in 100 litres is 39%.",
+        "steps": [
+          "Alcohol = 30% of 40 + 45% of 60 = 12 + 27 = 39 litres",
+          "Total = 100 litres",
+          "Alcohol % = 39%"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-q-mixture-alligation-08",
+        "prompt": "How much water must be added to 36 litres of a 75% acid solution to make it a 60% acid solution?",
+        "options": [
+          "9 litres",
+          "6 litres",
+          "8 litres",
+          "10 litres",
+          "12 litres"
+        ],
+        "answer": "A",
+        "explanation": "The 27 L of acid must be 60% of the new total of 45 L, so add 9 L.",
+        "steps": [
+          "Acid = 75% of 36 = 27 litres (this does not change)",
+          "For 60%: total = 27 ÷ 0.6 = 45 litres",
+          "Water to add = 45 − 36 = 9 litres"
+        ],
+        "difficulty": "medium"
+      }
+    ]
+  }
+}

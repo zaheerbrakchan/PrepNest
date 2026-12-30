@@ -1,0 +1,1690 @@
+{
+  "questions": {
+    "rga-puzzles": [
+      {
+        "id": "ext-rga-r-pz-01",
+        "prompt": "Who lives on floor 5?",
+        "passage": "Seven persons — J, K, L, M, N, O and P — live on seven different floors of a building. The lowest floor is numbered 1 and the top floor is numbered 7. Each of them likes a different fruit: Apple, Banana, Cherry, Grape, Mango, Orange and Papaya.\n• J lives on an even-numbered floor. Only one person lives between J and N, and N lives below J.\n• The person who likes Mango lives immediately above J. L likes Mango.\n• K lives immediately below N. K likes Papaya.\n• Only one person lives between K and M. M likes Banana.\n• N likes Grape. O likes Cherry and lives on a floor above N.\n• The person who likes Apple lives on an even-numbered floor above P.",
+        "options": [
+          "O",
+          "N",
+          "J",
+          "P",
+          "K"
+        ],
+        "answer": "A",
+        "explanation": "Final floors (7 → 1): L-Mango, J-Apple, O-Cherry, N-Grape, K-Papaya, P-Orange, M-Banana. O lives on floor 5.",
+        "steps": [
+          "J is on an even floor with N two floors below it → J = 4 or 6 (J = 2 would put N on floor 0).",
+          "Case J = 4: N = 2, K = 1, L (Mango) = 5, M = 3 (two floors from K). O and P must take floors 6 and 7. Apple must be on an even floor above P, but there is no even floor above 6 or 7 → this case fails.",
+          "Case J = 6: L (Mango) = 7, N = 4, K = 3. M is two floors from K → M = 1 or 5. O must be above N on a free floor → O = 5, so M = 1.",
+          "P takes the last floor, 2. Apple is on an even floor above P → only J (floor 6) fits, so J likes Apple. P gets the last fruit, Orange."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Floor",
+            "Person",
+            "Fruit"
+          ],
+          "rows": [
+            [
+              "7",
+              "L",
+              "Mango"
+            ],
+            [
+              "6",
+              "J",
+              "Apple"
+            ],
+            [
+              "5",
+              "O",
+              "Cherry"
+            ],
+            [
+              "4",
+              "N",
+              "Grape"
+            ],
+            [
+              "3",
+              "K",
+              "Papaya"
+            ],
+            [
+              "2",
+              "P",
+              "Orange"
+            ],
+            [
+              "1",
+              "M",
+              "Banana"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-r-pz-02",
+        "prompt": "Which fruit does P like?",
+        "passage": "Seven persons — J, K, L, M, N, O and P — live on seven different floors of a building. The lowest floor is numbered 1 and the top floor is numbered 7. Each of them likes a different fruit: Apple, Banana, Cherry, Grape, Mango, Orange and Papaya.\n• J lives on an even-numbered floor. Only one person lives between J and N, and N lives below J.\n• The person who likes Mango lives immediately above J. L likes Mango.\n• K lives immediately below N. K likes Papaya.\n• Only one person lives between K and M. M likes Banana.\n• N likes Grape. O likes Cherry and lives on a floor above N.\n• The person who likes Apple lives on an even-numbered floor above P.",
+        "options": [
+          "Apple",
+          "Orange",
+          "Banana",
+          "Cherry",
+          "Papaya"
+        ],
+        "answer": "B",
+        "explanation": "Final floors (7 → 1): L-Mango, J-Apple, O-Cherry, N-Grape, K-Papaya, P-Orange, M-Banana. P (floor 2) likes Orange.",
+        "steps": [
+          "J is on an even floor with N two floors below it → J = 4 or 6 (J = 2 would put N on floor 0).",
+          "Case J = 4: N = 2, K = 1, L (Mango) = 5, M = 3 (two floors from K). O and P must take floors 6 and 7. Apple must be on an even floor above P, but there is no even floor above 6 or 7 → this case fails.",
+          "Case J = 6: L (Mango) = 7, N = 4, K = 3. M is two floors from K → M = 1 or 5. O must be above N on a free floor → O = 5, so M = 1.",
+          "P takes the last floor, 2. Apple is on an even floor above P → only J (floor 6) fits, so J likes Apple. P gets the last fruit, Orange."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-pz-03",
+        "prompt": "How many persons live between M and J?",
+        "passage": "Seven persons — J, K, L, M, N, O and P — live on seven different floors of a building. The lowest floor is numbered 1 and the top floor is numbered 7. Each of them likes a different fruit: Apple, Banana, Cherry, Grape, Mango, Orange and Papaya.\n• J lives on an even-numbered floor. Only one person lives between J and N, and N lives below J.\n• The person who likes Mango lives immediately above J. L likes Mango.\n• K lives immediately below N. K likes Papaya.\n• Only one person lives between K and M. M likes Banana.\n• N likes Grape. O likes Cherry and lives on a floor above N.\n• The person who likes Apple lives on an even-numbered floor above P.",
+        "options": [
+          "Three",
+          "Two",
+          "Four",
+          "Five",
+          "One"
+        ],
+        "answer": "C",
+        "explanation": "Final floors (7 → 1): L-Mango, J-Apple, O-Cherry, N-Grape, K-Papaya, P-Orange, M-Banana. M is on floor 1 and J on floor 6, so floors 2–5 (four persons) are between them.",
+        "steps": [
+          "J is on an even floor with N two floors below it → J = 4 or 6 (J = 2 would put N on floor 0).",
+          "Case J = 4: N = 2, K = 1, L (Mango) = 5, M = 3 (two floors from K). O and P must take floors 6 and 7. Apple must be on an even floor above P, but there is no even floor above 6 or 7 → this case fails.",
+          "Case J = 6: L (Mango) = 7, N = 4, K = 3. M is two floors from K → M = 1 or 5. O must be above N on a free floor → O = 5, so M = 1.",
+          "P takes the last floor, 2. Apple is on an even floor above P → only J (floor 6) fits, so J likes Apple. P gets the last fruit, Orange."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-pz-04",
+        "prompt": "Who likes Apple?",
+        "passage": "Seven persons — J, K, L, M, N, O and P — live on seven different floors of a building. The lowest floor is numbered 1 and the top floor is numbered 7. Each of them likes a different fruit: Apple, Banana, Cherry, Grape, Mango, Orange and Papaya.\n• J lives on an even-numbered floor. Only one person lives between J and N, and N lives below J.\n• The person who likes Mango lives immediately above J. L likes Mango.\n• K lives immediately below N. K likes Papaya.\n• Only one person lives between K and M. M likes Banana.\n• N likes Grape. O likes Cherry and lives on a floor above N.\n• The person who likes Apple lives on an even-numbered floor above P.",
+        "options": [
+          "P",
+          "O",
+          "N",
+          "J",
+          "L"
+        ],
+        "answer": "D",
+        "explanation": "Final floors (7 → 1): L-Mango, J-Apple, O-Cherry, N-Grape, K-Papaya, P-Orange, M-Banana. J on floor 6 likes Apple.",
+        "steps": [
+          "J is on an even floor with N two floors below it → J = 4 or 6 (J = 2 would put N on floor 0).",
+          "Case J = 4: N = 2, K = 1, L (Mango) = 5, M = 3 (two floors from K). O and P must take floors 6 and 7. Apple must be on an even floor above P, but there is no even floor above 6 or 7 → this case fails.",
+          "Case J = 6: L (Mango) = 7, N = 4, K = 3. M is two floors from K → M = 1 or 5. O must be above N on a free floor → O = 5, so M = 1.",
+          "P takes the last floor, 2. Apple is on an even floor above P → only J (floor 6) fits, so J likes Apple. P gets the last fruit, Orange."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-pz-05",
+        "prompt": "Which of the following combinations is correct?",
+        "passage": "Seven persons — J, K, L, M, N, O and P — live on seven different floors of a building. The lowest floor is numbered 1 and the top floor is numbered 7. Each of them likes a different fruit: Apple, Banana, Cherry, Grape, Mango, Orange and Papaya.\n• J lives on an even-numbered floor. Only one person lives between J and N, and N lives below J.\n• The person who likes Mango lives immediately above J. L likes Mango.\n• K lives immediately below N. K likes Papaya.\n• Only one person lives between K and M. M likes Banana.\n• N likes Grape. O likes Cherry and lives on a floor above N.\n• The person who likes Apple lives on an even-numbered floor above P.",
+        "options": [
+          "N – floor 5 – Grape",
+          "O – floor 4 – Cherry",
+          "M – floor 2 – Banana",
+          "L – floor 6 – Mango",
+          "K – floor 3 – Papaya"
+        ],
+        "answer": "E",
+        "explanation": "Final floors (7 → 1): L-Mango, J-Apple, O-Cherry, N-Grape, K-Papaya, P-Orange, M-Banana. Only K – floor 3 – Papaya matches.",
+        "steps": [
+          "J is on an even floor with N two floors below it → J = 4 or 6 (J = 2 would put N on floor 0).",
+          "Case J = 4: N = 2, K = 1, L (Mango) = 5, M = 3 (two floors from K). O and P must take floors 6 and 7. Apple must be on an even floor above P, but there is no even floor above 6 or 7 → this case fails.",
+          "Case J = 6: L (Mango) = 7, N = 4, K = 3. M is two floors from K → M = 1 or 5. O must be above N on a free floor → O = 5, so M = 1.",
+          "P takes the last floor, 2. Apple is on an even floor above P → only J (floor 6) fits, so J likes Apple. P gets the last fruit, Orange."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-pz-06",
+        "prompt": "Who visits Goa?",
+        "passage": "Six persons — Q, R, S, T, U and V — visit six different cities — Agra, Delhi, Goa, Kochi, Pune and Surat — one person on each day from Monday to Saturday of the same week.\n• Q visits on a day after Wednesday, but not on Saturday.\n• Exactly two persons visit between Q and the person who visits Delhi.\n• T visits Delhi. R visits immediately after T and visits Pune.\n• The person who visits Goa visits immediately after U. U does not visit on Monday.\n• S visits on a day after Q, and V visits immediately after S.\n• S does not visit Surat. V visits neither Agra nor Kochi.\n• The person who visits Kochi visits on a later day than the person who visits Agra.",
+        "options": [
+          "Q",
+          "U",
+          "S",
+          "R",
+          "V"
+        ],
+        "answer": "A",
+        "explanation": "Final: Mon T-Delhi, Tue R-Pune, Wed U-Agra, Thu Q-Goa, Fri S-Kochi, Sat V-Surat. Q visits Goa.",
+        "steps": [
+          "Q is on Thursday or Friday. S comes after Q and V comes immediately after S, so two days are needed after Q → Q = Thursday, S = Friday, V = Saturday.",
+          "Two persons between Q (Thursday) and Delhi → Delhi on Monday. T visits Delhi → T = Monday, R = Tuesday (Pune).",
+          "U takes the last free day, Wednesday. Goa is immediately after U → Q (Thursday) visits Goa.",
+          "Agra, Kochi and Surat are left for U, S and V. S is not Surat and V is neither Agra nor Kochi → V = Surat. Kochi is after Agra → U (Wednesday) = Agra, S (Friday) = Kochi."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Day",
+            "Person",
+            "City"
+          ],
+          "rows": [
+            [
+              "Monday",
+              "T",
+              "Delhi"
+            ],
+            [
+              "Tuesday",
+              "R",
+              "Pune"
+            ],
+            [
+              "Wednesday",
+              "U",
+              "Agra"
+            ],
+            [
+              "Thursday",
+              "Q",
+              "Goa"
+            ],
+            [
+              "Friday",
+              "S",
+              "Kochi"
+            ],
+            [
+              "Saturday",
+              "V",
+              "Surat"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-r-pz-07",
+        "prompt": "On which day does U visit?",
+        "passage": "Six persons — Q, R, S, T, U and V — visit six different cities — Agra, Delhi, Goa, Kochi, Pune and Surat — one person on each day from Monday to Saturday of the same week.\n• Q visits on a day after Wednesday, but not on Saturday.\n• Exactly two persons visit between Q and the person who visits Delhi.\n• T visits Delhi. R visits immediately after T and visits Pune.\n• The person who visits Goa visits immediately after U. U does not visit on Monday.\n• S visits on a day after Q, and V visits immediately after S.\n• S does not visit Surat. V visits neither Agra nor Kochi.\n• The person who visits Kochi visits on a later day than the person who visits Agra.",
+        "options": [
+          "Monday",
+          "Wednesday",
+          "Tuesday",
+          "Thursday",
+          "Friday"
+        ],
+        "answer": "B",
+        "explanation": "Final: Mon T-Delhi, Tue R-Pune, Wed U-Agra, Thu Q-Goa, Fri S-Kochi, Sat V-Surat. U visits on Wednesday.",
+        "steps": [
+          "Q is on Thursday or Friday. S comes after Q and V comes immediately after S, so two days are needed after Q → Q = Thursday, S = Friday, V = Saturday.",
+          "Two persons between Q (Thursday) and Delhi → Delhi on Monday. T visits Delhi → T = Monday, R = Tuesday (Pune).",
+          "U takes the last free day, Wednesday. Goa is immediately after U → Q (Thursday) visits Goa.",
+          "Agra, Kochi and Surat are left for U, S and V. S is not Surat and V is neither Agra nor Kochi → V = Surat. Kochi is after Agra → U (Wednesday) = Agra, S (Friday) = Kochi."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-pz-08",
+        "prompt": "Who visits Kochi?",
+        "passage": "Six persons — Q, R, S, T, U and V — visit six different cities — Agra, Delhi, Goa, Kochi, Pune and Surat — one person on each day from Monday to Saturday of the same week.\n• Q visits on a day after Wednesday, but not on Saturday.\n• Exactly two persons visit between Q and the person who visits Delhi.\n• T visits Delhi. R visits immediately after T and visits Pune.\n• The person who visits Goa visits immediately after U. U does not visit on Monday.\n• S visits on a day after Q, and V visits immediately after S.\n• S does not visit Surat. V visits neither Agra nor Kochi.\n• The person who visits Kochi visits on a later day than the person who visits Agra.",
+        "options": [
+          "V",
+          "U",
+          "S",
+          "Q",
+          "T"
+        ],
+        "answer": "C",
+        "explanation": "Final: Mon T-Delhi, Tue R-Pune, Wed U-Agra, Thu Q-Goa, Fri S-Kochi, Sat V-Surat. S visits Kochi on Friday.",
+        "steps": [
+          "Q is on Thursday or Friday. S comes after Q and V comes immediately after S, so two days are needed after Q → Q = Thursday, S = Friday, V = Saturday.",
+          "Two persons between Q (Thursday) and Delhi → Delhi on Monday. T visits Delhi → T = Monday, R = Tuesday (Pune).",
+          "U takes the last free day, Wednesday. Goa is immediately after U → Q (Thursday) visits Goa.",
+          "Agra, Kochi and Surat are left for U, S and V. S is not Surat and V is neither Agra nor Kochi → V = Surat. Kochi is after Agra → U (Wednesday) = Agra, S (Friday) = Kochi."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-pz-09",
+        "prompt": "How many persons visit between R and S?",
+        "passage": "Six persons — Q, R, S, T, U and V — visit six different cities — Agra, Delhi, Goa, Kochi, Pune and Surat — one person on each day from Monday to Saturday of the same week.\n• Q visits on a day after Wednesday, but not on Saturday.\n• Exactly two persons visit between Q and the person who visits Delhi.\n• T visits Delhi. R visits immediately after T and visits Pune.\n• The person who visits Goa visits immediately after U. U does not visit on Monday.\n• S visits on a day after Q, and V visits immediately after S.\n• S does not visit Surat. V visits neither Agra nor Kochi.\n• The person who visits Kochi visits on a later day than the person who visits Agra.",
+        "options": [
+          "One",
+          "Three",
+          "Four",
+          "Two",
+          "None"
+        ],
+        "answer": "D",
+        "explanation": "Final: Mon T-Delhi, Tue R-Pune, Wed U-Agra, Thu Q-Goa, Fri S-Kochi, Sat V-Surat. R is on Tuesday and S on Friday; U (Wednesday) and Q (Thursday) are between them.",
+        "steps": [
+          "Q is on Thursday or Friday. S comes after Q and V comes immediately after S, so two days are needed after Q → Q = Thursday, S = Friday, V = Saturday.",
+          "Two persons between Q (Thursday) and Delhi → Delhi on Monday. T visits Delhi → T = Monday, R = Tuesday (Pune).",
+          "U takes the last free day, Wednesday. Goa is immediately after U → Q (Thursday) visits Goa.",
+          "Agra, Kochi and Surat are left for U, S and V. S is not Surat and V is neither Agra nor Kochi → V = Surat. Kochi is after Agra → U (Wednesday) = Agra, S (Friday) = Kochi."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-pz-10",
+        "prompt": "Which city does V visit?",
+        "passage": "Six persons — Q, R, S, T, U and V — visit six different cities — Agra, Delhi, Goa, Kochi, Pune and Surat — one person on each day from Monday to Saturday of the same week.\n• Q visits on a day after Wednesday, but not on Saturday.\n• Exactly two persons visit between Q and the person who visits Delhi.\n• T visits Delhi. R visits immediately after T and visits Pune.\n• The person who visits Goa visits immediately after U. U does not visit on Monday.\n• S visits on a day after Q, and V visits immediately after S.\n• S does not visit Surat. V visits neither Agra nor Kochi.\n• The person who visits Kochi visits on a later day than the person who visits Agra.",
+        "options": [
+          "Agra",
+          "Kochi",
+          "Pune",
+          "Goa",
+          "Surat"
+        ],
+        "answer": "E",
+        "explanation": "Final: Mon T-Delhi, Tue R-Pune, Wed U-Agra, Thu Q-Goa, Fri S-Kochi, Sat V-Surat. V visits Surat on Saturday.",
+        "steps": [
+          "Q is on Thursday or Friday. S comes after Q and V comes immediately after S, so two days are needed after Q → Q = Thursday, S = Friday, V = Saturday.",
+          "Two persons between Q (Thursday) and Delhi → Delhi on Monday. T visits Delhi → T = Monday, R = Tuesday (Pune).",
+          "U takes the last free day, Wednesday. Goa is immediately after U → Q (Thursday) visits Goa.",
+          "Agra, Kochi and Surat are left for U, S and V. S is not Surat and V is neither Agra nor Kochi → V = Surat. Kochi is after Agra → U (Wednesday) = Agra, S (Friday) = Kochi."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-pz-11",
+        "prompt": "Which box is White?",
+        "passage": "Six boxes — A, B, C, D, E and F — are kept one above another. Position 1 is at the bottom and position 6 is at the top. Each box has a different colour: Black, Blue, Green, Pink, Red and White.\n• Only two boxes are kept above box A.\n• The Red box is kept immediately above A. F is the Red box.\n• Exactly three boxes are kept between the Red box and the Green box.\n• B is kept immediately above D.\n• E is kept above B but below A. E is the Black box.\n• The Pink box is kept somewhere below the Blue box.\n• The White box is kept at the top.",
+        "options": [
+          "C",
+          "A",
+          "B",
+          "D",
+          "E"
+        ],
+        "answer": "A",
+        "explanation": "Final (top → bottom): C-White, F-Red, A-Blue, E-Black, B-Pink, D-Green. C, at the top, is White.",
+        "steps": [
+          "Only two boxes above A → A = 4. Red (F) is immediately above A → F = 5.",
+          "Three boxes between Red (5) and Green → Green = 1.",
+          "E is above B and below A, and B is immediately above D → D = 1, B = 2, E = 3. That leaves C = 6.",
+          "D (position 1) is Green, E is Black, F is Red. White is at the top → C is White. Pink must be below Blue, and only B (2) and A (4) are left → B = Pink, A = Blue."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "grid",
+          "headers": [
+            "Position",
+            "Box",
+            "Colour"
+          ],
+          "rows": [
+            [
+              "6 (top)",
+              "C",
+              "White"
+            ],
+            [
+              "5",
+              "F",
+              "Red"
+            ],
+            [
+              "4",
+              "A",
+              "Blue"
+            ],
+            [
+              "3",
+              "E",
+              "Black"
+            ],
+            [
+              "2",
+              "B",
+              "Pink"
+            ],
+            [
+              "1 (bottom)",
+              "D",
+              "Green"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-r-pz-12",
+        "prompt": "What is the colour of box B?",
+        "passage": "Six boxes — A, B, C, D, E and F — are kept one above another. Position 1 is at the bottom and position 6 is at the top. Each box has a different colour: Black, Blue, Green, Pink, Red and White.\n• Only two boxes are kept above box A.\n• The Red box is kept immediately above A. F is the Red box.\n• Exactly three boxes are kept between the Red box and the Green box.\n• B is kept immediately above D.\n• E is kept above B but below A. E is the Black box.\n• The Pink box is kept somewhere below the Blue box.\n• The White box is kept at the top.",
+        "options": [
+          "Blue",
+          "Pink",
+          "Green",
+          "Black",
+          "White"
+        ],
+        "answer": "B",
+        "explanation": "Final (top → bottom): C-White, F-Red, A-Blue, E-Black, B-Pink, D-Green. B is Pink.",
+        "steps": [
+          "Only two boxes above A → A = 4. Red (F) is immediately above A → F = 5.",
+          "Three boxes between Red (5) and Green → Green = 1.",
+          "E is above B and below A, and B is immediately above D → D = 1, B = 2, E = 3. That leaves C = 6.",
+          "D (position 1) is Green, E is Black, F is Red. White is at the top → C is White. Pink must be below Blue, and only B (2) and A (4) are left → B = Pink, A = Blue."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-pz-13",
+        "prompt": "How many boxes are kept between D and F?",
+        "passage": "Six boxes — A, B, C, D, E and F — are kept one above another. Position 1 is at the bottom and position 6 is at the top. Each box has a different colour: Black, Blue, Green, Pink, Red and White.\n• Only two boxes are kept above box A.\n• The Red box is kept immediately above A. F is the Red box.\n• Exactly three boxes are kept between the Red box and the Green box.\n• B is kept immediately above D.\n• E is kept above B but below A. E is the Black box.\n• The Pink box is kept somewhere below the Blue box.\n• The White box is kept at the top.",
+        "options": [
+          "Two",
+          "Four",
+          "Three",
+          "One",
+          "None"
+        ],
+        "answer": "C",
+        "explanation": "Final (top → bottom): C-White, F-Red, A-Blue, E-Black, B-Pink, D-Green. D is at 1 and F at 5; B, E and A (three boxes) are between them.",
+        "steps": [
+          "Only two boxes above A → A = 4. Red (F) is immediately above A → F = 5.",
+          "Three boxes between Red (5) and Green → Green = 1.",
+          "E is above B and below A, and B is immediately above D → D = 1, B = 2, E = 3. That leaves C = 6.",
+          "D (position 1) is Green, E is Black, F is Red. White is at the top → C is White. Pink must be below Blue, and only B (2) and A (4) are left → B = Pink, A = Blue."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-pz-14",
+        "prompt": "Which box is kept immediately below the Blue box?",
+        "passage": "Six boxes — A, B, C, D, E and F — are kept one above another. Position 1 is at the bottom and position 6 is at the top. Each box has a different colour: Black, Blue, Green, Pink, Red and White.\n• Only two boxes are kept above box A.\n• The Red box is kept immediately above A. F is the Red box.\n• Exactly three boxes are kept between the Red box and the Green box.\n• B is kept immediately above D.\n• E is kept above B but below A. E is the Black box.\n• The Pink box is kept somewhere below the Blue box.\n• The White box is kept at the top.",
+        "options": [
+          "B",
+          "F",
+          "D",
+          "E",
+          "C"
+        ],
+        "answer": "D",
+        "explanation": "Final (top → bottom): C-White, F-Red, A-Blue, E-Black, B-Pink, D-Green. A is Blue (position 4); immediately below it is E (position 3).",
+        "steps": [
+          "Only two boxes above A → A = 4. Red (F) is immediately above A → F = 5.",
+          "Three boxes between Red (5) and Green → Green = 1.",
+          "E is above B and below A, and B is immediately above D → D = 1, B = 2, E = 3. That leaves C = 6.",
+          "D (position 1) is Green, E is Black, F is Red. White is at the top → C is White. Pink must be below Blue, and only B (2) and A (4) are left → B = Pink, A = Blue."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-pz-15",
+        "prompt": "Which of the following is true?",
+        "passage": "Six boxes — A, B, C, D, E and F — are kept one above another. Position 1 is at the bottom and position 6 is at the top. Each box has a different colour: Black, Blue, Green, Pink, Red and White.\n• Only two boxes are kept above box A.\n• The Red box is kept immediately above A. F is the Red box.\n• Exactly three boxes are kept between the Red box and the Green box.\n• B is kept immediately above D.\n• E is kept above B but below A. E is the Black box.\n• The Pink box is kept somewhere below the Blue box.\n• The White box is kept at the top.",
+        "options": [
+          "A is the Red box",
+          "C is kept immediately above E",
+          "B is kept above E",
+          "F is the Blue box",
+          "D is the Green box and is kept at the bottom"
+        ],
+        "answer": "E",
+        "explanation": "Final (top → bottom): C-White, F-Red, A-Blue, E-Black, B-Pink, D-Green. D is Green and at position 1. All other statements are false.",
+        "steps": [
+          "Only two boxes above A → A = 4. Red (F) is immediately above A → F = 5.",
+          "Three boxes between Red (5) and Green → Green = 1.",
+          "E is above B and below A, and B is immediately above D → D = 1, B = 2, E = 3. That leaves C = 6.",
+          "D (position 1) is Green, E is Black, F is Red. White is at the top → C is White. Pink must be below Blue, and only B (2) and A (4) are left → B = Pink, A = Blue."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "rga-seating-arrangement": [
+      {
+        "id": "ext-rga-r-st-01",
+        "prompt": "Who sits at the extreme left end?",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — sit in a straight row, all facing north.\n• A sits fourth from the left end.\n• Three persons sit between A and D.\n• F sits immediately to the left of D.\n• B is an immediate neighbour of F.\n• C sits third to the left of E.\n• H does not sit at either end of the row, and G is not an immediate neighbour of H.",
+        "options": [
+          "G",
+          "C",
+          "H",
+          "D",
+          "B"
+        ],
+        "answer": "A",
+        "explanation": "Row (left → right, facing north): G C H A E B F D. G is at the left end.",
+        "steps": [
+          "A = seat 4 from the left. Three persons between A and D → D = seat 8 (there is no seat 0).",
+          "F is immediately left of D → F = 7. B is a neighbour of F and seat 8 is taken → B = 6.",
+          "Free seats: 1, 2, 3, 5. C is third to the left of E → E = 5, C = 2 (the only free pair three apart).",
+          "H is not at an end → H = 3, and G = 1 (G is next to C, not H — fits).",
+          "Row (left → right): G C H A E B F D."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "row",
+          "seats": [
+            "G",
+            "C",
+            "H",
+            "A",
+            "E",
+            "B",
+            "F",
+            "D"
+          ],
+          "facing": "north"
+        }
+      },
+      {
+        "id": "ext-rga-r-st-02",
+        "prompt": "How many persons sit between C and B?",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — sit in a straight row, all facing north.\n• A sits fourth from the left end.\n• Three persons sit between A and D.\n• F sits immediately to the left of D.\n• B is an immediate neighbour of F.\n• C sits third to the left of E.\n• H does not sit at either end of the row, and G is not an immediate neighbour of H.",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "One",
+          "Five"
+        ],
+        "answer": "B",
+        "explanation": "Row (left → right, facing north): G C H A E B F D. Between C (2) and B (6) sit H, A and E — three persons.",
+        "steps": [
+          "A = seat 4 from the left. Three persons between A and D → D = seat 8 (there is no seat 0).",
+          "F is immediately left of D → F = 7. B is a neighbour of F and seat 8 is taken → B = 6.",
+          "Free seats: 1, 2, 3, 5. C is third to the left of E → E = 5, C = 2 (the only free pair three apart).",
+          "H is not at an end → H = 3, and G = 1 (G is next to C, not H — fits).",
+          "Row (left → right): G C H A E B F D."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-st-03",
+        "prompt": "Who sits second to the right of H?",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — sit in a straight row, all facing north.\n• A sits fourth from the left end.\n• Three persons sit between A and D.\n• F sits immediately to the left of D.\n• B is an immediate neighbour of F.\n• C sits third to the left of E.\n• H does not sit at either end of the row, and G is not an immediate neighbour of H.",
+        "options": [
+          "A",
+          "B",
+          "E",
+          "C",
+          "F"
+        ],
+        "answer": "C",
+        "explanation": "Row (left → right, facing north): G C H A E B F D. H is in seat 3; second to the right is seat 5, E.",
+        "steps": [
+          "A = seat 4 from the left. Three persons between A and D → D = seat 8 (there is no seat 0).",
+          "F is immediately left of D → F = 7. B is a neighbour of F and seat 8 is taken → B = 6.",
+          "Free seats: 1, 2, 3, 5. C is third to the left of E → E = 5, C = 2 (the only free pair three apart).",
+          "H is not at an end → H = 3, and G = 1 (G is next to C, not H — fits).",
+          "Row (left → right): G C H A E B F D."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-st-04",
+        "prompt": "Who sits immediately to the left of A?",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — sit in a straight row, all facing north.\n• A sits fourth from the left end.\n• Three persons sit between A and D.\n• F sits immediately to the left of D.\n• B is an immediate neighbour of F.\n• C sits third to the left of E.\n• H does not sit at either end of the row, and G is not an immediate neighbour of H.",
+        "options": [
+          "E",
+          "C",
+          "G",
+          "H",
+          "B"
+        ],
+        "answer": "D",
+        "explanation": "Row (left → right, facing north): G C H A E B F D. Seat 3, H, is immediately left of A (seat 4).",
+        "steps": [
+          "A = seat 4 from the left. Three persons between A and D → D = seat 8 (there is no seat 0).",
+          "F is immediately left of D → F = 7. B is a neighbour of F and seat 8 is taken → B = 6.",
+          "Free seats: 1, 2, 3, 5. C is third to the left of E → E = 5, C = 2 (the only free pair three apart).",
+          "H is not at an end → H = 3, and G = 1 (G is next to C, not H — fits).",
+          "Row (left → right): G C H A E B F D."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-st-05",
+        "prompt": "Which pair sits at the two ends of the row?",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — sit in a straight row, all facing north.\n• A sits fourth from the left end.\n• Three persons sit between A and D.\n• F sits immediately to the left of D.\n• B is an immediate neighbour of F.\n• C sits third to the left of E.\n• H does not sit at either end of the row, and G is not an immediate neighbour of H.",
+        "options": [
+          "C and F",
+          "G and F",
+          "H and D",
+          "C and D",
+          "G and D"
+        ],
+        "answer": "E",
+        "explanation": "Row (left → right, facing north): G C H A E B F D. G (left end) and D (right end).",
+        "steps": [
+          "A = seat 4 from the left. Three persons between A and D → D = seat 8 (there is no seat 0).",
+          "F is immediately left of D → F = 7. B is a neighbour of F and seat 8 is taken → B = 6.",
+          "Free seats: 1, 2, 3, 5. C is third to the left of E → E = 5, C = 2 (the only free pair three apart).",
+          "H is not at an end → H = 3, and G = 1 (G is next to C, not H — fits).",
+          "Row (left → right): G C H A E B F D."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-st-06",
+        "prompt": "Who sits immediately to the right of P?",
+        "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a circular table, all facing the centre.\n• P sits opposite T.\n• S sits immediately to the left of P.\n• R sits third to the left of P.\n• Q sits immediately to the left of T.\n• U is an immediate neighbour of both P and V.",
+        "options": [
+          "U",
+          "S",
+          "V",
+          "W",
+          "T"
+        ],
+        "answer": "A",
+        "explanation": "Clockwise from P (all facing the centre): P S W R T Q V U. Facing the centre, right = anticlockwise, so U is immediately right of P.",
+        "steps": [
+          "Facing the centre, left = clockwise. Put P at the top; T sits opposite (4 seats away).",
+          "S is immediately left of P → 1 seat clockwise from P. R is third to the left of P → 3 seats clockwise, just before T.",
+          "Q is immediately left of T → 1 seat clockwise after T.",
+          "Three seats remain: between S and R, and the two seats after Q. U must touch P → U is the seat just anticlockwise of P, and V must touch U → V sits between Q and U.",
+          "W takes the last seat, between S and R. Clockwise from P: P S W R T Q V U."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "circle",
+          "seats": [
+            "P",
+            "S",
+            "W",
+            "R",
+            "T",
+            "Q",
+            "V",
+            "U"
+          ],
+          "facing": "center",
+          "note": "Seats shown clockwise from the top."
+        }
+      },
+      {
+        "id": "ext-rga-r-st-07",
+        "prompt": "Who sits opposite S?",
+        "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a circular table, all facing the centre.\n• P sits opposite T.\n• S sits immediately to the left of P.\n• R sits third to the left of P.\n• Q sits immediately to the left of T.\n• U is an immediate neighbour of both P and V.",
+        "options": [
+          "R",
+          "Q",
+          "V",
+          "T",
+          "W"
+        ],
+        "answer": "B",
+        "explanation": "Clockwise from P (all facing the centre): P S W R T Q V U. The seat four places away from S is Q.",
+        "steps": [
+          "Facing the centre, left = clockwise. Put P at the top; T sits opposite (4 seats away).",
+          "S is immediately left of P → 1 seat clockwise from P. R is third to the left of P → 3 seats clockwise, just before T.",
+          "Q is immediately left of T → 1 seat clockwise after T.",
+          "Three seats remain: between S and R, and the two seats after Q. U must touch P → U is the seat just anticlockwise of P, and V must touch U → V sits between Q and U.",
+          "W takes the last seat, between S and R. Clockwise from P: P S W R T Q V U."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-st-08",
+        "prompt": "Who sits second to the right of T?",
+        "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a circular table, all facing the centre.\n• P sits opposite T.\n• S sits immediately to the left of P.\n• R sits third to the left of P.\n• Q sits immediately to the left of T.\n• U is an immediate neighbour of both P and V.",
+        "options": [
+          "Q",
+          "R",
+          "W",
+          "S",
+          "V"
+        ],
+        "answer": "C",
+        "explanation": "Clockwise from P (all facing the centre): P S W R T Q V U. Right = anticlockwise: from T, first R, then W.",
+        "steps": [
+          "Facing the centre, left = clockwise. Put P at the top; T sits opposite (4 seats away).",
+          "S is immediately left of P → 1 seat clockwise from P. R is third to the left of P → 3 seats clockwise, just before T.",
+          "Q is immediately left of T → 1 seat clockwise after T.",
+          "Three seats remain: between S and R, and the two seats after Q. U must touch P → U is the seat just anticlockwise of P, and V must touch U → V sits between Q and U.",
+          "W takes the last seat, between S and R. Clockwise from P: P S W R T Q V U."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-st-09",
+        "prompt": "How many persons sit between P and R, counting from the left of P?",
+        "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a circular table, all facing the centre.\n• P sits opposite T.\n• S sits immediately to the left of P.\n• R sits third to the left of P.\n• Q sits immediately to the left of T.\n• U is an immediate neighbour of both P and V.",
+        "options": [
+          "One",
+          "Three",
+          "Four",
+          "Two",
+          "Five"
+        ],
+        "answer": "D",
+        "explanation": "Clockwise from P (all facing the centre): P S W R T Q V U. Moving to the left (clockwise) from P: S, W, then R — two persons between.",
+        "steps": [
+          "Facing the centre, left = clockwise. Put P at the top; T sits opposite (4 seats away).",
+          "S is immediately left of P → 1 seat clockwise from P. R is third to the left of P → 3 seats clockwise, just before T.",
+          "Q is immediately left of T → 1 seat clockwise after T.",
+          "Three seats remain: between S and R, and the two seats after Q. U must touch P → U is the seat just anticlockwise of P, and V must touch U → V sits between Q and U.",
+          "W takes the last seat, between S and R. Clockwise from P: P S W R T Q V U."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-st-10",
+        "prompt": "Which of the following pairs sit opposite each other?",
+        "passage": "Eight persons — P, Q, R, S, T, U, V and W — sit around a circular table, all facing the centre.\n• P sits opposite T.\n• S sits immediately to the left of P.\n• R sits third to the left of P.\n• Q sits immediately to the left of T.\n• U is an immediate neighbour of both P and V.",
+        "options": [
+          "S and V",
+          "W and Q",
+          "Q and P",
+          "V and T",
+          "R and U"
+        ],
+        "answer": "E",
+        "explanation": "Clockwise from P (all facing the centre): P S W R T Q V U. R and U are four seats apart, so they sit opposite.",
+        "steps": [
+          "Facing the centre, left = clockwise. Put P at the top; T sits opposite (4 seats away).",
+          "S is immediately left of P → 1 seat clockwise from P. R is third to the left of P → 3 seats clockwise, just before T.",
+          "Q is immediately left of T → 1 seat clockwise after T.",
+          "Three seats remain: between S and R, and the two seats after Q. U must touch P → U is the seat just anticlockwise of P, and V must touch U → V sits between Q and U.",
+          "W takes the last seat, between S and R. Clockwise from P: P S W R T Q V U."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-st-11",
+        "prompt": "Who sits opposite F?",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• A sits at the middle of one of the sides.\n• F sits immediately to the right of A.\n• C sits immediately to the left of F.\n• B sits opposite A.\n• G sits third to the right of C.\n• D faces outside.\n• H sits immediately to the left of B.",
+        "options": [
+          "G",
+          "H",
+          "E",
+          "D",
+          "B"
+        ],
+        "answer": "A",
+        "explanation": "Clockwise: E (corner) A (middle) F (corner) C (middle) H (corner) B (middle) G (corner) D (middle). F and G are four seats apart, so they sit opposite.",
+        "steps": [
+          "Number the eight seats clockwise. A person facing the centre has left = clockwise; a person facing outside has left = anticlockwise (right = clockwise).",
+          "A is at a middle seat, so A faces outside. Right of A = clockwise → F is the corner just clockwise of A.",
+          "F faces the centre, so F's left is clockwise → C is the middle seat after F. B sits opposite A (four seats away).",
+          "C faces outside, so right = clockwise: three seats clockwise from C is the corner after B → G.",
+          "B faces outside; left of B = anticlockwise → H is the corner between C and B. D faces outside → D takes the last middle seat. E takes the last corner, between D and A.",
+          "Clockwise: E A F C H B G D. Corners (face centre): E, F, H, G. Middles (face outside): A, C, B, D."
+        ],
+        "difficulty": "hard",
+        "diagram": {
+          "type": "circle",
+          "seats": [
+            "E",
+            "A",
+            "F",
+            "C",
+            "H",
+            "B",
+            "G",
+            "D"
+          ],
+          "facing": [
+            "center",
+            "outside",
+            "center",
+            "outside",
+            "center",
+            "outside",
+            "center",
+            "outside"
+          ],
+          "note": "Clockwise; corners face the centre, middle seats face outside."
+        }
+      },
+      {
+        "id": "ext-rga-r-st-12",
+        "prompt": "Who sits second to the left of E?",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• A sits at the middle of one of the sides.\n• F sits immediately to the right of A.\n• C sits immediately to the left of F.\n• B sits opposite A.\n• G sits third to the right of C.\n• D faces outside.\n• H sits immediately to the left of B.",
+        "options": [
+          "D",
+          "F",
+          "A",
+          "G",
+          "C"
+        ],
+        "answer": "B",
+        "explanation": "Clockwise: E (corner) A (middle) F (corner) C (middle) H (corner) B (middle) G (corner) D (middle). E faces the centre, so left = clockwise: A, then F.",
+        "steps": [
+          "Number the eight seats clockwise. A person facing the centre has left = clockwise; a person facing outside has left = anticlockwise (right = clockwise).",
+          "A is at a middle seat, so A faces outside. Right of A = clockwise → F is the corner just clockwise of A.",
+          "F faces the centre, so F's left is clockwise → C is the middle seat after F. B sits opposite A (four seats away).",
+          "C faces outside, so right = clockwise: three seats clockwise from C is the corner after B → G.",
+          "B faces outside; left of B = anticlockwise → H is the corner between C and B. D faces outside → D takes the last middle seat. E takes the last corner, between D and A.",
+          "Clockwise: E A F C H B G D. Corners (face centre): E, F, H, G. Middles (face outside): A, C, B, D."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-r-st-13",
+        "prompt": "Which group of persons faces outside?",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• A sits at the middle of one of the sides.\n• F sits immediately to the right of A.\n• C sits immediately to the left of F.\n• B sits opposite A.\n• G sits third to the right of C.\n• D faces outside.\n• H sits immediately to the left of B.",
+        "options": [
+          "E, F, G, H",
+          "A, C, E, G",
+          "A, B, C, D",
+          "B, D, F, H",
+          "A, B, G, H"
+        ],
+        "answer": "C",
+        "explanation": "Clockwise: E (corner) A (middle) F (corner) C (middle) H (corner) B (middle) G (corner) D (middle). The four middle seats — A, C, B and D — face outside.",
+        "steps": [
+          "Number the eight seats clockwise. A person facing the centre has left = clockwise; a person facing outside has left = anticlockwise (right = clockwise).",
+          "A is at a middle seat, so A faces outside. Right of A = clockwise → F is the corner just clockwise of A.",
+          "F faces the centre, so F's left is clockwise → C is the middle seat after F. B sits opposite A (four seats away).",
+          "C faces outside, so right = clockwise: three seats clockwise from C is the corner after B → G.",
+          "B faces outside; left of B = anticlockwise → H is the corner between C and B. D faces outside → D takes the last middle seat. E takes the last corner, between D and A.",
+          "Clockwise: E A F C H B G D. Corners (face centre): E, F, H, G. Middles (face outside): A, C, B, D."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-st-14",
+        "prompt": "Who sits immediately to the right of D?",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• A sits at the middle of one of the sides.\n• F sits immediately to the right of A.\n• C sits immediately to the left of F.\n• B sits opposite A.\n• G sits third to the right of C.\n• D faces outside.\n• H sits immediately to the left of B.",
+        "options": [
+          "G",
+          "A",
+          "B",
+          "E",
+          "H"
+        ],
+        "answer": "D",
+        "explanation": "Clockwise: E (corner) A (middle) F (corner) C (middle) H (corner) B (middle) G (corner) D (middle). D faces outside, so right = clockwise → E.",
+        "steps": [
+          "Number the eight seats clockwise. A person facing the centre has left = clockwise; a person facing outside has left = anticlockwise (right = clockwise).",
+          "A is at a middle seat, so A faces outside. Right of A = clockwise → F is the corner just clockwise of A.",
+          "F faces the centre, so F's left is clockwise → C is the middle seat after F. B sits opposite A (four seats away).",
+          "C faces outside, so right = clockwise: three seats clockwise from C is the corner after B → G.",
+          "B faces outside; left of B = anticlockwise → H is the corner between C and B. D faces outside → D takes the last middle seat. E takes the last corner, between D and A.",
+          "Clockwise: E A F C H B G D. Corners (face centre): E, F, H, G. Middles (face outside): A, C, B, D."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-r-st-15",
+        "prompt": "What is the position of H with respect to G?",
+        "passage": "Eight persons — A, B, C, D, E, F, G and H — sit around a square table. Four of them sit at the four corners and face the centre. The other four sit at the middle of the four sides and face outside (away from the centre).\n• A sits at the middle of one of the sides.\n• F sits immediately to the right of A.\n• C sits immediately to the left of F.\n• B sits opposite A.\n• G sits third to the right of C.\n• D faces outside.\n• H sits immediately to the left of B.",
+        "options": [
+          "Second to the left",
+          "Immediately to the right",
+          "Third to the left",
+          "Opposite",
+          "Second to the right"
+        ],
+        "answer": "E",
+        "explanation": "Clockwise: E (corner) A (middle) F (corner) C (middle) H (corner) B (middle) G (corner) D (middle). G faces the centre, so right = anticlockwise: B, then H. H is second to the right of G.",
+        "steps": [
+          "Number the eight seats clockwise. A person facing the centre has left = clockwise; a person facing outside has left = anticlockwise (right = clockwise).",
+          "A is at a middle seat, so A faces outside. Right of A = clockwise → F is the corner just clockwise of A.",
+          "F faces the centre, so F's left is clockwise → C is the middle seat after F. B sits opposite A (four seats away).",
+          "C faces outside, so right = clockwise: three seats clockwise from C is the corner after B → G.",
+          "B faces outside; left of B = anticlockwise → H is the corner between C and B. D faces outside → D takes the last middle seat. E takes the last corner, between D and A.",
+          "Clockwise: E A F C H B G D. Corners (face centre): E, F, H, G. Middles (face outside): A, C, B, D."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-inequality": [
+      {
+        "id": "ext-rga-r-iq-01",
+        "prompt": "Statements: M > N ≥ O = P, Q < O. Conclusions: I. M > Q  II. N > Q",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "E",
+        "explanation": "M > N ≥ O > Q gives M > Q; N ≥ O > Q gives N > Q. Both are definite.",
+        "steps": [
+          "Join through O: M > N ≥ O > Q.",
+          "M to Q: signs > ≥ > all point the same way with at least one strict sign → M > Q true.",
+          "N to Q: ≥ then > → N > Q true."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-iq-02",
+        "prompt": "Statements: A ≥ B < C ≤ D, E ≥ B. Conclusions: I. D > B  II. A > E",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "A",
+        "explanation": "D ≥ C > B gives D > B. A and E are both ≥ B — both point away from B, so they cannot be compared.",
+        "steps": [
+          "D to B: D ≥ C > B → D > B true.",
+          "A ≥ B and E ≥ B: both bigger than B, but nothing links A and E → II false."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-iq-03",
+        "prompt": "Statements: R ≤ S = T ≥ U. Conclusions: I. R < T  II. R = T",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "C",
+        "explanation": "R ≤ S = T gives R ≤ T. Neither < nor = is sure alone, but together they cover ≤, so one must be true.",
+        "steps": [
+          "R to T: R ≤ S = T → R ≤ T.",
+          "I (R < T) and II (R = T) use the same two letters and together make ≤ → Either–or."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-iq-04",
+        "prompt": "In a code, P @ Q means P ≥ Q, P # Q means P < Q, P $ Q means P = Q, P % Q means P > Q, and P & Q means P ≤ Q. Statements: H % J, J $ K, K & L. Conclusions: I. H % L  II. L @ J",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "B",
+        "explanation": "Decoded: H > J = K ≤ L. H and L meet through > and ≤, which point opposite ways, so I fails. L ≥ K = J gives L ≥ J, so II is true.",
+        "steps": [
+          "Decode: H > J, J = K, K ≤ L → H > J = K ≤ L.",
+          "I. H > L: signs > then ≤ change direction → no relation.",
+          "II. L ≥ J: L ≥ K = J → true."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-iq-05",
+        "prompt": "In a code, P @ Q means P ≥ Q, P # Q means P < Q, P $ Q means P = Q, P % Q means P > Q, and P & Q means P ≤ Q. Statements: F # G, G @ H, H $ I. Conclusions: I. I # G  II. I $ G",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "C",
+        "explanation": "Decoded: F < G ≥ H = I, so G ≥ I. I says I < G, II says I = G. One of them must be true.",
+        "steps": [
+          "Decode: F < G ≥ H = I.",
+          "G to I: G ≥ H = I → G ≥ I, i.e. I ≤ G.",
+          "I (I < G) and II (I = G) together make I ≤ G → Either–or."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-iq-06",
+        "prompt": "Statements: W ≤ X < Y > Z. Conclusions: I. W > Z  II. X ≤ Z",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "D",
+        "explanation": "The chain turns at Y (< then >), so neither W nor X can be compared with Z.",
+        "steps": [
+          "W to Z: ≤ < > — direction changes at Y → no relation.",
+          "X to Z: < > — direction changes → no relation.",
+          "The two conclusions use different letters, so it is not Either–or."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-iq-07",
+        "prompt": "Statements: B > C ≥ D, D = E < F, G ≤ E. Conclusions: I. B > G  II. F > G",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "E",
+        "explanation": "Combined: B > C ≥ D = E ≥ G, and F > E ≥ G. Both conclusions are definite.",
+        "steps": [
+          "Combine through D and E: B > C ≥ D = E, E ≥ G (from G ≤ E), and F > E.",
+          "B to G: > ≥ = ≥ → B > G true.",
+          "F to G: F > E ≥ G → F > G true."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-r-iq-08",
+        "prompt": "Statements: J ≥ K > L, L < M ≤ N. Conclusions: I. N > L  II. J > M",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "A",
+        "explanation": "N ≥ M > L gives N > L. J and M are both above L through different branches, so J and M cannot be compared.",
+        "steps": [
+          "Rewrite: J ≥ K > L < M ≤ N.",
+          "N to L: N ≥ M > L → N > L true.",
+          "J to M: > then < — direction changes at L → no relation."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "rga-syllogism": [
+      {
+        "id": "ext-rga-r-sy-01",
+        "prompt": "Statements: All banks are offices. Some offices are vaults. Conclusions: I. Some banks are vaults. II. Some vaults being banks is a possibility.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "B",
+        "explanation": "The vaults may touch only the part of offices outside banks, so I is not sure. Nothing stops some vaults from also being banks, so II is possible.",
+        "steps": [
+          "Draw banks inside offices; vaults overlap offices.",
+          "Minimum drawing: vaults overlap offices away from banks → I fails.",
+          "No statement forbids vaults touching banks → II (possibility) is true."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-sy-02",
+        "prompt": "Statements: Only a few clerks are officers. All officers are managers. Conclusions: I. Some clerks are managers. II. All clerks being officers is a possibility.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "A",
+        "explanation": "\"Only a few clerks are officers\" means some clerks are officers AND some clerks are not officers. The clerks who are officers are managers, so I is true. II is impossible because some clerks are definitely not officers.",
+        "steps": [
+          "Split \"only a few\": some clerks are officers + some clerks are not officers.",
+          "Clerk-officers lie inside managers → some clerks are managers (I true).",
+          "\"All clerks are officers\" contradicts \"some clerks are not officers\" → II false."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-sy-03",
+        "prompt": "Statements: No coin is a note. All notes are cards. Conclusions: I. Some cards are not coins. II. All coins being cards is a possibility.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "E",
+        "explanation": "The cards that are notes can never be coins, so I is true. Coins can sit inside the card circle outside the note part, so II is possible.",
+        "steps": [
+          "Notes lie inside cards; coins never touch notes.",
+          "Card-notes are not coins → \"some cards are not coins\" is definite.",
+          "Nothing forbids coins inside cards (away from notes) → II possible."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-sy-04",
+        "prompt": "Statements: Some pens are inks. No ink is a paper. Conclusions: I. Some pens are papers. II. No pen is a paper.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "C",
+        "explanation": "Pens and papers have no fixed link (only the ink-pens are surely not paper). But between \"some pens are papers\" and \"no pen is a paper\" one must be true — a complementary pair.",
+        "steps": [
+          "Pen-inks are not paper → \"some pens are not papers\" is definite, but that is not asked.",
+          "I is not sure, II is not sure.",
+          "I and II have the same two words, one \"some\", one \"no\" → Either–or."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-sy-05",
+        "prompt": "Statements: All roses are flowers. No flower is a stone. Some stones are rocks. Conclusions: I. No rose is a stone. II. Some rocks are not flowers.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "E",
+        "explanation": "Roses are inside flowers, and flowers never touch stones, so no rose is a stone. The rocks that are stones can never be flowers, so some rocks are not flowers.",
+        "steps": [
+          "Roses inside flowers; flowers and stones are apart → no rose is a stone (I true).",
+          "Some rocks are stones; those rocks cannot be flowers → some rocks are not flowers (II true)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-sy-06",
+        "prompt": "Statements: Some cups are mugs. Only a few mugs are glasses. Conclusions: I. All cups being glasses is a possibility. II. All mugs being glasses is a possibility.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "A",
+        "explanation": "\"Only a few mugs are glasses\" means some mugs are definitely not glasses, so II is impossible. Nothing stops every cup (including the cup-mugs) from lying in the glass circle, so I is possible.",
+        "steps": [
+          "Split: some mugs are glasses + some mugs are not glasses.",
+          "II says all mugs could be glasses — contradicts \"some mugs are not glasses\" → false.",
+          "Cups can be drawn fully inside glasses, touching mugs only in the mug-glass part → I possible."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-r-sy-07",
+        "prompt": "Statements: All tigers are lions. All lions are cats. No cat is a dog. Conclusions: I. Some dogs being lions is a possibility. II. All cats being tigers is a possibility.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "B",
+        "explanation": "Lions are inside cats and cats never touch dogs, so no lion can be a dog — I is impossible. The circles tigers, lions and cats can all be the same size, so all cats being tigers is possible.",
+        "steps": [
+          "Tigers inside lions inside cats; dogs are apart from cats.",
+          "I: a dog that is a lion would be a cat → forbidden → false.",
+          "II: nothing stops tigers = lions = cats → possible → true."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-r-sy-08",
+        "prompt": "Statements: Some apples are mangoes. Some mangoes are grapes. No grape is a lemon. Conclusions: I. Some apples are grapes. II. No lemon is a mango.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "answer": "D",
+        "explanation": "Two \"some\" statements give nothing definite between apples and grapes. Lemons avoid grapes only; the mangoes outside grapes may or may not be lemons, so II is not sure.",
+        "steps": [
+          "Some + Some → no definite link between apples and grapes → I fails.",
+          "Mango-grapes are not lemons, but other mangoes may be lemons → II fails.",
+          "Different pairs of words, so it is not Either–or."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-coding-decoding": [
+      {
+        "id": "ext-rga-r-cd-01",
+        "prompt": "In a certain code, BRANCH is written as CSBODI. How is CREDIT written in that code?",
+        "options": [
+          "DSFEJU",
+          "DSEFJU",
+          "BQDCHS",
+          "DSFEIU",
+          "ESFEJU"
+        ],
+        "answer": "A",
+        "explanation": "Each letter moves one step forward: C→D, R→S, E→F, D→E, I→J, T→U → DSFEJU.",
+        "steps": [
+          "BRANCH → CSBODI: every letter +1.",
+          "CREDIT +1 each → D S F E J U."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-cd-02",
+        "prompt": "In a certain code, LOAN is written as OLZM. How is FUND written in that code?",
+        "options": [
+          "UFNW",
+          "UFMW",
+          "TFMW",
+          "UFMX",
+          "VFMW"
+        ],
+        "answer": "B",
+        "explanation": "Each letter is replaced by its opposite letter (positions add up to 27): F(6)→U(21), U(21)→F(6), N(14)→M(13), D(4)→W(23).",
+        "steps": [
+          "Check: L(12)→O(15), 12 + 15 = 27; A→Z. So the rule is the opposite letter.",
+          "FUND → U F M W."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-cd-03",
+        "prompt": "In a certain code, MONEY is written as ZFOPN. How is CHEQUE written in that code?",
+        "options": [
+          "FVRFIB",
+          "DIFRVF",
+          "FVRFID",
+          "FVQFID",
+          "EVRFID"
+        ],
+        "answer": "C",
+        "explanation": "The word is reversed and then each letter moves one step forward. CHEQUE reversed = EUQEHC; +1 each → FVRFID.",
+        "steps": [
+          "MONEY reversed = YENOM; +1 → ZFOPN. So: reverse, then +1.",
+          "CHEQUE reversed = E U Q E H C.",
+          "+1 → F V R F I D."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-cd-04",
+        "prompt": "In a certain code, 'gold rate high' is written as 'la mi so', 'rate is low' is written as 'mi tu ka', and 'high and low' is written as 'so ka pe'. What is the code for 'gold'?",
+        "options": [
+          "mi",
+          "so",
+          "tu",
+          "la",
+          "ka"
+        ],
+        "answer": "D",
+        "explanation": "'rate' is common to sentences 1 and 2 → mi. 'high' is common to 1 and 3 → so. The only code left in sentence 1 is la → gold.",
+        "steps": [
+          "Sentences 1 and 2 share \"rate\" and the code \"mi\" → rate = mi.",
+          "Sentences 1 and 3 share \"high\" and the code \"so\" → high = so.",
+          "Sentence 1 left: gold = la."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-cd-05",
+        "prompt": "In a certain code, BAD is written as 7 (the sum of the letter positions). How is FACE written in that code?",
+        "options": [
+          "14",
+          "16",
+          "13",
+          "17",
+          "15"
+        ],
+        "answer": "E",
+        "explanation": "B(2) + A(1) + D(4) = 7. So FACE = F(6) + A(1) + C(3) + E(5) = 15.",
+        "steps": [
+          "BAD: 2 + 1 + 4 = 7 → code = sum of positions.",
+          "FACE: 6 + 1 + 3 + 5 = 15."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-cd-06",
+        "prompt": "In a certain code, PRICE is written as QQJBF. How is SIGN written in that code?",
+        "options": [
+          "THHM",
+          "TJHM",
+          "THFM",
+          "RHHM",
+          "THHO"
+        ],
+        "answer": "A",
+        "explanation": "Letters move +1, −1, +1, −1, … in turn: S+1 = T, I−1 = H, G+1 = H, N−1 = M → THHM.",
+        "steps": [
+          "PRICE → QQJBF: P+1, R−1, I+1, C−1, E+1.",
+          "SIGN: S+1 = T, I−1 = H, G+1 = H, N−1 = M."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "rga-direction-distance": [
+      {
+        "id": "ext-rga-r-dd-01",
+        "prompt": "Ravi walks 6 km towards north, then turns right and walks 8 km. How far and in which direction is he from his starting point?",
+        "options": [
+          "14 km North-East",
+          "10 km North-East",
+          "10 km North-West",
+          "8 km East",
+          "10 km South-East"
+        ],
+        "answer": "B",
+        "explanation": "He is 6 km north and 8 km east of the start: √(6² + 8²) = 10 km towards North-East.",
+        "steps": [
+          "North 6 km; facing north, right = east → east 8 km.",
+          "Net: 6 north, 8 east → (6, 8, 10) triplet → 10 km.",
+          "North + East → North-East."
+        ],
+        "difficulty": "easy",
+        "diagram": {
+          "type": "path",
+          "start": "Start",
+          "end": "Ravi",
+          "steps": [
+            {
+              "dir": "N",
+              "dist": 6
+            },
+            {
+              "dir": "E",
+              "dist": 8
+            }
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-r-dd-02",
+        "prompt": "Sunita walks 5 m south, turns left and walks 12 m, then turns left again and walks 10 m. How far and in which direction is she from her starting point?",
+        "options": [
+          "17 m North-East",
+          "13 m South-East",
+          "13 m North-East",
+          "12 m East",
+          "15 m North-East"
+        ],
+        "answer": "C",
+        "explanation": "South 5, then east 12, then north 10 → net 5 m north and 12 m east. √(5² + 12²) = 13 m, North-East.",
+        "steps": [
+          "Facing south, left = east → 12 m east. Facing east, left = north → 10 m north.",
+          "Net north-south: 10 − 5 = 5 m north. Net east-west: 12 m east.",
+          "(5, 12, 13) → 13 m towards North-East."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "path",
+          "start": "Start",
+          "end": "Sunita",
+          "steps": [
+            {
+              "dir": "S",
+              "dist": 5
+            },
+            {
+              "dir": "E",
+              "dist": 12
+            },
+            {
+              "dir": "N",
+              "dist": 10
+            }
+          ]
+        }
+      },
+      {
+        "id": "ext-rga-r-dd-03",
+        "prompt": "Meena is facing north. She turns 90° clockwise, then 180° anticlockwise, and then 45° clockwise. Which direction is she facing now?",
+        "options": [
+          "North-East",
+          "South-West",
+          "West",
+          "North-West",
+          "South-East"
+        ],
+        "answer": "D",
+        "explanation": "Start at 0° (north). +90 = 90°, −180 = −90° = 270°, +45 = 315° → North-West.",
+        "steps": [
+          "North = 0°. Clockwise adds, anticlockwise subtracts.",
+          "0 + 90 − 180 + 45 = −45° = 315°.",
+          "315° lies between West (270°) and North (360°) → North-West."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-dd-04",
+        "prompt": "Early in the morning, Ramesh is standing in a field and his shadow falls exactly to his right. Which direction is he facing?",
+        "options": [
+          "North",
+          "East",
+          "West",
+          "North-East",
+          "South"
+        ],
+        "answer": "E",
+        "explanation": "In the morning the sun is in the east, so shadows fall to the west. West is on his right only when he faces south.",
+        "steps": [
+          "Morning sun → east, so the shadow points west.",
+          "Which way must he face for west to be on his right? Facing south, the right hand points west."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-dd-05",
+        "prompt": "Point A is 4 m east of point B. Point C is 3 m north of point B. How far and in which direction is point C from point A?",
+        "options": [
+          "5 m North-West",
+          "5 m North-East",
+          "7 m North-West",
+          "5 m South-West",
+          "3 m North"
+        ],
+        "answer": "A",
+        "explanation": "Take B as (0, 0): A = (4, 0), C = (0, 3). From A to C: 4 m west and 3 m north → 5 m North-West.",
+        "steps": [
+          "B = (0,0), A = (4,0), C = (0,3).",
+          "From A to C: x changes by −4 (west), y by +3 (north).",
+          "(3, 4, 5) → 5 m; west + north → North-West."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-order-ranking": [
+      {
+        "id": "ext-rga-r-or-01",
+        "prompt": "In a row of 40 students, Kiran is 15th from the left end. What is his position from the right end?",
+        "options": [
+          "25th",
+          "26th",
+          "27th",
+          "24th",
+          "15th"
+        ],
+        "answer": "B",
+        "explanation": "Position from right = total − position from left + 1 = 40 − 15 + 1 = 26.",
+        "steps": [
+          "Formula: right rank = N − left rank + 1.",
+          "40 − 15 + 1 = 26."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-or-02",
+        "prompt": "Asha is 12th from the top and 23rd from the bottom in her class. How many students are there in the class?",
+        "options": [
+          "35",
+          "33",
+          "34",
+          "36",
+          "11"
+        ],
+        "answer": "C",
+        "explanation": "Total = 12 + 23 − 1 = 34 (Asha is counted in both ranks).",
+        "steps": [
+          "Total = top rank + bottom rank − 1.",
+          "12 + 23 − 1 = 34."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-or-03",
+        "prompt": "In a row, A is 10th from the left and B is 15th from the right. When they interchange their positions, A becomes 18th from the left. How many persons are in the row?",
+        "options": [
+          "33",
+          "31",
+          "28",
+          "32",
+          "25"
+        ],
+        "answer": "D",
+        "explanation": "After the swap, A sits in B's old seat, which is 15th from the right. That seat is now also 18th from the left, so total = 18 + 15 − 1 = 32.",
+        "steps": [
+          "A takes B's old seat → that seat is 18th from left and 15th from right.",
+          "Total = 18 + 15 − 1 = 32."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-or-04",
+        "prompt": "Six friends — P, Q, R, S, T and U — have different weights. Q is heavier than R but lighter than T. S is lighter than R. U is heavier than T. P is heavier than Q but lighter than T. Who is the third heaviest?",
+        "options": [
+          "Q",
+          "T",
+          "R",
+          "U",
+          "P"
+        ],
+        "answer": "E",
+        "explanation": "Order (heaviest → lightest): U, T, P, Q, R, S. The third heaviest is P.",
+        "steps": [
+          "T > Q > R, and R > S → T > Q > R > S.",
+          "U > T, and P fits between T and Q → U > T > P > Q > R > S.",
+          "Third from the top = P."
+        ],
+        "difficulty": "medium",
+        "diagram": {
+          "type": "order",
+          "items": [
+            "U",
+            "T",
+            "P",
+            "Q",
+            "R",
+            "S"
+          ],
+          "axis": "Heaviest → lightest"
+        }
+      },
+      {
+        "id": "ext-rga-r-or-05",
+        "prompt": "In a row, X is 7th from the left end and Y is 9th from the right end. What is the minimum possible number of persons in the row?",
+        "options": [
+          "9",
+          "15",
+          "16",
+          "14",
+          "8"
+        ],
+        "answer": "A",
+        "explanation": "For the minimum, let the two cross over. With 9 persons, Y (9th from the right) is in seat 1 from the left and X is in seat 7 — both conditions hold with two different persons. Fewer than 9 is impossible because Y needs at least 9 people.",
+        "steps": [
+          "Without overlap: 7 + 9 = 16 — that is when X is to the left of Y and nobody is shared.",
+          "Minimum: Y must be 9th from the right, so at least 9 persons.",
+          "With 9 persons: Y = seat 1, X = seat 7 — valid. Minimum = 9."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-alphanumeric-series": [
+      {
+        "id": "ext-rga-r-as-01",
+        "prompt": "Study the series: K 7 @ B 3 # M 9 E $ 4 P % T 2 & W 6 R. How many symbols in the series are immediately preceded by a number?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "Five",
+          "One"
+        ],
+        "answer": "B",
+        "explanation": "Number followed by symbol: 7 @, 3 #, 2 &. That is three.",
+        "steps": [
+          "Number the series: 1 K, 2 7, 3 @, 4 B, 5 3, 6 #, 7 M, 8 9, 9 E, 10 $, 11 4, 12 P, 13 %, 14 T, 15 2, 16 &, 17 W, 18 6, 19 R.",
+          "Check each symbol: @ (after 7 ✓), # (after 3 ✓), $ (after E ✗), % (after P ✗), & (after 2 ✓).",
+          "Total = 3."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-as-02",
+        "prompt": "Study the series: K 7 @ B 3 # M 9 E $ 4 P % T 2 & W 6 R. Which element is 5th to the right of the 9th element from the left?",
+        "options": [
+          "%",
+          "2",
+          "T",
+          "P",
+          "&"
+        ],
+        "answer": "C",
+        "explanation": "9th from the left is E. 9 + 5 = 14th from the left = T.",
+        "steps": [
+          "Same direction (right of a left count) → add: 9 + 5 = 14.",
+          "14th element from the left = T."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-as-03",
+        "prompt": "Study the series: K 7 @ B 3 # M 9 E $ 4 P % T 2 & W 6 R. If all the letters are removed from the series, which element will be 4th from the right end?",
+        "options": [
+          "2",
+          "4",
+          "&",
+          "%",
+          "$"
+        ],
+        "answer": "D",
+        "explanation": "Without letters: 7 @ 3 # 9 $ 4 % 2 & 6. From the right: 6, &, 2, % → 4th is %.",
+        "steps": [
+          "Write the series without letters: 7 @ 3 # 9 $ 4 % 2 & 6.",
+          "Count from the right: 6 (1st), & (2nd), 2 (3rd), % (4th)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-as-04",
+        "prompt": "Find the next term: B, E, J, Q, ?",
+        "options": [
+          "Y",
+          "X",
+          "W",
+          "V",
+          "Z"
+        ],
+        "answer": "E",
+        "explanation": "Positions 2, 5, 10, 17 — gaps +3, +5, +7, so the next gap is +9: 17 + 9 = 26 = Z.",
+        "steps": [
+          "Convert to positions: B 2, E 5, J 10, Q 17.",
+          "Gaps: 3, 5, 7 → next 9.",
+          "17 + 9 = 26 → Z."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-as-05",
+        "prompt": "Find the next number: 3, 7, 15, 31, 63, ?",
+        "options": [
+          "127",
+          "125",
+          "126",
+          "129",
+          "95"
+        ],
+        "answer": "A",
+        "explanation": "Each term = previous × 2 + 1: 63 × 2 + 1 = 127.",
+        "steps": [
+          "Gaps: 4, 8, 16, 32 → doubling, next gap 64.",
+          "63 + 64 = 127 (same as × 2 + 1)."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-input-output": [
+      {
+        "id": "ext-rga-r-io-01",
+        "prompt": "Which step is the last step of the arrangement?",
+        "passage": "A word and number arrangement machine rearranges an input line step by step. In each step it moves one word and one number:\n• the word that comes first in alphabetical order (among the words not yet arranged) goes to the left end, just after the words already arranged there;\n• the largest number (among the numbers not yet arranged) goes to the right end, just before the numbers already arranged there.\nAll other elements keep their order. The machine stops as soon as the arrangement is complete.\nInput: rate 31 loan 74 cash 18 gold 52 bank 66 fund 45",
+        "options": [
+          "Step IV",
+          "Step V",
+          "Step VI",
+          "Step VII",
+          "Step III"
+        ],
+        "answer": "B",
+        "explanation": "After Step V, words are in alphabetical order and numbers in increasing order, so the machine stops at Step V.",
+        "steps": [
+          "Track one word and one number per step.",
+          "Step I: bank rate 31 loan cash 18 gold 52 66 fund 45 74",
+          "Step II: bank cash rate 31 loan 18 gold 52 fund 45 66 74",
+          "Step III: bank cash fund rate 31 loan 18 gold 45 52 66 74",
+          "Step IV: bank cash fund gold rate 31 loan 18 45 52 66 74",
+          "Step V: bank cash fund gold loan rate 18 31 45 52 66 74 (complete)",
+          "In Step V the last word (rate) and the last number (18) fall into place together."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-io-02",
+        "prompt": "In Step III, which element is 4th from the right end?",
+        "passage": "A word and number arrangement machine rearranges an input line step by step. In each step it moves one word and one number:\n• the word that comes first in alphabetical order (among the words not yet arranged) goes to the left end, just after the words already arranged there;\n• the largest number (among the numbers not yet arranged) goes to the right end, just before the numbers already arranged there.\nAll other elements keep their order. The machine stops as soon as the arrangement is complete.\nInput: rate 31 loan 74 cash 18 gold 52 bank 66 fund 45",
+        "options": [
+          "52",
+          "gold",
+          "45",
+          "18",
+          "66"
+        ],
+        "answer": "C",
+        "explanation": "Step III: bank cash fund rate 31 loan 18 gold 45 52 66 74. From the right: 74, 66, 52, 45 → 45.",
+        "steps": [
+          "Step I: bank rate 31 loan cash 18 gold 52 66 fund 45 74",
+          "Step II: bank cash rate 31 loan 18 gold 52 fund 45 66 74",
+          "Step III: bank cash fund rate 31 loan 18 gold 45 52 66 74"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-io-03",
+        "prompt": "In Step II, how many elements are there between 'rate' and '66'?",
+        "passage": "A word and number arrangement machine rearranges an input line step by step. In each step it moves one word and one number:\n• the word that comes first in alphabetical order (among the words not yet arranged) goes to the left end, just after the words already arranged there;\n• the largest number (among the numbers not yet arranged) goes to the right end, just before the numbers already arranged there.\nAll other elements keep their order. The machine stops as soon as the arrangement is complete.\nInput: rate 31 loan 74 cash 18 gold 52 bank 66 fund 45",
+        "options": [
+          "Six",
+          "Eight",
+          "Five",
+          "Seven",
+          "Four"
+        ],
+        "answer": "D",
+        "explanation": "Step II: bank cash rate 31 loan 18 gold 52 fund 45 66 74. Between rate and 66: 31, loan, 18, gold, 52, fund, 45 → seven.",
+        "steps": [
+          "Step I: bank rate 31 loan cash 18 gold 52 66 fund 45 74",
+          "Step II: bank cash rate 31 loan 18 gold 52 fund 45 66 74"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-r-io-04",
+        "prompt": "In Step IV, which element is immediately to the left of 'gold'?",
+        "passage": "A word and number arrangement machine rearranges an input line step by step. In each step it moves one word and one number:\n• the word that comes first in alphabetical order (among the words not yet arranged) goes to the left end, just after the words already arranged there;\n• the largest number (among the numbers not yet arranged) goes to the right end, just before the numbers already arranged there.\nAll other elements keep their order. The machine stops as soon as the arrangement is complete.\nInput: rate 31 loan 74 cash 18 gold 52 bank 66 fund 45",
+        "options": [
+          "cash",
+          "rate",
+          "bank",
+          "loan",
+          "fund"
+        ],
+        "answer": "E",
+        "explanation": "Step IV: bank cash fund gold rate … → fund is just left of gold.",
+        "steps": [
+          "Step I: bank rate 31 loan cash 18 gold 52 66 fund 45 74",
+          "Step II: bank cash rate 31 loan 18 gold 52 fund 45 66 74",
+          "Step III: bank cash fund rate 31 loan 18 gold 45 52 66 74",
+          "Step IV: bank cash fund gold rate 31 loan 18 45 52 66 74"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-r-io-05",
+        "prompt": "In Step IV, which element is 3rd to the right of 'rate'?",
+        "passage": "A word and number arrangement machine rearranges an input line step by step. In each step it moves one word and one number:\n• the word that comes first in alphabetical order (among the words not yet arranged) goes to the left end, just after the words already arranged there;\n• the largest number (among the numbers not yet arranged) goes to the right end, just before the numbers already arranged there.\nAll other elements keep their order. The machine stops as soon as the arrangement is complete.\nInput: rate 31 loan 74 cash 18 gold 52 bank 66 fund 45",
+        "options": [
+          "18",
+          "loan",
+          "31",
+          "45",
+          "52"
+        ],
+        "answer": "A",
+        "explanation": "Step IV: bank cash fund gold rate 31 loan 18 45 52 66 74. Right of rate: 31 (1st), loan (2nd), 18 (3rd).",
+        "steps": [
+          "Step I: bank rate 31 loan cash 18 gold 52 66 fund 45 74",
+          "Step II: bank cash rate 31 loan 18 gold 52 fund 45 66 74",
+          "Step III: bank cash fund rate 31 loan 18 gold 45 52 66 74",
+          "Step IV: bank cash fund gold rate 31 loan 18 45 52 66 74"
+        ],
+        "difficulty": "medium"
+      }
+    ]
+  }
+}

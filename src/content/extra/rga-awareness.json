@@ -1,0 +1,1487 @@
+{
+  "questions": {
+    "rga-current-affairs-2026": [
+      {
+        "id": "ext-rga-ga-current-affairs-01",
+        "prompt": "Who won the World Chess Championship 2026, beating D. Gukesh in Geneva?",
+        "options": [
+          "Ding Liren",
+          "Fabiano Caruana",
+          "Javokhir Sindarov",
+          "Magnus Carlsen",
+          "Arjun Erigaisi"
+        ],
+        "answer": "C",
+        "explanation": "Javokhir Sindarov of Uzbekistan beat defending champion D. Gukesh 7.5–5.5 in Geneva, clinching the title on 10 December 2026. He became the 19th undisputed world champion.",
+        "steps": [
+          "Gukesh (India) was the defending champion, so the winner is his challenger.",
+          "The challenger was Javokhir Sindarov of Uzbekistan, who won 7.5–5.5."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-current-affairs-02",
+        "prompt": "Where and when did India and Canada announce the conclusion of negotiations on their Comprehensive Economic Partnership Agreement (CEPA)?",
+        "options": [
+          "New Delhi, 2 March 2026",
+          "Ottawa, 12 December 2026",
+          "Toronto, 15 December 2026",
+          "Miami, 15 December 2026",
+          "Brussels, 16 December 2026"
+        ],
+        "answer": "B",
+        "explanation": "PM Narendra Modi and Canadian PM Mark Carney announced the conclusion of CEPA talks in Ottawa on 12 December 2026. Signing is planned for 2027. (2 March 2026 was when the terms of reference were signed in New Delhi.)",
+        "steps": [
+          "December diary: 10 Chess – 12 Canada (Ottawa) – 15 USA (Miami) – 16 EU (Brussels).",
+          "Miami and Brussels belong to the US and EU deals. Answer: Ottawa, 12 December."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-current-affairs-03",
+        "prompt": "India and the USA concluded negotiations on an Interim Trade Agreement on 15 December 2026. On the sidelines of which event did this happen?",
+        "options": [
+          "SCO Summit, Bishkek",
+          "BRICS Summit, New Delhi",
+          "COP31, Antalya",
+          "G20 Summit, Miami",
+          "G7 Summit, Évian"
+        ],
+        "answer": "D",
+        "explanation": "The interim agreement — the first part of a wider India–US Bilateral Trade Agreement — was concluded on 15 December 2026 on the sidelines of the G20 Summit in Miami, with Piyush Goyal and US Trade Representative Jamieson Greer, in the presence of PM Modi and President Trump.",
+        "steps": [
+          "The G20 Summit was held at Doral, Miami, on 14–15 December 2026.",
+          "The other summits were held earlier in the year."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-current-affairs-04",
+        "prompt": "Catherine Pollard, appointed caretaker UN Secretary-General for 1 January–28 February 2027, is a national of which country?",
+        "options": [
+          "Jamaica",
+          "Ghana",
+          "Guyana",
+          "Trinidad and Tobago",
+          "Barbados"
+        ],
+        "answer": "C",
+        "explanation": "Catherine Pollard of Guyana, a UN Under-Secretary-General, was appointed by the General Assembly on 23 December 2026 by acclamation. She is the first woman to lead the UN, though only as a caretaker.",
+        "steps": [
+          "Recall: Pollard – Guyana – caretaker – 1 January to 28 February 2027."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-current-affairs-05",
+        "prompt": "Who took charge as Managing Director and CEO of HDFC Bank on 27 October 2026?",
+        "options": [
+          "Anup Kumar Saha",
+          "Sashidhar Jagdishan",
+          "Ashok Vaswani",
+          "Sandeep Bakhshi",
+          "Anup Bagchi"
+        ],
+        "answer": "E",
+        "explanation": "Anup Bagchi, earlier MD & CEO of ICICI Prudential Life, became HDFC Bank's MD & CEO for three years from 27 October 2026, succeeding Sashidhar Jagdishan. He is the first outsider to head HDFC Bank.",
+        "steps": [
+          "Jagdishan was the outgoing CEO; Saha is Kotak's new CEO; Vaswani is Kotak's outgoing CEO; Bakhshi heads ICICI Bank.",
+          "Answer: Anup Bagchi."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-current-affairs-06",
+        "prompt": "Who becomes MD and CEO of Kotak Mahindra Bank from 1 January 2027?",
+        "options": [
+          "Anup Kumar Saha",
+          "Anup Bagchi",
+          "Uday Kotak",
+          "Ashok Vaswani",
+          "Dipak Gupta"
+        ],
+        "answer": "A",
+        "explanation": "The RBI approved Anup Kumar Saha (earlier with Bajaj Finance, now a whole-time director at Kotak) as Kotak Mahindra Bank's MD & CEO for three years from 1 January 2027, succeeding Ashok Vaswani, whose term ends on 31 December 2026.",
+        "steps": [
+          "Two 'Anups' in 2026: Bagchi → HDFC Bank (Oct 2026); Saha → Kotak (Jan 2027)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-current-affairs-07",
+        "prompt": "What was India's wholesale price (WPI) inflation for November 2026, released on 14 December 2026?",
+        "options": [
+          "6.17%",
+          "9.35%",
+          "12.29%",
+          "11.92%",
+          "31.22%"
+        ],
+        "answer": "D",
+        "explanation": "WPI inflation eased to 11.92% in November 2026 from 12.29% in October. Fuel and power inflation was 31.22% and primary articles 9.35%. 6.17% is November's CPI (retail) inflation.",
+        "steps": [
+          "12.29% is October's WPI; 6.17% is CPI; 31.22% and 9.35% are sub-groups.",
+          "Answer: 11.92%."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-current-affairs-08",
+        "prompt": "By how much did India's Index of Industrial Production (IIP) grow in November 2026, as per the quick estimates released on 28 December 2026?",
+        "options": [
+          "13.2%",
+          "7.1%",
+          "2.8%",
+          "14.2%",
+          "7.9%"
+        ],
+        "answer": "C",
+        "explanation": "IIP growth slowed to 2.8% in November 2026 from 13.2% in October (later revised to 14.2%); the ministry linked it to the festive calendar reducing working days. April–November 2026-27 growth was 7.1%. 7.9% is Q2 GDP growth.",
+        "steps": [
+          "13.2%/14.2% belong to October; 7.1% is the April–November total; 7.9% is GDP.",
+          "Answer: 2.8%."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-current-affairs-09",
+        "prompt": "Which statement about the men's Asian Champions Trophy hockey 2026 is correct?",
+        "options": [
+          "India beat Japan 4–1 in the final at Mohali, winning a record sixth title",
+          "India beat China 3–1 in the final at Bhopal",
+          "Japan beat India 2–1 in the final at Mohali",
+          "India beat South Korea 3–2 in the final at Jalandhar",
+          "Malaysia won the title, beating India in the final"
+        ],
+        "answer": "A",
+        "explanation": "On 5 November 2026, India beat Japan 4–1 in Mohali for a record-extending sixth men's Asian Champions Trophy title, their third in a row. India beating China 3–1 in Bhopal was the WOMEN's final.",
+        "steps": [
+          "Men: Mohali, Japan, 4–1, sixth title. Women: Bhopal, China, 3–1, fourth title.",
+          "Option B is the women's result, so it does not answer the question."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-current-affairs-10",
+        "prompt": "India's women's hockey team beat China 3–1 in Bhopal on 28 November 2026 to win the Women's Asian Champions Trophy. Which title number was this for India?",
+        "options": [
+          "Second",
+          "Third",
+          "Fifth",
+          "First",
+          "Fourth"
+        ],
+        "answer": "E",
+        "explanation": "It was India's record fourth Women's Asian Champions Trophy title. Deepika scored twice and Ishika once after China led at half-time.",
+        "steps": [
+          "Men's ACT title = 6th; women's ACT title = 4th (a record)."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-ga-current-affairs-11",
+        "prompt": "India won the ICC Men's T20 World Cup 2026 at Ahmedabad on 8 March 2026 by beating which team by 96 runs?",
+        "options": [
+          "Australia",
+          "South Africa",
+          "England",
+          "New Zealand",
+          "Pakistan"
+        ],
+        "answer": "D",
+        "explanation": "India (255/5) beat New Zealand (159) by 96 runs. India became the first team to win three men's T20 World Cups, the first to defend the title and the first to win it at home. Jasprit Bumrah (4/15) was player of the final.",
+        "steps": [
+          "Final: India vs New Zealand, Narendra Modi Stadium, Ahmedabad, 8 March 2026."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-current-affairs-12",
+        "prompt": "INS Amini, commissioned into the Indian Navy at Visakhapatnam on 18 December 2026, is:",
+        "options": [
+          "An aircraft carrier",
+          "A nuclear-powered submarine",
+          "An anti-submarine warfare shallow water craft",
+          "A stealth frigate",
+          "A survey vessel"
+        ],
+        "answer": "C",
+        "explanation": "INS Amini is an anti-submarine warfare shallow water craft (ASW SWC) built by GRSE, with over 88% indigenous content. A diving support craft, DSC A22, was commissioned at the same ceremony.",
+        "steps": [
+          "Remember: Amini → ASW shallow water craft → Visakhapatnam → 18 December 2026."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-mpc-2026": [
+      {
+        "id": "ext-rga-ga-mpc-01",
+        "prompt": "Suppose the MPC cuts the repo rate by 50 bps from its level after the 4 December 2026 policy, keeping the corridor unchanged. What will the SDF rate be?",
+        "options": [
+          "5.50%",
+          "5.75%",
+          "5.25%",
+          "5.00%",
+          "6.25%"
+        ],
+        "answer": "C",
+        "explanation": "Repo after December 2026 = 6.00%. A 50 bps cut makes it 5.50%. SDF = repo − 0.25 = 5.25%.",
+        "steps": [
+          "New repo = 6.00 − 0.50 = 5.50%.",
+          "SDF = 5.50 − 0.25 = 5.25%. (5.50% is the new repo; 5.75% is the SDF today.)"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-mpc-02",
+        "prompt": "Which number was the MPC meeting held on 2–4 December 2026?",
+        "options": [
+          "59th",
+          "62nd",
+          "63rd",
+          "64th",
+          "65th"
+        ],
+        "answer": "D",
+        "explanation": "The six 2026 meetings were the 59th (Feb), 60th (Apr), 61st (Jun), 62nd (Aug), 63rd (Oct) and 64th (Dec).",
+        "steps": [
+          "February 2026 was the 59th; add one for each meeting: Apr 60, Jun 61, Aug 62, Oct 63, Dec 64."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-ga-mpc-03",
+        "prompt": "At which 2026 meeting did the MPC raise the repo rate for the first time?",
+        "options": [
+          "February",
+          "April",
+          "August",
+          "December",
+          "October"
+        ],
+        "answer": "E",
+        "explanation": "The repo rate was held at 5.25% in February, April, June and August 2026. On 5–7 October 2026 it was raised by 25 bps to 5.50%; in December it was raised again by 50 bps.",
+        "steps": [
+          "H-H-H-H-U-U: the first 'Up' is the fifth meeting, October."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-mpc-04",
+        "prompt": "What real GDP growth for 2026-27 did the RBI project at its October 2026 policy?",
+        "options": [
+          "6.9%",
+          "7.1%",
+          "7.5%",
+          "6.6%",
+          "6.7%"
+        ],
+        "answer": "B",
+        "explanation": "Projection ladder: April 6.9% → June 6.6% → August 6.7% → October 7.1% → December 7.5%.",
+        "steps": [
+          "Use the ladder: October = 7.1%. 7.5% is December's figure."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-mpc-05",
+        "prompt": "In December 2026, what CPI inflation did the RBI project for the third quarter (October–December) of 2026-27?",
+        "options": [
+          "6.3%",
+          "5.3%",
+          "6.1%",
+          "4.6%",
+          "6.0%"
+        ],
+        "answer": "A",
+        "explanation": "In December 2026 the RBI projected CPI at 6.3% for Q3 and 6.1% for Q4 of 2026-27; the full-year projection was 5.3%.",
+        "steps": [
+          "5.3% is the full-year number; 6.1% is Q4; 4.6% is April's full-year projection.",
+          "Q3 = 6.3%."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-ga-mpc-06",
+        "prompt": "Who was the RBI officer nominated by the Central Board as a member of the MPC in December 2026?",
+        "options": [
+          "Rohit Jain",
+          "Poonam Gupta",
+          "Swaminathan J.",
+          "Indranil Bhattacharyya",
+          "Saugata Bhattacharya"
+        ],
+        "answer": "D",
+        "explanation": "The three RBI members are the Governor (Sanjay Malhotra), the Deputy Governor in charge of monetary policy (Poonam Gupta) and one officer nominated by the Central Board — Executive Director Indranil Bhattacharyya. Saugata Bhattacharya is an external member.",
+        "steps": [
+          "Poonam Gupta sits as the Deputy Governor in charge of monetary policy, not as the nominated officer.",
+          "Rohit Jain and Swaminathan J. are Deputy Governors who are not on the MPC."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-mpc-07",
+        "prompt": "The minutes of an MPC meeting are published on which day after the meeting?",
+        "options": [
+          "7th day",
+          "10th day",
+          "21st day",
+          "30th day",
+          "14th day"
+        ],
+        "answer": "E",
+        "explanation": "The RBI Act requires the minutes to be published on the 14th day after each MPC meeting.",
+        "steps": [
+          "Remember 'two weeks later' = 14th day."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-mpc-08",
+        "prompt": "What is the width of the policy rate corridor between the SDF rate and the MSF rate?",
+        "options": [
+          "25 bps",
+          "75 bps",
+          "50 bps",
+          "100 bps",
+          "40 bps"
+        ],
+        "answer": "C",
+        "explanation": "SDF = repo − 25 bps and MSF = repo + 25 bps, so MSF − SDF = 50 bps. After December 2026: 6.25% − 5.75% = 0.50.",
+        "steps": [
+          "25 below + 25 above = 50 bps."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-rbi-monetary-policy": [
+      {
+        "id": "ext-rga-ga-rbi-monetary-policy-01",
+        "prompt": "Banks maintain the Cash Reserve Ratio (CRR) with the RBI under which section of the RBI Act, 1934?",
+        "options": [
+          "Section 42",
+          "Section 24",
+          "Section 35A",
+          "Section 45ZB",
+          "Section 22"
+        ],
+        "answer": "A",
+        "explanation": "CRR is under Section 42 of the RBI Act. SLR is under Section 24 of the Banking Regulation Act; 35A (BR Act) gives the RBI power to issue directions; 45ZB (RBI Act) sets up the MPC; Section 22 of the RBI Act gives it the sole right to issue notes.",
+        "steps": [
+          "C for Central bank's Act: CRR → RBI Act, Section 42.",
+          "SLR → BR Act, Section 24."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-rbi-monetary-policy-02",
+        "prompt": "A bank has NDTL of ₹4,000 crore. If the RBI raises the CRR by 50 bps, how much extra cash must the bank keep with the RBI?",
+        "options": [
+          "₹2 crore",
+          "₹200 crore",
+          "₹20 crore",
+          "₹40 crore",
+          "₹50 crore"
+        ],
+        "answer": "C",
+        "explanation": "Extra cash = NDTL × change ÷ 100 = 4,000 × 0.5 ÷ 100 = ₹20 crore.",
+        "steps": [
+          "50 bps = 0.5 percentage point.",
+          "4,000 × 0.5 ÷ 100 = 20."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-rbi-monetary-policy-03",
+        "prompt": "Which of the following ABSORBS liquidity from the banking system instead of adding it?",
+        "options": [
+          "Open market purchase of government securities",
+          "A cut in the CRR",
+          "A variable rate repo auction",
+          "Banks parking funds under the Standing Deposit Facility",
+          "Banks borrowing under the Marginal Standing Facility"
+        ],
+        "answer": "D",
+        "explanation": "Under the SDF, banks deposit surplus money with the RBI, so money leaves the system. OMO purchases, CRR cuts, repo auctions and MSF borrowing all give money to banks.",
+        "steps": [
+          "Ask: does money go TO the RBI (absorb) or FROM the RBI (inject)?",
+          "Only the SDF sends money to the RBI."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-rbi-monetary-policy-04",
+        "prompt": "Which rate is kept aligned with (equal to) the Marginal Standing Facility rate?",
+        "options": [
+          "Repo rate",
+          "SDF rate",
+          "Fixed rate reverse repo",
+          "MCLR",
+          "Bank Rate"
+        ],
+        "answer": "E",
+        "explanation": "The Bank Rate is aligned with the MSF rate (repo + 25 bps). After December 2026 both are 6.25%.",
+        "steps": [
+          "MSF = Bank Rate = repo + 0.25."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-rbi-monetary-policy-05",
+        "prompt": "In which year did the RBI introduce the Standing Deposit Facility (SDF) as the floor of the liquidity adjustment corridor?",
+        "options": [
+          "2016",
+          "2022",
+          "2019",
+          "2020",
+          "2024"
+        ],
+        "answer": "B",
+        "explanation": "The SDF was introduced in April 2022, replacing the fixed rate reverse repo as the floor. Its key feature is that the RBI absorbs money without giving government securities as collateral.",
+        "steps": [
+          "SDF = 2022 (power given by the Finance Act, 2018 amendment to the RBI Act)."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "rga-rbi-regulation-2026": [
+      {
+        "id": "ext-rga-ga-rbi-regulation-01",
+        "prompt": "On which date did the RBI issue the Universal Banks (Licensing) Amendment Guidelines, 2026, which set rules for small finance banks to become universal banks?",
+        "options": [
+          "1 April 2026",
+          "24 June 2026",
+          "3 December 2026",
+          "22 December 2026",
+          "1 January 2027"
+        ],
+        "answer": "C",
+        "explanation": "The guidelines (RBI/DOR/2026-27/321) were issued on 3 December 2026 and came into force immediately.",
+        "steps": [
+          "Date ladder: 1 Apr (DICGC, gold) → 24 Jun (fraud directions issued) → 3 Dec (SFB → universal) → 22 Dec (control functions) → 1 Jan 2027 (fraud directions effective)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-rbi-regulation-02",
+        "prompt": "Under the December 2026 guidelines, what minimum average total assets (over the previous four quarters) must a small finance bank have to apply to become a universal bank?",
+        "options": [
+          "₹10,000 crore",
+          "₹20,000 crore",
+          "₹25,000 crore",
+          "₹1,000 crore",
+          "₹50,000 crore"
+        ],
+        "answer": "E",
+        "explanation": "The SFB needs average total assets of ₹50,000 crore or more over the previous four quarters, along with net worth of at least ₹1,000 crore.",
+        "steps": [
+          "'5-1,000-50,000-3-1': ₹1,000 crore is net worth, ₹50,000 crore is average assets."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-ga-rbi-regulation-03",
+        "prompt": "Which of these is NOT allowed for a small finance bank converting to a universal bank under the December 2026 guidelines?",
+        "options": [
+          "Bringing in a new promoter during the transition",
+          "Having its shares listed on a stock exchange",
+          "Having made a net profit in the last two financial years",
+          "Having net worth of ₹1,000 crore or more",
+          "Having a five-year satisfactory track record"
+        ],
+        "answer": "A",
+        "explanation": "B to E are eligibility conditions. New promoters or a change in promoters are not allowed during the transition; existing promoters continue.",
+        "steps": [
+          "Listing, profit, net worth and track record are required.",
+          "A new promoter is not permitted — answer A."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-ga-rbi-regulation-04",
+        "prompt": "The Universal Banks (Licensing) Amendment Guidelines, 2026 were issued under which section of the Banking Regulation Act, 1949?",
+        "options": [
+          "Section 5(b)",
+          "Section 22",
+          "Section 24",
+          "Section 35A",
+          "Section 45"
+        ],
+        "answer": "B",
+        "explanation": "Section 22 of the BR Act deals with licensing of banking companies. 5(b) defines banking; 24 is SLR; 35A gives power to issue directions.",
+        "steps": [
+          "Licence → Section 22 (BR Act)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-rbi-regulation-05",
+        "prompt": "On 22 December 2026 the RBI issued final amendment directions harmonising which of the following across regulated entities?",
+        "options": [
+          "KYC norms for small accounts",
+          "Priority sector targets",
+          "Deposit insurance premiums",
+          "Control functions — risk management, compliance and internal audit",
+          "Gold loan LTV caps"
+        ],
+        "answer": "D",
+        "explanation": "The directions harmonise control functions: the Chief Risk Officer, Chief Compliance Officer and Head of Internal Audit must work independently and without conflict of interest, with risk-based internal audit. They followed a draft of 10 June 2026.",
+        "steps": [
+          "Control functions = the three 'checkers' inside a bank: risk, compliance, audit."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-rbi-regulation-06",
+        "prompt": "Under the RBI's gold loan directions, what is the maximum loan-to-value (LTV) ratio for a gold loan of ₹6 lakh?",
+        "options": [
+          "85%",
+          "80%",
+          "90%",
+          "70%",
+          "75%"
+        ],
+        "answer": "E",
+        "explanation": "LTV caps: up to ₹2.5 lakh → 85%; ₹2.5–5 lakh → 80%; above ₹5 lakh → 75%. ₹6 lakh is above ₹5 lakh, so 75%.",
+        "steps": [
+          "'85-80-75': bigger loan, smaller percentage.",
+          "₹6 lakh > ₹5 lakh → 75%."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-rbi-regulation-07",
+        "prompt": "A borrower pledges gold worth ₹5 lakh and wants a loan in the ₹2.5–5 lakh slab. Ignoring interest, what is the largest loan allowed under the RBI's LTV cap?",
+        "options": [
+          "₹4.25 lakh",
+          "₹4 lakh",
+          "₹3.75 lakh",
+          "₹5 lakh",
+          "₹3.5 lakh"
+        ],
+        "answer": "B",
+        "explanation": "For loans of ₹2.5–5 lakh the cap is 80%. 80% of ₹5 lakh = ₹4 lakh, which is inside the slab.",
+        "steps": [
+          "Cap = 80% for the ₹2.5–5 lakh slab.",
+          "5 × 0.80 = ₹4 lakh. ₹4.25 lakh would need 85%, which is only for loans up to ₹2.5 lakh."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-ga-rbi-regulation-08",
+        "prompt": "Under the Banking Laws (Amendment) Act, 2025, what kind of nomination is allowed for articles in safe custody and safety lockers?",
+        "options": [
+          "Only simultaneous nomination",
+          "Up to ten nominees together",
+          "Only successive nomination",
+          "No nomination at all",
+          "Both simultaneous and successive nomination"
+        ],
+        "answer": "C",
+        "explanation": "For deposit accounts, up to four nominees can be named either simultaneously (fixed shares) or successively. For safe custody articles and lockers, only successive nomination is allowed.",
+        "steps": [
+          "Deposits: simultaneous OR successive. Lockers: successive only."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-ga-rbi-regulation-09",
+        "prompt": "The RBI's consolidation of November 2025 produced 244 Master Directions for how many types of regulated entities?",
+        "options": [
+          "11",
+          "7",
+          "9",
+          "15",
+          "21"
+        ],
+        "answer": "A",
+        "explanation": "More than 9,000 circulars were consolidated into 244 function-wise Master Directions for 11 types of regulated entities.",
+        "steps": [
+          "9,000 → 244 for 11 types."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-rbi-regulation-10",
+        "prompt": "The RBI's revised customer-liability directions of 24 June 2026 on fraudulent electronic banking transactions apply to how many types of banks?",
+        "options": [
+          "5",
+          "9",
+          "11",
+          "7",
+          "4"
+        ],
+        "answer": "D",
+        "explanation": "They cover seven types: commercial, small finance, payments, local area, regional rural, urban co-operative and rural co-operative banks. They take effect on 1 January 2027.",
+        "steps": [
+          "7 types of banks; 11 types of entities is the Master Direction number — do not mix them."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "rga-schemes-2026": [
+      {
+        "id": "ext-rga-ga-schemes-01",
+        "prompt": "What is the outlay of Sagarmala 2.0, approved by the Union Cabinet on 9 December 2026?",
+        "options": [
+          "₹84,084 crore",
+          "₹8,872.85 crore",
+          "₹30,000 crore",
+          "₹10,000 crore",
+          "₹99,446 crore"
+        ],
+        "answer": "B",
+        "explanation": "Sagarmala 2.0 was approved with ₹8,872.85 crore for 10 years. ₹84,084 crore is Samudra Manthan; ₹30,000 crore is the DoNER schemes; ₹10,000 crore is the private investment targeted by the Heritage PPP policy; ₹99,446 crore is PM-VBRY.",
+        "steps": [
+          "'Heritage – Harbour – Hills' (9 Dec 2026): Harbour = Sagarmala 2.0 = ₹8,872.85 crore."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-schemes-02",
+        "prompt": "Under the National Policy for Heritage PPP (approved 9 December 2026), the number of ticketed centrally protected monuments is to rise from 144 to:",
+        "options": [
+          "250",
+          "1,000",
+          "3,600",
+          "500",
+          "300"
+        ],
+        "answer": "D",
+        "explanation": "Ticketed monuments are to rise from 144 to 500 in phases, with about ₹10,000 crore of private investment over three years; the government keeps control of conservation.",
+        "steps": [
+          "Heritage PPP: 144 → 500."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-schemes-03",
+        "prompt": "The Cabinet decision of 9 December 2026 continued the central sector schemes of the Ministry of DoNER for which period?",
+        "options": [
+          "2025-26 to 2029-30",
+          "2026-27 to 2035-36",
+          "2021-22 to 2025-26",
+          "2027-28 to 2031-32",
+          "2026-27 to 2030-31"
+        ],
+        "answer": "E",
+        "explanation": "The schemes were continued for the 16th Finance Commission cycle, 2026-27 to 2030-31, with a total of ₹30,000 crore (₹20,000 crore approved first).",
+        "steps": [
+          "16th Finance Commission cycle = 2026-27 to 2030-31."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-schemes-04",
+        "prompt": "From where was the 24th instalment of PM-KISAN released on 30 October 2026?",
+        "options": [
+          "Varanasi, Uttar Pradesh",
+          "Bhagalpur, Bihar",
+          "Banaskantha, Gujarat",
+          "Yavatmal, Maharashtra",
+          "Navsari, Gujarat"
+        ],
+        "answer": "C",
+        "explanation": "The 24th instalment (over ₹18,690 crore to about 9.34 crore farmers) was released from Banaskantha, Gujarat.",
+        "steps": [
+          "24th instalment → Banaskantha (30 October 2026)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-schemes-05",
+        "prompt": "When PMJDY completed 12 years in August 2026, about how many Jan Dhan accounts were held by women?",
+        "options": [
+          "32.92 crore",
+          "18.5 crore",
+          "41.29 crore",
+          "59.09 crore",
+          "25 crore"
+        ],
+        "answer": "A",
+        "explanation": "Of about 59.09 crore accounts, about 32.92 crore were held by women. 41.29 crore is the number of RuPay cards.",
+        "steps": [
+          "59.09 = total accounts; 41.29 = RuPay cards; 32.92 = women's accounts."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-ga-schemes-06",
+        "prompt": "What guaranteed monthly pension does Atal Pension Yojana offer after age 60?",
+        "options": [
+          "₹500 to ₹2,000",
+          "₹1,000 to ₹5,000",
+          "₹2,000 to ₹10,000",
+          "A fixed ₹3,000",
+          "₹1,000 to ₹10,000"
+        ],
+        "answer": "B",
+        "explanation": "APY gives a guaranteed pension of ₹1,000 to ₹5,000 a month from age 60, depending on the contribution; joining age is 18–40; regulated by PFRDA.",
+        "steps": [
+          "APY: 18–40 to join, ₹1,000–5,000 pension, PFRDA."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-schemes-07",
+        "prompt": "After the restructuring of PM SVANidhi in August 2025, what is the first-tranche loan for a street vendor?",
+        "options": [
+          "₹10,000",
+          "₹20,000",
+          "₹50,000",
+          "₹15,000",
+          "₹25,000"
+        ],
+        "answer": "D",
+        "explanation": "The first loan was raised from ₹10,000 to ₹15,000; lending was extended to 31 March 2030 with an outlay of ₹7,332 crore.",
+        "steps": [
+          "Old first loan ₹10,000 → new ₹15,000."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-schemes-08",
+        "prompt": "In which year was Stand-Up India, which gives loans of ₹10 lakh to ₹1 crore to SC/ST and women entrepreneurs, launched?",
+        "options": [
+          "2014",
+          "2015",
+          "2019",
+          "2020",
+          "2016"
+        ],
+        "answer": "E",
+        "explanation": "Stand-Up India was launched on 5 April 2016 for greenfield enterprises of SC/ST and women entrepreneurs.",
+        "steps": [
+          "Year chain: 2014 Jan Dhan → 2015 insurance/pension/Mudra → 2016 Stand-Up India."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-schemes-09",
+        "prompt": "'Samudra Manthan', approved by the Cabinet on 31 July 2026 with an outlay of ₹84,084 crore up to 2030-31, is a:",
+        "options": [
+          "National Offshore Exploration Scheme",
+          "Deep-sea fishing subsidy scheme",
+          "Coastal shipping scheme",
+          "Sea-water desalination mission",
+          "Port-led industrial corridor scheme"
+        ],
+        "answer": "A",
+        "explanation": "Samudra Manthan is the National Offshore Exploration Scheme, with ₹84,084 crore up to 2030-31.",
+        "steps": [
+          "Samudra Manthan = 'churning of the ocean' → exploring the sea bed for oil, gas and minerals."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-schemes-10",
+        "prompt": "PM Dhan-Dhaanya Krishi Yojana brings together how many existing schemes?",
+        "options": [
+          "11",
+          "24",
+          "36",
+          "100",
+          "50"
+        ],
+        "answer": "C",
+        "explanation": "It merges 36 schemes of 11 departments and covers 100 low-performing districts with ₹24,000 crore a year for six years.",
+        "steps": [
+          "36 schemes, 11 departments, 100 districts, ₹24,000 crore a year."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-banking-terms": [
+      {
+        "id": "ext-rga-ga-banking-terms-01",
+        "prompt": "According to the RBI's Report on Trend and Progress of Banking in India 2025-26 (28 December 2026), what was the gross NPA ratio of scheduled commercial banks at end-September 2026?",
+        "options": [
+          "2.6%",
+          "1.7%",
+          "0.3%",
+          "1.5%",
+          "3.0%"
+        ],
+        "answer": "D",
+        "explanation": "The GNPA ratio fell to a multi-decadal low of 1.5% at end-September 2026, from 1.7% at end-March 2026.",
+        "steps": [
+          "1.7% is the March 2026 figure; 1.5% is September 2026."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-banking-terms-02",
+        "prompt": "As per the same report, what was the capital to risk-weighted assets ratio (CRAR) of scheduled commercial banks at end-September 2026?",
+        "options": [
+          "11.5%",
+          "9.0%",
+          "15.2%",
+          "19.1%",
+          "17.6%"
+        ],
+        "answer": "E",
+        "explanation": "CRAR was 17.6% at 30 September 2026 (17.7% in March 2026) — well above the 11.5% needed (9% minimum + 2.5% buffer).",
+        "steps": [
+          "9% and 11.5% are the regulatory minimums, not the actual level."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-ga-banking-terms-03",
+        "prompt": "A loan instalment has been overdue for 45 days. How is the account classified?",
+        "options": [
+          "SMA-0",
+          "SMA-1",
+          "SMA-2",
+          "Sub-standard asset",
+          "Doubtful asset"
+        ],
+        "answer": "B",
+        "explanation": "SMA-0 = 1–30 days, SMA-1 = 31–60 days, SMA-2 = 61–90 days. 45 days falls in SMA-1; it is not yet an NPA.",
+        "steps": [
+          "Count in 30s: 45 is between 31 and 60 → SMA-1."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-banking-terms-04",
+        "prompt": "A bank has gross NPAs of ₹800 crore and provisions of ₹600 crore. What is its Provision Coverage Ratio (PCR)?",
+        "options": [
+          "25%",
+          "60%",
+          "75%",
+          "80%",
+          "133%"
+        ],
+        "answer": "C",
+        "explanation": "PCR = provisions ÷ gross NPA × 100 = 600 ÷ 800 × 100 = 75%. Net NPA = 800 − 600 = ₹200 crore.",
+        "steps": [
+          "PCR = 600/800 = 0.75 = 75%.",
+          "25% is net NPA as a share of gross NPA; 133% is the ratio turned upside down."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-banking-terms-05",
+        "prompt": "A bank has savings deposits of ₹300 crore, current deposits of ₹100 crore and term deposits of ₹600 crore. What is its CASA ratio?",
+        "options": [
+          "40%",
+          "30%",
+          "60%",
+          "66.7%",
+          "10%"
+        ],
+        "answer": "A",
+        "explanation": "CASA = (current + savings) ÷ total deposits = (100 + 300) ÷ 1,000 = 40%.",
+        "steps": [
+          "CASA = 400; total = 1,000; ratio = 40%."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-banking-terms-06",
+        "prompt": "Which lending benchmark system became mandatory from 1 October 2019 for new floating-rate retail and MSE loans?",
+        "options": [
+          "BPLR",
+          "Base rate",
+          "MCLR",
+          "External Benchmark Lending Rate (EBLR)",
+          "Prime Lending Rate"
+        ],
+        "answer": "D",
+        "explanation": "From 1 October 2019 banks had to link new floating-rate retail and MSE loans to an external benchmark such as the RBI's repo rate (EBLR).",
+        "steps": [
+          "Order: BPLR → Base rate (2010) → MCLR (2016) → EBLR (2019)."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-banking-terms-07",
+        "prompt": "A bank has Tier 1 capital of ₹90 crore, Tier 2 capital of ₹30 crore and risk-weighted assets of ₹1,000 crore. What is its CRAR?",
+        "options": [
+          "9%",
+          "12%",
+          "11.5%",
+          "3%",
+          "120%"
+        ],
+        "answer": "B",
+        "explanation": "CRAR = (Tier 1 + Tier 2) ÷ RWA × 100 = 120 ÷ 1,000 × 100 = 12%.",
+        "steps": [
+          "Add both tiers: 90 + 30 = 120.",
+          "120 ÷ 1,000 = 12%."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-banking-terms-08",
+        "prompt": "What capital conservation buffer must Indian banks keep over the minimum CRAR of 9%?",
+        "options": [
+          "1%",
+          "2%",
+          "3.5%",
+          "0.5%",
+          "2.5%"
+        ],
+        "answer": "E",
+        "explanation": "Banks keep a 2.5% capital conservation buffer, so the total requirement is 9% + 2.5% = 11.5%.",
+        "steps": [
+          "9 + 2.5 = 11.5."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-banking-terms-09",
+        "prompt": "A cheque becomes 'stale' if it is presented after how long from its date?",
+        "options": [
+          "1 month",
+          "6 months",
+          "3 months",
+          "12 months",
+          "15 days"
+        ],
+        "answer": "C",
+        "explanation": "Since April 2012 a cheque is valid for 3 months from its date; after that it is stale and will not be paid.",
+        "steps": [
+          "Cheque validity = 3 months."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-banking-terms-10",
+        "prompt": "Under Basel III, the Liquidity Coverage Ratio (LCR) requires banks to hold high-quality liquid assets to cover net cash outflows over a stress period of:",
+        "options": [
+          "30 days",
+          "7 days",
+          "90 days",
+          "1 year",
+          "15 days"
+        ],
+        "answer": "A",
+        "explanation": "LCR covers 30 days of stressed net cash outflows. The Net Stable Funding Ratio (NSFR) looks at a one-year horizon.",
+        "steps": [
+          "LCR = short term (30 days); NSFR = long term (1 year)."
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "rga-financial-institutions": [
+      {
+        "id": "ext-rga-ga-financial-institutions-01",
+        "prompt": "MUDRA (Micro Units Development and Refinance Agency) is a subsidiary of:",
+        "options": [
+          "NABARD",
+          "RBI",
+          "SIDBI",
+          "SBI",
+          "EXIM Bank"
+        ],
+        "answer": "C",
+        "explanation": "MUDRA is a wholly owned subsidiary of SIDBI. It refinances banks, NBFCs and MFIs that give Mudra loans to micro units.",
+        "steps": [
+          "Small units → small-industry bank → SIDBI."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-financial-institutions-02",
+        "prompt": "In which year was the Export-Import Bank of India (EXIM Bank) set up?",
+        "options": [
+          "1964",
+          "1975",
+          "1988",
+          "1982",
+          "1990"
+        ],
+        "answer": "D",
+        "explanation": "EXIM Bank was set up in 1982, the same year as NABARD.",
+        "steps": [
+          "1982 twins: NABARD and EXIM."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-financial-institutions-03",
+        "prompt": "Where is the head office of the National Housing Bank (NHB)?",
+        "options": [
+          "Mumbai",
+          "Lucknow",
+          "Hyderabad",
+          "Kolkata",
+          "New Delhi"
+        ],
+        "answer": "E",
+        "explanation": "NHB (set up in 1988) has its head office in New Delhi — one of the exceptions to the 'Mumbai by default' rule.",
+        "steps": [
+          "Exceptions: SIDBI Lucknow, IRDAI Hyderabad, PFRDA and NHB New Delhi, IFSCA Gandhinagar."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-financial-institutions-04",
+        "prompt": "Meena has ₹3 lakh in a savings account and a ₹3 lakh FD in her own name in Bank A, plus a ₹4 lakh FD held jointly with her husband in the same bank. Bank A fails. How much is insured by DICGC in total?",
+        "options": [
+          "₹5 lakh",
+          "₹10 lakh",
+          "₹9 lakh",
+          "₹6 lakh",
+          "₹8 lakh"
+        ],
+        "answer": "C",
+        "explanation": "Deposits in different capacities are insured separately. Own name: 3 + 3 = ₹6 lakh → insured ₹5 lakh. Joint account: ₹4 lakh → insured ₹4 lakh. Total ₹9 lakh.",
+        "steps": [
+          "Group by capacity: individual (₹6 lakh) and joint (₹4 lakh).",
+          "Cap each group at ₹5 lakh: 5 + 4 = ₹9 lakh."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-ga-financial-institutions-05",
+        "prompt": "Which of these is a credit rating agency and NOT a credit information company (credit bureau)?",
+        "options": [
+          "ICRA",
+          "TransUnion CIBIL",
+          "Equifax",
+          "Experian",
+          "CRIF High Mark"
+        ],
+        "answer": "A",
+        "explanation": "ICRA rates companies' debt. CIBIL, Equifax, Experian and CRIF High Mark are the four credit bureaus licensed by the RBI.",
+        "steps": [
+          "Bureau = people's past; rating agency = paper's risk."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-financial-institutions-06",
+        "prompt": "The National Bank for Financing Infrastructure and Development (NaBFID) was set up under an Act passed in which year?",
+        "options": [
+          "2019",
+          "2021",
+          "2020",
+          "2022",
+          "2018"
+        ],
+        "answer": "B",
+        "explanation": "NaBFID was set up under the NaBFID Act, 2021 to provide long-term finance for infrastructure.",
+        "steps": [
+          "Third wave: PFRDA 2013 → IFSCA 2020 → NaBFID 2021."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-financial-institutions-07",
+        "prompt": "Credit bureaus in India are licensed under the Credit Information Companies (Regulation) Act of which year?",
+        "options": [
+          "2002",
+          "2007",
+          "2010",
+          "2005",
+          "1999"
+        ],
+        "answer": "D",
+        "explanation": "The Credit Information Companies (Regulation) Act was passed in 2005; the RBI licenses CICs under it.",
+        "steps": [
+          "CIC Act = 2005."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-financial-institutions-08",
+        "prompt": "In which year was the International Financial Services Centres Authority (IFSCA) established?",
+        "options": [
+          "2015",
+          "2018",
+          "2020",
+          "2021",
+          "2013"
+        ],
+        "answer": "C",
+        "explanation": "IFSCA was established in 2020 at GIFT City, Gandhinagar, as a unified regulator for financial services in IFSCs.",
+        "steps": [
+          "IFSCA 2020, NaBFID 2021 — the two newest bodies."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-financial-institutions-09",
+        "prompt": "DICGC came into being in 1978 through the merger of which two bodies?",
+        "options": [
+          "DIC and Unit Trust of India",
+          "DIC and Credit Guarantee Corporation of India",
+          "IDBI and SIDBI",
+          "NABARD and DIC",
+          "RBI's Banking Department and LIC"
+        ],
+        "answer": "B",
+        "explanation": "The Deposit Insurance Corporation (DIC, 1962) and the Credit Guarantee Corporation of India (CGCI, 1971) were merged in 1978 to form the Deposit Insurance and Credit Guarantee Corporation (DICGC).",
+        "steps": [
+          "The name itself says it: Deposit Insurance + Credit Guarantee."
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "ext-rga-ga-financial-institutions-10",
+        "prompt": "When SIDBI was set up in 1990, it was a wholly owned subsidiary of which institution?",
+        "options": [
+          "IDBI",
+          "RBI",
+          "NABARD",
+          "SBI",
+          "ICICI"
+        ],
+        "answer": "A",
+        "explanation": "SIDBI was set up on 2 April 1990 as a wholly owned subsidiary of IDBI; it was later delinked from IDBI.",
+        "steps": [
+          "Industrial bank (IDBI) → small-industry bank (SIDBI)."
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "rga-indian-economy": [
+      {
+        "id": "ext-rga-ga-indian-economy-01",
+        "prompt": "What is the base year of the new GDP series released on 27 February 2026?",
+        "options": [
+          "2022-23",
+          "2011-12",
+          "2017-18",
+          "2024",
+          "2020-21"
+        ],
+        "answer": "A",
+        "explanation": "The new national accounts series uses 2022-23 as the base year, replacing 2011-12. (2024 is the base year of the new CPI series.)",
+        "steps": [
+          "GDP base 2022-23; CPI base 2024 = 100."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-indian-economy-02",
+        "prompt": "GVA at basic prices is ₹500 crore, product taxes are ₹60 crore and product subsidies are ₹15 crore. What is GDP at market prices?",
+        "options": [
+          "₹575 crore",
+          "₹545 crore",
+          "₹515 crore",
+          "₹560 crore",
+          "₹485 crore"
+        ],
+        "answer": "B",
+        "explanation": "GDP = GVA + product taxes − product subsidies = 500 + 60 − 15 = ₹545 crore.",
+        "steps": [
+          "Add taxes, subtract subsidies: 500 + 60 − 15 = 545."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-indian-economy-03",
+        "prompt": "GNP at market prices is ₹1,000 crore and depreciation is ₹80 crore. What is NNP at market prices?",
+        "options": [
+          "₹1,080 crore",
+          "₹1,000 crore",
+          "₹80 crore",
+          "₹920 crore",
+          "₹950 crore"
+        ],
+        "answer": "D",
+        "explanation": "Net = Gross − depreciation: 1,000 − 80 = ₹920 crore.",
+        "steps": [
+          "Gross → Net: subtract depreciation."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-indian-economy-04",
+        "prompt": "Since 22 September 2025, what is the GST rate structure for most goods and services?",
+        "options": [
+          "5%, 12%, 18% and 28%",
+          "Only 12% and 18%",
+          "Two main slabs of 5% and 18%, plus 40% on sin and luxury goods",
+          "A single rate of 15%",
+          "5%, 18% and 28%"
+        ],
+        "answer": "C",
+        "explanation": "GST was simplified to two main slabs, 5% and 18%, with a special 40% rate for sin and luxury goods.",
+        "steps": [
+          "'GST 2.0': 5 and 18, plus 40 for sin/luxury."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-indian-economy-05",
+        "prompt": "Integrated GST (IGST) on inter-state supplies is levied and collected by:",
+        "options": [
+          "The states",
+          "The Central Government",
+          "The GST Council",
+          "GSTN",
+          "The Finance Commission"
+        ],
+        "answer": "B",
+        "explanation": "IGST is levied and collected by the Centre on inter-state supplies and imports, and then shared between the Centre and the consuming state.",
+        "steps": [
+          "Inter-state = Centre collects IGST; intra-state = CGST + SGST."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-indian-economy-06",
+        "prompt": "Nominal GDP is ₹450 lakh crore and real GDP is ₹360 lakh crore. What is the GDP deflator?",
+        "options": [
+          "80",
+          "90",
+          "112.5",
+          "135",
+          "125"
+        ],
+        "answer": "E",
+        "explanation": "GDP deflator = nominal ÷ real × 100 = 450 ÷ 360 × 100 = 125. Prices are 25% higher than in the base year.",
+        "steps": [
+          "450 ÷ 360 = 1.25 → 125."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-indian-economy-07",
+        "prompt": "Which of these is recorded in the capital account of India's balance of payments?",
+        "options": [
+          "Software exports",
+          "Remittances from Indians working abroad",
+          "Foreign direct investment into India",
+          "Interest received on foreign assets",
+          "Receipts from foreign tourists"
+        ],
+        "answer": "C",
+        "explanation": "FDI is a capital account item. Software exports, remittances, interest income and tourism receipts are current account items.",
+        "steps": [
+          "Current account = goods, services, income, transfers. Capital account = FDI, FPI, loans."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-indian-economy-08",
+        "prompt": "Revenue expenditure is ₹40 lakh crore and revenue receipts are ₹32 lakh crore. What is the revenue deficit?",
+        "options": [
+          "₹72 lakh crore",
+          "₹1.25 lakh crore",
+          "₹32 lakh crore",
+          "₹8 lakh crore",
+          "₹40 lakh crore"
+        ],
+        "answer": "D",
+        "explanation": "Revenue deficit = revenue expenditure − revenue receipts = 40 − 32 = ₹8 lakh crore.",
+        "steps": [
+          "Revenue side only: 40 − 32 = 8."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-indian-economy-09",
+        "prompt": "The Consumer Price Index for Industrial Workers (CPI-IW) is compiled by:",
+        "options": [
+          "Labour Bureau",
+          "National Statistics Office",
+          "Office of the Economic Adviser, DPIIT",
+          "Reserve Bank of India",
+          "NITI Aayog"
+        ],
+        "answer": "A",
+        "explanation": "CPI-IW, CPI-AL and CPI-RL are compiled by the Labour Bureau (Ministry of Labour and Employment). CPI (Rural, Urban, Combined) is compiled by the NSO.",
+        "steps": [
+          "Worker indices → Labour Bureau."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-indian-economy-10",
+        "prompt": "The Fiscal Responsibility and Budget Management (FRBM) Act was enacted in:",
+        "options": [
+          "1991",
+          "2000",
+          "2003",
+          "2008",
+          "2017"
+        ],
+        "answer": "C",
+        "explanation": "The FRBM Act was passed in 2003 to set targets for reducing the fiscal and revenue deficits.",
+        "steps": [
+          "FRBM = 2003."
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "rga-static-gk": [
+      {
+        "id": "ext-rga-ga-static-gk-01",
+        "prompt": "Keoladeo National Park, famous for migratory birds, is in which state?",
+        "options": [
+          "Gujarat",
+          "Rajasthan",
+          "Madhya Pradesh",
+          "Uttar Pradesh",
+          "Haryana"
+        ],
+        "answer": "B",
+        "explanation": "Keoladeo (Bharatpur) National Park is in Rajasthan and is a UNESCO World Heritage Site known for birds.",
+        "steps": [
+          "Birds → Keoladeo → Bharatpur, Rajasthan."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-static-gk-02",
+        "prompt": "What is the currency of Malaysia?",
+        "options": [
+          "Baht",
+          "Rupiah",
+          "Ringgit",
+          "Kyat",
+          "Taka"
+        ],
+        "answer": "C",
+        "explanation": "Malaysia – ringgit; Thailand – baht; Indonesia – rupiah; Myanmar – kyat; Bangladesh – taka.",
+        "steps": [
+          "Match each currency to its country and remove the others."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-static-gk-03",
+        "prompt": "National Space Day, marking Chandrayaan-3's landing, is observed on:",
+        "options": [
+          "28 February",
+          "29 August",
+          "26 November",
+          "23 August",
+          "23 December"
+        ],
+        "answer": "D",
+        "explanation": "National Space Day is 23 August (Chandrayaan-3 landing, 2023). 28 Feb – Science Day; 29 Aug – Sports Day; 26 Nov – Constitution Day; 23 Dec – Kisan Diwas.",
+        "steps": [
+          "23 Aug = Space Day; 29 Aug = Sports Day — do not mix them."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-static-gk-04",
+        "prompt": "Where is the headquarters of Bank of Maharashtra?",
+        "options": [
+          "Mumbai",
+          "Nagpur",
+          "Nashik",
+          "Thane",
+          "Pune"
+        ],
+        "answer": "E",
+        "explanation": "Bank of Maharashtra is headquartered in Pune — an exception to the 'Mumbai by default' rule.",
+        "steps": [
+          "Exception list: BoM – Pune."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-static-gk-05",
+        "prompt": "The Sardar Sarovar Dam is built on which river?",
+        "options": [
+          "Narmada",
+          "Tapi",
+          "Mahi",
+          "Sabarmati",
+          "Godavari"
+        ],
+        "answer": "A",
+        "explanation": "Sardar Sarovar Dam in Gujarat is on the Narmada.",
+        "steps": [
+          "Sardar Sarovar – Narmada (Gujarat)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-static-gk-06",
+        "prompt": "Dachigam National Park in Jammu and Kashmir is best known for which animal?",
+        "options": [
+          "Snow leopard",
+          "Sangai deer",
+          "Hangul (Kashmir stag)",
+          "One-horned rhinoceros",
+          "Asiatic lion"
+        ],
+        "answer": "C",
+        "explanation": "Dachigam is home to the hangul (Kashmir stag). Snow leopard – Hemis; sangai – Keibul Lamjao; rhino – Kaziranga; lion – Gir.",
+        "steps": [
+          "Kashmir park → Kashmir stag (hangul)."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-static-gk-07",
+        "prompt": "Which pair of country and currency is correctly matched?",
+        "options": [
+          "Nigeria – Rand",
+          "Thailand – Ringgit",
+          "Myanmar – Taka",
+          "South Africa – Rand",
+          "Bangladesh – Kyat"
+        ],
+        "answer": "D",
+        "explanation": "South Africa – rand is correct. Nigeria – naira; Thailand – baht; Myanmar – kyat; Bangladesh – taka.",
+        "steps": [
+          "Check each pair; only South Africa – Rand is right."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-static-gk-08",
+        "prompt": "Where is the headquarters of UCO Bank?",
+        "options": [
+          "Kolkata",
+          "Chennai",
+          "New Delhi",
+          "Mumbai",
+          "Bhubaneswar"
+        ],
+        "answer": "A",
+        "explanation": "UCO Bank is headquartered in Kolkata.",
+        "steps": [
+          "Exception list: UCO – Kolkata."
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "ext-rga-ga-static-gk-09",
+        "prompt": "Which of these bank–headquarters pairs is correct?",
+        "options": [
+          "Canara Bank – Chennai",
+          "Indian Overseas Bank – Bengaluru",
+          "Bank of India – Kolkata",
+          "Punjab & Sind Bank – Chandigarh",
+          "Bank of Baroda – Vadodara"
+        ],
+        "answer": "E",
+        "explanation": "Bank of Baroda – Vadodara is correct. Canara Bank – Bengaluru; Indian Overseas Bank – Chennai; Bank of India – Mumbai; Punjab & Sind Bank – New Delhi.",
+        "steps": [
+          "Baroda is the old name of Vadodara — the name gives the city."
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "ext-rga-ga-static-gk-10",
+        "prompt": "Consider the statements: I. Hemis National Park in Ladakh is India's largest national park. II. Jim Corbett National Park was set up in 1936 as Hailey National Park. Which is/are correct?",
+        "options": [
+          "Only I",
+          "Only II",
+          "Both I and II",
+          "Neither I nor II",
+          "Cannot be determined"
+        ],
+        "answer": "C",
+        "explanation": "Both are correct: Hemis (Ladakh) is India's largest national park and home to the snow leopard; Jim Corbett, India's first national park, was set up in 1936 as Hailey National Park.",
+        "steps": [
+          "I: Hemis – Ladakh – largest – snow leopard. True.",
+          "II: Corbett – 1936 – Hailey. True."
+        ],
+        "difficulty": "hard"
+      }
+    ]
+  }
+}

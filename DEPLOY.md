@@ -70,7 +70,7 @@ When you add the OpenAI key, also set a **monthly budget limit** in your OpenAI 
 - **You want plain HTTP on the IP instead of HTTPS.** Replace `/etc/caddy/Caddyfile` with:
   ```
   :80 {
-  reverse_proxy 127.0.0.1:3000
+    reverse_proxy 127.0.0.1:3000
   }
   ```
   Then run `sudo systemctl reload caddy`. Sign-in still works over plain HTTP, but passwords travel unencrypted, so HTTPS is better.

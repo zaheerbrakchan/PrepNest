@@ -12,6 +12,7 @@ import { mistakes, reviewTopics } from "@/lib/review";
 import { AppShell } from "@/components/app-shell";
 import { Ring } from "@/components/ring";
 import { ExamSprint } from "@/components/exam-sprint";
+import { StudyPlanCard } from "@/components/study-plan-card";
 export const instant = false;
 
 function greeting() {
@@ -101,6 +102,7 @@ export default async function DashboardPage() {
       <div className="pn-dash">
         {/* Main column: what to do now */}
         <div className="pn-dash-col">
+          <StudyPlanCard userId={user.id} exam={exam} />
           <ExamSprint userId={user.id} exam={exam} />
           <section className="pn-continue">
             {next ? (
@@ -265,7 +267,7 @@ export default async function DashboardPage() {
             </div>
             {lock.syllabusDone || lock.open ? (
               <p className="pn-muted pn-small">
-                {lock.syllabusDone ? "You've finished the syllabus. Take a full mock like the real exam." : "The exam is close, so the mock tests are open now. One paper a day, then read the solutions of what you missed."}
+                {lock.syllabusDone ? "You've finished the syllabus. Take a full mock like the real exam." : "The mock tests are open for you now. One paper a day, then read the solutions of what you missed."}
               </p>
             ) : (
               <>

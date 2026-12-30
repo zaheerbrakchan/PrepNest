@@ -53,29 +53,46 @@
         ],
         "shortcuts": [
           {
-            "title": "Read questions first (only the stems)",
-            "trick": "Before reading the passage, glance at the questions (not the options). Now you know what to look for while reading.",
-            "example": "If a question asks the meaning of 'signpost', you'll slow down when you reach that word."
+            "title": "Read the question stems first",
+            "trick": "Before the passage, read only the question lines (not the options). Note the 2-3 things you must find: a word meaning, a 'why', the tone, the main idea.",
+            "why": "When you read with a purpose, your mind stops at the lines that answer your questions instead of trying to remember everything.",
+            "example": "A stem asks the meaning of 'blunt'. While reading, you slow down at 'some lenders found ways to blunt its effect' and answer it on the spot."
           },
           {
-            "title": "First + last sentence of each paragraph",
-            "trick": "The first and last lines of a paragraph usually carry its main point. Read these carefully; the middle is mostly examples.",
-            "example": "Paragraph 3 starts 'However, the change is not without problems' — you instantly know it lists problems."
+            "title": "First and last line of every paragraph",
+            "trick": "Read the first and last sentence of each paragraph carefully; read the middle lines faster. Make a one-word note per paragraph: problem / benefit / risk / solution.",
+            "why": "Writers usually put the point of a paragraph at its start (topic sentence) or end (conclusion). The middle lines are examples and support.",
+            "example": "Paragraph starts 'However, the change is not without problems' → note 'problems'. You now know where to look for any 'which problem…' question."
           },
           {
-            "title": "Eliminate extreme words",
-            "trick": "Options with words like 'always', 'never', 'completely', 'all', 'only' are usually wrong unless the passage uses that exact strength.",
-            "example": "'Digital payments have completely replaced cash' — 'completely' is too strong, cut it."
+            "title": "Main idea must cover the whole passage",
+            "trick": "For main idea / title / purpose, check the option against EVERY paragraph. Reject options that fit only one paragraph (too narrow) or talk about things never discussed (too broad).",
+            "why": "A main idea is the umbrella over all paragraphs. An option taken from one paragraph is a true detail, so it feels right, but it is not the main idea.",
+            "example": "Passage: libraries add laptops and classes, some worry about books, but book borrowing rose. 'Coding Classes for Children' is one detail; 'Libraries: New Services, More Readers' covers all of it."
           },
           {
-            "title": "Keyword matching for detail questions",
-            "trick": "Pick a unique word from the question (a name, number or rare word), scan for it, and read 1 line before and after.",
-            "example": "Question mentions 'network' → scan for 'network' → 'Poor network coverage in villages…'."
+            "title": "Strong words are usually wrong",
+            "trick": "Be suspicious of always, never, only, all, completely, must, certainly. Choose them only if the passage uses the same strength.",
+            "why": "Editorial passages are careful and balanced. A strong word claims more than the writer said, and a single exception in the passage makes it false.",
+            "example": "'Warehouse receipts will end farmer debt everywhere' — the passage says they work only where warehouses are nearby, so 'everywhere' is too strong."
           },
           {
-            "title": "Too narrow or too broad?",
-            "trick": "For main-idea/title questions, reject options that talk about only one paragraph (too narrow) or about things the passage never discusses (too broad).",
-            "example": "'Red Ink in Schools' is too narrow for a passage about learning from mistakes."
+            "title": "Keyword scan for detail questions",
+            "trick": "Pick a rare word from the question (a name, number, unusual term), scan for it, then read one line before and one line after. The correct option says that line in different words.",
+            "why": "Detail answers sit right next to their keyword. Examiners rephrase the correct answer, and they make traps that copy passage words but change one fact.",
+            "example": "Q: why do farmers sell right after harvest? Scan 'harvest' → 'because they need cash to repay debts'. The option 'they need money to clear loans' is the same idea in new words."
+          },
+          {
+            "title": "Inference = one small step, not a new story",
+            "trick": "An inference must be provable from the text with one small step of logic. If you need outside knowledge or a guess about feelings, reject it.",
+            "why": "The examiner must be able to point to a line that proves the answer. Anything you have to imagine cannot be proved, so it cannot be the key.",
+            "example": "Text: 'lenders rejected traders because they could not judge the risk'. Inference: traders lacked records. Not: 'traders cheated banks' — the text never says that."
+          },
+          {
+            "title": "Vocabulary in context: replace and reread",
+            "trick": "Put each option in place of the word and reread the full sentence. Keep the one that keeps the sentence's meaning, even if it is not the word's most common meaning.",
+            "why": "Many words have several meanings. Exams pick a word used in its less common sense, so the dictionary meaning you know first is often the trap.",
+            "example": "'Lenders found ways to blunt its effect' → 'reduce' fits. 'Straightforward' (as in a blunt reply) is the common meaning but makes no sense here."
           }
         ],
         "question_patterns": [
@@ -168,6 +185,27 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "According to the passage, why do many small farmers sell their crop immediately after the harvest?",
+          "passage": "Many small farmers sell their crop immediately after the harvest, when prices are at their lowest, because they need cash to repay debts. Warehouse receipts offer a way out. A farmer stores grain in a registered warehouse and receives a receipt, which a bank accepts as security for a loan. With cash in hand, the farmer can wait for prices to recover before selling. The idea is simple, but it works only where warehouses are close by and trusted; in many districts, the nearest one is a day's journey away.",
+          "options": [
+            "Because prices are highest just after the harvest",
+            "Because warehouses refuse to store their grain",
+            "Because they need cash to repay their debts",
+            "Because banks force them to sell quickly",
+            "Because grain spoils within a few days"
+          ],
+          "correct": "C",
+          "answer": "C — they need cash to repay debts.",
+          "steps": [
+            "Keyword from the question: 'immediately after the harvest'. Scan for it — it is in the first sentence.",
+            "Read to the end of that sentence: '…because they need cash to repay debts.' The word 'because' gives the reason directly.",
+            "Why A is a trap: the passage says prices are at their LOWEST then — A reverses the fact.",
+            "Why E is wrong: grain spoiling is never mentioned; it is outside knowledge, not the passage."
+          ],
+          "shortcut": "For a 'why' question, scan for 'because / since / as' near the keyword.",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "A passage lists three benefits of solar power and then two problems, ending with 'with better storage, these problems can be solved.' Q: What is the tone of the author?",
           "steps": [
             "The author shows benefits (positive) and problems (negative) → both sides.",
@@ -184,6 +222,48 @@
             "Balanced and optimistic"
           ],
           "correct": "E",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Which of the following is closest in meaning to the word 'blunt' as used in the passage?",
+          "passage": "The new rule was meant to make loan pricing transparent. Banks were told to link their floating rates to an external benchmark, so that a cut in the policy rate would reach borrowers quickly. On paper the reform was a success. In practice, some lenders found ways to blunt its effect, raising the 'spread' they added over the benchmark whenever the benchmark fell. Borrowers, who seldom read the fine print, rarely noticed.",
+          "options": [
+            "Sharpen",
+            "Weaken",
+            "Announce",
+            "Speed up",
+            "State plainly"
+          ],
+          "correct": "B",
+          "answer": "B — weaken (reduce the force of).",
+          "steps": [
+            "Read the sentence around the word: lenders raised the spread whenever the benchmark fell.",
+            "So the rate cut did NOT fully reach borrowers — the reform's effect became smaller.",
+            "Replace: 'found ways to WEAKEN its effect' — fits perfectly.",
+            "Why E is a trap: 'blunt' can mean 'saying something plainly' (a blunt reply), but that meaning makes no sense with 'its effect'. A and D are the opposite direction."
+          ],
+          "shortcut": "Replace the word with each option and reread; the common dictionary meaning is often the trap.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Which of the following is the most suitable title for the passage?",
+          "passage": "Libraries in many cities are reinventing themselves. Once silent halls of books, they now lend laptops, host coding classes and offer quiet desks to students who have no space to study at home. Some librarians worry that books are being pushed aside. Yet visitor numbers tell a different story: branches that added new services have seen more people borrow books, not fewer. It seems that when people come in for one reason, they often leave with another.",
+          "options": [
+            "The End of the Printed Book",
+            "Why Librarians Dislike Computers",
+            "Coding Classes for Children",
+            "Libraries: New Services, More Readers",
+            "The History of Public Libraries"
+          ],
+          "correct": "D",
+          "answer": "D — Libraries: New Services, More Readers.",
+          "steps": [
+            "Map the passage: libraries add new services → some worry books lose out → data shows book borrowing went UP.",
+            "The title must cover both parts: new services AND more readers. Only D does.",
+            "A is contradicted ('more people borrow books'). C is one small detail (too narrow).",
+            "E is too broad: the passage does not discuss history. B twists one worry into a claim the passage never makes."
+          ],
+          "shortcut": "Test each title against every sentence-group of the passage; the one that never fails wins.",
           "difficulty": "medium"
         },
         {
@@ -204,6 +284,27 @@
           ],
           "correct": "B",
           "shortcut": "Soft words like 'may', 'can', 'some' often mark the correct inference option.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Which of the following can be inferred from the passage?",
+          "passage": "Many small farmers sell their crop immediately after the harvest, when prices are at their lowest, because they need cash to repay debts. Warehouse receipts offer a way out. A farmer stores grain in a registered warehouse and receives a receipt, which a bank accepts as security for a loan. With cash in hand, the farmer can wait for prices to recover before selling. The idea is simple, but it works only where warehouses are close by and trusted; in many districts, the nearest one is a day's journey away.",
+          "options": [
+            "Warehouse receipts will end farmer debt in every district.",
+            "Banks prefer lending to large farmers rather than small ones.",
+            "Grain prices keep falling throughout the year.",
+            "Warehouses charge very high fees to small farmers.",
+            "Where no trusted warehouse is nearby, many farmers may still have to sell at low prices."
+          ],
+          "correct": "E",
+          "answer": "E — without a nearby trusted warehouse, farmers may still be forced to sell cheaply.",
+          "steps": [
+            "Last sentence: the scheme 'works only where warehouses are close by and trusted'.",
+            "One small step: if there is no such warehouse, the farmer cannot get the loan, so the old problem (selling at low prices for cash) stays. That is E.",
+            "A uses 'every district' — too strong, and the passage says the opposite. C contradicts 'wait for prices to recover'.",
+            "B and D are not in the passage at all — they need outside guesses, so they are not inferences."
+          ],
+          "shortcut": "A valid inference is the passage's own condition turned around one step: 'works only where X' → 'without X, it does not work'.",
           "difficulty": "hard"
         }
       ],
@@ -575,24 +676,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Read the full passage once first",
-            "trick": "Spend 30–40 seconds reading the passage quickly, ignoring blanks. Knowing the topic and tone makes the blanks much easier.",
-            "example": "Knowing the Ravi passage is about improving after failure, you know (1) is 'give up' and (5) is a positive word."
+            "title": "Skim the whole passage before filling",
+            "trick": "Spend 30-40 seconds reading the passage without stopping at blanks. Decide the topic and whether the writer is positive, negative or balanced.",
+            "why": "Blanks test meaning in context. Once you know the theme and tone, half the options clearly point the wrong way.",
+            "example": "A passage about falling interest in a scheme ('officials blamed poor awareness') tells you the blank needs a word like 'dwindled', not 'soared'."
           },
           {
             "title": "Grammar first, meaning second",
-            "trick": "First cut options that are grammatically wrong (wrong form, wrong part of speech). Then choose between the rest by meaning.",
-            "example": "For 'improved (5)': steady, steadiness, steadied, steadier are not adverbs → only 'steadily' remains."
+            "trick": "First decide what the blank needs: noun, verb, adjective or adverb, and which form (-ing, past, plural). Cut wrong forms. Only then compare meanings.",
+            "why": "Grammar is a clear yes/no test; meaning needs judgement. Removing wrong forms first leaves fewer options to think about.",
+            "example": "'improved (5)' needs an adverb that describes 'improved' → steady/steadiness/steadied/steadier are out → 'steadily'."
           },
           {
-            "title": "Look at both sides of the blank",
-            "trick": "The word after the blank is often a big hint — prepositions and particles like 'up', 'on', 'in' fix the word before them.",
-            "example": "'refused to (1) up' — the 'up' tells you it is a phrasal verb: give up."
+            "title": "The word after the blank is a clue",
+            "trick": "Look right after the blank. A preposition (on, with, up, to, of) fixes which verb or noun can come before it.",
+            "why": "Many English words have fixed partners (rely on, comply with, give up, consist of). A synonym that does not take that partner is wrong.",
+            "example": "'Many retired people ___ on the interest' → 'rely on' fits; 'trust on' and 'believe on' are not English pairs."
           },
           {
-            "title": "Parallel structure",
-            "trick": "If a sentence has a pattern ('in X as much as in Y'), the blank copies the pattern.",
-            "example": "'lies (10) individual choices as much as in government policy' → 'in'."
+            "title": "Connector blanks: decide the relation",
+            "trick": "Ask how the two ideas are linked: opposite (but, however, although), result (so, therefore), addition (moreover, also), example (for example).",
+            "why": "A connector is a sign that tells the reader which way the next idea goes. If the sign points the wrong way, the sentence breaks.",
+            "example": "'Mobile banking saves time. ___, it has made some customers careless.' Good point → bad point = opposite → 'However'."
+          },
+          {
+            "title": "Tense follows the time words",
+            "trick": "Find the time word (last year, since, by next year, now) and the tense of nearby verbs. The blank must match.",
+            "why": "A passage tells events in one time frame. A finished time ('last year') needs simple past; 'since/for' needs a perfect tense.",
+            "example": "'Last year, the village school ___ its first computer lab' → 'opened', not 'has been opening'."
+          },
+          {
+            "title": "Copy the pattern in balanced sentences",
+            "trick": "In lists and patterns (in X as much as in Y; not only X but also Y; both X and Y), the blank copies the form of the other side.",
+            "why": "Balanced structures need the same type of word on both sides, so the other half shows you exactly what is missing.",
+            "example": "'The solution lies (10) individual choices as much as in government policy' → 'in'."
           }
         ],
         "question_patterns": [
@@ -677,6 +794,27 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "Which word fits blank (1)?",
+          "passage": "Last year, the village school (1) its first computer lab. Before that, most students had never touched a keyboard.",
+          "options": [
+            "opens",
+            "opened",
+            "will open",
+            "has been opening",
+            "opening"
+          ],
+          "correct": "B",
+          "answer": "B — opened.",
+          "steps": [
+            "Time word: 'Last year' — a finished time in the past.",
+            "A finished past time takes the simple past → 'opened'.",
+            "Why D is tempting but wrong: 'has been opening' is present perfect, which connects to NOW; it cannot sit with 'last year'.",
+            "E ('opening') is not a full verb, so the sentence would have no main verb."
+          ],
+          "shortcut": "'Yesterday / last year / ago / in 2020' → simple past, never 'has/have'.",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "The government decided to ___ a heavy fine on companies that pollute rivers.",
           "steps": [
             "The blank takes 'a fine ON companies'.",
@@ -697,6 +835,48 @@
           "difficulty": "medium"
         },
         {
+          "prompt": "Which word fits blank (2)?",
+          "passage": "Small savings schemes are popular because they are backed by the government. Many retired people (2) on the interest they earn to meet their monthly expenses.",
+          "options": [
+            "rely",
+            "trust",
+            "believe",
+            "expect",
+            "hope"
+          ],
+          "correct": "A",
+          "answer": "A — rely.",
+          "steps": [
+            "Look after the blank: the word 'on'.",
+            "Which option naturally pairs with 'on'? 'rely on' = depend on. Meaning also fits: they use the interest to pay expenses.",
+            "Why B is the trap: 'trust' has a similar meaning, but English says 'trust in' or 'trust someone', not 'trust on'.",
+            "C, D, E do not take 'on' (believe in, expect something, hope for)."
+          ],
+          "shortcut": "Read the blank together with the next word: 'rely on', 'comply with', 'consist of'.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Which word fits blank (3)?",
+          "passage": "Mobile banking saves time and spares customers a trip to the branch. (3), it has made some customers careless about security, and fraudsters have been quick to take advantage.",
+          "options": [
+            "Therefore",
+            "Moreover",
+            "However",
+            "Similarly",
+            "For example"
+          ],
+          "correct": "C",
+          "answer": "C — However.",
+          "steps": [
+            "Sentence 1 is a benefit (saves time). Sentence after the blank is a problem (careless, fraud).",
+            "Good → bad = contrast → 'However'.",
+            "Why B is tempting: 'Moreover' adds another point in the SAME direction; it would need a second benefit.",
+            "A ('Therefore') would mean saving time CAUSED carelessness, which the passage does not claim."
+          ],
+          "shortcut": "Mark each side + or −. Same signs → addition/result; opposite signs → contrast.",
+          "difficulty": "medium"
+        },
+        {
           "prompt": "The village was once ___, but after the factory closed, most families moved away and it became almost empty.",
           "steps": [
             "'Once …, but … became almost empty' → the blank must be the OPPOSITE of empty.",
@@ -713,6 +893,27 @@
           ],
           "correct": "D",
           "shortcut": "'Once X, but now Y' → X is the opposite of Y.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Which word fits blank (4)?",
+          "passage": "The scheme was launched with great fanfare, but within a year the number of new accounts had (4). Officials blamed poor awareness, though critics said the forms were simply too complicated.",
+          "options": [
+            "soared",
+            "dwindled",
+            "multiplied",
+            "flourished",
+            "expanded"
+          ],
+          "correct": "B",
+          "answer": "B — dwindled (became smaller).",
+          "steps": [
+            "Signal word 'but' after 'great fanfare' → the result was disappointing.",
+            "Next sentence: officials 'blamed' something — you blame only when things go badly.",
+            "So the number of accounts fell → 'dwindled'.",
+            "Why A is the trap: 'soared' is a strong, common exam word, but it is positive and breaks both clues. C, D, E are positive too."
+          ],
+          "shortcut": "Use the sentence AFTER the blank: words like 'blamed', 'problem', 'failed' confirm a negative blank.",
           "difficulty": "hard"
         }
       ],
@@ -1045,61 +1246,83 @@
         "real_life": "It's like a mechanic checking a bike: they don't stare at the whole bike, they check the usual suspects — brakes, chain, tyres, plugs. You check the usual grammar suspects: subject-verb, tense, preposition, article.",
         "key_concepts": [
           {
-            "title": "Subject–verb agreement",
-            "body": "A singular subject takes a singular verb (is, has, was, goes); a plural subject takes a plural verb (are, have, were, go). Find the REAL subject — ignore phrases like 'of the boys', 'as well as his friends' in between.",
-            "example": "Each of the boys HAS finished. (subject = each → singular)"
+            "title": "Subject-verb agreement",
+            "body": "Singular subject → singular verb (is, was, has, goes); plural subject → plural verb (are, were, have, go). Find the REAL subject and ignore phrases between it and the verb (of the…, along with…, as well as…, together with…). Each, every, either, neither, everyone, one of… are singular. With neither…nor / either…or the verb agrees with the subject closest to it. In 'one of those people WHO…', the verb after 'who' is plural because 'who' refers to 'people'.",
+            "example": "The chairman, along with his directors, WAS present. Neither the manager nor the clerks WERE present. She is one of those people who KEEP their word."
           },
           {
-            "title": "Tricky singular nouns",
-            "body": "Some nouns look plural or feel plural but are singular and uncountable: news, information, advice, furniture, luggage, equipment. They take singular verbs and never take -s.",
-            "example": "The news WAS good. He gave me some advice (not 'advices')."
+            "title": "Nouns that trick you",
+            "body": "Uncountable nouns take a singular verb and no plural form: news, information, advice, furniture, luggage, equipment, machinery, scenery, poetry. 'The number of' is singular, 'a number of' is plural. Some nouns are always plural: scissors, trousers, spectacles, police, cattle, people.",
+            "example": "The news WAS good. He gave me some advice (not advices). The number of students HAS risen; a number of students HAVE complained. The police HAVE arrived."
           },
           {
-            "title": "Neither…nor / Either…or",
-            "body": "The verb agrees with the subject CLOSEST to it.",
-            "example": "Neither the teacher nor the students WERE aware. Neither the students nor the teacher WAS aware."
+            "title": "Tense rules",
+            "body": "Since + point of time, for + length of time, both with a perfect tense. A finished time word (yesterday, ago, last year, in 2020) takes simple past, never present perfect. Sequence: if the main verb is past, the following clause is usually past too. Unreal 'if' sentences: If I were…, If he had known… he would have…",
+            "example": "I have lived here FOR five years / SINCE 2021. He LEFT yesterday (not 'has left yesterday'). He said that he WAS busy. If I WERE you, I would wait."
           },
           {
-            "title": "Since vs for",
-            "body": "'Since' + a point of time (since 2020, since Monday). 'For' + a length of time (for five years, for two hours). Both go with the perfect tense (have lived, have been living).",
-            "example": "I have lived here FOR five years / SINCE 2021."
+            "title": "Fixed pairs and prepositions",
+            "body": "Some words always take a fixed partner: No sooner…than; Hardly/Scarcely…when; not only…but also; both…and; prefer X to Y; senior/junior/superior/inferior/prior to (never than); comply with; consist of; comprise (no 'of'); discuss / reach / attack (no preposition); different from; married to; lest…should.",
+            "example": "No sooner had the bell rung THAN we left. He is senior TO me. The team comprises five members. We discussed the plan (not 'discussed about')."
           },
           {
-            "title": "Fixed pairs",
-            "body": "Some words always go with a partner: No sooner…than, Hardly/Scarcely…when, prefer…to, not only…but also, both…and.",
-            "example": "No sooner had the bell rung THAN the students ran out."
+            "title": "Articles: a, an, the",
+            "body": "'A' or 'an' depends on the first SOUND, not the letter: an hour, an honest man, an MBA; a university, a one-rupee coin, a European. 'The' is used for something specific or already mentioned, for unique things (the sun), with superlatives (the best) and with rivers, oceans and mountain ranges.",
+            "example": "He is AN honest officer. She studies at A university. It was THE best day of my life."
           },
           {
-            "title": "'One of those … who'",
-            "body": "In 'one of those people who…', 'who' refers to the plural 'people', so the verb after 'who' is plural.",
-            "example": "She is one of those people who KEEP their promises."
+            "title": "Pronouns: case and reference",
+            "body": "After a verb or preposition use the object form: me, him, her, us, them (between you and me; the manager asked Ravi and me). After 'than' or 'as', finish the hidden verb to choose: taller than I (am). Singular words like each, every, everyone, anyone take a singular pronoun (his/her). Use 'who' for the doer and 'whom' for the receiver.",
+            "example": "Between you and ME, the plan is weak. She is taller than I (am). Everyone must bring HIS or HER ID card."
           },
           {
-            "title": "Subjunctive 'were'",
-            "body": "In imaginary/unreal 'if' sentences, exams expect 'were' for all subjects: If I were, If he were.",
-            "example": "If I WERE the manager, I would change the rules."
+            "title": "Parallelism, comparison and redundancy",
+            "body": "Items joined by and, or, not only…but also must have the same form (reading, writing and painting — not 'to paint'). Compare like with like: 'the population of Mumbai is larger than THAT OF Delhi'. Use 'any other' when comparing within the same group. Remove words that repeat a meaning: return back, repeat again, more better, revert back, discuss about, cousin brother.",
+            "example": "She likes reading, writing and painting. Our rate is higher than THAT OF any other bank. Please return the form (not 'return back')."
           }
         ],
         "shortcuts": [
           {
-            "title": "Find the subject first",
-            "trick": "Cover the words between the subject and its verb (prepositional phrases like 'of the…', 'along with…'). Then check agreement.",
-            "example": "'The news (of his promotion) were…' → 'The news were' → wrong, should be 'was'."
+            "title": "Cover the middle, find the real subject",
+            "trick": "Put your finger over phrases like 'of the boys', 'along with his staff', 'as well as the clerks'. Read the subject directly with the verb.",
+            "why": "The verb agrees with the main subject, not with the noun standing nearest to it. Phrases like 'along with' only add information; they do not make the subject plural.",
+            "example": "'The quality (of the mangoes) are good' → 'The quality are good' sounds wrong → 'is'."
           },
           {
-            "title": "Scan for trigger words",
-            "trick": "Certain words are almost always where the error is: each, every, either, neither, since, for, hardly, no sooner, prefer, one of, advice/news/furniture.",
-            "example": "See 'No sooner' → immediately look for 'than'. If you see 'when', that's the error."
+            "title": "Each / every / one of / neither → singular",
+            "trick": "Each, every, either, neither, everyone, anyone, one of + plural noun → singular verb and singular pronoun. With neither…nor / either…or, look at the subject closest to the verb.",
+            "why": "'Each' and 'every' look at members one at a time, so the verb is for one thing. With 'nor', the verb stands next to the second subject, so it agrees with that one.",
+            "example": "Each of the boys HAS finished. Neither the teacher nor the students WERE aware."
           },
           {
-            "title": "Read part by part",
-            "trick": "Check (A), then (A)+(B), then (B)+(C)… Errors often sit at the joint between two parts.",
-            "example": "'(C) than taking' — the error appears only when you read it with 'prefers walking … (C)'."
+            "title": "Time word decides the tense",
+            "trick": "Underline the time word. Yesterday / ago / last / in 2020 → simple past. Since / for → has/have (been). By the time + past → had + V3.",
+            "why": "Present perfect joins the past to NOW. A finished time like 'yesterday' cuts that link, so the two cannot go together.",
+            "example": "'The bank has launched a new app last month' → 'launched'."
           },
           {
-            "title": "Don't fear 'No error'",
-            "trick": "About 1 in 6–8 questions can be 'No error'. If you have checked every rule and found nothing, trust it.",
-            "example": "'He is an honest man and everyone respects him.' — 'an' before the vowel sound in 'honest' is correct. No error."
+            "title": "Latin comparatives take 'to', not 'than'",
+            "trick": "Senior, junior, superior, inferior, prior, prefer → use 'to'. Also memorise: No sooner–than, Hardly/Scarcely–when.",
+            "why": "These words already contain the idea of 'more' inside them (senior = older, superior = higher), so English uses 'to' instead of a second 'than'.",
+            "example": "'He is senior than me' → 'senior to me'. 'She prefers tea than coffee' → 'prefers tea to coffee'."
+          },
+          {
+            "title": "Say it aloud for a / an",
+            "trick": "Say the next word in your head and listen to its first sound. Vowel sound → an; consonant sound → a.",
+            "why": "Articles follow speech. 'Honest' starts with a silent h (sounds like 'onest'), while 'university' starts with a 'yu' sound.",
+            "example": "an honest man, an hour, an MLA; a university, a European, a one-day match."
+          },
+          {
+            "title": "Finish the hidden verb for pronouns",
+            "trick": "After 'than' or 'as', add the missing verb: 'taller than I (am)'. After a verb or preposition (to, with, between, for), use me/him/her/us/them.",
+            "why": "The hidden verb shows that the pronoun is a doer, so it needs the subject form. After a preposition the pronoun receives the action, so it needs the object form.",
+            "example": "'Between you and I' → 'between you and me'. 'The manager asked Ravi and I' → 'Ravi and me' (remove 'Ravi and' and test: 'asked me')."
+          },
+          {
+            "title": "Balance check and repeat check",
+            "trick": "In lists and pairs, every item must have the same shape (-ing with -ing). In comparisons, compare the same kind of thing (that of). Then look for words that repeat a meaning (return back, more better).",
+            "why": "A balanced sentence is like a weighing scale: both sides must hold the same type of thing. A repeated word adds nothing because the main word already carries that meaning.",
+            "example": "'She likes reading, painting and to write poems' → 'writing poems'. 'Mumbai's population is larger than Delhi' → 'than that of Delhi'."
           }
         ],
         "question_patterns": [
@@ -1183,6 +1406,25 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "Find the part with an error: He is / a honest officer / who never / takes bribes.",
+          "options": [
+            "He is",
+            "a honest officer",
+            "who never",
+            "takes bribes.",
+            "No error"
+          ],
+          "correct": "B",
+          "answer": "(B) — 'a honest' should be 'an honest'",
+          "steps": [
+            "Say 'honest' aloud: the h is silent, so it starts with the vowel sound 'o'.",
+            "A vowel sound needs 'an' → 'an honest officer'. Error in (B).",
+            "Why (D) is tempting but correct: 'who' refers to 'officer' (one person), so 'takes' is singular and right."
+          ],
+          "shortcut": "Choose a/an by the SOUND you hear, not the letter you see.",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "Find the part with an error: Scarcely had we / reached the hall / than the lights / went off.",
           "steps": [
             "Trigger word: 'Scarcely'.",
@@ -1203,6 +1445,46 @@
           "difficulty": "medium"
         },
         {
+          "prompt": "Find the part with an error: The manager asked / Ravi and I / to prepare / the monthly report.",
+          "options": [
+            "The manager asked",
+            "Ravi and I",
+            "to prepare",
+            "the monthly report.",
+            "No error"
+          ],
+          "correct": "B",
+          "answer": "(B) — 'Ravi and I' should be 'Ravi and me'",
+          "steps": [
+            "'Ravi and I' comes after the verb 'asked', so it receives the action → object form needed.",
+            "Test: remove 'Ravi and' → 'The manager asked I…' is clearly wrong; 'asked me' is right.",
+            "So (B) should be 'Ravi and me'.",
+            "Why people miss it: 'Ravi and I' sounds polite because we often hear it at the START of sentences, where 'I' is correct."
+          ],
+          "shortcut": "Remove the other person's name and test the pronoun alone.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Find the part with an error: The bank / has launched / a new mobile app / last month.",
+          "options": [
+            "The bank",
+            "has launched",
+            "a new mobile app",
+            "last month.",
+            "No error"
+          ],
+          "correct": "B",
+          "answer": "(B) — 'has launched' should be 'launched'",
+          "steps": [
+            "Time word: 'last month' — a finished past time.",
+            "Finished past time → simple past: 'launched'.",
+            "Present perfect ('has launched') links the past to now and cannot take a finished time word.",
+            "Why (D) is a trap: 'last month' is correct; it is the CLUE that makes (B) wrong. Mark the verb, not the time word."
+          ],
+          "shortcut": "Finished time word in the sentence? Then 'has/have + V3' is the error.",
+          "difficulty": "medium"
+        },
+        {
           "prompt": "Find the part with an error: The quality of / the mangoes sold / in this market / is very good.",
           "steps": [
             "Real subject: 'The quality' (singular) — 'of the mangoes sold in this market' is just extra detail.",
@@ -1220,6 +1502,26 @@
           ],
           "correct": "E",
           "shortcut": "The trap is 'mangoes … is'. Always match the verb with the head noun ('quality'), not the nearest noun.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Find the part with an error: The population of Mumbai / is larger / than Delhi / according to the last census.",
+          "options": [
+            "The population of Mumbai",
+            "is larger",
+            "than Delhi",
+            "according to the last census.",
+            "No error"
+          ],
+          "correct": "C",
+          "answer": "(C) — 'than Delhi' should be 'than that of Delhi'",
+          "steps": [
+            "What is being compared? The POPULATION of Mumbai with… Delhi (a city). That compares a number with a place.",
+            "Like must be compared with like: population with population → 'than that of Delhi' ('that' = the population).",
+            "Why (B) is tempting: some think 'larger' should be 'more', but 'larger' is correct for population.",
+            "Error in (C)."
+          ],
+          "shortcut": "Ask 'what is compared with what?' If the two sides are different kinds of things, add 'that of / those of'.",
           "difficulty": "hard"
         }
       ],
@@ -1471,11 +1773,11 @@
         },
         {
           "id": "rga-eng-error-spotting-13",
-          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Not only he finished / (B) the report on time / (C) but also helped / (D) his colleagues with theirs.",
+          "prompt": "Read the sentence and find the part that contains a grammatical error. If there is no error, choose 'No error'.\n\n(A) Not only he finished / (B) the report on time / (C) but he also helped / (D) his colleagues with theirs.",
           "options": [
             "(A) Not only he finished",
             "(B) the report on time",
-            "(C) but also helped",
+            "(C) but he also helped",
             "(D) his colleagues with theirs.",
             "(E) No error"
           ],
@@ -1577,28 +1879,49 @@
             "title": "Lie vs Lay",
             "body": "Lie (rest) → lying, lay, lain. Lay (put something down) → laying, laid, laid. Lay always needs an object.",
             "example": "The book was LYING on the table. She LAID the book on the table."
+          },
+          {
+            "title": "Conditionals: the three main types",
+            "body": "Type 1 (real future): If + present, … will + verb. Type 2 (unreal present): If + past (were for all subjects), … would + verb. Type 3 (unreal past): If + had + V3, … would have + V3. Never put 'would' in the 'if' half. 'Had he known' = 'If he had known'.",
+            "example": "If it rains, we WILL stay in. If I WERE rich, I WOULD travel. If he HAD STUDIED, he WOULD HAVE PASSED."
           }
         ],
         "shortcuts": [
           {
-            "title": "Find the error before looking at options",
-            "trick": "Read the sentence, name the rule that is broken, then search the options for that fix. This stops tricky options from confusing you.",
-            "example": "'He did not knew' → rule: after 'did', use the base verb → look for 'did not know'."
+            "title": "Name the broken rule before reading options",
+            "trick": "Read the sentence, say to yourself which rule is broken (tense, agreement, pair, preposition, word form), then look for the option that fixes exactly that.",
+            "why": "Options are written to look correct. If you already know what needs fixing, you search for one thing instead of being pulled by smooth-sounding wrong options.",
+            "example": "'He did not knew' → rule: after 'did', use the base verb → pick 'did not know'."
           },
           {
-            "title": "Eliminate options that keep the same mistake",
-            "trick": "If the error is the tense, cut every option that keeps the wrong tense — even if it changes other words.",
-            "example": "Error: 'Hardly…than'. Cut every option still containing 'than'."
+            "title": "Cut options that keep the same mistake",
+            "trick": "Once you know the error, strike every option that still contains it, even if it changes other words.",
+            "why": "Examiners often change a harmless word and leave the real error in place, hoping you notice only that 'something changed'.",
+            "example": "Error: 'Hardly … than'. Cut every option that still has 'than'; only the 'when' option survives."
           },
           {
-            "title": "Check that the option fits the rest of the sentence",
-            "trick": "Put your chosen option back into the sentence and read it fully. It must not change the meaning or create a new error.",
-            "example": "'Ramesh as well as his friends IS GOING' — reads correctly and keeps the meaning."
+            "title": "Match the 'if' half with the result half",
+            "trick": "If + present → will. If + past → would. If + had + V3 → would have + V3. 'Would' never goes in the 'if' half.",
+            "why": "The 'if' half is always one step further back in time than the result half. When the steps do not match, the sentence breaks.",
+            "example": "'If I would have known, I would have come' → 'If I had known, I would have come'."
           },
           {
-            "title": "When nothing is wrong, trust it",
-            "trick": "If you checked subject-verb, tense, fixed pairs and word form and found no problem, choose 'No improvement needed'. It is a real answer about 1 in 5 times.",
-            "example": "'Neither of the two candidates WAS SELECTED' — correct already."
+            "title": "When 'to' is a preposition, add -ing",
+            "trick": "After look forward to, be used to, object to, with a view to, committed to, averse to → verb + -ing.",
+            "why": "In these phrases 'to' works like 'in' or 'at' (a preposition), and a preposition is followed by a noun or an -ing form, not a base verb.",
+            "example": "I look forward to MEETING you. She is used to WORKING late. He objected to BEING called."
+          },
+          {
+            "title": "Wish-type structures take a fixed form",
+            "trick": "It is (high) time + past (started). Would rather + person + past (you did not tell). Suggest / recommend / insist / demand that + base verb (he submit). Lest + should / base verb.",
+            "why": "These talk about things that have not happened yet or are only wished for, so English uses the 'unreal' past or the plain base form instead of normal present tense.",
+            "example": "It is high time we STARTED. I would rather you DID NOT TELL anyone. The manager suggested that he SUBMIT the report."
+          },
+          {
+            "title": "Read it back; trust 'No improvement'",
+            "trick": "Put your chosen option into the sentence and read it fully. If you have checked agreement, tense, pairs and word form and nothing is broken, choose 'No improvement needed'.",
+            "why": "Roughly one question in five is already correct. Examiners include correct sentences to test whether you change things only because you feel you must.",
+            "example": "'Scarcely had the meeting begun when the power went off' — Scarcely…when is the correct pair → No improvement."
           }
         ],
         "question_patterns": [
@@ -1679,6 +2002,26 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "She is used TO WORK late at night because of her job.",
+          "options": [
+            "to working",
+            "to worked",
+            "for working",
+            "with work",
+            "No improvement needed"
+          ],
+          "correct": "A",
+          "answer": "A — to working",
+          "steps": [
+            "Phrase: 'be used to' (= be in the habit of). Here 'to' is a preposition.",
+            "A preposition is followed by -ing → 'used to working'.",
+            "Why E is tempting: 'used to work' is correct in a DIFFERENT pattern — 'She used to work late' (past habit, no 'is'). With 'is used to', -ing is required.",
+            "C and D change the preposition, which is not English here."
+          ],
+          "shortcut": "'is/am/are used to' → -ing. 'used to' alone (past habit) → base verb.",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "It is high time the government TAKES strict action.",
           "steps": [
             "Pattern: 'It is high time' + subject + past tense.",
@@ -1695,6 +2038,46 @@
           ],
           "correct": "A",
           "shortcut": "High time → past tense. Always.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "The manager suggested that he SUBMITS the report by Monday.",
+          "options": [
+            "will submit",
+            "submitting",
+            "submit",
+            "has submitted",
+            "No improvement needed"
+          ],
+          "correct": "C",
+          "answer": "C — submit",
+          "steps": [
+            "Trigger word: 'suggested that'. After suggest / recommend / insist / demand + that, use the base verb for every subject.",
+            "So: 'suggested that he submit' (also correct: 'that he should submit').",
+            "Why A is tempting: 'will submit' sounds natural in everyday speech, but it states a fact about the future instead of a suggestion.",
+            "B ('submitting') leaves the clause without a proper verb."
+          ],
+          "shortcut": "suggest / recommend / insist that + base verb — no -s, even with he/she.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "I would rather you DO NOT TELL anyone about this plan yet.",
+          "options": [
+            "will not tell",
+            "not telling",
+            "have not told",
+            "did not tell",
+            "No improvement needed"
+          ],
+          "correct": "D",
+          "answer": "D — did not tell",
+          "steps": [
+            "Structure: 'would rather + another person + past tense' for a present or future wish.",
+            "So: 'I would rather you did not tell anyone.'",
+            "Why E is tempting: 'do not tell' matches the present meaning, but this structure needs the unreal past, just like 'It is time we left'.",
+            "Note: when the subject is the same person, use the base verb: 'I would rather not tell anyone.'"
+          ],
+          "shortcut": "Wish about another person (would rather / it is time / I wish) → past form.",
           "difficulty": "medium"
         },
         {
@@ -1715,6 +2098,26 @@
           ],
           "correct": "C",
           "shortcut": "No 'would' in the if-part. Past unreal → If + had + V3.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Scarcely had the meeting begun WHEN THE POWER WENT OFF.",
+          "options": [
+            "than the power went off",
+            "then the power went off",
+            "when the power had gone off",
+            "that the power went off",
+            "No improvement needed"
+          ],
+          "correct": "E",
+          "answer": "E — No improvement needed",
+          "steps": [
+            "The fixed pair is 'Scarcely/Hardly … when'. The sentence already uses 'when'.",
+            "Tense: 'had begun' (earlier action) + 'went off' (later action) — correct sequence.",
+            "Why A is the trap: 'than' belongs to 'No sooner … than'. Students mix up the two pairs.",
+            "C ('had gone off') would put the power cut BEFORE the meeting began, which reverses the order."
+          ],
+          "shortcut": "Hardly/Scarcely → WHEN. No sooner → THAN. If the sentence already has the right partner, do not change it.",
           "difficulty": "hard"
         }
       ],
@@ -2063,28 +2466,60 @@
             "title": "Positive vs negative words",
             "body": "Decide whether the blank needs a positive word or a negative word. This alone usually cuts 2–3 options.",
             "example": "'The audience yawned because the speech was ___' → negative → boring, dull."
+          },
+          {
+            "title": "Collocations (natural word partners)",
+            "body": "English pairs certain words by habit. A synonym that is not the usual partner sounds wrong even if the meaning is close: make a mistake (not do a mistake), heavy rain (not big rain), strong tea, pay attention, meet a deadline, levy a tax, take a decision / make a decision, raise funds, curb inflation.",
+            "example": "The government plans to LEVY a tax on sugary drinks. Everyone MAKES mistakes at first."
+          },
+          {
+            "title": "Time clues fix the tense",
+            "body": "The time phrase in the sentence decides the verb form: by next year / by the time + present → will have + V3; since / for → has/have (been); yesterday / last / ago → simple past; already / just / yet → present perfect.",
+            "example": "By the end of next year, the bank WILL HAVE OPENED fifty new branches. She HAS BEEN WORKING here since 2019."
           }
         ],
         "shortcuts": [
           {
             "title": "Predict before you peek",
-            "trick": "Cover the options, read the sentence and guess your own word. Then pick the option closest to your guess.",
-            "example": "'She was so tired she could hardly ___ her eyes open.' Your guess: 'keep' → option 'keep'."
+            "trick": "Cover the options. Read the sentence, find the clue, and say your own word. Then pick the option closest to it.",
+            "why": "Options are written to distract. A word you predicted from the clue is not influenced by the attractive-sounding traps.",
+            "example": "'She was so tired she could hardly ___ her eyes open.' Your word: 'keep' → option 'keep'."
           },
           {
-            "title": "Easier blank first (double fillers)",
-            "trick": "Solve whichever blank is clearer, cut options that fail there, and check only the survivors for the other blank.",
-            "example": "If blank 2 must be 'confirmed' (results repeated), keep only options with a confirming word in position 2."
+            "title": "The signal word sets the direction",
+            "trick": "Underline the connector. Contrast (although, but, despite, yet, far from) → the blank goes against the other part. Cause/result (because, so, therefore, so…that) → the blank goes with it.",
+            "why": "The connector tells you how the two halves relate, so you know the direction of the missing word before you look at any vocabulary.",
+            "example": "'Despite the heavy rain, the turnout was ___' → despite = against expectation → rain should lower turnout → blank = 'high'."
           },
           {
-            "title": "Mark the signal word",
-            "trick": "Underline although/because/so…that/despite/far from. This tells you whether the blanks agree or contrast.",
-            "example": "'Far from being discouraged…, she used it to improve' → contrast between expected and actual reaction."
+            "title": "Plus or minus first",
+            "trick": "Decide whether the blank needs a positive (+) or negative (−) word. Strike every option with the wrong charge.",
+            "why": "You do not need the exact meaning of every option. Knowing only its +/− feel removes about half of them.",
+            "example": "'The minister's speech was full of ___ promises that nobody expected him to keep' → negative → 'hollow', not 'sincere' or 'firm'."
           },
           {
-            "title": "Check grammar fit",
-            "trick": "Even if the meaning is right, the word must fit the grammar (noun vs verb, -ing vs base form).",
-            "example": "'Despite ___ hard' → only an -ing form works: 'working'."
+            "title": "Choose the natural partner (collocation)",
+            "trick": "Read the blank with its neighbour: make a decision, levy a tax, raise funds, curb inflation, heavy traffic, keep a promise.",
+            "why": "English has fixed word partners. Two options may mean the same thing, but only the usual partner is correct.",
+            "example": "'___ a tax on sugary drinks' → 'levy'. 'Waive' and 'exempt' mean removing a tax."
+          },
+          {
+            "title": "Grammar must fit too",
+            "trick": "Check the form: despite + noun/-ing; able to + base verb; after a preposition → -ing; 'a/an' before the blank → singular word with the right first sound.",
+            "why": "A word with perfect meaning but wrong form still makes the sentence wrong, and examiners love such options.",
+            "example": "'Despite ___ hard' → only 'working' fits; 'he worked' and 'of working' fail the grammar test."
+          },
+          {
+            "title": "Two blanks: solve the easier one first",
+            "trick": "Fill the blank with the clearer clue, cut all options that fail there, then check the second blank only among the survivors.",
+            "why": "Both words must be right. One sure blank usually leaves only one or two options to compare.",
+            "example": "'The evidence was ___, so the court had no choice but to ___ the accused.' 'No choice but to' + punish → blank 2 = convict → then blank 1 = 'conclusive'."
+          },
+          {
+            "title": "Time words choose the tense",
+            "trick": "Look for by next year (will have + V3), since/for (has/have been), yesterday/ago (simple past).",
+            "why": "The time phrase fixes when the action happens, and only one verb form can show that time.",
+            "example": "'By the end of next year, the bank ___ fifty branches' → 'will have opened'."
           }
         ],
         "question_patterns": [
@@ -2167,6 +2602,26 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "Everyone makes ______ in the beginning; what matters is learning from them.",
+          "options": [
+            "faults",
+            "mistakes",
+            "wrongs",
+            "blames",
+            "failures"
+          ],
+          "correct": "B",
+          "answer": "B — mistakes",
+          "steps": [
+            "Collocation: English says 'make a mistake / make mistakes'.",
+            "Meaning check: '…learning from them' fits mistakes.",
+            "Why A is the trap: 'fault' is close in meaning, but we say 'it is my fault', not 'make faults'.",
+            "'Make blames' and 'make wrongs' are not English; 'make failures' is unnatural."
+          ],
+          "shortcut": "Read the blank with the verb next to it: make + mistake is a fixed pair.",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "The medicine was ___ in reducing the fever, so the doctor ___ the same dose.",
           "steps": [
             "Signal 'so' → the two parts agree (cause → result).",
@@ -2183,6 +2638,46 @@
             "slow, praised"
           ],
           "correct": "B",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "By the end of next year, the bank ______ fifty new branches in rural areas.",
+          "options": [
+            "opens",
+            "opened",
+            "has opened",
+            "will have opened",
+            "had opened"
+          ],
+          "correct": "D",
+          "answer": "D — will have opened",
+          "steps": [
+            "Time clue: 'By the end of next year' — an action that will be complete before a future point.",
+            "Future completed action → future perfect: will have + V3.",
+            "Why C is tempting: 'has opened' shows completion, but completion NOW, not by a future date.",
+            "B and E are past forms and clash with 'next year'."
+          ],
+          "shortcut": "'By + future time' → will have + V3.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "The plan looked ______ on paper, but it proved ______ in practice.",
+          "options": [
+            "perfect, successful",
+            "flawed, unworkable",
+            "perfect, unworkable",
+            "simple, easy",
+            "weak, useless"
+          ],
+          "correct": "C",
+          "answer": "C — perfect, unworkable",
+          "steps": [
+            "Signal word: 'but' → the two blanks must be opposite in feel.",
+            "A, D: both positive — no contrast. B, E: both negative — no contrast.",
+            "Only C has + then −: looked perfect, proved unworkable.",
+            "Why B is tempting: 'unworkable' is right for blank 2, but 'flawed' + 'but' makes no sense — why say 'but' if it looked bad and was bad?"
+          ],
+          "shortcut": "With 'but/although', the two blanks need opposite charges (+/− or −/+).",
           "difficulty": "medium"
         },
         {
@@ -2204,6 +2699,26 @@
           ],
           "correct": "A",
           "shortcut": "'Far from' = the exact opposite happened.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "The instructions were so ______ that even first-time users could follow them without any help.",
+          "options": [
+            "cryptic",
+            "verbose",
+            "lucid",
+            "ambiguous",
+            "obscure"
+          ],
+          "correct": "C",
+          "answer": "C — lucid (clear, easy to understand)",
+          "steps": [
+            "Signal: 'so … that' → cause and result. The result is good: anyone could follow them.",
+            "So the instructions must be clear → positive word → 'lucid'.",
+            "Why B is a trap: 'verbose' (using too many words) is a hard exam word, so it looks attractive, but long-winded instructions would be harder to follow.",
+            "A, D, E (cryptic, ambiguous, obscure) all mean unclear — the opposite."
+          ],
+          "shortcut": "so ___ that + good result → positive blank; so ___ that + bad result → negative blank.",
           "difficulty": "hard"
         }
       ],
@@ -2548,24 +3063,46 @@
         ],
         "shortcuts": [
           {
-            "title": "Find mandatory pairs",
-            "trick": "Look for sentence pairs that MUST go together (pronoun + its noun, 'such a plan' + the plan). Two pairs often give you the answer.",
-            "example": "'A simple solution is to … list topics' + 'With such a plan…' → A–C pair."
+            "title": "Opener test: can it stand alone?",
+            "trick": "Read each sentence alone. The first sentence introduces the topic and has no pronoun pointing back (he, they, this, such) and no linking word (however, therefore, also) at the start.",
+            "why": "Nothing comes before the first sentence, so it cannot refer back to anything. Words like 'they' or 'however' need an earlier sentence.",
+            "example": "'Many of them, however, study without a plan' cannot be first — both 'them' and 'however' point back."
           },
           {
-            "title": "Use the options",
-            "trick": "When the question gives full sequences as options, check your strongest pair. Cut every option that doesn't have it.",
-            "example": "If you are sure of C–E, cut every option where E doesn't follow C directly."
+            "title": "Pronouns point back to a noun",
+            "trick": "For every they / it / this / these / such, find the sentence that names the thing. That sentence must come before.",
+            "why": "A pronoun is a pointer. The reader can only understand it if the thing it points to has already been mentioned.",
+            "example": "'The scheme gives THEM small loans' comes right after 'The government has launched a scheme for street vendors'."
           },
           {
-            "title": "Opener test",
-            "trick": "Read each sentence alone. If it starts with 'However', 'This', 'They', 'Therefore', 'Such' — it cannot be first.",
-            "example": "'Many of them, however…' — cannot be first (both 'them' and 'however' point back)."
+            "title": "'A' introduces, 'the' refers back",
+            "trick": "A noun with 'a/an' is new; the same noun with 'the' or 'this/such' was mentioned earlier.",
+            "why": "We say 'a scheme' the first time and 'the scheme' after the reader knows which scheme we mean.",
+            "example": "'…launched A scheme for vendors' must come before 'THE scheme gives them loans'."
           },
           {
-            "title": "Write the order in shorthand",
-            "trick": "Jot down pairs like B-D, D-E, A-C on rough paper and join them: B-D-E + A-C → BDEAC.",
-            "example": "Pairs B-D, D-E, E-A, A-C → BDEAC."
+            "title": "Connectors show the link to the previous sentence",
+            "trick": "However / yet → turn against the previous idea. Therefore / as a result → effect after its cause. Also / moreover → adds to the same idea. For example → comes after a general claim.",
+            "why": "Each connector only makes sense if the sentence before it has the matching idea, so it tells you exactly what comes before.",
+            "example": "'For example, a tea seller can now accept payment from a tourist' must follow the general claim 'Digital payments have made small transactions easier'."
+          },
+          {
+            "title": "Find two mandatory pairs, then use the options",
+            "trick": "Lock two pairs you are sure of (e.g. B-D, A-C). Strike every option that breaks either pair.",
+            "why": "There are only five options. Two certain pairs nearly always leave just one option standing, so you do not need to order every sentence.",
+            "example": "Sure of B-D and E-A? Only BDEAC keeps both together."
+          },
+          {
+            "title": "Usual flow: general → specific, problem → solution",
+            "trick": "Expect: topic → detail/problem → cause or effect → solution → conclusion. Time order goes past → present → future.",
+            "why": "Writers explain the big idea before details and give their conclusion only after the reasons, because readers need the background first.",
+            "example": "'In the past, letters took weeks…' comes before 'Today, a message reaches…'."
+          },
+          {
+            "title": "Closing sentence sums up",
+            "trick": "The last sentence usually concludes or suggests: thus, therefore, so, the key then, perhaps we should.",
+            "why": "A conclusion depends on all the earlier ideas, so it can only come after them.",
+            "example": "'Starting early, even with small sums, is thus more important than waiting…' — 'thus' + a lesson → last."
           }
         ],
         "question_patterns": [
@@ -2646,6 +3183,26 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "Arrange: (A) The bank then sent him a new card by post. (B) Rahul lost his debit card at a railway station. (C) He immediately called the helpline and blocked the card. (D) Within a week, he was using his account normally again.",
+          "options": [
+            "BACD",
+            "BCAD",
+            "CBAD",
+            "BCDA",
+            "ABCD"
+          ],
+          "correct": "B",
+          "answer": "B — BCAD",
+          "steps": [
+            "Opener: (B) names the person and the event and needs nothing before it.",
+            "(C) 'He immediately…' — 'He' = Rahul, and 'immediately' follows the loss → B-C.",
+            "(A) 'then sent a new card' — after blocking → C-A.",
+            "(D) 'Within a week… normally again' — the ending. Why A (BACD) fails: a new card cannot be sent before the old one is blocked."
+          ],
+          "shortcut": "In stories, follow time order and words like 'immediately', 'then', 'within a week'.",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "Arrange: (A) As a result, the river's water level rose sharply. (B) Heavy rain lashed the hills for three days. (C) Villagers living near the banks were moved to safer places. (D) Thanks to this quick action, no lives were lost.",
           "steps": [
             "Cause comes first: (B) heavy rain.",
@@ -2663,6 +3220,86 @@
           ],
           "correct": "E",
           "difficulty": "medium"
+        },
+        {
+          "prompt": "Arrange: (A) The scheme gives them small loans without any collateral. (B) The government has launched a scheme for street vendors. (C) Many vendors have used the money to buy carts and fresh stock. (D) As a result, their daily earnings have gone up.",
+          "options": [
+            "BACD",
+            "ABCD",
+            "BCAD",
+            "BADC",
+            "CBAD"
+          ],
+          "correct": "A",
+          "answer": "A — BACD",
+          "steps": [
+            "'A scheme' (new) in (B) → 'The scheme' (known) in (A). Also 'them' in (A) needs 'street vendors' from (B). So B-A.",
+            "(C) 'used the money' — the money from the loans in (A) → A-C.",
+            "(D) 'As a result' — a result of buying carts and stock → C-D.",
+            "Why D (BADC) fails: 'As a result, earnings went up' before the vendors have done anything with the money breaks cause → effect."
+          ],
+          "shortcut": "'a X' comes before 'the X'; a pronoun comes after its noun.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Arrange: (A) For example, a tea seller in a small town can now accept payment from a tourist without handling change. (B) Digital payments have made small transactions much easier. (C) However, a weak network can still make a payment fail. (D) In such cases, the seller has to fall back on cash.",
+          "options": [
+            "BCAD",
+            "ABCD",
+            "BACD",
+            "BADC",
+            "CDBA"
+          ],
+          "correct": "C",
+          "answer": "C — BACD",
+          "steps": [
+            "(B) is a general claim that stands alone → opener.",
+            "'For example' (A) gives an example of the general claim → B-A.",
+            "'However' (C) turns to a problem after the benefit → A-C.",
+            "'In such cases' (D) refers to failed payments in (C) → C-D. Why A (BCAD) fails: the example of an easy payment would then come after the problem and point to nothing."
+          ],
+          "shortcut": "'For example' always follows the general statement it supports.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Arrange: (A) These records, however, were kept on paper and were easily lost or altered. (B) For centuries, land ownership in villages was recorded by the local revenue official. (C) Disputes over boundaries therefore dragged on in courts for years. (D) Digitising land records with mapped boundaries aims to end such uncertainty. (E) Owners with clear titles can also use their land as security for bank loans.",
+          "options": [
+            "BCADE",
+            "BADEC",
+            "DBACE",
+            "BACDE",
+            "BACED"
+          ],
+          "correct": "D",
+          "answer": "D — BACDE",
+          "steps": [
+            "Opener: (B) 'For centuries…' sets the background; it has no back-pointing word.",
+            "(A) 'These records, however' — 'these records' = the records in (B) → B-A.",
+            "(C) 'therefore dragged on' — effect of records being lost → A-C. (D) 'such uncertainty' = the disputes in (C) → C-D.",
+            "(E) 'also' adds a second benefit of digitising → D-E. Why E (BACED) fails: 'also' in (E) needs a first benefit, which is in (D)."
+          ],
+          "shortcut": "Chain pointer words: 'these records' → 'therefore' → 'such uncertainty' → 'also'.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Arrange: (A) Some wait until they feel they have 'enough' money, and often never begin. (B) Many young earners today want to invest but do not know where to start. (C) Starting early, even with small sums, is thus more important than waiting to invest a large amount. (D) Over twenty or thirty years, these small amounts can grow into a large fund because returns are earned on earlier returns. (E) Others start with a small amount every month through a systematic plan.",
+          "options": [
+            "BEADC",
+            "BAEDC",
+            "BADEC",
+            "ABEDC",
+            "BAECD"
+          ],
+          "correct": "B",
+          "answer": "B — BAEDC",
+          "steps": [
+            "(B) introduces the topic and the people ('young earners') → opener.",
+            "'Some … Others' is a mandatory pair: (A) then (E). The 'some' sentence comes first.",
+            "(D) 'these small amounts' points to 'a small amount every month' in (E) → E-D.",
+            "(C) 'thus' + a lesson → last. Why A (BEADC) fails: 'Others' cannot come before 'Some', and 'these small amounts' would then follow (A), which talks about waiting, not small amounts."
+          ],
+          "shortcut": "Some → Others, First → Second, Earlier → Now are fixed orders.",
+          "difficulty": "hard"
         }
       ],
       "questions": [
@@ -3059,28 +3696,60 @@
             "title": "Roots, prefixes and suffixes",
             "body": "Many English words are built from parts. bene = good, mal = bad, trans = across, chron = time, -less = without, un-/in-/dis- = not.",
             "example": "Benevolent = bene (good) + volent (wishing) → kind. Malevolent → wishing harm."
+          },
+          {
+            "title": "Shades of meaning (strength and feel)",
+            "body": "Two words can share a basic meaning but differ in strength (annoyed < angry < furious) or in feel: positive, neutral or negative. Exams test this: the correct synonym matches both the meaning AND the feel of the word in the sentence.",
+            "example": "Thrifty / frugal (careful with money — positive) vs stingy / miserly (too unwilling to spend — negative). Confident (+) vs arrogant (−)."
+          },
+          {
+            "title": "One-word substitution",
+            "body": "A phrase is given and you choose the single word that means the same. Most of these words are built from roots, so learning the root helps: omni (all), poly (many), mono (one), cide (killing), phobia (fear), archy (rule).",
+            "example": "A person who can speak two languages → bilingual. Fear of heights → acrophobia. Government by a few people → oligarchy. A person who lends money at very high interest → usurer."
           }
         ],
         "shortcuts": [
           {
-            "title": "Positive or negative?",
-            "trick": "Even if you don't know a word exactly, guess whether it 'feels' positive or negative. For a synonym pick the same feel; for an antonym pick the opposite feel.",
-            "example": "'Malicious' sounds negative (mal = bad) → it's the antonym of positive 'benevolent'."
+            "title": "Break the word into roots",
+            "trick": "Split an unknown word into prefix + root + suffix and add up the meanings. High-yield roots: bene (good), mal (bad), loqu/voc (speak), chron (time), ver (true), cred (believe), ambi (both), ante (before), post (after), omni (all), -cide (kill), -phobia (fear), -ous (full of).",
+            "why": "Most hard English words are built from Latin and Greek pieces. About twenty pieces unlock hundreds of exam words, so you are working out meaning, not guessing.",
+            "example": "Loquacious = loqu (speak) + ous (full of) → talks a lot. Benefactor = bene (good) + factor (doer) → someone who helps with money."
           },
           {
-            "title": "Spot the trap synonym in antonym questions",
-            "trick": "In antonym questions, cut options that mean the SAME as the given word first.",
-            "example": "Antonym of 'transparent': cut 'clear', 'visible', 'obvious' → 'opaque' remains."
+            "title": "Feel the charge: positive or negative",
+            "trick": "Even if you cannot define a word, decide whether it sounds positive or negative (often from its root or where you have heard it). Synonym → same charge; antonym → opposite charge.",
+            "why": "Charge is easier to judge than exact meaning, and it removes half the options at once.",
+            "example": "Malicious (mal = bad) → negative → it is the antonym of positive 'benevolent'."
           },
           {
-            "title": "Put the word in a sentence",
-            "trick": "Make a quick sentence with the given word, then replace it with each option. The one that keeps the meaning is the synonym.",
-            "example": "'Her happiness was ephemeral; it vanished in an hour.' → 'short-lived' fits."
+            "title": "Antonym questions: cut the synonyms first",
+            "trick": "In an antonym question, first strike every option that means the SAME as the given word. Then pick the true opposite from what is left.",
+            "why": "Examiners put synonyms into antonym questions because a tired eye picks a 'related' word. Removing them first protects you from that trap.",
+            "example": "Antonym of LOQUACIOUS: cut talkative, garrulous → reticent (quiet) remains."
           },
           {
-            "title": "Idioms — picture it, then think opposite of literal",
-            "trick": "Idioms rarely mean their literal words. Picture the situation and think what it suggests.",
-            "example": "'Burning the midnight oil' — a lamp burning at midnight → working late at night."
+            "title": "Swap the option into a sentence",
+            "trick": "Make a short sentence with the given word, then replace it with each option. The correct one keeps the meaning AND the grammar (same part of speech).",
+            "why": "A real synonym can stand in the same place in the same sentence. A related word or a different part of speech will sound wrong.",
+            "example": "'Her happiness was ephemeral; it vanished in an hour.' → 'short-lived' fits; 'beautiful' does not keep the meaning."
+          },
+          {
+            "title": "Match strength and feel, not just topic",
+            "trick": "Pick the option with the same strength (furious ≠ annoyed) and the same feel (frugal ≠ miserly). Options on the same topic but with a different shade are traps.",
+            "why": "Exams use near-synonyms as traps. The word that fits the sentence's tone is the one the writer meant.",
+            "example": "'He is not stingy, just ___; he spends wisely' → 'frugal' (positive), not 'miserly' (negative)."
+          },
+          {
+            "title": "Idioms: picture the scene, take the lesson",
+            "trick": "Imagine the literal picture, then ask what situation it describes in real life.",
+            "why": "Idioms grew from everyday scenes. The picture carries the meaning, so it is easier to remember than a list.",
+            "example": "'Let the cat out of the bag' — a hidden cat jumps out → a secret comes out → reveal a secret."
+          },
+          {
+            "title": "Memory hooks for look-alike words",
+            "trick": "Affect = Action (verb); Effect = End result (noun). Stationery has E for Envelope. PrinciPAL is your pal (the head / main). Compliment (praise) has I — 'I like it'.",
+            "why": "A small picture or letter link is easier to recall under time pressure than a definition.",
+            "example": "'The rule comes into effect' (a result/state → noun → effect). 'The rule will affect borrowers' (action → verb → affect)."
           }
         ],
         "question_patterns": [
@@ -3165,6 +3834,26 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "Choose the word most similar in meaning to BENEFACTOR.",
+          "options": [
+            "Rival",
+            "Debtor",
+            "Patron",
+            "Critic",
+            "Stranger"
+          ],
+          "correct": "C",
+          "answer": "C — Patron (a person who supports with money or help)",
+          "steps": [
+            "Roots: bene = good, factor = one who does → someone who does good, usually by giving money.",
+            "'Patron' = a supporter who gives money or help → same meaning.",
+            "Why B is a trap: 'debtor' is about money too, but a debtor OWES money; a benefactor GIVES it.",
+            "Rival and critic are negative; stranger is unrelated."
+          ],
+          "shortcut": "bene = good (benefit, benevolent); mal = bad (malice, malpractice).",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "Meaning of the idiom 'to cry over spilt milk'.",
           "steps": [
             "Picture it: milk is already spilt — crying won't bring it back.",
@@ -3183,6 +3872,46 @@
           "difficulty": "medium"
         },
         {
+          "prompt": "Choose the word most opposite in meaning to LOQUACIOUS.",
+          "options": [
+            "Talkative",
+            "Garrulous",
+            "Noisy",
+            "Reticent",
+            "Friendly"
+          ],
+          "correct": "D",
+          "answer": "D — Reticent (quiet, not revealing thoughts)",
+          "steps": [
+            "Root: loqu = speak (as in eloquent) + -ous = full of → full of talk.",
+            "Cut synonyms first: talkative and garrulous both mean 'talks a lot'. Noisy is close in feel.",
+            "The opposite of talking a lot is staying quiet → 'reticent'.",
+            "Why A/B are traps: they are the most familiar-looking words, but they mean the SAME, not the opposite."
+          ],
+          "shortcut": "In antonym questions, strike the synonyms first.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Choose the meaning of the idiom: TO LET THE CAT OUT OF THE BAG.",
+          "options": [
+            "To free an animal",
+            "To reveal a secret by mistake",
+            "To create confusion",
+            "To waste an opportunity",
+            "To escape from trouble"
+          ],
+          "correct": "B",
+          "answer": "B — to reveal a secret (usually by mistake)",
+          "steps": [
+            "Picture: a cat hidden in a bag jumps out — what was hidden is now seen by everyone.",
+            "Real-life meaning: something hidden (a secret) becomes known.",
+            "Why A is the trap: it is the literal meaning. Idioms almost never mean their literal words.",
+            "C, D, E do not involve anything hidden coming out."
+          ],
+          "shortcut": "Picture the scene, then ask 'what does this situation look like in real life?'",
+          "difficulty": "medium"
+        },
+        {
           "prompt": "Which word is closest in meaning to PRAGMATIC?",
           "steps": [
             "Sentence: 'Instead of dreaming, he took a pragmatic approach and fixed what he could with the money he had.'",
@@ -3198,6 +3927,26 @@
             "lazy"
           ],
           "correct": "D",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Choose the word that best fits: 'He is not stingy, just ______; he spends wisely and saves the rest.'",
+          "options": [
+            "miserly",
+            "frugal",
+            "extravagant",
+            "careless",
+            "greedy"
+          ],
+          "correct": "B",
+          "answer": "B — frugal (careful with money, in a good way)",
+          "steps": [
+            "The sentence says he is NOT stingy (negative) and 'spends wisely' (positive).",
+            "So we need a word about saving money with a positive feel → 'frugal'.",
+            "Why A is the trap: 'miserly' is about saving money too, but it is negative — it means the same as stingy, which the sentence denies.",
+            "Extravagant and careless are the opposite; greedy is a different idea."
+          ],
+          "shortcut": "Same topic is not enough — match the feel (+/−) of the sentence.",
           "difficulty": "hard"
         }
       ],
@@ -3538,24 +4287,46 @@
         ],
         "shortcuts": [
           {
-            "title": "Read it aloud in your head",
-            "trick": "The odd word jumps out when you 'hear' the sentence. Then look for its partner.",
-            "example": "'We boarded the STATION' — you can't board a station → swap with TRAIN."
+            "title": "Swap only words of the same type",
+            "trick": "Nouns swap with nouns, verbs with verbs, adjectives with adjectives. Ignore options that pair a noun with a verb.",
+            "why": "Each slot in a sentence needs a certain type of word. Swapping a noun into a verb's slot breaks the grammar before you even check the meaning.",
+            "example": "'She poured the CUP into the TEA' → swap the two nouns → 'poured the tea into the cup'."
           },
           {
-            "title": "Use the options",
-            "trick": "Test only the swaps given in the options. Usually one or two are enough.",
-            "example": "Options A–C, B–D… → try A–C first if A sounds odd."
+            "title": "Find the silly picture",
+            "trick": "Read the sentence and imagine it. The word that makes the picture impossible (milk drinking a cat, boarding a station) is half of the swap; find its partner.",
+            "why": "A swap reverses roles, so the sentence describes something absurd. That absurd part points straight to the swapped words.",
+            "example": "'We boarded the STATION after reaching the TRAIN' — you cannot board a station → swap station ↔ train."
           },
           {
-            "title": "Start the jumble with the subject",
-            "trick": "In rearrangement, find who is doing the action. That part usually starts the sentence or comes right after an opening phrase.",
-            "example": "'Many candidates' is the subject → it starts the sentence."
+            "title": "Check who does what to whom",
+            "trick": "Ask: who is the doer, who receives the action? In passive sentences ('was examined by'), the person after 'by' is the doer.",
+            "why": "Many swaps simply reverse the doer and the receiver. Checking roles exposes them quickly.",
+            "example": "'The DOCTOR was examined by the PATIENT' → the doctor examines → swap → 'The patient was examined by the doctor'."
           },
           {
-            "title": "Fixed starters lock the order",
-            "trick": "If the sentence must start with 'Not only' or 'Had I', follow that pattern.",
-            "example": "'Not only' → 'Not only does X … but also …'."
+            "title": "Agreement confirms the swap",
+            "trick": "After your swap, check singular/plural and its/their. The correct swap usually fixes agreement too.",
+            "why": "Examiners swap a singular and a plural noun, so the original also has a grammar clash. When your swap removes the clash, you know it is right.",
+            "example": "'The BANKS overflowed its RIVER' — 'banks … its' clashes → swap → 'The river overflowed its banks'."
+          },
+          {
+            "title": "Test only the given options",
+            "trick": "Do not hunt through every possible pair. Try the options, starting with the pair containing the oddest word.",
+            "why": "There are only four swap options, so testing them is faster than searching the whole sentence.",
+            "example": "If 'STATION' is odd, test only the options that include B."
+          },
+          {
+            "title": "Rearranging: subject + verb first, extras last",
+            "trick": "In part rearrangement, find who (subject) and the main verb, then the object, then extras such as time, place or purpose.",
+            "why": "English sentences follow subject → verb → object. Extra details hang on that core, so building the core first leaves very few orders possible.",
+            "example": "(Q) the students (S) submitted (R) their assignments (P) before the deadline → Q S R P."
+          },
+          {
+            "title": "Fixed openers lock the order",
+            "trick": "If told to start with 'Not only', 'Hardly', 'No sooner' or 'Had I', use the full pattern: Not only + helping verb + subject … but also; Hardly had + subject + V3 … when.",
+            "why": "These openers force a fixed structure (inversion and a partner word), so most part orders become impossible.",
+            "example": "'Hardly' → 'Hardly had the bank launched its new app when customers began complaining.'"
           }
         ],
         "question_patterns": [
@@ -3633,6 +4404,26 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "The PLANTS (A) watered the GARDENER (B) every MORNING (C) before BREAKFAST (D).",
+          "options": [
+            "C–D",
+            "A–C",
+            "A–B",
+            "B–D",
+            "No swap required"
+          ],
+          "correct": "C",
+          "answer": "C — A–B",
+          "steps": [
+            "Picture it: plants watering a gardener — impossible. So 'PLANTS' is one of the swapped words.",
+            "Who waters? The gardener. Swap A ↔ B: 'The gardener watered the plants every morning before breakfast.'",
+            "Both are nouns, so the swap keeps the grammar.",
+            "Why A (C–D) is wrong: 'every breakfast before morning' makes no sense; time words were already correct."
+          ],
+          "shortcut": "Find the impossible picture; the doer and receiver have been reversed.",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "The STUDENT (A) PUNISHED (B) the TEACHER (C) for COMING (D) late.",
           "steps": [
             "A student punishing a teacher is the odd part.",
@@ -3648,6 +4439,46 @@
             "No swap required"
           ],
           "correct": "A",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Despite the HEAVY (A) RAIN (B), the VOLUNTEERS (C) DISTRIBUTED (D) food packets to every family.",
+          "options": [
+            "A–B",
+            "B–C",
+            "C–D",
+            "A–C",
+            "No swap required"
+          ],
+          "correct": "E",
+          "answer": "E — No swap required",
+          "steps": [
+            "Read the sentence as it is: heavy rain (normal pair), volunteers distributed food — every word fits.",
+            "Test the options: A–B 'rain heavy' and C–D 'distributed volunteers' break grammar; B–C 'the rain distributed food' is absurd.",
+            "Since every capital word is already in the right place, choose 'No swap required'.",
+            "Why students go wrong: they feel a swap MUST exist. About one question in five has none."
+          ],
+          "shortcut": "If the sentence reads naturally and makes sense, trust 'No swap required'.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Rearrange the parts to form a correct sentence: (P) before the deadline (Q) the students (R) their assignments (S) submitted",
+          "options": [
+            "QRSP",
+            "QSRP",
+            "SQRP",
+            "PSQR",
+            "QSPR"
+          ],
+          "correct": "B",
+          "answer": "B — QSRP: 'The students submitted their assignments before the deadline.'",
+          "steps": [
+            "Subject (who?): 'the students' (Q).",
+            "Verb (did what?): 'submitted' (S) → Q-S.",
+            "Object (what?): 'their assignments' (R) → Q-S-R. Extra (when?): 'before the deadline' (P) → last.",
+            "Why E (QSPR) fails: 'submitted before the deadline their assignments' splits the verb from its object, which English does not do."
+          ],
+          "shortcut": "Subject → verb → object → time/place/purpose.",
           "difficulty": "medium"
         },
         {
@@ -3668,6 +4499,26 @@
           ],
           "correct": "D",
           "shortcut": "Who → what happened → how much → why.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "After the MATCH (A), the TROPHY (B) lifted the CAPTAIN (C) while the STADIUM (D) cheered loudly in the FANS (E).",
+          "options": [
+            "B–C only",
+            "D–E only",
+            "B–C and D–E",
+            "A–C and D–E",
+            "No swap required"
+          ],
+          "correct": "C",
+          "answer": "C — B–C and D–E",
+          "steps": [
+            "First odd picture: 'the trophy lifted the captain' → swap B–C → 'the captain lifted the trophy'.",
+            "Read again: 'the stadium cheered loudly in the fans' is still absurd → swap D–E → 'the fans cheered loudly in the stadium'.",
+            "Both pairs are needed, so the answer is B–C and D–E.",
+            "Why A is tempting: it fixes the first absurd part, but you must reread the whole sentence after each swap."
+          ],
+          "shortcut": "After fixing one pair, always reread the full sentence for a second pair.",
           "difficulty": "hard"
         }
       ],
@@ -4015,24 +4866,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Read each word slowly, letter by letter",
-            "trick": "Your eye skips letters when reading fast. Slow down only on the four highlighted words.",
-            "example": "'goverment' — spell it out: g-o-v-e-r-N-m-e-n-t. The n is missing."
+            "title": "i before e, except after c",
+            "trick": "When the sound is 'ee', write ie (believe, achieve, field); after c write ei (receive, ceiling, deceive). Learn the few exceptions: seize, weird, neither, either, foreign, height.",
+            "why": "English kept the 'ei after c' habit from French spellings, so the c is a reliable signal for the order of the two letters.",
+            "example": "recieve → receive (after c). acheive → achieve (no c, so ie)."
           },
           {
-            "title": "Say the word in parts",
-            "trick": "Break long words into sounds. A missing part becomes obvious.",
-            "example": "un-fore-seen → 'unforseen' is missing the e in 'fore'."
+            "title": "Learn double-letter words as families",
+            "trick": "Group them: double c + double m: accommodate, recommend has ONE c TWO m; committee (mm, tt, ee); occurrence (cc, rr); embarrass (rr, ss); millennium (ll, nn); necessary (one c, two s).",
+            "why": "Your eye cannot hear double letters, so you need a stored picture. Grouping them makes them easier to recall than one by one.",
+            "example": "Necessary: 'one Collar, two Sleeves' → one c, two s."
           },
           {
-            "title": "Check meaning for look-alikes",
-            "trick": "If all spellings look right, check if one word is the wrong word for the sentence.",
-            "example": "'The committee could not decide because its members were unanimous' → unanimous means all agree → wrong word."
+            "title": "Say the word slowly in syllables",
+            "trick": "Break the word into sounds: gov-ern-ment, un-fore-seen, ex-treme-ly, main-te-nance. A missing syllable or letter shows up.",
+            "why": "Spelling mistakes usually drop a sound that we do not stress when speaking fast, like the n in 'government'.",
+            "example": "'goverment' → gov-ERN-ment → the n is missing."
           },
           {
-            "title": "Memory hooks",
-            "trick": "Tie tricky words to a picture.",
-            "example": "stationERy → E for Envelope. princiPAL → your pal, the head teacher."
+            "title": "Keep the base word when adding an ending",
+            "trick": "Consonant endings keep the base: definite + ly = definitely, extreme + ly = extremely, achieve + ment = achievement. Vowel endings drop a final e: write → writing. Short stressed endings double the last letter: begin → beginning, occur → occurred.",
+            "why": "Most long words are just a base word plus an ending, so if you can spell the base, you can spell the whole word.",
+            "example": "'definately' → the base is 'definite' → 'definitely'. 'begining' → stress on '-gin' → double n → 'beginning'."
+          },
+          {
+            "title": "Right spelling, wrong word? Check the meaning",
+            "trick": "If all four words look correctly spelt, check each one's meaning in the sentence: affect/effect, principal/principle, stationary/stationery, adapt/adopt, practice/practise, loose/lose, compliment/complement.",
+            "why": "Many questions hide a correctly spelt word in the wrong place. Your eye passes it because the spelling is fine; only the meaning is wrong.",
+            "example": "'Do not loose your receipt' → loose = not tight → should be 'lose' (to misplace)."
+          },
+          {
+            "title": "Use memory hooks for confusing pairs",
+            "trick": "Stationery → E for Envelope. Principal → your PAL, the head. Compliment → I (praise). Complement → completes. Separate → there is 'a rat' in sep-A-RAT-e.",
+            "why": "A picture or a funny link is remembered under pressure far better than a rule.",
+            "example": "'seperate' → remember 'a rat' → 'separate'."
           }
         ],
         "question_patterns": [
@@ -4093,6 +4960,26 @@
           "difficulty": "easy"
         },
         {
+          "prompt": "Which word is misspelt?",
+          "options": [
+            "necessary",
+            "recommend",
+            "occassion",
+            "privilege",
+            "All correct"
+          ],
+          "correct": "C",
+          "answer": "C — 'occassion' should be 'occasion'",
+          "steps": [
+            "Check each double-letter word: necessary (one c, two s) ✓; recommend (one c, two m) ✓.",
+            "'occasion' has double c but ONE s: oc-ca-sion. The option has two s → wrong.",
+            "'privilege' has no d (not 'priviledge') ✓.",
+            "Why A is tempting: 'necessary' looks odd to many people, but it is spelt correctly."
+          ],
+          "shortcut": "Remember the shape of common double-letter words: occasion = cc + single s.",
+          "difficulty": "easy"
+        },
+        {
           "prompt": "Which word is wrongly used? 'The rising prices will effect every family, so the government must act quickly.'",
           "steps": [
             "All spellings are correct, so check meanings.",
@@ -4112,6 +4999,46 @@
           "difficulty": "medium"
         },
         {
+          "prompt": "Choose the correctly spelt word.",
+          "options": [
+            "begining",
+            "beggining",
+            "beginnig",
+            "beginning",
+            "begginning"
+          ],
+          "correct": "D",
+          "answer": "D — beginning",
+          "steps": [
+            "Base word: begin. The stress is on the last part (be-GIN), which ends in one vowel + one consonant.",
+            "Rule: when such a word takes -ing, double the last consonant → begin + n + ing = beginning.",
+            "Why A is tempting: 'begining' keeps the base unchanged, which looks logical but breaks the doubling rule.",
+            "B and E wrongly double the g, which is at the start, not the end."
+          ],
+          "shortcut": "Stressed last syllable + one vowel + one consonant → double it: begin → beginning, occur → occurred.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Which highlighted word is wrongly used? 'Make sure you do not LOOSE (A) the RECEIPT (B), as it is needed for any FUTURE (C) CLAIM (D).'",
+          "options": [
+            "loose",
+            "receipt",
+            "future",
+            "claim",
+            "All correct"
+          ],
+          "correct": "A",
+          "answer": "A — 'loose' should be 'lose'",
+          "steps": [
+            "All four words are spelt correctly as words, so check meaning.",
+            "'Loose' means not tight (a loose shirt). The sentence means 'misplace' → 'lose'.",
+            "'Receipt' (silent p, ei after c) is correctly spelt — a common distractor.",
+            "So the wrongly used word is LOOSE."
+          ],
+          "shortcut": "lose = misplace (one o); loose = not tight (two o's, like a loose belt with extra room).",
+          "difficulty": "medium"
+        },
+        {
           "prompt": "Choose the correct spelling:",
           "steps": [
             "Remember: accommodation has double c AND double m.",
@@ -4126,6 +5053,46 @@
             "accommodasion"
           ],
           "correct": "C",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Which word is misspelt?",
+          "options": [
+            "entrepreneur",
+            "bureaucracy",
+            "maintainance",
+            "questionnaire",
+            "All correct"
+          ],
+          "correct": "C",
+          "answer": "C — 'maintainance' should be 'maintenance'",
+          "steps": [
+            "Say it: main-te-nance. The middle sound is 'te', not 'tain'.",
+            "Although the verb is 'maintain', the noun changes to 'maintenance'.",
+            "Why A/B/D are tempting: entrepreneur, bureaucracy and questionnaire LOOK hard, but they are spelt correctly. The easy-looking word is the wrong one.",
+            "Answer: C."
+          ],
+          "shortcut": "maintain → maintenance (the 'ai' becomes 'e'), like pronounce → pronunciation.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Which highlighted word is misspelt or wrongly used? 'The COMMITTEE (A) will RECOMMEND (B) a SEPARATE (C) BUDGET (D) for the project.'",
+          "options": [
+            "committee",
+            "recommend",
+            "separate",
+            "budget",
+            "All correct"
+          ],
+          "correct": "E",
+          "answer": "E — All correct",
+          "steps": [
+            "committee: mm, tt, ee ✓. recommend: one c, two m ✓.",
+            "separate: 'a rat' in the middle (sep-a-rat-e) ✓. budget ✓.",
+            "Meaning check: all four words fit the sentence.",
+            "Why students go wrong: they expect one error and start doubting correct words like 'separate'. Trust your checks."
+          ],
+          "shortcut": "Check spelling AND meaning of each word; if all pass, 'All correct' is a real answer.",
           "difficulty": "hard"
         }
       ],

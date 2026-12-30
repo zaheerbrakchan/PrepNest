@@ -82,8 +82,9 @@ for (const file of files) {
     if (!arr(L.speed_tips, 2, 5) || !L.speed_tips.every(str)) fail(w, "lesson.speed_tips: 2-5 strings");
     if (!arr(L.remember, 2, 10) || !L.remember.every(str)) fail(w, "lesson.remember: 2-10 strings");
     (L.key_concepts ?? []).forEach((c, i) => checkDiagram(`${w} concept ${i + 1}`, c.diagram));
+    if ((L.shortcuts ?? []).some((c) => c.why !== undefined && !str(c.why))) fail(w, "lesson.shortcuts: 'why' must be a non-empty string when present");
     (L.shortcuts ?? []).forEach((c, i) => checkDiagram(`${w} shortcut ${i + 1}`, c.diagram));
-    if (!arr(t.examples, 3, 4)) fail(w, "examples: 3-4 items");
+    if (!arr(t.examples, 3, 10)) fail(w, "examples: 3-10 items");
     for (const [i, e] of (t.examples ?? []).entries()) {
       if (!str(e.prompt) || !str(e.answer) || !arr(e.steps, 2) || !e.steps.every(str)) fail(`${w} example ${i + 1}`, "needs prompt, answer, steps (>=2)");
       if (!["easy", "medium", "hard"].includes(e.difficulty)) fail(`${w} example ${i + 1}`, "difficulty must be easy|medium|hard");

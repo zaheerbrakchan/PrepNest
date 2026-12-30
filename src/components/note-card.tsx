@@ -6,7 +6,7 @@ import type { Diagram as Spec } from "@/lib/diagram";
 
 export type NoteData = {
   concepts: { title: string; body: string; example?: string; diagram: Spec | null }[];
-  shortcuts: { title: string; trick: string; example?: string; diagram: Spec | null }[];
+  shortcuts: { title: string; trick: string; why?: string; example?: string; diagram: Spec | null }[];
   remember: string[];
   traps: string[];
 };
@@ -50,6 +50,11 @@ export function NoteCard({ data, expanded = false }: { data: NoteData; expanded?
               <article key={i} className="pn-nc-trick">
                 <b>{s.title}</b>
                 <p>{s.trick}</p>
+                {s.why && (
+                  <p className="pn-nc-why">
+                    <b>Why:</b> {s.why}
+                  </p>
+                )}
                 {s.example && <small>e.g. {s.example}</small>}
                 {s.diagram && <Diagram spec={s.diagram} compact />}
               </article>

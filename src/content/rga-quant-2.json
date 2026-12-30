@@ -53,29 +53,40 @@
         ],
         "shortcuts": [
           {
-            "title": "CI − SI for 2 years",
-            "trick": "Difference = P × (R/100)².",
-            "example": "P = ₹10,000, R = 10%: diff = 10000 × 0.01 = ₹100."
+            "title": "CI − SI for 2 years = P(R/100)²",
+            "trick": "Difference between CI and SI for 2 years = P × (R/100)².",
+            "why": "In year 2, CI also earns interest on year 1's interest (P × R/100), and that extra is P × (R/100)². SI never earns interest on interest, so this is the whole gap.",
+            "example": "P = ₹10,000, R = 10% → 10,000 × 1/100 = ₹100"
           },
           {
             "title": "CI − SI for 3 years",
             "trick": "Difference = P × (R/100)² × (3 + R/100).",
-            "example": "P = ₹1,000, R = 10%: diff = 1000 × 0.01 × 3.1 = ₹31."
+            "why": "Over 3 years the extra is interest-on-interest in years 2 and 3 (three blocks of P(R/100)²) plus a tiny interest on that interest (P(R/100)³).",
+            "example": "P = ₹1,000, R = 10% → 1,000 × 0.01 × 3.1 = ₹31"
           },
           {
-            "title": "Percentage chain for CI",
-            "trick": "For 10% CI over 2 years, total growth = 10 + 10 + (10×10)/100 = 21%. For any rate R over 2 years: 2R + R²/100 %.",
-            "example": "8% for 2 years → 16 + 0.64 = 16.64% of P is the CI."
+            "title": "CI as successive % growth",
+            "trick": "2 years at R% → total interest = 2R + R²/100 % of P. Learn: 10% → 21% (2 yr), 33.1% (3 yr); 20% → 44% (2 yr), 72.8% (3 yr); 5% → 10.25% (2 yr).",
+            "why": "Compounding is just a % increase repeated each year, so the a + b + ab/100 rule from percentages works year after year.",
+            "example": "8% for 2 years → 16 + 0.64 = 16.64% of P"
           },
           {
-            "title": "Two amounts given (SI)",
-            "trick": "If amount after T1 and T2 years is given, (difference of amounts) ÷ (difference of years) = SI for one year. Then P = Amount − (years × yearly SI).",
-            "example": "₹1,200 after 2 yrs, ₹1,300 after 3 yrs → yearly SI ₹100, P = 1200 − 200 = ₹1,000."
+            "title": "Two SI amounts given",
+            "trick": "(Difference of amounts) ÷ (difference of years) = one year's SI. Then P = amount − years × yearly SI.",
+            "why": "SI adds the same interest every year, so the gap between two amounts is just that many years of interest.",
+            "example": "₹7,200 after 2 yrs, ₹7,800 after 3 yrs → yearly SI ₹600 → P = 7,200 − 1,200 = ₹6,000"
           },
           {
-            "title": "CI multiplying pattern",
-            "trick": "If a sum becomes k times in T years at CI, it becomes k² times in 2T years and k³ times in 3T years.",
-            "example": "Doubles in 4 years → 4 times in 8 years → 8 times in 12 years."
+            "title": "Two CI amounts for consecutive years",
+            "trick": "Rate = (later − earlier)/earlier × 100. Then P = earlier amount ÷ (1 + R/100)^years.",
+            "why": "Under CI each year's amount is the previous year's amount × (1 + R/100), so the ratio of two back-to-back amounts gives the rate directly.",
+            "example": "₹6,050 then ₹6,655 → 605/6,050 = 10% → P = 6,050 ÷ 1.21 = ₹5,000"
+          },
+          {
+            "title": "Times-growth patterns",
+            "trick": "SI: to become n times, R × T = 100(n − 1). CI: if money becomes k times in T years, it becomes k² times in 2T and k³ times in 3T years.",
+            "why": "With SI the interest grows in a straight line, so 2P of interest takes twice as long as P. With CI the money is multiplied by the same factor k in each block of T years, so blocks multiply: k × k × k.",
+            "example": "SI: 3 times in 16 yrs → 5 times in 32 yrs. CI: doubles in 4 yrs → 8 times in 12 yrs"
           }
         ],
         "question_patterns": [
@@ -198,6 +209,44 @@
           ],
           "correct": "D",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "A sum of money at simple interest becomes 3 times itself in 16 years. In how many years will it become 5 times itself?",
+          "options": [
+            "24 years",
+            "26.67 years",
+            "40 years",
+            "48 years",
+            "32 years"
+          ],
+          "correct": "E",
+          "answer": "32 years",
+          "steps": [
+            "3 times → interest = 2P in 16 years",
+            "5 times → interest needed = 4P",
+            "4P is twice 2P, so time = 2 × 16 = 32 years"
+          ],
+          "shortcut": "SI grows in a straight line: interest 2P → 16 yrs, 4P → 32 yrs",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Find the compound interest on ₹15,000 at 10% per annum for 3 years, compounded annually.",
+          "options": [
+            "₹4,965",
+            "₹4,500",
+            "₹4,800",
+            "₹4,650",
+            "₹5,000"
+          ],
+          "correct": "A",
+          "answer": "₹4,965",
+          "steps": [
+            "10% for 3 years = 10 + 10 + 1 = 21% (2 yrs), then 21 + 10 + 2.1 = 33.1%",
+            "CI = 33.1% of 15,000",
+            "33.1% of 15,000 = 4,500 + 465 = ₹4,965"
+          ],
+          "shortcut": "Remember 10% for 3 years = 33.1% → 15,000 × 0.331 = ₹4,965",
+          "difficulty": "easy"
         }
       ],
       "questions": [
@@ -551,29 +600,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Two-person formula",
+            "title": "LCM method (total work = LCM)",
+            "trick": "Take total work = LCM of everyone's days. Each person's work per day = LCM ÷ their days. Add or subtract these whole units.",
+            "why": "Taking total work as the LCM turns each person's work into whole units per day, so you add or subtract whole numbers instead of fractions.",
+            "example": "20, 30, 60 days → LCM 60 → 3 + 2 + 1 = 6 units/day → 60 ÷ 6 = 10 days"
+          },
+          {
+            "title": "Two people: ab/(a + b)",
             "trick": "Together time = (a × b) ÷ (a + b).",
-            "example": "12 and 24 days → 288 ÷ 36 = 8 days."
+            "why": "Their work per day is 1/a + 1/b = (a + b)/ab. Time is the upside-down of work per day.",
+            "example": "12 and 24 days → 288 ÷ 36 = 8 days"
           },
           {
-            "title": "Find the missing person",
+            "title": "Missing person: at/(a − t)",
             "trick": "If A + B take t days and A alone takes a days, B alone = (a × t) ÷ (a − t).",
-            "example": "Together 12, A 20 → B = 240 ÷ 8 = 30 days."
+            "why": "B's work per day = 1/t − 1/a = (a − t)/at; flip it to get B's days.",
+            "example": "Together 12, A 20 → B = 240 ÷ 8 = 30 days"
           },
           {
-            "title": "LCM units for 3+ people",
-            "trick": "Never add fractions with different denominators — convert to LCM units and add whole numbers.",
-            "example": "20, 30, 60 days → LCM 60 → 3 + 2 + 1 = 6 units/day → 10 days together."
+            "title": "Leaks and outlets are negative workers",
+            "trick": "Give each pipe units per hour from the LCM; an emptying pipe gets a minus sign. Net units ÷ total = time.",
+            "why": "A leak undoes work, exactly like a worker who breaks what others build, so its rate is subtracted.",
+            "example": "Fill 6 h, fill 8 h, empty 12 h → LCM 24: 4 + 3 − 2 = 5 → 24 ÷ 5 = 4.8 h"
           },
           {
-            "title": "Fill + empty pipe",
-            "trick": "Net time = (a × b) ÷ (b − a), where a = fill time, b = empty time (b > a).",
-            "example": "Fill 10 h, empty 15 h → 150 ÷ 5 = 30 hours."
+            "title": "Efficiency and time are opposite",
+            "trick": "If A is k times as efficient as B, A takes 1/k of B's time. Give efficiencies as units per day; total work = efficiency sum × together time.",
+            "why": "Work = rate × time is fixed, so doubling the rate halves the time.",
+            "example": "A twice B, together 14 days → work 3 × 14 = 42 → A alone 42 ÷ 2 = 21 days"
           },
           {
-            "title": "Efficiency via ratio",
-            "trick": "If A is k times as efficient as B, give A k units and B 1 unit; total work = (k + 1) × together-time.",
-            "example": "A twice B, together 14 days → work = 3 × 14 = 42 → A alone 42 ÷ 2 = 21 days."
+            "title": "M × D × H ÷ W stays the same",
+            "trick": "M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men, days, hours per day, work).",
+            "why": "Total work is proportional to people × days × hours, so this product per unit of work is the same in both situations.",
+            "example": "20 men × 15 days × 8 h = 24 men × D × 10 h → D = 10"
           }
         ],
         "question_patterns": [
@@ -702,6 +762,46 @@
           ],
           "correct": "C",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "A and B can do a work in 12 days and 18 days respectively. They work together for 4 days and then A leaves. In how many more days will B finish the remaining work?",
+          "options": [
+            "6 days",
+            "7 days",
+            "9 days",
+            "8 days",
+            "10 days"
+          ],
+          "correct": "D",
+          "answer": "8 days",
+          "steps": [
+            "Total work = LCM(12, 18) = 36 units; A = 3 units/day, B = 2 units/day",
+            "4 days together = 4 × 5 = 20 units",
+            "Remaining = 36 − 20 = 16 units",
+            "B alone: 16 ÷ 2 = 8 days"
+          ],
+          "shortcut": "LCM 36 → 20 units done → 16 ÷ 2 = 8 days",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Pipes A and B can fill a tank in 12 hours and 15 hours. Pipe C can empty the full tank in 20 hours. If all three are opened together, how long will it take to fill the empty tank?",
+          "options": [
+            "10 hours",
+            "8 hours",
+            "9 hours",
+            "12 hours",
+            "15 hours"
+          ],
+          "correct": "A",
+          "answer": "10 hours",
+          "steps": [
+            "Tank = LCM(12, 15, 20) = 60 units",
+            "A = +5, B = +4, C = −3 units/hour",
+            "Net = 5 + 4 − 3 = 6 units/hour",
+            "Time = 60 ÷ 6 = 10 hours"
+          ],
+          "shortcut": "LCM 60: 5 + 4 − 3 = 6 per hour → 10 hours",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -1051,29 +1151,46 @@
         ],
         "shortcuts": [
           {
-            "title": "5/18 trick",
-            "trick": "Multiples of 18 km/h convert neatly: 18 → 5, 36 → 10, 54 → 15, 72 → 20, 90 → 25, 108 → 30 m/s.",
-            "example": "72 km/h = 20 m/s instantly."
+            "title": "km/h ↔ m/s with 5/18",
+            "trick": "km/h × 5/18 = m/s; m/s × 18/5 = km/h. Learn: 18 → 5, 36 → 10, 54 → 15, 72 → 20, 90 → 25, 108 → 30.",
+            "why": "1 km/h = 1000 m in 3600 seconds = 1000/3600 = 5/18 m/s.",
+            "example": "72 km/h = 72 × 5/18 = 20 m/s"
           },
           {
-            "title": "Equal-distance average speed",
-            "trick": "Average = 2ab ÷ (a + b).",
-            "example": "30 and 60 km/h → 3600 ÷ 90 = 40 km/h."
+            "title": "Equal distances: average = 2ab/(a + b)",
+            "trick": "For the same distance at speeds a and b, average speed = 2ab/(a + b), not (a + b)/2.",
+            "why": "You spend more time at the slower speed, so the average leans towards it. Average speed is total distance ÷ total time, which gives 2ab/(a + b).",
+            "example": "40 and 60 km/h → 4800 ÷ 100 = 48 km/h"
           },
           {
-            "title": "Usual time from late/early",
-            "trick": "If speed becomes (a/b) of usual, time becomes (b/a) of usual. The extra time = (b/a − 1) × usual time.",
-            "example": "At 3/4 speed you are 20 min late → (4/3 − 1) × T = 20 → T = 60 min."
+            "title": "Relative speed",
+            "trick": "Same direction → subtract speeds. Opposite directions → add speeds.",
+            "why": "Seen from one moving object, the other closes the gap by the difference (same way) or the sum (towards each other) of their speeds.",
+            "example": "Trains at 60 and 42 km/h same way → 18 km/h = 5 m/s"
           },
           {
-            "title": "Platform + pole combo",
-            "trick": "If a train crosses a pole in t1 s and a platform of length P in t2 s, speed = P ÷ (t2 − t1), and length = speed × t1.",
-            "example": "Pole 12 s, 330 m platform 23 s → speed 30 m/s, length 360 m."
+            "title": "Train lengths: what distance to cover",
+            "trick": "Pole or man → train's length. Platform or bridge → train + platform. Another train → sum of both lengths.",
+            "why": "The crossing ends only when the tail of the train clears the far end, so the front travels its own length plus the object's length.",
+            "example": "150 m and 100 m trains, relative 5 m/s → 250 ÷ 5 = 50 s"
           },
           {
-            "title": "Meeting point",
-            "trick": "Two objects starting together toward each other meet after Distance ÷ (sum of speeds). Distances covered are in the ratio of their speeds.",
-            "example": "360 km apart at 50 and 70 km/h → meet after 3 h; first covers 150 km."
+            "title": "Speed and time are opposite (late/early)",
+            "trick": "For a fixed distance, if speed becomes a/b of usual, time becomes b/a of usual. Extra time = (b/a − 1) × usual time.",
+            "why": "Distance = speed × time is fixed, so if speed is multiplied by 7/8, time must be multiplied by 8/7.",
+            "example": "At 7/8 speed, 10 min late → usual time/7 = 10 → usual = 70 min"
+          },
+          {
+            "title": "Boats and streams",
+            "trick": "Boat speed = (downstream + upstream) ÷ 2; stream speed = (downstream − upstream) ÷ 2.",
+            "why": "Downstream = boat + stream and upstream = boat − stream. Adding cancels the stream; subtracting cancels the boat.",
+            "example": "Down 12, up 8 → boat 10, stream 2 km/h"
+          },
+          {
+            "title": "Meeting point by speed ratio",
+            "trick": "Moving towards each other, they meet after distance ÷ (sum of speeds). Distances covered are in the ratio of their speeds.",
+            "why": "Both move for the same time, so each covers distance in proportion to their speed.",
+            "example": "300 km apart at 45 and 55 km/h → 3 h; first covers 45/100 × 300 = 135 km"
           }
         ],
         "question_patterns": [
@@ -1201,6 +1318,44 @@
           ],
           "correct": "B",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "A train 180 m long passes a man walking at 6 km/h in the same direction in 12 seconds. What is the speed of the train?",
+          "options": [
+            "48 km/h",
+            "54 km/h",
+            "60 km/h",
+            "66 km/h",
+            "72 km/h"
+          ],
+          "correct": "C",
+          "answer": "60 km/h",
+          "steps": [
+            "Distance = train length = 180 m; relative speed = 180 ÷ 12 = 15 m/s",
+            "15 m/s × 18/5 = 54 km/h (this is train − man)",
+            "Train speed = 54 + 6 = 60 km/h"
+          ],
+          "shortcut": "Relative speed 15 m/s = 54 km/h; same direction → add back 6 → 60",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Two cars start at the same time from towns A and B, 300 km apart, and drive towards each other at 45 km/h and 55 km/h. How far from A will they meet?",
+          "options": [
+            "135 km",
+            "120 km",
+            "150 km",
+            "165 km",
+            "180 km"
+          ],
+          "correct": "A",
+          "answer": "135 km",
+          "steps": [
+            "Speeds add when moving towards each other: 45 + 55 = 100 km/h",
+            "Time to meet = 300 ÷ 100 = 3 hours",
+            "Car from A covers 45 × 3 = 135 km"
+          ],
+          "shortcut": "Distance splits in speed ratio 45 : 55 → 45/100 × 300 = 135 km",
+          "difficulty": "easy"
         }
       ],
       "questions": [
@@ -1535,19 +1690,34 @@
         ],
         "shortcuts": [
           {
-            "title": "Ratio change trick",
-            "trick": "If the ratio changes from a:b to c:d after n years, and (b − a) = (d − c), the 'parts' directly tell you n: increase in each part = n ÷ (c − a).",
-            "example": "5:6 now, 6:7 after 6 years → difference is 1 part in both, so 1 part = 6 years → ages 30 and 36."
+            "title": "Age difference never changes",
+            "trick": "The difference between two people's ages is the same in every year. Use it as a fixed anchor.",
+            "why": "Both people get one year older every year, so the gap between them stays fixed for life.",
+            "example": "Ravi is 8 years older than Sita. When Ravi was twice Sita's age, the gap 8 = Sita's age then"
           },
           {
-            "title": "Use the options",
-            "trick": "Plug each option into the conditions — usually only one fits. Very fast for ages.",
-            "example": "If options for son's age are 10, 12, 15: test which makes father '3 times now and 2 times after 12 years'."
+            "title": "Ratio change with the same gap in parts",
+            "trick": "If the ratio moves from a : b to c : d after n years and (b − a) = (d − c), then each person gained (c − a) parts in n years → 1 part = n ÷ (c − a).",
+            "why": "When the gap is the same number of parts in both ratios, a 'part' means the same number of years both times, so the extra parts equal the years passed.",
+            "example": "4 : 5 now, 5 : 6 after 5 years → gap 1 part both times → 1 part = 5 → ages 20 and 25"
           },
           {
-            "title": "Times older equations",
-            "trick": "'Father is k times son' → F = kS. After n years: F + n = m(S + n). Subtract to find S quickly.",
-            "example": "F = 3S, F + 12 = 2(S + 12) → 3S + 12 = 2S + 24 → S = 12."
+            "title": "'k times' equations: subtract",
+            "trick": "F = kS now and F + n = m(S + n) later. Put F = kS into the second equation and solve for S in one line.",
+            "why": "Replacing F with kS leaves one unknown, so one subtraction gives S directly.",
+            "example": "F = 4S, F + 20 = 2(S + 20) → 4S + 20 = 2S + 40 → S = 10, F = 40"
+          },
+          {
+            "title": "Group total grows by people × years",
+            "trick": "After n years, the sum of ages of k people grows by k × n. Before n years, it falls by k × n.",
+            "why": "Each of the k people adds n years, so the total moves by k × n.",
+            "example": "Ages 4 : 7 : 9, sum 8 years ago 56 → now 56 + 24 = 80"
+          },
+          {
+            "title": "Check options when stuck",
+            "trick": "Put each option into the conditions. Usually only one fits all of them.",
+            "why": "Ages questions have only one set of whole numbers that satisfies every condition, and checking 5 options is often faster than solving two equations.",
+            "example": "Son's age options 8, 10, 12: father = 4 × son, and in 20 years twice → only 10 works (40 + 20 = 60 = 2 × 30)"
           }
         ],
         "question_patterns": [
@@ -1648,6 +1818,66 @@
           ],
           "correct": "E",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "The present ages of A and B are in the ratio 4 : 5. After 5 years, the ratio will be 5 : 6. What is A's present age?",
+          "options": [
+            "20 years",
+            "16 years",
+            "24 years",
+            "25 years",
+            "30 years"
+          ],
+          "correct": "A",
+          "answer": "20 years",
+          "steps": [
+            "Gap is 1 part in both ratios (5 − 4 = 6 − 5)",
+            "A goes from 4 parts to 5 parts → 1 part = 5 years",
+            "A now = 4 × 5 = 20 years",
+            "Check: 25 : 30 = 5 : 6 ✓"
+          ],
+          "shortcut": "Same gap in parts → extra 1 part = 5 years → A = 20",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Five years ago, the average age of a family of 4 members was 26 years. A child was born since then, and the average age of the 5 members today is 25.6 years. How old is the child?",
+          "options": [
+            "2 years",
+            "4 years",
+            "3 years",
+            "5 years",
+            "6 years"
+          ],
+          "correct": "B",
+          "answer": "4 years",
+          "steps": [
+            "Sum 5 years ago = 4 × 26 = 104",
+            "The same 4 people today: 104 + 4 × 5 = 124",
+            "Sum of 5 today = 5 × 25.6 = 128",
+            "Child = 128 − 124 = 4 years"
+          ],
+          "shortcut": "Group grows by 4 × 5 = 20 → 124; 128 − 124 = 4",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Ten years ago, A was half as old as B. The ratio of their present ages is 3 : 4. What is the sum of their present ages?",
+          "options": [
+            "35 years",
+            "28 years",
+            "30 years",
+            "42 years",
+            "49 years"
+          ],
+          "correct": "A",
+          "answer": "35 years",
+          "steps": [
+            "A = 3x, B = 4x",
+            "3x − 10 = (4x − 10)/2 → 6x − 20 = 4x − 10",
+            "2x = 10 → x = 5",
+            "Sum = 7x = 35 years"
+          ],
+          "shortcut": "Test sums that are multiples of 7: 35 → A 15, B 20; 10 years ago 5 and 10 ✓",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -1996,23 +2226,39 @@
         "shortcuts": [
           {
             "title": "Alligation cross",
-            "trick": "Write cheaper and dearer on top, mean in the middle, subtract diagonally (always bigger − smaller). The results give the ratio cheaper : dearer.",
-            "example": "₹20 and ₹32 → mean ₹28: (32 − 28) : (28 − 20) = 4 : 8 = 1 : 2."
+            "trick": "Write cheaper and dearer values on top, the mean in the middle. Cheaper : dearer = (dearer − mean) : (mean − cheaper).",
+            "why": "The mean is a weighted average. Each kg of the cheap item pulls the mean down by (mean − cheap) and each kg of the dear item pushes it up by (dear − mean), so the amounts must be in the opposite ratio to balance.",
+            "example": "₹42 and ₹54, mean ₹50 → (54 − 50) : (50 − 42) = 4 : 8 = 1 : 2"
           },
           {
-            "title": "Milk-water profit trick",
-            "trick": "If a milkman adds water and sells at cost price, profit % = water ÷ milk × 100. So water : milk = profit% : 100.",
-            "example": "25% gain → water : milk = 25 : 100 = 1 : 4."
+            "title": "Alligation works for any average",
+            "trick": "Use the same cross for profit %, alcohol %, speeds or marks — anything that is a weighted average.",
+            "why": "The balancing logic does not care what is being averaged, only that the total is the sum of the parts.",
+            "example": "Sold at 8% and 18% profit, overall 14% → (18 − 14) : (14 − 8) = 4 : 6 for 8% : 18%"
           },
           {
-            "title": "Mixing equal quantities",
-            "trick": "When two mixtures are mixed in equal amounts, convert each into the fraction of milk and average the fractions.",
-            "example": "3 : 2 (0.6 milk) and 7 : 3 (0.7 milk) → average 0.65 → 13 : 7."
+            "title": "Milkman's gain",
+            "trick": "Selling a milk-water mix at the cost price of milk: profit % = water ÷ milk × 100. So water : milk = profit % : 100.",
+            "why": "He pays only for the milk but is paid for milk + water at the same rate, so the extra money ÷ cost = water ÷ milk.",
+            "example": "25% gain → water : milk = 25 : 100 = 1 : 4"
           },
           {
-            "title": "Replacement formula",
-            "trick": "Final pure = Initial × (1 − removed/total)^n.",
-            "example": "Removing 10% each time, 3 times → 0.9³ = 72.9% remains."
+            "title": "Keep the unchanged part fixed",
+            "trick": "When only water (or only milk) is added, the other part does not change. Scale the new ratio to that fixed part.",
+            "why": "Adding water leaves the milk exactly as it was, so milk is the anchor for the new ratio.",
+            "example": "60 L, milk : water 7 : 5 → milk 35 L; for 1 : 1 water must be 35 → add 10 L"
+          },
+          {
+            "title": "Equal amounts: average the fractions",
+            "trick": "When two mixtures are mixed in equal quantity, take the milk fraction of each and average them.",
+            "why": "Equal amounts give each fraction equal weight, so the plain average of the fractions is the new fraction.",
+            "example": "3 : 2 (0.6 milk) and 4 : 1 (0.8 milk) → 0.7 → 7 : 3"
+          },
+          {
+            "title": "Repeated replacement",
+            "trick": "Pure liquid left = Initial × (1 − x/V)ⁿ, where x is removed each time from volume V, n times.",
+            "why": "Each round removes the same fraction of whatever pure liquid is left, so the pure part is multiplied by (1 − x/V) every time.",
+            "example": "50 L wine, 5 L replaced twice → 50 × 0.9 × 0.9 = 40.5 L"
           }
         ],
         "question_patterns": [
@@ -2117,6 +2363,63 @@
           ],
           "correct": "C",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "A man sells 60 kg of sugar, part at 8% profit and the rest at 18% profit. His overall profit is 14%. How much sugar did he sell at 18% profit?",
+          "options": [
+            "24 kg",
+            "30 kg",
+            "40 kg",
+            "36 kg",
+            "42 kg"
+          ],
+          "correct": "D",
+          "answer": "36 kg",
+          "steps": [
+            "Alligation on profit %: 8% and 18%, mean 14%",
+            "8% part : 18% part = (18 − 14) : (14 − 8) = 4 : 6 = 2 : 3",
+            "18% part = 3/5 × 60 = 36 kg"
+          ],
+          "shortcut": "Cross: 4 : 6 → 3/5 of 60 = 36 kg",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A milkman claims to sell milk at cost price, but he mixes water in it and gains 20%. What percent of the mixture is water?",
+          "options": [
+            "20%",
+            "15%",
+            "12.5%",
+            "25%",
+            "16.67%"
+          ],
+          "correct": "E",
+          "answer": "16.67%",
+          "steps": [
+            "Gain % = water ÷ milk × 100 → water : milk = 20 : 100 = 1 : 5",
+            "Water is 1 part out of 1 + 5 = 6 parts",
+            "1/6 = 16.67%"
+          ],
+          "shortcut": "20% gain → water : milk = 1 : 5 → water 1/6 = 16.67%",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A vessel contains 50 litres of pure wine. 5 litres are taken out and replaced with water. This is done once more. How much wine is now in the vessel?",
+          "options": [
+            "40.5 litres",
+            "40 litres",
+            "41 litres",
+            "42.5 litres",
+            "45 litres"
+          ],
+          "correct": "A",
+          "answer": "40.5 litres",
+          "steps": [
+            "Each time 5 of 50 litres = 1/10 is removed, so 9/10 of the wine stays",
+            "After 1st time: 50 × 0.9 = 45 L",
+            "After 2nd time: 45 × 0.9 = 40.5 L"
+          ],
+          "shortcut": "50 × (0.9)² = 50 × 0.81 = 40.5 L",
+          "difficulty": "easy"
         }
       ],
       "questions": [
@@ -2462,24 +2765,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Fraction-percent table",
-            "trick": "Know 1/2 = 50%, 1/3 = 33.33%, 1/4 = 25%, 1/5 = 20%, 1/6 = 16.67%, 1/7 ≈ 14.28%, 1/8 = 12.5%, 1/9 ≈ 11.11%, 1/10 = 10%.",
-            "example": "7/8 = 87.5% instantly."
+            "title": "Fraction–percent table",
+            "trick": "1/2 = 50%, 1/3 = 33.33%, 1/4 = 25%, 1/5 = 20%, 1/6 = 16.67%, 1/7 ≈ 14.28%, 1/8 = 12.5%, 1/9 ≈ 11.11%, 1/11 ≈ 9.09%, 1/12 ≈ 8.33%.",
+            "why": "Most DI percentages are simple fractions in disguise. Seeing 7/8 as 87.5% saves a long division.",
+            "example": "35/40 = 7/8 = 87.5%"
           },
           {
-            "title": "Compare growth without full calculation",
-            "trick": "To find the highest % increase, compare (increase ÷ old) as fractions; often you can see the winner without exact percentages.",
-            "example": "10/40 = 1/4, 15/50 = 3/10 → 3/10 is bigger."
+            "title": "Compare growth as fractions",
+            "trick": "To find the highest % increase, compare (increase ÷ old value) as fractions; you rarely need exact percentages.",
+            "why": "% increase is increase ÷ old × 100. Multiplying every fraction by 100 does not change their order, so compare the fractions directly.",
+            "example": "6/40 vs 5/50 vs 12/60 → 0.15, 0.10, 0.20 → the third is highest"
           },
           {
-            "title": "Approximation",
-            "trick": "When options are far apart, round numbers to the nearest easy value and estimate.",
-            "example": "31/210 ≈ 30/200 = 15% → choose the option near 15%."
+            "title": "Approximate when options are far apart",
+            "trick": "Round numbers to easy values and estimate. Calculate exactly only if two options are close.",
+            "why": "A small rounding changes the answer by much less than the gap between options, so you still pick the right one.",
+            "example": "31/210 ≈ 30/200 = 15% → choose 14.8%"
           },
           {
-            "title": "Sum once, reuse",
-            "trick": "Many questions in one set need column totals or averages — calculate them once and write them beside the table.",
-            "example": "Write total of each column at the bottom before starting questions."
+            "title": "Pie chart: 1% = 3.6°",
+            "trick": "Angle = % × 3.6. Share = angle ÷ 360 × total.",
+            "why": "A full circle (360°) stands for 100%, so each 1% is 360 ÷ 100 = 3.6°.",
+            "example": "72° = 72/360 = 1/5 = 20% of the total"
+          },
+          {
+            "title": "Percent vs percentage points",
+            "trick": "Percentage points = simple subtraction of two percentages. Percent change = that gap ÷ old percentage × 100.",
+            "why": "Points measure the plain gap; percent change measures the gap against the starting value, so the two answers are different.",
+            "example": "Share rises from 20% to 25% → 5 percentage points, but a 25% increase"
+          },
+          {
+            "title": "Total once, reuse",
+            "trick": "Before the questions, write each row and column total beside the table.",
+            "why": "A set of 5 questions usually needs the same totals again and again; adding once saves time and avoids repeated mistakes.",
+            "example": "Write 2023 total = 150 and 2024 total = 173 before you start"
           }
         ],
         "question_patterns": [
@@ -2584,6 +2903,62 @@
           ],
           "correct": "A",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "In a pie chart of a family's monthly spending of ₹50,000, the sector for Rent is 72°. How much does the family spend on rent?",
+          "options": [
+            "₹7,200",
+            "₹10,000",
+            "₹12,000",
+            "₹12,500",
+            "₹14,400"
+          ],
+          "correct": "B",
+          "answer": "₹10,000",
+          "steps": [
+            "Share = 72 ÷ 360 = 1/5",
+            "1/5 of 50,000 = ₹10,000"
+          ],
+          "shortcut": "72° = 20% (72 ÷ 3.6) → 20% of 50,000 = ₹10,000",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Production (thousand units): Company A — 40 in 2023, 46 in 2024; Company B — 50 in 2023, 55 in 2024; Company C — 60 in 2023, 72 in 2024. Which company had the highest percentage growth from 2023 to 2024?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "A and C equally",
+            "B and C equally"
+          ],
+          "correct": "C",
+          "answer": "C",
+          "steps": [
+            "Growth fractions: A = 6/40 = 0.15, B = 5/50 = 0.10, C = 12/60 = 0.20",
+            "As percentages: A 15%, B 10%, C 20%",
+            "Highest is C (20%)"
+          ],
+          "shortcut": "Compare increase/old as fractions: 0.15, 0.10, 0.20 → C",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Production (thousand units): Company A — 40 in 2023, 46 in 2024; Company B — 50 in 2023, 55 in 2024; Company C — 60 in 2023, 72 in 2024. What is the ratio of total production in 2023 to total production in 2024?",
+          "options": [
+            "150 : 173",
+            "15 : 17",
+            "173 : 150",
+            "50 : 57",
+            "3 : 4"
+          ],
+          "correct": "A",
+          "answer": "150 : 173",
+          "steps": [
+            "Total 2023 = 40 + 50 + 60 = 150",
+            "Total 2024 = 46 + 55 + 72 = 173",
+            "173 is prime, so the ratio cannot be reduced: 150 : 173"
+          ],
+          "shortcut": "Add each year once and reuse: 150 and 173",
+          "difficulty": "easy"
         }
       ],
       "questions": [

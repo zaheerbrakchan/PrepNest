@@ -53,24 +53,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Finger-walk the chain",
-            "trick": "Put your finger on the first letter of the conclusion and walk to the second letter. If every sign you cross points the same way, the conclusion can be true; if you see opposite signs, stop — it fails.",
-            "example": "Statement: A > B ≥ C < D. Conclusion: A > C → walk A → B → C: '>', '≥' same way → A > C true. Conclusion: A > D → you cross '<' too → no relation."
+            "title": "Same-direction chain only (finger-walk)",
+            "trick": "Put your finger on the first letter of the conclusion and walk to the second letter along the chain. If every sign you cross points the same way (all >, ≥, = or all <, ≤, =), the two letters can be compared. One sign facing the other way and the conclusion fails.",
+            "why": "A comparison can pass through a middle letter only if both signs push the same way. In A > B < C, B is smaller than both A and C, so A and C can be in any order.",
+            "example": "A > B ≥ C < D: A to C is >, ≥ (same way) → A > C. A to D crosses '≥' then '<' (opposite) → no relation."
           },
           {
-            "title": "Strict sign check",
-            "trick": "A conclusion with '>' needs at least one '>' on the path. A conclusion with '≥' is true whether the path has '>' or only '≥/='.",
-            "example": "P ≥ Q = R. 'P > R'? Path has only ≥ and = → not definite. 'P ≥ R' → true."
+            "title": "Closed vs open signs",
+            "trick": "Call > and < 'closed' (strict) and ≥, ≤, = 'open'. A conclusion with > or < needs at least ONE closed sign on the path. A conclusion with ≥ or ≤ is true with any mix of same-direction signs.",
+            "why": "If every step on the path allows 'equal', all the letters could be equal, so a strict '>' is not guaranteed. One strict step is enough to break the tie.",
+            "example": "P ≥ Q = R: P > R? Only open signs → not sure. P ≥ R → sure. P ≥ Q > R: P > R → sure (one '>')."
           },
           {
-            "title": "Either–or in 3 seconds",
-            "trick": "Look for both conclusions using the same two letters, one saying '>' and other '=' (or '<' and '='), while the statement gives '≥' (or '≤'). That is your Either–or.",
-            "example": "K ≤ L = M. I: K < M. II: K = M. → K ≤ M, so Either I or II."
+            "title": "Either–or rule (three checks)",
+            "trick": "Mark Either–or only if: (1) both conclusions use the same two letters, (2) neither follows alone, and (3) together they cover every possibility. Pairs that cover everything: '>' and '=' when the path gives '≥'; '<' and '=' when it gives '≤'; '≥' and '<' (or '≤' and '>') for any two letters.",
+            "why": "Either–or means 'one of the two must be true'. That is safe only when the pair leaves no third possibility; '>' and '=' leave out '<', so they need the chain to have ruled out '<' first.",
+            "example": "X ≥ Y = Z: I. X > Z, II. X = Z → neither alone, but together they cover X ≥ Z → Either–or."
           },
           {
-            "title": "Combine many statements",
-            "trick": "When there are 2–3 separate statements, join them through the common letter into one long chain before checking.",
-            "example": "P > Q ≥ R and R < S ≤ T → P > Q ≥ R < S ≤ T."
+            "title": "Join separate statements at the common letter",
+            "trick": "When there are 2–3 statements, join them through the shared letter into one long chain before checking (P > Q, Q ≥ R → P > Q ≥ R). Rewrite a statement backwards if needed: R ≤ Q is the same as Q ≥ R.",
+            "why": "Separate statements are pieces of one number line. Joining them lets you walk from one letter to another in a single path.",
+            "example": "J < K, L ≥ K → write K ≤ L, so J < K ≤ L → J < L is definite."
+          },
+          {
+            "title": "Coded signs: decode once, then solve",
+            "trick": "Write the key once in a corner (e.g. @ ≥, # >, $ ≤, % <, & =). Rewrite every statement and conclusion in real signs first, then solve as a normal inequality. Never try to solve in code.",
+            "why": "Most errors in coded inequality are decoding slips, not logic slips. Once the signs are real, it is the same question you already know.",
+            "example": "A # B, B & C, C $ D → A > B = C ≤ D → A and D: '>' then '≤' face opposite ways → no relation."
+          },
+          {
+            "title": "Fill-the-blank sign questions",
+            "trick": "For 'which sign makes A > D definitely true', the blank must face the same way as the other signs. If no other sign on the path is strict, the blank must be strict ('>'). Reject any option that turns the chain around.",
+            "why": "One reversed sign breaks the chain, and a '>' conclusion needs one strict step somewhere on the path.",
+            "example": "A ≥ B ? C = D, want A > D → '?' must be '>' (≥ or = would leave only A ≥ D)."
           }
         ],
         "question_patterns": [
@@ -186,6 +202,45 @@
             "Both conclusions I and II follow"
           ],
           "correct": "A",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Statements: J ≥ K > L; M < L ≤ N; P = K\nConclusions: I. J > M  II. N ≥ P",
+          "steps": [
+            "Join the chains: J ≥ K > L, and M < L means L > M → J ≥ K > L > M. Also L ≤ N and P = K.",
+            "Conclusion I: J → K → L → M has ≥, >, > — all the same way, with strict signs → J > M. I follows.",
+            "Conclusion II: N to P goes N ≥ L < K = P. At L the signs face opposite ways ('≥' then '<') → no relation. II does not follow."
+          ],
+          "answer": "Only conclusion I follows",
+          "options": [
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows",
+            "Only conclusion I follows",
+            "Both conclusions I and II follow"
+          ],
+          "correct": "D",
+          "shortcut": "Rewrite 'M < L' as 'L > M' so every piece reads from big to small; then the walk is easy.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Which signs should replace the two question marks (in the same order) in 'P ? Q ≥ R ? S = T' so that 'P > T' is definitely true?",
+          "steps": [
+            "For P > T, all signs from P to T must face the same way (towards '>') and at least one must be strict.",
+            "≥, ≥ → P ≥ Q ≥ R ≥ S = T gives only P ≥ T (no strict sign) → reject.",
+            ">, < and ≤, > each put one sign the wrong way → chain breaks → reject. '=, ≤' also has '≤' facing the wrong way → reject.",
+            ">, ≥ → P > Q ≥ R ≥ S = T: same direction with one strict sign → P > T definitely."
+          ],
+          "answer": ">, ≥",
+          "options": [
+            "≥, ≥",
+            ">, ≥",
+            ">, <",
+            "=, ≤",
+            "≤, >"
+          ],
+          "correct": "B",
+          "shortcut": "Same direction + at least one strict sign. Any option with a sign facing the other way is out at once.",
           "difficulty": "hard"
         }
       ],
@@ -641,24 +696,46 @@
         ],
         "shortcuts": [
           {
-            "title": "Draw the 'minimum' diagram",
-            "trick": "Draw only what the statements force — overlaps as small as possible, unrelated circles not touching. If a conclusion is true even in this minimum picture, it is definitely true.",
-            "example": "All A are B, Some B are C → draw A inside B, C touching B only outside A. 'Some A are C' fails in this picture → not definite."
+            "title": "Draw the minimum diagram",
+            "trick": "Draw only what the statements force — overlaps as small as possible, unrelated circles not touching. A conclusion that is true even in this minimum picture is definite.",
+            "why": "A definite conclusion must be true in every possible picture. The minimum picture is the hardest test, so if a conclusion passes there, it passes everywhere.",
+            "example": "Some A are B, All B are C: in the minimum picture the A–B overlap sits inside C → 'Some A are C' is definite."
           },
           {
-            "title": "Some + Some = nothing",
-            "trick": "Two 'Some' statements in a chain (Some A are B, Some B are C) never give a definite relation between A and C.",
-            "example": "Some boys are tall, some tall are smart → nothing definite about boys and smart."
+            "title": "Some + Some = no definite link",
+            "trick": "Two 'Some' statements in a chain (Some A are B, Some B are C) never give a definite relation between A and C. Neither 'Some A are C' nor 'No A is C' follows.",
+            "why": "The B's that are A and the B's that are C may be different members of B, so A and C need not meet — but they also may meet.",
+            "example": "Some pens are pencils, some pencils are erasers → pens and erasers: no definite conclusion."
           },
           {
-            "title": "All + No = 'Some not'",
-            "trick": "'All A are B' + 'No B is C' → 'No A is C'. And 'Some A are B' + 'No B is C' → 'Some A are not C'.",
-            "example": "Some cats are dogs, no dog is a rat → Some cats are not rats."
+            "title": "All/Some + No: the 'Some not' rule",
+            "trick": "'All A are B' + 'No B is C' → 'No A is C'. 'Some A are B' + 'No B is C' → 'Some A are not C'. If the 'No' comes first (No A is B + Some B are C), the result is 'Some C are not A'.",
+            "why": "The A's that sit inside B are pushed away from C by the 'No'. If only some A are in B, only those A are pushed out, so we can say just 'some A are not C'.",
+            "example": "Some files are papers, no paper is a pen → some files are not pens (the paper-files)."
           },
           {
-            "title": "Possibility test",
-            "trick": "Ask: 'Does any statement or chain forbid this?' If nothing forbids it, the possibility is true.",
-            "example": "No chair is a table, all tables are desks → 'All chairs being desks is a possibility'? Chairs can sit in the desk area outside tables → true."
+            "title": "Possibility: can one picture show it?",
+            "trick": "'All A being C is a possibility' (or 'Some A may be C') is TRUE if you can draw at least one picture where it happens without breaking any statement. It is FALSE only if a definite fact forbids it.",
+            "why": "Possibility asks 'can it happen?', not 'must it happen?'. One valid picture is enough proof; only a definite 'No' or 'Some not' can block it.",
+            "example": "All cups are plates, no plate is a bowl → 'Some cups may be bowls' is false (cups sit inside plates, which never touch bowls)."
+          },
+          {
+            "title": "'Only a few' = Some + Some not",
+            "trick": "'Only a few A are B' means BOTH 'Some A are B' and 'Some A are not B'. So 'All A are B' is false, and even 'All A being B is a possibility' is false.",
+            "why": "The words 'only a few' already tell you part of A is outside B, so A can never fit fully inside B.",
+            "example": "Only a few cars are buses → 'Some cars are not buses' is definite; 'All cars can be buses' is false."
+          },
+          {
+            "title": "Either–or: the opposite pair",
+            "trick": "When neither conclusion is definite and the two are an opposite pair — 'Some A are B' and 'No A is B', or 'All A are B' and 'Some A are not B' — answer Either–or.",
+            "why": "In every picture exactly one of an opposite pair is true: either A and B touch or they don't. So one of them must hold even if you can't tell which.",
+            "example": "Some boys are tall, some tall are smart: I. Some boys are smart, II. No boy is smart → Either I or II."
+          },
+          {
+            "title": "Reversing statements",
+            "trick": "Some A are B ↔ Some B are A. No A is B ↔ No B is A. All A are B → only 'Some B are A' (never 'All B are A').",
+            "why": "An overlap or a gap looks the same from both sides, but 'All' is one-way: all roses are flowers does not make all flowers roses.",
+            "example": "All pens are books → 'Some books are pens' follows; 'All books are pens' does not."
           }
         ],
         "question_patterns": [
@@ -867,6 +944,98 @@
                 "cx": 275,
                 "cy": 100,
                 "r": 40
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "Statements: Some files are papers. No paper is a pen. All pens are clips.\nConclusions: I. Some files are not pens. II. Some clips being files is a possibility.",
+          "steps": [
+            "Draw: files overlap papers; pens are far from papers; pens sit inside clips.",
+            "I: The files that are papers can never be pens (no paper is a pen) → some files are not pens. Definite, so I follows.",
+            "II: Clips and files are not linked by any 'No' statement. The clip circle can be drawn touching the file circle → possible. II follows."
+          ],
+          "answer": "Both conclusions I and II follow",
+          "options": [
+            "Both conclusions I and II follow",
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows"
+          ],
+          "correct": "A",
+          "shortcut": "Some + No = Some not. For a possibility, look for a 'No' that blocks it; none here.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "venn",
+            "note": "Paper-files never touch pens; clips may still touch files.",
+            "circles": [
+              {
+                "label": "files",
+                "cx": 75,
+                "cy": 100,
+                "r": 60
+              },
+              {
+                "label": "papers",
+                "cx": 150,
+                "cy": 100,
+                "r": 42
+              },
+              {
+                "label": "clips",
+                "cx": 255,
+                "cy": 100,
+                "r": 58
+              },
+              {
+                "label": "pens",
+                "cx": 265,
+                "cy": 100,
+                "r": 28
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "Statements: All gold are silver. Only a few silver are copper.\nConclusions: I. Some gold are copper. II. All gold being copper is a possibility.",
+          "steps": [
+            "'Only a few silver are copper' = some silver are copper AND some silver are not copper.",
+            "I: Gold is inside silver, but it may sit in the part of silver that is not copper → 'Some gold are copper' is not definite. I does not follow.",
+            "II: Can all gold sit inside the silver–copper overlap? Yes — some silver is still outside copper, so 'only a few' stays true. II follows."
+          ],
+          "answer": "Only conclusion II follows",
+          "options": [
+            "Only conclusion I follows",
+            "Either conclusion I or II follows",
+            "Only conclusion II follows",
+            "Neither conclusion I nor II follows",
+            "Both conclusions I and II follow"
+          ],
+          "correct": "C",
+          "shortcut": "'Only a few' blocks 'All silver are copper', not 'All gold are copper'. Check which circle the 'only a few' is about.",
+          "difficulty": "hard",
+          "diagram": {
+            "type": "venn",
+            "note": "Gold may sit inside the silver–copper overlap; some silver stays outside copper.",
+            "circles": [
+              {
+                "label": "silver",
+                "cx": 140,
+                "cy": 100,
+                "r": 80
+              },
+              {
+                "label": "gold",
+                "cx": 170,
+                "cy": 100,
+                "r": 30
+              },
+              {
+                "label": "copper",
+                "cx": 235,
+                "cy": 100,
+                "r": 60
               }
             ]
           }
@@ -1621,23 +1790,39 @@
         "shortcuts": [
           {
             "title": "EJOTY anchors",
-            "trick": "Use E5, J10, O15, T20, Y25 to get any letter's position instantly instead of counting from A.",
-            "example": "W = Y(25) − 2 = 23. M = O(15) − 2 = 13."
+            "trick": "Remember E5, J10, O15, T20, Y25. Get any letter's position from the nearest anchor (R = T − 2 = 18; L = J + 2 = 12) instead of counting from A.",
+            "why": "Counting from A every time is slow and causes slips. With anchors five letters apart, every letter is at most two steps from a number you already know.",
+            "example": "W = Y − 2 = 23; G = E + 2 = 7."
           },
           {
-            "title": "Opposite = 27 − position",
-            "trick": "To find the opposite letter, subtract the position from 27.",
-            "example": "Opposite of S(19) = 27 − 19 = 8 = H."
+            "title": "Opposite pairs add to 27",
+            "trick": "Opposite letter = 27 − position. Learn the 13 pairs: AZ, BY, CX, DW, EV, FU, GT, HS, IR, JQ, KP, LO, MN (the last two meet in the middle).",
+            "why": "A is 1st from the front and Z is 1st from the back. A letter's position from the front and its opposite's position from the front always add to 26 + 1 = 27.",
+            "example": "Opposite of G (7) = 27 − 7 = 20 = T. So GOLD → TLOW."
           },
           {
-            "title": "Write the difference under each letter",
-            "trick": "For a given example, write word and code one above the other and note +/− for each letter. The pattern (+1 +1 +1, or +1 −1 +1 −1, or reverse) jumps out.",
-            "example": "TIGER → UHHDS: T→U +1, I→H −1, G→H +1, E→D −1, R→S +1 → alternate +1/−1."
+            "title": "Write the +/− under each letter",
+            "trick": "Write the word and its code one above the other and note the shift for each letter (+1, −2 …). Look for a pattern: same shift, alternating (+1 −1), growing (+1 +2 +3), or mirror (opposite letters).",
+            "why": "A code is a fixed rule applied letter by letter. Writing the shifts turns a hidden rule into a visible number pattern.",
+            "example": "TIGER → UHHDS: +1 −1 +1 −1 +1 → alternating."
           },
           {
-            "title": "Common-word elimination",
-            "trick": "In sentence coding, pick two sentences with exactly one common word — that word's code is the one common code.",
-            "example": "'hot tea is good' and 'good sun rises early' share only 'good' → good = the only common code."
+            "title": "Test 'reverse' first when letters look jumbled",
+            "trick": "If the code has the same letters as the word (or letters just one step away), compare the code with the word written backwards before anything else. Many codes are 'reverse, then shift'.",
+            "why": "Reversing keeps the same letters, so it is the cheapest first check. If reversing makes the shifts equal, you have found the rule.",
+            "example": "BANK → LOBC: BANK backwards = KNAB, then +1 → LOBC."
+          },
+          {
+            "title": "Common-word elimination (sentence coding)",
+            "trick": "Pick two sentences that share exactly one word — the one code they share is that word's code. With two common words and two common codes, you can only say 'either…or' unless a third sentence separates them.",
+            "why": "A word keeps the same code in every sentence, so the only code two sentences share must belong to the only word they share.",
+            "example": "'pen is red' = 'ta po ki', 'red cap' = 'ki mo' → red = ki."
+          },
+          {
+            "title": "Number codes: test the usual recipes in order",
+            "trick": "For number codes, try in this order: sum of positions → positions written side by side → opposite positions → letter count × something.",
+            "why": "Exam number codes nearly always come from letter positions. Testing the common recipes in a fixed order stops random guessing.",
+            "example": "CAT = 24: 3 + 1 + 20 = 24 → sum of positions. DOG = 4 + 15 + 7 = 26."
           }
         ],
         "question_patterns": [
@@ -1729,6 +1914,63 @@
             "po"
           ],
           "correct": "C",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "In a certain code, BANK is written as LOBC. How is CASH written in that code?",
+          "steps": [
+            "BANK and LOBC have nearly the same letters → test reverse. BANK backwards = K N A B.",
+            "K → L, N → O, A → B, B → C: each letter +1. Rule: reverse the word, then move each letter one step forward.",
+            "CASH backwards = H S A C → +1 each → I T B D."
+          ],
+          "answer": "ITBD",
+          "options": [
+            "DBTI",
+            "IBTD",
+            "ITBD",
+            "HSAC",
+            "ITBC"
+          ],
+          "correct": "C",
+          "shortcut": "Same or neighbouring letters in the code → reverse first, then check the shift.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "In a certain code, FIRE is written as URIV. How is WATER written in that code?",
+          "steps": [
+            "F (6) → U (21): 6 + 21 = 27. I (9) → R (18): 27. Each letter is replaced by its opposite letter.",
+            "W (23) → 27 − 23 = 4 = D. A → Z. T (20) → 7 = G. E (5) → 22 = V. R (18) → 9 = I.",
+            "WATER → DZGVI."
+          ],
+          "answer": "DZGVI",
+          "options": [
+            "DZGVI",
+            "DZGIV",
+            "XBUFS",
+            "VZGDI",
+            "DYGVI"
+          ],
+          "correct": "A",
+          "shortcut": "Pairs that add to 27: AZ, DW, GT, EV, IR — recognise them and skip the arithmetic.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "In a code language, 'loan is easy' is written as 'ra ti mo', 'easy home loan' is written as 'mo ka ra' and 'home is near' is written as 'ka ti zu'. What is the code for 'loan'?",
+          "steps": [
+            "Sentences 1 and 3 share only 'is' and only 'ti' → is = ti.",
+            "Sentences 2 and 3 share only 'home' and only 'ka' → home = ka. Then near = zu.",
+            "Sentences 1 and 2 share two words (loan, easy) and two codes (ra, mo). No sentence separates them, so loan = ra or mo."
+          ],
+          "answer": "Either ra or mo",
+          "options": [
+            "ra",
+            "mo",
+            "ka",
+            "ti",
+            "Either ra or mo"
+          ],
+          "correct": "E",
+          "shortcut": "Two common words with two common codes can only be split by a third sentence. If none exists, the answer is 'either … or'.",
           "difficulty": "hard"
         }
       ],
@@ -2070,19 +2312,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Start from the end in 'pointing' questions",
-            "trick": "Break the sentence from the speaker's side: replace each phrase step by step ('my grandfather's only son' = my father).",
-            "example": "'Daughter of my mother's only brother' → mother's only brother = maternal uncle → his daughter = cousin."
+            "title": "Break the sentence from the speaker's end",
+            "trick": "In 'pointing' questions, start with the words nearest 'my' and replace one phrase at a time: 'my father's mother' = grandmother → 'grandmother's only daughter' = aunt.",
+            "why": "Each phrase is one step on the family tree. Replacing one step at a time means you never hold the whole chain in your head.",
+            "example": "'The son of my grandfather's only son' → grandfather's only son = my father → his son = my brother (or me)."
           },
           {
-            "title": "Standard symbols",
-            "trick": "Draw: male +, female −, couple with '=', parent–child with a vertical line, siblings with a horizontal line on one level.",
-            "example": "Q = P (couple) with R and T below them as siblings."
+            "title": "Generation tree symbols",
+            "trick": "Draw + (or a square) for male, − (or a circle) for female, '=' between a couple, a vertical line down from parents to child, and a horizontal line between brothers and sisters. Keep each generation on its own level.",
+            "why": "Every relation is really a level difference: same level = sibling/cousin/in-law, one level up = parent/uncle/aunt, two up = grandparent. Clean levels let you read the answer straight off the picture.",
+            "example": "Q = P (couple), R below them, S = R → S is P's daughter-in-law: one level down, joined by marriage."
           },
           {
-            "title": "Check option expressions one by one",
-            "trick": "For 'Which expression shows M is the grandmother of R?', decode each option quickly: you need M two levels above R AND M female.",
-            "example": "M − N + O + R: M wife of N, N father of O, O father of R → M is R's grandmother."
+            "title": "Count levels, then add the side",
+            "trick": "Give the person you start from level 0. Parent, uncle, aunt = +1; grandparent = +2; son, daughter, niece, nephew = −1. Then decide the side: blood or by marriage (-in-law), father's or mother's side.",
+            "why": "Every relation word is just a level difference plus a side. Counting levels turns the question into simple arithmetic.",
+            "example": "Two levels up and female on the father's side = paternal grandmother."
+          },
+          {
+            "title": "Never assume gender",
+            "trick": "Do not decide gender from a name or from words like child, sibling or parent. Mark '?' until a word like brother, wife or daughter tells you. If the answer depends on a gender that is never given, choose 'cannot be determined'.",
+            "why": "Many options differ only by gender (uncle/aunt, son/daughter). Setters test whether you used a fact that was never given.",
+            "example": "'A is the child of B' → A could be a son or a daughter."
+          },
+          {
+            "title": "'Only son / only daughter' points to one person",
+            "trick": "'My mother's only daughter', said by a woman, is the speaker herself. 'My father's only son', said by a man, is himself; said by a woman, it is her brother.",
+            "why": "'Only' removes every other choice, so the phrase can mean just one person — very often the speaker or a parent.",
+            "example": "Neha: 'His mother is the only daughter of my mother' → that daughter is Neha → Neha is his mother."
+          },
+          {
+            "title": "Coded expressions: check level and gender separately",
+            "trick": "For 'which expression shows M is the grandmother of R', check each option for two things: M two levels above R, and M female. Drop an option as soon as one check fails.",
+            "why": "Grandmother is just 'two levels up + female'. Testing the two parts separately is faster than fully decoding every option.",
+            "example": "M − N + O + R (− wife, + father): M is N's wife, N → O → R is two levels down → M is R's grandmother."
           }
         ],
         "question_patterns": [
@@ -2330,6 +2593,134 @@
               "W"
             ]
           }
+        },
+        {
+          "prompt": "In a family of six — P, Q, R, S, T and U — Q is the son of P. R is the wife of Q. S is the daughter of R. T is the sister of Q. U is the father of R. How is T related to S?",
+          "steps": [
+            "Draw P on top with children Q (male) and T (female, Q's sister).",
+            "R is Q's wife, and U is R's father (on R's side). S is the daughter of R and Q, one level below them.",
+            "T is on Q's level (one above S) and is Q's sister → S's father's sister = aunt."
+          ],
+          "answer": "Aunt (father's sister)",
+          "options": [
+            "Mother",
+            "Aunt (father's sister)",
+            "Sister",
+            "Grandmother",
+            "Cousin"
+          ],
+          "correct": "B",
+          "shortcut": "One level up + sister of the father = aunt (bua). Note: P's gender is never given, so P can only be called a grandparent.",
+          "difficulty": "easy",
+          "diagram": {
+            "type": "family",
+            "note": "T is the sister of S's father Q.",
+            "people": [
+              {
+                "id": "P",
+                "label": "P"
+              },
+              {
+                "id": "U",
+                "label": "U",
+                "gender": "m"
+              },
+              {
+                "id": "Q",
+                "label": "Q",
+                "gender": "m"
+              },
+              {
+                "id": "R",
+                "label": "R",
+                "gender": "f"
+              },
+              {
+                "id": "T",
+                "label": "T",
+                "gender": "f"
+              },
+              {
+                "id": "S",
+                "label": "S",
+                "gender": "f"
+              }
+            ],
+            "couples": [
+              [
+                "Q",
+                "R"
+              ]
+            ],
+            "children": [
+              {
+                "parents": [
+                  "P"
+                ],
+                "child": "Q"
+              },
+              {
+                "parents": [
+                  "P"
+                ],
+                "child": "T"
+              },
+              {
+                "parents": [
+                  "U"
+                ],
+                "child": "R"
+              },
+              {
+                "parents": [
+                  "Q",
+                  "R"
+                ],
+                "child": "S"
+              }
+            ],
+            "highlight": [
+              "T",
+              "S"
+            ]
+          }
+        },
+        {
+          "prompt": "'A $ B' means A is the son of B; 'A # B' means A is the wife of B; 'A @ B' means A is the sister of B; 'A * B' means A is the father of B. Which expression shows that K is the maternal uncle of N?",
+          "steps": [
+            "Maternal uncle = brother of the mother. We need: K male, and K a brother of N's mother.",
+            "N $ M @ K $ J: N is the son of M; M is the sister of K (so M is female → N's mother); K is the son of J (so K is male). K is the brother of N's mother → maternal uncle ✓.",
+            "Check the others: N $ M # K * J → M is K's wife, so K is N's father. K @ M * N → K is a sister (female). N $ K @ M $ J → K is N's mother. M @ K * N → K is N's father."
+          ],
+          "answer": "N $ M @ K $ J",
+          "options": [
+            "N $ M # K * J",
+            "K @ M * N",
+            "N $ K @ M $ J",
+            "N $ M @ K $ J",
+            "M @ K * N"
+          ],
+          "correct": "D",
+          "shortcut": "Check two things only: Is K male? Is K a sibling of N's mother? Drop an option as soon as one fails.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Pointing to a man, Neha said, 'His mother is the only daughter of my mother.' How is Neha related to the man?",
+          "steps": [
+            "'The only daughter of my mother' — Neha is herself a daughter of her mother, so the only daughter must be Neha.",
+            "So the man's mother is Neha → Neha is his mother."
+          ],
+          "answer": "Mother",
+          "options": [
+            "Mother",
+            "Sister",
+            "Aunt",
+            "Grandmother",
+            "Cousin"
+          ],
+          "correct": "A",
+          "shortcut": "'Only daughter of my mother' said by a woman = the speaker herself.",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -3699,24 +4090,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Net east-west and net north-south",
-            "trick": "Add up all east moves and subtract west moves; add up all north moves and subtract south moves. The two totals give the final position.",
-            "example": "E 4, N 3, W 8, S 3 → East–West: 4 − 8 = 4 W; North–South: 3 − 3 = 0 → 4 km West."
+            "title": "Net east–west and net north–south",
+            "trick": "Add all east moves and subtract all west moves; add all north moves and subtract all south moves. The two totals give the final position.",
+            "why": "Opposite moves cancel: 5 m east then 2 m west is the same as 3 m east. Only the leftover on each line decides where you end.",
+            "example": "N 5, E 3, S 5 → N–S: 5 − 5 = 0, E–W: 3 → 3 km east of the start."
           },
           {
-            "title": "Pythagorean triplets",
-            "trick": "Memorise (3,4,5), (6,8,10), (5,12,13), (8,15,17), (7,24,25). Exams use these so distances come out as whole numbers.",
-            "example": "12 m and 5 m apart at right angles → 13 m."
+            "title": "Right = clockwise, left = anticlockwise",
+            "trick": "Write N, E, S, W round a small circle. A right turn moves one step clockwise (N→E→S→W→N); a left turn moves one step anticlockwise (N→W→S→E→N). Update your facing after every turn.",
+            "why": "Left and right depend on where you are facing now, not on the page. Updating the facing each time stops you from using the page's left and right by mistake.",
+            "example": "Facing south, turn left → east (one step anticlockwise from S)."
           },
           {
             "title": "Use coordinates",
-            "trick": "Treat the start as (0,0). East = +x, North = +y. Each move just adds to x or y.",
-            "example": "N 5 → (0,5); E 7 → (7,5); S 5 → (7,0)."
+            "trick": "Treat the start as (0, 0). East = +x, west = −x, north = +y, south = −y. Each walk adds to x or y.",
+            "why": "Coordinates do the cancelling for you and make the final direction clear from the signs of x and y.",
+            "example": "W 10, S 6, E 10, S 4 → (0, −10) → 10 m south."
           },
           {
-            "title": "Angle turns as compass degrees",
-            "trick": "North = 0°, East = 90°, South = 180°, West = 270°. Clockwise adds degrees, anticlockwise subtracts.",
-            "example": "East (90°), 45° anticlockwise → 45° = North-East; 180° clockwise → 225° = South-West."
+            "title": "Pythagorean triplets",
+            "trick": "Remember (3, 4, 5), (6, 8, 10), (5, 12, 13), (8, 15, 17), (9, 12, 15), (7, 24, 25). If the net values match a triplet's two smaller numbers, the distance is the largest one.",
+            "why": "The net east–west and north–south are the two short sides of a right triangle; the straight-line distance is the long side. Exams pick triplet numbers so the answer is a whole number.",
+            "example": "Net 12 east and 9 north → 15 (from 9, 12, 15)."
+          },
+          {
+            "title": "Final direction from the signs",
+            "trick": "If both net values are non-zero, the answer is a corner direction named by the signs: +y, +x = North-East; +y, −x = North-West; −y, +x = South-East; −y, −x = South-West. If one net is zero, it is a straight direction.",
+            "why": "When the end point is off both lines, its direction from the start mixes the two directions.",
+            "example": "(−6, −8) → South-West, 10 m."
+          },
+          {
+            "title": "Degree turns and the shadow rule",
+            "trick": "N = 0°, E = 90°, S = 180°, W = 270°. Clockwise adds degrees, anticlockwise subtracts; take the answer modulo 360. Shadows: morning sun is in the east so shadows fall west; evening sun is in the west so shadows fall east.",
+            "why": "Degrees turn a chain of turns into one sum. The shadow is always on the side opposite the sun, and the sun rises in the east and sets in the west.",
+            "example": "Facing NE (45°), turn 180° clockwise → 225° = SW. Morning shadow on your right → your right is west → you face south."
           }
         ],
         "question_patterns": [
@@ -3857,6 +4264,87 @@
           ],
           "correct": "D",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "Ravi starts from point A and walks 8 m south. He turns left and walks 6 m, turns left again and walks 17 m, then turns right and walks 6 m to reach point B. How far and in which direction is B from A?",
+          "steps": [
+            "Start (0, 0). South 8 → (0, −8). Facing south, left = east: 6 m → (6, −8).",
+            "Facing east, left = north: 17 m → (6, 9). Facing north, right = east: 6 m → (12, 9).",
+            "Net 12 m east and 9 m north → distance √(12² + 9²) = 15 m. Both positive → North-East."
+          ],
+          "answer": "15 m North-East",
+          "options": [
+            "15 m North-East",
+            "12 m East",
+            "15 m North-West",
+            "9 m North",
+            "21 m North-East"
+          ],
+          "correct": "A",
+          "shortcut": "Net E–W = 6 + 6 = 12, net N–S = 17 − 8 = 9 → triplet (9, 12, 15).",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "path",
+            "note": "B is 12 m east and 9 m north of A.",
+            "start": "A",
+            "end": "B",
+            "steps": [
+              {
+                "dir": "S",
+                "dist": 8
+              },
+              {
+                "dir": "E",
+                "dist": 6
+              },
+              {
+                "dir": "N",
+                "dist": 17
+              },
+              {
+                "dir": "E",
+                "dist": 6
+              }
+            ]
+          }
+        },
+        {
+          "prompt": "Asha is facing North-West. She turns 135° clockwise and then 270° anticlockwise. Which direction is she facing now?",
+          "steps": [
+            "North-West = 315°.",
+            "135° clockwise → 315 + 135 = 450 → 450 − 360 = 90° (East).",
+            "270° anticlockwise → 90 − 270 = −180 → −180 + 360 = 180° = South."
+          ],
+          "answer": "South",
+          "options": [
+            "North",
+            "East",
+            "South-West",
+            "West",
+            "South"
+          ],
+          "correct": "E",
+          "shortcut": "Net turn = +135 − 270 = −135°. 315 − 135 = 180° = South.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Point P is 6 m to the west of point Q. Point R is 8 m to the south of point Q. How far is R from P, and in which direction is R with respect to P?",
+          "steps": [
+            "Put Q at (0, 0). P is 6 m west → P (−6, 0). R is 8 m south → R (0, −8).",
+            "From P to R: x changes by +6 (east) and y by −8 (south).",
+            "Distance = √(6² + 8²) = 10 m. East and south → R is South-East of P."
+          ],
+          "answer": "10 m South-East",
+          "options": [
+            "14 m South",
+            "10 m North-West",
+            "10 m South-West",
+            "10 m South-East",
+            "8 m South-East"
+          ],
+          "correct": "D",
+          "shortcut": "Direction 'of R with respect to P' = stand at P, look at R. 6–8–10 triplet gives the distance.",
+          "difficulty": "easy"
         }
       ],
       "questions": [
@@ -4430,18 +4918,39 @@
         "shortcuts": [
           {
             "title": "Draw a line with dots",
-            "trick": "For any confusing question, draw a line, mark the left/right ends and put people as dots. It prevents off-by-one errors.",
-            "example": "Row of 25; A 16th from left, B 14th from right → B is 12th from left → between = 16 − 12 − 1 = 3."
+            "trick": "For any confusing question, draw a line, mark the left and right ends, and put people as dots with their ranks written under them.",
+            "why": "Rank questions are full of off-by-one traps. Seeing the dots makes you count people, not gaps.",
+            "example": "A 9th from left, B 4 places to his right → dots show B is 13th from left."
           },
           {
-            "title": "Minimum people (overlap case)",
-            "trick": "When asked for the MINIMUM, try placing the two persons so that they cross over each other — that gives fewer people.",
-            "example": "Ram 7th from front, Shyam 12th from back, 4 between. If Shyam is ahead of Ram: Shyam 2nd from front → total = 2 + 12 − 1 = 13."
+            "title": "Total = rank from one end + rank from the other − 1",
+            "trick": "Total = (rank from left) + (rank from right) − 1. Turned around: rank from the other end = total − rank + 1.",
+            "why": "The person is counted once from each end, so adding the two ranks counts them twice. Subtract 1 to count them once.",
+            "example": "12th from top and 18th from bottom → 12 + 18 − 1 = 29."
           },
           {
-            "title": "'Heavier than only J'",
-            "trick": "'X is heavier than only J' means X is second lightest and J is the lightest.",
-            "example": "K heavier than only J → J lightest, K second lightest."
+            "title": "People between two persons",
+            "trick": "Convert both ranks to the same end first. Then: people between = (bigger rank − smaller rank) − 1. Quick form when ranks are from opposite ends and they don't overlap: between = total − (sum of the two ranks).",
+            "why": "Once both are counted from the same end, they sit on one number line, and the people between are the numbers strictly between their ranks.",
+            "example": "Row of 50: P 20th from left, Q 18th from right → 50 − 38 = 12 between."
+          },
+          {
+            "title": "Interchange: one seat, two ranks",
+            "trick": "When two people swap and one's new rank is given, that new rank and the other person's old rank (from the other end) belong to the same seat. Total = new rank + other's old rank − 1.",
+            "why": "After the swap, the person stands exactly in the other's old seat. That one seat now has a rank from each end, so the total formula applies.",
+            "example": "A 10th from left, B 15th from right; after swapping A is 18th from left → total = 18 + 15 − 1 = 32."
+          },
+          {
+            "title": "Minimum people: let them cross over",
+            "trick": "For the MINIMUM, place the person counted from the left on the right side of the other (they cross). Find the seat of the second person from the same end, then use the total formula. Always check the 'n persons between' still holds.",
+            "why": "When the counts overlap, some people are counted in both ranks, so fewer people are needed. Checking the 'between' condition makes sure the arrangement is real.",
+            "example": "Ram 7th from front, Shyam 12th from back, 4 between → Shyam at 7 − 5 = 2nd from front → total = 2 + 12 − 1 = 13."
+          },
+          {
+            "title": "Comparison chains and 'only' clues",
+            "trick": "Write each clue as a small chain (C > A > B), then join chains at the common person. 'Heavier than only J' = second lightest (J lightest); 'lighter than only K' = second heaviest (K heaviest).",
+            "why": "Joining chains builds one ranked list. 'Only' tells you exactly one person is beyond them, which fixes their rank at once.",
+            "example": "K heavier than only J; O > M > L > N → O, M, L, N, K, J."
           }
         ],
         "question_patterns": [
@@ -4560,6 +5069,58 @@
               "A",
               "B",
               "D"
+            ],
+            "axis": "Tallest → Shortest"
+          }
+        },
+        {
+          "prompt": "In a queue, Raj is 9th from the front and Sita is 14th from the back. Exactly three persons stand between Raj and Sita. What is the minimum possible number of persons in the queue?",
+          "steps": [
+            "Case without overlap (Raj in front of Sita): 9 + 3 + 14 = 26 persons.",
+            "For the minimum, let Sita stand ahead of Raj. Three persons between → Sita is 9 − 4 = 5th from the front.",
+            "Sita's seat is 5th from the front and 14th from the back → total = 5 + 14 − 1 = 18.",
+            "Check: Sita 5th, Raj 9th → persons 6, 7, 8 are between them (three) ✓. Minimum = 18."
+          ],
+          "answer": "18",
+          "options": [
+            "18",
+            "26",
+            "22",
+            "17",
+            "19"
+          ],
+          "correct": "A",
+          "shortcut": "Minimum: move the second person to the other side of the first, then use 'front + back − 1' on that one seat.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Six friends — A, B, C, D, E and F — have different heights. B is taller than only E. D is taller than A but shorter than F. C is shorter than A but taller than B. Who is the second tallest?",
+          "steps": [
+            "'B is taller than only E' → E is the shortest and B is second shortest.",
+            "F > D > A and A > C > B → F > D > A > C > B.",
+            "Add E at the bottom: F > D > A > C > B > E. Second tallest = D."
+          ],
+          "answer": "D",
+          "options": [
+            "F",
+            "D",
+            "A",
+            "C",
+            "B"
+          ],
+          "correct": "B",
+          "shortcut": "Use the 'only' clue first: it fixes two people at the bottom straight away.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "order",
+            "note": "Second tallest = D.",
+            "items": [
+              "F",
+              "D",
+              "A",
+              "C",
+              "B",
+              "E"
             ],
             "axis": "Tallest → Shortest"
           }
@@ -4973,24 +5534,46 @@
         ],
         "shortcuts": [
           {
-            "title": "Start with fixed points",
-            "trick": "Middle, ends, 'opposite' and 'immediately next to' clues are the strongest. Use them first.",
-            "example": "'D sits exactly in the middle' of 7 → D is in seat 4. Done in one step."
+            "title": "Start with the definite clue",
+            "trick": "Use clues that fix a seat exactly first: middle, ends, 'third from the left end', 'opposite', 'immediately next to' a placed person.",
+            "why": "A definite clue has only one place, so it never creates cases. Every later clue then has fewer empty seats to choose from.",
+            "example": "'D sits in the middle of 7' → seat 4. Then 'A immediately right of D' → seat 5."
+          },
+          {
+            "title": "Facing centre vs facing outside",
+            "trick": "Facing the centre: left = clockwise, right = anticlockwise. Facing outside: left = anticlockwise, right = clockwise. In a row facing north your left is the page's left; facing south it is the page's right.",
+            "why": "Left and right belong to the person, not the page. A person who turns round swaps their hands, so the direction flips.",
+            "example": "8 seats clockwise, A at seat 1 facing centre: second to A's left = seat 3. If A faced outside: seat 7."
+          },
+          {
+            "title": "Opposite and 'n persons between'",
+            "trick": "Circle of 8: opposite = 4 seats away (3 persons between on both sides). Circle of 6: 3 seats away. In a row, 'n persons between' means the seat numbers differ by n + 1.",
+            "why": "Counting seats, not people, avoids off-by-one errors: n persons between means you jump over n seats to land on the (n + 1)th.",
+            "example": "M in seat 3, two persons between M and L → L in seat 6."
           },
           {
             "title": "Chain the clues",
-            "trick": "After placing one person, look for the next clue that mentions that person. Keep building outward.",
-            "example": "D placed → 'A immediately right of D' → A in seat 5 → 'one person between A and C' → C in seat 7."
+            "trick": "After placing someone, look for the next clue that names that person, and keep building outward from placed people.",
+            "why": "A clue about a person already placed becomes definite too. Following the chain keeps the number of cases small.",
+            "example": "E placed → 'F opposite E' → 'C immediately right of F' → 'B second right of C'."
           },
           {
-            "title": "Use negative clues last",
-            "trick": "'G does not sit at an end' type clues are best used at the end to decide between the last two seats.",
-            "example": "E and G left with seats 1 and 3 → G not at end → G = 3, E = 1."
+            "title": "Split into cases — then kill one",
+            "trick": "If a clue allows two places ('third from one of the ends', facing unknown), draw Case 1 and Case 2 side by side and continue both. Stop a case as soon as a clue fails.",
+            "why": "Exam sets are built so that a later clue kills one case. Working both in parallel is faster than guessing and starting again.",
+            "example": "M third from an end → M = 3 or 5. In the M = 5 case, T cannot sit next to L, so only M = 3 survives."
           },
           {
-            "title": "Circle rule of thumb",
-            "trick": "Facing centre: left = clockwise. Write a small arrow on your circle to remember.",
-            "example": "T immediately left of P (facing centre) → T is the next seat clockwise from P."
+            "title": "Mixed facing: arrow first, left/right after",
+            "trick": "When some face north and some south (or centre/outside), put ↑/↓ next to each name as soon as you know it. Use 'left of X' only after X's arrow is known; if it is not known, make two cases.",
+            "why": "The same seat is on the left for one person and on the right for another. A wrong arrow puts a person in the wrong seat.",
+            "example": "'R is immediately left of T' and R must be seat 3 → this is possible only if T faces the centre."
+          },
+          {
+            "title": "Negative clues last",
+            "trick": "Keep clues like 'G does not sit at an end' or 'D is not next to B' for the end, to decide between the last two seats.",
+            "why": "A 'not' clue removes options but never places anyone, so it is most useful when only two choices are left.",
+            "example": "D and H left for seats 2 and 6; seat 6 is next to B and 'D is not next to B' → D = 2."
           }
         ],
         "question_patterns": [
@@ -5124,6 +5707,117 @@
             ],
             "facing": "north",
             "note": "Only M, N and O are fixed."
+          }
+        },
+        {
+          "prompt": "Eight persons — A, B, C, D, E, F, G and H — sit around a circular table, all facing the centre. E sits third to the left of A. F sits opposite E. C sits immediately to the right of F. B sits second to the right of C. G sits immediately to the right of E. D is not an immediate neighbour of B. Who sits opposite D?",
+          "steps": [
+            "Number the seats 1–8 clockwise and put A in seat 1. Facing the centre, left = clockwise, right = anticlockwise.",
+            "E is third to the left of A → seat 4. F is opposite E → seat 8. Now: 1 A, 4 E, 8 F.",
+            "C is immediately right of F → seat 7. B is second to the right of C → seat 5. G is immediately right of E → seat 3. Now: 1 A, 3 G, 4 E, 5 B, 7 C, 8 F.",
+            "Seats 2 and 6 are left for D and H. Seat 6 is next to B, and D is not next to B → D = 2, H = 6.",
+            "Clockwise: A, D, G, E, B, H, C, F. Opposite D (seat 2) is seat 6 → H."
+          ],
+          "answer": "H",
+          "options": [
+            "H",
+            "B",
+            "C",
+            "F",
+            "G"
+          ],
+          "correct": "A",
+          "shortcut": "In a circle of 8, opposite = 4 seats away. Fix the opposite pair early — it locks half the table.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "A",
+              "D",
+              "G",
+              "E",
+              "B",
+              "H",
+              "C",
+              "F"
+            ],
+            "facing": "center",
+            "note": "Seats shown clockwise from the top."
+          }
+        },
+        {
+          "prompt": "Seven persons — K, L, M, P, R, S and T — sit in a row, all facing north. M sits third from one of the ends. Two persons sit between M and L. S sits immediately to the right of L. T does not sit at an end and sits next to L. K sits at one of the ends. P sits somewhere to the left of R. Who sits in the middle of the row?",
+          "steps": [
+            "Seats 1–7 from the left. 'Third from one of the ends' → Case 1: M = 3; Case 2: M = 5.",
+            "Case 2: M = 5 → L = 2 (seat 8 does not exist). S immediately right of L → S = 3. T must be next to L: seat 1 is an end and seat 3 is taken → T has no seat. Case 2 fails.",
+            "Case 1: M = 3 → L = 6 (seat 0 does not exist). S = 7. T next to L and not at an end → T = 5.",
+            "K at an end → K = 1 (seat 7 is taken). P and R take seats 2 and 4 with P to the left → P = 2, R = 4.",
+            "Row: K P M R T L S. The middle seat (4) is R."
+          ],
+          "answer": "R",
+          "options": [
+            "M",
+            "R",
+            "T",
+            "P",
+            "L"
+          ],
+          "correct": "B",
+          "shortcut": "'From one of the ends' always means two cases. Carry both until one clue (here T next to L) breaks.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "K",
+              "P",
+              "M",
+              "R",
+              "T",
+              "L",
+              "S"
+            ],
+            "facing": "north"
+          }
+        },
+        {
+          "prompt": "Six persons — P, Q, R, S, T and U — sit around a circular table. Some face the centre and some face outside. P faces the centre. T sits immediately to the left of P. S sits opposite P. Q sits immediately to the right of P. R sits immediately to the left of T. U sits immediately to the left of S. P sits second to the right of R. Q faces the direction opposite to T. U and Q face the same direction. How many persons face outside?",
+          "steps": [
+            "Seats 1–6 clockwise, P in seat 1 facing the centre (left = clockwise). T = seat 2, Q = seat 6, S (opposite) = seat 4.",
+            "R is immediately left of T. If T faced outside, T's left would be seat 1 (P) — not possible. So T faces the centre and R = seat 3. That leaves U = seat 5.",
+            "U (seat 5) is immediately left of S (seat 4): seat 5 is clockwise from S, so S faces the centre.",
+            "P is second to the right of R (seat 3). If R faces the centre, right = anticlockwise: 2, then 1 = P ✓. If R faced outside, we would reach seat 5 ✗. So R faces the centre.",
+            "Q is opposite to T → Q faces outside. U is the same as Q → U faces outside. Outside: Q and U = two persons."
+          ],
+          "answer": "Two",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "None"
+          ],
+          "correct": "B",
+          "shortcut": "When a person's facing is unknown, test both: the facing that sends 'left/right' into an occupied or wrong seat is the one to reject.",
+          "difficulty": "hard",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "P",
+              "T",
+              "R",
+              "S",
+              "U",
+              "Q"
+            ],
+            "facing": [
+              "center",
+              "center",
+              "center",
+              "center",
+              "outside",
+              "outside"
+            ],
+            "note": "Seats clockwise from the top; Q and U face outside."
           }
         }
       ],
@@ -5750,24 +6444,46 @@
         ],
         "shortcuts": [
           {
+            "title": "Grid with fixed rows",
+            "trick": "Draw a table whose rows are the thing with a fixed order (floors 1–7, days Monday–Sunday, months) and whose columns are person and each attribute. People and attributes move into rows; the rows never move.",
+            "why": "Floors and days never change order, so using them as rows means every clue just fills a cell. You only move people, never the frame.",
+            "example": "Rows: floors 7 → 1. Columns: Person | Colour. 'C likes Yellow, Yellow is on top' fills row 7 with C and Yellow."
+          },
+          {
             "title": "Find the anchor clue",
-            "trick": "Look for a clue that fixes someone exactly (a given day, top/bottom floor, 'only two above'). Start from there.",
+            "trick": "Start with a clue that fixes someone exactly (a given day, the top or bottom floor, 'only two persons live above D'), then place the people linked to them.",
+            "why": "A definite clue has only one place, so it never creates cases. Every later clue then has fewer empty rows to choose from.",
             "example": "'J attends on Wednesday' — start from J, then place N (immediately before) and K (one gap after)."
           },
           {
-            "title": "Turn 'between' into numbers",
-            "trick": "'Exactly one person between B and G' → their floor numbers differ by 2. 'Two persons between' → differ by 3.",
+            "title": "Turn 'between' into a number difference",
+            "trick": "'Exactly one person between B and G' → their row numbers differ by 2. 'Two persons between' → differ by 3. In general, n between → difference n + 1.",
+            "why": "n persons between means n rows are skipped, so you land on the (n + 1)th row. Working with differences avoids counting slips.",
             "example": "B on floor 6, one between → G on floor 4 (floor 8 doesn't exist)."
           },
           {
-            "title": "Odd / even clues",
-            "trick": "'Lives on an even-numbered floor' cuts the options to half. Combine with the floors still empty.",
+            "title": "Case splitting: two columns side by side",
+            "trick": "When a clue gives two possible rows, draw Case 1 and Case 2 as two columns next to each other. Continue both; the first clue that fails kills that case.",
+            "why": "Puzzle sets are built so that exactly one case survives all clues. Working both together is faster than guessing and starting over.",
+            "example": "B at position 1 or 7 → two columns. In the B = 7 column, E is forced to the bottom, which a clue forbids → keep B = 1."
+          },
+          {
+            "title": "Attribute clues fill a row, not a person",
+            "trick": "A clue like 'the person who likes Red lives two floors below A' is about the Colour column. Place 'Red' in its row first; find who lives there later.",
+            "why": "Attribute clues often fix a row before you know the person. Treating them as people leaves you stuck.",
+            "example": "A on floor 5, one person between A and Red → Red on floor 3, even before you know who is there."
+          },
+          {
+            "title": "Odd/even and limit clues",
+            "trick": "'Lives on an even-numbered floor', 'a month with 31 days', 'above floor 3' cut the options to a few rows. Use them right after the anchor, together with the rows still empty.",
+            "why": "Such clues remove many rows at once, so they shrink the puzzle fastest when combined with empty rows.",
             "example": "Empty floors 1, 2, 7 and F must be even → F = 2."
           },
           {
-            "title": "Elimination grid",
-            "trick": "When a person can be on 2 positions, write both in pencil. A later negative clue ('C does not live on the top floor') usually removes one.",
-            "example": "C and E are left for floors 1 and 7. 'C does not live on the top floor' → C = 1, E = 7."
+            "title": "Negative clues last",
+            "trick": "'C does not live on the top floor' never places anyone. Keep it for the end, when two people are left for two rows.",
+            "why": "A 'not' clue only decides between options; it is useless while many options are still open.",
+            "example": "C and E left for floors 1 and 7. 'C does not live on the top floor' → C = 1, E = 7."
           }
         ],
         "question_patterns": [
@@ -5942,6 +6658,187 @@
               [
                 "1 (bottom)",
                 "V"
+              ]
+            ]
+          }
+        },
+        {
+          "prompt": "Six persons — A, B, C, D, E and F — live on six floors of a building, one on each floor (floor 1 is the bottom, floor 6 the top). Each likes a different colour: Red, Blue, Green, Yellow, White and Black.\n• A lives on an odd-numbered floor above floor 3.\n• Only one person lives between A and the person who likes Red.\n• The person who likes Yellow lives on the top floor, and C likes Yellow.\n• Two persons live between C and E.\n• B lives on an even-numbered floor below F.\n• D likes Green and lives below B.\n• The person who likes White lives immediately above the person who likes Green.\n• F does not like Blue.\nWhich colour does F like?",
+          "steps": [
+            "Odd floor above 3 → A = 5. Yellow on top and C likes Yellow → C = 6 (Yellow).",
+            "One person between A (5) and Red → Red on floor 3 (floor 7 doesn't exist). Two persons between C (6) and E → E = 3, so E likes Red.",
+            "Floors 1, 2, 4 are left for B, D, F. B is even and below F: B = 4 would need F on 5 or 6 (taken) → B = 2, F = 4, D = 1.",
+            "D likes Green (floor 1). White is immediately above Green → floor 2 → B likes White.",
+            "Blue and Black are left for A (5) and F (4). F does not like Blue → F likes Black, A likes Blue.",
+            "Final (6 → 1): C Yellow, A Blue, F Black, E Red, B White, D Green."
+          ],
+          "answer": "Black",
+          "options": [
+            "Blue",
+            "Black",
+            "White",
+            "Red",
+            "Green"
+          ],
+          "correct": "B",
+          "shortcut": "Place attributes by row (Yellow on 6, Red on 3) before you know the person — then the person clues snap into place.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Floor",
+              "Person",
+              "Colour"
+            ],
+            "rows": [
+              [
+                "6",
+                "C",
+                "Yellow"
+              ],
+              [
+                "5",
+                "A",
+                "Blue"
+              ],
+              [
+                "4",
+                "F",
+                "Black"
+              ],
+              [
+                "3",
+                "E",
+                "Red"
+              ],
+              [
+                "2",
+                "B",
+                "White"
+              ],
+              [
+                "1",
+                "D",
+                "Green"
+              ]
+            ]
+          }
+        },
+        {
+          "prompt": "Six persons — G, H, I, J, K and L — visit six different cities — Delhi, Pune, Agra, Surat, Goa and Kochi — on six days from Monday to Saturday, one person a day.\n• H visits exactly two days before G, and G visits Kochi.\n• The person who visits Delhi goes on the day immediately before the person who visits Kochi.\n• Only two persons visit between H and K, and K visits after H.\n• H does not visit on Monday.\n• I visits Surat, on some day after the person who visits Pune.\n• J visits neither Delhi nor Pune.\n• Agra is visited on the day immediately after Goa.\nWho visits Agra, and on which day?",
+          "steps": [
+            "Rows Mon(1)–Sat(6). G = H + 2 and K = H + 3. K must be ≤ 6 and H is not Monday → H = Tue or Wed. Two cases.",
+            "Case H = Wed: G = Fri (Kochi), K = Sat, Delhi = Thu. I, J, L take Mon, Tue, Thu. I visits Surat after Pune; Thu is Delhi, so I is Mon or Tue → I = Tue (Surat) with Pune on Mon. Goa and Agra must then be on two consecutive days among Wed and Sat — impossible. Case fails.",
+            "Case H = Tue: G = Thu (Kochi), K = Fri, Delhi = Wed. I, J, L take Mon, Wed, Sat.",
+            "I visits Surat on Mon or Sat; Pune must be earlier → I = Sat (Surat). Goa–Agra must be consecutive among Mon, Tue, Fri → Goa = Mon, Agra = Tue. Then Pune = Fri (K).",
+            "J is not Delhi → J = Mon (Goa), L = Wed (Delhi). Agra is visited by H on Tuesday.",
+            "Final: Mon J Goa, Tue H Agra, Wed L Delhi, Thu G Kochi, Fri K Pune, Sat I Surat."
+          ],
+          "answer": "H, on Tuesday",
+          "options": [
+            "J, on Monday",
+            "K, on Friday",
+            "L, on Wednesday",
+            "H, on Wednesday",
+            "H, on Tuesday"
+          ],
+          "correct": "E",
+          "shortcut": "Join H, G and K into one block (H, _, G, K) first; a block has very few places to go.",
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Day",
+              "Person",
+              "City"
+            ],
+            "rows": [
+              [
+                "Monday",
+                "J",
+                "Goa"
+              ],
+              [
+                "Tuesday",
+                "H",
+                "Agra"
+              ],
+              [
+                "Wednesday",
+                "L",
+                "Delhi"
+              ],
+              [
+                "Thursday",
+                "G",
+                "Kochi"
+              ],
+              [
+                "Friday",
+                "K",
+                "Pune"
+              ],
+              [
+                "Saturday",
+                "I",
+                "Surat"
+              ]
+            ]
+          }
+        },
+        {
+          "prompt": "Seven boxes — A, B, C, D, E, F and G — are kept one above another (position 1 is the bottom, position 7 the top).\n• Only three boxes are kept above box A.\n• Exactly two boxes are kept between A and B.\n• Only one box is kept between B and G.\n• F is kept immediately below C.\n• D is kept somewhere above E.\n• C is kept at an odd-numbered position.\n• E is not kept at the bottom.\nWhich box is kept immediately above D?",
+          "steps": [
+            "Three boxes above A → A = 4. Two boxes between A and B → B = 1 or B = 7. Make two cases.",
+            "Case B = 7: G = 5. Empty: 1, 2, 3, 6. F–C must be a pair with C odd → F = 2, C = 3. D and E take 1 and 6 with D above → E = 1. But E is not at the bottom → Case fails.",
+            "Case B = 1: G = 3. Empty: 2, 5, 6, 7. F–C pair with C odd → F = 6, C = 7. D and E take 2 and 5 with D above → E = 2, D = 5.",
+            "Final (bottom → top): B, E, G, A, D, F, C. Immediately above D (5) is F (6)."
+          ],
+          "answer": "F",
+          "options": [
+            "C",
+            "A",
+            "F",
+            "G",
+            "E"
+          ],
+          "correct": "C",
+          "shortcut": "Two cases from the 'between' clue; the negative clue (E not at the bottom) is what kills Case 2 — keep it for last.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Position",
+              "Box"
+            ],
+            "rows": [
+              [
+                "7",
+                "C"
+              ],
+              [
+                "6",
+                "F"
+              ],
+              [
+                "5",
+                "D"
+              ],
+              [
+                "4",
+                "A"
+              ],
+              [
+                "3",
+                "G"
+              ],
+              [
+                "2",
+                "E"
+              ],
+              [
+                "1",
+                "B"
               ]
             ]
           }
@@ -6885,23 +7782,39 @@
         "shortcuts": [
           {
             "title": "Number the series once",
-            "trick": "Write 1, 2, 3 … under each element (or every 5th one) as soon as you see the set. Every counting question then takes seconds.",
-            "example": "R1 4₂ @3 K4 7₅ B6 … → '12th element' is read directly."
+            "trick": "As soon as you see the arrangement, write 1, 2, 3 … under each element (or mark every 5th). Also note the total.",
+            "why": "Every position question becomes simple arithmetic once each element has a number. You count once instead of again for every question.",
+            "example": "18 elements: '7th from the right' = 18 − 7 + 1 = 12th from the left."
           },
           {
-            "title": "Same direction = add/subtract",
-            "trick": "Left of left → add; for 'Xth to the left of Kth from the right' convert to one end first or just add: Kth from right, X more to the left → (K + X)th from right.",
-            "example": "3rd to the left of 4th from the right = 7th from the right."
+            "title": "Same direction adds, opposite direction subtracts",
+            "trick": "'Xth to the left of the Kth from the right' → (K + X)th from the right. 'Xth to the right of the Kth from the left' → (K + X)th from the left. Mixed directions → subtract (K − X). Convert ends with: from left = total − from right + 1.",
+            "why": "Moving left while counting from the right end takes you further from that end, so the count grows. Moving the other way brings you back towards the end, so it shrinks.",
+            "example": "4th to the left of the 3rd from the right → 7th from the right."
           },
           {
-            "title": "Triplet scanning",
-            "trick": "For 'number followed by symbol' type questions, slide a 2- or 3-element window across the series and tick matches with your pencil.",
-            "example": "Look at every symbol, check the element after it: @→K ✓, #→2 ✗ …"
+            "title": "Window scan with a pencil",
+            "trick": "For 'number followed by a symbol' or 'letter between a symbol and a number', slide a 2- or 3-element window from left to right and tick each match on paper.",
+            "why": "Checking each position once, in order, means you never skip or double-count an element — the usual cause of wrong counts.",
+            "example": "'% M 2' → symbol, letter, number ✓. Tick and move one step right."
           },
           {
-            "title": "Opposite / pair series",
-            "trick": "Pairs like AZ, BY, CX use opposite letters (sum 27). Next is DW.",
+            "title": "Letters are numbers 1–26",
+            "trick": "Convert letters to positions with EJOTY (E5, J10, O15, T20, Y25), find the number rule, then convert back. Past Z, start again at A (27 → 1).",
+            "why": "Letter series follow the same rules as number series, just written as letters.",
+            "example": "C, F, I, L → 3, 6, 9, 12 → +3 → 15 = O."
+          },
+          {
+            "title": "Opposite-letter pairs",
+            "trick": "Pairs like AZ, BY, CX use opposite letters (positions add to 27). The next pair is the next letter from each end: DW.",
+            "why": "Opposite letters always add to 27, so once you see the pattern, the next pair is one step inward from each end.",
             "example": "AZ, BY, CX, DW, EV …"
+          },
+          {
+            "title": "Number series: look at differences first",
+            "trick": "Write the differences between terms. Equal → add a fixed number. Growing evenly → look at second differences. Roughly doubling → ×2 ± something. Near squares or cubes → n² ± 1, n³ ± 1.",
+            "why": "Every simple series is built from a step rule, and the differences show that step directly.",
+            "example": "5, 11, 23, 47 → differences 6, 12, 24 double → each term ×2 + 1 → 95."
           }
         ],
         "question_patterns": [
@@ -7017,6 +7930,45 @@
           ],
           "correct": "C",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "Arrangement: 7 B % M 2 E # 4 K @ 9 T & D 5 H $ 1\nIf all the numbers are removed from the arrangement, which element will be 4th to the right of the 6th element from the left?",
+          "steps": [
+            "Remove numbers: B % M E # K @ T & D H $ (12 elements).",
+            "4th to the right of the 6th from the left → (6 + 4) = 10th from the left.",
+            "Number them: B1 %2 M3 E4 #5 K6 @7 T8 &9 D10 → the 10th element is D."
+          ],
+          "answer": "D",
+          "options": [
+            "D",
+            "T",
+            "&",
+            "H",
+            "@"
+          ],
+          "correct": "A",
+          "shortcut": "Same direction (right of a position counted from the left) → just add: 6 + 4 = 10.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Arrangement: 7 B % M 2 E # 4 K @ 9 T & D 5 H $ 1\nHow many letters in the arrangement are immediately preceded by a symbol and immediately followed by a number?",
+          "steps": [
+            "Pattern needed: symbol, LETTER, number.",
+            "Scan: % M 2 ✓ (M). & D 5 ✓ (D).",
+            "Other letters fail: B (after 7), E (after 2), K (after 4), T (after 9), H (followed by $).",
+            "Count = 2."
+          ],
+          "answer": "Two",
+          "options": [
+            "One",
+            "Three",
+            "Four",
+            "Two",
+            "None"
+          ],
+          "correct": "D",
+          "shortcut": "Find each letter, then look one step left and one step right — tick only if both sides match.",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -7355,18 +8307,39 @@
         "shortcuts": [
           {
             "title": "The 5-option ladder",
-            "trick": "I alone → A. II alone → B. Each alone → C. Not even together → D. Only together → E.",
-            "example": "I works, II doesn't → mark A without checking 'together'."
+            "trick": "Check I alone, then II alone, then together. I alone → A. II alone → B. Each alone → C. Not even together → D. Only together → E.",
+            "why": "Testing in a fixed order means every option is checked once and none is skipped.",
+            "example": "I alone fails, II alone fails, together works → E."
           },
           {
-            "title": "Don't calculate the final answer",
-            "trick": "Stop as soon as you know the answer is fixed.",
-            "example": "Total = 12 + 20 − 1 can be computed? Yes → sufficient. No need to compute 31."
+            "title": "Cover the other statement",
+            "trick": "When judging a statement alone, cover the other one with your hand. Facts from it must not slip in.",
+            "why": "The most common DS error is using a fact from the other statement without noticing. Hiding it physically prevents that.",
+            "example": "Judging II alone: forget that I told you A is on floor 5."
           },
           {
-            "title": "Watch for 'only one case'",
-            "trick": "Data is sufficient only if exactly one answer is possible. Two possible cases means not sufficient.",
-            "example": "Born after June and before September → July or August → not sufficient."
+            "title": "Sufficient = exactly one answer",
+            "trick": "Data is sufficient only if exactly one answer is possible. If two cases survive, it is not sufficient. A clear 'No' is also an answer.",
+            "why": "If two answers fit the data, you cannot say which is true, so the data does not answer the question.",
+            "example": "'Born after June but before September' → July or August → not sufficient."
+          },
+          {
+            "title": "Don't finish the calculation",
+            "trick": "Stop as soon as you know the answer is fixed; you never need the actual value.",
+            "why": "DS only asks whether an answer exists, so working out the exact value only costs time.",
+            "example": "Ravi 10th from top and 21st from bottom → total is fixed. No need to add."
+          },
+          {
+            "title": "Use the topic's normal method",
+            "trick": "Each DS question is a small question from another topic (rank, direction, blood relation, coding, seating). Apply that topic's usual tool to each statement: top + bottom − 1, net displacement, family tree, common-word elimination.",
+            "why": "DS adds no new rules; it only asks whether the usual method gives a single answer.",
+            "example": "Direction DS → set the start at (0, 0) and see if the final position is fixed."
+          },
+          {
+            "title": "Before 'together' or 'neither', test once more",
+            "trick": "Before choosing E, make sure each statement alone really fails. Before choosing D, actually try joining the statements through a common person or item and list the cases left.",
+            "why": "Options C, D and E are close; separating or combining wrongly is where most marks are lost.",
+            "example": "Together, C, D, E still fit floors 1–3 in three ways → D, not E."
           }
         ],
         "question_patterns": [
@@ -7457,6 +8430,64 @@
           ],
           "correct": "E",
           "shortcut": "Total needs both ends of the same person — that's always a 'together' case.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "In which direction is point X from point Y?\nI. X is 5 m to the north of Z, and Z is 5 m to the east of Y.\nII. Y is 3 m to the south of W, and W is 4 m to the west of X.",
+          "steps": [
+            "I alone: Y (0, 0) → Z (5, 0) → X (5, 5). X is north-east of Y → sufficient.",
+            "II alone: X (0, 0) → W (−4, 0) → Y (−4, −3). From Y to X: +4 east, +3 north → north-east → sufficient.",
+            "Each statement alone gives the answer → option C."
+          ],
+          "answer": "Either statement I alone or statement II alone is sufficient",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not sufficient",
+            "Statement II alone is sufficient, but statement I alone is not sufficient",
+            "Either statement I alone or statement II alone is sufficient",
+            "Neither statement I nor statement II, even together, is sufficient",
+            "Both statements I and II together are sufficient, but neither alone is sufficient"
+          ],
+          "correct": "C",
+          "shortcut": "Put any one point at (0, 0) and follow the chain; if the end position is fixed, the statement is enough.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "How is M related to P?\nI. M is the father of N, and N is the sister of P.\nII. P is the brother of N.",
+          "steps": [
+            "I alone: N is M's child and P is N's sibling → P is also M's child, and M is male → M is P's father. Sufficient.",
+            "II alone: M is not mentioned at all → not sufficient.",
+            "I alone is enough → option A."
+          ],
+          "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not sufficient",
+            "Statement II alone is sufficient, but statement I alone is not sufficient",
+            "Either statement I alone or statement II alone is sufficient",
+            "Neither statement I nor statement II, even together, is sufficient",
+            "Both statements I and II together are sufficient, but neither alone is sufficient"
+          ],
+          "correct": "A",
+          "shortcut": "A statement that never names one of the two people can never be sufficient alone.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Five persons — A, B, C, D and E — live on floors 1 (bottom) to 5 of a building, one on each floor. Who lives on floor 3?\nI. A lives on floor 5, and B lives immediately below A.\nII. C lives below D.",
+          "steps": [
+            "I alone: A = 5, B = 4; C, D, E can be on 1–3 in many ways → not sufficient.",
+            "II alone: many arrangements → not sufficient.",
+            "Together: C, D, E share floors 1–3 with C below D: (C1, D2, E3), (C1, D3, E2), (C2, D3, E1) — floor 3 can be E or D.",
+            "Still more than one answer → not sufficient even together → option D."
+          ],
+          "answer": "Neither statement I nor statement II, even together, is sufficient",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not sufficient",
+            "Statement II alone is sufficient, but statement I alone is not sufficient",
+            "Either statement I alone or statement II alone is sufficient",
+            "Neither statement I nor statement II, even together, is sufficient",
+            "Both statements I and II together are sufficient, but neither alone is sufficient"
+          ],
+          "correct": "D",
+          "shortcut": "Before marking 'together', list the cases that survive both statements. Two or more cases → 'neither, even together'.",
           "difficulty": "medium"
         }
       ],
@@ -7803,19 +8834,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Number the letters",
-            "trick": "Write each letter's alphabet position above the word. Pairs then become simple subtraction.",
-            "example": "F6 R18 I9 E5 N14 D4 → E(5) and D(4) are 1 apart and sit 2 places apart in the word → not a pair."
+            "title": "Write positions above the letters",
+            "trick": "Write each letter's alphabet position (use EJOTY) above the word once. Pair, gap and shift questions then become small subtraction.",
+            "why": "Positions turn letter puzzles into arithmetic, so you no longer recite the alphabet for each check.",
+            "example": "WONDER → 23 15 14 4 5 18."
           },
           {
-            "title": "Write new numbers in a column",
-            "trick": "After any digit change, write all new numbers one under another. Comparing becomes easy.",
-            "example": "473→374, 825→528, 638→836 → highest is 836."
+            "title": "Letter-pair test: word gap = alphabet gap",
+            "trick": "For 'as many letters between them in the word as in the alphabet', take each letter and compare it with every letter to its right: the pair counts if (distance in the word) = (difference of positions), in either alphabet direction.",
+            "why": "A pair counts when the jump in the word equals the jump in the alphabet. Checking each letter only against letters on its right tests every pair exactly once.",
+            "example": "WONDER: W(23)–R(18) are 5 apart in the word and 5 apart in the alphabet ✓."
           },
           {
-            "title": "Odd one out: check type first",
-            "trick": "Ask: is it the category (fruit/vegetable)? Then check numbers (square, prime) or letter gaps.",
-            "example": "BD, FH, JL, NP, RU → gaps are 2, 2, 2, 2, 3 → RU."
+            "title": "Write the new numbers in a column",
+            "trick": "After any digit change (swap, add 1, rearrange), write all the new numbers one under another before comparing.",
+            "why": "Changed numbers look completely different; lining them up lets you compare digit by digit like a table.",
+            "example": "692 → 962, 548 → 458, 375 → 735 … then pick the highest."
+          },
+          {
+            "title": "Odd one out: broad type first",
+            "trick": "Ask in order: Is it the category (fruit/vegetable, tool/use)? A number property (prime, square, even)? A letter gap? The first test that separates exactly one item is the answer.",
+            "why": "Most odd-one-out sets share one simple property; starting with the broadest test finds it fastest.",
+            "example": "16, 25, 36, 48, 64 → all squares except 48."
+          },
+          {
+            "title": "Meaningful words: stop at the option limit",
+            "trick": "Try common English patterns (consonant–vowel–consonant, 'a' or 'e' in the middle). If the options are 'one / two / more than two', stop once you have found three words.",
+            "why": "These questions only ask how many words exist up to the options' limit, so finding all of them is not needed.",
+            "example": "R, A, C, E → RACE, CARE, ACRE → 'more than two'; stop."
+          },
+          {
+            "title": "Apply the rule digit by digit, keep the order",
+            "trick": "For 'add 1 to odd digits', 'interchange first and last' and similar, apply the rule to each digit and write the full new number before asking anything. For 'first and last swapped', the middle digit stays.",
+            "why": "Mixing old and new digits in your head is the main mistake; a written new number removes it.",
+            "example": "473 with first and last swapped → 374."
           }
         ],
         "question_patterns": [
@@ -7910,6 +8962,64 @@
           ],
           "correct": "A",
           "shortcut": "Compare 'gap in word' with 'gap in alphabet' for each pair — write the numbers first.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Numbers: 692  548  375  813  726\nIf the first and second digits of each number are interchanged, which original number will become the second highest?",
+          "steps": [
+            "Swap the first two digits: 692 → 962, 548 → 458, 375 → 735, 813 → 183, 726 → 276.",
+            "Order of new numbers: 962 > 735 > 458 > 276 > 183.",
+            "Second highest = 735, which came from 375."
+          ],
+          "answer": "375",
+          "options": [
+            "692",
+            "548",
+            "375",
+            "813",
+            "726"
+          ],
+          "correct": "C",
+          "shortcut": "After the swap, only the new first digit matters for ordering here: 9, 7, 4, 2, 1.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "How many pairs of letters are there in the word WONDER which have as many letters between them in the word as in the English alphabet (in either direction)?",
+          "steps": [
+            "Positions: W23 O15 N14 D4 E5 R18 (word places 1–6).",
+            "W–R: 5 apart in the word (places 1 and 6) and 23 − 18 = 5 in the alphabet ✓.",
+            "O–N: next to each other in the word and in the alphabet ✓. D–E: next to each other in both ✓.",
+            "No other pair matches (for example W–O: 1 apart in the word but 8 in the alphabet). Total = 3."
+          ],
+          "answer": "Three",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "None"
+          ],
+          "correct": "C",
+          "shortcut": "Neighbours in the word that are also neighbours in the alphabet (ON, DE) are the quickest pairs to spot; then test the long jumps.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "In the word BRIDGES, each vowel is changed to the previous letter of the alphabet and each consonant to the next letter. The new letters are then arranged in alphabetical order. Which letter will be fourth from the left?",
+          "steps": [
+            "Vowels: I → H, E → D. Consonants: B → C, R → S, D → E, G → H, S → T.",
+            "New letters: C S H E H D T.",
+            "Alphabetical order: C D E H H S T → fourth from the left = H."
+          ],
+          "answer": "H",
+          "options": [
+            "H",
+            "E",
+            "S",
+            "D",
+            "T"
+          ],
+          "correct": "A",
+          "shortcut": "Write the new word fully first, then sort — never sort and change at the same time.",
           "difficulty": "medium"
         }
       ],

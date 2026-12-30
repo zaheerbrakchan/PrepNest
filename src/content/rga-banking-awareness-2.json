@@ -64,27 +64,32 @@
         "shortcuts": [
           {
             "title": "Name tells the cover",
-            "trick": "Jeevan Jyoti = life (death from any cause). Suraksha Bima = accident only. Atal Pension = pension. Jan Dhan = account.",
+            "trick": "Read the name: Jeevan Jyoti = 'light of life' → life cover (death from any cause). Suraksha = 'safety' → accident only. Atal Pension = pension after 60. Jan Dhan = 'people's money' → a bank account.",
+            "why": "The Hindi words already describe the benefit, so you can decode a scheme in an exam even if you forget the details. Illness death → only the 'life' scheme (PMJJBY) pays.",
             "example": "'Death due to illness' → only PMJJBY pays, not PMSBY."
           },
           {
             "title": "Age ladder",
-            "trick": "APY 18–40, PMJJBY 18–50, PMSBY 18–70, Sukanya: girl below 10.",
+            "trick": "Age ladder goes up by 10, 20: APY 18–40 → PMJJBY 18–50 → PMSBY 18–70. Sukanya: girl below 10.",
+            "why": "A pension needs many years of saving, so APY closes earliest (40). Life cover gets costly with age, so PMJJBY stops at 50. Accident risk does not rise much with age, so PMSBY runs to 70.",
             "example": "A 55-year-old can join PMSBY but not PMJJBY or APY."
           },
           {
             "title": "Mudra growth story",
-            "trick": "Shishu ≤ ₹50k → Kishore ₹50k–5L → Tarun ₹5L–10L. MUDRA refinances; it is SIDBI's child.",
+            "trick": "Mudra grows like a child: Shishu (baby) ≤ ₹50,000 → Kishore (teen) ₹50,000–5 lakh → Tarun (youth) ₹5–10 lakh → Tarun Plus ₹10–20 lakh.",
+            "why": "Shishu, Kishore and Tarun mean baby, teenager and young adult in Hindi — the loan grows as the business grows. MUDRA itself only refinances; banks, NBFCs and MFIs give the loan.",
             "example": "₹3 lakh loan for a mobile repair shop → Kishore."
           },
           {
             "title": "Who runs what",
-            "trick": "APY → PFRDA. MUDRA → SIDBI subsidiary. PM SVANidhi → Housing & Urban Affairs ministry. Sukanya → small savings (post office and banks).",
+            "trick": "Who runs what: APY → PFRDA (pension regulator). MUDRA → SIDBI subsidiary (small business). PM SVANidhi → Housing & Urban Affairs (street vendors live in cities). Sukanya → small savings (post offices and banks).",
+            "why": "Match the scheme to the body whose job it already is: pensions → pension regulator, small units → small-industry bank, urban vendors → urban ministry.",
             "example": "'Regulator of APY?' → PFRDA, not IRDAI."
           },
           {
             "title": "Years cluster",
-            "trick": "2014 Jan Dhan; 2015 the big wave (Sukanya in Jan; Mudra in April; PMJJBY, PMSBY, APY in May); 2016 Stand-Up India; 2020 SVANidhi; DBT 2013.",
+            "trick": "Year chain: 2013 DBT → 2014 Jan Dhan (28 Aug) → 2015 the big wave (Sukanya Jan; Mudra Apr; PMJJBY, PMSBY, APY 9 May) → 2016 Stand-Up India → 2020 SVANidhi (Covid year).",
+            "why": "First money had to reach people directly (DBT), so they needed accounts (Jan Dhan); once accounts existed, insurance, pension and loans could be added to them in 2015–16. SVANidhi came in 2020 to help vendors hit by the lockdown.",
             "example": "Which scheme came last? → PM SVANidhi (2020)."
           }
         ],
@@ -205,6 +210,25 @@
           ],
           "correct": "E",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "A 60-year-old farmer wants government-backed accident insurance. Which scheme can he still join?",
+          "options": [
+            "PMJJBY",
+            "Atal Pension Yojana",
+            "PMSBY",
+            "Sukanya Samriddhi Yojana",
+            "Stand-Up India"
+          ],
+          "correct": "C",
+          "answer": "PMSBY",
+          "steps": [
+            "Use the age ladder: APY closes at 40 (B out), PMJJBY at 50 (A out), PMSBY runs to 70.",
+            "Sukanya is only for a girl child (D out); Stand-Up India is a loan scheme, not insurance (E out).",
+            "PMSBY gives accident cover of ₹2 lakh for ₹20 a year, ages 18–70. Answer: C."
+          ],
+          "shortcut": "APY 40 – PMJJBY 50 – PMSBY 70.",
+          "difficulty": "easy"
         }
       ],
       "questions": [
@@ -533,27 +557,32 @@
         "shortcuts": [
           {
             "title": "Deficit chain",
-            "trick": "FD = borrowings. PD = FD − interest. RD = revenue exp − revenue receipts. ERD = RD − capital-asset grants.",
+            "trick": "Peel the onion: FD = total borrowing → remove interest → Primary deficit; look only at the revenue side → Revenue deficit; remove grants for creating capital assets → Effective revenue deficit.",
+            "why": "Each deficit removes one thing to answer one question. Primary deficit shows borrowing for today's needs without old debt's interest; revenue deficit shows borrowing to pay day-to-day bills.",
             "example": "FD 13, interest 10 → PD 3."
           },
           {
             "title": "Who publishes which index",
-            "trick": "CPI → NSO (MoSPI); CPI-IW/AL/RL → Labour Bureau; WPI → Economic Adviser, DPIIT (Commerce Ministry); GDP → NSO.",
+            "trick": "Index publishers: 'Consumer = Statistics, Wholesale = Commerce'. CPI and GDP → NSO (MoSPI); CPI-IW/AL/RL → Labour Bureau; WPI → Office of the Economic Adviser, DPIIT (Commerce Ministry); IIP → NSO.",
+            "why": "Wholesale prices are about trade and industry, so the Commerce Ministry measures them; consumer prices and national accounts are measured by the statistics ministry. Worker-specific CPIs belong to the Labour Bureau because they are used to set wages and dearness allowance.",
             "example": "'WPI is released by NSO' → false."
           },
           {
             "title": "GST Council 1/3 + 2/3 = 3/4",
-            "trick": "Centre 1/3 weight, states 2/3; decisions need 3/4 of weighted votes, so neither the Centre nor the states alone can pass a decision.",
+            "trick": "1/3 + 2/3 = 1 but you need 3/4: Centre's vote = 1/3, all states together = 2/3, a decision needs 3/4 of weighted votes.",
+            "why": "Since 2/3 is less than 3/4 and 1/3 is less than 3/4, neither the Centre nor the states can pass anything alone. The design forces cooperative federalism.",
             "example": "States alone have only 2/3 < 3/4 → they need the Centre's support."
           },
           {
             "title": "Article numbers set",
-            "trick": "112 Budget, 110 Money Bill, 266 Consolidated Fund & Public Account, 267 Contingency Fund, 279A GST Council, 280 Finance Commission, 275 grants-in-aid.",
+            "trick": "Article set in order of money flow: 110 Money Bill → 112 Budget → 266 Consolidated Fund & Public Account → 267 Contingency Fund → 275 grants → 279A GST Council → 280 Finance Commission.",
+            "why": "Read as a story: the Budget (112) is passed with Money Bills (110), money sits in funds (266, 267), and is shared with states through grants (275), GST (279A) and the Finance Commission (280).",
             "example": "'Finance Commission under Article 280' → true."
           },
           {
             "title": "Gross → Net, Domestic → National",
-            "trick": "Gross − depreciation = Net. Domestic + net factor income from abroad = National.",
+            "trick": "Two switches: Gross → Net = subtract depreciation. Domestic → National = add net factor income from abroad (NFIA).",
+            "why": "'Net' means after wear and tear of machines; 'National' means income of a country's people wherever they earn, not just inside its borders. Any measure (NNP, GNP, NDP) is just these two switches applied to GDP.",
             "example": "NNP = GDP + NFIA − depreciation."
           }
         ],
@@ -676,6 +705,25 @@
           ],
           "correct": "E",
           "difficulty": "medium"
+        },
+        {
+          "prompt": "A government's fiscal deficit is ₹16 lakh crore and its interest payments are ₹12 lakh crore. What is the primary deficit?",
+          "options": [
+            "₹28 lakh crore",
+            "₹4 lakh crore",
+            "₹12 lakh crore",
+            "₹16 lakh crore",
+            "₹1.33 lakh crore"
+          ],
+          "correct": "B",
+          "answer": "₹4 lakh crore",
+          "steps": [
+            "Primary deficit = fiscal deficit − interest payments.",
+            "16 − 12 = ₹4 lakh crore.",
+            "A adds instead of subtracting; C and D just repeat given numbers; E divides 16 by 12. Answer: B."
+          ],
+          "shortcut": "Primary = Fiscal minus interest.",
+          "difficulty": "easy"
         }
       ],
       "questions": [
@@ -1003,27 +1051,32 @@
         "shortcuts": [
           {
             "title": "One-year line",
-            "trick": "≤ 1 year = money market (call, T-bill, CP, CD, repo). > 1 year = capital market (shares, bonds, debentures).",
+            "trick": "The one-year line: up to 1 year → money market (call money, T-bills, CP, CD, repo); more than 1 year → capital market (shares, bonds, debentures).",
+            "why": "The money market handles short-term cash needs (working capital, overnight gaps); the capital market raises long-term money for building factories and roads. Time decides the market, not the issuer.",
             "example": "364-day T-bill → money market; 10-year G-sec → capital market."
           },
           {
             "title": "Call–Notice–Term",
-            "trick": "1 day / 2–14 days / 15 days–1 year.",
+            "trick": "Call – Notice – Term = 1 day / 2–14 days / 15 days to 1 year.",
+            "why": "'Call' money can be called back the next day; 'notice' money needs a short notice of up to 14 days; 'term' money is lent for a fixed longer term.",
             "example": "A 10-day interbank loan → notice money."
           },
           {
             "title": "Issuers by name",
-            "trick": "T-bill = Treasury (government). Commercial Paper = commercial firms. Certificate of Deposit = deposit-takers (banks).",
+            "trick": "The name tells the issuer: Treasury Bill → Government Treasury; Commercial Paper → commercial companies; Certificate of Deposit → deposit-takers (banks and some financial institutions).",
+            "why": "Each instrument is named after who borrows. A company cannot issue a 'certificate of deposit' because it does not take deposits.",
             "example": "'CD is issued by corporates' → false."
           },
           {
             "title": "See-saw rule",
-            "trick": "Interest rates ↑ → bond prices ↓; rates ↓ → prices ↑. Yield and price always move opposite.",
+            "trick": "See-saw: interest rates ↑ → bond prices ↓; rates ↓ → prices ↑. Yield and price always move opposite.",
+            "why": "An old bond pays a fixed coupon. If new bonds pay more, nobody pays full price for the old one, so its price falls until its yield matches the market.",
             "example": "RBI cuts rates → prices of existing G-secs go up."
           },
           {
             "title": "IPO vs FPO vs Rights",
-            "trick": "IPO = first time, unlisted → listed. FPO = listed company, public again. Rights = only existing shareholders.",
+            "trick": "Initial – Further – Rights: IPO = first sale, unlisted → listed. FPO = already listed, selling to the public again. Rights = only existing shareholders get the offer.",
+            "why": "'Initial' means first time; 'Further' means once more; 'Rights' means the right of current owners to buy first, so their share is not diluted.",
             "example": "A listed bank sells new shares to everyone → FPO."
           }
         ],
@@ -1143,6 +1196,25 @@
             "(i) and (ii) money market; (iii) and (iv) capital market"
           ],
           "correct": "A",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Which one of the following is a capital market instrument?",
+          "options": [
+            "91-day Treasury Bill",
+            "180-day Commercial Paper",
+            "7-year corporate bond",
+            "1-year Certificate of Deposit",
+            "Call money"
+          ],
+          "correct": "C",
+          "answer": "7-year corporate bond",
+          "steps": [
+            "Use the one-year line: up to 1 year = money market; more than 1 year = capital market.",
+            "A (91 days), B (180 days), D (1 year) and E (1 day) are all within one year — money market.",
+            "Only the 7-year corporate bond is longer than one year. Answer: C."
+          ],
+          "shortcut": "More than 1 year = capital market.",
           "difficulty": "easy"
         }
       ],
@@ -1463,22 +1535,26 @@
         "shortcuts": [
           {
             "title": "HQ map",
-            "trick": "Washington = IMF + World Bank. Basel = BIS. Geneva = WTO. Paris = OECD + FATF. Manila = ADB. Beijing = AIIB. Shanghai = NDB.",
+            "trick": "City pairs: Washington = IMF + World Bank (the Bretton Woods twins); Paris = OECD + FATF; Basel = BIS; Geneva = WTO; Manila = ADB; Beijing = AIIB; Shanghai = NDB.",
+            "why": "Grouping by city halves the list. FATF's secretariat is housed at the OECD in Paris, which is why the two sit together. The two Asian banks are both in China: AIIB in the capital, NDB (BRICS bank) in the financial city.",
             "example": "'NDB HQ Beijing' → wrong; it is Shanghai."
           },
           {
             "title": "Birth years in order",
-            "trick": "1930 BIS → 1944 Bretton Woods (IMF, IBRD) → 1961 OECD → 1966 ADB → 1989 FATF → 1995 WTO → 2014–16 NDB and AIIB.",
+            "trick": "Timeline: 1930 BIS → 1944 Bretton Woods (IMF, IBRD) → 1961 OECD → 1966 ADB → 1989 FATF → 1995 WTO (from GATT 1947) → 2015–16 NDB and AIIB.",
+            "why": "It follows world history: BIS came from German war-reparation payments after World War I, IMF and World Bank were planned before World War II ended, and the newest banks came with the rise of Asia and BRICS.",
             "example": "Oldest of the list → BIS."
           },
           {
             "title": "World Bank by purpose",
-            "trick": "IBRD = governments; IDA = poorest (soft loans); IFC = private firms; MIGA = insurance; ICSID = disputes (India not a member).",
+            "trick": "World Bank Group by job: IBRD = loans to governments; IDA = soft loans to the poorest; IFC = private firms; MIGA = insurance against political risk; ICSID = investment disputes (India not a member).",
+            "why": "Each body fills one gap: governments, very poor countries, private companies, investors' fear of expropriation, and legal disputes. 'Insurance' → MIGA (Multilateral Investment Guarantee Agency).",
             "example": "'Political risk guarantee' → MIGA."
           },
           {
             "title": "India's place",
-            "trick": "Founding member: IMF, World Bank, ADB, AIIB, NDB, WTO. Second-largest in AIIB. Not a member: OECD (key partner), ICSID. FATF full member since 2010.",
+            "trick": "India IN: founding member of IMF, World Bank, ADB, AIIB (2nd-largest shareholder), NDB, WTO; FATF full member since 2010. India OUT: OECD (key partner only), ICSID.",
+            "why": "Being a founder means India joined at the start, so it is in all the post-war and new Asian banks. Only two exceptions to learn: OECD, a club mainly of rich economies where India is a key partner, and ICSID, the World Bank's dispute centre, which India has not signed.",
             "example": "'India is an OECD member' → false."
           }
         ],
@@ -1596,6 +1672,26 @@
           ],
           "correct": "B",
           "difficulty": "easy"
+        },
+        {
+          "prompt": "Which statement about India's membership of international bodies is correct?",
+          "options": [
+            "India is a full member of the OECD",
+            "India is a member of ICSID",
+            "India became a full member of the FATF in 2016",
+            "The New Development Bank has its headquarters in New Delhi",
+            "India is a founding member of the Asian Infrastructure Investment Bank"
+          ],
+          "correct": "E",
+          "answer": "India is a founding member of the Asian Infrastructure Investment Bank",
+          "steps": [
+            "A: India is only a key partner of the OECD, not a member — wrong.",
+            "B: India has not joined ICSID — wrong. C: India became a full FATF member in 2010 — wrong year.",
+            "D: NDB is headquartered in Shanghai — wrong.",
+            "E: India is a founding member and the second-largest shareholder of AIIB. Answer: E."
+          ],
+          "shortcut": "India OUT: OECD, ICSID. FATF 2010. NDB Shanghai.",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -1917,27 +2013,32 @@
         "shortcuts": [
           {
             "title": "Year ladder",
-            "trick": "1881 NI → 1934 RBI → 1949 BR → 1961 DICGC → 1999 FEMA → 2002 SARFAESI & PMLA → 2016 IBC → 2021 RB-IOS.",
+            "trick": "Law timeline in 4 eras: 1881 NI Act (cheques) → 1934 RBI Act, 1949 BR Act (banks) → 1961 DICGC Act (deposits), 1999 FEMA → 2002 SARFAESI & PMLA (recovery & laundering) → 2016 IBC, 2021 RB-Integrated Ombudsman Scheme.",
+            "why": "First came trade papers (cheques), then the central bank and bank rules, then depositor protection, then tools against bad loans and dirty money. Two big Acts came in 2002, both against 'bad money': SARFAESI and PMLA.",
             "example": "Two Acts of 2002: SARFAESI and PMLA."
           },
           {
             "title": "Section pairs",
-            "trick": "RBI Act: 22 notes, 26 legal tender, 42 CRR. BR Act: 5(b) banking, 22 licence, 24 SLR, 35A directions.",
+            "trick": "RBI Act: 22 notes, 26 legal tender, 42 CRR. BR Act: 5(b) banking defined, 22 licence, 24 SLR, 35A RBI directions.",
+            "why": "Each Act holds the rules for its own subject: the RBI Act deals with the RBI's own tools (notes, CRR kept with RBI), the BR Act deals with how banks behave (licence, SLR kept by the bank). 'C' (CRR) → Central bank's Act; 'S' (SLR) → banks' Self-rule Act.",
             "example": "'Sec 24 of BR Act' → SLR."
           },
           {
             "title": "Cheque bounce 30-15-30",
-            "trick": "Notice within 30 days → drawer 15 days to pay → complaint within one month (≈30 days). Punishment: up to 2 years or 2× amount.",
+            "trick": "Cheque bounce '30-15-30, two-two': notice within 30 days → drawer gets 15 days to pay → complaint within one month; punishment up to 2 years or a fine up to 2× the cheque amount, or both.",
+            "why": "The steps give the drawer a fair chance to pay before a criminal case (Section 138, NI Act) starts, and the time limits stop old disputes from being dragged out.",
             "example": "Memorise as '30-15-30, two-two'."
           },
           {
             "title": "Who sits where",
-            "trick": "Companies' insolvency → NCLT (appeal NCLAT). Individuals → DRT (appeal DRAT). Money laundering → ED, reports to FIU-IND. Deposits → DICGC (RBI's subsidiary).",
+            "trick": "Match the person to the forum: company → NCLT (appeal NCLAT); individual or partnership firm → DRT (appeal DRAT); money laundering → ED, reports go to FIU-IND; deposit insurance → DICGC.",
+            "why": "IBC uses company-law tribunals for companies and debt-recovery tribunals for individuals. ED enforces PMLA, while FIU-IND receives and analyses suspicious transaction reports from banks.",
             "example": "A partnership firm's insolvency → DRT."
           },
           {
             "title": "60-day SARFAESI",
-            "trick": "13(2) notice = 60 days to pay; 13(4) = take possession. No agri land.",
+            "trick": "SARFAESI '13(2) then 13(4)': Section 13(2) notice gives 60 days to pay; then Section 13(4) lets the lender take possession — no court needed. Not for agricultural land.",
+            "why": "The Act lets secured lenders recover quickly without long court cases, but gives the borrower a fair 60-day window. Farm land is excluded to protect farmers.",
             "example": "Notice dated 1 June → lender can act after 60 days."
           }
         ],
@@ -2059,6 +2160,26 @@
           ],
           "correct": "D",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "Under which Act can a bank take possession of a defaulting borrower's mortgaged house without going to court, after a 60-day notice?",
+          "options": [
+            "Negotiable Instruments Act, 1881",
+            "SARFAESI Act, 2002",
+            "Prevention of Money Laundering Act, 2002",
+            "Insolvency and Bankruptcy Code, 2016",
+            "Foreign Exchange Management Act, 1999"
+          ],
+          "correct": "B",
+          "answer": "SARFAESI Act, 2002",
+          "steps": [
+            "Key clues: secured asset (mortgaged house), no court, 60-day notice.",
+            "A deals with cheques; C with money laundering; E with foreign exchange — out.",
+            "D (IBC) runs through tribunals (NCLT/DRT), so it is not 'without a court/tribunal'.",
+            "SARFAESI Section 13(2) notice (60 days) then 13(4) possession. Answer: B."
+          ],
+          "shortcut": "No court + secured asset + 60 days = SARFAESI.",
+          "difficulty": "easy"
         }
       ],
       "questions": [

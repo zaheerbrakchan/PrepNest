@@ -18,7 +18,7 @@ function noteData(t: TopicRow): NoteData {
   const L = (t.lesson ?? {}) as Lesson;
   return {
     concepts: (L.key_concepts ?? []).map((k) => ({ title: k.title, body: k.body, example: k.example, diagram: diagramFor(t.slug, k.diagram) })),
-    shortcuts: (L.shortcuts ?? []).map((s) => ({ title: s.title, trick: s.trick, example: s.example, diagram: diagramFor(t.slug, s.diagram) })),
+    shortcuts: (L.shortcuts ?? []).map((s) => ({ title: s.title, trick: s.trick, why: s.why, example: s.example, diagram: diagramFor(t.slug, s.diagram) })),
     remember: L.remember ?? [],
     traps: L.common_mistakes ?? [],
   };

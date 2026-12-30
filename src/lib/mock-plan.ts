@@ -393,9 +393,9 @@ export const EXAMS: Record<
     bankOnly: BANK_ONLY_SETS,
     dir: "mocks",
     options: 5,
-    // J&K Bank notice JKB/HR/Rectt/2026-546 (24 Dec 2026): prelims on 31 Dec 2026 and 4–5 Jan 2027, so mocks open now.
+    // J&K Bank notice JKB/HR/Rectt/2026-546 set prelims for 31 Dec 2026 and 4–5 Jan 2027; postponed for weather, new dates awaited.
+    // Mocks stay open. Add the new dates to examDates when they are announced (the dashboard countdown card uses them).
     openMocks: true,
-    examDates: ["2026-12-31", "2027-01-04", "2027-01-05"],
   },
   mains: {
     name: "Mains",

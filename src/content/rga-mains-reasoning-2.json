@@ -58,29 +58,46 @@
         ],
         "shortcuts": [
           {
-            "title": "Negation test for assumptions",
-            "trick": "Turn the option into its opposite. If the argument now falls apart, the option is an assumption.",
-            "example": "Option: 'Some customers want cashback.' Opposite: 'No customer wants cashback.' Then the cashback plan fails → it is an assumption."
+            "title": "Assumption = what MUST be true (negation test)",
+            "trick": "Turn the option into its opposite. If the argument now falls apart, the option is the assumption. If the argument still stands, it is not.",
+            "why": "An assumption is a hidden step the argument needs. Remove a needed step and the argument breaks; remove an unneeded one and nothing changes.",
+            "example": "Plan: free SMS alerts for balances above ₹10,000. Opposite of 'Some customers value free alerts' = 'No customer cares about alerts' → the plan is pointless → it is the assumption."
           },
           {
-            "title": "Look for another cause",
-            "trick": "When a passage says 'X happened, so Y caused it', the best weakener usually gives a different cause for X.",
-            "example": "'Profits rose after the new CEO joined.' Weakener: 'Interest rates fell sharply that year, lifting all banks' profits.'"
+            "title": "Weaken: show another cause, or a break in the link",
+            "trick": "For 'X happened after Y, so Y caused X', the best weakener gives a different cause at the same time, shows the cause came after, or shows the data are not typical.",
+            "why": "The argument claims one single cause. Any other believable cause means the credit cannot all go to Y.",
+            "example": "'Tasks per employee rose 15% after work-from-home.' Weakener: 'New software that automated routine tasks came in the same six months.'"
           },
           {
-            "title": "Kill extreme words",
-            "trick": "Options with 'all', 'always', 'never', 'only', 'completely', 'immediately ban' are usually wrong in assumption, inference and action questions.",
-            "example": "'All customers have smartphones' is rarely a valid assumption; 'many customers can use the app' may be."
+            "title": "Strengthen: remove other causes or add a comparison",
+            "trick": "The best strengthener rules out other causes, shows a similar group without Y did not change (a comparison group), or shows how Y produces X.",
+            "why": "If everything else stayed the same and only Y changed, Y becomes the most likely cause.",
+            "example": "Claim: SMS reminders cut late payments from 12% to 7%. Strengthener: 'Similar borrowers who got no reminders stayed at about 12% in the same period.'"
           },
           {
-            "title": "Stay inside the scope",
-            "trick": "If an option talks about something the argument never discussed (another city, cost, staff mood), it usually neither strengthens nor weakens.",
-            "example": "Argument about pollution from trucks → an option about truck drivers' protests is out of scope."
+            "title": "Inference: only what the passage itself proves",
+            "trick": "Pick the option that must be true from the passage alone. Prefer soft words like 'may', 'some', 'appears'. Throw out options needing outside facts or going beyond the topic (another city, cost, staff mood).",
+            "why": "An inference is a conclusion drawn from the given facts. Anything that needs extra information, or talks about something not discussed, cannot be proved from the passage.",
+            "example": "Town A: more accounts; Town B: more total deposits → 'average deposit per account is higher in Town B' must be true. 'Town B is richer' needs outside facts."
+          },
+          {
+            "title": "Extreme words are usually wrong",
+            "trick": "Options with 'all', 'always', 'never', 'only', 'completely', 'definitely', 'ban immediately' are usually wrong in assumption, inference and action questions.",
+            "why": "Real arguments need only a modest claim to work. An extreme word demands far more than the passage can support, so it is easy to break.",
+            "example": "'All customers own smartphones' is rarely needed; 'many customers can use the app' may be."
+          },
+          {
+            "title": "Paradox: the answer explains BOTH facts",
+            "trick": "For 'which explains the surprising result', choose the option that makes both facts true together. Do not pick options that deny or repeat one fact.",
+            "why": "A paradox looks impossible only because something is missing. The right option supplies that missing piece, so both facts can sit side by side.",
+            "example": "Rate cut, yet fewer home-loan applications → 'registration charges rose sharply that quarter, making houses costlier' explains both."
           },
           {
             "title": "EXCEPT questions: find the odd one",
-            "trick": "In 'all of these weaken EXCEPT', four options weaken. The answer is the one that strengthens or is neutral.",
-            "example": "Four options give other reasons for falling deaths; one says head-injury deaths fell most → it supports, so it is the answer."
+            "trick": "In 'each of the following weakens EXCEPT', four options weaken. The answer is the one that strengthens or is neutral. Mark each option W / S / N and pick the odd mark.",
+            "why": "The question flips the usual task. Marking each option stops you from choosing the first weakener you see.",
+            "example": "Four options give other reasons why accident deaths fell; one says head-injury deaths fell most → it supports helmets → answer."
           }
         ],
         "question_patterns": [
@@ -196,6 +213,66 @@
           ],
           "correct": "C",
           "shortcut": "Paradox answers explain BOTH parts; they do not deny the facts.",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "A bank says its new SMS reminder service has reduced late loan payments: among borrowers who received the reminders, late payments fell from 12% to 7% over six months. Which of the following, if true, most strengthens the bank's claim?",
+          "steps": [
+            "Claim: the reminders caused the fall in late payments.",
+            "To strengthen a cause claim, show that nothing else explains the fall — a comparison group is the best proof.",
+            "If similar borrowers without reminders stayed at 12% in the same period, then general conditions did not change; the reminders made the difference.",
+            "The other options are either out of scope (staff, cost) or give another cause (bonus month), which would weaken."
+          ],
+          "answer": "Similar borrowers who did not receive reminders continued to make late payments at about 12% during the same six months.",
+          "options": [
+            "The bank spent a large amount of money on the SMS service.",
+            "Many borrowers received a festival bonus during the six months, which made repayment easier.",
+            "Similar borrowers who did not receive reminders continued to make late payments at about 12% during the same six months.",
+            "Some borrowers said they found the reminder messages annoying.",
+            "Other banks also send SMS messages for new offers."
+          ],
+          "correct": "C",
+          "shortcut": "Strengthen a cause claim with a comparison group: 'those without the change stayed the same'.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Argument: 'The city should replace its diesel buses with electric buses, because electricity costs much less per kilometre than diesel. This will cut the city's total spending on its bus service.' The argument depends on which of the following assumptions?",
+          "steps": [
+            "Conclusion: total bus spending will fall. Reason: running cost per km is lower.",
+            "Gap: total spending also includes other costs (buying buses, charging points, batteries).",
+            "Negate option E: 'Other costs will be so high that they wipe out the fuel savings' → the conclusion fails. So E is needed.",
+            "A, B and D use extreme words ('all', 'never') or are not needed; C is out of scope (comfort is not about spending)."
+          ],
+          "answer": "The extra costs of electric buses, such as charging points and battery replacement, will not be large enough to cancel out the fuel savings.",
+          "options": [
+            "All bus passengers will prefer electric buses.",
+            "Diesel prices will never fall in future.",
+            "Electric buses are more comfortable to travel in.",
+            "No other city has electric buses.",
+            "The extra costs of electric buses, such as charging points and battery replacement, will not be large enough to cancel out the fuel savings."
+          ],
+          "correct": "E",
+          "shortcut": "When an argument jumps from 'one cost is lower' to 'total cost will be lower', the assumption is that other costs will not cancel the saving.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Last year, the bank branch in Town A had more savings accounts than the bank branch in Town B. However, the total amount deposited in Town B's branch was higher than in Town A's branch. Which of the following can be inferred from these facts?",
+          "steps": [
+            "Average deposit per account = total deposits ÷ number of accounts.",
+            "Town B: bigger total, fewer accounts. Town A: smaller total, more accounts.",
+            "A bigger number divided by a smaller number is always larger, so B's average must be higher. This must be true.",
+            "A, C and D need outside facts (wealth, interest, staff). E is the opposite of what the numbers show."
+          ],
+          "answer": "The average amount deposited per savings account was higher in Town B's branch than in Town A's branch.",
+          "options": [
+            "People in Town B are richer than people in Town A.",
+            "The average amount deposited per savings account was higher in Town B's branch than in Town A's branch.",
+            "Town B's branch pays a higher rate of interest.",
+            "Town A's branch has fewer staff than Town B's branch.",
+            "Town A's branch received more money in deposits than Town B's branch."
+          ],
+          "correct": "B",
+          "shortcut": "For number-based inferences, combine the two facts with simple maths (total ÷ count) — the safe answer follows from the numbers alone.",
           "difficulty": "hard"
         }
       ],
@@ -532,27 +609,38 @@
         "shortcuts": [
           {
             "title": "Purpose test for assumptions",
-            "trick": "Ask: 'Why did the speaker say this?' The hidden belief that the message will achieve its purpose is almost always implicit.",
-            "example": "An ad 'Buy our car — best mileage' assumes people care about mileage."
+            "trick": "Ask: 'Why did the speaker say this?' The belief that the notice or advice will achieve its purpose is almost always implicit.",
+            "why": "Nobody gives a notice or offer unless they expect people to respond. So 'some people will act on it' is built into every such statement.",
+            "example": "'Pay tax online before 30 June for a 5% rebate' assumes some people want the rebate."
           },
           {
             "title": "Strong words = weak item",
-            "trick": "'Only', 'all', 'always', 'never', 'must stop', 'ban' usually make an assumption, conclusion or argument fail.",
-            "example": "'All customers will use the app' — not implicit."
+            "trick": "'Only', 'all', 'always', 'never', 'must stop', 'ban', 'every' usually make an assumption, conclusion or argument fail.",
+            "why": "The statement usually supports a small claim. A sweeping word asks for much more proof than the statement gives.",
+            "example": "'All customers will use the app' — not implicit; 'some customers will use the app' — implicit."
           },
           {
             "title": "Argument checklist: R-I-R",
-            "trick": "Related to the question? Important? Reason given? Fail any one → weak.",
-            "example": "'No, because other countries have not done it' → reason is 'others' → weak."
+            "trick": "Related to the question? Important (not trivial)? Reason given (not just an opinion or 'others do it')? Fail any one → weak.",
+            "why": "A strong argument must actually help decide the question. An unrelated, trivial or unreasoned point cannot help anyone decide.",
+            "example": "'No, because other countries have not done it' → the reason is only what others do → weak."
           },
           {
             "title": "Action checklist: P-S-N",
-            "trick": "Practical? Solves the problem? Not extreme? All three → follows.",
-            "example": "'Shut the factory forever' to stop smoke — not practical, extreme → does not follow."
+            "trick": "Practical? Solves or reduces the problem? Not extreme? All three → follows.",
+            "why": "A course of action is judged by whether it fixes the given problem in a sensible way. Harsh or impossible steps create new problems.",
+            "example": "'Shut the factory forever' to stop smoke — not practical and extreme → does not follow."
           },
           {
-            "title": "Three-item questions: test one at a time",
-            "trick": "Mark each of I, II, III as ✓ or ✗ on rough paper, then match with the option list.",
+            "title": "Either-or pair",
+            "trick": "Mark 'Either I or II' only when the two conclusions talk about the same thing, neither is certain alone, and exactly one must be true (like 'Rohan is chosen' / 'Meera is chosen' when exactly one of them will be).",
+            "why": "Two such conclusions cover every possible case between them and cannot both happen, so one must be right even though you cannot say which.",
+            "example": "'Exactly one of North or South branch will close' → I: North closes, II: South closes → Either."
+          },
+          {
+            "title": "Three items: test one at a time",
+            "trick": "Mark each of I, II, III as ✓ or ✗ on rough paper first, then look at the options and pick the matching one.",
+            "why": "Judging items separately stops one strong item from making you accept the others. Matching marks to options is then a quick look-up.",
             "example": "I ✓, II ✗, III ✓ → choose 'Only I and III'."
           }
         ],
@@ -675,6 +763,46 @@
           "correct": "B",
           "shortcut": "'Exactly one of two' is the classic 'Either' case.",
           "difficulty": "easy"
+        },
+        {
+          "prompt": "Statement: In a survey of 1,000 bank customers, 640 said they use the bank's mobile app at least once a week, and 210 of these said the app is hard to use.\nConclusions:\nI. More than half of the surveyed customers use the app at least once a week.\nII. Fewer than one-third of the weekly app users said the app is hard to use.\nIII. The bank will soon close its branches.",
+          "steps": [
+            "I: 640 out of 1,000 = 64%, more than half → follows ✓.",
+            "II: one-third of 640 is about 213. Only 210 said the app is hard, which is less than one-third → follows ✓.",
+            "III: nothing in the statement is about closing branches → ✗.",
+            "Marks: I ✓, II ✓, III ✗ → Only I and II follow."
+          ],
+          "answer": "Only I and II follow",
+          "options": [
+            "Only I follows",
+            "Only I and II follow",
+            "Only II and III follow",
+            "All I, II and III follow",
+            "Only III follows"
+          ],
+          "correct": "B",
+          "shortcut": "Turn numbers into fractions (640/1000, 210/640) and check each conclusion on its own; anything not mentioned (branch closure) is out.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Should every bank branch be required to have a ramp and a lowered counter for customers using wheelchairs?\nArguments:\nI. Yes. Customers with disabilities have the same right to bank services as others, and many cannot use steps or high counters.\nII. No. Most customers can use the stairs, so there is no need to spend money on ramps.\nIII. Yes. Many public buildings in big cities already have ramps.",
+          "steps": [
+            "I: related, important (equal access for a group that is actually blocked), gives a clear reason → strong ✓.",
+            "II: 'most can use stairs' ignores the very group the question is about — the reason does not answer the need → weak ✗.",
+            "III: only says others already do it — no reason why banks need it → weak ✗.",
+            "Only argument I is strong."
+          ],
+          "answer": "Only argument I is strong",
+          "options": [
+            "Only argument II is strong",
+            "Only arguments I and III are strong",
+            "All arguments are strong",
+            "Only argument I is strong",
+            "Only arguments I and II are strong"
+          ],
+          "correct": "D",
+          "shortcut": "'Others already do it' is never a reason on its own; an argument that ignores the group the question is about is weak.",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -1018,28 +1146,45 @@
         "shortcuts": [
           {
             "title": "Write the decode key once",
-            "trick": "Before the first question, write % ≤, # >, $ ≥, & <, @ = in the corner of your rough sheet. Reuse it for all questions in the set.",
+            "trick": "Before the first question of a coded set, write % ≤, # >, $ ≥, & <, @ = in the corner of your rough sheet and reuse it for every question.",
+            "why": "Decoding the long wording ('neither greater than nor equal to') again and again wastes time and causes mistakes. One key sheet does it once.",
             "example": "'M $ N # P' → M ≥ N > P."
           },
           {
+            "title": "Same-direction path only",
+            "trick": "Walk from the first letter of the conclusion to the second through the chain. If every sign points the same way (all ≥, >, = or all ≤, <, =), a relation exists; one strict sign on the path makes it strict.",
+            "why": "A > B ≥ C means A sits above B, and B is at or above C, so A must be above C. A single opposite sign breaks the chain because the middle letter could be anything.",
+            "example": "K > L ≥ M = N ≥ O → K > O (strict sign on path), but L ≥ O only."
+          },
+          {
             "title": "Opposite arrows = no relation",
-            "trick": "Between the two letters of a conclusion, if one sign opens one way and another opens the other way (like ≥ … <), mark the conclusion false at once.",
+            "trick": "If the path from one letter to the other has signs opening both ways (like ≥ … < or > … ≤), the conclusion fails straight away.",
+            "why": "When the chain goes up and then down, the two ends can be in any order, so nothing is certain.",
             "example": "J ≥ K < L → J and L: no relation."
           },
           {
-            "title": "Definite first, then possibility",
-            "trick": "In syllogism, find all definite conclusions first. A possibility conclusion is false only if a definite fact contradicts it.",
-            "example": "Definite: some pens are not erasers → 'All pens can be erasers' is false."
+            "title": "Either-or: ≥ split into > and =",
+            "trick": "When the chain gives only X ≥ Y (or X ≤ Y), and the two conclusions are 'X > Y' and 'X = Y' about the same pair, the answer is Either I or II.",
+            "why": "'≥' means 'greater than OR equal to'. Neither part is certain alone, but together they cover every case, so one of them must be true.",
+            "example": "R ≤ S = T → T ≥ R. I: T > R, II: T = R → Either."
           },
           {
-            "title": "Some + No = Some not",
-            "trick": "'Some A are B' + 'No B is C' → 'Some A are not C' (the A that are B). This is the most common definite result.",
-            "example": "Only a few banks are branches; branches are offices; no office is a vault → some banks are not vaults."
+            "title": "Syllogism: definite first, then possibility",
+            "trick": "First find what is definitely true (draw the smallest picture the statements allow). A possibility conclusion is true unless a definite fact rules it out.",
+            "why": "'Possibility' asks only whether some picture allows it. It fails only when a statement forbids it, such as a 'No' link or a 'some … not' result.",
+            "example": "Some pens are pencils; no pencil is an eraser → 'All pens being erasers is possible' fails, because the pens that are pencils can never be erasers."
           },
           {
-            "title": "DS: stop as soon as you can answer",
-            "trick": "In data sufficiency, you only need to know IF an answer is possible. Do not finish the whole puzzle once you see the answer is fixed.",
-            "example": "Common word in two coded sentences = common code → answer known; stop."
+            "title": "Some + No = Some not; 'Only a few' = some + some not",
+            "trick": "'Some A are B' + 'No B is C' → 'Some A are not C'. 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.",
+            "why": "The A that are B sit inside B, and B never touches C, so those A are outside C. 'Only a few' is a small group, so the rest must be outside.",
+            "example": "Only a few banks are branches; all branches are offices; no office is a vault → some banks are not vaults."
+          },
+          {
+            "title": "Data sufficiency: stop as soon as the answer is fixed",
+            "trick": "Test I alone, then II alone, then both together. Stop the moment you know whether one answer is fixed — you do not need the full arrangement.",
+            "why": "The question asks only whether the data are enough, not for the answer itself. Finishing the whole puzzle costs time without changing the option.",
+            "example": "In I only 'loan' is common to both sentences and only 'ka' is common to both codes → loan = ka; stop."
           }
         ],
         "question_patterns": [
@@ -1144,6 +1289,66 @@
           "correct": "E",
           "shortcut": "If one person is missing from statement I, check whether statement II places them.",
           "difficulty": "medium"
+        },
+        {
+          "prompt": "In these questions, 'P % Q' means P ≤ Q, 'P # Q' means P > Q, 'P $ Q' means P ≥ Q, 'P & Q' means P < Q and 'P @ Q' means P = Q.\nStatements: A $ B, B @ C, D & C, E % D\nConclusions: I. A # E   II. C $ E",
+          "steps": [
+            "Decode: A ≥ B, B = C, D < C, E ≤ D.",
+            "Join into one chain through the common letters: A ≥ B = C > D ≥ E (D < C is the same as C > D; E ≤ D is D ≥ E).",
+            "I: A to E path: ≥, =, >, ≥ — all the same direction with one strict sign (>) → A > E ✓.",
+            "II: C to E path: >, ≥ — same direction, strict → C > E, so C ≥ E is also true ✓.",
+            "Both conclusions are true."
+          ],
+          "answer": "Both conclusions I and II are true",
+          "options": [
+            "Both conclusions I and II are true",
+            "Only conclusion I is true",
+            "Only conclusion II is true",
+            "Either conclusion I or II is true",
+            "Neither conclusion I nor II is true"
+          ],
+          "correct": "A",
+          "shortcut": "Rewrite every statement so it reads in one direction (big → small), then join them into a single chain.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Statements: Some cards are tokens. No token is a coupon. All coupons are vouchers.\nConclusions:\nI. Some cards are not coupons.\nII. Some vouchers being cards is a possibility.",
+          "steps": [
+            "Some cards are tokens + no token is a coupon → the cards that are tokens can never be coupons → 'Some cards are not coupons' is definite ✓.",
+            "Possibility II: vouchers have no link with cards that is forbidden. Cards that are not tokens can overlap the voucher circle (even the coupon part) without breaking any statement → possible ✓.",
+            "Both follow."
+          ],
+          "answer": "Both conclusions I and II follow",
+          "options": [
+            "Only conclusion I follows",
+            "Both conclusions I and II follow",
+            "Only conclusion II follows",
+            "Either conclusion I or II follows",
+            "Neither conclusion I nor II follows"
+          ],
+          "correct": "B",
+          "shortcut": "Some + No = Some not (definite). For a possibility, check only whether a 'No' line blocks it.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Is J the grandfather of N?\nI. J is the father of K.\nII. K is the mother of N.",
+          "steps": [
+            "I alone: J is K's father, but N is not mentioned → not enough.",
+            "II alone: K is N's mother, but J is not mentioned → not enough.",
+            "Together: J is the father of K, and K is the mother of N → J is the father of N's mother → J is N's (maternal) grandfather. Answer: yes.",
+            "Both statements are needed together."
+          ],
+          "answer": "The data in both statements I and II together are necessary to answer the question.",
+          "options": [
+            "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+            "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+            "The data in either statement I alone or statement II alone are sufficient to answer the question.",
+            "The data in both statements I and II together are not sufficient to answer the question.",
+            "The data in both statements I and II together are necessary to answer the question."
+          ],
+          "correct": "E",
+          "shortcut": "If each statement mentions only one of the two people asked about, neither can be enough alone — check them together.",
+          "difficulty": "easy"
         }
       ],
       "questions": [

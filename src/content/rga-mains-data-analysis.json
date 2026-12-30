@@ -54,23 +54,39 @@
         "shortcuts": [
           {
             "title": "Fraction table for percentages",
-            "trick": "Know 1/7 ≈ 14.28%, 1/8 = 12.5%, 1/9 ≈ 11.11%, 1/12 ≈ 8.33%, 1/16 = 6.25%. Many 'what percent' answers are just a known fraction.",
-            "example": "240 ÷ 420 = 4/7 = 4 × 14.28 ≈ 57.1%."
+            "trick": "Learn 1/6 = 16.67%, 1/7 ≈ 14.28%, 1/8 = 12.5%, 1/9 ≈ 11.11%, 1/11 ≈ 9.09%, 1/12 ≈ 8.33%, 1/16 = 6.25%. Turn the division into a known fraction, then multiply.",
+            "why": "A percentage is only a fraction written out of 100. If you already know 1/7 as a percentage, 4/7 is just four copies of it, so no long division is needed.",
+            "example": "240 ÷ 420 = 24/42 = 4/7 = 4 × 14.28 ≈ 57.1%."
+          },
+          {
+            "title": "Compare ratios by cross-multiplying",
+            "trick": "To see which is bigger, a/b or c/d, compare a × d with b × c. The bigger product belongs to the bigger fraction.",
+            "why": "Multiplying both fractions by the same positive number (b × d) does not change which one is bigger, and it removes both denominators.",
+            "example": "Female share 108/300 or 110/220? 108 × 220 = 23,760; 300 × 110 = 33,000 → 110/220 is bigger."
           },
           {
             "title": "Average by deviation",
-            "trick": "Pick a round middle value, add the differences from it, divide by the count, and add back.",
+            "trick": "Pick a round value near the middle, add the + and − differences from it, divide by the count, and add the result to your round value.",
+            "why": "Every value = base + its difference. So the average = base + average of the differences; the base needs no adding at all.",
             "example": "400, 520, 450, 380, 300 around 400: 0 + 120 + 50 − 20 − 100 = 50 → 50 ÷ 5 = 10 → average 410."
           },
           {
-            "title": "Change in parts",
-            "trick": "When only some parts of a total change, add just the changes to the old total.",
-            "example": "Old total 1,000; housing +78, agriculture −18 → new total = 1,000 + 60 = 1,060."
+            "title": "Change only the changed parts",
+            "trick": "When some columns of a row go up or down, add just the changes to the old total instead of rebuilding the total.",
+            "why": "A total is the sum of its parts. Parts that did not change add nothing new, so the total moves by exactly the sum of the changes.",
+            "example": "Old total 1,000; housing +15% of 520 = +78, agriculture −10% of 180 = −18 → new total 1,060."
           },
           {
-            "title": "Approximate only at the end",
-            "trick": "Keep exact numbers while adding and multiplying; round only the final percentage. Then pick the closest option.",
-            "example": "52.78% → choose 53% from 47%, 53%, 59%, 65%, 41%."
+            "title": "'% more than' = difference ÷ base",
+            "trick": "For 'A is what % more/less than B', find A − B first and divide by B (the word after 'than'). Do not divide A by B.",
+            "why": "'% more' measures only the extra part, and it is always measured against the thing you are comparing with, which comes after 'than'.",
+            "example": "Females S = 110, Q = 72 → 38 ÷ 72 ≈ 52.8% more (not 110 ÷ 72 = 152.8%)."
+          },
+          {
+            "title": "Round only at the end",
+            "trick": "Keep exact numbers while adding and multiplying; round only the final answer, then pick the closest option.",
+            "why": "Rounding at every step adds small errors that pile up. Options are usually 4–6% apart, so one rounding at the end is always safe.",
+            "example": "38 ÷ 72 = 52.78% → choose 53% from 47%, 53%, 59%, 41%, 29%."
           }
         ],
         "question_patterns": [
@@ -167,6 +183,44 @@
           ],
           "correct": "E",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "A table shows the deposits (₹ crore) of four banks in 2024 and 2025: P 250 → 300, Q 320 → 368, R 400 → 450, S 180 → 225. Which bank had the highest percentage growth?",
+          "steps": [
+            "Increases: P 50, Q 48, R 50, S 45",
+            "As fractions of the old value: P 50/250 = 1/5 = 20%, Q 48/320 = 3/20 = 15%, R 50/400 = 1/8 = 12.5%, S 45/180 = 1/4 = 25%",
+            "Highest growth: S (25%) — even though its increase (45) is the smallest"
+          ],
+          "answer": "Bank S",
+          "options": [
+            "Bank P",
+            "Bank Q",
+            "Bank R",
+            "Bank S",
+            "Banks P and S equally"
+          ],
+          "correct": "D",
+          "shortcut": "Growth % depends on increase ÷ old value, not on the increase alone. Turn each into a known fraction.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A table shows a store's sales (₹ lakh) in five months: 420, 380, 460, 440 and 500. What is the average monthly sales?",
+          "steps": [
+            "Take 440 as the base",
+            "Differences: −20, −60, +20, 0, +60 → sum 0",
+            "Average = 440 + 0 ÷ 5 = ₹440 lakh"
+          ],
+          "answer": "₹440 lakh",
+          "options": [
+            "₹440 lakh",
+            "₹430 lakh",
+            "₹450 lakh",
+            "₹460 lakh",
+            "₹420 lakh"
+          ],
+          "correct": "A",
+          "shortcut": "Average by deviation: when the differences add to 0, the base itself is the average.",
+          "difficulty": "easy"
         }
       ],
       "questions": [
@@ -1173,24 +1227,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Compare fractions by cross-multiplying",
-            "trick": "To check a/b vs c/d, compare a × d with b × c. No division needed.",
+            "title": "Compare ratios by cross-multiplying",
+            "trick": "For loans ÷ deposits in two years (a/b vs c/d), compare a × d with b × c. No division needed.",
+            "why": "Multiplying both fractions by the same positive number (b × d) keeps their order and removes the denominators.",
             "example": "126/180 vs 150/200: 126 × 200 = 25,200; 180 × 150 = 27,000 → 150/200 is bigger."
           },
           {
-            "title": "Percentage growth with fractions",
-            "trick": "If the increase is a simple fraction of the base, the % is known: ¼ = 25%, ⅓ = 33.3%, ⅜ = 37.5%, ⅔ = 66.7%.",
-            "example": "24 → 33: increase 9 = 9/24 = 3/8 → 37.5%."
+            "title": "Growth % as a known fraction",
+            "trick": "Write increase ÷ old value as a fraction and read its % from memory: 1/4 = 25%, 1/3 = 33.3%, 3/8 = 37.5%, 2/7 ≈ 28.6%, 2/3 = 66.7%.",
+            "why": "Growth % is just increase over the old value. Most exam numbers are built from simple fractions, so the fraction gives the % at once.",
+            "example": "24 → 33: increase 9; 9/24 = 3/8 → 37.5%."
           },
           {
-            "title": "Gap first, then compare",
-            "trick": "For 'year with the maximum difference', write the gaps above each year once; then all difference questions become a quick look-up.",
-            "example": "Gaps 40, 45, 54, 50, 72, 54 → max gap 72."
+            "title": "Highest growth year: compare new ÷ old",
+            "trick": "To find the year with the highest % growth, compare the ratios new/old of each year (cross-multiply two at a time). The biggest ratio wins.",
+            "why": "Growth % = new/old − 1. Taking 1 away from every ratio does not change which one is largest, so you never need the actual %.",
+            "example": "168 → 216 or 240 → 270? 216 × 240 = 51,840 vs 168 × 270 = 45,360 → 2025 (168 → 216) grew faster."
           },
           {
-            "title": "Counting questions",
-            "trick": "For 'in how many years was X more than Y's average', first find the average once, then count values strictly greater. Watch for 'equal' — it does not count as 'more'.",
-            "example": "Average of Y = 30; X values 24, 30, 27, 36, 42, 45 → only 36, 42, 45 → 3."
+            "title": "Write the gaps once",
+            "trick": "For 'maximum difference' or 'by how much', write the gap between the two bars above each year once. All such questions then become a look-up.",
+            "why": "These questions depend only on the gap, not on the bar heights. Writing gaps once means you do the subtraction only one time per year.",
+            "example": "Deposits − loans: 40, 45, 54, 50, 72, 54 → maximum gap 72 (2024)."
+          },
+          {
+            "title": "'More than' does not include 'equal'",
+            "trick": "For 'in how many years was X more than the average', find the average once, then count only values strictly greater.",
+            "why": "A value equal to the average is not more than it. The trap option is always the count that includes the equal value.",
+            "example": "Average of Y = 30; X = 24, 30, 27, 36, 42, 45 → 36, 42, 45 → 3 (30 is not counted)."
+          },
+          {
+            "title": "Add by making round numbers",
+            "trick": "When adding a series of bars, pair values that make round tens or hundreds first (24 + 36, 30 + 40 …).",
+            "why": "Order of adding does not change a total, and round numbers have no carrying, so fewer slips.",
+            "example": "24 + 30 + 27 + 36 + 42 + 45 → (24 + 36) + (30 + 45) + (27 + 42) = 60 + 75 + 69 = 204."
           }
         ],
         "question_patterns": [
@@ -1293,6 +1363,45 @@
           ],
           "correct": "B",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "A bar graph shows a firm's exports (₹ crore): 2021 = 150, 2022 = 180, 2023 = 225, 2024 = 252. In which year was the growth over the previous year the highest?",
+          "steps": [
+            "2022: 30/150 = 1/5 = 20%",
+            "2023: 45/180 = 1/4 = 25%",
+            "2024: 27/225 = 3/25 = 12%",
+            "Highest: 2023"
+          ],
+          "answer": "2023",
+          "options": [
+            "2023",
+            "2022",
+            "2024",
+            "2022 and 2023 equally",
+            "Cannot be determined"
+          ],
+          "correct": "A",
+          "shortcut": "Compare increase ÷ previous value. 2024 has a big bar but a small growth.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A line graph shows the profits (₹ lakh) of companies A and B for 2021–2024. A: 40, 45, 55, 60. B: 30, 40, 50, 40. What is the ratio of A's total profit to B's total profit?",
+          "steps": [
+            "A: (40 + 60) + (45 + 55) = 100 + 100 = 200",
+            "B: (30 + 50) + (40 + 40) = 80 + 80 = 160",
+            "200 : 160 = 5 : 4"
+          ],
+          "answer": "5 : 4",
+          "options": [
+            "4 : 5",
+            "6 : 5",
+            "5 : 4",
+            "5 : 3",
+            "9 : 8"
+          ],
+          "correct": "C",
+          "shortcut": "Pair values into round hundreds before adding.",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -2219,24 +2328,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Difference in %, then one multiplication",
-            "trick": "For 'by how much does A exceed B', subtract percentages first, then multiply once by the total.",
-            "example": "Salaries 30% − Rent 10% = 20% of 2,400 = 480."
+            "title": "Degrees ↔ percent: the 3.6 rule",
+            "trick": "Angle = % × 3.6 and % = angle ÷ 3.6. Learn: 10% = 36°, 25% = 90°, 5% = 18°, 1% = 3.6°.",
+            "why": "The full circle is 360° and stands for 100%, so every 1% of the data takes 360 ÷ 100 = 3.6°.",
+            "example": "Savings 126° → 126 ÷ 3.6 = 35%. Interest 25% → 25 × 3.6 = 90°."
           },
           {
-            "title": "Value per degree",
-            "trick": "Divide the total by 360 once and reuse it for every slice.",
-            "example": "₹7.2 crore ÷ 360 = ₹2 lakh per degree."
+            "title": "Subtract the % first, multiply once",
+            "trick": "For 'by how much does A exceed B', subtract the two percentages (or angles), then multiply once by the total.",
+            "why": "Every slice is its % × the same total, so A − B = (difference of %) × total. One multiplication instead of two.",
+            "example": "Salaries 30% − Rent 10% = 20%; 20% of 2,400 = ₹480 crore."
           },
           {
-            "title": "Ratio from angles",
-            "trick": "Divide all angles by their common factor (often 9 or 18) to get small ratio numbers.",
-            "example": "126 : 54 : 72 : 36 : 18 : 54 ÷ 18 = 7 : 3 : 4 : 2 : 1 : 3."
+            "title": "Value of 1 degree (or 1%)",
+            "trick": "Divide the total by 360 (or 100) once, then multiply each slice's angle by that value.",
+            "why": "All slices share one total, so the value of one degree is the same for every slice. Find it once and reuse it.",
+            "example": "18,000 customers ÷ 360 = 50 per degree → FD 72° = 3,600 customers."
           },
           {
-            "title": "Split by ratio quickly",
-            "trick": "Divide the slice by the sum of ratio parts, then multiply by each part.",
+            "title": "Ratios straight from the chart",
+            "trick": "The ratio of two slices = ratio of their % or angles. Divide by a common factor (often 9 or 18) to get small numbers.",
+            "why": "Both slices are multiplied by the same total, so the total cancels when you divide one by the other.",
+            "example": "Current + NRI = 72°, FD + RD = 108° → 72 : 108 = 2 : 3."
+          },
+          {
+            "title": "Split a slice by a ratio",
+            "trick": "Divide the slice by the sum of the ratio parts, then multiply by each part.",
+            "why": "A ratio a : b cuts the slice into a + b equal pieces; one piece = slice ÷ (a + b).",
             "example": "IT 700 with M : F = 4 : 3 → 700 ÷ 7 = 100 → males 400, females 300."
+          },
+          {
+            "title": "Two pies: compare values, not %",
+            "trick": "When two pie charts have different totals, turn each share into an actual value (% × that pie's total) before comparing.",
+            "why": "A % only means something together with its own total. A smaller share of a bigger total can still be the bigger amount.",
+            "example": "22% of ₹1,000 cr = ₹220 cr is MORE than 25% of ₹800 cr = ₹200 cr."
           }
         ],
         "question_patterns": [
@@ -2336,6 +2461,43 @@
             "580"
           ],
           "correct": "B",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "A pie chart shows a family's monthly spending of ₹48,000: Food 25%, Rent 20%, Education 15%, Travel 10%, Savings 30%. What is the central angle for Savings, and how much money is it?",
+          "steps": [
+            "Angle = 30 × 3.6 = 108°",
+            "Amount = 30% of 48,000 = ₹14,400"
+          ],
+          "answer": "108°, ₹14,400",
+          "options": [
+            "108°, ₹12,000",
+            "108°, ₹14,400",
+            "90°, ₹14,400",
+            "120°, ₹14,400",
+            "30°, ₹14,400"
+          ],
+          "correct": "B",
+          "shortcut": "% × 3.6 = degrees; 10% = 36°, so 30% = 108°.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Two pie charts show a company's sales by product. In 2024 total sales were ₹800 crore and product A had 25%. In 2025 total sales were ₹1,000 crore and product A had 22%. By what percent did the sales of product A change?",
+          "steps": [
+            "2024: 25% of 800 = ₹200 crore",
+            "2025: 22% of 1,000 = ₹220 crore",
+            "Change = 20/200 = 10% increase"
+          ],
+          "answer": "10% increase",
+          "options": [
+            "3% decrease",
+            "12% decrease",
+            "3% increase",
+            "12% increase",
+            "10% increase"
+          ],
+          "correct": "E",
+          "shortcut": "Different totals → convert to values first. A falling share can still mean rising sales.",
           "difficulty": "hard"
         }
       ],
@@ -3122,18 +3284,33 @@
         ],
         "shortcuts": [
           {
-            "title": "'50% more than' = × 3/2",
-            "trick": "If S is 50% more than C, then S : C = 3 : 2, so split the sum in 3 : 2.",
-            "example": "S + C = 320 → 320 ÷ 5 = 64 → C = 128, S = 192."
+            "title": "Draw the table first",
+            "trick": "Before answering, turn the paragraph into a small table (rows = months/places, columns = types) and fill every cell you can.",
+            "why": "All five questions ask for cells, row totals or column totals of the same hidden table. Once the table is filled, each question is a quick look-up.",
+            "example": "Rows April/May/June, columns Savings/Current/FD, plus a Total column and row."
+          },
+          {
+            "title": "'50% more than' = 3 : 2",
+            "trick": "'A is x% more than B' gives A : B = (100 + x) : 100; 'x% less' gives (100 − x) : 100. Then split the sum in that ratio.",
+            "why": "If B is 100 parts, then x% more is 100 + x parts. Cancelling gives the small ratio (50% more → 150 : 100 = 3 : 2; 25% less → 3 : 4).",
+            "example": "S is 50% more than C, S + C = 320 → 320 ÷ 5 = 64 → C = 128, S = 192."
           },
           {
             "title": "Sum and difference rule",
             "trick": "If x + y = S and x − y = D, then x = (S + D) ÷ 2 and y = (S − D) ÷ 2.",
-            "example": "Boys + girls = 280, boys − girls = 60 → boys = 170, girls = 110."
+            "why": "Adding the two equations cancels y and leaves 2x = S + D; subtracting cancels x and leaves 2y = S − D.",
+            "example": "Y + Z = 260, Y − Z = 20 → Y = 140, Z = 120."
           },
           {
-            "title": "Chain percentages",
-            "trick": "Applied → appeared → qualified: multiply step by step, writing each result.",
+            "title": "Ratio + total → value of one part",
+            "trick": "Total ÷ (sum of ratio parts) = one part. Multiply that by each share.",
+            "why": "A ratio says the total is made of equal-sized pieces. Knowing the total tells you the size of one piece.",
+            "example": "520 accounts in 5 : 3 : 5 → 520 ÷ 13 = 40 → 200, 120, 200."
+          },
+          {
+            "title": "Chain percentages step by step",
+            "trick": "For applied → appeared → qualified, multiply one step at a time and write each result.",
+            "why": "Each percentage is taken of the previous step's number, not of the first number. Writing every step stops you from using the wrong base.",
             "example": "10,000 × 80% = 8,000 appeared × 15% = 1,200 qualified."
           }
         ],
@@ -3225,6 +3402,44 @@
             "6,000"
           ],
           "correct": "D",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "A library has 1,600 books of three kinds: fiction, science and history. Fiction books make up 45% of all books. Science books are 25% fewer than fiction books. How many history books are there?",
+          "steps": [
+            "Fiction = 45% of 1,600 = 720",
+            "Science = 25% fewer = 720 × 3/4 = 540",
+            "History = 1,600 − 720 − 540 = 340"
+          ],
+          "answer": "340",
+          "options": [
+            "360",
+            "540",
+            "340",
+            "400",
+            "380"
+          ],
+          "correct": "C",
+          "shortcut": "'25% fewer' = × 3/4.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A class has 60 students, with boys and girls in the ratio 3 : 2. One-fourth of the boys and one-third of the girls wear glasses. About what percent of the class wear glasses?",
+          "steps": [
+            "60 ÷ 5 = 12 → boys 36, girls 24",
+            "Glasses: 36 ÷ 4 = 9 boys, 24 ÷ 3 = 8 girls → 17",
+            "17 ÷ 60 × 100 ≈ 28.3%"
+          ],
+          "answer": "28.3%",
+          "options": [
+            "25%",
+            "29.2%",
+            "17%",
+            "28.3%",
+            "30%"
+          ],
+          "correct": "D",
+          "shortcut": "Ratio + total → one part = 60 ÷ 5 = 12. Do not average 1/4 and 1/3 directly (that gives 29.2%).",
           "difficulty": "hard"
         }
       ],
@@ -3566,19 +3781,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Multipliers",
-            "trick": "Profit 25% → × 1.25 (or × 5/4). Discount 20% → × 0.8 (or × 4/5). Work with fractions to avoid decimals.",
-            "example": "CP 1,200 × 1.26 = 1,512 (= 1,200 + 312)."
+            "title": "Use multipliers",
+            "trick": "Profit 25% → × 1.25 (= 5/4). Discount 20% → × 0.8 (= 4/5). Go forward by multiplying, go back by dividing.",
+            "why": "A change of r% makes the new value (100 ± r)% of the old one, so one multiplication gives the new value and one division undoes it.",
+            "example": "CP 1,200 with 26% profit → SP = 1,200 × 1.26 = 1,512."
           },
           {
-            "title": "SI rows",
-            "trick": "P × R × T = SI × 100. Any one missing value = (the other side) ÷ (the two known values).",
+            "title": "Reverse percentage: divide, don't subtract",
+            "trick": "If SP after 20% profit is ₹1,200, then CP = 1,200 ÷ 1.2 = ₹1,000 — not 1,200 × 0.8 = ₹960.",
+            "why": "The 20% was calculated on CP, not on SP. Taking 20% off SP uses the wrong base, so you must divide by 1.2 to get back.",
+            "example": "MP × 0.9 = 1,080 → MP = 1,080 ÷ 0.9 = ₹1,200."
+          },
+          {
+            "title": "SI row: P × R × T = SI × 100",
+            "trick": "Any one missing value in a simple-interest row = SI × 100 ÷ (product of the other two).",
+            "why": "The SI formula is one equation with four values, so knowing any three fixes the fourth.",
             "example": "R = 8,750 × 100 ÷ (25,000 × 5) = 7%."
           },
           {
-            "title": "Percentage of a total out of 300",
-            "trick": "Out of 300, every 1% is 3 marks.",
-            "example": "87% → 87 × 3 = 261 marks."
+            "title": "Row total = sum of parts",
+            "trick": "If a row has a total, a missing part = total − known parts. If the total is missing, add the parts.",
+            "why": "A total column is just the sum of the columns before it, so one missing number in that row is fixed by the others.",
+            "example": "Total 225 = Maths 105 + Science 85 + English ? → English = 35."
+          },
+          {
+            "title": "Out of 300: 1% = 3 marks",
+            "trick": "If the maximum is 300, multiply the % by 3 to get marks; divide marks by 3 to get %.",
+            "why": "1% of 300 is 3, so every percentage point is worth exactly 3 marks.",
+            "example": "87% → 87 × 3 = 261 marks; 198 marks → 198 ÷ 3 = 66%."
+          },
+          {
+            "title": "Fill only what the question needs",
+            "trick": "Read the question first and find only the missing cells it uses. Leave the rest of the table empty.",
+            "why": "Each question usually needs one or two missing cells. Filling the whole table first wastes time on cells no one asks about.",
+            "example": "'Average English score' needs only C's English mark (225 − 105 − 85 = 35)."
           }
         ],
         "question_patterns": [
@@ -3669,6 +3905,44 @@
             "78"
           ],
           "correct": "C",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "A row of a table shows: total students 480, girls 37.5% of the total, boys ? and girls ?. By how many do the boys outnumber the girls?",
+          "steps": [
+            "37.5% = 3/8 → girls = 480 × 3/8 = 180",
+            "Boys = 480 − 180 = 300",
+            "Difference = 300 − 180 = 120"
+          ],
+          "answer": "120",
+          "options": [
+            "120",
+            "180",
+            "300",
+            "100",
+            "150"
+          ],
+          "correct": "A",
+          "shortcut": "37.5% = 3/8; boys − girls = (5 − 3)/8 of 480 = 120 in one step.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A row of a table shows: cost price ?, marked price ₹2,400, discount 15%, profit 20%. What is the cost price?",
+          "steps": [
+            "SP = 2,400 × 0.85 = ₹2,040",
+            "CP × 1.2 = 2,040 → CP = 2,040 ÷ 1.2 = ₹1,700",
+            "Trap: 2,040 × 0.8 = ₹1,632 uses the wrong base"
+          ],
+          "answer": "₹1,700",
+          "options": [
+            "₹1,700",
+            "₹1,632",
+            "₹1,800",
+            "₹1,734",
+            "₹1,650"
+          ],
+          "correct": "A",
+          "shortcut": "Reverse percentage: divide by 1.2, never multiply by 0.8.",
           "difficulty": "hard"
         }
       ],
@@ -4816,19 +5090,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Standard results",
-            "trick": "2-year CI rate = 2R + R²/100. Successive changes a% and b% = a + b + ab/100.",
-            "example": "20% and 15% discounts → −20 − 15 + 3 = −32%."
+            "title": "Compute only what you need",
+            "trick": "Stop as soon as you know which quantity is bigger. Use rough bounds: if Quantity I is clearly above 3,500 and Quantity II is below 3,400, you are done.",
+            "why": "The question asks only which is bigger, not the exact values. A safe estimate gives the same answer in less time.",
+            "example": "SI = 3,600; CI on 10,000 at 10% for 3 years is about 3,300 → I > II without exact decimals."
+          },
+          {
+            "title": "x% of y = y% of x",
+            "trick": "35% of 640 and 64% of 350 are equal. Swap the numbers whenever one way is easier.",
+            "why": "Both mean x × y ÷ 100, and multiplication gives the same result in any order.",
+            "example": "16% of 25 = 25% of 16 = 4."
+          },
+          {
+            "title": "Many possible values → check all",
+            "trick": "If a quantity can take two values (two roots, two numbers, two directions), compare EACH with the other quantity. Always ≥ → '≥'; one bigger, one smaller → no relation.",
+            "why": "The answer must be true for every possible value. If one value is bigger and another is equal, only '≥' (or '≤') is true for both.",
+            "example": "Number = 36 or 63 vs 36 → 63 > 36 and 36 = 36 → I ≥ II."
+          },
+          {
+            "title": "Two changes in one step",
+            "trick": "2-year CI rate = 2R + R²/100. Successive changes a% and b% = a + b + ab/100 (use minus for a fall).",
+            "why": "In the second step the change acts on the first change too; that extra piece is ab/100.",
+            "example": "Discounts 20% and 15% → −20 − 15 + 3 = −32%; increases 10% and 20% → 10 + 20 + 2 = 32%."
           },
           {
             "title": "km/h ↔ m/s",
-            "trick": "× 5/18 to go to m/s, × 18/5 to go to km/h.",
-            "example": "20 m/s = 72 km/h."
+            "trick": "× 5/18 to go from km/h to m/s; × 18/5 to go back. Learn: 36 km/h = 10 m/s, 54 = 15, 72 = 20, 90 = 25.",
+            "why": "1 km = 1,000 m and 1 hour = 3,600 s, so 1 km/h = 1,000/3,600 m/s = 5/18 m/s.",
+            "example": "20 m/s × 18/5 = 72 km/h."
           },
           {
-            "title": "Boats",
-            "trick": "Boat = (down + up) ÷ 2, stream = (down − up) ÷ 2.",
-            "example": "Down 15, up 10 → boat 12.5, stream 2.5."
+            "title": "Boat and stream",
+            "trick": "Boat speed = (down + up) ÷ 2; stream speed = (down − up) ÷ 2.",
+            "why": "Downstream = boat + stream and upstream = boat − stream. Adding cancels the stream; subtracting cancels the boat.",
+            "example": "Down 15, up 10 → boat 12.5, stream 2.5 km/h."
           }
         ],
         "question_patterns": [
@@ -4919,6 +5214,44 @@
           ],
           "correct": "D",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "Quantity I: 35% of 640. Quantity II: 64% of 350.",
+          "steps": [
+            "x% of y = y% of x, so both are 35 × 640 ÷ 100 = 224",
+            "Check: 64 × 350 ÷ 100 = 224",
+            "Equal"
+          ],
+          "answer": "Quantity I = Quantity II or no relation can be established",
+          "options": [
+            "Quantity I > Quantity II",
+            "Quantity I < Quantity II",
+            "Quantity I ≥ Quantity II",
+            "Quantity I ≤ Quantity II",
+            "Quantity I = Quantity II or no relation can be established"
+          ],
+          "correct": "E",
+          "shortcut": "x% of y = y% of x: 35% of 640 and 64% of 350 are both 35 × 640 ÷ 100.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "A boat's speed in still water is 10 km/h and the stream flows at 2 km/h. Quantity I: Hours taken to go 48 km upstream. Quantity II: Hours taken to go 60 km downstream.",
+          "steps": [
+            "Upstream speed = 10 − 2 = 8 km/h → 48 ÷ 8 = 6 hours",
+            "Downstream speed = 10 + 2 = 12 km/h → 60 ÷ 12 = 5 hours",
+            "6 > 5 → Quantity I > Quantity II"
+          ],
+          "answer": "Quantity I > Quantity II",
+          "options": [
+            "Quantity I > Quantity II",
+            "Quantity I < Quantity II",
+            "Quantity I ≥ Quantity II",
+            "Quantity I ≤ Quantity II",
+            "Quantity I = Quantity II or no relation can be established"
+          ],
+          "correct": "A",
+          "shortcut": "Up = boat − stream, down = boat + stream.",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -5249,19 +5582,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Don't solve fully",
-            "trick": "Once you know an equation gives one value, stop. You don't need the number.",
-            "example": "0.031P = 930 → P is fixed. Done."
+            "title": "Fixed order: I alone → II alone → together",
+            "trick": "Always test statement I alone, then II alone, and only if both fail, test them together.",
+            "why": "The options are built in exactly this order. Jumping straight to 'together' is how people pick 'both needed' when one statement alone was enough.",
+            "example": "Age question: I alone gives 12, II alone gives 12 → 'either alone', not 'both together'."
+          },
+          {
+            "title": "Don't finish the sum",
+            "trick": "As soon as you see that a statement leads to exactly one value, stop. You do not need the number itself.",
+            "why": "Data sufficiency asks only whether an answer can be found, not what it is. Solving fully wastes the time you saved.",
+            "example": "0.031P = 930 → P has one value → sufficient. Done."
           },
           {
             "title": "Ratio + one real value",
-            "trick": "A ratio becomes useful once any one actual value (total, difference, one part) is known.",
-            "example": "Boys : girls = 7 : 5 and difference 10 → fixed."
+            "trick": "A ratio alone is never enough for an actual number. It becomes enough once any real value (total, difference or one part) is known.",
+            "why": "A ratio fixes only the shape (how the total is shared); one real number fixes the size of a single part, and then every part follows.",
+            "example": "Boys : girls = 3 : 2 alone ✘; with total 60 → boys 36 ✔."
           },
           {
-            "title": "Percent-only statements",
-            "trick": "Two statements with only percentages (profit %, mark-up %) cannot give a rupee value.",
-            "example": "Profit 10% and MP 25% above CP → CP still unknown."
+            "title": "Only percentages → no rupees",
+            "trick": "Statements that give only percentages (profit %, mark-up %, discount %) can never give a rupee amount.",
+            "why": "Percentages describe relationships between amounts. Without at least one actual amount, all the amounts can grow or shrink together.",
+            "example": "Profit 10% and mark-up 25% → CP could be ₹100 or ₹1,000. Not sufficient."
+          },
+          {
+            "title": "Count unknowns and equations",
+            "trick": "n unknowns need n different equations. Fewer equations → not sufficient.",
+            "why": "Each new equation removes one unknown. If an unknown is left free, it can change and the answer changes with it.",
+            "example": "b + s = 12 alone has two unknowns ✘; with s = 2 → b = 10 ✔."
+          },
+          {
+            "title": "Two possible answers = not sufficient",
+            "trick": "If a statement allows two different values (47 or 74, +8 or −8), it is NOT sufficient — unless the question rules one out.",
+            "why": "The question wants one definite answer. Two possible values mean you still cannot answer.",
+            "example": "Product of digits 28 → 47 or 74 ✘. But 'x is positive' with x² = 49 → only 7 ✔."
           }
         ],
         "question_patterns": [
@@ -5351,6 +5705,44 @@
             "Either I and II together or I and III together"
           ],
           "correct": "E",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "What is the area of the rectangle? I: Its length is 4 m more than its breadth. II: Its perimeter is 40 m.",
+          "steps": [
+            "I alone: only l − b = 4 ✘",
+            "II alone: only l + b = 20 ✘",
+            "Together: l = (20 + 4) ÷ 2 = 12, b = 8 → area 96 m² ✔"
+          ],
+          "answer": "Both I and II together are sufficient",
+          "options": [
+            "I alone is sufficient",
+            "II alone is sufficient",
+            "Either I alone or II alone is sufficient",
+            "Neither I nor II is sufficient",
+            "Both I and II together are sufficient"
+          ],
+          "correct": "E",
+          "shortcut": "Two unknowns need two equations — each statement gives one.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "x is a positive integer. What is the value of x? I: x² = 49. II: x is a prime number.",
+          "steps": [
+            "I: x² = 49 → x = 7 or −7; the question says x is positive → x = 7 ✔",
+            "II: many primes (2, 3, 5, 7 …) ✘",
+            "I alone is sufficient"
+          ],
+          "answer": "I alone is sufficient",
+          "options": [
+            "I alone is sufficient",
+            "II alone is sufficient",
+            "Either I alone or II alone is sufficient",
+            "Neither I nor II is sufficient",
+            "Both I and II together are sufficient"
+          ],
+          "correct": "A",
+          "shortcut": "Use every condition in the question itself: 'positive' removes −7.",
           "difficulty": "hard"
         }
       ],
@@ -5691,24 +6083,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Equivalent of two changes",
-            "trick": "a% and b% one after the other = a + b + ab/100 (use minus for decreases).",
-            "example": "−10 and −10 → −20 + 1 = −19% → on MP 150, SP = 121.5."
+            "title": "Two changes in one step",
+            "trick": "a% and then b% = a + b + ab/100 overall (use minus for decreases).",
+            "why": "The second change also acts on the first change. That small extra piece is ab/100.",
+            "example": "Mark-up 50%, then −10% and −10% → −19% on MP: 150 × 0.81 = 121.5 → profit 21.5%."
           },
           {
             "title": "Alligation",
-            "trick": "Ratio of mixing = (dearer − mean) : (mean − cheaper), using the fraction of milk in each.",
-            "example": "5/8 and 3/4 to get 2/3 → (3/4 − 2/3) : (2/3 − 5/8) = 2 : 1."
+            "trick": "Mixing ratio = (dearer − mean) : (mean − cheaper), using the milk fraction (or price) of each.",
+            "why": "The mixture's value sits between the two. The closer it is to one item, the more of that item you used, so the distances are swapped.",
+            "example": "5/8 and 3/4 to get 2/3 → (3/4 − 2/3) : (2/3 − 5/8) = 1/12 : 1/24 = 2 : 1."
           },
           {
-            "title": "Check options in equations",
-            "trick": "For equations like 36/(x+3) + 36/(x−3) = 5, try the options instead of solving the quadratic.",
-            "example": "x = 15 → 2 + 3 = 5 ✔."
+            "title": "Try the options in an equation",
+            "trick": "For equations like 36/(x + 3) + 36/(x − 3) = 5, put in the options instead of solving the quadratic.",
+            "why": "Only one option makes the equation true, and checking it uses easy division; solving the quadratic takes much longer.",
+            "example": "x = 15 → 36/18 + 36/12 = 2 + 3 = 5 ✔."
           },
           {
-            "title": "LCM method for work",
-            "trick": "Take total work = LCM of the days; each person's rate becomes a whole number.",
-            "example": "20 and 30 days → work 60 units, rates 3 and 2."
+            "title": "Work: take total work = LCM",
+            "trick": "Take the total work as the LCM of the days. Each person's work per day becomes a whole number.",
+            "why": "With whole-number units you only add and divide, with no fractions like 1/20 + 1/30.",
+            "example": "20 and 30 days → work 60 units; A does 3, B does 2 per day."
+          },
+          {
+            "title": "Partnership: capital × time",
+            "trick": "Profit share ratio = (money × months) for each partner. Cancel common zeros first.",
+            "why": "Money that stays longer works longer, so its share grows in direct proportion to both the amount and the time.",
+            "example": "60,000 × 12 : 80,000 × 8 = 72 : 64 = 9 : 8."
+          },
+          {
+            "title": "Repeated replacement",
+            "trick": "After taking out x litres from N litres and refilling with water n times, milk left = start × (1 − x/N)ⁿ.",
+            "why": "Each time, the same fraction (1 − x/N) of the milk stays in the vessel, so the fraction is multiplied again and again.",
+            "example": "80 L, 16 L out twice → 80 × (4/5)² = 51.2 L."
           }
         ],
         "question_patterns": [
@@ -5811,6 +6219,44 @@
             "20 days"
           ],
           "correct": "B",
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "A 300 m long train running at 63 km/h passes a man walking at 9 km/h in the same direction. How many seconds does it take?",
+          "steps": [
+            "Same direction → relative speed = 63 − 9 = 54 km/h",
+            "54 km/h = 15 m/s",
+            "Time = 300 ÷ 15 = 20 s"
+          ],
+          "answer": "20 seconds",
+          "options": [
+            "20 seconds",
+            "15 seconds",
+            "12.5 seconds",
+            "18 seconds",
+            "24 seconds"
+          ],
+          "correct": "A",
+          "shortcut": "Same direction: subtract speeds; a man is a point, so only the train's length is covered.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "A vessel has 40 litres of pure milk. 8 litres are taken out and replaced with water. This is done three times in all. How much milk is left?",
+          "steps": [
+            "Fraction kept each time = 1 − 8/40 = 4/5",
+            "Milk = 40 × (4/5)³ = 40 × 64/125",
+            "= 20.48 litres"
+          ],
+          "answer": "20.48 litres",
+          "options": [
+            "16 litres",
+            "20.48 litres",
+            "25.6 litres",
+            "24 litres",
+            "19.2 litres"
+          ],
+          "correct": "B",
+          "shortcut": "start × (1 − x/N)ⁿ; trap: 40 − 3 × 8 = 16 forgets that later draws remove some water.",
           "difficulty": "hard"
         }
       ],

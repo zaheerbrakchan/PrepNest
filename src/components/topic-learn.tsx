@@ -168,7 +168,7 @@ function buildSlides(title: string, lesson: Lesson, checks: QuickCheck[]) {
 
   const sc = lesson.shortcuts ?? [];
   sc.forEach((t, i) => {
-    shortcuts.push({ kind: "idea", badge: `⚡ Shortcut ${i + 1} of ${sc.length}`, title: t.title, body: t.trick, example: t.example, exampleLabel: "See it in action", diagram: t.diagram });
+    shortcuts.push({ kind: "idea", badge: `⚡ Shortcut ${i + 1} of ${sc.length}`, title: t.title, body: t.trick, why: t.why, example: t.example, exampleLabel: "See it in action", diagram: t.diagram });
   });
   const extra = checks[Math.ceil(concepts.length / 2)];
   if (extra) shortcuts.push({ kind: "check", question: extra });

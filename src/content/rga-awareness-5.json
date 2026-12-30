@@ -58,22 +58,26 @@
         "shortcuts": [
           {
             "title": "The non-Mumbai banks",
-            "trick": "Learn the exceptions, assume Mumbai for the rest: PNB/P&SB/NHB Delhi, Indian & IOB Chennai, UCO Kolkata, Canara Bengaluru, BoM Pune, BoB Vadodara, SIDBI Lucknow.",
+            "trick": "Assume Mumbai and learn only the exceptions by city: Delhi – PNB, Punjab & Sind Bank, NHB; Chennai – Indian Bank, IOB; Kolkata – UCO; Bengaluru – Canara; Pune – Bank of Maharashtra; Vadodara – Bank of Baroda; Lucknow – SIDBI.",
+            "why": "Most national bodies sit in Mumbai, the financial capital, so a short exception list is enough. Several names point home: Punjab National and Punjab & Sind → north (Delhi), Bank of Maharashtra → Pune, Bank of Baroda → Vadodara (Baroda is the old name of the city).",
             "example": "Which is NOT headquartered in Mumbai: SBI, BoI, Canara, Union? → Canara."
           },
           {
             "title": "Animal → park",
-            "trick": "Rhino–Kaziranga, Lion–Gir, Hangul–Dachigam, Sangai–Keibul Lamjao, Snow leopard–Hemis, Birds–Keoladeo.",
+            "trick": "Animal → park, one per region: North-east — rhino at Kaziranga (Assam), sangai deer at Keibul Lamjao (Manipur); West — lion at Gir (Gujarat); North — hangul at Dachigam (J&K), snow leopard at Hemis (Ladakh); birds at Keoladeo (Rajasthan).",
+            "why": "Each animal lives where its habitat is: cold mountains for the snow leopard and hangul, grassland and wetland for the rhino, dry forest for the lion. Thinking of the habitat leads you to the state.",
             "example": "Asiatic lion → Gir, Gujarat."
           },
           {
             "title": "Dam → river by first letter",
-            "trick": "Pair them as H-M, B-S, T-B: Hirakud–Mahanadi, Bhakra–Sutlej, Tehri–Bhagirathi; then Mettur–Kaveri, and the two J&K dams Salal & Baglihar–Chenab.",
+            "trick": "Dam → river: pair them as H-M, B-S, T-B: Hirakud–Mahanadi, Bhakra–Sutlej, Tehri–Bhagirathi; then Mettur–Kaveri (south) and the two J&K dams Salal and Baglihar–Chenab.",
+            "why": "Each dam is on the main river of its own state: Hirakud in Odisha (Mahanadi), Bhakra in Himachal (Sutlej), Tehri in Uttarakhand (Bhagirathi), Mettur in Tamil Nadu (Kaveri), Salal and Baglihar in J&K (Chenab).",
             "example": "Baglihar → Chenab."
           },
           {
             "title": "Banking foundation dates",
-            "trick": "RBI 1-4-1935, SBI 1-7-1955, NABARD 12-7-1982, SIDBI 2-4-1990. RBI and SIDBI: April; SBI and NABARD: July.",
+            "trick": "Founding dates in two months: April → RBI (1-4-1935) and SIDBI (2-4-1990); July → SBI (1-7-1955) and NABARD (12-7-1982). Order: RBI → SBI → NABARD → SIDBI.",
+            "why": "The two 'April' bodies start with the financial year (1–2 April). The order shows India's story: central bank first, then a big state bank, then rural credit, then small industry.",
             "example": "NABARD set up → 12 July 1982."
           }
         ],
@@ -188,6 +192,24 @@
             "NABARD came on 12 July 1982 and SIDBI on 2 April 1990."
           ],
           "difficulty": "hard"
+        },
+        {
+          "prompt": "Which of these dams is built on the Chenab river?",
+          "options": [
+            "Hirakud",
+            "Salal",
+            "Tehri",
+            "Mettur",
+            "Bhakra"
+          ],
+          "correct": "B",
+          "answer": "Salal",
+          "steps": [
+            "Use the pairs: Hirakud–Mahanadi (A out), Tehri–Bhagirathi (C out), Mettur–Kaveri (D out), Bhakra–Sutlej (E out).",
+            "The two J&K dams, Salal and Baglihar, are on the Chenab. Answer: B."
+          ],
+          "shortcut": "H-M, B-S, T-B; J&K dams → Chenab.",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -505,22 +527,26 @@
         "shortcuts": [
           {
             "title": "Space firsts",
-            "trick": "Mars first attempt (2014), Moon south pole (2023), Sun at L1 (2024), docking (2025, 4th country), Indian on ISS (2025, Shukla).",
+            "trick": "Space firsts by year '14-23-24-25': 2014 Mars on the first attempt (Mangalyaan) → 2023 Moon south pole (Chandrayaan-3) → 2024 Sun at L1 (Aditya-L1 reached its orbit) → 2025 docking (SpaDeX, 4th country) and an Indian on the ISS (Shubhanshu Shukla).",
+            "why": "The missions go farther in steps: planet, then our Moon's hardest region, then the Sun's viewing point, then human and docking skills needed for a future space station.",
             "example": "Which mission put India at L1? → Aditya-L1."
           },
           {
             "title": "Missile type by name",
-            "trick": "Agni/Prithvi = surface-to-surface ballistic; Akash = sky = surface-to-air; Nag = cobra = anti-tank; BrahMos = cruise.",
+            "trick": "The name tells the job: Agni (fire) and Prithvi (earth) → surface-to-surface ballistic; Akash (sky) → surface-to-air; Nag (cobra) → anti-tank; BrahMos (Brahmaputra + Moskva rivers) → supersonic cruise missile.",
+            "why": "Indian missile names are Sanskrit words that hint at their target: 'sky' hits aircraft, a 'cobra' strikes tanks on the ground. BrahMos is an India–Russia joint venture, so its name joins one river from each country.",
             "example": "Akash is a surface-to-air missile."
           },
           {
             "title": "Mission money",
-            "trick": "Semiconductor ₹76k cr (2021); AI ₹10.4k cr (2024); Quantum ₹6k cr (2023). Biggest → smallest: Semi, AI, Quantum.",
+            "trick": "Mission outlays, big to small 'S-A-Q': Semiconductor ₹76,000 crore (2021) > IndiaAI ₹10,372 crore (2024) > Quantum ₹6,003 crore (2023).",
+            "why": "Chip factories need huge buildings and machines, so the semiconductor mission is by far the largest; the other two mostly fund research and computing.",
             "example": "Which has the largest outlay? → India Semiconductor Mission."
           },
           {
             "title": "Vitamins A-B-C-D",
-            "trick": "A – eyes (night blindness), B1 – beriberi, C – scurvy (gums), D – rickets (bones), K – clotting.",
+            "trick": "Vitamins A-B-C-D-K: A – eyes (night blindness), B1 – beriberi, C – scurvy (bleeding gums), D – rickets (soft bones), K – clotting of blood.",
+            "why": "Link each letter to a body part: A for 'eyes', C for 'citrus' (oranges prevent scurvy), D for 'daylight' (sunlight makes vitamin D in skin, which builds bones), K from 'Koagulation', the Danish and German word for clotting.",
             "example": "Rickets → vitamin D."
           }
         ],
@@ -634,6 +660,25 @@
             "It was launched on PSLV-C57 (2 September 2023), not LVM3, so II is wrong."
           ],
           "difficulty": "hard"
+        },
+        {
+          "prompt": "Which Indian mission made the first soft landing near the Moon's south pole, in August 2023?",
+          "options": [
+            "Chandrayaan-1",
+            "Chandrayaan-2",
+            "Chandrayaan-3",
+            "Mangalyaan",
+            "Aditya-L1"
+          ],
+          "correct": "C",
+          "answer": "Chandrayaan-3",
+          "steps": [
+            "Mangalyaan went to Mars (D out); Aditya-L1 studies the Sun (E out).",
+            "Chandrayaan-1 (2008) was an orbiter whose impact probe crashed on purpose — no soft landing; Chandrayaan-2's lander crash-landed in 2019 (A and B out).",
+            "Chandrayaan-3's Vikram lander touched down near the south pole on 23 August 2023, now National Space Day. Answer: C."
+          ],
+          "shortcut": "'14-23-24-25': 2023 = Moon south pole.",
+          "difficulty": "easy"
         }
       ],
       "questions": [

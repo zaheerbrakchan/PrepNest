@@ -65,27 +65,32 @@
         "shortcuts": [
           {
             "title": "Year chain 26-34-35-37-49",
-            "trick": "Commission 1926 → Act 1934 → Start 1935 → Mumbai 1937 → Nationalised 1949.",
+            "trick": "Year chain '26-34-35-37-49': Hilton Young Commission 1926 → RBI Act 1934 → starts work 1 April 1935 (Kolkata) → office moves to Mumbai 1937 → nationalised 1 January 1949.",
+            "why": "It is the life story of the RBI: advice (commission) → law (Act) → birth (start) → new home (Mumbai) → taken over by the government. Advice always comes before the law, and the law before the start.",
             "example": "Nationalisation came 14 years after the start (1935 → 1949)."
           },
           {
             "title": "Board = 1 + 4 + 4 + 10 + 2",
-            "trick": "Governor 1, Deputy Governors up to 4, Local Board directors 4, Government nominees 10, Government officials 2 — total 21.",
+            "trick": "Central Board = 1 + 4 + 4 + 10 + 2 = 21: Governor 1, Deputy Governors up to 4, one director from each of the 4 Local Boards, 10 directors nominated by the Government, 2 Government officials.",
+            "why": "Officials (Governor + DGs) run the bank, Local Board members bring regional views (Mumbai, Kolkata, Chennai, New Delhi — the four old metros), and Government nominees bring outside experts. Adding the blocks checks your answer: 21.",
             "example": "How many Local Boards? 4 (Mumbai, Kolkata, Chennai, New Delhi)."
           },
           {
             "title": "Subsidiaries: \"D-B-R-R-I\"",
-            "trick": "DICGC, BRBNMPL, ReBIT, RBIH, IFTAS — all wholly owned by RBI.",
+            "trick": "Subsidiaries 'D-B-R-R-I': DICGC (deposit insurance), BRBNMPL (note printing), ReBIT (IT and cyber security), RBIH (innovation hub), IFTAS (financial technology services) — all wholly owned by the RBI.",
+            "why": "Each subsidiary does one support job for the RBI: protect depositors, print notes, guard systems, build new ideas, run tech networks. SPMCIL is the Government's printing company, so it is not on the list.",
             "example": "Is SPMCIL an RBI subsidiary? No — it belongs to the Government."
           },
           {
             "title": "Who signs the note",
-            "trick": "₹1 note = Finance Secretary (Government). Every other note = RBI Governor. Coins = Government.",
+            "trick": "Who signs what: ₹1 note → Finance Secretary (Government). All other notes → RBI Governor. Coins → issued by the Government (no signature).",
+            "why": "Under the law the ₹1 note and coins are Government money, so a Government officer signs; all other notes are RBI's promise to pay ('I promise to pay the bearer...'), so the Governor signs.",
             "example": "A ₹10 note carries the Governor's signature."
           },
           {
             "title": "Committee pairs",
-            "trick": "Patel → Policy (inflation target); Jalan → Jar of reserves (surplus); Mor → More banks (payments banks); Tarapore → Transfer of capital (convertibility); Malegam → Microfinance.",
+            "trick": "Committee first letters: Patel → Policy target (inflation targeting, 2014); Jalan → Jar of reserves (economic capital framework, 2019); Mor → More banks (payments banks, financial inclusion); Tarapore → Transfer of capital (capital account convertibility); Malegam → Microfinance.",
+            "why": "The first letter of each name links to its subject, so you can rebuild the pair in the exam hall.",
             "example": "Economic Capital Framework → Bimal Jalan."
           }
         ],
@@ -209,6 +214,25 @@
             "Reserve Bank Information Technology (ReBIT) handles IT and cyber security."
           ],
           "difficulty": "medium"
+        },
+        {
+          "prompt": "Match the committee with its subject: (i) Urjit Patel Committee (ii) Bimal Jalan Committee (iii) Nachiket Mor Committee (iv) Y.H. Malegam Committee",
+          "options": [
+            "(i) Microfinance (ii) Inflation targeting (iii) Economic capital framework (iv) Payments banks",
+            "(i) Inflation targeting (ii) Economic capital framework (iii) Financial inclusion and payments banks (iv) Microfinance",
+            "(i) Economic capital framework (ii) Inflation targeting (iii) Microfinance (iv) Payments banks",
+            "(i) Inflation targeting (ii) Microfinance (iii) Economic capital framework (iv) Payments banks",
+            "(i) Capital account convertibility (ii) Economic capital framework (iii) Payments banks (iv) Microfinance"
+          ],
+          "correct": "B",
+          "answer": "(i) Inflation targeting (ii) Economic capital framework (iii) Financial inclusion and payments banks (iv) Microfinance",
+          "steps": [
+            "Patel → Policy target: (i) = inflation targeting. This removes A, C and E.",
+            "Jalan → Jar of reserves: (ii) = economic capital framework. This removes D.",
+            "Check the rest of B: Mor → payments banks, Malegam → microfinance. Answer: B."
+          ],
+          "shortcut": "Patel–Policy, Jalan–Jar, Mor–More banks, Malegam–Microfinance.",
+          "difficulty": "hard"
         }
       ],
       "questions": [
@@ -533,27 +557,32 @@
         "shortcuts": [
           {
             "title": "2026 in six letters: H-H-H-H-U-U",
-            "trick": "Hold (Feb), Hold (Apr), Hold (Jun), Hold (Aug), Up 25 (Oct), Up 50 (Dec).",
+            "trick": "2026 in six letters: H-H-H-H-U-U → Hold (Feb), Hold (Apr), Hold (Jun), Hold (Aug), Up 25 (Oct), Up 50 (Dec). Repo: 5.25 → 5.25 → 5.25 → 5.25 → 5.50 → 6.00.",
+            "why": "Inflation was low in the first half of 2026, so the MPC waited; when the West Asia conflict pushed energy prices up and CPI crossed 6%, it raised rates twice. The second hike was bigger because inflation went above the band.",
             "example": "Repo held 4 times, raised 2 times in 2026."
           },
           {
             "title": "± 25 rule",
-            "trick": "SDF = repo − 25 bps; MSF = Bank Rate = repo + 25 bps.",
+            "trick": "± 25 rule: SDF = repo − 0.25; MSF = Bank Rate = repo + 0.25. Corridor width = 50 bps.",
+            "why": "The corridor is fixed around the repo rate, so you only need the repo to get every other rate. Dec 2026: repo 6.00 → SDF 5.75, MSF 6.25.",
             "example": "Repo 5.50% → SDF 5.25%, MSF 5.75%."
           },
           {
             "title": "Sections 45ZA and 45ZB",
-            "trick": "ZA = Aim (target set by Government). ZB = Body (the MPC).",
+            "trick": "45Z-A = Aim (inflation target, set by the Government with RBI). 45Z-B = Body (the MPC).",
+            "why": "Both were added to the RBI Act in 2016. Alphabetical order matches logic: first the aim is fixed (A), then the body to hit it is created (B).",
             "example": "\"MPC constituted under?\" → Section 45ZB."
           },
           {
             "title": "4-6-2-3",
-            "trick": "Target 4, upper limit 6, lower limit 2, failure after 3 quarters.",
+            "trick": "'4-6-2-3': target 4%, upper limit 6%, lower limit 2%, failure = outside the band for 3 quarters in a row.",
+            "why": "4 ± 2 gives the band of 2 to 6. Three quarters (nine months) is long enough to show a real miss and not just a one-month spike; then the RBI must write to the Government with reasons and a plan.",
             "example": "CPI 6.2%, 6.5%, 6.3% for three quarters → failure."
           },
           {
             "title": "Projection ladder (GDP / CPI)",
-            "trick": "Apr 6.9/4.6 → Jun 6.6/5.1 → Aug 6.7/5.0 → Oct 7.1/5.2 → Dec 7.5/5.3.",
+            "trick": "Projection ladder (GDP / CPI for 2026-27): Apr 6.9/4.6 → Jun 6.6/5.1 → Aug 6.7/5.0 → Oct 7.1/5.2 → Dec 7.5/5.3. CPI only crept up; GDP dipped in June and then rose.",
+            "why": "Remember the shape, not every number: the last (December) projection is the highest for both — 7.5% growth and 5.3% inflation — which is what most questions ask.",
             "example": "December 2026 GDP projection for 2026-27 → 7.5%."
           }
         ],
@@ -600,7 +629,7 @@
           "2026-27 projections in Dec 2026: GDP 7.5%, CPI 5.3%.",
           "October 2026 CPI 6.1% — first breach of 6% in two years.",
           "CRR 3% (100 bps cut announced 6 June 2025); SLR 18%.",
-          "Next MPC meeting: 3–5 February 2027."
+          "Nov 2026 CPI 6.17% (second month above 6%); Nov 2026 WPI 11.92% (Oct 12.29%) — next MPC: 3–5 Feb 2027."
         ]
       },
       "examples": [
@@ -676,6 +705,26 @@
             "So the target is missed; RBI must report the reasons, the steps it will take and the expected time to come back."
           ],
           "difficulty": "hard"
+        },
+        {
+          "prompt": "Which of these persons was NOT a member of the Monetary Policy Committee in December 2026?",
+          "options": [
+            "Sanjay Malhotra",
+            "Saugata Bhattacharya",
+            "Rohit Jain",
+            "Indranil Bhattacharyya",
+            "Ram Singh"
+          ],
+          "correct": "C",
+          "answer": "Rohit Jain",
+          "steps": [
+            "MPC = 3 RBI members + 3 external members.",
+            "RBI side: Governor Sanjay Malhotra (A), Deputy Governor in charge of monetary policy Poonam Gupta, and Executive Director Indranil Bhattacharyya (D).",
+            "External: Nagesh Kumar, Saugata Bhattacharya (B) and Ram Singh (E).",
+            "Rohit Jain is an RBI Deputy Governor (from 4 May 2026) but not the one in charge of monetary policy, so he is not on the MPC. Answer: C."
+          ],
+          "shortcut": "Only ONE Deputy Governor sits on the MPC — the one in charge of monetary policy.",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -989,33 +1038,49 @@
             "title": "December 2026 measures",
             "body": "Announced with the policy of 4 December 2026: Account Aggregator framework to include joint deposit accounts and accounts held by legal entities; a structured grievance process for foreign-exchange and cross-border queries, built on the FinQuery model; a Single Access Route for fresh FPI investment in eligible corporate debt, replacing the General and Voluntary Retention Routes (through the Non-resident Investment in Debt Instruments Directions, 2026); NRIs and OCIs allowed to invest in all FPI-eligible corporate debt without limits; FDI records filed with RBI since June 2000 to be accessible electronically from 1 January 2027; and banks allowed to raise funds through general-purpose bonds issued in India, subject to conditions.",
             "example": "Single Access Route = one route for FPIs in corporate bonds."
+          },
+          {
+            "title": "Late-2026 directions",
+            "body": "3 December 2026: Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026, issued under Section 22 of the BR Act, set the path for a small finance bank to become a universal bank — scheduled status with a satisfactory five-year record, net profit and GNPA ≤ 3% / NNPA ≤ 1% in the last two financial years, net worth of at least ₹1,000 crore, average total assets of ₹50,000 crore or more over the previous four quarters, and listed shares; no new promoter or change of promoter during the transition. 22 December 2026: final amendment directions harmonising 'control functions' across regulated entities — the Chief Risk Officer, Chief Compliance Officer and Head of Internal Audit must work independently, without conflict of interest, with risk-based internal audit.",
+            "example": "Q: Average total assets needed for an SFB to apply for conversion? → ₹50,000 crore or more."
           }
         ],
         "shortcuts": [
           {
             "title": "9,000 → 244",
-            "trick": "More than 9,000 circulars became 244 Master Directions on 28 November 2025.",
+            "trick": "'9,000 → 244': more than 9,000 circulars became 244 function-wise Master Directions for 11 types of regulated entities on 28 November 2025.",
+            "why": "Banks had to search thousands of old circulars to find one rule. Grouping them by function (one Master Direction per subject per type of entity) makes rules easy to find; the big number shrinks to a small one.",
             "example": "\"How many Master Directions?\" → 244."
           },
           {
             "title": "Dates of 2026–27 rules",
-            "trick": "1 April 2026: DICGC risk-based premium and gold loan compliance. 24 June 2026: fraud-liability directions issued. 1 January 2027: they take effect.",
+            "trick": "Date ladder: 1 Apr 2026 → DICGC risk-based premium + gold-loan compliance; 24 Jun 2026 → fraud-liability directions issued; 3 Dec 2026 → SFB-to-universal-bank rules; 1 Jan 2027 → fraud directions take effect.",
+            "why": "Rules are usually issued first and come into force later, so banks can prepare. Questions often swap the 'issued' and 'effective' dates — keep them in order on the ladder.",
             "example": "Fraud directions are effective from 1 January 2027, not June 2026."
           },
           {
             "title": "Gold loan 85-80-75",
-            "trick": "Up to ₹2.5 lakh → 85%; ₹2.5–5 lakh → 80%; above ₹5 lakh → 75%.",
+            "trick": "Gold loan '85-80-75': up to ₹2.5 lakh → 85% LTV; ₹2.5–5 lakh → 80%; above ₹5 lakh → 75%. Bigger loan, smaller percentage.",
+            "why": "Small borrowers (often farmers and poor households) get the most money per gram of gold, while large loans carry more risk if gold prices fall, so the cap is tighter.",
             "example": "₹4 lakh loan → LTV cap 80%."
           },
           {
             "title": "Numbers from the 2025 Banking Laws Act",
-            "trick": "4 nominees; ₹2 crore substantial interest (was ₹5 lakh).",
+            "trick": "Banking Laws (Amendment) Act 2025 = '4 and 2': up to 4 nominees; 'substantial interest' limit raised to ₹2 crore (was ₹5 lakh).",
+            "why": "₹5 lakh had been fixed decades ago and was far too low today, so it was raised. Four nominees help families avoid disputes over unclaimed deposits.",
             "example": "Maximum nominees for a deposit → 4."
           },
           {
             "title": "SFB 75 → 60",
-            "trick": "Small finance banks' priority sector target dropped by 15 points to 60% from 2025-26.",
+            "trick": "SFB priority sector '75 → 60': down by 15 points from 2025-26. Ordinary banks stay at 40%.",
+            "why": "SFBs were set up to serve small borrowers, so their target is higher than other banks (60 vs 40). The cut gives them more room to grow other lending.",
             "example": "ANBC ₹1,000 crore → PSL ₹600 crore (earlier ₹750 crore)."
+          },
+          {
+            "title": "SFB → universal bank '5-1,000-50,000-3-1'",
+            "trick": "3 December 2026 rules: 5 years' satisfactory track record (scheduled SFB), net worth at least ₹1,000 crore, average total assets ₹50,000 crore or more, GNPA ≤ 3% and NNPA ≤ 1% in the last two years, net profit in the last two years, shares listed.",
+            "why": "Only a proven, large, clean and transparent SFB may become a full bank: years prove the record, net worth and assets prove size, low NPAs prove clean loans, listing proves transparency.",
+            "example": "Q: Minimum net worth for an SFB to convert to a universal bank? → ₹1,000 crore."
           }
         ],
         "question_patterns": [
@@ -1061,7 +1126,8 @@
           "Gold loan LTV: 85% (≤ ₹2.5 lakh), 80% (₹2.5–5 lakh), 75% (> ₹5 lakh); comply by 1 April 2026.",
           "CRR 3% after 100 bps cut (announced 6 June 2025).",
           "CTS continuous clearing Phase 1 from 4 Oct 2025; Phase 2 postponed (24 Dec 2025).",
-          "4 Dec 2026: AA framework for joint and legal-entity accounts; Single Access Route for FPI debt; general-purpose bonds for banks."
+          "4 Dec 2026: AA framework for joint and legal-entity accounts; Single Access Route for FPI debt; general-purpose bonds for banks.",
+          "3 Dec 2026: SFB → universal bank: 5 yrs, net worth ₹1,000 cr, avg assets ₹50,000 cr, GNPA ≤ 3%, NNPA ≤ 1%, listed. 22 Dec 2026: control-function directions (CRO, CCO, internal audit independent)."
         ]
       },
       "examples": [
@@ -1134,6 +1200,26 @@
             "Simultaneous: all four get the percentage shares stated.",
             "Successive: the next in order gets the money only if the one before is not alive."
           ],
+          "difficulty": "hard"
+        },
+        {
+          "prompt": "Under the RBI's Universal Banks (Licensing) Amendment Guidelines, 2026 (3 December 2026), which of the following is a condition for a small finance bank to convert into a universal bank?",
+          "options": [
+            "Minimum net worth of ₹500 crore",
+            "Satisfactory track record of at least three years",
+            "Shares need not be listed",
+            "A new promoter must be brought in",
+            "Gross NPA of 3% or less and net NPA of 1% or less in the last two financial years"
+          ],
+          "correct": "E",
+          "answer": "Gross NPA of 3% or less and net NPA of 1% or less in the last two financial years",
+          "steps": [
+            "Use '5-1,000-50,000-3-1'.",
+            "A is wrong: net worth must be at least ₹1,000 crore. B is wrong: the track record is five years.",
+            "C is wrong: shares must be listed. D is wrong: new promoters or changes in promoters are not allowed during the transition.",
+            "E matches the 3% GNPA and 1% NNPA rule. Answer: E."
+          ],
+          "shortcut": "5 years – ₹1,000 crore – ₹50,000 crore assets – GNPA 3 – NNPA 1 – listed.",
           "difficulty": "hard"
         }
       ],
@@ -1451,22 +1537,26 @@
         "shortcuts": [
           {
             "title": "Publisher by first letter",
-            "trick": "WEO → IMF (W for \"World money doctor\"); GEP → World Bank; GGG → WEF (Gender → Forum); HDR → UNDP; GII → WIPO (Innovation → Intellectual property).",
+            "trick": "Publisher by subject: World Economic Outlook → IMF (money doctor of the world); Global Economic Prospects → World Bank; Global Gender Gap → WEF; Human Development Report → UNDP (development → UN Development Programme); Global Innovation Index → WIPO (innovation → intellectual property).",
+            "why": "Each body reports on its own job: the IMF watches the world economy, UNDP works on development, WIPO protects patents and inventions. Match the report's subject to the body's job.",
             "example": "Global Innovation Index → WIPO."
           },
           {
             "title": "India 2026 ranks: 38-127-131-94",
-            "trick": "Innovation 38, Human Development 127, Gender Gap 131, SDG 94.",
+            "trick": "India 2026 ranks '38-127-131-94': Innovation 38, Human Development 127, Gender Gap 131, SDG Index 94. They rise in the order I-H-G (38 < 127 < 131) with SDG in between.",
+            "why": "Remember one anchor: India is best in innovation (38th) and weakest in gender gap (131st). HDR 2026 matters because India's HDI (0.700) entered the 'high' group for the first time.",
             "example": "HDR 2026 rank → 127th."
           },
           {
             "title": "RBI's twice-a-year reports",
-            "trick": "FSR (June, December) and Monetary Policy Report (April, October) — both half-yearly.",
+            "trick": "RBI's twice-a-year pair: FSR (June, December) and Monetary Policy Report (April, October). Once a year: Annual Report, Report on Trend and Progress of Banking in India (December).",
+            "why": "The FSR checks risks to the financial system every six months; the MPR explains inflation and growth forecasts every six months. The Trend and Progress report is the yearly report card of banks (Dec 2026: GNPA 1.5%).",
             "example": "How often is the FSR released? Twice a year."
           },
           {
             "title": "New faces of 2026",
-            "trick": "AIIB → Zou Jiayi (Jan 2026). FATF → Giles Thomson (Jul 2026). ADB → Masato Kanda again (Nov 2026).",
+            "trick": "New faces of 2026: AIIB → Zou Jiayi (Jan 2026, after Jin Liqun); FATF → Giles Thomson (Jul 2026, India's Vivek Aggarwal Vice-President); ADB → Masato Kanda again (Nov 2026).",
+            "why": "Old heads are the common wrong options. If an option says 'AIIB – Jin Liqun' for December 2026, it is outdated.",
             "example": "Who succeeded Jin Liqun? Zou Jiayi."
           }
         ],
@@ -1509,7 +1599,8 @@
           "UNDP: HDR. WIPO: GII. SDSN: SDG Index. UNCTAD: World Investment Report.",
           "India 2026: GII 38th; HDR 127th (HDI 0.700, \"high\" group for the first time); Gender Gap 131st; SDG Index 94th.",
           "Heads: IMF Georgieva; World Bank Banga; WTO Okonjo-Iweala; ADB Kanda; AIIB Zou Jiayi; FATF Giles Thomson.",
-          "BRICS 2026: India chair; 18th summit, New Delhi, 12–13 Sept 2026; New Delhi Declaration; China chairs in 2027."
+          "BRICS 2026: India chair; 18th summit, New Delhi, 12–13 Sept 2026; New Delhi Declaration; China chairs in 2027.",
+          "Trend and Progress of Banking in India 2025-26 (28 Dec 2026): GNPA 1.5% at end-Sept 2026 (1.7% in Mar 2026), CRAR 17.6%."
         ]
       },
       "examples": [
@@ -1566,6 +1657,44 @@
             "ADB: Masato Kanda began a second five-year term on 24 November 2026.",
             "IMF, World Bank and WTO heads did not change in 2026."
           ],
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Which body publishes the Global Gender Gap Report?",
+          "options": [
+            "International Monetary Fund",
+            "World Bank",
+            "UNDP",
+            "World Economic Forum",
+            "WIPO"
+          ],
+          "correct": "D",
+          "answer": "World Economic Forum",
+          "steps": [
+            "IMF publishes the World Economic Outlook (A out); World Bank publishes Global Economic Prospects (B out).",
+            "UNDP publishes the Human Development Report (C out); WIPO publishes the Global Innovation Index (E out).",
+            "The Global Gender Gap Report comes from the World Economic Forum. Answer: D."
+          ],
+          "shortcut": "Gender Gap → WEF; HDR → UNDP; GII → WIPO.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Which RBI report, released on 28 December 2026, put the gross NPA ratio of scheduled commercial banks at a multi-decadal low of 1.5% at end-September 2026?",
+          "options": [
+            "Financial Stability Report",
+            "Report on Trend and Progress of Banking in India 2025-26",
+            "Monetary Policy Report",
+            "RBI Annual Report",
+            "Report on Currency and Finance"
+          ],
+          "correct": "B",
+          "answer": "Report on Trend and Progress of Banking in India 2025-26",
+          "steps": [
+            "The FSR (A) comes in June and December, but this figure came from the yearly banking report card.",
+            "The Monetary Policy Report (C) is about inflation and growth, not bank NPAs; the Annual Report (D) is released around May; the Report on Currency and Finance (E) is a theme-based research report.",
+            "The Report on Trend and Progress of Banking in India 2025-26 (28 Dec 2026) gave GNPA 1.5% (end-Sept 2026, down from 1.7% in March 2026) and CRAR 17.6%. Answer: B."
+          ],
+          "shortcut": "Banks' yearly report card = Trend and Progress report.",
           "difficulty": "medium"
         }
       ],

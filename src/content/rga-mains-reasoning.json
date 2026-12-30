@@ -58,24 +58,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Chain linked clues into one block",
-            "trick": "Join clues that mention the same person into one block before placing it. A block with a fixed height (spread over 4 floors, for example) often has only one place to go.",
-            "example": "D above B, F with B, G and A one floor below, C below A → block spans 4 floors → B must be on floor 3."
+            "title": "Fixed rows first, then fill cells",
+            "trick": "Draw the table with the thing that never changes as rows — floors 1 to 7, days Monday to Sunday, or months in time order. Add one column per extra detail (bank, fruit, weight). Every clue now only fills or crosses out a cell.",
+            "why": "The list of floors or days is given in the question, so it never moves. Building on a fixed frame means you never redraw the table, you only write into it.",
+            "example": "Floors 6 → 1 as rows; columns 'Person' and 'Fruit'. 'L lives on an even floor above 3' → write L? in rows 4 and 6."
+          },
+          {
+            "title": "Anchor clue first",
+            "trick": "Start with the clue that fixes one thing exactly: a named floor or day, top/bottom, 'the only weight not a multiple of 3', 'age is a multiple of 10'. Then use every clue that mentions that person next.",
+            "why": "One certain cell cuts the choices for all the clues linked to it. Starting with a vague clue makes many branches; starting with a fixed one makes few.",
+            "example": "Weights 12, 15, 18, 20, 24, 30, 36 → only 20 is not a multiple of 3, so 'S is the only box not a multiple of 3' gives S = 20 kg at once."
+          },
+          {
+            "title": "'n persons between' = positions differ by n + 1",
+            "trick": "Turn every 'between' clue into a number gap. One person between → floors differ by 2. Two between → differ by 3. 'Immediately above' → differ by 1.",
+            "why": "To go from one person to the other you pass the n people in the middle and then take one more step to land on the second person.",
+            "example": "Two persons between L (floor 6) and the Mango person → Mango is on floor 6 − 3 = 3."
+          },
+          {
+            "title": "Join linked clues into one block",
+            "trick": "Clues that share a person make one block (D directly above B, F on B's floor, G one floor below F…). Place the whole block. A tall block usually fits in only one place.",
+            "why": "A block that spans 4 of 4 floors, or 3 of 5 days, has very few positions where it fits. Placing it in one go saves you from testing each clue separately.",
+            "example": "D above B, F with B, G and A one floor below, C below A → the block spans 4 floors in a 4-floor building → B must be on floor 3."
           },
           {
             "title": "List number pairs once",
-            "trick": "For weight / age clues, write all pairs from the given list that satisfy the sum or difference. Cross out pairs as other clues arrive.",
-            "example": "Ages 58, 52, 47, 41, 36, 30, 25; difference 22 → (58, 36), (52, 30), (47, 25)."
+            "trick": "For sum or difference clues on ages, weights or prices, write every pair from the given list that fits. Strike pairs out as later clues arrive.",
+            "why": "The list of values is small, so the pairs that fit are few. Writing them once turns a hard number clue into a short list of choices.",
+            "example": "Ages 58, 52, 47, 41, 36, 30, 25 and a difference of 22 → only (58, 36), (52, 30), (47, 25)."
           },
           {
-            "title": "Unique-property clue = instant anchor",
-            "trick": "Clues like 'the only weight that is not a multiple of 3' or 'age is a multiple of 10' usually point to exactly one value. Place it first.",
-            "example": "Weights 12, 15, 18, 20, 24, 30, 36 → only 20 is not a multiple of 3."
-          },
-          {
-            "title": "Make cases, then kill them with the last clue",
-            "trick": "If a clue gives two places, draw two small tables side by side. The negative clue at the end ('X is not…') usually removes one table.",
-            "example": "Case 1: J&K on F's flat → no Flat Q person left for Canara ✗ → Case 2 stands."
+            "title": "Two cases side by side, kill one with a negative clue",
+            "trick": "When a clue allows two places, draw two small tables next to each other and continue both. Keep 'X does not…' clues for the end — they usually remove one table.",
+            "why": "Negative clues never place a person; they only say where someone is not. So they are most useful for throwing away a whole wrong case.",
+            "example": "P on 25 January or 25 March → two tables. 'S does not visit in March' breaks the first table, so the second one is the answer."
           }
         ],
         "question_patterns": [
@@ -168,7 +184,8 @@
                 "T"
               ]
             ]
-          }
+          },
+          "shortcut": "'Taller than only T' means exactly one person is shorter — T is last and the speaker is second last."
         },
         {
           "prompt": "Some boxes are kept one above another. Box M is 4th from the bottom. Exactly two boxes are kept between M and N, and N is above M. Only three boxes are kept above N. How many boxes are there in the stack?",
@@ -186,7 +203,8 @@
             "7 boxes"
           ],
           "correct": "B",
-          "difficulty": "medium"
+          "difficulty": "medium",
+          "shortcut": "Count positions: the gap is (persons between + 1), then add the people above."
         },
         {
           "prompt": "W, X, Y and Z have meetings on the 10th or the 22nd of April or June — one meeting on each of these four dates. X's meeting is on the 22nd of a month. Exactly one meeting is held between X's and W's meetings. Z's meeting is held immediately after X's meeting. When is Y's meeting?",
@@ -223,6 +241,176 @@
                 "June",
                 "Z",
                 "W"
+              ]
+            ]
+          },
+          "shortcut": "Write the dates in time order first; 'immediately after' cannot start from the last slot."
+        },
+        {
+          "prompt": "Six persons — J, K, L, M, N and O — live on six floors of a building, floor 1 at the bottom and floor 6 at the top, one person on each floor. Each likes a different fruit among Apple, Banana, Cherry, Grape, Mango and Orange.\n• L lives on an even-numbered floor above floor 3.\n• Only two persons live between L and the one who likes Mango.\n• The one who likes Mango lives immediately above J.\n• The one who likes Cherry lives immediately below the one who likes Mango.\n• K lives immediately below N.\n• Only one person lives between M and N.\n• The one who likes Apple lives immediately above M.\n• The one who likes Banana lives on an even-numbered floor.\n• O does not like Orange.\nWho lives on floor 4, and which fruit does that person like?",
+          "steps": [
+            "Draw floors 6 → 1 as rows with columns Person and Fruit. L is on 4 or 6.",
+            "Two persons between L and Mango → floors differ by 3. L = 4 gives Mango on 1 (or 7 — no floor). L = 6 gives Mango on 3.",
+            "Mango is immediately above J, so Mango cannot be on floor 1 → L = 6, Mango = floor 3, J = floor 2. Cherry is just below Mango → J likes Cherry.",
+            "Free floors: 1, 3, 4, 5. K is immediately below N → (K3, N4) or (K4, N5). Case K3, N4: M must be 2 or 6 (one between) — both taken ✗. So K = 4, N = 5, and M = 5 − 2 = 3. O gets floor 1. M is on floor 3, so M likes Mango.",
+            "Apple is immediately above M → floor 4 → K likes Apple. Banana is on an even floor: floor 2 (Cherry) and floor 4 (Apple) are used → L (floor 6) likes Banana.",
+            "Grape and Orange are left for N and O. O does not like Orange → O likes Grape, N likes Orange.",
+            "Floor 4 = K, who likes Apple."
+          ],
+          "answer": "K – Apple",
+          "options": [
+            "N – Orange",
+            "K – Apple",
+            "M – Mango",
+            "K – Banana",
+            "L – Apple"
+          ],
+          "correct": "B",
+          "shortcut": "'Two between' = a gap of 3; then test both places for the first person and let the 'immediately above J' clue kill floor 1.",
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Final arrangement",
+            "headers": [
+              "Floor",
+              "Person",
+              "Fruit"
+            ],
+            "rows": [
+              [
+                "6",
+                "L",
+                "Banana"
+              ],
+              [
+                "5",
+                "N",
+                "Orange"
+              ],
+              [
+                "4",
+                "K",
+                "Apple"
+              ],
+              [
+                "3",
+                "M",
+                "Mango"
+              ],
+              [
+                "2",
+                "J",
+                "Cherry"
+              ],
+              [
+                "1",
+                "O",
+                "Grape"
+              ]
+            ]
+          }
+        },
+        {
+          "prompt": "Six persons — P, Q, R, S, T and U — visit a bank on six different dates: 12 January, 25 January, 12 March, 25 March, 12 May and 25 May (one person on each date).\n• P visits on the 25th of a month.\n• Only two persons visit between P and T.\n• R visits immediately after P.\n• Q visits in the same month as T.\n• U visits before R.\n• S does not visit in March.\nWho visits on 12 March?",
+          "steps": [
+            "Write the six dates in time order as fixed rows: 12 Jan, 25 Jan, 12 Mar, 25 Mar, 12 May, 25 May.",
+            "P is on a 25th and R comes right after P, so P cannot be on 25 May. P = 25 Jan or 25 Mar → two cases.",
+            "Case 1: P = 25 Jan, R = 12 Mar. Two persons between P and T → T = 12 May. Q is in T's month → Q = 25 May. U is before R → U = 12 Jan. S gets 25 Mar — but S does not visit in March ✗.",
+            "Case 2: P = 25 Mar, R = 12 May. Two between P and T → T = 12 Jan. Q is in T's month → Q = 25 Jan. U is before R → U = 12 Mar (the only free date before 12 May). S = 25 May ✓.",
+            "Final: 12 Jan T, 25 Jan Q, 12 Mar U, 25 Mar P, 12 May R, 25 May S. 12 March is U."
+          ],
+          "answer": "U",
+          "options": [
+            "R",
+            "S",
+            "P",
+            "Q",
+            "U"
+          ],
+          "correct": "E",
+          "shortcut": "When P can be in two places, run two tables side by side and let the last negative clue ('S not in March') remove one.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "title": "Case 2 (the only valid case)",
+            "headers": [
+              "Month",
+              "12th",
+              "25th"
+            ],
+            "rows": [
+              [
+                "January",
+                "T",
+                "Q"
+              ],
+              [
+                "March",
+                "U",
+                "P"
+              ],
+              [
+                "May",
+                "R",
+                "S"
+              ]
+            ]
+          }
+        },
+        {
+          "prompt": "Five friends — A, B, C, D and E — each bought one item on a different day from Monday to Friday. The items cost ₹120, ₹150, ₹180, ₹200 and ₹250 (one price each).\n• The costliest item was bought on Wednesday.\n• Only one person bought between E and D, and D bought after E.\n• The total cost of the items bought by A and C is ₹320.\n• C bought on the day immediately before A.\n• The ₹150 item was bought on Friday.\n• A's item cost less than B's item.\nHow much did C pay?",
+          "steps": [
+            "Rows Monday → Friday. Wednesday = ₹250, Friday = ₹150.",
+            "Pairs from the list that add to 320: only 120 + 200. So A and C have ₹120 and ₹200 — neither is on Wednesday or Friday.",
+            "E and D with one day between, D later: (Mon, Wed), (Tue, Thu) or (Wed, Fri).",
+            "(Mon, Wed): C and A need two days in a row from Tue, Thu, Fri → only Thu–Fri, but Friday is ₹150 ✗. (Tue, Thu): Mon, Wed, Fri are left — no two in a row ✗. So E = Wednesday (₹250), D = Friday (₹150).",
+            "Mon, Tue, Thu are left for A, B, C. C is right before A → C = Monday, A = Tuesday, B = Thursday. B gets the remaining ₹180.",
+            "A and C share ₹120 and ₹200. A costs less than B (₹180) → A = ₹120, so C = ₹200."
+          ],
+          "answer": "₹200",
+          "options": [
+            "₹120",
+            "₹180",
+            "₹200",
+            "₹250",
+            "₹150"
+          ],
+          "correct": "C",
+          "shortcut": "Write the sum pairs first (only 120 + 200 make 320) — it tells you A and C can never sit on the fixed-price days.",
+          "difficulty": "hard",
+          "diagram": {
+            "type": "grid",
+            "title": "Final table",
+            "headers": [
+              "Day",
+              "Person",
+              "Price"
+            ],
+            "rows": [
+              [
+                "Monday",
+                "C",
+                "₹200"
+              ],
+              [
+                "Tuesday",
+                "A",
+                "₹120"
+              ],
+              [
+                "Wednesday",
+                "E",
+                "₹250"
+              ],
+              [
+                "Thursday",
+                "B",
+                "₹180"
+              ],
+              [
+                "Friday",
+                "D",
+                "₹150"
               ]
             ]
           }
@@ -1236,24 +1424,46 @@
         ],
         "shortcuts": [
           {
-            "title": "Write an arrow for every person",
-            "trick": "Put ↓ (centre) or ↑ (outside) next to each name as soon as you know it. Never use 'left/right' of a person whose arrow is unknown — make two cases instead.",
-            "example": "H is immediately right of C: if C ↓, H is anticlockwise of C; if C ↑, H is clockwise. Test both."
+            "title": "Facing centre: left = clockwise. Facing outside: left = anticlockwise",
+            "trick": "Number the seats clockwise. For a person facing the centre, 'left' means the next seat clockwise and 'right' means anticlockwise. For a person facing outside, swap them.",
+            "why": "Picture yourself in the bottom seat looking up at the centre: your left hand points to 9 o'clock, which is where a clock hand goes next from 6. Turning round to face outside swaps your hands, so the directions swap too.",
+            "example": "A faces the centre at seat 0 → second to A's left is seat 2. If A faced outside, it would be seat 6 in a circle of 8."
           },
           {
-            "title": "'Same / opposite direction' clues halve the cases",
-            "trick": "Pair them up: 'E and H face the same direction', 'B and E face opposite directions'. Then a count clue ('exactly four face the centre') usually settles everything.",
-            "example": "A, G face centre; E = H; B ≠ E; four face centre → E, H face centre, B outside."
+            "title": "Arrow next to every name",
+            "trick": "Write ↓ (faces centre) or ↑ (faces outside) beside each person as soon as you know it. Never use 'left/right of X' while X's arrow is unknown — make two cases instead.",
+            "why": "Left and right depend on which way the person looks. If you guess the direction, every later placement built on it may be wrong.",
+            "example": "'H is immediately right of C' with C's direction unknown → C ↓: H anticlockwise of C; C ↑: H clockwise. Test both."
           },
           {
-            "title": "Opposite in a circle of 8",
-            "trick": "Opposite = 4 seats away = three persons between on both sides.",
-            "example": "A at seat 0 → opposite is seat 4."
+            "title": "Pair the 'same / opposite direction' clues, then use the count",
+            "trick": "Link clues like 'E and H face the same direction' and 'B and E face opposite directions' into groups. A count clue ('exactly four face the centre') then settles the groups.",
+            "why": "Each pair clue joins two unknowns into one. With fewer independent unknowns, a single count is enough to fix all of them.",
+            "example": "A, G face centre; E = H; B ≠ E; exactly four face centre → E and H face centre, B faces outside."
           },
           {
-            "title": "Rows: 'faces' clue first",
-            "trick": "In facing rows, a 'X faces Y' clue gives you a seat in the other row instantly. Use it right after the anchor.",
-            "example": "A at Row 1 seat 3 and E faces A → E is Row 2 seat 3."
+            "title": "Opposite = half the circle away",
+            "trick": "In a circle of n seats, opposite means n ÷ 2 seats away. In a circle of 8 there are three persons between them on both sides; in 6, two on both sides.",
+            "why": "Going half way round from either side lands on the same seat, so the gap is the same both ways.",
+            "example": "Circle of 8: A at seat 0 → opposite is seat 4."
+          },
+          {
+            "title": "Row with mixed facing: south-facing person's right is our left",
+            "trick": "Draw the row from left to right as you see it. A north-facing person's right is our right. A south-facing person's right is our left (and left is our right).",
+            "why": "A south-facing person is looking towards you, like a person in a mirror, so their hands are reversed compared with yours.",
+            "example": "C in seat 4 faces south → 'third to the right of C' is seat 4 − 3 = 1."
+          },
+          {
+            "title": "Parallel rows: 'faces' clue gives the same seat number",
+            "trick": "Number both rows 1 to n from the same side (your left). 'X faces Y' means same seat number in the other row. The row facing south has its left on our right.",
+            "why": "Facing rows sit straight across from each other, so a pair always shares a column. Only the south-facing row's hands are reversed.",
+            "example": "Q is at seat 4 of Row 1 (facing south) and faces X → X is seat 4 of Row 2. 'S immediately right of Q' → seat 3."
+          },
+          {
+            "title": "Square table = circle of 8 with alternate facing",
+            "trick": "Corners and middles of sides alternate around a square. Number all 8 seats clockwise; usually corners face the centre and the middles face outside (the question tells you).",
+            "why": "Walking round the square you pass corner, side, corner, side, so it behaves exactly like a circle where every second person faces the other way.",
+            "example": "Seat 0 corner (↓), seat 1 side (↑) … 'immediately left of P' (corner, ↓) = seat 1."
           }
         ],
         "question_patterns": [
@@ -1327,7 +1537,8 @@
             ],
             "facing": "outside",
             "note": "All face outside: right = clockwise."
-          }
+          },
+          "shortcut": "All facing outside → simply flip the circle rule: right = clockwise."
         },
         {
           "prompt": "Some persons sit in a row facing north. M sits 6th from the left end. N sits third to the right of M. Only four persons sit to the right of N. How many persons sit in the row?",
@@ -1345,7 +1556,8 @@
             "13"
           ],
           "correct": "E",
-          "difficulty": "medium"
+          "difficulty": "medium",
+          "shortcut": "Position from left + persons to the right = total."
         },
         {
           "prompt": "Two rows of five persons face each other; Row 1 faces south and Row 2 faces north. K sits in Row 1 at the extreme left end of his own row (his own left). L faces K. Which seat does L have — our left end or our right end, seen from above with Row 1 at the top?",
@@ -1390,6 +1602,136 @@
                 "·",
                 "·",
                 "L"
+              ]
+            ]
+          },
+          "shortcut": "A south-facing person's own left is our right."
+        },
+        {
+          "prompt": "Eight persons — P, Q, R, S, T, U, V and W — sit around a circular table, all facing the centre.\n• P sits opposite T.\n• R sits second to the left of P.\n• W is an immediate neighbour of both R and T.\n• Q sits third to the right of R.\n• S sits immediately to the right of V.\nWho sits second to the right of U?",
+          "steps": [
+            "All face the centre → left = clockwise, right = anticlockwise. Number seats 0–7 clockwise. Put P at 0 → T (opposite) at 4.",
+            "R is second to the left of P → 2 seats clockwise → seat 2.",
+            "W is next to both R (2) and T (4) → W = seat 3.",
+            "Q is third to the right of R → 3 seats anticlockwise from 2 → seat 7 (2 → 1 → 0 → 7).",
+            "Seats 1, 5, 6 are left for S, U, V. S is immediately right of V (one seat anticlockwise from V). V = 6 gives S = 5 ✓. V = 5 gives S = 4 (T) ✗; V = 1 gives S = 0 (P) ✗. So V = 6, S = 5, U = 1.",
+            "Clockwise from P: P, U, R, W, T, S, V, Q. U is at seat 1; second to the right = 2 seats anticlockwise → seat 0 (P), then seat 7 → Q."
+          ],
+          "answer": "Q",
+          "options": [
+            "P",
+            "V",
+            "R",
+            "Q",
+            "S"
+          ],
+          "correct": "D",
+          "shortcut": "Fix the opposite pair first; it locks two seats and turns every 'second to the left' into a simple count.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "circle",
+            "seats": [
+              "P",
+              "U",
+              "R",
+              "W",
+              "T",
+              "S",
+              "V",
+              "Q"
+            ],
+            "facing": "center",
+            "note": "Seats shown clockwise from the top; all face the centre."
+          }
+        },
+        {
+          "prompt": "Seven persons — A, B, C, D, E, F and G — sit in a straight row. Some face north and the others face south.\n• C sits exactly in the middle of the row and faces south.\n• B sits second to the left of C.\n• E sits at an extreme end and is an immediate neighbour of B.\n• B and D face the same direction, and E faces the direction opposite to B.\n• D sits third to the right of C.\n• A sits immediately to the right of D and faces the direction opposite to D.\n• F is not an immediate neighbour of A.\n• G faces the same direction as C, and F faces the same direction as B.\nWho sits immediately to the left of F?",
+          "steps": [
+            "Seats 1–7 from our left. C is in seat 4 and faces south, so C's left is our right and C's right is our left.",
+            "B is second to the left of C → seat 4 + 2 = 6. E is at an end next to B → seat 7.",
+            "D is third to the right of C → seat 4 − 3 = 1.",
+            "A is immediately right of D. If D faced south, D's right would be seat 0 — no seat. So D faces north and A is in seat 2. A faces opposite to D → A faces south.",
+            "B faces the same way as D → north. E faces opposite to B → south.",
+            "Seats 3 and 5 are left for F and G. F is not next to A (seat 2) → F = 5, G = 3. G faces like C → south. F faces like B → north.",
+            "Row: D↑ A↓ G↓ C↓ F↑ B↑ E↓ (↑ north, ↓ south). F faces north, so F's left is our left → seat 4 → C."
+          ],
+          "answer": "C",
+          "options": [
+            "C",
+            "B",
+            "G",
+            "A",
+            "D"
+          ],
+          "correct": "A",
+          "shortcut": "When one direction gives 'no seat' (seat 0 or seat 8), that direction is wrong — it decides the facing for you.",
+          "difficulty": "hard",
+          "diagram": {
+            "type": "row",
+            "seats": [
+              "D",
+              "A",
+              "G",
+              "C",
+              "F",
+              "B",
+              "E"
+            ],
+            "facing": [
+              "north",
+              "south",
+              "south",
+              "south",
+              "north",
+              "north",
+              "south"
+            ],
+            "note": "Seats 1–7 from our left."
+          }
+        },
+        {
+          "prompt": "Eight persons sit in two parallel rows of four. P, Q, R and S sit in Row 1 facing south. W, X, Y and Z sit in Row 2 facing north, so each person faces exactly one person in the other row.\n• Q sits at an extreme end of Row 1 and faces X.\n• S sits immediately to the right of Q.\n• Z faces S.\n• W sits immediately to the left of Z.\n• P does not face Y.\nWho faces the person who sits immediately to the left of P?",
+          "steps": [
+            "Number seats 1–4 from our left in both rows. Row 1 faces south, so its persons' right is our left. Row 2 faces north, so its left is our left.",
+            "Q is at an end and S is immediately to Q's right (our left). If Q were in seat 1, S would need seat 0 ✗. So Q = seat 4, S = seat 3, and X (faces Q) = Row 2 seat 4.",
+            "Z faces S → Row 2 seat 3. W is immediately left of Z (our left, since Row 2 faces north) → Row 2 seat 2. Y gets Row 2 seat 1.",
+            "P and R share Row 1 seats 1 and 2. P does not face Y (seat 1) → P = seat 2, R = seat 1.",
+            "P faces south, so P's left is our right → seat 3 → S. S faces Z."
+          ],
+          "answer": "Z",
+          "options": [
+            "W",
+            "X",
+            "Y",
+            "Z",
+            "Q"
+          ],
+          "correct": "D",
+          "shortcut": "A 'faces' clue copies the seat number into the other row — place it the moment you fix the first person.",
+          "difficulty": "medium",
+          "diagram": {
+            "type": "grid",
+            "headers": [
+              "Row",
+              "Seat 1",
+              "Seat 2",
+              "Seat 3",
+              "Seat 4"
+            ],
+            "rows": [
+              [
+                "Row 1 (face south)",
+                "R",
+                "P",
+                "S",
+                "Q"
+              ],
+              [
+                "Row 2 (face north)",
+                "Y",
+                "W",
+                "Z",
+                "X"
               ]
             ]
           }
@@ -2155,19 +2497,40 @@
         ],
         "shortcuts": [
           {
+            "title": "Track one element per step",
+            "trick": "In the illustration, look at Input → Step I and ask: which element left its place, and where did it go? Do the same for Step I → Step II. One or two movers per step tell you the whole rule.",
+            "why": "In almost every machine, only one or two elements move in a step and the rest just slide along. Watching the mover is faster than comparing whole lines.",
+            "example": "Input: castle bridge market yield … Step I: yield castle bridge … → 'yield' (last in the dictionary) jumped to the left. Step II: 'ocean' (next last) → rule found."
+          },
+          {
+            "title": "The others keep their order",
+            "trick": "After you move the element(s) for a step, copy every other element in the same order as the line before. Do not re-sort them.",
+            "why": "The machine only picks up the chosen element and puts it in its new place; nothing else is touched. Most wrong options re-arrange the leftover part.",
+            "example": "Step I: 14 37 82 65 23 56 40 91 → Step II moves only 23 and 82: 14 23 37 65 56 40 82 91 (37 65 56 40 stay in order)."
+          },
+          {
             "title": "Write the final step first",
-            "trick": "If you know the rule, you can write the last step directly (it is just the sorted order). Questions about the last step become instant.",
-            "example": "Numbers largest-first on the left, words with 'apex' at the right end → 74 61 52 36 19 tone rain mild desk apex."
+            "trick": "Once you know the rule, write the finished line straight away — it is just the sorted order (numbers high → low, words A → Z, and so on). Last-step questions become instant.",
+            "why": "Whatever path the machine takes, it always ends at the fully sorted line, so you can skip the middle steps for these questions.",
+            "example": "Numbers largest first on the left, words with the dictionary-first word at the right end → 74 61 52 36 19 tone rain mild desk apex."
           },
           {
-            "title": "Count the 'fixed block'",
-            "trick": "In Step N, the first N (or N at each end) elements are already arranged. To identify which step a line is, count how many elements are in their final place.",
-            "example": "14 23 37 _ _ 65 82 91 → three at each end → Step III."
+            "title": "Count the fixed block to name a step",
+            "trick": "In Step N, N elements (or N at each end for two-sided rules) are already in final place and the rest are in input order. Count the arranged elements to find N.",
+            "why": "Each step fixes exactly one more element (or one more at each end), so the size of the arranged part is the step number.",
+            "example": "14 23 37 56 40 65 82 91 → three in place at each end → Step III."
           },
           {
-            "title": "Number the positions",
-            "trick": "For 'fifth from the left' or 'third to the right of X', write small numbers under the step line on rough paper.",
-            "example": "74 61 rain 52 19 … → 5th from left = 19."
+            "title": "Stop when the rest is already in order",
+            "trick": "The last step is reached as soon as the line is fully arranged, even if some elements never moved. Count steps only where something actually moves.",
+            "why": "The machine does not 'waste' a step on an element that is already in its place, so the step count can be less than the number of elements.",
+            "example": "pen kite apple nest drum → after Step IV 'apple drum kite nest pen', 'pen' is already last → 4 steps, not 5."
+          },
+          {
+            "title": "A later step does not tell you the input",
+            "trick": "If a question gives Step III and asks for the input, the answer is usually 'cannot be determined'. Going forward from a step is fine; going backward is not.",
+            "why": "Many different inputs reach the same Step III, because the elements not yet arranged could have come from many earlier orders.",
+            "example": "Step III: axe bulb cork tank mint pond → Step IV and V are fixed, but the input could be any order that puts axe, bulb, cork first."
           }
         ],
         "question_patterns": [
@@ -2225,7 +2588,8 @@
             "33 12 45 78 60"
           ],
           "correct": "B",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "shortcut": "Only one number moves per step; the rest slide right, keeping their order."
         },
         {
           "prompt": "Machine rule: in each step the word that comes first in dictionary order moves to the left (after words already arranged). Input: pen kite apple nest drum. How many steps are needed?",
@@ -2243,7 +2607,8 @@
             "2 steps"
           ],
           "correct": "C",
-          "difficulty": "medium"
+          "difficulty": "medium",
+          "shortcut": "Stop counting when the leftover words are already in order."
         },
         {
           "prompt": "Machine rule: in each step the largest remaining number goes to the left and the smallest remaining number goes to the right end (before numbers already placed there). Input: 25 81 46 13 67 39. What is Step I, and which step is the last?",
@@ -2261,6 +2626,70 @@
             "Step I: 81 67 46 39 25 13; last step = Step I"
           ],
           "correct": "D",
+          "difficulty": "medium",
+          "shortcut": "Two-sided rule: one element fixed at each end per step, so n elements need about n ÷ 2 steps."
+        },
+        {
+          "prompt": "Machine rule: in each step, the word with the fewest letters (among words not yet arranged) moves to the left side, just after the words already arranged. If two words have the same number of letters, the one that comes first in dictionary order moves first. Other words keep their order.\nInput: market sun planet ice river cloud\nWhich word is fourth from the left in Step III?",
+          "steps": [
+            "Letter counts: market 6, sun 3, planet 6, ice 3, river 5, cloud 5. Final order: ice, sun (3 letters, a-to-z), cloud, river (5), market, planet (6).",
+            "Step I: 'ice' moves to the left end → ice market sun planet river cloud.",
+            "Step II: 'sun' moves after ice → ice sun market planet river cloud.",
+            "Step III: 'cloud' moves after sun → ice sun cloud market planet river.",
+            "Fourth from the left in Step III = market."
+          ],
+          "answer": "market",
+          "options": [
+            "planet",
+            "river",
+            "cloud",
+            "market",
+            "sun"
+          ],
+          "correct": "D",
+          "shortcut": "Write the final order first (ice sun cloud river market planet); Step III has the first three in place and the rest in input order.",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "Machine rule: Step I places the largest number at the left end. Step II places the word that comes first in dictionary order just after it. Step III places the next largest number, Step IV the next word, and so on — numbers and words alternate. Each placed element goes just after the elements already arranged; others keep their order.\nInput: fox 38 bat 71 cow 15 ant 52\nHow many steps are needed to complete the arrangement?",
+          "steps": [
+            "Final line (write it first): 71 ant 52 bat 38 cow 15 fox.",
+            "Step I: only 71 moves → 71 fox 38 bat cow 15 ant 52.",
+            "Step II: ant → 71 ant fox 38 bat cow 15 52. Step III: 52 → 71 ant 52 fox 38 bat cow 15.",
+            "Step IV: bat → 71 ant 52 bat fox 38 cow 15. Step V: 38 → 71 ant 52 bat 38 fox cow 15.",
+            "Step VI: cow → 71 ant 52 bat 38 cow fox 15. Step VII: 15 → 71 ant 52 bat 38 cow 15 fox — now it matches the final line.",
+            "Track 'fox': it is pushed one place right in every step and is only in place after Step VII. So 7 steps are needed."
+          ],
+          "answer": "Seven",
+          "options": [
+            "Six",
+            "Eight",
+            "Seven",
+            "Five",
+            "Four"
+          ],
+          "correct": "C",
+          "shortcut": "Track the element that is placed last ('fox' here): the arrangement ends only when it reaches its final place.",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Machine rule: in each step, the word that comes first in dictionary order (among words not yet arranged) moves to the left side, just after the words already arranged. Other words keep their order.\nStep III of an input is: axe bulb cork tank mint pond\nHow many more steps are needed after Step III to complete the arrangement?",
+          "steps": [
+            "In Step III the first three words (axe, bulb, cork) are already arranged. Left over: tank mint pond.",
+            "Step IV: 'mint' moves after cork → axe bulb cork mint tank pond.",
+            "Step V: 'pond' moves after mint → axe bulb cork mint pond tank. Now 'tank' is in place.",
+            "So Step V is the last step → 2 more steps after Step III. (Note: the original input cannot be found from Step III — only the later steps can.)"
+          ],
+          "answer": "Two",
+          "options": [
+            "One",
+            "Three",
+            "Cannot be determined",
+            "Four",
+            "Two"
+          ],
+          "correct": "E",
+          "shortcut": "Going forward from a given step is always possible; only the leftover part needs sorting.",
           "difficulty": "medium"
         }
       ],

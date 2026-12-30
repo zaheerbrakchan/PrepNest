@@ -8,7 +8,7 @@ export type Lesson = {
   what_is_it?: string[];
   real_life?: string;
   key_concepts?: { title: string; body: string; example?: string; diagram?: unknown }[];
-  shortcuts?: { title: string; trick: string; example: string; diagram?: unknown }[];
+  shortcuts?: { title: string; trick: string; why?: string; example: string; diagram?: unknown }[];
   question_patterns?: { name: string; how_to_spot: string; approach: string }[];
   common_mistakes?: string[];
   speed_tips?: string[];

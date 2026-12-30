@@ -59,33 +59,45 @@
         "shortcuts": [
           {
             "title": "Fraction–percentage table",
-            "trick": "Memorise: 50% = 1/2, 25% = 1/4, 20% = 1/5, 12.5% = 1/8, 10% = 1/10, 33.33% = 1/3, 16.67% = 1/6, 37.5% = 3/8, 62.5% = 5/8, 75% = 3/4, 87.5% = 7/8. Then a percentage becomes a simple division.",
+            "trick": "Learn these pairs: 50% = 1/2, 25% = 1/4, 20% = 1/5, 12.5% = 1/8, 10% = 1/10, 33.33% = 1/3, 16.67% = 1/6, 37.5% = 3/8, 62.5% = 5/8, 75% = 3/4, 87.5% = 7/8, 11.11% = 1/9, 9.09% = 1/11. Turn the percentage into the fraction, then divide.",
+            "why": "A percentage is only a fraction out of 100 (12.5% = 12.5/100 = 1/8). Dividing by 8 and multiplying by 3 is much faster than multiplying by 0.375.",
             "example": "37.5% of 256 = 3/8 × 256 = 32 × 3 = 96"
           },
           {
-            "title": "Square of numbers ending in 5",
-            "trick": "For a number ending in 5, multiply the first part by (itself + 1) and write 25 at the end.",
-            "example": "35² → 3 × 4 = 12, write 25 → 1225"
+            "title": "Square of a number ending in 5",
+            "trick": "Take the part before the 5, multiply it by the next number, and write 25 after it.",
+            "why": "(10a + 5)² = 100a² + 100a + 25 = 100 × a(a + 1) + 25. So the front is always a × (a + 1) and the end is always 25.",
+            "example": "65² → 6 × 7 = 42, write 25 → 4225"
+          },
+          {
+            "title": "Squares near 100 (base method)",
+            "trick": "For a number near 100, find how far it is from 100 (d). Answer = (number + d) as the first part and d² as the last two digits. Use − for numbers below 100.",
+            "why": "(100 + d)² = 100(100 + 2d) + d², and 100 + 2d = number + d. So the first part is number + d and d² fills the last two places.",
+            "example": "97² → d = −3 → 97 − 3 = 94, then 3² = 09 → 9409. 104² → 108, 16 → 10816"
           },
           {
             "title": "Difference of squares",
-            "trick": "a² − b² = (a + b)(a − b). Much faster than squaring both.",
-            "example": "18² − 12² = (18 + 12)(18 − 12) = 30 × 6 = 180"
+            "trick": "a² − b² = (a + b)(a − b). Add and subtract instead of squaring both numbers.",
+            "why": "(a + b)(a − b) = a² − ab + ab − b². The middle terms cancel, leaving a² − b².",
+            "example": "72² − 28² = 100 × 44 = 4400"
           },
           {
             "title": "Swap the percentage",
-            "trick": "x% of y = y% of x. Pick the easier one.",
-            "example": "16% of 25 = 25% of 16 = 4"
+            "trick": "x% of y = y% of x. Pick whichever is easier.",
+            "why": "x% of y = x × y ÷ 100 and y% of x = y × x ÷ 100. It is the same multiplication, only the order is different.",
+            "example": "16% of 75 = 75% of 16 = 3/4 × 16 = 12"
           },
           {
-            "title": "Unit digit check",
-            "trick": "When options are close, look only at the last digit of your calculation to pick the right option without full working.",
-            "example": "13² + 27 → last digits 9 + 7 = 16 → answer ends in 6 → 196"
+            "title": "Take the common factor",
+            "trick": "If the same number multiplies several terms, add/subtract the other numbers first, then multiply once.",
+            "why": "a × k + b × k − c × k = (a + b − c) × k (distributive rule), so one multiplication replaces three.",
+            "example": "3.5 × 4.8 + 2.2 × 4.8 − 1.7 × 4.8 = 4 × 4.8 = 19.2"
           },
           {
-            "title": "Round in opposite directions",
-            "trick": "In approximation, if you round one number up and another down in a multiplication, the errors partly cancel and your answer stays closer.",
-            "example": "24.9 × 16.1 ≈ 25 × 16 = 400 (exact ≈ 400.9)"
+            "title": "Round smartly in approximation",
+            "trick": "Round each number to the nearest easy value (24.98% → 25%, 799.7 → 800, √1520 → 39). If options are close, round one number up and the other down in a product, and use the unit digit to choose.",
+            "why": "Each rounding changes a number by less than 1%, so the answer moves by only a little — less than the gap between options. Rounding up and down in a product makes the two errors cancel.",
+            "example": "24.9 × 16.1 ≈ 25 × 16 = 400 (exact 400.89)"
           }
         ],
         "question_patterns": [
@@ -211,6 +223,45 @@
           ],
           "correct": "D",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "√1520 × 7.98 + 34.98% of 1399.9 ≈ ?",
+          "options": [
+            "≈ 760",
+            "≈ 780",
+            "≈ 820",
+            "≈ 840",
+            "≈ 800"
+          ],
+          "correct": "E",
+          "answer": "≈ 800",
+          "steps": [
+            "39² = 1521, so √1520 ≈ 39; 7.98 ≈ 8; 34.98% ≈ 35%; 1399.9 ≈ 1400",
+            "39 × 8 = 312",
+            "35% of 1400 = 10% (140) × 3.5 = 490",
+            "312 + 490 = 802 → nearest option ≈ 800"
+          ],
+          "shortcut": "Round to 39 × 8 + 35% of 1400 = 312 + 490 ≈ 800",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "?% of 800 + 75² = 6025. Find ?",
+          "options": [
+            "50",
+            "40",
+            "45",
+            "55",
+            "60"
+          ],
+          "correct": "A",
+          "answer": "50",
+          "steps": [
+            "75² by the 'ends in 5' rule: 7 × 8 = 56, then 25 → 5625",
+            "?% of 800 = 6025 − 5625 = 400",
+            "400 is half of 800, so ? = 50"
+          ],
+          "shortcut": "75² = 5625 instantly; 400 out of 800 = 50%",
+          "difficulty": "easy"
         }
       ],
       "questions": [
@@ -560,29 +611,46 @@
         ],
         "shortcuts": [
           {
-            "title": "Look at how fast it grows",
-            "trick": "Slow growth (small jumps) → addition/difference pattern. Fast growth (roughly doubling or more) → multiplication pattern.",
-            "example": "4, 6, 12, 30, 90 grows fast → check ratios: ×1.5, ×2, ×2.5, ×3"
+            "title": "Speed of growth tells the operation",
+            "trick": "Small, steady jumps → look at differences (+ or −). Fast growth (terms double or more) → look at ratios (×, or × then + something).",
+            "why": "Adding a fixed amount grows a series in a straight line, but multiplying makes each jump bigger than the last. So how fast the series grows shows which operation built it.",
+            "example": "4, 6, 12, 30, 90 grows fast → ratios ×1.5, ×2, ×2.5, ×3 → next ×3.5 = 315"
           },
           {
             "title": "Two-level differences",
-            "trick": "If the first differences are not constant, take differences of the differences.",
-            "example": "3, 5, 10, 20, 37, 63 → diffs 2, 5, 10, 17, 26 → diffs again 3, 5, 7, 9 (odd numbers)"
+            "trick": "If the first differences are not constant, take differences of the differences. Stop when you see a clean pattern.",
+            "why": "If the gaps themselves follow a rule (like +2 each time), the series was built by adding that rule. Each level of difference peels off one layer.",
+            "example": "7, 10, 16, 25, 37 → gaps 3, 6, 9, 12 (table of 3) → next gap 15 → 52"
           },
           {
-            "title": "Know your squares, cubes and primes",
-            "trick": "Differences like 1, 4, 9, 16 (squares), 1, 8, 27 (cubes), or 2, 3, 5, 7, 11 (primes) are very common.",
-            "example": "Differences 2, 5, 10, 17, 26 are 1²+1, 2²+1, 3²+1, 4²+1, 5²+1"
+            "title": "Know the standard number families",
+            "trick": "Keep ready: squares up to 30², cubes up to 15³, primes up to 100. Check if the terms or the gaps are n², n³, n² ± 1, n³ ± n or primes.",
+            "why": "Exam series are built from these families. Once you know them by heart, spotting 1, 8, 27, 64 in the gaps becomes recognition, not calculation.",
+            "example": "6, 7, 15, 42, 106 → gaps 1, 8, 27, 64 (cubes) → next gap 125 → 231"
           },
           {
-            "title": "Check near-doubles",
-            "trick": "If each term is about twice the previous, check ×2 + 1, ×2 − 1, ×2 + 2 etc.",
-            "example": "4, 9, 19, 39, 79 → ×2 + 1 → next 159"
+            "title": "×2 ± k test for near-doubles",
+            "trick": "If each term is about twice the previous one, find next − 2 × previous. If this leftover is the same every time (+1, −1, +3), that is the rule.",
+            "why": "If term = 2 × previous + k, then term − 2 × previous = k for every step. A constant leftover proves the rule in seconds.",
+            "example": "11, 23, 47, 95 → 23 − 22 = 1, 47 − 46 = 1 → rule ×2 + 1 → 191"
           },
           {
-            "title": "Wrong number: test from the start and from the end",
-            "trick": "Find the rule using the first 3 terms, then check the rest. If the start looks broken, test the rule from the last terms instead.",
-            "example": "In 2, 3, 8, 27, 114, 565, the rule ×1+1, ×2+2, ×3+3 works till 27 but 27 × 4 + 4 = 112, not 114."
+            "title": "Split alternate terms",
+            "trick": "If the series goes up and down, or the gaps jump around, read the odd places and even places as two separate series.",
+            "why": "Two different rules are woven together. Each one looks smooth only when you read every second term.",
+            "example": "5, 12, 10, 24, 20, 48, ? → odd places 5, 10, 20 → next 40"
+          },
+          {
+            "title": "×n + n family",
+            "trick": "When ratios rise like ×1, ×2, ×3 … but are not exact, test ×n + n, ×n − n, ×n + n², ×0.5 + 0.5 steps.",
+            "why": "These rules make a series grow faster and faster with a small extra each time. Dividing the next term by the previous one shows the growing multiplier; the small remainder is the add-on.",
+            "example": "2, 3, 8, 27, 112 → ×1+1, ×2+2, ×3+3, ×4+4 → next ×5+5 = 565"
+          },
+          {
+            "title": "Wrong number: trust the majority",
+            "trick": "Find the rule from the terms that agree (usually the first three and the last two). The single term that breaks it is the wrong one; check by fixing it.",
+            "why": "Only one term is changed, so most gaps still obey the rule. A wrong term spoils exactly the two gaps on its sides — that pair points to it.",
+            "example": "4, 7, 12, 19, 28, 40, 52 → gaps 3, 5, 7, 9, 12, 12 should be 11, 13 → 40 should be 39"
           }
         ],
         "question_patterns": [
@@ -697,6 +765,46 @@
           ],
           "correct": "C",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "8, 9, 13, 22, 38, ?",
+          "options": [
+            "54",
+            "59",
+            "61",
+            "63",
+            "64"
+          ],
+          "correct": "D",
+          "answer": "63",
+          "steps": [
+            "Slow growth → check differences: 1, 4, 9, 16",
+            "These are squares 1², 2², 3², 4²",
+            "Next difference = 5² = 25",
+            "38 + 25 = 63"
+          ],
+          "shortcut": "Gaps are squares → +25 → 63",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "5, 12, 10, 24, 20, 48, ?",
+          "options": [
+            "40",
+            "36",
+            "44",
+            "50",
+            "96"
+          ],
+          "correct": "A",
+          "answer": "40",
+          "steps": [
+            "The series goes up and down → split it",
+            "Odd places: 5, 10, 20 (×2 each time)",
+            "Even places: 12, 24, 48 (×2 each time)",
+            "The missing term is the 7th, an odd place: 20 × 2 = 40"
+          ],
+          "shortcut": "Read every second term: 5, 10, 20 → 40",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -1036,24 +1144,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Sign trick for the roots",
-            "trick": "Look at the signs of b and c. (+, +) → both roots negative. (−, +) → both roots positive. (+, −) or (−, −) → one positive, one negative (the root that is bigger in size has the opposite sign to b).",
-            "example": "x² + 5x + 6 = 0 → signs (+, +) → roots −2, −3. y² − 5y + 6 = 0 → (−, +) → roots 2, 3 → x < y instantly."
+            "title": "Sign rule for roots",
+            "trick": "Write the equation as ax² + bx + c = 0 with a positive. Signs of (b, c): (+, +) → both roots negative. (−, +) → both positive. (+, −) or (−, −) → one positive, one negative.",
+            "why": "Product of roots = c/a and sum = −b/a. A positive product means both roots have the same sign; then a positive b gives a negative sum, so both are negative. A negative product means opposite signs.",
+            "example": "x² + 9x + 20 = 0 → (+, +) → roots −4, −5; y² − 9y + 20 = 0 → (−, +) → roots 4, 5 → x < y at once"
           },
           {
-            "title": "Quick factor finding",
-            "trick": "Multiply a × c. List factor pairs of that product and pick the pair that adds to b.",
-            "example": "2x² − 7x + 3: a × c = 6 → pairs (1, 6), (2, 3) → 1 + 6 = 7 → roots: 6/2 = 3 and 1/2 = 0.5"
+            "title": "Split a × c to factorise",
+            "trick": "Multiply a × c. Find two numbers whose product is a × c and whose sum is b. Roots = those two numbers divided by a, with signs changed.",
+            "why": "If p + q = b and p × q = ac, then ax² + bx + c = (ax + p)(ax + q) ÷ a. Each bracket is zero at x = −p/a or x = −q/a.",
+            "example": "2x² − 7x + 3: a × c = 6 → −1 and −6 (sum −7) → roots 1/2 and 6/2 = 3"
           },
           {
-            "title": "Roots = (pair ÷ a) with signs flipped",
-            "trick": "After finding the pair (p, q) with p + q = b and p × q = a × c, the roots are −p/a and −q/a.",
-            "example": "6x² − 13x + 6: a × c = 36 → pair −4, −9 (sum −13) → roots 4/6 = 2/3 and 9/6 = 3/2"
+            "title": "a + b + c = 0 → roots 1 and c/a",
+            "trick": "If the coefficients add to zero, one root is 1 and the other is c/a. If a − b + c = 0, the roots are −1 and −c/a.",
+            "why": "Putting x = 1 gives a + b + c, which is zero, so 1 is a root. The product of the roots is c/a, so the other root must be c/a.",
+            "example": "3x² − 7x + 4 = 0 → 3 − 7 + 4 = 0 → roots 1 and 4/3"
           },
           {
-            "title": "Perfect square check",
-            "trick": "If b² = 4ac, both roots are equal: x = −b/(2a).",
-            "example": "4y² − 4y + 1 = 0 → 16 = 16 → y = 4/8 = 1/2 (only one value)"
+            "title": "Compare only the extreme roots",
+            "trick": "Place the roots on a number line. If every x is right of every y → x > y; if they touch at one value → x ≥ y (or x ≤ y); if they overlap → relationship cannot be established.",
+            "why": "The answer must be true for every pair of x and y values. So only the smallest and largest roots decide it; the middle values cannot change the result.",
+            "example": "x = 4, 5 and y = 3, 4 → smallest x = largest y = 4 → x ≥ y"
+          },
+          {
+            "title": "Perfect square: b² = 4ac",
+            "trick": "If b² = 4ac, there is only one root: x = −b/(2a).",
+            "why": "Roots are (−b ± √(b² − 4ac)) ÷ 2a. When b² = 4ac the ± part is zero, so both roots are the same number.",
+            "example": "4y² − 4y + 1 = 0 → 16 = 16 → y = 4/8 = 1/2"
+          },
+          {
+            "title": "x² = k gives two signs",
+            "trick": "x² = 16 gives x = +4 and −4. Compare both values; the negative root often makes the relation weak (≤ or 'cannot be established').",
+            "why": "Both 4 × 4 and (−4) × (−4) equal 16, so a square has two roots of opposite sign. Forgetting the negative root is the most common trap.",
+            "example": "x² = 81 → x = ±9; y² − 18y + 81 = 0 → y = 9 → x ≤ y"
           }
         ],
         "question_patterns": [
@@ -1152,6 +1276,66 @@
           "correct": "A",
           "shortcut": "Roots = pair ÷ a with sign flipped.",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "I. x² − 10x + 24 = 0   II. y² − 14y + 48 = 0. Compare x and y.",
+          "options": [
+            "x > y",
+            "x < y",
+            "x ≥ y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "correct": "D",
+          "answer": "x ≤ y",
+          "steps": [
+            "Signs (−, +) in both → all roots positive",
+            "x: product 24, sum 10 → 4 and 6",
+            "y: product 48, sum 14 → 6 and 8",
+            "Largest x (6) = smallest y (6), every other x is smaller → x ≤ y"
+          ],
+          "shortcut": "Number line: 4, 6 | 6, 8 → they touch at 6 → x ≤ y",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "I. 3x² − 7x + 4 = 0   II. 2y² − 5y + 3 = 0. Compare x and y.",
+          "options": [
+            "x > y",
+            "x < y",
+            "x ≥ y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "correct": "E",
+          "answer": "x = y or relationship cannot be established",
+          "steps": [
+            "I: 3 − 7 + 4 = 0 → roots 1 and 4/3 ≈ 1.33",
+            "II: 2 − 5 + 3 = 0 → roots 1 and 3/2 = 1.5",
+            "x = 1.33 is bigger than y = 1 but smaller than y = 1.5",
+            "Mixed result → relationship cannot be established"
+          ],
+          "shortcut": "a + b + c = 0 in both → roots 1, c/a → overlap",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "I. x² + 9x + 20 = 0   II. y² + 3y − 4 = 0. Compare x and y.",
+          "options": [
+            "x > y",
+            "x < y",
+            "x ≥ y",
+            "x ≤ y",
+            "x = y or relationship cannot be established"
+          ],
+          "correct": "D",
+          "answer": "x ≤ y",
+          "steps": [
+            "I: signs (+, +) → both negative; product 20, sum 9 → x = −4, −5",
+            "II: 1 + 3 − 4 = 0 → roots 1 and −4",
+            "Largest x (−4) = smallest y (−4)",
+            "So x ≤ y"
+          ],
+          "shortcut": "Sign rule + a + b + c = 0 → x = −4, −5; y = 1, −4 → x ≤ y",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -1492,28 +1676,39 @@
         "shortcuts": [
           {
             "title": "Fraction table",
-            "trick": "10% = 1/10, 20% = 1/5, 25% = 1/4, 12.5% = 1/8, 33.33% = 1/3, 16.67% = 1/6, 11.11% = 1/9, 9.09% = 1/11, 14.28% = 1/7.",
+            "trick": "10% = 1/10, 20% = 1/5, 25% = 1/4, 12.5% = 1/8, 33.33% = 1/3, 16.67% = 1/6, 11.11% = 1/9, 9.09% = 1/11, 14.28% = 1/7, 6.25% = 1/16.",
+            "why": "Percent means 'out of 100', so 16.67% = 16.67/100 = 1/6. Dividing by 6 is faster and exact, while 0.1667 × number is slow and rounded.",
             "example": "16.67% of 360 = 360 ÷ 6 = 60"
           },
           {
-            "title": "Successive percentage change",
-            "trick": "Two changes a% and b% together = a + b + (a × b)/100. Use minus sign for decreases.",
+            "title": "Successive change: a + b + ab/100",
+            "trick": "Two changes of a% and b% one after the other = a + b + (a × b)/100. Use a minus sign for a decrease.",
+            "why": "The second change also acts on the first change. b% of the extra a% is ab/100, so we add this small 'change on the change'.",
             "example": "+20% then −10%: 20 − 10 + (20 × −10)/100 = 10 − 2 = +8%"
           },
           {
-            "title": "'A is r% more than B' → B is less by",
-            "trick": "B is less than A by r/(100 + r) × 100 %.",
-            "example": "A is 25% more than B → B is 25/125 × 100 = 20% less than A"
+            "title": "'r% more' ↔ 'less by r/(100 + r)'",
+            "trick": "If A is r% more than B, then B is less than A by r/(100 + r) × 100 %. If A is r% less than B, B is more than A by r/(100 − r) × 100 %.",
+            "why": "The base changes. 'More than B' uses B as 100, but 'less than A' uses A (100 + r) as the base, so the same gap r is divided by a bigger number.",
+            "example": "A is 25% more than B → B is 25/125 = 1/5 = 20% less than A"
           },
           {
-            "title": "Price up, consumption down (same spending)",
-            "trick": "If price rises by r%, consumption must fall by r/(100 + r) × 100 % to keep spending the same.",
-            "example": "Price up 25% → cut consumption by 25/125 × 100 = 20%"
+            "title": "Price up, use down (same spending)",
+            "trick": "If price rises by r%, consumption must fall by r/(100 + r) × 100 % to keep spending the same. If price falls by r%, consumption can rise by r/(100 − r) × 100 %.",
+            "why": "Spending = price × quantity. To keep the product fixed, quantity must shrink by the same fraction that the new price is above the old price.",
+            "example": "Price up 25% → cut use by 25/125 = 20%"
           },
           {
-            "title": "Use 10% and 1% blocks",
-            "trick": "10% = move decimal one place left; 1% = two places. Build any percentage from these.",
-            "example": "35% of 640 = 3 × 64 + 0.5 × 64 = 192 + 32 = 224"
+            "title": "Build any % from 10% and 1%",
+            "trick": "10% = move the decimal one place left; 1% = two places. Make 35% = 3 × 10% + half of 10%; 18% = 20% − 2%.",
+            "why": "Moving the decimal point divides by 10 or 100 for free. Any percentage is a sum or difference of these easy blocks.",
+            "example": "35% of 640 = 192 + 32 = 224"
+          },
+          {
+            "title": "Reverse percentage: divide by the multiplier",
+            "trick": "A % change is a multiplication (+25% = × 5/4, −20% = × 4/5). To find the original, multiply by the upside-down fraction.",
+            "why": "Undoing a multiplication means dividing by the same factor. Subtracting the same % from the new value is wrong because the base has changed.",
+            "example": "After a 12.5% discount the price is ₹1,400 → original = 1,400 × 8/7 = ₹1,600"
           }
         ],
         "question_patterns": [
@@ -1635,6 +1830,44 @@
           ],
           "correct": "B",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "After a discount of 12.5%, a watch costs ₹1,400. What was its original price?",
+          "options": [
+            "₹1,575",
+            "₹1,525",
+            "₹1,600",
+            "₹1,650",
+            "₹1,750"
+          ],
+          "correct": "C",
+          "answer": "₹1,600",
+          "steps": [
+            "12.5% = 1/8, so the new price is 7/8 of the original",
+            "Original = 1,400 × 8/7",
+            "1,400 ÷ 7 = 200, and 200 × 8 = ₹1,600"
+          ],
+          "shortcut": "−1/8 → × 7/8; undo with × 8/7 → ₹1,600",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "The population of a town increased by 20% in the first year and decreased by 25% in the second year. The population is now 36,000. What was it two years ago?",
+          "options": [
+            "40,000",
+            "36,000",
+            "38,000",
+            "42,000",
+            "45,000"
+          ],
+          "correct": "A",
+          "answer": "40,000",
+          "steps": [
+            "Net change = 20 − 25 + (20 × −25)/100 = −5 − 5 = −10%",
+            "So today's population is 90% of the original",
+            "Original = 36,000 ÷ 0.9 = 40,000"
+          ],
+          "shortcut": "a + b + ab/100 = −10% → 36,000 ÷ 0.9 = 40,000",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -1979,22 +2212,38 @@
           {
             "title": "One part value",
             "trick": "Total ÷ total parts = value of one part. Multiply by each person's parts.",
+            "why": "A ratio 4 : 5 cuts the total into 9 equal pieces. Once you know one piece, every share is just a count of pieces.",
             "example": "₹900 in 4 : 5 → 900 ÷ 9 = 100 → ₹400 and ₹500"
           },
           {
-            "title": "Adding the same number to both terms",
-            "trick": "For (ak + x)/(bk + x) = c/d, cross-multiply and solve for k — or test options quickly.",
-            "example": "3 : 4, add 6 → 4 : 5: test 18 and 24 → 24/30 = 4/5 ✓"
-          },
-          {
-            "title": "Cancel common zeros",
-            "trick": "In partnership, cancel thousands and common factors before multiplying.",
-            "example": "40,000 : 60,000 → 4 : 6 → 2 : 3"
-          },
-          {
             "title": "Use the difference in parts",
-            "trick": "If the difference between two shares is given, divide it by the difference in parts.",
-            "example": "Ratio 5 : 3, difference ₹400 → 2 parts = 400 → 1 part = 200"
+            "trick": "If only the difference between two shares is given, divide it by the difference in their parts.",
+            "why": "The gap between two shares is also a whole number of parts, so it tells you one part directly without needing the total.",
+            "example": "Ratio 7 : 11, difference 48 → 4 parts = 48 → 1 part = 12 → larger = 132"
+          },
+          {
+            "title": "Join ratios through the common term",
+            "trick": "For A : B and B : C, make B the same in both (use the LCM of the two B values), then write A : B : C.",
+            "why": "A ratio does not change when both terms are multiplied by the same number. So you can scale each pair until the shared person has the same value.",
+            "example": "A : B = 3 : 4, B : C = 6 : 7 → 9 : 12 and 12 : 14 → 9 : 12 : 14"
+          },
+          {
+            "title": "Partnership = money × months",
+            "trick": "Profit share ∝ capital × time. Cancel zeros and common factors first.",
+            "why": "Profit is earned by money working over time, so ₹2,000 for 1 month does the same 'work' as ₹1,000 for 2 months.",
+            "example": "₹30,000 × 12 : ₹40,000 × 8 = 360 : 320 = 9 : 8"
+          },
+          {
+            "title": "Test options for 'add/subtract the same number'",
+            "trick": "The original numbers must be multiples of the ratio terms (3k, 4k). Strike out options that are not, then test the rest in the new ratio.",
+            "why": "Every number in a ratio a : b is a × k and b × k for some k, so options that are not multiples of a and b cannot be the answer.",
+            "example": "3 : 4, add 6 → 4 : 5. Try 18, 24: 24/30 = 4/5 ✓"
+          },
+          {
+            "title": "Mean and third proportional",
+            "trick": "Mean proportional of a and b = √(ab). Third proportional to a and b = b²/a. Fourth proportional to a, b, c = bc/a.",
+            "why": "a : b = b : c means b sits in the middle of a multiplication chain (each term × the same factor), so b × b = a × c.",
+            "example": "Third proportional to 16 and 36 = 36²/16 = 1296/16 = 81"
           }
         ],
         "question_patterns": [
@@ -2116,6 +2365,45 @@
           ],
           "correct": "A",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "The incomes of A and B are in the ratio 5 : 4 and their expenses are in the ratio 3 : 2. If each saves ₹8,000, what is A's income?",
+          "options": [
+            "₹16,000",
+            "₹20,000",
+            "₹24,000",
+            "₹25,000",
+            "₹32,000"
+          ],
+          "correct": "B",
+          "answer": "₹20,000",
+          "steps": [
+            "Incomes 5x, 4x; expenses 3y, 2y",
+            "Savings equal: 5x − 3y = 4x − 2y → x = y",
+            "A's saving = 5x − 3x = 2x = 8,000 → x = 4,000",
+            "A's income = 5 × 4,000 = ₹20,000"
+          ],
+          "shortcut": "Equal savings here gives x = y → saving = 2x → x = 4,000",
+          "difficulty": "medium"
+        },
+        {
+          "prompt": "Find the third proportional to 16 and 36.",
+          "options": [
+            "81",
+            "56",
+            "64",
+            "72",
+            "96"
+          ],
+          "correct": "A",
+          "answer": "81",
+          "steps": [
+            "16 : 36 = 36 : x",
+            "x = 36²/16 = 1296/16",
+            "1296 ÷ 16 = 81"
+          ],
+          "shortcut": "Third proportional = b²/a = 1296/16 = 81",
+          "difficulty": "easy"
         }
       ],
       "questions": [
@@ -2463,23 +2751,39 @@
         ],
         "shortcuts": [
           {
-            "title": "Deviation method",
-            "trick": "Assume an easy average, add up how much each value is above/below it, and adjust.",
-            "example": "Average of 48, 52, 55, 45 → assume 50: deviations −2, +2, +5, −5 = 0 → average 50"
+            "title": "Deviation (assumed average) method",
+            "trick": "Guess an easy average, write how much each value is above (+) or below (−) it, add these, divide by the count and adjust the guess.",
+            "why": "The average is the balance point. If the ups and downs around your guess add to zero, the guess is the average; any leftover is shared equally by all values.",
+            "example": "48, 52, 57, 45 → guess 50: −2, +2, +7, −5 = +2 → 50 + 2/4 = 50.5"
           },
           {
-            "title": "New person's value",
-            "trick": "New value = new average + (old count × change in average).",
-            "example": "30 students avg 14, teacher joins, avg becomes 15 → teacher = 15 + 30 × 1 = 45"
+            "title": "Middle term for equal steps",
+            "trick": "For numbers in equal steps (consecutive, even, odd, multiples), average = middle term = (first + last) ÷ 2.",
+            "why": "Values pair up from both ends (first + last, second + second-last), and every pair has the same sum, so the average is the middle.",
+            "example": "Average of first 25 odd numbers = (1 + 49) ÷ 2 = 25"
           },
           {
-            "title": "Batsman's new innings",
-            "trick": "If the average rises by d after scoring S in the n-th innings: new average = S − (n − 1) × d.",
-            "example": "Scores 85 in 17th innings, average rises by 3 → new average = 85 − 16 × 3 = 37"
+            "title": "Newcomer = new average + count × rise",
+            "trick": "When one person joins and the average changes by d: newcomer = new average + (old count × d). Use − if the average falls.",
+            "why": "The newcomer must bring their own share (the new average) plus enough to lift each of the old members' share by d.",
+            "example": "30 students avg 14, teacher joins, avg 15 → teacher = 15 + 30 × 1 = 45"
           },
           {
-            "title": "Middle term for overlapping groups",
-            "trick": "If the first m and last m of (2m − 1) values are given, the middle value = (sum of first m + sum of last m) − total sum.",
+            "title": "Replacement: change in total = count × change",
+            "trick": "If replacing someone changes the average of n people by d, the new person differs from the old one by n × d.",
+            "why": "Total = average × count. A change of d in the average of n people means the total moved by n × d, and the whole change came from the swap.",
+            "example": "8 men, avg +2.5 kg when a 56 kg man is replaced → new man = 56 + 8 × 2.5 = 76 kg"
+          },
+          {
+            "title": "Batsman's new average",
+            "trick": "If a score S in the n-th innings raises the average by d, new average = S − (n − 1) × d.",
+            "why": "S had to give the new average to its own innings and also lift each of the earlier (n − 1) innings by d, so S = new average + (n − 1)d.",
+            "example": "85 in the 17th innings, average up by 3 → 85 − 16 × 3 = 37"
+          },
+          {
+            "title": "Overlapping groups",
+            "trick": "If the first m and last m of (2m − 1) values are given, middle value = sum of first m + sum of last m − total. If the groups do not overlap, leftover value = total − both group sums.",
+            "why": "In overlapping groups the middle value is counted twice; subtracting the full total removes everything once, leaving the middle value.",
             "example": "11 results avg 50, first 6 avg 49, last 6 avg 52 → 294 + 312 − 550 = 56"
           }
         ],
@@ -2602,6 +2906,44 @@
           "correct": "E",
           "shortcut": "New average = 120 − 20 × 4 = 40",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "The average weight of 8 men increases by 2.5 kg when one of them, who weighs 56 kg, is replaced by a new man. What is the weight of the new man?",
+          "options": [
+            "76 kg",
+            "58.5 kg",
+            "66 kg",
+            "72 kg",
+            "80 kg"
+          ],
+          "correct": "A",
+          "answer": "76 kg",
+          "steps": [
+            "The total weight rose by 8 × 2.5 = 20 kg",
+            "This rise came only from the swap",
+            "New man = 56 + 20 = 76 kg"
+          ],
+          "shortcut": "New = old + n × d = 56 + 20 = 76",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "The average of 25 results is 18. The average of the first 12 is 14 and the average of the last 12 is 17. What is the 13th result?",
+          "options": [
+            "78",
+            "68",
+            "72",
+            "74",
+            "82"
+          ],
+          "correct": "A",
+          "answer": "78",
+          "steps": [
+            "Total = 25 × 18 = 450",
+            "First 12 = 12 × 14 = 168; last 12 = 12 × 17 = 204",
+            "13th result = 450 − 168 − 204 = 78"
+          ],
+          "shortcut": "Groups do not overlap → leftover = total − both sums = 78",
+          "difficulty": "medium"
         }
       ],
       "questions": [
@@ -2951,29 +3293,40 @@
         ],
         "shortcuts": [
           {
-            "title": "Successive discounts",
-            "trick": "Two discounts a% and b% = a + b − ab/100 single discount.",
+            "title": "Successive discounts: a + b − ab/100",
+            "trick": "Two discounts a% and b% = one discount of a + b − ab/100.",
+            "why": "The second discount is taken on an already reduced price, so it saves a little less than b% of the original. That shortfall is ab/100.",
             "example": "20% and 10% → 30 − 2 = 28%"
           },
           {
-            "title": "CP of x articles = SP of y articles",
-            "trick": "Profit % = (x − y)/y × 100.",
-            "example": "CP of 15 = SP of 12 → (15 − 12)/12 × 100 = 25%"
+            "title": "Mark-up and discount together",
+            "trick": "Mark-up m% and discount d% → profit % = m − d − md/100 (a negative result is a loss).",
+            "why": "It is the successive-change rule with the discount as a minus: m + (−d) + m × (−d)/100.",
+            "example": "Mark up 40%, discount 10% → 40 − 10 − 4 = 26% profit"
           },
           {
-            "title": "Same SP, same % gain and loss",
-            "trick": "If two items are sold at the same price, one at x% profit and one at x% loss, there is always a loss of x²/100 %.",
-            "example": "10% gain and 10% loss → loss of 100/100 = 1%"
+            "title": "CP of x items = SP of y items",
+            "trick": "Profit % = (x − y)/y × 100 (loss if y > x).",
+            "why": "Selling y items brings in what x items cost, so on y items you gain the cost of (x − y) items. Profit is measured on the cost of the y items sold.",
+            "example": "CP of 15 = SP of 12 → 3/12 = 25%"
           },
           {
-            "title": "Move from one profit % to another",
-            "trick": "New SP = old SP × (100 + new%)/(100 + old%). Use − for loss.",
+            "title": "Same SP, x% gain and x% loss",
+            "trick": "Always an overall loss of x²/100 %.",
+            "why": "The loss item had a higher cost price than the gain item, so the same x% loss on a bigger base is more rupees than the gain.",
+            "example": "10% gain and 10% loss → 100/100 = 1% loss"
+          },
+          {
+            "title": "Switch between two profit levels",
+            "trick": "New SP = old SP × (100 + new %)/(100 + old %). Use − for loss.",
+            "why": "Every SP is CP × (100 ± %)/100. When you divide one SP by the other, the unknown CP cancels.",
             "example": "₹720 at 10% loss; for 15% profit → 720 × 115/90 = ₹920"
           },
           {
-            "title": "Use ₹100 as CP",
-            "trick": "When no amount is given, assume CP = ₹100 — all percentages become simple rupee amounts.",
-            "example": "Mark up 50% → MP ₹150, discount 20% → SP ₹120 → 20% profit"
+            "title": "False weight",
+            "trick": "Profit % = (true weight − false weight)/false weight × 100. If he also changes the price, profit = (price factor ÷ weight factor − 1) × 100.",
+            "why": "The buyer pays for 1000 g but gets less. The missing grams are pure gain, measured on what the trader actually gives.",
+            "example": "900 g for 1 kg at CP → 100/900 = 11.11%"
           }
         ],
         "question_patterns": [
@@ -3099,6 +3452,44 @@
           "correct": "D",
           "shortcut": "1.5 × 0.8 = 1.2 → 20% profit",
           "difficulty": "hard"
+        },
+        {
+          "prompt": "A trader marks his goods 40% above cost price and gives a discount of 10%. What is his profit percent?",
+          "options": [
+            "30%",
+            "28%",
+            "24%",
+            "36%",
+            "26%"
+          ],
+          "correct": "E",
+          "answer": "26%",
+          "steps": [
+            "Use m − d − md/100 with m = 40, d = 10",
+            "40 − 10 − (40 × 10)/100 = 30 − 4 = 26",
+            "Check: CP ₹100 → MP ₹140 → SP ₹126 → profit 26%"
+          ],
+          "shortcut": "40 − 10 − 4 = 26%",
+          "difficulty": "easy"
+        },
+        {
+          "prompt": "By selling 33 metres of cloth, a shopkeeper gains the selling price of 11 metres. What is the gain percent?",
+          "options": [
+            "50%",
+            "33.33%",
+            "25%",
+            "40%",
+            "66.67%"
+          ],
+          "correct": "A",
+          "answer": "50%",
+          "steps": [
+            "Gain = SP of 11 m, so CP of 33 m = SP of 33 m − SP of 11 m = SP of 22 m",
+            "CP of 33 = SP of 22 → gain % = (33 − 22)/22 × 100",
+            "11/22 × 100 = 50%"
+          ],
+          "shortcut": "Gain on SP of g items out of n → g/(n − g) = 11/22 = 50%",
+          "difficulty": "medium"
         }
       ],
       "questions": [

@@ -177,3 +177,12 @@
 [data-theme="dark"] .pn-nc-traps li svg{color:#ef8199}
 [data-theme="dark"] .pn-theme-track i{background:var(--pn-card)}
 [data-theme="dark"] .pn-theme-toggle .sun{color:#f4c77b}
+[data-theme="dark"] .lp-why{background:#1a1537;color:#b7bacf}
+[data-theme="dark"] .pn-nc-trick .pn-nc-why{background:#1a1537;color:#b7bacf}
+[data-theme="dark"] .pn-plan{border:1px solid #272351;background:linear-gradient(135deg,#191434,var(--pn-card) 60%)}
+[data-theme="dark"] .pn-plan-today li{background:var(--pn-card)}
+[data-theme="dark"] .pn-plan-tick{border:2px solid #30364e}
+[data-theme="dark"] .pn-plan-note{background:#3d3217;color:#d9d0b8}
+[data-theme="dark"] .pn-plan-all li{color:#b7bacf}
+[data-theme="dark"] .pn-plan-all li.is-today{background:#191538}
+[data-theme="dark"] .pn-plan-alldone{color:#89e6bf}
