@@ -557,9 +557,10 @@
 .pn-plan-all{margin-top:14px}
 .pn-plan-all summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--pn-primary)}
 .pn-plan-all ol{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
-.pn-plan-all li{display:grid;grid-template-columns:86px minmax(0,1fr) 18px;gap:10px;align-items:start;padding:7px 10px;border-radius:9px;font-size:13.5px;color:#3b3f58}
+.pn-plan-all li{display:grid;grid-template-columns:86px minmax(0,1fr) auto 18px;gap:10px;align-items:start;padding:7px 10px;border-radius:9px;font-size:13.5px;color:#3b3f58}
 .pn-plan-all li.is-today{background:#efedff;font-weight:600}
 .pn-plan-all li.is-done{color:var(--pn-muted)}
 .pn-plan-day{display:grid;font-weight:700}.pn-plan-day small{font-weight:500;color:var(--pn-muted);font-size:12px}
+.pn-plan-select,.pn-plan-selected{font-size:12px;font-weight:700;white-space:nowrap}.pn-plan-select{color:var(--pn-primary);text-decoration:underline;text-underline-offset:2px}.pn-plan-selected{color:var(--pn-muted)}
 .pn-plan-alldone{color:#22a06b}
 @media (max-width:640px){.pn-plan-today li{grid-template-columns:22px minmax(0,1fr) auto;grid-template-areas:"t s btn" "t b btn" "t m btn"}.pn-plan-tick{grid-area:t}.pn-plan-subject{grid-area:s}.pn-plan-today b{grid-area:b;white-space:normal}.pn-plan-today small{grid-area:m}.pn-plan-today li>a{grid-area:btn}}

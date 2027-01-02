@@ -20,10 +20,13 @@ function greeting() {
   return h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
 }
 
-export default async function DashboardPage() {
+export default async function DashboardPage({ searchParams }: { searchParams: Promise<{ planDay?: string | string[] }> }) {
   await ensureSchema();
   const user = await sessionUser();
   if (!user) redirect("/login");
+  const requestedPlanDay = (await searchParams).planDay;
+  const planDayValue = Array.isArray(requestedPlanDay) ? requestedPlanDay[0] : requestedPlanDay;
+  const selectedPlanDay = planDayValue && /^\d+$/.test(planDayValue) ? Number(planDayValue) : undefined;
   const isAdmin = user.role === "admin";
   const exam = await currentExam();
   const [o, board, lock, rev, mistakeList, finished] = await Promise.all([
@@ -102,7 +105,7 @@ export default async function DashboardPage() {
       <div className="pn-dash">
         {/* Main column: what to do now */}
         <div className="pn-dash-col">
-          <StudyPlanCard userId={user.id} exam={exam} />
+          <StudyPlanCard userId={user.id} exam={exam} selectedDay={selectedPlanDay} />
           <ExamSprint userId={user.id} exam={exam} />
           <section className="pn-continue">
             {next ? (
